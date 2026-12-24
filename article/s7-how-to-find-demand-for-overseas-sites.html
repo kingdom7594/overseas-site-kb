@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>出海怎么找需求：拆解头部站点与扫描 Reddit 的做法 · 网站出海知识库</title>
+<meta name="description" content="新手做出海网站最常卡在“不知道做什么”。这篇文章整理了我找需求的两条路径：一是拆解头部赚钱站点的关键词，二是到 Reddit 等海外社区扫描最新的讨论。我自己也还在摸索，下面是目前实际在用的做法。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/demand.html">需求与选品</a><a href="../guide.html">新手路线</a></div>
+<h1>出海怎么找需求：拆解头部站点与扫描 Reddit 的做法</h1>
+<div class="meta"><time>2025-09-29</time><span>·</span><a href="../topic/demand.html">需求与选品</a> / <a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">需求与选品</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">需求</span><span class="tag">Reddit</span></div>
+<div class="box"><h2>摘要</h2><p>新手做出海网站最常卡在“不知道做什么”。这篇文章整理了我找需求的两条路径：一是拆解头部赚钱站点的关键词，二是到 Reddit 等海外社区扫描最新的讨论。我自己也还在摸索，下面是目前实际在用的做法。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Reddit：全球最大的论坛网络，建议新手都注册一个账号。</li><li>X、Facebook 等其他社交平台，也值得关注。</li><li>AI 部分我自己用的是 kimi，也建议使用这个。</li><li>Reddit 的板块可以自己配置，工具里放了一些默认板块，可以按自己的需求调整。</li><li>运行之后会生成配置文件和历史文件，最终结果输出为一个 csv 文件，用 Excel 直接打开即可查看。</li><li>config 和 history 两个文件生成之后不要删除。后续运行会据此自动去重，你只需要看新增的内容。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>新手做出海网站最常卡在“不知道做什么”。这篇文章整理了我找需求的两条路径：一是拆解头部赚钱站点的关键词，二是到 Reddit 等海外社区扫描最新的讨论。我自己也还在摸索，下面是目前实际在用的做法。</p>
+<h3>先拆解头部赚钱的网站</h3>
+<p>不知道怎么找需求的时候，先学会拆解。挑一个出海领域里做得比较成功的站点来研究，比如国内出海 AI 套壳方向，做得比较成功的是 pollo.ai。拆解有两个入口。</p>
+<h4>方法一：从 sitemap 里提取关键词</h4>
+<p>从 sitemap 开始。现在 AI 很好用，可以直接让它读取目标站点的 sitemap，把里面的链接整理出来。</p>
+<p>sitemap 里的每一个链接，基本就对应一个关键词。拿到这些关键词之后，可以去 Semrush 逐个查询关键词的数据，看看哪些值得做。</p>
+<p>这一步目前主要是体力劳动。如果想省力，可以让 AI 写一个自动化软件来批量分析，但这需要付费 API，成本比较高，要看自己的实际情况再决定。</p>
+<h4>方法二：在 Similarweb 查大站的新流量页面</h4>
+<p>另一种方式，是在 Similarweb 上查询目标站点的新流量页面，也就是它最近新出现、开始拿到流量的页面。</p>
+<p>这些页面对应的词，已经被大站验证过有需求。别人的内页，我们可以用自己的主站去竞争。在没有更好需求的情况下，直接去蹭这些大站的词，也是一种可行的思路。</p>
+<h3>到社区里看大家在聊什么</h3>
+<p>除了找关键词，另一个办法是去各大社区里面混，看大家最近聊的内容，判断有没有机会。</p>
+<ul>
+<li>Reddit：全球最大的论坛网络，建议新手都注册一个账号。</li>
+<li>X、Facebook 等其他社交平台，也值得关注。</li>
+</ul>
+<p>这些平台的内容太多，靠人肉翻看效率很低。我的做法是做了一个工具来扫描最新的帖子，让 AI 对帖子内容做评估，评估结果导入 Notion，最后由我自己审核，看看具体有哪些机会。</p>
+<h3>我的扫描工具是怎么用的</h3>
+<p>这个工具最初需要一定的编程基础，门槛偏高，所以我花了一天时间做了优化，整合成了一个桌面工具。使用时有几点说明：</p>
+<ul>
+<li>AI 部分我自己用的是 kimi，也建议使用这个。</li>
+<li>Reddit 的板块可以自己配置，工具里放了一些默认板块，可以按自己的需求调整。</li>
+<li>运行之后会生成配置文件和历史文件，最终结果输出为一个 csv 文件，用 Excel 直接打开即可查看。</li>
+<li>config 和 history 两个文件生成之后不要删除。后续运行会据此自动去重，你只需要看新增的内容。</li>
+</ul>
+<h3>执行比方法更重要</h3>
+<p>找需求的方法有很多，主要还是看执行。我自己也经常拖拉，说起来头头是道，真正动手的时候各种拖延，这也是我要不断提醒自己的地方。</p>
+<p>关键词和需求不是一日之功，需要每天坚持去看、去拆解。没有任何诀窍，唯手熟尔。</p>
+<h3>小结</h3>
+<p>新手找需求，可以先拆解头部赚钱站点：用 AI 读取 sitemap 得到关键词，再到 Semrush 查询数据；也可以用 Similarweb 看大站的新流量页面，蹭那些已被验证的词。另一条路是到 Reddit、X、Facebook 等社区看最新讨论，用工具扫描帖子、让 AI 评估后导入 Notion，再人工审核。这两条路都没有捷径，关键是每天坚持去做。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/how-to-find-demand-for-overseas-sites/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 需求与选品</h2><a class="rel" href="s7-nano-banana-3-review.html"><span>Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理</span><time>2026-12-10</time></a><a class="rel" href="2247486284.html"><span>让 AI 每天帮我盯 SERP，新站一冒头当天就知道</span><time>2026-11-17</time></a><a class="rel" href="2247486272.html"><span>哥飞出海社群怎么样，怎么用？</span><time>2026-11-11</time></a><a class="rel" href="2247486227.html"><span>梳理下最近新词出单的几个复盘</span><time>2026-10-25</time></a><a class="rel" href="s7-site-to-site-keyword-research.html"><span>站找站挖词实战：拆解低 KD 词 shoulder tattoo</span><time>2026-10-16</time></a><a class="rel" href="s2-2247487357.html"><span>一群满员、二群开闸！9 月出海做站与 AI 编排精选合集</span><time>2026-09-30</time></a></div>
+<div class="pager"><a href="2247483992.html">← 信息溯源，快速找到新词</a><a href="2247484000.html" style="text-align:right">多平台收录网站 →</a></div>
+</div></div>
+
+</body>
+</html>

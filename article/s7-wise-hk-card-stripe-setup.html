@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>用 Wise 港卡注册 Stripe 收款：个人开户逐项填写笔记 · 网站出海知识库</title>
+<meta name="description" content="我为新站开通 Stripe 收款时用的是 Wise 香港卡，整个流程可以按“商家类型、个人详情、身份验证、商家信息、产品类目、公开详情、对账单描述、提现账户、欺诈防护”九步完成。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a></div>
+<h1>用 Wise 港卡注册 Stripe 收款：个人开户逐项填写笔记</h1>
+<div class="meta"><time>2026-10-19</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span><span class="tag">收款/提现</span></div>
+<div class="box"><h2>摘要</h2><p>我为新站开通 Stripe 收款时用的是 Wise 香港卡，整个流程可以按“商家类型、个人详情、身份验证、商家信息、产品类目、公开详情、对账单描述、提现账户、欺诈防护”九步完成。</p></div>
+<div class="box"><h2>要点</h2><ul><li>香港身份证件号码一栏，我填的是个人护照。</li><li>电话号码填的是国内的电话号码。</li><li>住址我填的是银行地址。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>我为新站开通 Stripe 收款时用的是 Wise 香港卡，整个流程可以按“商家类型、个人详情、身份验证、商家信息、产品类目、公开详情、对账单描述、提现账户、欺诈防护”九步完成。其中最容易踩坑的是：业务所在地要与开卡地一致，公开详情要去掉客户支持电话，对账单描述符要和域名对应。以下是我 2026 年 10 月的实际填写记录，Stripe 的页面和要求以后可能调整，请以当时界面为准。</p>
+<h3>先说背景</h3>
+<p>这次我为新站开通了 Stripe，以后新站我会优先使用 Stripe 收款。Waffo 等其他收款平台，我也会逐个加进来。这篇文章是我的接入笔记，给有同样需求的站长做参考。</p>
+<h3>Stripe 注册逐项填写笔记</h3>
+<h4>第 1 步：商家类型与业务所在地</h4>
+<p>商家类型选择“个人”即可。</p>
+<p>业务所在地要按你开的卡所在地来选。我用的是 Wise 的香港卡，所以业务所在地选的是香港。</p>
+<h4>第 2 步：个人详情</h4>
+<p>这一页的填写要点：</p>
+<ul>
+<li>香港身份证件号码一栏，我填的是个人护照。</li>
+<li>电话号码填的是国内的电话号码。</li>
+<li>住址我填的是银行地址。</li>
+</ul>
+<p>总的原则是：个人信息尽量按真实数据来填，不要乱填。</p>
+<h4>第 3 步：验证身份</h4>
+<p>验证身份时，直接使用个人护照就行。</p>
+<h4>第 4 步：商家信息</h4>
+<p>商家信息这一页，填你的网站地址即可。</p>
+<h4>第 5 步：产品或服务类目</h4>
+<p>产品或者服务这里我选择的是软件即服务，也就是 SaaS。</p>
+<h4>第 6 步：公开详情要去掉客户支持电话</h4>
+<p>公开详情这一页要记得把客户支持电话去掉，否则你的电话就会公开暴露出来。</p>
+<h4>第 7 步：对账单描述</h4>
+<p>对账单描述这里，描述符要和域名差不多，或者直接相同，不要乱填。</p>
+<h4>第 8 步：提现账户</h4>
+<p>提现账户填你能提现的银行卡信息即可。我用的是 Wise 港卡，所以填的就是 Wise 港卡的银行地址。</p>
+<h4>第 9 步：欺诈防护</h4>
+<p>欺诈防护我选的是最低档，然后到网上找一些公开的规则，自己填进去。</p>
+<h3>填写前后的几个提醒</h3>
+<p>| 环节 | 我的做法 | 原因 |<br />
+| 业务所在地 | 与开卡地一致，选香港 | 我的卡是 Wise 港卡 |<br />
+| 个人信息 | 按真实数据填写 | 不要乱填 |<br />
+| 公开详情 | 去掉客户支持电话 | 避免个人电话公开暴露 |<br />
+| 对账单描述符 | 与域名相近或相同 | 不要随意填写 |<br />
+| 提现账户 | 能提现的银行卡 | 我填的是 Wise 港卡信息 |</p>
+<h3>提交审核之后</h3>
+<p>以上都填完后，点击提交审核。审核通过之后就等着收款了，前提是网站已经有流量、有实际的用户。</p>
+<p>我给这个流程的祝愿是出海“三通一达”：收款通道畅通，用户付款畅通，提现畅通，最终达到自己的预期目标。</p>
+<h3>小结</h3>
+<p>用 Wise 港卡注册 Stripe，核心是让业务所在地、卡所在地和提现账户保持一致，个人信息按真实数据填写。我在这一过程中特别注意了两点：去掉公开详情里的客户支持电话，以及让对账单描述符与域名对应。以上记录截至 2026 年 10 月，是我个人开户的经历，不代表 Stripe 的官方要求。提交审核之后，真正决定收款能否发生的，仍然是网站有没有流量和用户。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/wise-hk-card-stripe-setup/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 支付与收款</h2><a class="rel" href="s7-claude-account-suspension-appeal.html"><span>Claude 封号申诉成功：KYC 后被封、订阅丢失与 5 天维权全过程</span><time>2026-11-18</time></a><a class="rel" href="s2-2247487509.html"><span>Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”</span><time>2026-10-19</time></a><a class="rel" href="2247486058.html"><span>图片视频类产品的NSFW检测</span><time>2026-08-02</time></a><a class="rel" href="2247485973.html"><span>注册wise 账号</span><time>2026-07-03</time></a><a class="rel" href="2247485917.html"><span>stripe第一次遇到争议，应该怎么处理</span><time>2026-06-13</time></a><a class="rel" href="2247485757.html"><span>Stripe、Paypal、Creem政策对比</span><time>2026-05-21</time></a></div>
+<div class="pager"><a href="s2-2247487509.html">← Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”</a><a href="2247486227.html" style="text-align:right">梳理下最近新词出单的几个复盘 →</a></div>
+</div></div>
+
+</body>
+</html>

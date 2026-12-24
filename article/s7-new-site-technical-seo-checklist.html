@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>新站上线前 SEO 检查清单：15 项技术自查 · 网站出海知识库</title>
+<meta name="description" content="这是一份新站上线前的 15 项技术自查清单，每一项都写明查什么、怎么查、合格标准。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a></div>
+<h1>新站上线前 SEO 检查清单：15 项技术自查</h1>
+<div class="meta"><time>2026-05-30</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">建站</span><span class="tag">Reddit</span></div>
+<div class="box"><h2>摘要</h2><p>这是一份新站上线前的 15 项技术自查清单，每一项都写明查什么、怎么查、合格标准。</p></div>
+<div class="box"><h2>要点</h2><ul><li>查什么：页面文字是否直接存在于原始 HTML，而不是靠 JS 生成。</li><li>怎么查： - 用 Chrome 打开页面。 - 空白处右键，选择“查看网页源代码”。 - 按 Ctrl + F，搜索页面上的一句话，比如主标题。</li><li>合格标准：能在源代码里直接搜到，并且位于 &lt;body&gt; 标签内，即后端渲染（SSR）过关。搜出来一片空白，就要请技术同事重做。</li><li>查什么：核心关键词（比如“加薪计算器”）在页面全部文字中的占比。太少，搜索引擎不知道你卖什么；太多，会被当成作弊。</li><li>合格标准：首页核心关键词密度控制在 2% 到 3% 左右，内页可以略高，但不要为了凑数硬塞。</li><li>按钮文案怎么办：如果页面上有 40 个 Download 按钮，不要用 CSS 隐藏文本或把文案藏进样式表。谷歌现在能识别 CSS 样式，故意隐藏文本容易被 SpamBrain 判定为 Cloaking（作弊）。</li><li>推荐做法：把按钮文案具体化，例如“Download PDF Template”“Download EPUB Reader”。这样既增加长尾词，也符合 Google 偏好的描述性锚文本。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这是一份新站上线前的 15 项技术自查清单，每一项都写明查什么、怎么查、合格标准。最重要的一项是第 1 项：页面文字必须直接写在原始 HTML 里，不能依赖前端 JS 渲染。其余项分为内容、结构、标签、技术、迎宾五组，按顺序过一遍即可。</p>
+<h3>为什么上线前要做这份体检</h3>
+<p>Google 的抓取程序（本文简称“谷歌侦探”）对 JS 渲染很吝啬，因为运行 JS 的计算资源很贵。</p>
+<p>遇到需要运行代码才能出内容的前端渲染页面，它第一次来访通常不运行代码，直接把页面当成空盒子放进渲染队列。等它过几天甚至几周有空了，才会回头渲染，看看里面有什么。</p>
+<p>新站本来就没权重，等不起这段排队。所以上线前要对照下面的清单把页面体检一遍。</p>
+<h3>第一组：内容检查</h3>
+<h4>1. 确认不是纯前端渲染</h4>
+<ul>
+<li><strong>查什么</strong>：页面文字是否直接存在于原始 HTML，而不是靠 JS 生成。</li>
+<li><strong>怎么查</strong>：   - 用 Chrome 打开页面。 - 空白处右键，选择“查看网页源代码”。 - 按 <code>Ctrl + F</code>，搜索页面上的一句话，比如主标题。</li>
+<li><strong>合格标准</strong>：能在源代码里直接搜到，并且位于 <code>&lt;body&gt;</code> 标签内，即后端渲染（SSR）过关。搜出来一片空白，就要请技术同事重做。</li>
+</ul>
+<h4>2. 检查关键词密度</h4>
+<ul>
+<li><strong>查什么</strong>：核心关键词（比如“加薪计算器”）在页面全部文字中的占比。太少，搜索引擎不知道你卖什么；太多，会被当成作弊。</li>
+<li><strong>合格标准</strong>：首页核心关键词密度控制在 2% 到 3% 左右，内页可以略高，但不要为了凑数硬塞。</li>
+<li><strong>按钮文案怎么办</strong>：如果页面上有 40 个 Download 按钮，不要用 CSS 隐藏文本或把文案藏进样式表。谷歌现在能识别 CSS 样式，故意隐藏文本容易被 SpamBrain 判定为 Cloaking（作弊）。</li>
+<li><strong>推荐做法</strong>：把按钮文案具体化，例如“Download PDF Template”“Download EPUB Reader”。这样既增加长尾词，也符合 Google 偏好的描述性锚文本。</li>
+</ul>
+<h4>3. 检查正文字数</h4>
+<ul>
+<li><strong>查什么</strong>：页面是否过于单薄。内容太少，Google 很难理解并给予权重。</li>
+<li><strong>单页工具怎么办</strong>：比如 AI 厨房预览这类单页工具，硬塞 800 字废话会毁掉体验。可以在工具下方加常见问题（FAQ）或新手教程板块。</li>
+<li><strong>合格标准</strong>：用问答形式自然补到 500 到 800 字，顶部工具区保持干净。</li>
+</ul>
+<h3>第二组：结构检查</h3>
+<h4>4. 每页只有 1 个 H1</h4>
+<ul>
+<li><strong>查什么</strong>：每个页面的 H1 数量，以及 H1 里是否包含最核心的关键词。</li>
+<li><strong>合格标准</strong>：每页只保留 1 个 H1。HTML5 技术上允许多个，但单个 H1 是行业公认的标准做法。</li>
+</ul>
+<h4>5. H2、H3 层级清晰</h4>
+<ul>
+<li><strong>查什么</strong>：标题层级是否连贯。</li>
+<li><strong>合格标准</strong>：H1 下面接 H2，H2 下面才接 H3，不能跳级，比如写完 H1 直接写 H5。长尾词合理地放进 H2 和 H3。</li>
+</ul>
+<h4>6. 内链建设</h4>
+<ul>
+<li><strong>查什么</strong>：站内是否有清晰的链接路径，爬虫会不会走进死胡同。</li>
+<li><strong>合格标准</strong>：   - 树状结构：首页链接栏目页，栏目页链接内页，每个子页面都能指回上一级和首页。 - 从首页点击到最深的内页，最好不超过 3 次。</li>
+</ul>
+<h4>7. 面包屑导航</h4>
+<ul>
+<li><strong>查什么</strong>：每个页面顶部是否有类似 <code>首页 &gt; 工具箱 &gt; 转换器</code> 的导航。</li>
+<li><strong>合格标准</strong>：上线前每个页面都挂上面包屑，让用户和爬虫知道自己所处的位置。</li>
+</ul>
+<h3>第三组：标签检查</h3>
+<h4>8. TDK 规范</h4>
+<p>| 标签 | 是否必写 | 要求 |<br />
+| Title | 必写 | 格式推荐“页面功能 - 网站名称”，50 到 60 个字符，关键词尽量靠前 |<br />
+| Description | 必写 | 用一两句通顺的话描述页面并带上关键词，150 到 160 个字符，目的是吸引用户在搜索结果里点击 |<br />
+| Keywords | 不写 | 引用哥飞多次强调：搜索引擎早就不看这个标签，写多了反而容易被判过度优化 |</p>
+<h4>9. Canonical 规范标签</h4>
+<ul>
+<li><strong>查什么</strong>：带参数的 URL（比如 <code>?from=reddit</code>）会不会被当成重复内容。</li>
+<li><strong>怎么做</strong>：在每个页面的 <code>&lt;head&gt;</code> 里加一行：</li>
+</ul>
+<pre><code>&lt;link rel=&quot;canonical&quot; href=&quot;这里填你最规范的标准网址&quot;&gt;
+</code></pre>
+<ul>
+<li><strong>合格标准</strong>：每个页面都有 canonical，并指向规范网址，让权重集中到一个地址上。</li>
+</ul>
+<h4>10. 图片 Alt 属性</h4>
+<ul>
+<li><strong>查什么</strong>：每张图片的 <code>alt</code> 是否有描述。</li>
+<li><strong>合格标准</strong>：爬虫看不懂图片，必须用 <code>alt</code> 写出解说，不要只把图片命名成 <code>1.jpg</code> 就算完事。</li>
+</ul>
+<h3>第四组：技术检查</h3>
+<h4>11. HTTPS 证书</h4>
+<ul>
+<li><strong>查什么</strong>：网址是否以 <code>https://</code> 开头。</li>
+<li><strong>合格标准</strong>：全站 HTTPS。否则 Google 会向用户显示“该网站不安全”的警告，流量会直接归零。</li>
+</ul>
+<h4>12. 301 重定向</h4>
+<ul>
+<li><strong>查什么</strong>：<code>www.abc.com</code> 和 <code>abc.com</code> 是否同时能访问。</li>
+<li><strong>合格标准</strong>：两者只能有一个是最终地址，另一个做 301 重定向到它。否则会被看作两个一模一样的站，权重严重分流。</li>
+</ul>
+<h4>13. 图片转成 WebP</h4>
+<ul>
+<li><strong>查什么</strong>：全站图片格式和体积。</li>
+<li><strong>合格标准</strong>：全站图片转成 WebP，体积能缩小大半。新站最怕加载慢。</li>
+</ul>
+<h4>14. 用 PageSpeed 测速</h4>
+<ul>
+<li><strong>怎么查</strong>：上线前把网址输入 PageSpeed 测试。</li>
+<li><strong>合格标准</strong>：性能、无障碍、最佳实践、SEO 四项都争取 90 分以上。如果是一片红色，可以先上线占坑，但后续一定要优化性能。</li>
+</ul>
+<h3>第五组：迎宾准备</h3>
+<h4>15. 制作并上传 sitemap.xml</h4>
+<ul>
+<li><strong>查什么</strong>：是否有一份全站网址清单。</li>
+<li><strong>合格标准</strong>：sitemap.xml 已生成并上传。爬虫自己也会爬，但你主动递上清单，抓取会更高效、更全面。</li>
+</ul>
+<h3>上线后的三个标准动作</h3>
+<p>15 项都过了，就可以上线。上线之后：</p>
+<ul>
+<li>第一时间去 Google Search Console（GSC）提交网站所有权和 <code>sitemap.xml</code>。</li>
+<li>到 Google 爬虫经常光顾的高权重社区（比如 V2EX）发帖介绍产品，留下链接，把爬虫引过来。</li>
+<li>保持节奏，每天去相关平台做 2 到 3 次产品曝光或主动外联（Outreach）。比如去 Reddit、Quora 回答用户的痛点，并自然地留下链接。</li>
+</ul>
+<p>不要去买“十美金群发几千条”的机器外链。在 SpamBrain 面前，这类链接会被直接忽略，纯属浪费钱。</p>
+<p>哥飞有一句很扎心的警告：</p>
+<p>&gt; 如果你不想要谷歌给的免费流量，你就用纯前端渲染（CSR）吧！</p>
+<p>所以点击发布之前，请务必再回头检查第 1 项，确认 SSR 真的过关了。</p>
+<h3>小结</h3>
+<p>新站上线前的技术自查分五组：内容（渲染方式、关键词密度、字数）、结构（H1、H2/H3、内链、面包屑）、标签（TDK、Canonical、Alt）、技术（HTTPS、301、WebP、PageSpeed）和 sitemap。其中最致命的是纯前端渲染，因为它会让新站在渲染队列里白白等待。上线后马上在 GSC 提交站点和 sitemap，再靠高权重社区和稳定的每日外联把爬虫引过来。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/new-site-technical-seo-checklist/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s5-2247483986.html"><span>Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万</span><time>2026-12-03</time></a><a class="rel" href="s7-new-site-growth-plan.html"><span>新站上线后每天做什么：12 周增长计划与每日执行清单</span><time>2026-12-01</time></a></div>
+<div class="pager"><a href="2247485824.html">← clarity 看AI访问引用情况</a><a href="s2-2247486151.html" style="text-align:right">在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单” →</a></div>
+</div></div>
+
+</body>
+</html>

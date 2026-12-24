@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结 · 网站出海知识库</title>
+<meta name="description" content="这篇整理我高强度使用谷歌 Antigravity CLI（简称 agy）的调优经验。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结</h1>
+<div class="meta"><time>2026-11-15</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">心态/复盘</span></div>
+<div class="box"><h2>摘要</h2><p>这篇整理我高强度使用谷歌 Antigravity CLI（简称 agy）的调优经验。</p></div>
+<div class="box"><h2>要点</h2><ul><li>382 个无头单次调用，每次都是冷启动</li><li>22 次 5 分钟断流，其中 14 次重试后缓存归零</li><li>碎读文件撑爆 25 万 Token，触发压缩，缓存断档</li><li>在 agy 内审稿，调用原生的 gemini-reviewer 只读子代理</li><li>外部工具和脚本走官方 GEMINI_API_KEY，与本地 agy 登录态完全隔离</li><li>我开通 Ultra 后，把所有后台无头调用的口子都堵上了</li><li>给快搜 MCP 加“跨文件批量替换”的写工具：被 Codex 判为 P0 否决。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这篇整理我高强度使用谷歌 Antigravity CLI（简称 agy）的调优经验。起因是终端一度几十分钟没有动静，我拉了 6 个子代理盘点本地日志：累计 508 个会话、近 7 亿提示词 Token。结论是模型本身顶得住命令行工程活，真正拖后腿的是缓存命中率偏低、规则互相打架和几个具体的坑。下面的模型名和数据均为截至 2026 年 11 月的个人日志统计。</p>
+<p>如果你想了解 Claude Code 的规则文件、分级委派和技能，可以看 <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/claude-code-tips-for-site-builders/">Claude Code 使用经验</a>；几家 Agent 怎么分工、任务包怎么写，见 <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/multi-agent-ai-coding-workflow/">多 Agent AI 编程工作流</a>。这篇只讲 agy 这一家的日志和坑。</p>
+<h3>Antigravity CLI 的缓存命中率：91.74% 其实偏低</h3>
+<p>先说结论：Gemini 4 放到命令行干工程，模型本身够用。<code>Carbon (Medium)</code> 做规划和把关，响应时间中位数 13 秒；<code>Hydrogen (Medium)</code> 中位数只要 3 秒，配 Ultra 额度干活很干脆。</p>
+<p>问题出在缓存。我算出全局命中率只有 91.74%，对照如下：</p>
+<p>| 工具 | 缓存命中率 | 未命中 |<br />
+| Antigravity | 91.74% | 8.26% |<br />
+| Claude Code | 97.52% | 2.48% |<br />
+| DeepSeek（长任务） | 约 99% | 约 1% |</p>
+<p>这些是我个人不同任务的记录，只作经验对照，不是严格评测。按我的理解，每 100 个提示词 Token 里，Claude Code 只漏 1 到 2 个，agy 漏 8 个多，未命中损耗占比被拉高到约 4 到 8 倍。</p>
+<p>扒完日志，拉低命中率的主要有三类：</p>
+<ul>
+<li>382 个无头单次调用，每次都是冷启动</li>
+<li>22 次 5 分钟断流，其中 14 次重试后缓存归零</li>
+<li>碎读文件撑爆 25 万 Token，触发压缩，缓存断档</li>
+</ul>
+<h3>agy 的四个坑与解法</h3>
+<h4>坑一：用最重的模型干体力活</h4>
+<p>子代理传 <code>pro</code>、<code>flash</code> 这类旧参数会降级成老模型，所以我把子代理设成继承主会话。但有一段时间我在 <code>settings.json</code> 里把主模型锁死在最重的 <code>Carbon (High)</code>，子代理也跟着用最慢的模型干体力活。那段日志里最夸张的一笔：跑一条 <code>git log</code> 等了 149 秒，模型写了近 2.3 万字符的英文思考草稿。</p>
+<p>解法：主会话改用 <code>Orchestrator (Carbon)</code> 把关，机械执行和并发团队固定使用中位数 3 秒的 <code>Hydrogen (Medium)</code>。</p>
+<h4>坑二：长时间没有输出的“哑巴黑盒”</h4>
+<p>“不输出完整推理”“一口气干完别问我”“零寒暄废话”三条规则叠在一起，模型太听话，连续跑五六十甚至七八十步工具，一个字都不说，我在屏幕外只能干等二十来分钟。</p>
+<p>解法：规则里加一条硬要求，每连续跑 4 到 5 批工具，必须顺带输出一行 40 字以内的中文进展。</p>
+<h4>坑三：Windows 上搜代码慢 1000 多倍</h4>
+<p>没挂快搜工具时，AI 找文件会拉起 PowerShell，递归钻进 <code>node_modules</code>，直接 20 秒超时卡死；而原生 <code>ripgrep</code> 扫全仓只要 19.5 毫秒，差了 1000 多倍。</p>
+<p>解法：挂一个基于 <code>ripgrep</code> 的纯只读快搜 MCP，接管查文本、找文件和并发批读。这样既不会卡死，也避免碎读撑爆 25 万 Token 而断缓存。</p>
+<h4>坑四：别写脚本后台批量调用无头 agy -p</h4>
+<p>之前我做发布前评审、给会话起标题，都靠后台无头 <code>agy -p</code>。结果 2026 年 11 月 13 日，跑批量调用的 Antigravity 账号被停用，只有一次申诉机会。我的理解是，谷歌把脚本批量调用登录态视为违规。</p>
+<p>解法：</p>
+<ul>
+<li>在 agy 内审稿，调用原生的 <code>gemini-reviewer</code> 只读子代理</li>
+<li>外部工具和脚本走官方 <code>GEMINI_API_KEY</code>，与本地 agy 登录态完全隔离</li>
+<li>我开通 Ultra 后，把所有后台无头调用的口子都堵上了</li>
+</ul>
+<p>另一个账号相关的案例见 <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/claude-account-suspension-appeal/">Claude 账号被封后的申诉记录</a>。</p>
+<h3>交叉评审拦下的两个改动</h3>
+<p>改完以上几处，我让 Codex 和 <code>gemini-reviewer</code> 交叉审了两轮，拦下两个我本来想做的改动：</p>
+<ul>
+<li>给快搜 MCP 加“跨文件批量替换”的写工具：被 Codex 判为 P0 否决。工作台默认跳过权限确认（<code>--dangerously-skip-permissions</code>），自制批量写工具没有事务回滚，也没有换行符保护，正则一出错就可能改烂整个仓库。最后只保留纯只读工具。</li>
+<li>加一个同步钩子拦截纯 <code>cd</code> 命令：我拉出 2,673 次日志统计，纯 <code>cd</code> 是 0 次，在 Windows 下硬加钩子只会增加阻塞，于是放弃。</li>
+</ul>
+<p>小结：没有真实日志支撑的“优化”，很可能是在给自己挖新坑。交叉评审的做法本身，可参考上面链接的两篇文章。</p>
+<h3>开源的多 Agent 工作台 Shoal</h3>
+<p>我在 96GB 内存的机器上同时开多个会话时，终端 Warp 会闪崩，于是在各家原生 CLI 之外套了一层按项目管理的工作台，叫 Shoal。截至 2026 年 11 月 15 日发布到 v0.1.10，已开源：</p>
+<ul>
+<li>项目地址：<a target="_blank" rel="noopener noreferrer" href=""https://github.com/qianshuixia/Shoal">https://github.com/qianshuixia/Shoal</a></li>
+<li>协议：MIT</li>
+<li>安装：在 Releases 页下载 v0.1.10 的 Windows 安装包，内置固定版本 Node 运行时；需要本机已装好对应的 CLI</li>
+</ul>
+<p>v0.1.10 的核心功能：</p>
+<ul>
+<li>同屏管理三家原生终端：按项目归类，单屏或双屏运行 Claude Code、Codex、agy，活跃会话置顶，旧会话自动折叠归档</li>
+<li>额度、缓存和改动一目了然：顶栏显示三家额度圆环和缓存命中率，右侧可看 Git Diff，并可一键放弃单个文件的改动</li>
+<li>待验收与换 agent：每轮完成后进入“待验收”；某家额度用尽或账号不可用时，可生成交接卡，换另一家接着做</li>
+</ul>
+<p>使用前注意两点：个人开源项目没有购买签名证书，安装时 Windows 会弹出蓝色提示，需点“更多信息”再选“仍要运行”；工具默认以跳过审批的全权限模式拉起三家 CLI，只应在信任的目录里使用。</p>
+<h3>小结</h3>
+<p>模型决定能力上限，而省钱、顺手、不翻车的下限要靠真实日志去抠。我这次盘点出的做法是：规划与执行分工、让长任务定期汇报进度、给 Windows 配上只读快搜工具、不用脚本批量调用登录态，以及用日志验证每一个“优化”。缓存命中率也值得定期看一眼，它直接反映了会话是否被反复冷启动或压缩。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/antigravity-cli-tips/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a></div>
+<div class="pager"><a href="2247486272.html">← 哥飞出海社群怎么样，怎么用？</a><a href="s2-2247487760.html" style="text-align:right">刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘 →</a></div>
+</div></div>
+
+</body>
+</html>

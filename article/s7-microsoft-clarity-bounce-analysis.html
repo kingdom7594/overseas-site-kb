@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>新站用户秒退怎么查：用 Microsoft Clarity 录屏看透跳出原因 · 网站出海知识库</title>
+<meta name="description" content="新站上线后用户很快离开，只看 GA 的 PV 和 UV 很难知道原因。Microsoft Clarity 是微软推出的免费网站行为分析工具，通过会话录屏和热图直接展示用户在页面上怎么操作，能帮你看清跳出背后的真实原因。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a></div>
+<h1>新站用户秒退怎么查：用 Microsoft Clarity 录屏看透跳出原因</h1>
+<div class="meta"><time>2026-07-22</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>新站上线后用户很快离开，只看 GA 的 PV 和 UV 很难知道原因。Microsoft Clarity 是微软推出的免费网站行为分析工具，通过会话录屏和热图直接展示用户在页面上怎么操作，能帮你看清跳出背后的真实原因。</p></div>
+<div class="box"><h2>要点</h2><ul><li>点击热图：哪些区域被点击最多；</li><li>滚动热图：用户平均滚动到页面的哪个位置；</li><li>移动热图：鼠标轨迹。</li><li>愤怒点击（rage click）：用户反复点击无效区域，通常说明有 Bug 或体验不好；</li><li>死点击：点了没有反应；</li><li>快速返回：用户进入页面后很快返回。</li><li>先用智能洞察找出出现愤怒点击、死点击和快速返回的页面；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>新站上线后用户很快离开，只看 GA 的 PV 和 UV 很难知道原因。Microsoft Clarity 是微软推出的免费网站行为分析工具，通过会话录屏和热图直接展示用户在页面上怎么操作，能帮你看清跳出背后的真实原因。</p>
+<p>我在站点上接入 Clarity 已经大约一个月，之后让 Codex 去查看 Clarity 的相关数据，再根据实际数据做有针对性的优化。下面整理它的核心功能和使用方式。</p>
+<h3>Clarity 的核心功能</h3>
+<h4>会话录屏（Session Recordings）</h4>
+<p>完整回放某个用户在网站上的操作过程，包括点击、滚动和鼠标移动，相当于“监控录像”。你能直观看到用户卡在哪一步、为什么跳出。</p>
+<h4>热图（Heatmaps）</h4>
+<p>热图分三种：</p>
+<ul>
+<li>点击热图：哪些区域被点击最多；</li>
+<li>滚动热图：用户平均滚动到页面的哪个位置；</li>
+<li>移动热图：鼠标轨迹。</li>
+</ul>
+<h4>智能洞察</h4>
+<p>Clarity 会自动标记异常行为，不用你一条条去看录屏：</p>
+<ul>
+<li>愤怒点击（rage click）：用户反复点击无效区域，通常说明有 Bug 或体验不好；</li>
+<li>死点击：点了没有反应；</li>
+<li>快速返回：用户进入页面后很快返回。</li>
+</ul>
+<h4>Clarity Copilot</h4>
+<p>用 AI 自动总结录屏和热图数据，并用文字给出关键结论。</p>
+<h4>接入简单且免费</h4>
+<p>在网站里插入一段 JS 代码即可，几分钟搞定，永久免费，没有流量或次数限制。这一点比 Hotjar 之类的付费竞品友好很多。</p>
+<h3>Clarity 和 Google Analytics 有什么区别</h3>
+<p>两者回答的问题不同：</p>
+<p>| 工具 | 侧重 | 典型内容 |<br />
+| Google Analytics | 数据统计 | PV、UV、来源渠道、转化率等宏观数字 |<br />
+| Microsoft Clarity | 行为可视化 | 具体某个人在页面上干了什么 |</p>
+<p>两者互补，很多站长会同时安装：先用 GA 发现哪个页面跳出高、转化低，再用 Clarity 的录屏和热图看用户在这个页面上具体遇到了什么。</p>
+<h3>接入一个月后怎么用这些数据</h3>
+<p>我的做法是先让站点积累大约一个月的数据，再让 AI 工具（我用的是 Codex）去读取 Clarity 的数据，然后根据实际数据做针对性优化，而不是凭感觉改页面。可以按下面的顺序看：</p>
+<ul>
+<li>先用智能洞察找出出现愤怒点击、死点击和快速返回的页面；</li>
+<li>再用会话录屏回放这些页面，确认用户具体卡在哪一步；</li>
+<li>用点击热图和滚动热图判断重要按钮有没有人点、重要内容有没有被看到；</li>
+<li>让 Copilot 的文字总结作为参考，再回到页面上修改。</li>
+</ul>
+<h3>一个自动化外链管理的小经验</h3>
+<p>同一时期我还在优化自动化外链的流程，这次的方向是管理。之前的流程只追求“能提交成功”，对数据管理有些疏忽，提交的外链多了以后就显得凌乱，新增网站时提交流程也容易混乱。</p>
+<p>比较合理的做法是：已经提交过的外链，新站可以按网站类型复用，并按站点的实际进度分别提交和管理。管好自己的外链资产，后续上新站时才能快速复用。这部分我还在优化和测试中。</p>
+<h3>小结</h3>
+<p>Clarity 免费、接入只需一段 JS，能用会话录屏、热图和智能洞察把用户跳出的过程直接展示出来，Copilot 还能用文字总结。它和 GA 的分工是：GA 看宏观数据，Clarity 看个体行为。还没接入的新站，建议尽早装上，用真实录屏来指导优化。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/microsoft-clarity-bounce-analysis/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s7-three-layer-analytics-tracking.html"><span>独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案</span><time>2026-11-22</time></a><a class="rel" href="s2-2247487796.html"><span>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</span><time>2026-11-22</time></a><a class="rel" href="s7-what-to-measure-ga4-ai-citations.html"><span>网站数据该统计什么：从 GA4 到 AI 引用的完整数据链</span><time>2026-08-30</time></a><a class="rel" href="s2-2247486887.html"><span>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</span><time>2026-08-30</time></a><a class="rel" href="s7-adsense-privacy-consent-revenue.html"><span>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单</span><time>2026-08-22</time></a><a class="rel" href="2247486112.html"><span>通过 API 分析Bing 数据</span><time>2026-08-22</time></a></div>
+<div class="pager"><a href="2247486026.html">← Gmail 实现域名邮箱发邮件</a><a href="2247486036.html" style="text-align:right">新页面自动IndexNow →</a></div>
+</div></div>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单 · 网站出海知识库</title>
+<meta name="description" content="GEO（让 ChatGPT 这类 AI 搜索推荐你的网站）没有“加个文件就必爆”的做法，里面确实有运气成分，但有一套顺序可以照着做：先放行爬虫，再主动提交索引，把页面写成能被直接引用的答案，补站外背书，修好归因，最后把进来的流量接住。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a></div>
+<h1>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</h1>
+<div class="meta"><time>2026-12-16</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+<div class="box"><h2>摘要</h2><p>GEO（让 ChatGPT 这类 AI 搜索推荐你的网站）没有“加个文件就必爆”的做法，里面确实有运气成分，但有一套顺序可以照着做：先放行爬虫，再主动提交索引，把页面写成能被直接引用的答案，补站外背书，修好归因，最后把进来的流量接住。</p></div>
+<div class="box"><h2>要点</h2><ul><li>状态码全部是 200。本机冒充 UA 只是初步信号，有的 CDN 会按 IP 校验官方爬虫，遇到 403 就去 Cloudflare 的 Security Events 看命中了哪条规则；</li><li>原始源码里能直接搜到核心功能、套餐价格和正文，去掉标签后正文最好不少于 800 字符。</li><li>GSC 和 Bing Webmaster Tools 都绑定，提交完整的 sitemap.xml；</li><li>接入 IndexNow，key 文件放站点根目录，把推送写进发布脚本，每次上新页或改核心页，部署完推一次；</li><li>一周后去 Bing Webmaster 查看，如果页面全卡在“已发现但未爬网”，就用每天的手动提交配额，把首页、定价页、对比页、核心工具页分批推一遍。</li><li>竞品替代页和对比页，如 /compare/竞品A-alternative/、/compare/竞品A-vs-竞品B/、/compare/best-xx-tools/。</li><li>单一痛点页和免费小工具页。把用户工作流里最烦的一小步拆出来单独做成页面。我后台数据里，免费资源页的会话量甚至比首页还多；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>GEO（让 ChatGPT 这类 AI 搜索推荐你的网站）没有“加个文件就必爆”的做法，里面确实有运气成分，但有一套顺序可以照着做：先放行爬虫，再主动提交索引，把页面写成能被直接引用的答案，补站外背书，修好归因，最后把进来的流量接住。</p>
+<p>下面是我一个图文方向的出海站这两个月的完整实践。截至 2026 年 12 月，这个站累计注册接近 900 个，最近一个月一半以上的注册来自 ChatGPT，累计 13 笔付费。谷歌曝光从 10 月底 28 天只有几十次，涨到现在一周四千多次；必应也跟着起来了，Copilot 累计引用将近一千次。</p>
+<h3>第一步：先确认爬虫能不能进门</h3>
+<p>很多新站一上线就去问 ChatGPT“认不认识我”，一翻日志才发现对方爬虫根本没进来过。首先要分清，AI 公司的爬虫不止一种，大致分三类：</p>
+<p>| 爬虫类型 | 常见 UA 标识 | 作用 | 怎么处理 |<br />
+| 搜索建索引 | OAI-SearchBot 、 PerplexityBot 、 Claude-SearchBot 、 bingbot 、 Googlebot | 抓页面进搜索索引，决定 AI 回答里能不能推荐你 | 必须放行 |<br />
+| 实时打开页面 | ChatGPT-User 、 Perplexity-User 、 Claude-User | 用户提问时，AI 替用户实时读你的网页 | 建议放行 |<br />
+| 模型训练 | GPTBot 、 ClaudeBot 、 CCBot | 抓回去训练大模型 | 看自己意愿，OpenAI 和 Anthropic 官方都说明训练和搜索是分开设置的 |</p>
+<p>ChatGPT 搜索能不能收录你，看的是 <code>OAI-SearchBot</code>，它被挡了基本就别想上推荐位。<code>ChatGPT-User</code> 不管收录，但用户让 ChatGPT 打开你的网页时靠的就是它，挡了它，AI 就读不到你实时的正文和价格。</p>
+<h4>Cloudflare 可能在你不知情时拦截爬虫</h4>
+<p>我的 <code>robots.txt</code> 一个字没动，但 Cloudflare 的 <code>Bot Preference Sync</code> 按后台的 AI 爬虫策略，自动在前面插入了一段规则，把 <code>ChatGPT-User</code> 和 <code>Claude-User</code> 挡在了门外；防训练爬虫的策略还顺手把 <code>PerplexityBot</code> 拦成了 <code>403</code>。用 Cloudflare 的站点，一定要去后台检查这两个开关。</p>
+<h4>前端空壳会让爬虫抓到空页面</h4>
+<p>用 React、Vue 写的单页应用如果没做 SSR 或预渲染，爬虫抓回去只有一个空 <code>&lt;div&gt;</code>。我早期定价页的价格是 JS 调接口拉的，测了好几轮 ChatGPT 都不知道我卖多少钱。改成预渲染、把方案名、价格、额度直接写进 HTML 后，第二天它就把每一档价格都答出来了。</p>
+<h4>怎么验证过关</h4>
+<p>分别冒充 <code>OAI-SearchBot</code>、<code>ChatGPT-User</code>、<code>PerplexityBot</code>、<code>bingbot</code>，去请求首页、定价页和几个核心内页：</p>
+<pre><code>curl -sL -A &quot;OAI-SearchBot&quot; -w &quot;\nHTTP %{http_code}\n&quot; https://你的域名/pricing/
+</code></pre>
+<p><code>-L</code> 要加上，否则遇到尾斜杠跳转只会看到 <code>301</code>。然后确认两件事：</p>
+<ul>
+<li>状态码全部是 <code>200</code>。本机冒充 UA 只是初步信号，有的 CDN 会按 IP 校验官方爬虫，遇到 <code>403</code> 就去 Cloudflare 的 Security Events 看命中了哪条规则；</li>
+<li>原始源码里能直接搜到核心功能、套餐价格和正文，去掉标签后正文最好不少于 800 字符。</li>
+</ul>
+<p>根目录的 <code>/llms.txt</code> 半小时就能写完，顺手放上去即可，但不要指望靠它翻身。</p>
+<h3>第二步：主动提交索引，别干等爬虫路过</h3>
+<p>新站上线后佛系等爬虫是最亏的。11 月 6 日，<code>OAI-SearchBot</code> 在一个小时内带渲染抓了我全站 349 次，不到两个小时后第一个来自 ChatGPT 的注册就进来了。当时必应几乎还没收录我的页面，说明 OpenAI 确实有自己的抓取链路，不是百分之百依赖必应。</p>
+<p>但必应仍要第一时间接上。ChatGPT 搜索背后接的是第三方搜索服务，业内普遍认为必应是大头，而且我这个站从必应来的用户还直接出过单。两条腿走路比单押一条稳。上线当天到第一周做三件事：</p>
+<ul>
+<li>GSC 和 Bing Webmaster Tools 都绑定，提交完整的 <code>sitemap.xml</code>；</li>
+<li>接入 IndexNow，key 文件放站点根目录，把推送写进发布脚本，每次上新页或改核心页，部署完推一次；</li>
+<li>一周后去 Bing Webmaster 查看，如果页面全卡在“已发现但未爬网”，就用每天的手动提交配额，把首页、定价页、对比页、核心工具页分批推一遍。</li>
+</ul>
+<h3>第三步：把页面写成 AI 能直接引用的答案</h3>
+<p>用户问“最好的 XX AI 工具”这种大词，前排全是 DR 六七十的老站，新站很难被 AI 冒险推荐。新站能抢的是带具体条件的提问，比如“有没有能替代某某、不用绑月付的工具”“有没有支持某种格式、能免费试的在线工具”。谁把这类问题答得最干净、最像标准答案，AI 就更可能引用谁。</p>
+<p>我跑下来，新站先铺这四类页面最划算：</p>
+<ul>
+<li><strong>竞品替代页和对比页</strong>，如 <code>/compare/竞品A-alternative/</code>、<code>/compare/竞品A-vs-竞品B/</code>、<code>/compare/best-xx-tools/</code>。收录快、商业意图最强。作者身份大方写明，对方的价格和限制去官网逐条核对，讲清“什么场景选它，什么场景选我”，不要瞎吹；</li>
+<li><strong>单一痛点页和免费小工具页</strong>。把用户工作流里最烦的一小步拆出来单独做成页面。我后台数据里，免费资源页的会话量甚至比首页还多；</li>
+<li><strong>参数和定价事实页</strong>。干什么用、支持什么格式、多久出结果、免费额度、怎么计费、能不能退款、适合谁不适合谁，全部写明；</li>
+<li><strong>教程和集成指南页</strong>。教用户把产出接到下一步工作流里，越具体越好。</li>
+</ul>
+<p>写的时候注意四点：</p>
+<ul>
+<li>结论放第一段，不要先铺垫行业背景；</li>
+<li>价格、时长、格式、额度写成一句一句清楚的事实，AI 抓取最省事；</li>
+<li>全站口径要同步。我改了免费额度规则后，几个旧页面的老说法没删干净，Perplexity 抓完直接把过时条款写进了回答；</li>
+<li>配上 <code>FAQPage</code>、<code>BreadcrumbList</code>、<code>ItemList</code> 这几种 JSON-LD，并坦白写出“实测支持什么、还没验证什么”，假好评、假用户数一个都不要编。</li>
+</ul>
+<h3>第四步：找站外的人替你背书</h3>
+<p>10 月底刚开始测 GEO 时，我问过 ChatGPT“我这个站靠谱吗”，回答是网站能正常使用，但缺少第三方评测，商业可信度有待验证。你在官网把话说得再满，AI 也不会全信，它要看外面有没有别人也在提你。不花钱买广告，独立开发者主要可以做四件事：</p>
+<ul>
+<li><strong>免费目录加挂靠竞品</strong>。先备好一份提交包：品牌写法、一句话介绍、长短描述、真实截图，全部统一。再把不强制回链的免费目录分批提交一轮，重点是 SaaSHub、AlternativeTo 这类站，把自己挂到头部竞品的 Alternatives 下面；</li>
+<li><strong>GitHub Awesome 列表</strong>。搜索你领域里仍活跃的 <code>awesome-*</code> 清单，先读贡献规范（只收开源项目或半年没人合并的就不用去了），老老实实提 PR 并写清作者身份。我第一条合并的清单外链，恰好落在 <code>OAI-SearchBot</code> 大规模抓取全站的前几天；</li>
+<li><strong>技术博客</strong>。在 Medium、Hashnode、DEV.to 写几篇真能解决具体问题的实操文，<code>canonical</code> 指回自己站内文档，在合适的地方自然提一句自己的工具。手里有老站的，也可以给新站做几条相关引荐链接；</li>
+<li><strong>顺着 AI 的引用反推名单</strong>。拿几个行业问题去问 ChatGPT 和 Perplexity，看它们引用了哪些榜单、评测博客、工具目录和论坛板块，AI 爱引谁，就想办法出现在谁那里。</li>
+</ul>
+<h3>第五步：修好归因，别被数据骗了</h3>
+<h4>防止流量被记成直接访问</h4>
+<p>ChatGPT 回答里的链接，用户点进来时经常没有 <code>Referer</code>，只在网址后面挂 <code>utm_source=chatgpt.com</code>。11 月 6 日到 8 日，我的数据库里清清楚楚记着三天进了 48 个 ChatGPT 注册，但 Umami 里看不出来源，全在“直接访问”里。归因不修，你可能误以为 GEO 毫无作用而放弃。</p>
+<p>修法是：首次落地时同时识别 Referer 和 <code>utm_source</code>，存进 <code>cookie</code> 或 <code>localStorage</code>，注册时把首次来源写进用户表。</p>
+<h4>用临时聊天做诊断，避免自欺</h4>
+<p>不要用天天聊天的主账号去问“推荐个 XX 工具”，它记得你在做这行，顺嘴就把你推出来了。要开一个临时聊天，并且在发第一句话之前选择“不个性化”（Unpersonalized），因为临时聊天默认也会使用已有的记忆，开聊之后就改不了了。</p>
+<p>然后把它当免费诊断顾问，用下面 5 道题，方括号换成自己的信息：</p>
+<pre><code>1. 查它能不能读到核心信息与价格：
+Open https://[你的域名]/ and https://[你的域名]/pricing/, and list every plan with its price and core features. Quote the page where you can.
+
+2. 让它反推真实用户会怎么提问（拿来当新页面选题）：
+If you were a [目标用户] looking for an AI tool to [解决的具体问题], what 10 specific questions would you ask an AI?
+
+3. 查它为什么不推你、要改哪里（新站同样建议加 Search the web）：
+Search the web, then tell me: would you recommend [你的域名] for [具体使用场景]? What would it need to change for you to recommend it more often?
+
+4. 拉竞品对比找短板（必须加 Search the web，不然它只凭印象瞎扯）：
+Search the web, then compare [竞品A] and [竞品B] with [你的域名] for [具体场景]: why would you recommend one over the other, and what is [你的域名] missing?
+
+5. 查站外第三方背书够不够：
+Search the web for third-party reviews or mentions of [你的域名]. What do you find, and from which sites?
+</code></pre>
+<p>把回答当成改页面的待办清单，但不要照单全收。它说“没写”“读不到”，可能是页面真有问题，也可能只是这次抓取没成功，先用 <code>curl</code> 核对再动手改。之后每两周抽查一次，题目分两组：品牌题看它对功能和价格说得对不对，长尾场景题模拟真实用户带条件的问法。每次回答引用了哪些第三方网站也记下来，慢慢就是一份外链目标清单。</p>
+<h3>第六步：流量来了，要能接得住</h3>
+<p>ChatGPT 刚开始送流量时，我的注册天天涨，付费却一直是 <code>0</code>，来的几乎全是用完免费额度就走的用户，我还要倒贴生成成本。后来的结论是：</p>
+<ul>
+<li>免费额度只需让用户跑通一遍、看到效果；想拿完整成品、高频使用时，就该遇到付费墙；</li>
+<li>月付之外留一个几美金的一次性小包。陌生用户一上来订十几二十美元的月付，心理门槛很高。我后台已经有用户先买小包试水、用着满意后复购，也有小包老用户直接升级月付；</li>
+<li>结账页能砍的必填项都砍掉，生成和导出链路必须稳。没付钱之前 bug 只是 bug，付了钱再出问题，就是你欠用户的。</li>
+</ul>
+<h3>一张表看完整个节奏</h3>
+<p>| 阶段 | 做什么 | 怎么算过关 |<br />
+| 上线当天 | robots.txt 放行搜索和实时爬虫；查 Cloudflare/WAF 有没有误杀；核心页和定价页预渲染；放上 /llms.txt ；接好首次来源归因（含 utm_source=chatgpt.com ） | curl 冒充各家爬虫全部返回 200 ，原始 HTML 里正文完整、价格可见 |<br />
+| 第 1 周 | 提交 GSC、Bing Webmaster 和 IndexNow；上线首批 3–5 个答案页、对比页或免费小工具页；跑第一轮 5 道诊断题 | IndexNow 推送返回 200 ；日志里开始出现 OAI-SearchBot ；诊断指出的“读不到”“口径不一致”都处理完 |<br />
+| 第 2–4 周 | 按诊断缺口补长尾场景页和实测教程；提交免费目录、挂竞品替代位；提 GitHub Awesome PR；发 2–3 篇技术博客 | 品牌题能答对功能和价格；第三方引用破零；日志里出现 ChatGPT-User |<br />
+| 满月以后 | 每两周复跑一次长尾题；记下 AI 引用的网站反推外链；按渠道复盘“注册 → 体验 → 结账 → 付费” | 有真实成交；把转化好的路径反哺回产品页和新的长尾页 |</p>
+<h3>小结</h3>
+<p>GEO 和把 SEO、把产品做好，底层是同一件事：让机器抓得到你，让外面有人替你作证，把用户最具体的问题答透，再把进来的人稳稳接住。没有什么见不得人的技巧。如果手里有一个进展缓慢的新站，最值得先做的是第一步：用 <code>curl</code> 检查爬虫能否进入，并查看定价页的原始源码，说不定一直把你挡在门外的只是后台的一个小开关。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/get-chatgpt-traffic-new-site/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s5-2247483986.html"><span>Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万</span><time>2026-12-03</time></a><a class="rel" href="s7-new-site-growth-plan.html"><span>新站上线后每天做什么：12 周增长计划与每日执行清单</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a></div>
+<div class="pager"><a href="s2-2247487973.html">← 群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</a><a href="2247486290.html" style="text-align:right">哥飞年终大会的一些感悟 →</a></div>
+</div></div>
+
+</body>
+</html>

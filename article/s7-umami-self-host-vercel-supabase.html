@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Umami 自建教程：Vercel + Supabase 免费部署与踩坑 · 网站出海知识库</title>
+<meta name="description" content="Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>Umami 自建教程：Vercel + Supabase 免费部署与踩坑</h1>
+<div class="meta"><time>2026-12-03</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
+<div class="box"><h2>摘要</h2><p>Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Fork 官方仓库，不用一键模板。</li><li>Supabase 建库，拿两个连接串。</li><li>Vercel 导入仓库，先填环境变量再部署。</li><li>登录后马上改密码。 默认账号 admin，密码 umami，不改的话谁扫到地址都能登录。改完点 Add website，拿到 Website ID 和追踪代码。</li><li>只填 5432，这个端口默认最多 15 个连接，并发一高后台就报 EMAXCONNSESSION，直接 500；</li><li>只填 6543，Vercel 构建时跑 prisma migrate deploy 会卡死。</li><li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 script.js 只要 0.77 秒；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。基础版半小时能跑起来，真正花时间的是连接池、区域、域名、脏数据和 AI 流量归因这些细节，下面把部署过程和踩过的坑一起写出来。</p>
+<p>文中涉及我自己站点的域名、ID 和配置都已隐去，换成了占位符。适合我的不一定适合你，挑用得上的参考。</p>
+<h3>有 GA4 了，为什么还要自建 Umami</h3>
+<p>我是 GA4、Clarity、Umami 三个一起用，Umami 主要补三个空。</p>
+<p><strong>第一，不种 Cookie，能兜底。</strong> 欧洲经济区、英国、瑞士的访客，在横幅上点同意之前，GA4 和 Clarity 都不能启动。Umami 不受这个限制，照样能记。</p>
+<p><strong>第二，界面简单，抓假流量快。</strong> 实时在线、来源、国家、系统、分辨率，一页就能看完。</p>
+<p>有个站的后台曾突然冒出 53 次谷歌搜索访问，注册和操作全是 0。我点进 Umami 一看，清一色 <code>Linux + Chrome + 1920x1080</code>，全刷在隐私政策和条款页上，是伪造 Referer 的爬虫。剔掉之后，那天真正从谷歌搜索来的只有 2 次。</p>
+<p><strong>第三，一个后台看所有站。</strong> 十几个站挂在同一个实例下，切下拉框就能挨个看实时流量。</p>
+<h4>免费档够用吗</h4>
+<p>2026 年 10 月底，我看过 Vercel 免费档（Hobby）近 30 天的用量，十几个站加起来是这样：</p>
+<p>| 资源项 | 30 天用量 | 免费上限 |<br />
+| Function 调用 | 52K | 1M |<br />
+| Active CPU | 1 小时 2 分钟 | 4 小时 |<br />
+| 内存消耗 | 22.7 GB-hr | 360 GB-hr |<br />
+| Fast Origin 流量 | 84 MB | 10 GB |</p>
+<p>别的都很宽裕，最先可能吃紧的是 Active CPU，用掉了四分之一。所以起步阶段用 Vercel Hobby 加 Supabase 免费档就够了，不用花服务器的钱，也不用折腾备案。</p>
+<p>需要说清楚的是：<strong>Vercel Hobby 的条款只允许个人和非商业用途。</strong> 自己折腾、早期验证没问题；站点开始收费或流量起来后，要升级套餐，或者买台海外 VPS，用 Docker Compose 迁过去。</p>
+<h3>怎么部署 Umami：Vercel + Supabase</h3>
+<p>搭起来不难，但有两个配置特别容易报错，最好一次配对。</p>
+<ul>
+<li><strong>Fork 官方仓库，不用一键模板。</strong> 把 GitHub 上的 <code>umami-software/umami</code> Fork 到自己名下，我线上跑的是 v3.4.1。这样后面改 ChatGPT 归因、跟着官方升级，都是在自己仓库里改完 <code>git push</code>，Vercel 自动部署。以后升级别在 Vercel 后台对着旧部署点 Redeploy，那个按钮只会拿旧提交重新构建，新代码不会上去。</li>
+<li><strong>Supabase 建库，拿两个连接串。</strong> 建一个免费的 PostgreSQL 项目，区域选离主要访客近的（比如悉尼、新加坡、美东），并记下来。点顶部的 <code>Connect</code>，复制两个连接串：   - Transaction pooler，6543 端口：线上运行时查询用； - Session pooler，5432 端口：构建时建表、跑数据库迁移用。</li>
+<li><strong>Vercel 导入仓库，先填环境变量再部署。</strong></li>
+<li><strong>登录后马上改密码。</strong> 默认账号 <code>admin</code>，密码 <code>umami</code>，不改的话谁扫到地址都能登录。改完点 <code>Add website</code>，拿到 <code>Website ID</code> 和追踪代码。</li>
+</ul>
+<h4>为什么两个端口都要填</h4>
+<p>这是我踩的第一个坑：只填哪一个都不行。</p>
+<ul>
+<li>只填 5432，这个端口默认最多 15 个连接，并发一高后台就报 <code>EMAXCONNSESSION</code>，直接 500；</li>
+<li>只填 6543，Vercel 构建时跑 <code>prisma migrate deploy</code> 会卡死。</li>
+</ul>
+<p>翻 Umami 源码 <code>scripts/check-db.js</code> 才发现，它本来就支持两个连接串分开配。两个都配上之后，500 再没出现过。</p>
+<h4>环境变量</h4>
+<pre><code># 运行时走 6543 事务连接池，末尾参数别漏
+DATABASE_URL=postgresql://postgres.xxx:你的密码@aws-0-你的区域.pooler.supabase.com:6543/postgres?pgbouncer=true&amp;connection_limit=1
+
+ # 构建期跑迁移专用，走 5432 端口
+DIRECT_DATABASE_URL=postgresql://postgres.xxx:你的密码@aws-0-你的区域.pooler.supabase.com:5432/postgres
+
+ # 32 位以上随机字符，内部签名加密用
+APP_SECRET=自己随便生成一串32位以上的随机字符
+
+ # 用同域代理转发上报才加，直接接入可先不加
+BUILD_GEO=1
+</code></pre>
+<h4>把 Vercel 函数区域改成和数据库同区</h4>
+<p>部署完还要在 Vercel 项目设置里，把 Function Region 改成跟 Supabase 同一个区。</p>
+<p>Vercel 默认是美东 <code>iad1</code>。我的 Supabase 当时在悉尼，等于每查一次库都要绕半个地球，多出 200 毫秒左右。改成悉尼 <code>syd1</code> 之后，这部分延迟就省下来了，我在上海测 <code>/api/send</code> 上报一次 0.39 秒。</p>
+<h3>上线后的 3 个坑</h3>
+<h4>坑一：别用默认的 vercel.app 域名</h4>
+<p>Vercel 给的默认域名在国内基本连不上。我在上海测过，卡满 15 秒超时，状态码 000。</p>
+<p>解决办法是在 Vercel 绑一个自己的子域名，再去 Cloudflare 加一条 CNAME。注意两点：</p>
+<ul>
+<li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 <code>script.js</code> 只要 0.77 秒；</li>
+<li>子域名里别带 <code>umami</code>、<code>stats</code>、<code>analytics</code> 这类词，AdGuard、EasyPrivacy 这些拦截规则专门盯着它们。起个短的就行，比如 <code>m.你的域名.com</code>。</li>
+</ul>
+<h4>坑二：上了同域代理，全站 500</h4>
+<p>站多了以后，我担心所有站的源码里都写着同一个统计域名，别人用 BuiltWith、PublicWWW 一查，就能把这些站串起来。</p>
+<p>所以新站我都改成了同域代理：页面只请求本站的 <code>/s/script.js</code> 和 <code>/s/api/send</code>，真正的 Umami 地址放在 Cloudflare Worker 的环境变量 <code>UMAMI_ORIGIN</code> 里。</p>
+<p>结果一上线全是 500。日志报 <code>ENOENT</code>，找不到 <code>/var/task/geo/GeoLite2-City.mmdb</code>。</p>
+<p>翻 <code>scripts/build-geo.js</code> 才弄明白，是三件事凑到了一起：</p>
+<ul>
+<li>经过 Worker 中转后，为了保住访客真实国家，我把 <code>CF-Connecting-IP</code> 塞进了 <code>payload.ip</code>；</li>
+<li>Umami 只要看到 <code>payload.ip</code>，就会去查本地的 GeoLite2 城市库；</li>
+<li>Vercel 构建时默认不下载这个库。</li>
+</ul>
+<p>在环境变量里加上 <code>BUILD_GEO=1</code>，重新部署就好了。</p>
+<p>代理这块还有两条安全提醒：</p>
+<ul>
+<li>请求头只转发白名单里的 <code>Content-Type</code>、<code>User-Agent</code>、<code>x-umami-cache</code>，<strong>Cookie 和 Authorization 不要转出去</strong>；</li>
+<li>给代理限制请求体大小（我设的 16 KB），再加限流，免得被人刷爆额度。</li>
+</ul>
+<h4>坑三：不拦脏数据，前期数据没法看</h4>
+<p>新站前期一天只有几十个访客。我上线初期没隔离环境，本地 <code>127.0.0.1</code> 调试时往正式库里刷了 138 次浏览，连 <code>/admin</code> 后台页面都带着订单号报上去了。</p>
+<p>所以现在每个新站上线前，我先做两件事。</p>
+<p><strong>一是只在正式域名加载。</strong> 非正式域名一律不加载；路径是 <code>/admin</code>、<code>/share</code>，或网址里带 <code>otp</code>、<code>token</code>、<code>email</code> 参数的页面也跳过。走 Worker 代理的站，在非生产环境下 <code>/s/script.js</code> 返回 200 和一段空注释，<code>/s/api/send</code> 返回 <code>{"disabled": true}</code>，本地控制台也不会报错。</p>
+<p><strong>二是用 umami.disabled 把自己人剔掉。</strong> 浏览器 <code>localStorage</code> 里只要有 <code>umami.disabled = '1'</code>，官方脚本就会自动跳过统计。我在加载 Umami 脚本之前加了一小段开关，自己的电脑和手机带上 <code>?internal=1</code> 访问一次，之后怎么刷新都不会计入：</p>
+<pre><code>var mark = new URLSearchParams(location.search).get('internal');
+if (mark === '1') localStorage.setItem('umami.disabled', '1');
+else if (mark === '0') localStorage.removeItem('umami.disabled');
+</code></pre>
+<p>想恢复统计，带 <code>?internal=0</code> 再访问一次。</p>
+<p>另外，Umami 脚本是异步加载的，自定义事件要先放进一个 <code>pending</code> 队列，等 <code>script.onload</code> 之后再补发。具体写法可以看我另一篇三层埋点的文章。</p>
+<h3>怎么修复 ChatGPT 流量被算成直接访问</h3>
+<p>如果你的站在做 GEO，已经有 AI 带来的流量，这一步建议加上。</p>
+<p>11 月初，我一个新站进了 29 个注册，自己库里记得清楚，其中 20 个来自 ChatGPT；当时近 7 天 UTM 里 <code>chatgpt.com</code> 也有 64 次。可打开 Umami 的来源和 AI 渠道，一个都没有，全算进了 Direct。</p>
+<p>原因是：<strong>ChatGPT 跳转过来不带 Referer 头，只在网址后面加 utm_source=chatgpt.com</strong>，而 Umami 默认只认 referrer。</p>
+<p>有两种改法，按自己情况选一个。</p>
+<h4>改法一：改前端，适合单个站</h4>
+<p>用 Umami 自带的 <code>data-before-send</code> 钩子：没有 referrer、但 <code>utm_source</code> 是 AI 助手的，就把 referrer 补上。</p>
+<p>注意顺序：钩子函数要先定义，再加载带 <code>data-before-send="fixAiReferrer"</code> 的脚本，否则脚本找不到这个函数。</p>
+<pre><code>window.fixAiReferrer = function (type, payload) {
+  try {
+    if (payload &amp;&amp; !payload.referrer &amp;&amp; payload.url) {
+      var s = (new URL(payload.url, location.href).searchParams.get('utm_source') || '')
+        .trim().toLowerCase().replace(/^www\./, '');
+      var rules = [
+        [/^(chatgpt|openai)(\.com)?$/, 'chatgpt.com'],
+        [/^perplexity(\.ai)?$/, 'perplexity.ai'],
+        [/^claude(\.ai)?$/, 'claude.ai'],
+        [/^(gemini(\.google\.com)?|bard)$/, 'gemini.google.com'],
+        [/^copilot(\.microsoft)?(\.com)?$/, 'copilot.microsoft.com'],
+        [/^meta\.ai$/, 'meta.ai'],
+        [/^grok(\.com)?$/, 'grok.com'],
+        [/^(chat\.)?deepseek(\.com)?$/, 'chat.deepseek.com'],
+        [/^(kimi|moonshot)(\.ai|\.com)?$/, 'kimi.com']
+      ];
+      for (var i = 0; s &amp;&amp; i &lt; rules.length; i++) {
+        if (rules[i][0].test(s)) { payload.referrer = 'https://' + rules[i][1] + '/'; break; }
+      }
+    }
+  } catch (e) {}
+  return payload;
+};
+</code></pre>
+<h4>改法二：改服务端，适合多个站</h4>
+<p>直接改自己 Fork 的仓库：</p>
+<ul>
+<li>在 <code>src/app/api/send/route.ts</code> 里，遇到 <code>!referrer &amp;&amp; utmSource</code> 时，用同样的规则补上 <code>referrerDomain</code>；</li>
+<li>在 <code>src/lib/constants.ts</code> 的 <code>LLM_DOMAINS</code> 里补上 <code>grok.com</code>、<code>chat.deepseek.com</code>、<code>kimi.com</code>。</li>
+</ul>
+<p>推上去之后 Vercel 自动发版。我另外那 10 个站前端一行没改，全都生效了，不到两个小时后台的 AI 渠道就有了数据。</p>
+<p>两种改法都只对新数据生效，之前的老数据不会重新计算。</p>
+<h3>小结</h3>
+<p>Umami 本身不难，基础版半小时能跑起来。真正花时间的是连接池、区域、域名、脏数据、AI 归因这些细节，每一个都是出了问题再回头排查补上的。</p>
+<p>建议先把基础版跑起来，别想一口气全配完。哪天发现数字对不上了，再对照上面的坑逐项补。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/umami-self-host-vercel-supabase/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a></div>
+<div class="pager"><a href="s2-2247487880.html">← 被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</a><a href="s5-2247483986.html" style="text-align:right">Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万 →</a></div>
+</div></div>
+
+</body>
+</html>

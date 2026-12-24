@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SEO 地基怎么打：Web 出海新手出关指南 · 网站出海知识库</title>
+<meta name="description" content="SEO 地基不是几十条优化条目的清单，而是让你从“照着清单打勾”进阶到“能自己推导打法”的底层知识。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a></div>
+<h1>SEO 地基怎么打：Web 出海新手出关指南</h1>
+<div class="meta"><time>2026-10-17</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">需求</span><span class="tag">Cloudflare</span></div>
+<div class="box"><h2>摘要</h2><p>SEO 地基不是几十条优化条目的清单，而是让你从“照着清单打勾”进阶到“能自己推导打法”的底层知识。</p></div>
+<div class="box"><h2>要点</h2><ul><li>执行型：手里拿着清单，别人让做什么就做什么，机械打勾。</li><li>策略型：在已知的规则和框架里懂得算账和权衡，能做出局部最优解。</li><li>原理型：吃透底层搜索机制，遇到新场景或算法波动，自己也能推导出打法。</li><li>底层机制：HTTP 状态码、爬虫工作机制，以及谷歌搜索的四个阶段：抓取（Crawl）、解析（Parse）、索引（Index）、查询展现（Serving）。</li><li>实操：选干净无黑历史的域名；在 Cloudflare 配 DNS；用 Cloudflare Pages 或 Vercel 部署；埋统计代码并验证 GSC 权属；配置 robots.txt（严防误写 Disallow 全站）；按量切分 Sit…</li><li>51 个经典词根：围绕 generator、creator、maker、builder、checker、converter 等需求词根批量拓展长尾词。</li><li>多入口收词：谷歌下拉框、底部相关搜索、Google Trends、Similarweb、Semrush、Ahrefs 和 Google Keyword Planner。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>SEO 地基不是几十条优化条目的清单，而是让你从“照着清单打勾”进阶到“能自己推导打法”的底层知识。新手出关的路线是：先看 100 个词、1000 个站建立手感，再用三个练手站依次跑通全流程、选词外链和内页矩阵，之后坚持先收词再建站。本文整理自哥飞的公开文章，加上我自己做站的实践。</p>
+<h3>SEO 的“地基”到底是什么</h3>
+<p>很多人听到“打牢地基”，第一反应是找一份 SEO Checklist：Title 放关键词了吗？图片加 Alt 了吗？Sitemap 提交了吗？外链做了吗？对着清单逐项打勾，就觉得地基打牢了。这是误区。</p>
+<p>SEO 玩家大致分三个段位：</p>
+<ul>
+<li><strong>执行型</strong>：手里拿着清单，别人让做什么就做什么，机械打勾。</li>
+<li><strong>策略型</strong>：在已知的规则和框架里懂得算账和权衡，能做出局部最优解。</li>
+<li><strong>原理型</strong>：吃透底层搜索机制，遇到新场景或算法波动，自己也能推导出打法。</li>
+</ul>
+<p>只有清单的人，一旦网站不收录或排名下降，就不知道问题出在哪里。所以地基是推动你从执行型跨越到原理型的底层知识和认知骨架。</p>
+<p>哥飞说过一句话：</p>
+<p>&gt; 你一个做 SEO 工作的人，如果对谷歌搜索的工作原理不了解，就只能学会 SEO 的皮毛。</p>
+<p>懂原理的人，看到一个 HTML 标签或一次状态码返回，就能想到爬虫抓取和权重传递的全链路；不懂原理的人，只能靠玄学。</p>
+<h3>做站的五大基础板块</h3>
+<p>要跑通一个正向循环的出海站，底层离不开五块拼图：</p>
+<p>| 基础板块 | 核心目标 | 解决的问题 |<br />
+| 建站基础 | 技术地基 | 怎么低成本、高效率上线一个搜索引擎喜欢的合格站点 |<br />
+| SEO 基础 | 核心地基 | 怎么让爬虫爬得到、看得懂、愿意给好词高排名 |<br />
+| 推广基础 | 冷启动地基 | 怎么借助工具链，给新站引来第一波信任和权重 |<br />
+| 运营基础 | 迭代地基 | 怎么看懂后台数据波动，持续修剪和盘活老页面 |<br />
+| AdSense 基础 | 商业化地基 | 流量进来后，怎么稳妥地变现 |</p>
+<h4>1. 建站基础</h4>
+<p>技术地基没搭好，搜索引擎爬不到、看不懂、抓取成本高，后面堆内容和做外链都会事倍功半。要掌握两部分：</p>
+<ul>
+<li><strong>底层机制</strong>：HTTP 状态码、爬虫工作机制，以及谷歌搜索的四个阶段：抓取（Crawl）、解析（Parse）、索引（Index）、查询展现（Serving）。比如“Ahrefs 能查到外链，GSC 却看不到”，原因是 Ahrefs 爬到不代表谷歌爬到，谷歌爬到也不代表愿意收进索引库。</li>
+<li><strong>实操</strong>：选干净无黑历史的域名；在 Cloudflare 配 DNS；用 Cloudflare Pages 或 Vercel 部署；埋统计代码并验证 GSC 权属；配置 robots.txt（严防误写 Disallow 全站）；按量切分 Sitemap；设计扁平清晰的 URL 路由；优化 Core Web Vitals，首屏 LCP 小于 2.5 秒。</li>
+</ul>
+<h4>2. SEO 基础</h4>
+<p>核心是关键词研究和站内优化两件事。</p>
+<p><strong>关键词研究（找需求）</strong>：</p>
+<ul>
+<li><strong>51 个经典词根</strong>：围绕 generator、creator、maker、builder、checker、converter 等需求词根批量拓展长尾词。</li>
+<li><strong>多入口收词</strong>：谷歌下拉框、底部相关搜索、Google Trends、Similarweb、Semrush、Ahrefs 和 Google Keyword Planner。</li>
+<li><strong>搜索意图判别</strong>：分清用户是想生成、转换还是查教程，意图不同，页面形态和功能也不同。</li>
+<li><strong>KGR 公式</strong>：用 <code>allintitle:关键词</code> 的结果数除以月搜索量，专挑结果小于 0.25 的低竞争词，新站最容易拿到排名。</li>
+</ul>
+<p><strong>站内优化（On-Page SEO）</strong>：</p>
+<ul>
+<li><strong>从 TDK 升级到 TDH</strong>：Title 是排名的核心；Description 决定搜索结果点击率；H1 是页面唯一的核心标题。过时的 Keywords 标签直接删掉。</li>
+<li><strong>语义层级</strong>：每页只有一个 H1，H2、H3 层层递进。</li>
+<li><strong>图片优化</strong>：img 必填 alt，大图压缩到合理尺寸，不拖慢加载。</li>
+<li><strong>内链</strong>：全站搭树形结构，首页到任何内页点击不超过 4 次；首页把子页面分门别类地整齐罗列，给爬虫一份清晰的地图。</li>
+<li><strong>规范标签与结构化数据</strong>：Canonical 标签集中权重信号，JSON-LD 结构化数据直接给爬虫提供结构化事实。</li>
+</ul>
+<h4>3. 推广基础</h4>
+<p>记住四步工具链循环：词找词、词找站、站找词、站找站。新站刚上线不要买垃圾外链，先提交一批高质量免费导航站、Product Hunt、Hacker News、Reddit、X 等平台，建立第一批品牌曝光和抓取信号。</p>
+<h4>4. 运营基础</h4>
+<p>在 GSC 里看三个数据：曝光量、点击量、平均排名。</p>
+<ul>
+<li>曝光高但没点击：回去改 Title 和 Description。</li>
+<li>连曝光都没有：检查词是否选偏，或页面收录被卡住。</li>
+<li>页面上线不是终点，要定期修剪老页面、微调内容和内链。</li>
+</ul>
+<h4>5. AdSense 基础</h4>
+<p>流量有了，要搞懂展示数、CTR、CPC 和千次展示收益（RPM），弄清哪些页面类型变现效率高，在不伤害核心用户体验的前提下安排广告位。</p>
+<h3>新手出关路线：三步走</h3>
+<h4>第一步：看 100 个词、1000 个站</h4>
+<p>做站之前先做输入储备。</p>
+<p><strong>先读一手资料</strong>：谷歌官方《搜索中心文档》、Brian Dean 的《谷歌排名关键因素》、Ahrefs 的《On-Page SEO 教程》，不要看二手营销号。</p>
+<p><strong>再做一周基本功训练</strong>：</p>
+<ul>
+<li>用 Similarweb 打开一个靠 SEO 起来的标杆站（例如 Pollo.ai），看自然搜索流量占比。</li>
+<li>抓出非品牌核心词，记录每个词对应的着陆页 URL。</li>
+<li>打开这些页面，用 AITDK 插件扒出 Title、Description、页面字数和 H1。</li>
+<li>拿这些词去谷歌搜索，记录第一页前十名的竞争对手。</li>
+<li>从搜索结果里找出冒头的新站，再输入 Similarweb 继续分析，滚动深挖。</li>
+</ul>
+<p>当你看完 100 个关键词、1000 个真实网站和网页，手感就会自然长出来，能一眼看懂别人的页面为什么排在前面。</p>
+<h5>怎么选标杆站并挖词</h5>
+<p>分析标杆站可以拆成 5 个动作：</p>
+<ul>
+<li><strong>找目标站</strong>：从你用过的转换器、生成器、计算器里记下域名（例如 <code>smallpdf.com</code>）；在 Similarweb 看工具类排行榜；或在谷歌搜 <code>best online tools</code>，排在前面的通常是流量大户。先多看，别急着动手。</li>
+<li><strong>看流量来源</strong>（用 Similarweb）：   - 规模：月访问量几百万的大站，或刚上线流量就爆炸的站，先放放，通常有品牌加持，学不来。 - 来源：重点看自然搜索（Organic Search）占比。如果很高（例如超过 50%），说明靠 SEO 吃饭，最值得学；流量全是直接访问的，说明品牌强，新手不要硬碰。 - 粘性：看用户停留时间，时间越长，说明工具越好用。</li>
+<li><strong>挖关键词</strong>（用 Semrush）：输入域名，进入自然搜索关键词列表，地区选美国，KD 设在 0 到 29，按流量从高到低排序，得到“搜索量不错、竞争又不强”的词。进阶玩法是用公式 <code>搜索量 × 点击单价 / 难度</code> 算性价比，数值越高越值得做。</li>
+<li><strong>验证可行性</strong>：用 Google Trends 避开只在圣诞节等特定时段有人搜的季节性词；在谷歌搜这个词，如果顶部直接弹出谷歌自带的计算器或答案，就别做了，因为用户看完就走。</li>
+<li><strong>模仿落地页</strong>：在 Semrush 找到竞品流量最大的页面，研究它是纯工具还是带教程、功能怎么介绍、页面结构如何。核心是理解搜索意图，让你的页面比竞品更好地满足它。</li>
+</ul>
+<h4>第二步：用三个练手站走出新手村</h4>
+<p>不要指望第一个站就月入千刀，把目标拆成三个阶梯：</p>
+<ul>
+<li><strong>第一个练手站，练跑通全流程</strong>：想一个独一无二的网站名，花十几块买个便宜域名，把解析、部署、埋统计、提交 GSC、等收录的流程跑通。当你在谷歌搜这个名字能稳居第一，这个站的使命就完成了。</li>
+<li><strong>第二个练手站，练精准选词和基础外链</strong>：找一个每天几十次搜索、几乎零竞争的小长尾词做核心页面，收录后手动发几个基础外链、提交几个导航站，观察排名从几百名开外爬进前三页，再到第一页。你会真正体会到外部信号对排名的推动。</li>
+<li><strong>第三个练手站，练内页矩阵和树形内链</strong>：选一个每天几百搜索量、有一定竞争度的实用型关键词，按“分门别类罗列”铺一批高质量内页，用树形内链串联全站，辅以适度外链。当内页开始拿到大量长尾流量，并把首页核心词抬上谷歌第一页，就算走出新手村。</li>
+</ul>
+<h4>第三步：做商业站要先收词，再建站</h4>
+<p>新手常见的毛病是顺序反了：先拍脑袋想点子，买域名，手搓三天首页，然后才发愁该优化哪些词。更稳的顺序是先收词再建站：</p>
+<pre><code>多入口收集词库 → 补全月搜索量与趋势 → 剔除无关词、合并同义意图
+→ 按搜索意图分组 → 规划页面形态 → 生成第一批 URL 规划清单
+→ 人工剔除薄内容页面 → 挑出最有把握的 5 到 10 个核心页面先上线
+</code></pre>
+<p>这样每个页面从诞生起就对应具体的搜索需求。难度高的词，只是需要投入更长时间、做更扎实的内容和更深的外链。</p>
+<h3>新手心法与几句提醒</h3>
+<p>哥飞总结过九个字：找到正确方法、持续执行、足够耐心。</p>
+<ul>
+<li><strong>从小处着手</strong>：别一上来就做“翻译器”这类大词，先找一个具体、没人注意的长尾词（例如“2025 可打印日历”）练手。</li>
+<li><strong>模仿是最好的开始</strong>：先别想创新，先把竞品的功能完整复刻出来，解决“有无”问题，就赢了一半。</li>
+<li><strong>耐得住寂寞</strong>：新站上线，几个月没动静很正常。</li>
+<li><strong>养成职业病</strong>：看到任何网站，下意识查一下它的流量来源，看它靠什么词活着。</li>
+</ul>
+<p>“找站、分析、挖词、验证、模仿”这套流程，把玄学变成了数据和动作。在出海这条路上，围观拿不到结果，买一个便宜域名、把代码推上去、没收录就查日志、排名不动就补内链，动手之后问题才会变得具体。</p>
+<h3>小结</h3>
+<p>SEO 地基是让你从执行型走向原理型的底层认知，涵盖建站、SEO、推广、运营和 AdSense 五块能力。新手先看 100 个词、1000 个站建立手感，再用三个练手站依次练全流程、选词外链和内页矩阵。正式做商业站时，按先收词再建站的顺序，先上线最有把握的 5 到 10 个核心页面。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/seo-foundations-beginner-guide/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s5-2247483986.html"><span>Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万</span><time>2026-12-03</time></a><a class="rel" href="s7-new-site-growth-plan.html"><span>新站上线后每天做什么：12 周增长计划与每日执行清单</span><time>2026-12-01</time></a></div>
+<div class="pager"><a href="s2-2247487486.html">← SEO 地基怎么打？整理了哥飞几百篇文章，我总结了这份新手出关指南</a><a href="s2-2247487509.html" style="text-align:right">Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达” →</a></div>
+</div></div>
+
+</body>
+</html>

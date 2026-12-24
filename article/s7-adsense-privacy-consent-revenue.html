@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单 · 网站出海知识库</title>
+<meta name="description" content="如果你开通 AdSense 后只做了“开自动广告、贴代码”，可能漏掉了展示规则和隐私同意设置。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/ads.html">广告投放</a><a href="../guide.html">新手路线</a></div>
+<h1>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单</h1>
+<div class="meta"><time>2026-08-22</time><span>·</span><a href="../topic/ads.html">广告投放</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">广告投放</span><span class="tag">转化/留存</span><span class="tag">Google Ads</span><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>如果你开通 AdSense 后只做了“开自动广告、贴代码”，可能漏掉了展示规则和隐私同意设置。</p></div>
+<div class="box"><h2>要点</h2><ul><li>读真实的 entrypoint、runtime 和 build 配置，确认脚本从哪里进入、生命周期如何触发。</li><li>做受控的网络时序采样，区分地区、设备、缓存和冷加载条件。</li><li>看 DOM 几何和 data-ad-status。</li><li>最后才看账户报表，把真实 impression 和 revenue 放在最终位置。</li><li>页面初始启动只走一轮，只有真实的 BFCache restore 等恢复场景才刷新。</li><li>在性能预算允许时预加载第一方公共 runtime。</li><li>runtime safety 和 analytics consent 满足后，分析与 Clarity 独立启动，不再等待 ad eligibility。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>如果你开通 AdSense 后只做了“开自动广告、贴代码”，可能漏掉了展示规则和隐私同意设置。我在改造一个站点时发现广告显示不正常，随后让 AI 对两个已过审的工具站做了一次系统排查。核心结论是：先把状态拆开，再把归因拆开，先修确定的重复问题，再做可解释的实验。以下内容截至 2026 年 8 月。</p>
+<h3>我是怎么发现问题的</h3>
+<p>之前我对这块不太关注：开通 AdSense 之后直接开启自动广告，把广告代码放进网站就算完事。</p>
+<p>最近我在给其中一个 AdSense 站点做订阅制改造时，偶然发现广告显示有点异常。我也意识到一些规则：有些地区加载完页面就可以显示广告，有些地区则必须用户接受了隐私同意才会出现广告。这类设置在 AdSense 后台可以调整，但我之前不懂，完全没有设置过。</p>
+<p>于是我借这次机会和 AI 沟通，对广告做了一次全面审查。下面的内容整理自这次对话，你可以直接阅读，也可以把它丢给自己的 AI，让它结合你的站点深度核查。</p>
+<h3>症状与排查顺序</h3>
+<p>两个站点的现象是：无痕刷新时广告时有时无，Clarity 的数据也很稀疏。我问 AI 的问题是：广告和分析能不能在同意流程完成前先加载？</p>
+<p>这个问题表面是速度，实际同时牵涉同意、地区、运行时、竞价、填充、布局和账户归因。我们采用的顺序是：现象、假设、约束、证据、一类变更、验证。这个顺序能压住“看到一个慢请求就立刻改代码”的冲动。</p>
+<h4>先把假设列完整</h4>
+<p>| 假设 | 要回答的问题 |<br />
+| Consent、地区、GPC | 默认状态和用户选择是否按地区正确传递？ |<br />
+| 第一方运行时 | 首屏或页面恢复是否重复走生命周期和授权刷新？ |<br />
+| Google 脚本、竞价、库存、填充 | 延迟来自站点，还是来自外部竞价和库存变化？ |<br />
+| DOM、几何、CLS | 广告晚到时，容器是否推动正文或改变首屏？ |<br />
+| 分析与 Clarity 依赖 | 分析是否被广告资格无谓阻塞？ |<br />
+| 账户归因 | 站点、主机、报表和观察窗口是否对应同一口径？ |</p>
+<p>随后补充约束：同意流程按实际政策执行，Auto Ads 先保持，广告点击保持为零，一次只改一类变量，任何线上或后台写入都在单独确认后进行。约束的作用是让后面的结果还能解释。</p>
+<h4>取证的先后次序</h4>
+<ul>
+<li>读真实的 entrypoint、runtime 和 build 配置，确认脚本从哪里进入、生命周期如何触发。</li>
+<li>做受控的网络时序采样，区分地区、设备、缓存和冷加载条件。</li>
+<li>看 DOM 几何和 <code>data-ad-status</code>。</li>
+<li>最后才看账户报表，把真实 impression 和 revenue 放在最终位置。</li>
+</ul>
+<h3>广告状态要分开记录</h3>
+<p>| 状态 | 代表事实 | 结论边界 |<br />
+| 请求 / HTTP | 请求发出、响应返回 | 只说明通信完成 |<br />
+| DOM 容器 | ins 、iframe、wrapper 和尺寸出现 | 只说明容器生成 |<br />
+| Filled | data-ad-status=filled 且创意稳定可见 | 只说明该次 slot 填充 |<br />
+| Impression / revenue | 账户报表出现展示、收益 | 作为账户主口径 |</p>
+<p>iframe、HTTP 200 和 headless 样本只代表请求或容器事实，不等于收益证据。自动化样本可以用来复现请求顺序，真实的 coverage、CTR 和 revenue 仍以账户与生产数据为准。</p>
+<h3>站点 A：先修第一方运行时</h3>
+<p>站点 A 的关键发现是：首屏初始化可能重复触发生命周期和授权刷新。另一个连带问题是，分析与 Clarity 在等待广告资格返回，广告链路于是变成了分析链路的前置条件。</p>
+<p>修复按小步进行：</p>
+<ul>
+<li>页面初始启动只走一轮，只有真实的 BFCache restore 等恢复场景才刷新。</li>
+<li>在性能预算允许时预加载第一方公共 runtime。</li>
+<li>runtime safety 和 analytics consent 满足后，分析与 Clarity 独立启动，不再等待 ad eligibility。</li>
+<li>服务端输出外层广告 wrapper，并预留稳定的响应式几何空间。</li>
+<li>广告脚本保持 async，未填充的首屏区域维持占位，减少布局跳动。</li>
+</ul>
+<p>这不是把广告强行挪到最前面，而是清掉重复等待，把分析和广告的依赖关系还原成各自真实的契约。外层 wrapper 还能让广告晚到时正文位置保持稳定，CLS 更容易控制。</p>
+<h3>站点 B：延迟不全是站点代码</h3>
+<p>站点 B 已经比较早地触达 Google。取证之后，剩余时间主要混合了 Google 脚本、竞价、库存和填充的波动。</p>
+<p>所以这里把代码因素和外部因素分开记录，优先保留 Consent，再判断是否需要更早发起请求。一个站点上发现的运行时问题，需要用另一个站点的证据检验之后，才能形成优化结论。</p>
+<h3>同意流程与 GPC 的处理</h3>
+<p>案例中的做法是：</p>
+<ul>
+<li>地区默认按站点已声明的政策执行。</li>
+<li>EEA、英国、瑞士等受监管地区交给 Google CMP。</li>
+<li>未知地区采用保守默认。</li>
+<li>检测到 GPC 时，可选的广告、分析和 Clarity 信号按 CMP 政策进入 denied。</li>
+</ul>
+<p>Consent Mode v2 的四个字段是 <code>ad_storage</code>、<code>analytics_storage</code>、<code>ad_user_data</code> 和 <code>ad_personalization</code>。顺序是先设置 default，再加载 Google 相关脚本；用户完成选择后，由 CMP 或 gtag 做 update。</p>
+<p>同时要确认站点采用的是 Basic 还是 Advanced 模式。已购买的去广告权益要保留，广告同意仍以用户的真实选择为准。这样既能观察工程行为，也不会把“更早请求”误当成合规依据。</p>
+<h3>Auto Ads 为什么先按住</h3>
+<p>AdSense 后台的 Page exclusions、Ad load、Overlay 和手动 slot，都会改变广告的数量、格式或位置。如果同时调整，之后任何收益变化都无法清楚归因。</p>
+<p>所以这次我先保持 Auto Ads 基线。只有证据表明页面内展示仍有明确缺口，才考虑单页、单个手动 responsive slot 的条件实验，同时继续保留 Auto Ads 和原有加载行为。局部 Excluded area 只用于已经确认的邻近冲突，不把整页排除当作默认动作。</p>
+<p>实验需要覆盖完整的账户时区观察窗口，样本偏低时要延长。主指标看 earnings 与 impressions 相对 production view 的方向，护栏指标看 CLS、LCP、engagement、page views 和政策状态。短窗口里的时间差只记为相关性，不作为收益增长或因果证明。</p>
+<h3>验证闭环</h3>
+<p>这次的验证包括：</p>
+<ul>
+<li>focused tests、构建与静态检查。</li>
+<li>多档视口下的布局矩阵。</li>
+<li>正常同意与 GPC 两类场景。</li>
+<li>只读的生产环境 QA。</li>
+</ul>
+<p>整个过程中广告点击保持为零，浏览器和临时环境在结束后清理。</p>
+<p>已经证明的是工程行为：请求链路可以复现，容器几何稳定，同意和 GPC 分支按预期工作。仍待账户观察的是 coverage、impressions、earnings、RPM 和真实用户体验方向。两者要在报告里分栏书写，避免把一次页面观察写成账户结论。</p>
+<h3>给 AI 的复用清单与提示词</h3>
+<h4>推理清单</h4>
+<ul>
+<li>把症状按广告、分析、Consent、布局和数据归因分类。</li>
+<li>先读真实入口、runtime、build，再做受控网络采样。</li>
+<li>依次记录请求、DOM、filled、账户 impression、revenue。</li>
+<li>检查地区默认、CMP、GPC 和 Consent Mode v2 四字段的顺序。</li>
+<li>把第一方重复生命周期与 Google 竞价填充分开。</li>
+<li>每次只改一类变量，Auto Ads 实验保留清晰基线。</li>
+<li>用 focused tests、视口矩阵和只读 QA 验证工程行为。</li>
+<li>将账户收益和因果判断标为观察项，等待完整窗口。</li>
+</ul>
+<h4>可复制的提示词</h4>
+<pre><code>我在复核两个匿名工具站，现象是广告填充不稳定且 Clarity 数据稀疏。
+请按“现象 -&gt; 假设 -&gt; 约束 -&gt; 证据 -&gt; 一类变更 -&gt; 验证”推进。
+先读取真实入口、runtime 和 build，再做受控网络时序；随后检查 DOM 几何、data-ad-status 和账户报表。
+请分开报告请求、DOM、filled、impression、revenue，不把 iframe、HTTP 200 或 headless 样本当收益证据。
+同时检查地区 Consent、GPC、Consent Mode v2、第一方生命周期、Google 竞价填充、CLS/LCP 与账户归因。
+站点 A 重点排查重复运行时和分析等待广告资格；站点 B 先评估 Google 侧延迟成分。
+Auto Ads 先保持，一次只提出一类局部变更，并给出验收、停止条件、未验证项和观察窗口。
+</code></pre>
+<h3>小结</h3>
+<p>这次经验最值得复用的不是某个开关，而是判断顺序：先把状态拆开，再把归因拆开；先修确定的重复，再做可解释的实验。只开自动广告、贴代码的做法，可能让地区与隐私同意的展示门槛被忽略。广告优化的第一步是减少不确定性，剩下的交给完整的账户窗口和真实用户数据。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/adsense-privacy-consent-revenue/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s2-2247486766.html"><span>别让隐私设置吞了收益！Web 出海站长必看的谷歌 AdSense 广告优化指南</span><time>2026-08-22</time></a><a class="rel" href="2247486008.html"><span>记录一次Reddit 广告投放</span><time>2026-07-10</time></a><a class="rel" href="s7-adsense-rpm-vs-traffic.html"><span>为什么流量低的站 AdSense 收益反而更高：地区与 RPM 实测对比</span><time>2026-06-16</time></a><a class="rel" href="2247485654.html"><span>ads 广告不是你价高就投你的广告</span><time>2026-05-08</time></a><a class="rel" href="s2-2247485915.html"><span>群友流量很高却赚不到钱？拿我自己的两个站对比，揭开 AdSense 搞钱的残酷真相</span><time>2026-04-17</time></a><a class="rel" href="2247485486.html"><span>快捷查看KGR</span><time>2026-04-16</time></a></div>
+<div class="pager"><a href="2247486112.html">← 通过 API 分析Bing 数据</a><a href="s7-local-llm-qwen-deployment.html" style="text-align:right">本地部署 Qwen3.8-27B：Ollama 太慢，改用 llama.cpp →</a></div>
+</div></div>
+
+</body>
+</html>
