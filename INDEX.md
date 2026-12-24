@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解），共 321 篇，2025-09-14 ~ 2026-12-18。
+来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘），共 322 篇，2025-09-14 ~ 2026-12-18。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -16,7 +16,7 @@
 ## 主题导航
 
 - **需求与选品**（43 篇）— 找需求、找词、找竞品、判断一个词或一个产品值不值得做。 → `topics/demand.md` · https://kingdom7594.github.io/overseas-site-kb/topic/demand.html
-- **SEO**（57 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
+- **SEO**（58 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
 - **外链**（18 篇）— 外链获取、客座博客、DR/权威度、外链质量判断与检测工具。 → `topics/backlink.md` · https://kingdom7594.github.io/overseas-site-kb/topic/backlink.html
 - **流量与社媒**（28 篇）— Twitter/X、Reddit、YouTube、Discord、Newsletter、GEO 与 AI 流量。 → `topics/traffic.md` · https://kingdom7594.github.io/overseas-site-kb/topic/traffic.html
 - **广告投放**（15 篇）— Google Ads、Reddit 广告、投流基础、目标设置与投放实操。 → `topics/ads.md` · https://kingdom7594.github.io/overseas-site-kb/topic/ads.html
@@ -30,15 +30,15 @@
 ## 需求与选品（43 篇）
 
 - 2026-10-25 · [梳理下最近新词出单的几个复盘](https://kingdom7594.github.io/overseas-site-kb/article/2247486227.html) — 最近新词晒单比较多，hotel lobby、burning bridges、Bulin 47…… 很多新词，我最近做了个小手术基本在休息，只是上线了内页出了几单，所以找了推上几个出单的朋友的总结梳理下，向他们学习一下。  
-  归档：`articles/306-梳理下最近新词出单的几个复盘-6227.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486227&idx=1&sn=5decfeed7abdee582574b3d9cae5e9aa&chksm=c28d2f48f5faa65e8d7dd5faefb4011ae9dc8251bc5f63303b242034d82289072e95ee7b61b6#rd
+  归档：`articles/307-梳理下最近新词出单的几个复盘-6227.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486227&idx=1&sn=5decfeed7abdee582574b3d9cae5e9aa&chksm=c28d2f48f5faa65e8d7dd5faefb4011ae9dc8251bc5f63303b242034d82289072e95ee7b61b6#rd
 - 2026-08-13 · [【实战发车】拆解一个低 KD 的关键词！用“站找词、词找站”挖词的全过程](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486696.html)（浅滩小虾米） — 最近在调整状态的过程中，我发现我实际动手寻找需求的时间还是相对少了点。  
-  归档：`articles/289-实战发车-拆解一个低-KD-的关键词-用-站找词-词找站-挖词的全过程-6696.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486696&idx=1&sn=08c5f99f20145757a14b6a08495a44fd&chksm=f0352a6ec742a3786ac4270dda2615758aac042b203de740e9c4a601454dc93771fe1feac358#rd
+  归档：`articles/290-实战发车-拆解一个低-KD-的关键词-用-站找词-词找站-挖词的全过程-6696.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486696&idx=1&sn=08c5f99f20145757a14b6a08495a44fd&chksm=f0352a6ec742a3786ac4270dda2615758aac042b203de740e9c4a601454dc93771fe1feac358#rd
 - 2026-08-07 · [一拍脑门做 KD 85 的大词！从长期零蛋到慢慢起量，聊聊我的农村包围城市](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486649.html)（浅滩小虾米） — 最近几天奥特曼不给重置，Token 有点告急啊。  
-  归档：`articles/285-一拍脑门做-KD-85-的大词-从长期零蛋到慢慢起量-聊聊我的农村包围城市-6649.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486649&idx=1&sn=9e7c9299f793d690f28d4b12ab0df24b&chksm=f0352a3fc742a3295c53ce0ccd699e97e17938c09a83702e8c4c823c8e5a5b36b74c1908b1c9#rd
+  归档：`articles/286-一拍脑门做-KD-85-的大词-从长期零蛋到慢慢起量-聊聊我的农村包围城市-6649.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486649&idx=1&sn=9e7c9299f793d690f28d4b12ab0df24b&chksm=f0352a3fc742a3295c53ce0ccd699e97e17938c09a83702e8c4c823c8e5a5b36b74c1908b1c9#rd
 - 2026-07-30 · [Trends Radar 实现Google trends 自动词找词](https://kingdom7594.github.io/overseas-site-kb/article/2247486053.html) — 早上好，朋友们！  
-  归档：`articles/281-Trends-Radar-实现Google-trends-自动词找词-6053.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486053&idx=1&sn=03c16a260986d361a23e07e577775a11&chksm=c28d2e3ef5faa72816a83ce594500a46330d42c9932f827c50c75bb6e4a5db4d37163f395734#rd
+  归档：`articles/282-Trends-Radar-实现Google-trends-自动词找词-6053.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486053&idx=1&sn=03c16a260986d361a23e07e577775a11&chksm=c28d2e3ef5faa72816a83ce594500a46330d42c9932f827c50c75bb6e4a5db4d37163f395734#rd
 - 2026-07-24 · [群友挖出长尾词却不知道怎么建站？我直接甩出这份“金字塔”自救指南](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486559.html)（浅滩小虾米） — 终于又要熬到周末了，大家又可以好好休息或者猛猛上站了。  
-  归档：`articles/280-群友挖出长尾词却不知道怎么建站-我直接甩出这份-金字塔-自救指南-6559.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486559&idx=1&sn=0a70c01a3da069ad9dacf91984eb8467&chksm=f0352ad9c742a3cf063de263af3c3b5ee5bf24adc7e8ba9d7e568726fce8073a13f1b3383713#rd
+  归档：`articles/281-群友挖出长尾词却不知道怎么建站-我直接甩出这份-金字塔-自救指南-6559.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486559&idx=1&sn=0a70c01a3da069ad9dacf91984eb8467&chksm=f0352ad9c742a3cf063de263af3c3b5ee5bf24adc7e8ba9d7e568726fce8073a13f1b3383713#rd
 - 2026-05-22 · [【实战发车】找词太难？分享一个月搜索量 5.8K 左右的关键词，并附上完整的“判词”过程](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486096.html)（浅滩小虾米） — 时间过得真快，今天又周五了。  
   归档：`articles/235-实战发车-找词太难-分享一个月搜索量-5-8K-左右的关键词-并附上完整的-判词-6096.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486096&idx=1&sn=72ecb01c29f2ea120f75481c716e82d3&chksm=f0352c16c742a5008b96e80331d624a66d65ae64b1cf3dce9cdc2eabbb110556eb597781567b#rd
 - 2026-05-20 · [群友做新词非要“精雕细琢”？我直接甩出这份清单：先接受“丑陋上线”，再边跑边换轮胎](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486077.html)（浅滩小虾米） — 最近群里 LeeShall 老哥组织的新词挑战活动搞得热火朝天，不少兄弟都卷进去了。  
@@ -116,36 +116,38 @@
 - 2025-09-29 · [信息溯源，快速找到新词](https://kingdom7594.github.io/overseas-site-kb/article/2247483992.html) — 我们如果看Google 趋势，会发现在网站的早期，其实很难第一时间察觉到这个热词的出现，但是去看query.domains又会发现大家在信息出现的第一时间就注册了域名 那么他们是怎么第一时间发现这个新词的呐？  
   归档：`articles/017-信息溯源-快速找到新词-3992.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483992&idx=1&sn=5fcdac627a4c4fe1404d656f7894c3ae&chksm=c28d2603f5faaf15235b50aac159e7f7e30e68aea092713b63cfaef79d45bd9bd6c560bd3f7c#rd
 
-## SEO（57 篇）
+## SEO（58 篇）
 
 - 2026-12-16 · [群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487973.html)（浅滩小虾米） — 昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。  
-  归档：`articles/318-群友追问-怎么让-GPT-抬一手-新站拿-ChatGPT-流量的-6-步实操手册-7973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487973&idx=1&sn=29f12af479c96689ef50fcfbc49db0ef&chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd
+  归档：`articles/319-群友追问-怎么让-GPT-抬一手-新站拿-ChatGPT-流量的-6-步实操手册-7973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487973&idx=1&sn=29f12af479c96689ef50fcfbc49db0ef&chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd
 - 2026-12-01 · [朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487865.html)（浅滩小虾米） — 一晃就进 12 月了，今年最后一个月咯。  
-  归档：`articles/315-朋友问新站上线后每天该干啥-别光刷-GSC-了-聊聊我怎么定增长任务-7865.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487865&idx=1&sn=f6913f668608845f9f04ac9c65fbf3a1&chksm=f03537ffc742bee9d978cf067d8159566c5a83d4fb43d759c8958e256353584f171d887f874f#rd
+  归档：`articles/316-朋友问新站上线后每天该干啥-别光刷-GSC-了-聊聊我怎么定增长任务-7865.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487865&idx=1&sn=f6913f668608845f9f04ac9c65fbf3a1&chksm=f03537ffc742bee9d978cf067d8159566c5a83d4fb43d759c8958e256353584f171d887f874f#rd
 - 2026-11-17 · [让 AI 每天帮我盯 SERP，新站一冒头当天就知道](https://kingdom7594.github.io/overseas-site-kb/article/2247486284.html) — 之前我看关键词排名，都是偶尔人工去搜一下。排名变了反应不及时，常常过了很久才突然发现，自己做的词有个新站已经做上去了。  
-  归档：`articles/312-让-AI-每天帮我盯-SERP-新站一冒头当天就知道-6284.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486284&idx=1&sn=9a4e7def3c0f14b2b0aed7bf3cf53001&chksm=c28d2f17f5faa601b4e1a321f299a94629c4644fd9654dd53d2d07ecafa4dcbf961152931cd6#rd
+  归档：`articles/313-让-AI-每天帮我盯-SERP-新站一冒头当天就知道-6284.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486284&idx=1&sn=9a4e7def3c0f14b2b0aed7bf3cf53001&chksm=c28d2f17f5faa601b4e1a321f299a94629c4644fd9654dd53d2d07ecafa4dcbf961152931cd6#rd
 - 2026-10-17 · [SEO 地基怎么打？整理了哥飞几百篇文章，我总结了这份新手出关指南](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487486.html)（浅滩小虾米） — 前天我写了一篇复盘，聊到看了理想大佬发来的一份网站诊断记录，当时整个人就被当头一棒。  
-  归档：`articles/304-SEO-地基怎么打-整理了哥飞几百篇文章-我总结了这份新手出关指南-7486.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487486&idx=1&sn=ab0e4d953793bd7f70af3d5b247d46a3&chksm=f0352978c742a06e1a54c631f2d705b63065cce28d3e0b703c9f16a4a31eed561a5705dedcfa#rd
+  归档：`articles/305-SEO-地基怎么打-整理了哥飞几百篇文章-我总结了这份新手出关指南-7486.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487486&idx=1&sn=ab0e4d953793bd7f70af3d5b247d46a3&chksm=f0352978c742a06e1a54c631f2d705b63065cce28d3e0b703c9f16a4a31eed561a5705dedcfa#rd
 - 2026-10-10 · [通过Google 的富媒体功能提升点击率](https://kingdom7594.github.io/overseas-site-kb/article/2247486221.html) — 不知道大家在看Google 搜索结果页的时候，有没有注意到有些网站会添加一个评分，这个评分就是就是网站的结构化数据标记控制的，这个标记会告诉Google 相关信息展示一些网站相关的富媒体，比如这里的评分。  
-  归档：`articles/303-通过Google-的富媒体功能提升点击率-6221.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486221&idx=1&sn=814dfd59673517700e164422d152f496&chksm=c28d2f56f5faa640dc6baddf34647d6b8d90eec36dfcb7b00663be90af81eef87b322f84306d#rd
+  归档：`articles/304-通过Google-的富媒体功能提升点击率-6221.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486221&idx=1&sn=814dfd59673517700e164422d152f496&chksm=c28d2f56f5faa640dc6baddf34647d6b8d90eec36dfcb7b00663be90af81eef87b322f84306d#rd
 - 2026-08-22 · [通过 API 分析Bing 数据](https://kingdom7594.github.io/overseas-site-kb/article/2247486112.html) — 之前分享过通过 api 和mcp 获取 gsc和Google Analytics 的数据，我最近把多个网站的这些平台的数据都整合到一起，方便整体的数据查看和归因分析。  
-  归档：`articles/292-通过-API-分析Bing-数据-6112.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486112&idx=1&sn=805839c727a9e298b576a1414fd646a5&chksm=c28d2efbf5faa7ed9dfdddd995699268f73cb40502e1847e50f81320e9acf0f6b8bd1e9bc2f4#rd
+  归档：`articles/293-通过-API-分析Bing-数据-6112.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486112&idx=1&sn=805839c727a9e298b576a1414fd646a5&chksm=c28d2efbf5faa7ed9dfdddd995699268f73cb40502e1847e50f81320e9acf0f6b8bd1e9bc2f4#rd
 - 2026-08-12 · [群友 GSC 里的词曝光低到离谱？今天就把这事给说透、讲清楚](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486683.html)（浅滩小虾米） — 今天有虾友问了一个比较好的问题：GSC 里能看到某个词，曝光量却少得可怜。是排名不行，还是谷歌不给流量，还是这个词根本没人搜？  
-  归档：`articles/288-群友-GSC-里的词曝光低到离谱-今天就把这事给说透-讲清楚-6683.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486683&idx=1&sn=f4e69e95fe2a84368a36e12acab34023&chksm=f0352a5dc742a34b732a8a1706a2c7514dc50fca9c040c50bc12552c5ddcda69585e8bba00f3#rd
+  归档：`articles/289-群友-GSC-里的词曝光低到离谱-今天就把这事给说透-讲清楚-6683.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486683&idx=1&sn=f4e69e95fe2a84368a36e12acab34023&chksm=f0352a5dc742a34b732a8a1706a2c7514dc50fca9c040c50bc12552c5ddcda69585e8bba00f3#rd
 - 2026-07-24 · [新页面自动IndexNow](https://kingdom7594.github.io/overseas-site-kb/article/2247486036.html) — 上次听了蓝星空大佬的分享，知道了bing 有个东西叫做indexNow，是一个协议，Bing、Yandex支持这个协议，是用来主动告诉搜索引擎页面的新增、更新、删除。  
-  归档：`articles/279-新页面自动IndexNow-6036.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486036&idx=1&sn=491f1f9e8e8ce43ba9850001c9634282&chksm=c28d2e0ff5faa719c5b3a7b8a826a35c538981f6e3dc31b2c75f15023e55459fd5aad7353b7b#rd
+  归档：`articles/280-新页面自动IndexNow-6036.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486036&idx=1&sn=491f1f9e8e8ce43ba9850001c9634282&chksm=c28d2e0ff5faa719c5b3a7b8a826a35c538981f6e3dc31b2c75f15023e55459fd5aad7353b7b#rd
 - 2026-07-07 · [别瞎优化了！教你用 GSC 筛选 排名10-20 名的关键词，善用 Gemini 冲刺前十](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486441.html)（浅滩小虾米） — 这两天还在完善美术的流程问题，目前 Demo 的开发进度受挫。  
-  归档：`articles/275-别瞎优化了-教你用-GSC-筛选-排名10-20-名的关键词-善用-Gemini-6441.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486441&idx=1&sn=14991d13fe734f42a26e35f2895bf568&chksm=f0352d6fc742a47944e6864d94ee44fc914877fdf146ae54834e343f06e07db1fe4128a84684#rd
+  归档：`articles/276-别瞎优化了-教你用-GSC-筛选-排名10-20-名的关键词-善用-Gemini-6441.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486441&idx=1&sn=14991d13fe734f42a26e35f2895bf568&chksm=f0352d6fc742a47944e6864d94ee44fc914877fdf146ae54834e343f06e07db1fe4128a84684#rd
 - 2026-07-05 · [如何通过竞品对比，获取SEO流量](https://kingdom7594.github.io/overseas-site-kb/article/2247485990.html) — 今天分享我最近看到的2个网站 通过竞品对比获取页面SEO的流量。都是站在用户的角度，在想要下单前的进行的一些关键词搜索。  
-  归档：`articles/272-如何通过竞品对比-获取SEO流量-5990.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485990&idx=1&sn=0d7bd90539f4feba648b9ed1ff70d7ca&chksm=c28d2e7df5faa76bea39fdcfe68686f720d56ca43e92d03ef34b5472c74136ae24444df4f3ad#rd
+  归档：`articles/273-如何通过竞品对比-获取SEO流量-5990.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485990&idx=1&sn=0d7bd90539f4feba648b9ed1ff70d7ca&chksm=c28d2e7df5faa76bea39fdcfe68686f720d56ca43e92d03ef34b5472c74136ae24444df4f3ad#rd
 - 2026-06-28 · [群友新站上线毫无流量？我直接甩出这份 5 步“自救诊断清单”](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486379.html)（浅滩小虾米） — 群里面最近经常有老哥私信戳我，说辛辛苦苦上完新站，结果每天看着 GSC 里的流量是个光蛋，心里拔凉拔凉的，不知道下一步该往哪儿走。  
-  归档：`articles/266-群友新站上线毫无流量-我直接甩出这份-5-步-自救诊断清单-6379.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486379&idx=1&sn=b007dd321260df0231c0383b351962e8&chksm=f0352d2dc742a43bbe4e7b83323612faa97e37a9ee943ed9e63a58bd515a18f70fe3b303e67f#rd
+  归档：`articles/267-群友新站上线毫无流量-我直接甩出这份-5-步-自救诊断清单-6379.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486379&idx=1&sn=b007dd321260df0231c0383b351962e8&chksm=f0352d2dc742a43bbe4e7b83323612faa97e37a9ee943ed9e63a58bd515a18f70fe3b303e67f#rd
 - 2026-06-12 · [通过dataforseo API获取常见的SEO 数据](https://kingdom7594.github.io/overseas-site-kb/article/2247485909.html) — 今天分享一个SEO常见数据都能获取的API平台，比如之前说的的Google trends监控，可以用免费的pytrends，但不稳定，也可以用dataforseo 的 Google trends 的api ，比较稳定。  
-  归档：`articles/259-通过dataforseo-API获取常见的SEO-数据-5909.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485909&idx=1&sn=b3c6a1f82280b8fe1772e413602bbc9e&chksm=c28d2d8ef5faa498655679fe95d2571c5727a65ae415648e8569c0974caf57336aab32af3f80#rd
+  归档：`articles/260-通过dataforseo-API获取常见的SEO-数据-5909.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485909&idx=1&sn=b3c6a1f82280b8fe1772e413602bbc9e&chksm=c28d2d8ef5faa498655679fe95d2571c5727a65ae415648e8569c0974caf57336aab32af3f80#rd
 - 2026-06-06 · [推荐大家都可以去看看ahrefs 的博客](https://kingdom7594.github.io/overseas-site-kb/article/2247485868.html) — ahrefs 的工具相信大家都用过不少，查kd、关键词生成器、查关键词难度等等，具体可以在 ahrefs.com/free-seo-tools 查看，但是可能他们的博客大家看得不多，今天分享的是他们的博客 ahrefs.com/blog  
-  归档：`articles/253-推荐大家都可以去看看ahrefs-的博客-5868.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485868&idx=1&sn=e3e83585b3a710e1c3c6b17c293549ec&chksm=c28d2df7f5faa4e1b8a32d9f6bb93db17bfb99e8180873255118e0d0c9c5b4a4cca3ce21913d#rd
+  归档：`articles/254-推荐大家都可以去看看ahrefs-的博客-5868.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485868&idx=1&sn=e3e83585b3a710e1c3c6b17c293549ec&chksm=c28d2df7f5faa4e1b8a32d9f6bb93db17bfb99e8180873255118e0d0c9c5b4a4cca3ce21913d#rd
 - 2026-06-05 · [Google 垃圾内容政策，做网站需要关注的一些红线](https://kingdom7594.github.io/overseas-site-kb/article/2247485859.html) — Google 有一份官方的垃圾内容政策，列出了哪些行为会导致网站降权甚至被移除。今天把里面常见的的几条拆出来，分享给大家。  
-  归档：`articles/252-Google-垃圾内容政策-做网站需要关注的一些红线-5859.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485859&idx=1&sn=3a791efdbe64e65544533daf387bdd89&chksm=c28d2df8f5faa4ee6f738f442e4646ea330ac142eefc626e7460eff62d9017ae728069971f30#rd
+  归档：`articles/253-Google-垃圾内容政策-做网站需要关注的一些红线-5859.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485859&idx=1&sn=3a791efdbe64e65544533daf387bdd89&chksm=c28d2df8f5faa4ee6f738f442e4646ea330ac142eefc626e7460eff62d9017ae728069971f30#rd
+- 2026-05-31 · [出海新站到底要多少外链多少时间才能起量？以我的失败经历告诉你](https://kingdom7594.github.io/overseas-site-kb/article/s6-2247483960.html)（中年AI出海手记） — 大家好，我是阿水，有同学问我，新站建站到起量要多久，要多少外链，这个对每个人这都是很难回答的问题。  
+  归档：`articles/248-出海新站到底要多少外链多少时间才能起量-以我的失败经历告诉你-3960.md` · 原文：https://mp.weixin.qq.com/s/nZRDC3WENoyok0ZIrpdZ3g#rd
 - 2026-05-30 · [在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单”](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486151.html)（浅滩小虾米） — 通过这两天在群里被兄弟们惨无人道的“公开处刑”，我深刻地意识到，我自己的底层知识库确实还有很多漏洞。  
   归档：`articles/246-在被群友-公开处刑-之后-我熬夜整理了这份-15-步的新站上线-防死清单-6151.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486151&idx=1&sn=c8e362419af9f955b08d3fceb13e7190&chksm=f0352c41c742a55761d653838dc87231c79b4747f0119f08bbb9d772fccefe8cc29422bbec52#rd
 - 2026-05-26 · [出海一整年我发现：90% 的新手赚不到美金，其实都死在了这套最枯燥的 SEO 常识上](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486123.html)（浅滩小虾米） — 今天我们不聊具体的代码和工具，来唠唠基础。  
@@ -236,13 +238,13 @@
 ## 外链（18 篇）
 
 - 2026-09-12 · [2026 年搞 Web 出海怎么找外链？大白话拆透高质量获取路径](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487150.html)（浅滩小虾米） — 昨天我们拆解了外链的相关原理和逻辑： 2026 年搞 Web 出海死等收录？大白话拆透外链底层逻辑 那么今天就来讲讲，到底要怎么去获取外链，外链怎么来。  
-  归档：`articles/298-2026-年搞-Web-出海怎么找外链-大白话拆透高质量获取路径-7150.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487150&idx=1&sn=71f9f7ca98da6e41befc5da7c7872aa0&chksm=f0352828c742a13e73f267f695ed3cf0bfe953186fb27dbce782dc3959304d0718210fe87c67#rd
+  归档：`articles/299-2026-年搞-Web-出海怎么找外链-大白话拆透高质量获取路径-7150.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487150&idx=1&sn=71f9f7ca98da6e41befc5da7c7872aa0&chksm=f0352828c742a13e73f267f695ed3cf0bfe953186fb27dbce782dc3959304d0718210fe87c67#rd
 - 2026-09-11 · [2026 年搞 Web 出海死等收录？大白话拆透外链底层逻辑](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487124.html)（浅滩小虾米） — 昨天群里面有好几位虾友在问，外链到底有啥作用，我们为什么要去提交外链。  
-  归档：`articles/297-2026-年搞-Web-出海死等收录-大白话拆透外链底层逻辑-7124.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487124&idx=1&sn=cb1243ecf211a587ffad8d9087026c4b&chksm=f0352812c742a1040de7f39dee8a71e51fdf303b448fce48bd0c3bc827a3d172590577f212a3#rd
+  归档：`articles/298-2026-年搞-Web-出海死等收录-大白话拆透外链底层逻辑-7124.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487124&idx=1&sn=cb1243ecf211a587ffad8d9087026c4b&chksm=f0352812c742a1040de7f39dee8a71e51fdf303b448fce48bd0c3bc827a3d172590577f212a3#rd
 - 2026-07-14 · [查看外链的几种方式](https://kingdom7594.github.io/overseas-site-kb/article/2247486016.html) — 早上好，朋友们！ 我们日常提交外链，或者通过找需求，有一个经常需要用到的功能，就是查看网站的外链，今天分享一下可以查看外链的几种方式。  
-  归档：`articles/277-查看外链的几种方式-6016.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486016&idx=1&sn=8ec20413df8952ad4716c546d6b9da20&chksm=c28d2e1bf5faa70d986d1111e37e7e4804ba6bb7a9bdff0acb7b84357688092f9ea58912948d#rd
+  归档：`articles/278-查看外链的几种方式-6016.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486016&idx=1&sn=8ec20413df8952ad4716c546d6b9da20&chksm=c28d2e1bf5faa70d986d1111e37e7e4804ba6bb7a9bdff0acb7b84357688092f9ea58912948d#rd
 - 2026-06-11 · [挖掘优质的过期域名](https://kingdom7594.github.io/overseas-site-kb/article/2247485904.html) — 不知道大家有没有人忘记过续费域名，或者自己投入挺多的，就是不想做的域名。  
-  归档：`articles/258-挖掘优质的过期域名-5904.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485904&idx=1&sn=e6f2438a2fb8dca19f7727acaff4c107&chksm=c28d2d8bf5faa49d177bb0d4ccf3625bc9c4ff46b094a4224e786c72f4dd2f550c8ee83b0dba#rd
+  归档：`articles/259-挖掘优质的过期域名-5904.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485904&idx=1&sn=e6f2438a2fb8dca19f7727acaff4c107&chksm=c28d2d8bf5faa49d177bb0d4ccf3625bc9c4ff46b094a4224e786c72f4dd2f550c8ee83b0dba#rd
 - 2026-05-27 · [adsy 购买客座博客外链](https://kingdom7594.github.io/overseas-site-kb/article/2247485799.html) — 今天分享我购买adsy外链的一个流程，也是哥飞老师之前直播分享推荐的一个客座博客外链的一个渠道。  
   归档：`articles/242-adsy-购买客座博客外链-5799.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485799&idx=1&sn=04e2e835d29b6d3f1261d42d842013d0&chksm=c28d2d3cf5faa42a89602e2bb9d8386937d5cc64afe7d6f6d5eeec73feeeb1991c0b8370f8de#rd
 - 2026-04-06 · [Notion site 添加一个高权重的外链](https://kingdom7594.github.io/overseas-site-kb/article/2247485411.html) — 今天分享一个通过Notion 设置专属页面获得高权重dofollow 外链的方法。  
@@ -275,17 +277,17 @@
 ## 流量与社媒（28 篇）
 
 - 2026-11-06 · [做推特的一些思考，如何通过社媒获取流量和找博主合作](https://kingdom7594.github.io/overseas-site-kb/article/2247486247.html) — 今天分享一下，自己做推特账号一年多，也接了一些商单，帮别人推广产品，分享一下如果我们的产品要做社媒或者找人推广自己的一些思考。  
-  归档：`articles/309-做推特的一些思考-如何通过社媒获取流量和找博主合作-6247.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486247&idx=1&sn=a7cf3621f95111c6de8b7f39f43a33d4&chksm=c28d2f7cf5faa66aaca2cfba2f593a96890e9c257066b928a36fd4ae49c797e7ebf1a069fc0f#rd
+  归档：`articles/310-做推特的一些思考-如何通过社媒获取流量和找博主合作-6247.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486247&idx=1&sn=a7cf3621f95111c6de8b7f39f43a33d4&chksm=c28d2f7cf5faa66aaca2cfba2f593a96890e9c257066b928a36fd4ae49c797e7ebf1a069fc0f#rd
 - 2026-09-04 · [分享一些邮件召回小技巧，成功召回266美金付款](https://kingdom7594.github.io/overseas-site-kb/article/2247486138.html) — 早上好，朋友们！  
-  归档：`articles/296-分享一些邮件召回小技巧-成功召回266美金付款-6138.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486138&idx=1&sn=07b2e23ca2f36d0aa39fb4eb0248c7b9&chksm=c28d2ee1f5faa7f7695b5c1cfd9d7134b530a49aaa4d138efb4b4fd68b975726ab30295d5c33#rd
+  归档：`articles/297-分享一些邮件召回小技巧-成功召回266美金付款-6138.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486138&idx=1&sn=07b2e23ca2f36d0aa39fb4eb0248c7b9&chksm=c28d2ee1f5faa7f7695b5c1cfd9d7134b530a49aaa4d138efb4b4fd68b975726ab30295d5c33#rd
 - 2026-08-27 · [使用AITDK 检测网站GEO问题](https://kingdom7594.github.io/overseas-site-kb/article/2247486130.html) — 大家都比较关心关注的GEO，最近发现AITDK的插件也增加了一个GEO的检测，大家可以给自己的网页或者三方平台引流的文章都测试一下，看看是否能够更好的被AI推荐，然后做针对性的优化。  
-  归档：`articles/293-使用AITDK-检测网站GEO问题-6130.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486130&idx=1&sn=2c604032c2ab8b5ccbadea16527a818a&chksm=c28d2ee9f5faa7ff90e627d96408b6a633c5cc701f2a8766f331297482e602fd7e709e183e96#rd
+  归档：`articles/294-使用AITDK-检测网站GEO问题-6130.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486130&idx=1&sn=2c604032c2ab8b5ccbadea16527a818a&chksm=c28d2ee9f5faa7ff90e627d96408b6a633c5cc701f2a8766f331297482e602fd7e709e183e96#rd
 - 2026-08-12 · [利用梗文化来推广网站](https://kingdom7594.github.io/overseas-site-kb/article/2247486090.html) — 昨天推特上刷到一个“滑动变祖器”的网站，玩了最近很火的梁组的梗，一天时间帖子都是百万流量，发现这类梗文化的产品传播流量非常大，感觉是可以在我们的产品中加入一些梗元素去吸引用户传播的。  
-  归档：`articles/287-利用梗文化来推广网站-6090.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486090&idx=1&sn=b40aca33b16e79f6078f4186b9eb7c6c&chksm=c28d2ed1f5faa7c78615148c23e8f97ba54ee530771d5688ee110671d6a56f33267fe3e22814#rd
+  归档：`articles/288-利用梗文化来推广网站-6090.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486090&idx=1&sn=b40aca33b16e79f6078f4186b9eb7c6c&chksm=c28d2ed1f5faa7c78615148c23e8f97ba54ee530771d5688ee110671d6a56f33267fe3e22814#rd
 - 2026-08-07 · [使用云手机自动化社媒推广网站](https://kingdom7594.github.io/overseas-site-kb/article/2247486075.html) — 最近在做过tiktok 推广自己的网站产品，为网站带来更多流量。本来以为注册账号、持续发内容就可以了，实际做下来才发现，设备环境、账号风控和寻找爆款内容都比想象中麻烦。  
-  归档：`articles/284-使用云手机自动化社媒推广网站-6075.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486075&idx=1&sn=6fd991ec7245317b8928e65052996374&chksm=c28d2e20f5faa736230307ede9f67136dcc7fd5e5dceee39475cc9937b2c5e8af85937550f0d#rd
+  归档：`articles/285-使用云手机自动化社媒推广网站-6075.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486075&idx=1&sn=6fd991ec7245317b8928e65052996374&chksm=c28d2e20f5faa736230307ede9f67136dcc7fd5e5dceee39475cc9937b2c5e8af85937550f0d#rd
 - 2026-06-15 · [分享一个用户增长的工具合集](https://kingdom7594.github.io/overseas-site-kb/article/2247485928.html) — 最近看到生姜老师分享她的出海用户增长工具集合站：gingiris.tools，今天我来分享一下这个集合站，生姜老师是专门做用户增长，帮助过很多企业做过用户增长，product hunt多次日榜第一。  
-  归档：`articles/262-分享一个用户增长的工具合集-5928.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485928&idx=1&sn=10f03af3bf37205899e38e19c5a8067f&chksm=c28d2db3f5faa4a58c51524d80d5f1dcf164b277eb9d9cf758ed61f0ad0ab873b50fe359d542#rd
+  归档：`articles/263-分享一个用户增长的工具合集-5928.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485928&idx=1&sn=10f03af3bf37205899e38e19c5a8067f&chksm=c28d2db3f5faa4a58c51524d80d5f1dcf164b277eb9d9cf758ed61f0ad0ab873b50fe359d542#rd
 - 2026-05-29 · [推荐10个reddit 子社区](https://kingdom7594.github.io/overseas-site-kb/article/2247485815.html) — 我偶尔会刷一下reddit，今天分享一些我在刷的reddit的子社区，同时也选择了群友的reddtrends上收录的一些子社区 ，可以在上面看到一些独立开发者的例子、挖掘需求、推广产品。  
   归档：`articles/244-推荐10个reddit-子社区-5815.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485815&idx=1&sn=6d72a2ce05a9bc3fa4458d9ddd51fad5&chksm=c28d2d2cf5faa43a1b1d3db7506ccbc0b1b01628fb3882054f49744d12842c611e1880ae72e6#rd
 - 2026-05-02 · [gpts 给网站引流](https://kingdom7594.github.io/overseas-site-kb/article/2247485617.html) — 想必大家今天都听说gpts , 比较常用来的地方就是作为一个基准值，来衡量Google trends 一些关键词的搜索量是多少。  
@@ -334,9 +336,9 @@
 ## 广告投放（15 篇）
 
 - 2026-08-22 · [别让隐私设置吞了收益！Web 出海站长必看的谷歌 AdSense 广告优化指南](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486766.html)（浅滩小虾米） — 最近没怎么上站，都在各种优化已有的站点，和对之前的一些操作和内容进行复盘。  
-  归档：`articles/291-别让隐私设置吞了收益-Web-出海站长必看的谷歌-AdSense-广告优化指南-6766.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486766&idx=1&sn=6bfdb83a629002e30e61cf1548b5a0be&chksm=f0352ba8c742a2be95b4414590d30420d7aa6c52df19e9459a8a07e72f426ee13b192b5b134e#rd
+  归档：`articles/292-别让隐私设置吞了收益-Web-出海站长必看的谷歌-AdSense-广告优化指南-6766.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486766&idx=1&sn=6bfdb83a629002e30e61cf1548b5a0be&chksm=f0352ba8c742a2be95b4414590d30420d7aa6c52df19e9459a8a07e72f426ee13b192b5b134e#rd
 - 2026-07-10 · [记录一次Reddit 广告投放](https://kingdom7594.github.io/overseas-site-kb/article/2247486008.html) — 最近有和群友交流，群友和我投稿分享了他的一次reddit 广告投放经历，刚好我后续也打算试试，群友说他的这个经历也可以分享给大家，希望对大家有一点的帮助。  
-  归档：`articles/276-记录一次Reddit-广告投放-6008.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486008&idx=1&sn=5a9c02c9c0f1b72c7cde36d913dda888&chksm=c28d2e63f5faa77567aab2a2680c8c9f383e52ddcfcda14863be2d8232c4650af18901f65a9b#rd
+  归档：`articles/277-记录一次Reddit-广告投放-6008.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486008&idx=1&sn=5a9c02c9c0f1b72c7cde36d913dda888&chksm=c28d2e63f5faa77567aab2a2680c8c9f383e52ddcfcda14863be2d8232c4650af18901f65a9b#rd
 - 2026-05-08 · [ads 广告不是你价高就投你的广告](https://kingdom7594.github.io/overseas-site-kb/article/2247485654.html) — 很多朋友，可能有一个误区，就是你投广告你的出价越高，ads 就一定优先的你的广告。  
   归档：`articles/215-ads-广告不是你价高就投你的广告-5654.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485654&idx=1&sn=dc237bed9289afd836dab1c24c35eb01&chksm=c28d2c8df5faa59bf68628744b04c82e877b062a9287091693cfbb1e103b7aab3840211b12ef#rd
 - 2026-04-17 · [群友流量很高却赚不到钱？拿我自己的两个站对比，揭开 AdSense 搞钱的残酷真相](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247485915.html)（浅滩小虾米） — 今天咱们来聊聊 Google AdSense 广告。具体点说，就是什么样的流量才能拿到高价的广告收入。  
@@ -367,11 +369,11 @@
 ## 支付与收款（22 篇）
 
 - 2026-10-19 · [Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487509.html)（浅滩小虾米） — 昨天为我的新站开通了 Stripe 支付，以后新站优先使用 Stripe 收款。至于 Waffo 等其他收款平台，我也会逐个加进来。  
-  归档：`articles/305-Wise-港卡搞定-Stripe-避开号码泄露-送大家出海-三通一达-7509.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487509&idx=1&sn=67010eb3366b16b05e5615ed8aaf5f26&chksm=f0353693c742bf85e5e8e0176a440a68826ea8215ac1dc1d332bdef341e45fc0db6920e7a88b#rd
+  归档：`articles/306-Wise-港卡搞定-Stripe-避开号码泄露-送大家出海-三通一达-7509.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487509&idx=1&sn=67010eb3366b16b05e5615ed8aaf5f26&chksm=f0353693c742bf85e5e8e0176a440a68826ea8215ac1dc1d332bdef341e45fc0db6920e7a88b#rd
 - 2026-07-03 · [注册wise 账号](https://kingdom7594.github.io/overseas-site-kb/article/2247485973.html) — 之前我本来想试试creem 直接提款到支付宝的，但是测试失败了，有朋友就告诉我说 “creem 直接提到支付宝会被拒绝，用 wise 中转一下就好了，原因是 支付宝似乎只认同名账户转入，creem提现的打款人是 creem 主体，用自己…  
-  归档：`articles/270-注册wise-账号-5973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485973&idx=1&sn=d3181eb4b14c68366293f016ebbac245&chksm=c28d2e4ef5faa7588cfb0e892962cf7c4b03697fdf65dfd1e0906aea518be552011723ff6037#rd
+  归档：`articles/271-注册wise-账号-5973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485973&idx=1&sn=d3181eb4b14c68366293f016ebbac245&chksm=c28d2e4ef5faa7588cfb0e892962cf7c4b03697fdf65dfd1e0906aea518be552011723ff6037#rd
 - 2026-06-13 · [stripe第一次遇到争议，应该怎么处理](https://kingdom7594.github.io/overseas-site-kb/article/2247485917.html) — 我Stipe 收款2000多单，昨天第一次遇到争议，还是一个下了很多单的正常用户，积分也用完了，我图省事就直接同意了（错误示范，而且即使同意也会扣15美元的争议费用的）。  
-  归档：`articles/260-stripe第一次遇到争议-应该怎么处理-5917.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485917&idx=1&sn=2fdc4735688638657eb0c70082fd021a&chksm=c28d2d86f5faa49063cc626c88ce4b3fe553e9cea8fd0dd8e49ce697981d41d496e9ecb30b16#rd
+  归档：`articles/261-stripe第一次遇到争议-应该怎么处理-5917.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485917&idx=1&sn=2fdc4735688638657eb0c70082fd021a&chksm=c28d2d86f5faa49063cc626c88ce4b3fe553e9cea8fd0dd8e49ce697981d41d496e9ecb30b16#rd
 - 2026-05-21 · [Stripe、Paypal、Creem政策对比](https://kingdom7594.github.io/overseas-site-kb/article/2247485757.html) — 最近看到有些朋友支付渠道被封，我也是看了一下官方的政策，来聊聊 Stripe、PayPal、Creem 这三个我在用的支付平台，都有哪些业务是明确禁止或者受限的。  
   归档：`articles/234-Stripe-Paypal-Creem政策对比-5757.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485757&idx=1&sn=835b54d076ecd4b5426a977816433063&chksm=c28d2d66f5faa4707d4084ba8c2a2f39e2a215383aa44797465fc24d10d4f368ba31f5441712#rd
 - 2026-05-19 · [paypal 收款提现](https://kingdom7594.github.io/overseas-site-kb/article/2247485737.html) — 前几天不是分享paypal注册使用么，最近发现我的新接入的paypal可以提现了， 本来是要求没有争议60天才能提的，但是不知道为啥现在20多天后就可以提现了。  
@@ -414,17 +416,17 @@
 ## 产品与定价（32 篇）
 
 - 2026-08-14 · [开发产品前做一些价值判断](https://kingdom7594.github.io/overseas-site-kb/article/2247486099.html) — 最近similarweb找到一个词，hd photo converter，常规的一些竞争指标看起来还行，也很适合做成订阅产品。  
-  归档：`articles/290-开发产品前做一些价值判断-6099.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486099&idx=1&sn=a8e8fc30d8965852ac864b9ab0b8ae4b&chksm=c28d2ec8f5faa7ded44716612e54279749d15b329bd1904a981ebc213c57c092abb54a4b28ce#rd
+  归档：`articles/291-开发产品前做一些价值判断-6099.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486099&idx=1&sn=a8e8fc30d8965852ac864b9ab0b8ae4b&chksm=c28d2ec8f5faa7ded44716612e54279749d15b329bd1904a981ebc213c57c092abb54a4b28ce#rd
 - 2026-08-09 · [解密网站 unlimited 不限量背后的秘密](https://kingdom7594.github.io/overseas-site-kb/article/2247486084.html) — 最近被higgsfield 和 topview 的不限量生成宣传刷屏了，说实话，因为我知道seedance 2.5 的api 成本非常贵，对于我来说要是能不限量使用是非常诱人的，想直接下单。  
-  归档：`articles/286-解密网站-unlimited-不限量背后的秘密-6084.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486084&idx=1&sn=8aff8b40c767248cfc6ddaae52753e81&chksm=c28d2edff5faa7c9c513ab91d4d7111508d93c6085ea2c6a48b7c91eeebf617024a6e1def249#rd
+  归档：`articles/287-解密网站-unlimited-不限量背后的秘密-6084.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486084&idx=1&sn=8aff8b40c767248cfc6ddaae52753e81&chksm=c28d2edff5faa7c9c513ab91d4d7111508d93c6085ea2c6a48b7c91eeebf617024a6e1def249#rd
 - 2026-06-16 · [置身钉内对做产品思考](https://kingdom7594.github.io/overseas-site-kb/article/2247485935.html) — 最近花了几天的时间看完了阿里的离职复盘贴《置身钉内》，全文7万多字，全文用钉钉 ONE 这个实打实的产品举例子，里面有很多时候我们做产品的一些思考和实操，今天分享我觉得里面还不错的点。  
-  归档：`articles/263-置身钉内对做产品思考-5935.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485935&idx=1&sn=9126a9433c7f97872554cd2f3eb4a72d&chksm=c28d2db4f5faa4a2cca55a252b2fc35381309c366188c860ce9f1ca70bc051c1610ce00a86f3#rd
+  归档：`articles/264-置身钉内对做产品思考-5935.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485935&idx=1&sn=9126a9433c7f97872554cd2f3eb4a72d&chksm=c28d2db4f5faa4a2cca55a252b2fc35381309c366188c860ce9f1ca70bc051c1610ce00a86f3#rd
 - 2026-06-14 · [做出产品不等于验证需求](https://kingdom7594.github.io/overseas-site-kb/article/2247485922.html) — 今天分享一个我看到的一个情况：就是有朋友做出了一个产品，上线之后没有什么人用，就怀疑这个需求本身了，明明做之前也看了一些数据，觉得需求是真实的，但就是无人问津。这里面可能有个误解：做出了产品不是完成了需求的验证。  
-  归档：`articles/261-做出产品不等于验证需求-5922.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485922&idx=1&sn=35ed6613ba3fbb4448f9627b8e159737&chksm=c28d2db9f5faa4af7652ed963a0b5ceab5c9f462c07e278e5a721537d8dc687d1c4cff273054#rd
+  归档：`articles/262-做出产品不等于验证需求-5922.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485922&idx=1&sn=35ed6613ba3fbb4448f9627b8e159737&chksm=c28d2db9f5faa4af7652ed963a0b5ceab5c9f462c07e278e5a721537d8dc687d1c4cff273054#rd
 - 2026-06-08 · [看看工具类出海APP 是怎么做的](https://kingdom7594.github.io/overseas-site-kb/article/2247485882.html) — 想要尝试把网站产品做一个APP版本很久了，有网站用户咨询过我这个问题，也能拿到高质量的应用商店外链，还能有一个新的流量渠道。  
-  归档：`articles/255-看看工具类出海APP-是怎么做的-5882.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485882&idx=1&sn=cfe3508e67a83c431c976492391c26d7&chksm=c28d2de1f5faa4f7cecf3f2e4a8936cfb055aa71f4429ad217c315f176637a75786ad7ec39b1#rd
+  归档：`articles/256-看看工具类出海APP-是怎么做的-5882.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485882&idx=1&sn=cfe3508e67a83c431c976492391c26d7&chksm=c28d2de1f5faa4f7cecf3f2e4a8936cfb055aa71f4429ad217c315f176637a75786ad7ec39b1#rd
 - 2026-06-04 · [让用户先看到，再付费](https://kingdom7594.github.io/overseas-site-kb/article/2247485854.html) — 核心思路就是：先让用户看到部分结果，勾起兴趣，然后引导付费才能查看完整内容。这个逻辑比直接拦截付费墙的转化率高很多，因为用户已经看到了价值，付费的理由更充分。而且用户已经花了时间生成结果，不想让这部分时间白费。  
-  归档：`articles/251-让用户先看到-再付费-5854.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485854&idx=1&sn=c260790554586baac811d428dae8c1d4&chksm=c28d2dc5f5faa4d346343a4d183646f090e52dc7bedf659066cb44b7a89067b58ab98917876c#rd
+  归档：`articles/252-让用户先看到-再付费-5854.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485854&idx=1&sn=c260790554586baac811d428dae8c1d4&chksm=c28d2dc5f5faa4d346343a4d183646f090e52dc7bedf659066cb44b7a89067b58ab98917876c#rd
 - 2026-05-28 · [Trustpilot 三个用法：外链、挖需求、提转化](https://kingdom7594.github.io/overseas-site-kb/article/2247485810.html) — 今天分享一个网站：Trustpilot，可以在上面拿到一条免费的高质量外链（DR 94），也能通过差评发现一些机会点，还有就是他是权威的用户证言，不像是有的网站随便写的那种，如果评价不错，大家下单的意愿也会更强。  
   归档：`articles/243-Trustpilot-三个用法-外链-挖需求-提转化-5810.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485810&idx=1&sn=9581ec56a0f0f37891f95fb6b492108e&chksm=c28d2d29f5faa43fcb0b1e7a5b9c45f58e45e052b94637c94feeb3008694e39d1bd39ad210dd#rd
 - 2026-05-24 · [借鉴生活中的例子做产品](https://kingdom7594.github.io/overseas-site-kb/article/2247485776.html) — 今天分享一个做产品的思路：从现实生活里找设计灵感。用户用你的产品，是带着所有生活经验来的。设计越贴近他已有的认知，就越顺手，越不需要被教育。  
@@ -481,25 +483,25 @@
 ## 建站与开发（45 篇）
 
 - 2026-12-18 · [别人卖$299的AI建站模板，我今天免费开源了](https://kingdom7594.github.io/overseas-site-kb/article/s4-2247504093.html)（刘小排r） — 前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。  
-  归档：`articles/321-别人卖-299的AI建站模板-我今天免费开源了-4093.md` · 原文：https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd
+  归档：`articles/322-别人卖-299的AI建站模板-我今天免费开源了-4093.md` · 原文：https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd
 - 2026-12-03 · [被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487880.html)（浅滩小虾米） — 昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。  
-  归档：`articles/316-被问最多的-Umami-自建指南-Vercel-Supabase-免费挂十几个站-7880.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487880&idx=1&sn=b3ac86b651084ee1cd6e4f19cac7bd5e&chksm=f035370ec742be18124e8fcf5178dd47ed424163182542ee50a8cdb95d190210ad75d1ae1c86#rd
+  归档：`articles/317-被问最多的-Umami-自建指南-Vercel-Supabase-免费挂十几个站-7880.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487880&idx=1&sn=b3ac86b651084ee1cd6e4f19cac7bd5e&chksm=f035370ec742be18124e8fcf5178dd47ed424163182542ee50a8cdb95d190210ad75d1ae1c86#rd
 - 2026-11-30 · [订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487858.html)（浅滩小虾米） — 先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。  
-  归档：`articles/314-订阅站破冰出-6-单-开源-Shoal-11-月出海实战与-AI-工程精选合集-7858.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487858&idx=1&sn=c672a556aed7e13b101363bf589c0cc7&chksm=f03537f4c742bee2b5da0e4e0dc18a972c0be5baafaba4682ad0212feb63e36688050cf4a80b#rd
+  归档：`articles/315-订阅站破冰出-6-单-开源-Shoal-11-月出海实战与-AI-工程精选合集-7858.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487858&idx=1&sn=c672a556aed7e13b101363bf589c0cc7&chksm=f03537f4c742bee2b5da0e4e0dc18a972c0be5baafaba4682ad0212feb63e36688050cf4a80b#rd
 - 2026-11-16 · [刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487760.html)（浅滩小虾米） — 前两天刚跟大家报喜，手头的出海 SaaS 订阅站终于连出两单——第一单 12 刀来自 ChatGPT，第二单 29 刀来自谷歌搜索。昨天周日，我又顺手把折腾了好久的多 Agent 工作台 Shoal 开源了。  
-  归档：`articles/311-刚出单数据库一天连崩两次-Cloudflare-全家桶万字踩坑复盘-7760.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487760&idx=1&sn=395ac2d0f9877172ebff935ad5810e5e&chksm=f0353796c742be80f738fc17613d0489a0fa8ce59c34df7f99508f0676ee759cd34469cb3495#rd
+  归档：`articles/312-刚出单数据库一天连崩两次-Cloudflare-全家桶万字踩坑复盘-7760.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487760&idx=1&sn=395ac2d0f9877172ebff935ad5810e5e&chksm=f0353796c742be80f738fc17613d0489a0fa8ce59c34df7f99508f0676ee759cd34469cb3495#rd
 - 2026-10-31 · [2 群满员、3 群开闸！10 月出海做站与开源破局精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487622.html)（浅滩小虾米） — 又到月底最后一天咯。  
-  归档：`articles/307-2-群满员-3-群开闸-10-月出海做站与开源破局精选合集-7622.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487622&idx=1&sn=56194f8e04afe5b8bc2a6be61f00ebca&chksm=f0353600c742bf165401bc7409655cf4873f6449c1e70046668ad2e4002cc533b15256a5112d#rd
+  归档：`articles/308-2-群满员-3-群开闸-10-月出海做站与开源破局精选合集-7622.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487622&idx=1&sn=56194f8e04afe5b8bc2a6be61f00ebca&chksm=f0353600c742bf165401bc7409655cf4873f6449c1e70046668ad2e4002cc533b15256a5112d#rd
 - 2026-08-31 · [粉丝破 2000！8 月出海建站与失业自救精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486912.html)（浅滩小虾米） — 又到月底咯，今天是 8 月份的最后一天。  
-  归档：`articles/295-粉丝破-2000-8-月出海建站与失业自救精选合集-6912.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486912&idx=1&sn=ced1166732869aae0869ea6a231f1746&chksm=f0352b46c742a250a2da2d4f58ce06a8ba230c7ee79c5ca2d811cd81e54dd1abbbba5d7ca67d#rd
+  归档：`articles/296-粉丝破-2000-8-月出海建站与失业自救精选合集-6912.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486912&idx=1&sn=ced1166732869aae0869ea6a231f1746&chksm=f0352b46c742a250a2da2d4f58ce06a8ba230c7ee79c5ca2d811cd81e54dd1abbbba5d7ca67d#rd
 - 2026-08-01 · [建军节打打鸡血！谷歌 6 大建站形态与 10 种美金变现管道全拆解](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486610.html)（浅滩小虾米） — 同时，今天也是建军节，建军99周年的纪念日。建议大家都去看看最近正在播放的制胜纪录片，给自己打打鸡血，然后回来猛猛上站。  
-  归档：`articles/282-建军节打打鸡血-谷歌-6-大建站形态与-10-种美金变现管道全拆解-6610.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486610&idx=1&sn=c8cabe8cae02eb770c78e878fb888f0f&chksm=f0352a14c742a30221c1fbccc01b270a1355e8a6451be835ee155a5d0e5398e41723bd4438a7#rd
+  归档：`articles/283-建军节打打鸡血-谷歌-6-大建站形态与-10-种美金变现管道全拆解-6610.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486610&idx=1&sn=c8cabe8cae02eb770c78e878fb888f0f&chksm=f0352a14c742a30221c1fbccc01b270a1355e8a6451be835ee155a5d0e5398e41723bd4438a7#rd
 - 2026-07-18 · [Gmail 实现域名邮箱发邮件](https://kingdom7594.github.io/overseas-site-kb/article/2247486026.html) — 之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮…  
-  归档：`articles/278-Gmail-实现域名邮箱发邮件-6026.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486026&idx=1&sn=c0cc1bb007063be8fd63041e6b027d1e&chksm=c28d2e11f5faa7070e34696096bc778750924e8170f56a33ce9d692ecebab84adab89bca7197#rd
+  归档：`articles/279-Gmail-实现域名邮箱发邮件-6026.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486026&idx=1&sn=c0cc1bb007063be8fd63041e6b027d1e&chksm=c28d2e11f5faa7070e34696096bc778750924e8170f56a33ce9d692ecebab84adab89bca7197#rd
 - 2026-06-07 · [全栈框架TanStack使用体验](https://kingdom7594.github.io/overseas-site-kb/article/2247485876.html) — 前两天看见逗总分享shipany 的tanstack 版本也要发布了，网站测试的效果很好。  
-  归档：`articles/254-全栈框架TanStack使用体验-5876.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485876&idx=1&sn=9a7b46f1f1781b4517913a71900b0e63&chksm=c28d2deff5faa4f97b7712085eb98abd97cd38803141eb2510c141828181a604c56a980a5169#rd
+  归档：`articles/255-全栈框架TanStack使用体验-5876.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485876&idx=1&sn=9a7b46f1f1781b4517913a71900b0e63&chksm=c28d2deff5faa4f97b7712085eb98abd97cd38803141eb2510c141828181a604c56a980a5169#rd
 - 2026-06-01 · [cloudflare 自动化部署](https://kingdom7594.github.io/overseas-site-kb/article/2247485836.html) — 昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。  
-  归档：`articles/248-cloudflare-自动化部署-5836.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485836&idx=1&sn=a154a710fa24e974590be4dc6ce5964d&chksm=c28d2dd7f5faa4c1fc10d3d3aafbdc4cc3a662d3962d3829c48bee0be9a01080f7b6bbd4eacb#rd
+  归档：`articles/249-cloudflare-自动化部署-5836.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485836&idx=1&sn=a154a710fa24e974590be4dc6ce5964d&chksm=c28d2dd7f5faa4c1fc10d3d3aafbdc4cc3a662d3962d3829c48bee0be9a01080f7b6bbd4eacb#rd
 - 2026-05-13 · [分享遇到的3个vercel 账单暴涨的问题](https://kingdom7594.github.io/overseas-site-kb/article/2247485689.html) — 早上好，朋友们！ 最近群里vercel 有朋友账单爆炸，飙升到了400刀，想起自己之前也有2次账单异常情况增加的问题，今天就一起来分享这3次账单爆炸的问题。  
   归档：`articles/220-分享遇到的3个vercel-账单暴涨的问题-5689.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485689&idx=1&sn=db5b595a16c0d6401bffaa09306ab068&chksm=c28d2ca2f5faa5b435a7db86aa60057f55f6bf5761d956b3c7b4a136182f6d1957e19f687213#rd
 - 2026-05-09 · [Claude Code 真正的玩法，全在官方文档里](https://kingdom7594.github.io/overseas-site-kb/article/2247485662.html) — 最近有在想怎么更好的去用claude code，看了一些文档，然后发现自己好像忽视了官方的文档，我去看了官网文档后发现，有很多用法都是可以在开发中提效的。建议大家都去看看。  
@@ -574,11 +576,11 @@
 ## 数据分析（19 篇）
 
 - 2026-11-22 · [群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487796.html)（浅滩小虾米） — 昨天下午群里有朋友 @ 我，问数据埋点那些是怎么做的。  
-  归档：`articles/313-群友问我数据埋点是怎么做的-我把首单背后这套-三层埋点-摊开讲讲-7796.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487796&idx=1&sn=3635465bfdf8abb9a90e7b67694b5908&chksm=f03537b2c742bea42b26a02d9342dbae69b86ce8c4738956d0b009dafc94ffb60a8b05fd0c2f#rd
+  归档：`articles/314-群友问我数据埋点是怎么做的-我把首单背后这套-三层埋点-摊开讲讲-7796.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487796&idx=1&sn=3635465bfdf8abb9a90e7b67694b5908&chksm=f03537b2c742bea42b26a02d9342dbae69b86ce8c4738956d0b009dafc94ffb60a8b05fd0c2f#rd
 - 2026-08-30 · [别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486887.html)（浅滩小虾米） — 前两天群里面突然聊到了网站数据追踪相关的一些工具。  
-  归档：`articles/294-别只盯着-PV-和-UV-从-GA4-到-AI-引用-出海做站到底该统计什么-6887.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486887&idx=1&sn=9653af85a129c55abb314df9f2a6ab6e&chksm=f0352b21c742a2370b3e770a802f053d0226e8aa98e95b22ec80ef7cafc6a0a98109b009746d#rd
+  归档：`articles/295-别只盯着-PV-和-UV-从-GA4-到-AI-引用-出海做站到底该统计什么-6887.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486887&idx=1&sn=9653af85a129c55abb314df9f2a6ab6e&chksm=f0352b21c742a2370b3e770a802f053d0226e8aa98e95b22ec80ef7cafc6a0a98109b009746d#rd
 - 2026-06-03 · [通过 gsc api，让AI帮你分析数据](https://kingdom7594.github.io/overseas-site-kb/article/2247485849.html) — 之前分享过通过 google-analytics-mcp 可以让AI 帮你分析总结你网站的数据了，这里还差一个GSC 的数据，我们可以直接用GSC 的API 和结合AI 来分析对应的数据。  
-  归档：`articles/250-通过-gsc-api-让AI帮你分析数据-5849.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485849&idx=1&sn=a80cab22deb5b2e485de129b4e91cc8d&chksm=c28d2dc2f5faa4d418a3e0d7b56717af92f7701b604b00603c8023a236fe055b6b244ec1689a#rd
+  归档：`articles/251-通过-gsc-api-让AI帮你分析数据-5849.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485849&idx=1&sn=a80cab22deb5b2e485de129b4e91cc8d&chksm=c28d2dc2f5faa4d418a3e0d7b56717af92f7701b604b00603c8023a236fe055b6b244ec1689a#rd
 - 2026-05-30 · [clarity 看AI访问引用情况](https://kingdom7594.github.io/overseas-site-kb/article/2247485824.html) — 早上好，朋友们！  
   归档：`articles/245-clarity-看AI访问引用情况-5824.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485824&idx=1&sn=5cf173985bce2edbdb6a57b65bb49875&chksm=c28d2ddbf5faa4cd767b76258e6a1becddba4850e35a0b61d8cc3e5e1d1ba781035f9022cf07#rd
 - 2026-05-10 · [计算网站的获客成本](https://kingdom7594.github.io/overseas-site-kb/article/2247485668.html) — 网站出海是本质就是一门生意，做生意当然要算好各种成本，今天我们来分享一下网站出海的获客成本（CAC），可能很多朋友都没有认真计算过，我花多少钱会换来一个付费用户。  
@@ -615,19 +617,19 @@
 ## 案例与复盘（14 篇）
 
 - 2026-12-17 · [复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487983.html)（浅滩小虾米） — 昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。  
-  归档：`articles/320-复盘第一笔-20-刀大单-建了-API-Key-的-7-个人-5-个付了费-7983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487983&idx=1&sn=b2cce0aac301c7d23b0f9540c05d28c9&chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd
+  归档：`articles/321-复盘第一笔-20-刀大单-建了-API-Key-的-7-个人-5-个付了费-7983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487983&idx=1&sn=b2cce0aac301c7d23b0f9540c05d28c9&chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd
 - 2026-12-03 · [Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万](https://kingdom7594.github.io/overseas-site-kb/article/s5-2247483986.html)（技术刘出海记） — Raphael AI 是怎么拿到流量的 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万 综述报告｜数据截至 2026 年 11 月 26 日 ·刘小排，一位引起我注意的男人。不想说话，先看下面数据！  
-  归档：`articles/317-Raphael-AI-是怎么拿到流量的-一个独立开发者的免费-AI-生图站-如何-3986.md` · 原文：https://mp.weixin.qq.com/s/Li6-YRFFGUCSnsOPMg9i7A#rd
+  归档：`articles/318-Raphael-AI-是怎么拿到流量的-一个独立开发者的免费-AI-生图站-如何-3986.md` · 原文：https://mp.weixin.qq.com/s/Li6-YRFFGUCSnsOPMg9i7A#rd
 - 2026-09-28 · [从流量平台挖掘异常流量，学习别人的流量渠道打法](https://kingdom7594.github.io/overseas-site-kb/article/2247486207.html) — 早上好，朋友们！ 之前分享过taaft 获取流量，可以用同样的思路在其他平台去做类似的操作获取。但是会有个问题，就是去哪里找这样的平台，应该怎么去做。今天分享一下怎么去挖这些渠道和这些渠道的打法。  
-  归档：`articles/301-从流量平台挖掘异常流量-学习别人的流量渠道打法-6207.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486207&idx=1&sn=5b7bfc2d8d4476bc863943c83ce81418&chksm=c28d2ea4f5faa7b2c8d5b33993508c7f8486abd5ae3140c7ee8c0021dcca26a1e655b76d0a07#rd
+  归档：`articles/302-从流量平台挖掘异常流量-学习别人的流量渠道打法-6207.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486207&idx=1&sn=5b7bfc2d8d4476bc863943c83ce81418&chksm=c28d2ea4f5faa7b2c8d5b33993508c7f8486abd5ae3140c7ee8c0021dcca26a1e655b76d0a07#rd
 - 2026-09-20 · [贵阳游学感悟，执行力之外，还有细节和复盘](https://kingdom7594.github.io/overseas-site-kb/article/2247486200.html) — 最近参加了小龙哥组织贵阳的线下游学活动，收获很多。我发现很多大佬除了执行力很强外，在细节和复盘方面都做的很到位。个人感觉想要快点拿到结果也一定要在这些方面下功夫。  
-  归档：`articles/300-贵阳游学感悟-执行力之外-还有细节和复盘-6200.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486200&idx=1&sn=6883f0212ffbec145b7778cd5db924c5&chksm=c28d2ea3f5faa7b5adbbcd2c8488eb4ec98d20ac75b92a956ef12fc9f19515dd633976f0a863#rd
+  归档：`articles/301-贵阳游学感悟-执行力之外-还有细节和复盘-6200.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486200&idx=1&sn=6883f0212ffbec145b7778cd5db924c5&chksm=c28d2ea3f5faa7b5adbbcd2c8488eb4ec98d20ac75b92a956ef12fc9f19515dd633976f0a863#rd
 - 2026-09-14 · [我是如何使用taaft渠道获取到800+ 付费订单、16065美金收益的](https://kingdom7594.github.io/overseas-site-kb/article/2247486193.html) — 早上好，朋友们！ 今天分享一下我最早通过taaft 外链如何获取到 16065 美金的收益的操作细节，因为也不想太卷，这部分内容我也第一次开了付费阅读。  
-  归档：`articles/299-我是如何使用taaft渠道获取到800-付费订单-16065美金收益的-6193.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486193&idx=1&sn=7a795d5f99f9540f05a5c62ccd574d50&chksm=c28d2eaaf5faa7bccd7056997d21791a53d8cda0413dbeac32f45dfe6690fcd09ac9b8e61412#rd
+  归档：`articles/300-我是如何使用taaft渠道获取到800-付费订单-16065美金收益的-6193.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486193&idx=1&sn=7a795d5f99f9540f05a5c62ccd574d50&chksm=c28d2eaaf5faa7bccd7056997d21791a53d8cda0413dbeac32f45dfe6690fcd09ac9b8e61412#rd
 - 2026-07-02 · [从别人的晒收益找找财富密码](https://kingdom7594.github.io/overseas-site-kb/article/2247485959.html) — 昨天是月初，我发现 Marc Lou 每个月都会在推特上晒晒自己的收益，然后你点击view quotes 会发现很多人会引用他的帖子，晒自己的每个产品渠道的收益，从这些人筛的收益你就会发现一些可能的机会点，也可以发现和你处于同一个阶段的…  
-  归档：`articles/269-从别人的晒收益找找财富密码-5959.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485959&idx=1&sn=06282081b33f7b6129919d11af80b9db&chksm=c28d2e5cf5faa74a6589e6be1c6e0195ef44c128a88b803302f231c6d20a2984d0dcc375ec3f#rd
+  归档：`articles/270-从别人的晒收益找找财富密码-5959.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485959&idx=1&sn=06282081b33f7b6129919d11af80b9db&chksm=c28d2e5cf5faa74a6589e6be1c6e0195ef44c128a88b803302f231c6d20a2984d0dcc375ec3f#rd
 - 2026-06-24 · [创业者必读——如何拿下你的前10个客户？](https://kingdom7594.github.io/overseas-site-kb/article/s4-2247502491.html)（刘小排r） — 今天我反复学习了YC Startup School最新的视频《如何拿下你的前10个客户》。  
-  归档：`articles/265-创业者必读-如何拿下你的前10个客户-2491.md` · 原文：https://mp.weixin.qq.com/s/Hs-ErblvxYoNTKI9Y0u_iw#rd
+  归档：`articles/266-创业者必读-如何拿下你的前10个客户-2491.md` · 原文：https://mp.weixin.qq.com/s/Hs-ErblvxYoNTKI9Y0u_iw#rd
 - 2026-05-18 · [群友新站接连开单让我酸了！但我给首个 SaaS 站定的目标却是：只跑通流程，不求赚钱](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486066.html)（浅滩小虾米） — 又是一个美好的一周。  
   归档：`articles/229-群友新站接连开单让我酸了-但我给首个-SaaS-站定的目标却是-只跑通流程-不求-6066.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486066&idx=1&sn=ee7e56798df170cf351f6ac4d17a9bc2&chksm=f0352cf4c742a5e258436aed5ece34c8b07ec8399036843c9a7233cb657b4e11405397d3dc65#rd
 - 2026-04-07 · [分享5篇很有价值的复盘贴](https://kingdom7594.github.io/overseas-site-kb/article/2247485418.html) — 早上好，朋友们！ 今天分享几个在网站出海上都还取得不错成绩的大佬复盘贴。他们的复盘贴，我也都看过好几遍，很有共鸣，也有很多干货，有种常读常新的感觉。  
@@ -646,33 +648,33 @@
 ## 工具·心态·公告（28 篇）
 
 - 2026-12-16 · [哥飞年终大会的一些感悟](https://kingdom7594.github.io/overseas-site-kb/article/2247486290.html) · 公告/推广 — 最近参加完哥飞年终大会，收获还是蛮多的，也有很多朋友总结分享了这次大会的干货。  
-  归档：`articles/319-哥飞年终大会的一些感悟-6290.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486290&idx=1&sn=c4c8b03e2078ddee838204b6293199ba&chksm=c28d2f09f5faa61f5a805cdf4149773cbc73443aaa5c247ef887835f5335ab4d67154725f8ae#rd
+  归档：`articles/320-哥飞年终大会的一些感悟-6290.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486290&idx=1&sn=c4c8b03e2078ddee838204b6293199ba&chksm=c28d2f09f5faa61f5a805cdf4149773cbc73443aaa5c247ef887835f5335ab4d67154725f8ae#rd
 - 2026-11-11 · [哥飞出海社群怎么样，怎么用？](https://kingdom7594.github.io/overseas-site-kb/article/2247486272.html) · 公告/推广 — 最近哥飞社群双十一优惠，好多朋友也是趁着这个机会，通过我的邀请码进入了社群。  
-  归档：`articles/310-哥飞出海社群怎么样-怎么用-6272.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486272&idx=1&sn=7264a7fae7aae9cecd8b1f7ed4f0a85a&chksm=c28d2f1bf5faa60d8abf167b4ef2e02ad398794502bf4305a99859d5920190cd21377168a1a8#rd
+  归档：`articles/311-哥飞出海社群怎么样-怎么用-6272.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486272&idx=1&sn=7264a7fae7aae9cecd8b1f7ed4f0a85a&chksm=c28d2f1bf5faa60d8abf167b4ef2e02ad398794502bf4305a99859d5920190cd21377168a1a8#rd
 - 2026-11-01 · [出海社群双十一超低折扣，明年开始涨价了](https://kingdom7594.github.io/overseas-site-kb/article/2247486239.html) · 公告/推广 — 今天分享一下哥飞社群的双十一优惠，是限时7折，1820，明年也会涨价，价格变成5200，想要加入的朋友，现在是抄底的时候。  
-  归档：`articles/308-出海社群双十一超低折扣-明年开始涨价了-6239.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486239&idx=1&sn=e4ccf7041218175692f7102782bfc552&chksm=c28d2f44f5faa652a0c910e7b7c371fe55fc8bbf4da00fba49b863bebe10a0421d91bca4f3a8#rd
+  归档：`articles/309-出海社群双十一超低折扣-明年开始涨价了-6239.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486239&idx=1&sn=e4ccf7041218175692f7102782bfc552&chksm=c28d2f44f5faa652a0c910e7b7c371fe55fc8bbf4da00fba49b863bebe10a0421d91bca4f3a8#rd
 - 2026-09-30 · [一群满员、二群开闸！9 月出海做站与 AI 编排精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487357.html)（浅滩小虾米） — 又到月底最后一天咯，今天按例进行月底总结，此篇文章也会开启赞赏，如果觉得文章对你有一些小小的启发可以支持一波，还是那句话，一分也是爱。  
-  归档：`articles/302-一群满员-二群开闸-9-月出海做站与-AI-编排精选合集-7357.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487357&idx=1&sn=cd663399494c96fe79c7433e430f736e&chksm=f03529fbc742a0ed8b9fc51bfdeaa55de018f4d71e7fa9273960514c6ad7834d2358c48fd27d#rd
+  归档：`articles/303-一群满员-二群开闸-9-月出海做站与-AI-编排精选合集-7357.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487357&idx=1&sn=cd663399494c96fe79c7433e430f736e&chksm=f03529fbc742a0ed8b9fc51bfdeaa55de018f4d71e7fa9273960514c6ad7834d2358c48fd27d#rd
 - 2026-08-02 · [图片视频类产品的NSFW检测](https://kingdom7594.github.io/overseas-site-kb/article/2247486058.html) · 公告/推广 — 早上好，朋友们！ 最近有好几个朋友问我做图片、视频生成类的产品，是怎么做NSFW检测的，我是经历了3个阶段，我就来分享下我的经验。  
-  归档：`articles/283-图片视频类产品的NSFW检测-6058.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486058&idx=1&sn=d01731fce8fac1e54295c09bfee4a379&chksm=c28d2e31f5faa72712cc14e32a70f5e10e790cac17bda7691081810470dbeb8682d15fb93650#rd
+  归档：`articles/284-图片视频类产品的NSFW检测-6058.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486058&idx=1&sn=d01731fce8fac1e54295c09bfee4a379&chksm=c28d2e31f5faa72712cc14e32a70f5e10e790cac17bda7691081810470dbeb8682d15fb93650#rd
 - 2026-07-07 · [不再日更，但会多进行线下交流!](https://kingdom7594.github.io/overseas-site-kb/article/2247486001.html) — 最近我发现，网站出海能分享的理论内容，已经写得差不多了，接下来单纯在理论层面的选题会少很多。  
-  归档：`articles/274-不再日更-但会多进行线下交流-6001.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486001&idx=1&sn=08899959881f5bf6b4e930b15be14127&chksm=c28d2e6af5faa77c8e996c1cc93fbee066e3e7812d728966a974149338760ee576ed497e068f#rd
+  归档：`articles/275-不再日更-但会多进行线下交流-6001.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486001&idx=1&sn=08899959881f5bf6b4e930b15be14127&chksm=c28d2e6af5faa77c8e996c1cc93fbee066e3e7812d728966a974149338760ee576ed497e068f#rd
 - 2026-07-06 · [保持passion](https://kingdom7594.github.io/overseas-site-kb/article/2247485995.html) — 刚参加完哥飞老师年中分享会，从大家身上感受到了满满的passion，确实充满也是出海很重要的一环。  
-  归档：`articles/273-保持passion-5995.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485995&idx=1&sn=4ebcd30a24e049d9c2ef101efa70ab4a&chksm=c28d2e70f5faa766cfc7edb7c4f3a7f975946682ec6bdb5de741cec670fbd05666332eac888f#rd
+  归档：`articles/274-保持passion-5995.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485995&idx=1&sn=4ebcd30a24e049d9c2ef101efa70ab4a&chksm=c28d2e70f5faa766cfc7edb7c4f3a7f975946682ec6bdb5de741cec670fbd05666332eac888f#rd
 - 2026-07-04 · [哥飞老师的SEO神器](https://kingdom7594.github.io/overseas-site-kb/article/2247485983.html) · 公告/推广 — 早上好，朋友们！  
-  归档：`articles/271-哥飞老师的SEO神器-5983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485983&idx=1&sn=20d3115bdea7f390638da316a9e1d359&chksm=c28d2e44f5faa7529f07515ee729d4738fad8b86d67e4fdf1054138f9c5254dcf276880105d5#rd
+  归档：`articles/272-哥飞老师的SEO神器-5983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485983&idx=1&sn=20d3115bdea7f390638da316a9e1d359&chksm=c28d2e44f5faa7529f07515ee729d4738fad8b86d67e4fdf1054138f9c5254dcf276880105d5#rd
 - 2026-07-01 · [轻装上阵，重新出发](https://kingdom7594.github.io/overseas-site-kb/article/2247485953.html) — 刚刚结束了自驾游，也算是为自己的上半年画上了圆满的句号，接下来就是好好的冲刺下半年了。  
-  归档：`articles/268-轻装上阵-重新出发-5953.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485953&idx=1&sn=bf3e2f5a6840ba36ee6a7a1112417640&chksm=c28d2e5af5faa74c59ffac78312a0c8e40c6ff0b82cfc32f0c7c78fc58b82641ead47496b91d#rd
+  归档：`articles/269-轻装上阵-重新出发-5953.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485953&idx=1&sn=bf3e2f5a6840ba36ee6a7a1112417640&chksm=c28d2e5af5faa74c59ffac78312a0c8e40c6ff0b82cfc32f0c7c78fc58b82641ead47496b91d#rd
 - 2026-06-30 · [群友新站上线不知道干啥？我掏出压箱底的自学方案，顺便聊点扎心的大白话](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247486394.html)（浅滩小虾米） — 早上有群友私下问我，不知道上站之后要干什么，感觉就是网站上线之后没事儿做了。  
-  归档：`articles/267-群友新站上线不知道干啥-我掏出压箱底的自学方案-顺便聊点扎心的大白话-6394.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486394&idx=1&sn=43691c87faaf79b2b788e6679e0998e5&chksm=f0352d3cc742a42a7a5d816120c585fa5464c5fbb4046754a3787a3e8adaff4b58c88c18a8fc#rd
+  归档：`articles/268-群友新站上线不知道干啥-我掏出压箱底的自学方案-顺便聊点扎心的大白话-6394.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247486394&idx=1&sn=43691c87faaf79b2b788e6679e0998e5&chksm=f0352d3cc742a42a7a5d816120c585fa5464c5fbb4046754a3787a3e8adaff4b58c88c18a8fc#rd
 - 2026-06-17 · [人去自由了，网站还在上班](https://kingdom7594.github.io/overseas-site-kb/article/2247485940.html) — 自由职业“职业”了好一段时间，所以最近会“自由”一段时间，出去自驾游一圈，网站出海每日分享也会相应停更，7月1号恢复分享。  
-  归档：`articles/264-人去自由了-网站还在上班-5940.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485940&idx=1&sn=2c22dcb81a9c190ec5d10380b5f0ad5a&chksm=c28d2daff5faa4b96e0c489f65a3176d3fd479c4b0bd011f1c3b4a1b2079d993b121e1a6f9e2#rd
+  归档：`articles/265-人去自由了-网站还在上班-5940.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485940&idx=1&sn=2c22dcb81a9c190ec5d10380b5f0ad5a&chksm=c28d2daff5faa4b96e0c489f65a3176d3fd479c4b0bd011f1c3b4a1b2079d993b121e1a6f9e2#rd
 - 2026-06-10 · [从推广渠道找需求](https://kingdom7594.github.io/overseas-site-kb/article/2247485897.html) · 公告/推广 — 问大家一个问题，如果你现在有一个产品，用户留存也不错，ROI也跑正了，接下来你会怎么做？大家应该都会是：想办法去推广，把这个产品放大吧，所有我们逆向一下，推广渠道，其实也可以是你挖掘需求的地方。  
-  归档：`articles/257-从推广渠道找需求-5897.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485897&idx=1&sn=61d9c63d3a5c8aea9cd592067535367f&chksm=c28d2d92f5faa484b3a280f41f7c8febb6ea1bc621e754350cf221b9d27736d1875abfc0c4e6#rd
+  归档：`articles/258-从推广渠道找需求-5897.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485897&idx=1&sn=61d9c63d3a5c8aea9cd592067535367f&chksm=c28d2d92f5faa484b3a280f41f7c8febb6ea1bc621e754350cf221b9d27736d1875abfc0c4e6#rd
 - 2026-06-09 · [使用helio 组建自己的出海团队](https://kingdom7594.github.io/overseas-site-kb/article/2247485890.html) — 之前看到推上有朋友分享helio 这个产品。周末试了一下，感觉挺有意思的，给自己安排同事入职，也可以安排上日程，和上班一样AI定期沟通一些东西。用它把一些流程串联起来也挺方便的。今天就分享使用helio 组建自己的出海团队。  
-  归档：`articles/256-使用helio-组建自己的出海团队-5890.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485890&idx=1&sn=fd4087b7e06193e9e935a29e63835163&chksm=c28d2d99f5faa48ffc9915f39fdcba292fb8a56c937b2b79cbadeda01199c50c65329c32a0fd#rd
+  归档：`articles/257-使用helio-组建自己的出海团队-5890.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485890&idx=1&sn=fd4087b7e06193e9e935a29e63835163&chksm=c28d2d99f5faa48ffc9915f39fdcba292fb8a56c937b2b79cbadeda01199c50c65329c32a0fd#rd
 - 2026-06-02 · [最值得关注的网站出海X博主大合集](https://kingdom7594.github.io/overseas-site-kb/article/2247485842.html) — 之前推荐过网站出海相关的公众号和reddit，大家都挺喜欢的，今天来推荐一些专注于网站出海的中文推特账号，可以直接在推特上与这些大佬进行沟通交流。  
-  归档：`articles/249-最值得关注的网站出海X博主大合集-5842.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485842&idx=1&sn=f25771009735062a9f603c8e95f8f8b7&chksm=c28d2dc9f5faa4dfe625a2e2a29f05ef92ff41d52a362de101a7e49bfe1d5f94c7ec49e712bb#rd
+  归档：`articles/250-最值得关注的网站出海X博主大合集-5842.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485842&idx=1&sn=f25771009735062a9f603c8e95f8f8b7&chksm=c28d2dc9f5faa4dfe625a2e2a29f05ef92ff41d52a362de101a7e49bfe1d5f94c7ec49e712bb#rd
 - 2026-05-31 · [出海创业的熵减思维](https://kingdom7594.github.io/overseas-site-kb/article/2247485829.html) — 前两天看到群友分享的游戏站自动化上站，自己还是很有感触的，想到了之前自己看到的一个词“熵减”。大概意思就是：如果不主动对抗，事情只会越来越乱、越来越低效。出海创业也是一样，不主动去优化流程，琐事会把你的时间和精力全部吃掉。  
   归档：`articles/247-出海创业的熵减思维-5829.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485829&idx=1&sn=028663b6192f2907a310c7964d4bc6be&chksm=c28d2ddef5faa4c809586e23085b0d77d3cdc338fc7062b514aff8685858c984be5fcf933298#rd
 - 2026-05-26 · [AI 网站出海的学习路线](https://kingdom7594.github.io/overseas-site-kb/article/2247485789.html) — 很多朋友问过我一个问题，就是不知道怎么学习，各个阶段的学习目标应该是怎么样的。根据我个人的经验来分享一下这个路线吧，核心点还是在实践中学习。  
