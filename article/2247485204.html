@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a></div>
 <h1>年度会员为啥没给积分</h1>
-<div class="meta"><time>2026-03-16</time><span>·</span><a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="meta"><time>2026-03-16</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">产品与定价</span><span class="tag">SEO</span><span class="tag">订阅/付费</span></div>
 <div class="box"><h2>摘要</h2><p>今天来分享一下我年度会员没给积分的坑，我是1月份第一次出了年度会员，2月休息了一个月，在应该给用户赠送积分的时候，去看了一下，没有自动赠送，当时休息就手动赠送，打算后面修复一下。</p></div>
 <div class="box"><h2>要点</h2><ul><li>今天来分享一下我年度会员没给积分的坑，我是1月份第一次出了年度会员，2月休息了一个月，在应该给用户赠送积分的时候，去看了一下，没有自动赠送，当时休息就手动赠送…</li><li>这个问题其实就是自己没有设置每日定时任务，每天就没有触发积分的发放逻辑（积分过期逻辑也是类似的），其实在mksaas 的定时任务里面也写的很清楚，但是这部分以为…</li><li>那么怎么处理这个问题？</li><li>在ADVANCED 配置上请求凭证，设置一个账号密码，后续定时请求会带上这个账号密码，你的接口可以验证账号密码，避免任何人都可以请求你的积分发放接口。</li><li>在环境变量里面配置上 CRON_JOBS_USERNAME，CRON_JOBS_PASSWORD 就是第4步设置的账号密码，这个mksaas 预设的环境变量…</li></ul></div>
@@ -26,7 +26,7 @@
 <p>5、在环境变量里面配置上 CRON_JOBS_USERNAME，CRON_JOBS_PASSWORD 就是第4步设置的账号密码，这个mksaas 预设的环境变量。</p>
 <p>以上就是定时任务解决我年度用户没有发放积分的过程，除了发放积分定时任务也可以用到其他场景，比如，你想要每天定时抓取数据、定时清理过期数据、定时生成一下SEO内容等。这些不需要用户触发，系统自动在固定时间执行的任务，都可以用定时任务触发。</p></div></div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485204&amp;idx=1&amp;sn=b723e6c51f8f5776f6989308ce37b29f&amp;chksm=c28d234ff5faaa5943dffc65925cc313f83bfe307525d615b95492a7e79df8e1b406f3a9429d#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="2247486099.html"><span>开发产品前做一些价值判断</span><time>2026-08-14</time></a><a class="rel" href="2247486084.html"><span>解密网站 unlimited 不限量背后的秘密</span><time>2026-08-09</time></a><a class="rel" href="2247485935.html"><span>置身钉内对做产品思考</span><time>2026-06-16</time></a><a class="rel" href="2247485922.html"><span>做出产品不等于验证需求</span><time>2026-06-14</time></a><a class="rel" href="2247485882.html"><span>看看工具类出海APP 是怎么做的</span><time>2026-06-08</time></a><a class="rel" href="2247485854.html"><span>让用户先看到，再付费</span><time>2026-06-04</time></a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="2247486227.html"><span>梳理下最近新词出单的几个复盘</span><time>2026-10-25</time></a><a class="rel" href="2247486099.html"><span>开发产品前做一些价值判断</span><time>2026-08-14</time></a><a class="rel" href="2247486084.html"><span>解密网站 unlimited 不限量背后的秘密</span><time>2026-08-09</time></a><a class="rel" href="2247486008.html"><span>记录一次Reddit 广告投放</span><time>2026-07-10</time></a><a class="rel" href="2247485990.html"><span>如何通过竞品对比，获取SEO流量</span><time>2026-07-05</time></a></div>
 <div class="pager"><a href="2247485198.html">← 涨价策略</a><a href="2247485216.html" style="text-align:right">做好积分控制 →</a></div>
 </div></div>
 
