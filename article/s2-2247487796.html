@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲 · 网站出海知识库</title>
+<meta name="description" content="昨天下午群里有朋友 @ 我，问数据埋点那些是怎么做的。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a></div>
+<h1>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</h1>
+<div class="meta"><time>2026-11-22</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="tags"><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
+<div class="box"><h2>摘要</h2><p>昨天下午群里有朋友 @ 我，问数据埋点那些是怎么做的。</p></div>
+<div class="box"><h2>要点</h2><ul><li>适合我的，不一定适合你们，参考着改就行；</li><li>站点相关的信息我都隐去了，文中的函数名、事件名也做了简化，意思不变；</li><li>我的站跑在 Cloudflare 上，数据库是 D1（SQLite），不过这套思路跟技术栈关系不大。</li><li>GA4：看渠道、做漏斗探索，还能关联 GSC；</li><li>Clarity：看录屏回放和热力图，用户到底在页面上干了啥，一看便知；</li><li>Umami：不种 Cookie，不用弹同意横幅也能统计，拿来兜底。</li><li>只在线上正式域名加载。本地开发、预发环境一律不加载，不然自己调试的数据全混进去了。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>昨天下午群里有朋友 @ 我，问数据埋点那些是怎么做的。</p>
+<p>我当时回了一句“行，那就明天吧”，今天兑现。</p>
+<p>昨天那篇首单复盘里的漏斗、转化率、各渠道出了几单，这些数字都是从今天要讲的这套东西里跑出来的。</p>
+<p>提前说三点：</p>
+<ul>
+<li>适合我的，不一定适合你们，参考着改就行；</li>
+<li>站点相关的信息我都隐去了，文中的函数名、事件名也做了简化，意思不变；</li>
+<li>我的站跑在 Cloudflare 上，数据库是 D1（SQLite），不过这套思路跟技术栈关系不大。</li>
+</ul>
+<p>接下来就是正文：</p>
+<h4>01 先说结论：埋点不是装个 GA4 就完事</h4>
+<p>我一开始也以为，埋点就是把 GA4 的代码贴上去，然后等着看报表。</p>
+<p>真跑起来才发现，GA4 默认的报表只能告诉你“来了多少人”，很难告诉你“这个人卡在了哪一步”，更对不上“这一单是谁、从哪来的”。</p>
+<p>所以我现在是三层一起用：</p>
+<p>| 层 | 用什么 | 回答什么问题 |<br />
+| 第一层：第三方统计 | GA4、Clarity、Umami | 来了多少人、从哪来、在页面上怎么操作的 |<br />
+| 第二层：自己库里的业务事件 | 数据库里的一张事件表 | 每个用户走到了哪一步、在哪一步卡住了 |<br />
+| 第三层：首触归因 | 数据库里的一张归因表 | 这个注册、这笔付款，最开始是从哪个渠道来的 |</p>
+<p>整套东西有一个总原则：</p>
+<p><strong>服务端已经有的数据，就不要再埋点；浏览器只上报服务端看不到的事情。</strong></p>
+<p>注册、生成、发起结账、付款，这些在业务表里本来就有记录，直接查表就行，比埋点准多了。</p>
+<p>前端埋点会被广告拦截插件挡掉，网络不好也会丢。数据库里的订单不会丢。</p>
+<p>只有“用户点了下载”“某个弹窗展示了”“某个按钮被点了”这种只发生在页面上的事情，才需要浏览器来上报。</p>
+<h4>02 第一层：三个统计工具，业务代码只认一个函数</h4>
+<p>先说为什么要装三个，因为它们各管一摊：</p>
+<ul>
+<li>GA4：看渠道、做漏斗探索，还能关联 GSC；</li>
+<li>Clarity：看录屏回放和热力图，用户到底在页面上干了啥，一看便知；</li>
+<li>Umami：不种 Cookie，不用弹同意横幅也能统计，拿来兜底。</li>
+</ul>
+<p>装三个没问题，但千万别在业务代码里到处写三家的上报代码。</p>
+<p>我的做法是封装一个统一的函数，三家都从它这里走：</p>
+<pre><code>// 页面上所有埋点，只调这一个函数window.track=function (name, params) {  params = params || {};// GA4 和 Clarity 要等访客同意 Cookie，没同意之前先排队if (started) { gtag('event', name, params); clarity('event', name); }elseif (held) held.push([name, params]);// Umami 不种 Cookie，直接发；它的脚本还没加载完，也先排队if (window.umami) umami.track(name, params);else pending.push([name, params]);};
+</code></pre>
+<p>这样写，哪天想换工具、加工具，只改这一处就行。</p>
+<p>这个加载脚本是内联在每个页面 <code>&lt;head&gt;</code> 里的，里面有几个细节，都是后来一条条补上的：</p>
+<ul>
+<li>只在线上正式域名加载。本地开发、预发环境一律不加载，不然自己调试的数据全混进去了。</li>
+<li>分享页、管理后台，还有地址里带登录验证码、邀请 token 的页面，不加载任何统计。不然这些 token 会跟着页面地址一起发给第三方。</li>
+<li>Cookie 同意。欧洲经济区、英国、瑞士的访客，要先在横幅上点同意，GA4 和 Clarity 才启动；其他地区默认启动，但浏览器带了 GPC（全局隐私控制）信号的不启动。Umami 不种 Cookie，一直开着。</li>
+<li>访客还没做选择的时候，事件先排队，同意了再补发，拒绝了就直接丢掉。</li>
+<li>注册、登录成功的事件要“隔一页”上报。登录页完成之后立刻就跳走了，事件根本来不及发出去。所以我先把它记在 <code>sessionStorage</code> 里，等下一个页面打开再补报。</li>
+</ul>
+<p>GA4 后台我也做了几个设置，大家可以对照着检查一下自己的：</p>
+<ul>
+<li>把注册、两步生成、导出、购买这 5 个事件标成关键事件；</li>
+<li>建了 6 个事件级的自定义维度。不建的话，你上报的事件参数在报表里是看不到的；</li>
+<li>做了一个漏斗探索：访问 → 首页提交 → 注册 → 两步生成 → 导出 → 发起结账 → 购买；</li>
+<li>事件数据保留期从默认的 2 个月改成 14 个月；</li>
+<li>关联 GSC。</li>
+</ul>
+<h4>03 动手之前，先把自己人剔干净</h4>
+<p>这一条我昨天提过一嘴，今天说说具体怎么做的。</p>
+<p>浏览器这一侧：</p>
+<p>我约定了一个网址参数。团队的浏览器带着这个参数打开任意页面一次，这个浏览器就被标记成“内部”。</p>
+<p>之后 Umami 完全不统计它，GA4 会给它打上 <code>traffic_type=internal</code>，再用后台的内部流量过滤器滤掉。</p>
+<p>想取消的话，换个参数值再打开一次就行。</p>
+<p>数据库这一侧：</p>
+<p>漏斗脚本和后台报表，默认排除运营账号和测试账号的名单。</p>
+<p>昨天说的那 7 个测试账号，就是这么剔掉的。</p>
+<p><strong>这一步一定要在上线前做。</strong> 新站一天就那么几个访客，自己人点两下，数据就全歪了。</p>
+<h4>04 第二层：业务事件，我只用了一张表</h4>
+<p>这是我觉得最值得抄的一块。</p>
+<p>很多人一说自建埋点，就想到流水表：每点一次存一行。时间一长，表越来越大，查询也越来越慢。</p>
+<p>我没存流水，只存“谁、什么事、第一次什么时候、最近一次什么时候、一共几次”：</p>
+<pre><code>CREATE TABLEproduct_event (  user_id  TEXTNOT NULL,nameTEXTNOT NULL,            -- 事件名，用 CHECK 约束列白名单subjectTEXTNOT NULLDEFAULT'', -- 上下文，比如发生在哪个面板  first_at INTEGERNOT NULL,         -- 第一次发生的时间  last_at  INTEGERNOT NULL,         -- 最近一次发生的时间  count    INTEGERNOT NULLDEFAULT1,PRIMARY KEY (user_id, name, subject));-- 每次上报就是一条 upsertINSERT INTO product_event (user_id, name, subject, first_at, last_at, count)VALUES (?1, ?2, ?3, ?4, ?4, 1)ON CONFLICT (user_id, name, subject)DO UPDATESET last_at =max(last_at, excluded.last_at), count = count +1;
+</code></pre>
+<p>说几个设计上的考虑：</p>
+<ul>
+<li>行数最多就是“用户数 × 事件和上下文的组合数”，不会随着点击次数无限涨。我用的是免费额度的数据库，这一点很重要；</li>
+<li>事件名是白名单。数据库约束里列一遍，接口里再校验一遍，浏览器乱传的名字直接拒掉；</li>
+<li><code>subject</code> 只允许小写字母、数字和下划线，最长 40 个字符；</li>
+<li>不存 IP，不存用户的内容。账号删除的时候，事件跟着一起删。</li>
+</ul>
+<p>漏斗分析真正要的，其实就是“这个人有没有到过这一步、第一次是什么时候到的”，这张表完全够用。</p>
+<p>浏览器这边写业务事件的函数也只有一个，它包在前面那个 <code>track</code> 外面：调一次，同时发给第三方统计和自己的数据库。</p>
+<p>里面有两个小细节：</p>
+<ul>
+<li>“展示类”的事件，一个页面只报一次。不然页面每重新渲染一次就报一次，次数全是虚的；</li>
+<li>上报失败只打一行日志，绝对不能打断用户正在做的事情。</li>
+</ul>
+<p>现在这张表里一共 22 种事件，其中 20 种是浏览器报的，2 种是服务端自己写的。名字统一是“对象_动作”的格式，比如：</p>
+<ul>
+<li><code>export_downloaded</code>：下载了导出文件；</li>
+<li><code>credit_shortfall_shown</code>：出现了“积分不够”的提示；</li>
+<li><code>billing_view</code>：打开了付费页。</li>
+</ul>
+<p>有了这张表，再配上业务表，漏斗就能算了。</p>
+<p>我写了一个只读的脚本，按注册批次算 7 步：</p>
+<p>注册 → 验证邮箱 → 准备好素材 → 做出成品 → 导出 → 发起结账 → 付费。</p>
+<p>这 7 步里，大部分是从业务表里直接推出来的。只有“导出”和“上传自己的素材”这种只发生在页面上的动作，才用到事件表。</p>
+<p>脚本还会算每一步从注册算起的耗时，给出中位数和 P90。</p>
+<p>昨天文章里那张激活漏斗表，就是它跑出来的。</p>
+<p>另外，这个脚本可以直接对着线上库跑，也可以对着导出的离线快照跑。周报我都用快照，口径固定，回头复核也方便。</p>
+<h4>05 第三层：首触归因，一定要自己记一份</h4>
+<p>可能大家会问：渠道来源 GA4 里不是有么，干嘛还要自己记？</p>
+<p>两个原因。</p>
+<p>第一，GA4 默认给的是汇总数，再加上广告拦截和拒绝 Cookie 的访客，它很难告诉你“昨晚付款的这个用户，最开始是从哪来的”。</p>
+<p>第二，现在很多流量不带来源信息，在统计工具里全被算成了“直接访问”。AI 搜索来的流量尤其明显，下一节细说。</p>
+<p>我的做法分四步：</p>
+<ul>
+<li>访客第一次打开任意一个公开页面的时候，把来源域名、5 个 utm 参数、落地页路径、时间，存进浏览器的 <code>localStorage</code>。这时候只存不发。访客要是拒绝了 Cookie，这份也不存。</li>
+<li>注册成功之后，前端把这份数据提交给服务端，只提交一次。</li>
+<li>服务端只接受注册 24 小时以内的账号，而且每个账号只写一次。字段格式不对的直接置空，不报错。</li>
+<li>服务端把来源统一成渠道名：有 <code>utm_source</code> 就用它，没有就看来源域名。谷歌各个国家的域名都归到 google；<code>utm_source</code> 本身是个域名的，也走同一套映射。</li>
+</ul>
+<p>第 3 步里有一句话，我直接写进了代码注释：</p>
+<p>&gt; 归因永远不能挡住注册。</p>
+<p>埋点是辅助，它出了任何问题，都不能影响用户正常使用。</p>
+<p>这张归因表有什么用？</p>
+<ul>
+<li>每笔付款通知里直接带上渠道。昨天我能说出“第 2 单谷歌来的、第 3 单必应来的”，靠的就是它；</li>
+<li>漏斗可以按渠道切开看。不同渠道来的用户，付费意愿差得非常多，混在一起看只会被平均数骗。</li>
+</ul>
+<h4>06 ChatGPT 来的流量，差点全被算成“直接访问”</h4>
+<p>这个坑值得单独说一节。</p>
+<p>11 月 6 号 ChatGPT 的流量进来之后，我看自己库里的归因表：6 号、7 号两天 29 个注册，20 个来自 ChatGPT。</p>
+<p>但是打开 Umami 的来源报表，一个 ChatGPT 都没有，全躺在“直接访问”里面。</p>
+<p>好家伙，要不是自己记了一份归因，这波流量从哪来的，我可能到现在都蒙在鼓里。</p>
+<p>原因查下来很简单：</p>
+<p><strong>ChatGPT 给出的链接，点击过来是不带 Referer 的，只在网址后面加了一个 utm_source=chatgpt.com 。</strong></p>
+<p>统计工具拿不到来源页，自然就算成了直接访问。</p>
+<p>Umami 的统计脚本支持一个“发送前”的钩子，我就用它把来源补了回去。</p>
+<p>先定义钩子函数：</p>
+<pre><code>// 带了 AI 助手的 utm_source、又没有来源页的访问，把来源补成对应的站点window.fixAiReferrer=function (type, payload) {if (payload &amp;&amp;!payload.referrer &amp;&amp; payload.url) {var source = (newURL(payload.url, location.href).searchParams.get('utm_source') ||'').toLowerCase();if (/^(chatgpt|openai)(\.com)?$/.test(source)) payload.referrer ='https://chatgpt.com/';  }return payload;};
+</code></pre>
+<p>再加载统计脚本，把钩子的名字告诉它。顺序别反了，不然脚本先跑起来，会找不到这个函数：</p>
+<pre><code>&lt;script async src=&quot;https://你的统计域名/script.js&quot;  data-website-id=&quot;你的站点 ID&quot;  data-before-send=&quot;fixAiReferrer&quot;&gt;&lt;/script&gt;
+</code></pre>
+<p>我线上的版本把 10 个常见的 AI 助手都列进去了，写法一样，多加几行正则就行。</p>
+<p>我的 Umami 是自己部署的，所以在服务端也加了一层同样的兜底，这样其他站不用改前端代码也能生效。</p>
+<p>注意一点：这样改只对之后的数据生效，之前的老数据不会重新归类。</p>
+<p>顺带说两个自己部署 Umami 踩到的坑：</p>
+<ul>
+<li>部署在 Vercel 上的话，默认的 <code>*.vercel.app</code> 域名在国内是打不开的，国内访客一个都统计不到。要绑一个自己的子域名，而且子域名里别带 umami、stats、analytics 这类词，广告拦截列表专门盯着它们；</li>
+<li>把函数的运行区域调到跟数据库同一个区域。我调完之后，每次数据库查询省了大概 200 毫秒。</li>
+</ul>
+<h4>07 一个真实的例子：0 付费，到底卡在哪</h4>
+<p>光讲怎么搭没意思，说一个这套东西真正派上用场的例子。</p>
+<p>昨天复盘里提过一句“付费墙之前，埋点一定要先补齐”，今天把过程摊开。</p>
+<p>11 月 7 号我第一次盘数据：当天 17 个真实注册，0 付费。</p>
+<p>事件表里能看到不少“积分不够”的提示记录，我第一反应是：用户撞到付费墙了，嫌贵，没买。</p>
+<p>但细看时间就不对劲了。</p>
+<p>这些提示大多发生在注册后一两分钟，用户的免费积分几乎还没动过。</p>
+<p>说白了，他们不是积分花完了，而是一上来勾的选项太多，超出了手里的额度。</p>
+<p>那看到提示之后，他们有没有点购买？有没有去看价格？</p>
+<p>不知道。</p>
+<p>因为当时我只埋了“提示出现”这一个事件，后面的动作一个都没埋。</p>
+<p>于是 11 月 8 号，我把付费墙周围的事件一口气补齐了：</p>
+<p>| 事件 | 含义 |<br />
+| credit_shortfall_shown | “积分不够”的提示出现了。 subject 里区分两种情况：over 是选多了，short 是真不够 |<br />
+| credit_shortfall_buy_click | 在提示里点了购买 |<br />
+| credit_shortfall_more_click | 在提示里点了“获取更多积分” |<br />
+| credit_pack_dialog_open | 积分包弹窗打开了 |<br />
+| credit_pack_buy_click | 点了某个积分包。 subject 里带入口和包型 |<br />
+| billing_view | 打开了付费页 |<br />
+| upsell_shown | 导出成功之后的加购提示展示了 |</p>
+<p>补完再复查，这次是 11 月 6 号到 8 号的 41 个真实注册：</p>
+<ul>
+<li>14 个人碰到了“积分不够”；</li>
+<li>3 个人看过付费页；</li>
+<li>点购买的 0 个，打开积分包弹窗的 0 个；</li>
+<li>导出之后的加购提示，展示了 0 次。</li>
+</ul>
+<p>这批事件是跟新的提示文案一起上线的。上线之后碰到提示的有 5 个人，其中 3 个一个成品都没做就走了。</p>
+<p>不过最离谱的，还是最后那个 0。</p>
+<p>明明有用户下载了成品，加购提示却一次都没展示过。</p>
+<p>去查代码才发现，这个提示只接在了“导出”标签页上，而用户实际都是在预览页和作品详情页下载的。</p>
+<p><strong>一个展示次数为 0 的事件，本身就是一条 bug 报告。</strong></p>
+<p>然后我再拿着这些用户去 Clarity 里翻录屏。</p>
+<p>有一位用户，一口气勾了 6 个选项，超出了额度，生成按钮直接灰掉。他跑去翻帮助页，表单打开了又没提交，然后就走了。</p>
+<p>前前后后 12 分钟，成品一个都没做出来。</p>
+<p>另一位德国的用户，录屏是空的，因为他没点同意 Cookie，Clarity 压根没启动。</p>
+<p>最后是靠 Umami 那份不依赖 Cookie 的页面访问记录，把大致的卡点还原了出来：同样是免费积分一分没花，就因为选项勾多了被提示不够，转了几圈就离开了。</p>
+<p>你看，这就是为什么要留一个不依赖 Cookie 的统计兜底。</p>
+<p>事情到这里就清楚了：<strong>用户不是嫌贵，而是根本没走到价格那一步。</strong></p>
+<p>后面的修改，昨天那篇提过一部分：新用户默认只勾一个选项，旁边再放一个按钮，一键只勾当前额度够用的。</p>
+<p>今天再补一条：加购提示也挂到了所有能下载的入口上。</p>
+<p>这里面最大的教训是：</p>
+<p><strong>埋点要埋在“岔路口”上。</strong></p>
+<p>只埋“提示出现了”是不够的，提示之后用户能走的每一条岔路，购买、了解更多、关掉走人，都要有记录。</p>
+<p>不然你只知道有人没付钱，不知道他是看到价格没买，还是压根没看懂。</p>
+<p>这两种情况的解法完全相反，一个该调价格，一个该改交互。</p>
+<h4>08 再补两块：留存和付款通知</h4>
+<p>留存。</p>
+<p>我加了一张“活跃日”表，一个用户一天一行。</p>
+<ul>
+<li>用户打开应用的时候上报一次；之后切回这个标签页时，离上次上报超过 30 分钟，就再上报一次；</li>
+<li>当天创建过任务，或者下载过东西，就标记成“今天做了东西”。光打开看一眼，和真的动手做了，是两回事。</li>
+</ul>
+<p>后台有一个留存页：</p>
+<ul>
+<li>按来过 1 天、2 天、3 天、4 天以上分桶；</li>
+<li>按注册周看次日、7 日、30 日的回访率。</li>
+</ul>
+<p>这里有一个容易算错的地方：<strong>窗口还没走完的用户，不能算进分母。</strong></p>
+<p>注册还不满 7 天的人，本来就不可能有“第 7 天回访”，把他们算进去，留存率会被白白拉低。</p>
+<p>另外，这张表是 11 月 8 号才加的，之前的历史数据是根据其他记录估算着回填的。我给这些行单独打了“估算”的标记，免得以后自己把它当成真数据。</p>
+<p>付款通知。</p>
+<p>昨天说过，付款通知是推到飞书的，这里补一下做法：</p>
+<ul>
+<li>用定时任务去读数据库里已经入账的付款记录，再推送出去。支付回调那条链路我一行都没动，通知出了问题也影响不到收款；</li>
+<li>通知里带着金额、套餐、渠道来源、注册到付款隔了多久、这是全站第几笔；</li>
+<li>最后一行放的是订单号或者用户 ID，拿去后台一搜就能找到，不放链接，这样截图发群里不会露出域名，嘿嘿。</li>
+</ul>
+<h4>09 踩过的坑，列个清单</h4>
+<ul>
+<li>一个事件只表达一个意思。我站里有一套新手任务和等级，“导出”那个事件正好挂着其中一个任务。普通下载要是图省事复用它，一触发，用户就直接升到 4 级了。</li>
+<li>事件名白名单写在数据库约束里，上线顺序就必须是：先跑数据库迁移，再部署代码。顺序反了，新事件会全部写入失败。</li>
+<li>转化入口要挂在用户真实会走的每一条路径上。上线之后第一件事，就是去查展示次数是不是 0。</li>
+<li>需要 Cookie 同意的地区，录屏和 GA4 都可能是空的，一定要留一个无 Cookie 的统计兜底。</li>
+<li>代码里有埋点，不等于数据真的进了报表。每批埋点上线，我都会先在本地跑一遍端到端验收（付费墙那批是 35 项检查），上线后再用自己的账号触发一次，去库里看那一行有没有写进去。</li>
+<li>样本小的时候别急着下结论。41 个注册 0 付费，按 1% 到 3% 的转化率算，预期本来也就 0.4 到 1.2 单，这在统计上并不算异常。那时候去改价格，纯属瞎折腾。</li>
+</ul>
+<h4>10 想抄作业？按这个顺序来</h4>
+<ul>
+<li>装上 GA4、Clarity，再加一个无 Cookie 的统计，封装成一个上报函数；</li>
+<li>把自己人的浏览器和账号剔掉；</li>
+<li>注册的时候，把首触来源记进自己的数据库；</li>
+<li>把核心流程列成 5 到 7 步。能从业务表查出来的直接查表，查不出来的才埋点；</li>
+<li>在付费墙的每个岔路口，都埋上“展示”和“点击”；</li>
+<li>每周固定跑一次漏斗，看哪一步掉得最多，再去翻那一步的录屏。</li>
+</ul>
+<p>不用一口气全做完。</p>
+<p>我自己也是从 10 月 20 号的一张表、一个事件开始，踩一次坑补一块，一个月下来才长成现在这样的。</p>
+<p>写到这里回头看，埋点这件事其实没啥高深的技术。</p>
+<p>难的是想清楚你到底要回答什么问题。</p>
+<p>一上来埋几十上百个事件，最后一个都不看，那是在假装勤奋。</p>
+<p>我现在的习惯是反过来：先有问题，再有埋点。“用户为什么不付钱”这个问题答不上来了，就去补能回答它的那几个事件。</p>
+<p>还是那句话，适合我的，不一定适合你，参考着改就行。</p>
+<p>好咯，今天就啰嗦到这里啦，我们明天见。</p>
+<p>往期推荐</p>
+<p>01<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a> ›</p>
+<p>02<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
+<p>03<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
+<p>合集推荐</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
+<p>END</p>
+<p>感谢你读到最后，帮我点个<strong>“赞”</strong>+<strong>“推荐”</strong>，并<strong>“分享”</strong>给更多人吧。</p>
+<p>关于作者 · 小虾米</p>
+<p>35+ 游戏前端主程 · 独立开发者</p>
+<p>我是小虾米。一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。</p>
+<p>现在，我是一名<strong>“白班搞主业，晚上搞事业”</strong>的独立开发者。</p>
+<p>这里记录的，是我用AI和代码，“两条腿走路”，最终实现工作自由的全过程。</p>
+<p>关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛 👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487796&amp;idx=1&amp;sn=3635465bfdf8abb9a90e7b67694b5908&amp;chksm=f03537b2c742bea42b26a02d9342dbae69b86ce8c4738956d0b009dafc94ffb60a8b05fd0c2f#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s2-2247486887.html"><span>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</span><time>2026-08-30</time></a><a class="rel" href="2247485849.html"><span>通过 gsc api，让AI帮你分析数据</span><time>2026-06-03</time></a><a class="rel" href="2247485824.html"><span>clarity 看AI访问引用情况</span><time>2026-05-30</time></a><a class="rel" href="2247485668.html"><span>计算网站的获客成本</span><time>2026-05-10</time></a><a class="rel" href="2247485479.html"><span>clarity API获取分析网站数据</span><time>2026-04-15</time></a><a class="rel" href="2247485270.html"><span></span><time>2026-03-22</time></a></div>
+<div class="pager"><a href="2247486284.html">← 让 AI 每天帮我盯 SERP，新站一冒头当天就知道</a><a href="s2-2247487858.html" style="text-align:right">订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集 →</a></div>
+</div></div>
+
+</body>
+</html>

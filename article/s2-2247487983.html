@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费 · 网站出海知识库</title>
+<meta name="description" content="昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a></div>
+<h1>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</h1>
+<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+<div class="box"><h2>摘要</h2><p>昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。</p></div>
+<div class="box"><h2>要点</h2><ul><li>从必应搜索进首页，43 秒就用 Google 一键登录完成了注册；</li><li>注册完不到 2 分钟，他没急着在网页里生图，而是直接点进 Integrations 页面，建了一把带写权限的 API Key；</li><li>过了大概 9 分钟，他的 AI 客户端通过 MCP 连上了我的服务端，先调了一遍 get_account 查余额和报价；</li><li>接着让 AI 帮他生成了 4 张候选图，一张高画质成品都还没跑，就直接点进账单页停留 71 秒，跳过 5 刀和月付订阅，用 Stripe Link 不到 90 秒买下了 20 刀的 450 积分包。</li><li>前面 4 张候选图花了 4 分（因为 2 并发上限，默认的 4 张候选还被拆成了 2+2 两轮）；</li><li>接着 2 条高画质任务花了 40 分，24 小时累计已经到了 44 分；</li><li>第 3 条再要 20 分，44 + 20 = 64 &gt; 50，直接触发 429 拦截。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。</p>
+<p>之前出过的积分包清一色都是 5 刀试水装，<strong>这一单直接破了 20 刀大额积分包的零</strong>。</p>
+<p>虽然 20 刀放到各位万刀大佬眼里连顿烧烤都不够，但对我这种刚跑出十几笔付费的草根站长来说，第一笔大包总归是个好兆头。</p>
+<p>本来我就想顺手复盘一下，这哥们是从哪儿来的、为啥跳过 5 刀直接买 20 刀。</p>
+<p>结果顺着数据库日志把他的路径一步一步扒完，我整个人直接清醒了。</p>
+<p>转化规律是扒出来一个，还顺带揪出两个<strong>刚收完人家钱，就把人家拦在门外的坑</strong> Orz。</p>
+<h4>01 注册不到 20 分钟买下 20 刀，他压根没在网页里生过图</h4>
+<p>先看这位美国老哥的转化路径，快得有点离谱：</p>
+<ul>
+<li>从必应搜索进首页，<strong>43 秒</strong>就用 Google 一键登录完成了注册；</li>
+<li>注册完不到 2 分钟，他没急着在网页里生图，而是直接点进 Integrations 页面，建了一把带写权限的 API Key；</li>
+<li>过了大概 9 分钟，他的 AI 客户端通过 <strong>MCP</strong> 连上了我的服务端，先调了一遍 <code>get_account</code> 查余额和报价；</li>
+<li>接着让 AI 帮他生成了 4 张候选图，<strong>一张高画质成品都还没跑，就直接点进账单页停留 71 秒，跳过 5 刀和月付订阅，用 Stripe Link 不到 90 秒买下了 20 刀的 450 积分包</strong>。</li>
+</ul>
+<p>为啥这么干脆？</p>
+<p>我换位想了一下。</p>
+<p><code>get_account</code> 返回了各档报价，我的 MCP 服务端说明里也写得很清楚：免费积分只能跑标准画质，高画质的生成任务一条 20 积分，只能用付费积分。</p>
+<p>我猜他一上来就打算批量跑一整套成品，5 刀的 100 积分根本不够造，又不想被月付绑住，20 刀的一次性大包刚好卡在他的需求点上。</p>
+<p>扒到这里，我顺手拉了一下全站的数据。</p>
+<p>不拉不知道，一拉直接把我整精神了：</p>
+<p>| 用户群体 | 人数 | 付费人数 | 付费转化率 |<br />
+| 全站自然外部注册 | 925 | 14 | 1.5% |<br />
+| 创建过 API Key 的外部用户 | 7 | 5 | 71.4% |</p>
+<p><strong>925 个外部注册里，只有 7 个人创建过 API Key，结果这里面有 5 个人付了费，占了全站付费人数的 35.7%。</strong></p>
+<p>全站第一笔 12 刀月付，加上昨天这第一笔 20 刀大包，都在这 5 个人里头。</p>
+<p>不过得说清楚：第一笔 12 刀月付那位，是先付的费、后建的 API Key。</p>
+<p>所以这不是“建了 Key 就会付费”，更像是愿意折腾 API 的，本来就是最认真的那批用户。</p>
+<p>而且 7 个人还是小样本，我不会拿这点数据下死结论，说必应渠道多牛，或者 20 刀包多好卖。</p>
+<p>但 7 个里有 5 个掏了真金白银，这群人我是得重点盯着了。</p>
+<p>&gt; 以前做独立站，我们天天盯着落地页首屏怎么改、按钮颜色怎么调，差点忘了 AI 编程时代的一个现实：你的高客单用户，可能根本不想在浏览器里点来点去，他只想让自己的 Claude Code、Cursor 或者 Codex 挂上你的 MCP，替他把活干完。</p>
+<h4>02 刚买完 450 积分，第 3 个任务就被我自己拦死了</h4>
+<p>如果复盘只看到“成交了 20 刀”，那基本等于白看。</p>
+<p>接着顺着这哥们前后一共 156 条 API 调用日志往下翻，我心里直接咯噔一下。</p>
+<p>他付完钱拿到 450 积分，再加上解锁的欢迎积分和原本剩下的免费积分，账户里躺着将近 480 分，立马让 AI 并行跑了 2 条高画质任务（每条 20 分），第一条顺顺利利导出了成品包。</p>
+<p>结果紧接着 AI 帮他提交第 3 条和第 4 条的时候，全停了。库里只多出来两条孤零零的草稿记录，压根没生成任务。</p>
+<p>为啥？</p>
+<p>一查代码，全撞在我自己上线时埋的护栏上了 Orz。</p>
+<p>当初为了防止有人的 AI Agent 写个死循环，半夜把积分池子烧穿，我在后端给所有 API Key 焊死了一条硬规矩：<strong>最多 2 个并发任务，24 小时最多花 50 积分</strong>。</p>
+<p>算一下账你就知道有多离谱了：</p>
+<ul>
+<li>前面 4 张候选图花了 4 分（因为 2 并发上限，默认的 4 张候选还被拆成了 2+2 两轮）；</li>
+<li>接着 2 条高画质任务花了 40 分，24 小时累计已经到了 44 分；</li>
+<li>第 3 条再要 20 分，<code>44 + 20 = 64 &gt; 50</code>，直接触发 <code>429</code> 拦截。</li>
+</ul>
+<p><strong>人家刚花 20 刀买了 450 积分，结果只花了 44 分，接下来 24 小时内，MCP 这条路上一条高画质任务都跑不了。</strong></p>
+<p>更难绷的是第二个坑。</p>
+<p>他第 2 条任务的后处理在服务端一共跑了 5 分 31 秒。</p>
+<p>他的 AI 客户端隔几秒来查一次状态，连续轮询了 36 次，查到第 4 分 50 秒的时候，估计以为卡死了，自己放弃了。</p>
+<p>结果 <strong>41 秒之后</strong>，我的服务端其实已经稳稳跑完了。</p>
+<p>白白错过了终点线，就差最后几十秒。</p>
+<h4>03 当天微创改造，还被 AI 评审揪出两个更阴的坑</h4>
+<p>发现问题就别当等等党，坑都摆在眼前了，下午扒完日志直接动手改，晚上七点半推上了生产。</p>
+<p>这次主要落了四件事，全都是后端微创，零数据库迁移，也没碰前端任何页面：</p>
+<ul>
+<li><strong>API Key 护栏按免费和付费分级</strong>。免费工作区照旧严防死守 <code>2 并发 / 50 积分</code>，付费工作区直接提到 <strong>4 并发 / 300 积分</strong>。这样默认 4 张候选一次就能跑满，连续跑十几条高画质任务也不会撞墙；顺手把当前剩余额度也吐进 <code>get_account</code>，让 Agent 一上来就心里有数。</li>
+<li><strong>拦截前置 + 清理孤儿数据</strong>。以前是先往数据库里写指针和草稿，最后提交任务才查 24 小时限额，一撞墙就留一堆垃圾草稿。现在把精确的预估积分提前到写草稿之前做预检，同时补了并发抢占时的孤儿清理。</li>
+<li><strong>长任务给退避间隔和实时进度</strong>。导出接口在各个处理阶段都返回明确的 <code>poll_after_seconds</code>（最耗时的那一步给 15 秒间隔）和耗时预期，还把当前处理到第几项、一共几项直接返回给 Agent。AI 看到进度在往上涨，应该就不会傻傻高频乱刷，也不至于在终点前 40 秒提前放弃了。</li>
+<li><strong>过两轮独立代码评审再上线</strong>。因为动到了计费限流和并发写路径，改完后我专门派 Codex 做了两轮只读代码评审。别说，真给我抓出两个差点漏掉的硬伤：</li>
+</ul>
+<p>把这两轮找出的问题全修完，补齐单元测试、D1 集成测试和 <code>EXPLAIN QUERY PLAN</code> 零全表扫描校验，然后按老规矩先上 Staging 验探针、核实生产在途任务为 0，再推的生产。</p>
+<h4>04 上线之后，我给这位老哥发了封纯文本邮件</h4>
+<p>代码在生产环境验收通过后，我给这位老哥发了一封极简的纯文本邮件，没塞追踪链接，也没搞营销话术。</p>
+<p>就老老实实说了三件事：</p>
+<ul>
+<li>谢谢买了 450 积分包，我们发现他的 API Key 在跑完两条任务后，撞上了 50 积分的 24 小时保护上限，这对付费用户太紧了；</li>
+<li>现在已经把付费工作区的 API Key 上限提到了 <strong>300 积分 / 24 小时</strong>、<strong>4 并发任务</strong>，顺手修了限流留孤儿草稿和长任务缺进度提示的问题；</li>
+<li>他之前那条没等到结果的任务，其实已经在服务端跑完了，用原来的参数再调一次导出就能直接复用结果进入打包，碰到任何问题直接回邮件就行。</li>
+</ul>
+<p>发邮件前还专门跑了一轮只读的发布前评审，把第一版里“也可以去网页端直接导出”这句实际会碰壁的引导删了，又把复用结果要用原参数这个条件写清楚，确认每一句都能对上真实代码和日志，才点的发送。</p>
+<h4>05 写在最后</h4>
+<p>折腾完这一圈，我自己最大的感触有两点。</p>
+<p><strong>第一，给人类做产品要盯注册和支付漏斗，给 AI Agent 做 MCP 接口，一样要盯“Agent 漏斗”。</strong></p>
+<p>人类看到报错，还会切回网页端找客服；AI Agent 撞上一次莫名其妙的限流，或者轮询几十次看不到进度，它可能直接跟用户汇报“这个工具用不了”，然后转头就给用户推荐别家了。</p>
+<p><strong>第二，早期独立站最值钱的，不是多发几篇吹牛文章，而是把每一笔真实付费背后的卡点挖透。</strong></p>
+<p>单看入账截图爽 5 分钟很容易，难的是顺着这 20 刀往日志深处钻，把那些“本来能花掉 450 分、结果 44 分就被自己拦住”的蠢问题当天修掉。</p>
+<p>机器能帮你写代码、跑测试、做评审，但<strong>愿不愿意盯着真实用户的每一条报错去抠细节，还是得靠人自己</strong>。</p>
+<p>同志们，路是一步一步踩实的，继续干就完事儿了。</p>
+<p>好咯，今天就到这里啦，我们明天见。</p>
+<p>往期推荐</p>
+<p>01<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487894&amp;idx=1&amp;sn=fc5ef2c7fa22fd248cbbbeec5a6fd1b2&amp;scene=21#wechat_redirect">自动化外链 2.0：7288 条渠道筛掉七成，我把整套系统重做成了 AI 一键安装的“傻瓜包”</a> ›</p>
+<p>02<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
+<p>03<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
+<p>合集推荐</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
+<p>END</p>
+<p>感谢你读到最后，觉得有参考价值，顺手点个<strong>“赞”</strong>+<strong>“推荐”</strong>，转给同样在折腾的朋友。</p>
+<p>关于作者 · 浅水虾</p>
+<p>14年游戏前端 · 出海独立开发 · AI 工程</p>
+<p>我是浅水虾，Base 广州。14 年游戏前端出身，2025 年转型全栈做 <strong>Web 出海工具站与 AI SaaS</strong>，目前已跑通从 0 到 1 破冰出单。</p>
+<p>日常折腾多 Agent 工程工作流，维护开源项目 <strong>ShrimpReel</strong> 与 <strong>Shoal</strong>，业余也用 Godot 搓自己的独立游戏原型。</p>
+<p>这个号坚持日更，不追空泛热点，只把出海建站、Cloudflare 排坑和 AI 编程里亲手踩过的真坑摊开写。</p>
+<p>朝着深海出发的浅水虾，走慢点没关系，方向不偏就行。</p>
+<p>都看到这里了，点下方名片一起折腾 👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487983&amp;idx=1&amp;sn=b2cce0aac301c7d23b0f9540c05d28c9&amp;chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="2247486207.html"><span>从流量平台挖掘异常流量，学习别人的流量渠道打法</span><time>2026-09-28</time></a><a class="rel" href="2247486200.html"><span>贵阳游学感悟，执行力之外，还有细节和复盘</span><time>2026-09-20</time></a><a class="rel" href="2247486193.html"><span>我是如何使用taaft渠道获取到800+ 付费订单、16065美金收益的</span><time>2026-09-14</time></a><a class="rel" href="2247485959.html"><span>从别人的晒收益找找财富密码</span><time>2026-07-02</time></a><a class="rel" href="s2-2247486066.html"><span>群友新站接连开单让我酸了！但我给首个 SaaS 站定的目标却是：只跑通流程，不求赚钱</span><time>2026-05-18</time></a><a class="rel" href="2247485418.html"><span>分享5篇很有价值的复盘贴</span><time>2026-04-07</time></a></div>
+<div class="pager"><a href="2247486290.html">← 哥飞年终大会的一些感悟</a><span></span></div>
+</div></div>
+
+</body>
+</html>

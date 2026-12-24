@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？ · 网站出海知识库</title>
+<meta name="description" content="前两天群里面突然聊到了网站数据追踪相关的一些工具。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a></div>
+<h1>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</h1>
+<div class="meta"><time>2026-08-30</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">GEO/AI 流量</span></div>
+<div class="box"><h2>摘要</h2><p>前两天群里面突然聊到了网站数据追踪相关的一些工具。</p></div>
+<div class="box"><h2>要点</h2><ul><li>打开页面，是一个事件。</li><li>点击按钮，是一个事件。</li><li>下载文件，是一个事件。</li><li>注册，是一个事件。</li><li>购买，也是一个事件。</li><li>注册按钮明明就在这里，为什么没人点？</li><li>页面明明设计得挺好，为什么用户看到一半就走了？</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>前两天群里面突然聊到了网站数据追踪相关的一些工具。</p>
+<p>说实话，我本来没打算聊这个，因为在我看来，这些都是做网站最基础的东西。</p>
+<p>结果聊着聊着我才发现，好多人竟然不知道一些比较常见的数据统计工具。</p>
+<p>好家伙，看来还是有必要简单唠一下。</p>
+<p>不过今天我不会去讲具体怎么接入，这种事情现在直接问 AI 就行了。</p>
+<p>毕竟你网站都可以让 AI 帮你开发，接个统计工具还需要自己手搓嘛。</p>
+<p>今天主要聊一个更重要的问题：<strong>现在做一个网站，到底应该统计什么？</strong></p>
+<h3>01 别只盯着 PV/UV：GA4 把行为变成了 Event</h3>
+<p>先说第一个，也是我认为应该优先接入的：Google Analytics，也就是 GA4。</p>
+<p>一个网站上线以后，你首先得知道：到底有没有人在访问？来了多少人？从哪里来的？看了哪些页面？做了什么？</p>
+<p>以前我们讲网站统计，基本就是：PV、UV。一天来了多少人，一个月来了多少人，完事。</p>
+<p>但现在已经不是这个玩法了。</p>
+<p>GA4 最大的变化之一，就是开始把用户在网站上的各种行为，抽象成 Event，也就是事件。</p>
+<p>比如：</p>
+<ul>
+<li>打开页面，是一个事件。</li>
+<li>点击按钮，是一个事件。</li>
+<li>下载文件，是一个事件。</li>
+<li>注册，是一个事件。</li>
+<li>购买，也是一个事件。</li>
+</ul>
+<p>所以网站数据统计开始从“来了多少人？”，慢慢变成“这些人来了以后，到底做了什么？”</p>
+<p>这一步其实非常重要。</p>
+<h3>02 用户到底有没有真用？事件漏斗见真章</h3>
+<p>GA4 解决了“发生了什么”。</p>
+<p>举个简单的例子。</p>
+<p>假设你做了一个 AI 工具，首页有三个按钮：</p>
+<p>●●●CODE</p>
+<pre><code>开始使用登录购买会员
+</code></pre>
+<p>以前你可能只知道：</p>
+<p>●●●CODE</p>
+<pre><code>首页 PV：10000UV：8000
+</code></pre>
+<p>看起来还不错。但这两个数字其实没告诉你太多东西。</p>
+<p>如果开始统计 Event，你就可以看到：</p>
+<p>●●●CODE</p>
+<pre><code>点击开始使用：6000点击登录：1500点击购买会员：800
+</code></pre>
+<p>再往后统计：</p>
+<p>●●●CODE</p>
+<pre><code>开始使用↓创建项目↓第一次生成↓保存结果↓购买会员
+</code></pre>
+<p>这个时候，你才真正开始知道：用户到底有没有使用你的产品。</p>
+<p>所以我现在看网站数据，已经很少只盯着 PV 和 UV 了。</p>
+<p><strong>PV、UV 只是门票，Event 才开始进入正题</strong>。</p>
+<h3>03 GA4 + Clarity：看清用户为什么跳出</h3>
+<p>但是光知道“发生了什么”还不够。</p>
+<p>可能大家会问：知道用户点击了按钮，那又怎么样？</p>
+<p>说白了，GA4 告诉你的是：发生了什么。</p>
+<p>但有时候我们真正想知道的是：用户为什么这么做？</p>
+<p>比如：</p>
+<ul>
+<li>注册按钮明明就在这里，为什么没人点？</li>
+<li>页面明明设计得挺好，为什么用户看到一半就走了？</li>
+<li>我最重要的内容放在页面下面，用户到底有没有看到？</li>
+</ul>
+<p>这个时候，我一般会想到：Microsoft Clarity。</p>
+<p>Clarity 最有意思的地方，就是它可以直接让你看到用户怎么操作页面。</p>
+<p>Heatmap、Session Recording、Click Map、Scroll Map。</p>
+<p>这些东西以前需要专门做用户行为分析，现在已经非常容易用了。</p>
+<p>所以我一直觉得：<strong>GA4 + Clarity，是普通网站非常舒服的一套黄金组合</strong>。</p>
+<p>GA4 告诉你这个按钮被点击了 1000 次，Clarity 则让你看到这 1000 个人到底是怎么点的。</p>
+<p>有时候看完录屏，你会直接沉默。</p>
+<p>因为你以为用户会这么用，实际上用户根本不这么用。啊这。</p>
+<h3>04 搞 SaaS 和工具站必备：PostHog 产品分析</h3>
+<p>如果你做的只是一个博客或者展示型网站，到这里其实已经够用了。</p>
+<p>但如果你做的是 SaaS、AI 工具、在线游戏平台，情况就不一样了。</p>
+<p>你真正关心的可能是：</p>
+<p>●●●CODE</p>
+<pre><code>注册↓创建项目↓使用核心功能↓完成第一次有效操作↓回来继续使用↓付费
+</code></pre>
+<p>这时候，你关心的已经不是“今天来了多少人？”，而是这些用户有没有真正把产品用起来。</p>
+<p>这就是 Product Analytics，产品分析。</p>
+<p>这个领域比较常见的工具有：PostHog、Amplitude、Mixpanel、Heap。</p>
+<p>其中我个人觉得程序员尤其值得了解一下：PostHog。</p>
+<p>因为它已经不只是网站统计了。</p>
+<p>Event、Funnel、Retention、User Path、Session Replay、Feature Flags、A/B Testing，这些东西基本都串起来了。</p>
+<p>比如：</p>
+<p>●●●CODE</p>
+<pre><code>10000 人注册↓7200 人完成第一次使用↓3400 人完成第二次使用↓1000 人使用核心功能↓120 人付费
+</code></pre>
+<p>这时候你终于可以开始问：到底是哪一步出了问题？</p>
+<p>是获客不行？是注册页面不行？是产品第一次使用太复杂？还是核心功能本身就没吸引力？</p>
+<p>这就比“今天有 12000 UV”有用多了。</p>
+<h3>05 真实用户监控（RUM）：别让“卡慢”偷走转化</h3>
+<p>再往下，还有一个很多人容易忽略的东西：网站到底快不快？</p>
+<p>这也是数据，而且是非常重要的数据。</p>
+<p>你自己电脑打开网站：0.5 秒。</p>
+<p>不代表用户也是 0.5 秒。可能有人 1 秒，有人 2 秒，移动网络甚至 4 秒。</p>
+<p>然后用户等不及，直接关了。</p>
+<p><strong>后台看到的可能只是“用户流失”，但真正的原因可能只是你的网站太慢了</strong>。</p>
+<p>所以现在又有一个东西越来越重要：RUM（Real User Monitoring），中文就是：真实用户监控。</p>
+<p>这时候可以关注：</p>
+<ul>
+<li>Core Web Vitals</li>
+<li>页面加载</li>
+<li>网络情况</li>
+<li>浏览器 / 设备</li>
+<li>JS 错误</li>
+<li>真实用户性能</li>
+</ul>
+<p>Cloudflare Web Analytics 就属于这一类比较轻量的方案，它可以从真实用户的浏览器环境里收集性能数据。</p>
+<p>这时候，网站数据又往下走了一层：</p>
+<ul>
+<li>用户来了。</li>
+<li>用户做了什么。</li>
+<li>用户有没有完成产品行为。</li>
+<li>用户访问的时候，体验到底怎么样。</li>
+</ul>
+<p>这四件事情慢慢就串起来了。</p>
+<h3>06 搜索大门：Google Search Console 串联数据链</h3>
+<p>如果你的网站依赖 Google 搜索流量，那么：Google Search Console 基本也应该接上。</p>
+<p>这个工具和 GA4 的区别很好理解。</p>
+<p>GA4 主要告诉你：用户进入网站以后发生了什么。</p>
+<p>Search Console 更关注：用户为什么会从 Google 搜索进入你的网站。</p>
+<p>比如：哪个关键词带来了曝光？哪个关键词带来了点击？平均排名是多少？哪个页面获得了搜索流量？CTR 怎么样？</p>
+<p>这些数据放在一起，就变得很有意思了：</p>
+<p>●●●CODE</p>
+<pre><code>Google 搜索↓Search Console↓用户进入网站↓GA4↓用户行为↓Clarity↓产品行为↓PostHog
+</code></pre>
+<p>这时候你已经开始拥有一条比较完整的数据链了。</p>
+<h3>07 2026 新趋势：AI 搜索引擎的引用流量</h3>
+<p>最后，还有一个正在冒出来的新东西：AI 搜索。</p>
+<p>以前我们做 SEO，关注的基本就是 Google、Bing、百度，然后看关键词、排名、曝光、点击。</p>
+<p>但现在用户获取信息的入口越来越多了：ChatGPT、Gemini、Claude、Perplexity、Copilot。</p>
+<p>用户可能根本不去搜索引擎，直接问 AI。</p>
+<p>如果 AI 回答的时候引用了你的网站呢？</p>
+<p>那你的网站就多了一种新的流量来源：AI Referral Traffic。</p>
+<p>这东西以前基本没人统计，现在已经开始有人统计了。</p>
+<p>比如 Bing Webmaster Tools 在 2026 年已经推出了 AI Performance 的公开预览，用来观察网站内容在 AI 生成答案中的表现。</p>
+<p>Matomo 也已经开始关注来自 ChatGPT、Claude、Gemini、Copilot、Perplexity 等 AI 助手的访问。</p>
+<p>这意味着什么？</p>
+<p>以前我们研究“我的关键词排第几？”，以后可能还要研究“AI 有没有提到我？哪些页面被 AI 引用了？哪些问题会出现我的内容？AI 给我带来了多少用户？”</p>
+<p>好家伙，SEO 又要开始变了。</p>
+<h3>08 完整数据链：从流量到 AI 引用的全景图</h3>
+<p>所以我现在理解的网站数据，大概是这样的。</p>
+<p>以前：</p>
+<p>●●●CODE</p>
+<pre><code>PVUV
+</code></pre>
+<p>现在：</p>
+<p>●●●CODE</p>
+<pre><code>流量↓Event↓用户行为↓产品行为↓性能↓搜索↓AI
+</code></pre>
+<p>对应到工具，大概就是：</p>
+<p>●●●CODE</p>
+<pre><code>GA4↓Clarity↓PostHog↓RUM↓Search Console↓AI Performance / AI Traffic
+</code></pre>
+<p>这其实就是我今天最想说的东西。</p>
+<p><strong>网站数据统计，早就不只是统计“来了多少人”，而是到底有没有真正使用产品</strong>。</p>
+<p>你真正应该关心的是：谁来了？从哪里来？做了什么？为什么这么做？有没有真正使用产品？为什么流失？网站快不快？搜索引擎有没有给你流量？AI 有没有开始引用你的内容？</p>
+<p>这才是一套稍微完整一点的网站数据体系。</p>
+<h3>09 别走极端：按业务阶段选择你的工具组合</h3>
+<p>那是不是所有工具都要装？</p>
+<p>当然不是。千万别走到另外一个极端。</p>
+<p>看到我今天说这么多工具，回去就 GA4 装一个、Clarity 装一个、PostHog 装一个、Amplitude 再装一个、Mixpanel 也来一个。</p>
+<p>最后后台每天几十个图表，自己一个都看不懂，哈哈哈。</p>
+<p>如果是普通网站，我觉得先搞定：GA4 + Search Console + Clarity，已经够用了。</p>
+<p>如果你做的是 SaaS、AI 工具、游戏或者其他产品型网站，再考虑：PostHog。</p>
+<p>如果你特别关注性能，再补：RUM。</p>
+<p>如果你的网站主要依赖搜索流量，再继续研究：SEO + AI Search。</p>
+<p>一步一步来，别上来就瞎折腾。</p>
+<h3>10 先想清楚问题，再来选工具</h3>
+<p>说到底，我觉得数据统计最容易犯的错误，就是：为了统计而统计。</p>
+<p>今天看到一个新工具，装；明天看到一个新埋点方案，装；后天看到一个 AI Analytics，继续装。</p>
+<p>最后数据越来越多，真正能回答的问题却没有增加。</p>
+<p>所以我现在更喜欢反过来想：我到底想知道什么？</p>
+<ul>
+<li>想知道有没有人来？—— GA4。</li>
+<li>想知道用户怎么操作？—— Clarity。</li>
+<li>想知道产品哪里流失？—— PostHog。</li>
+<li>想知道网站快不快？—— RUM。</li>
+<li>想知道 Google 为什么给我流量？—— Search Console。</li>
+<li>想知道 AI 有没有开始带流量、引用内容？—— AI Search Analytics。</li>
+</ul>
+<p>&gt; 工具不值钱。能通过数据发现问题，并且根据数据做出改变，这才值钱。先想清楚问题，再来选工具。</p>
+<p><strong>能通过数据发现问题，并且根据数据做出改变，这才值钱</strong>。</p>
+<p>好咯，今天就到这里啦。</p>
+<p>兄弟们，与君共勉。多上站，多统计，多复盘，多迭代。</p>
+<p>我们明天见！</p>
+<p>往期推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a></p>
+<p>合集推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">关键词分享</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">新手出海上站合集</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">群友出海问题系列</a></p>
+<p><strong>·······END·······</strong></p>
+<p><strong>感谢你读到最后，帮我点个“ 赞 ”+“ 推荐 ”，并“ 分享 ”给更多人吧。</strong></p>
+<p><strong>【关于作者】</strong><br />
+我是小虾米。<br />
+一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。<br />
+现在，我是一名“白班搞主业，晚上搞事业”<strong>的独立开发者。 这里记录的，是我用AI和代码，</strong>“两条腿走路”，最终实现工作自由的全过程。<br />
+关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛👇👇👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486887&amp;idx=1&amp;sn=9653af85a129c55abb314df9f2a6ab6e&amp;chksm=f0352b21c742a2370b3e770a802f053d0226e8aa98e95b22ec80ef7cafc6a0a98109b009746d#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s2-2247487796.html"><span>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</span><time>2026-11-22</time></a><a class="rel" href="2247485849.html"><span>通过 gsc api，让AI帮你分析数据</span><time>2026-06-03</time></a><a class="rel" href="2247485824.html"><span>clarity 看AI访问引用情况</span><time>2026-05-30</time></a><a class="rel" href="2247485668.html"><span>计算网站的获客成本</span><time>2026-05-10</time></a><a class="rel" href="2247485479.html"><span>clarity API获取分析网站数据</span><time>2026-04-15</time></a><a class="rel" href="2247485270.html"><span></span><time>2026-03-22</time></a></div>
+<div class="pager"><a href="2247486130.html">← 使用AITDK 检测网站GEO问题</a><a href="s2-2247486912.html" style="text-align:right">粉丝破 2000！8 月出海建站与失业自救精选合集 →</a></div>
+</div></div>
+
+</body>
+</html>

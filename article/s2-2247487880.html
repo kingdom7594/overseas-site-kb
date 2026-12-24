@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因 · 网站出海知识库</title>
+<meta name="description" content="昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</h1>
+<div class="meta"><time>2026-12-03</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span></div>
+<div class="box"><h2>摘要</h2><p>昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。</p></div>
+<div class="box"><h2>要点</h2><ul><li>涉及我自己站点的域名、ID 和配置，我都隐去了；</li><li>适合我的，不一定适合你们，挑用得上的参考就行。</li><li>Transaction pooler，6543 端口：线上运行时查询用；</li><li>Session pooler，5432 端口：构建时建表、跑数据库迁移用。</li><li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 script.js 只要 0.77 秒；</li><li>子域名里别带 umami、stats、analytics 这类词，AdGuard、EasyPrivacy 这些拦截规则专门盯着它们。随便起个短的就行，比如 m.你的域名.com。</li><li>经过 Worker 中转之后，为了保住访客的真实国家，我把 CF-Connecting-IP 塞进了 payload.ip；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。</p>
+<p>先从这几天被问得最多的一个问题开始。</p>
+<p>前几天发完“三层埋点”那篇，陆续有几位朋友来问我：文章里一直提的 Umami，到底怎么自己搭？搭完还要配些啥？</p>
+<p>Umami 我从今年 3 月就开始用了，到现在大半年，一个实例下面挂了十几个站。</p>
+<p>中间踩的坑不少，有几个还挺隐蔽，当时排查了好一阵。今天就把部署过程和这些坑一起写下来，大家少走点弯路。</p>
+<p>提前说两点：</p>
+<ul>
+<li>涉及我自己站点的域名、ID 和配置，我都隐去了；</li>
+<li>适合我的，不一定适合你们，挑用得上的参考就行。</li>
+</ul>
+<p>接下来就是正文：</p>
+<h4>01 有 GA4 了，为啥还要自己搭一个？</h4>
+<p>可能大家会问：GA4 是免费的，干嘛还费劲自己搭一套？</p>
+<p>我是 GA4、Clarity、Umami 三个一起用，Umami 主要补三个空。</p>
+<p>第一，不种 Cookie，能兜底。</p>
+<p>欧洲经济区、英国、瑞士的访客，没在横幅上点同意之前，GA4 和 Clarity 都不能启动。Umami 不受这个限制，照样能记。</p>
+<p>第二，界面简单，抓假流量快。</p>
+<p>实时在线、来源、国家、系统、分辨率，一页就能看完。</p>
+<p>上个月有个站后台突然冒出 53 次谷歌搜索访问，但注册和操作全是 0。我点进 Umami 一看，好家伙，清一色 <code>Linux + Chrome + 1920x1080</code>，全刷在隐私政策和条款页上。</p>
+<p>一看就是伪造 Referer 的爬虫，前后一分钟就抓出来了。剔掉之后，那天真正从谷歌搜索来的只有 2 次。</p>
+<p>第三，一个后台看所有站。</p>
+<p>十几个站都挂在同一个实例下，切下拉框就能挨个看实时流量，不用像 GA4 那样切来切去。</p>
+<p>再说钱。</p>
+<p>我 10 月底看过一次 Vercel 免费档（Hobby）近 30 天的用量，十几个站加起来是这样的：</p>
+<p>| 资源项 | 30 天用量 | 免费上限 |<br />
+| Function 调用 | 52K | 1M |<br />
+| Active CPU | 1 小时 2 分钟 | 4 小时 |<br />
+| 内存消耗 | 22.7 GB-hr | 360 GB-hr |<br />
+| Fast Origin 流量 | 84 MB | 10 GB |</p>
+<p>别的都很宽裕，最先可能吃紧的是 Active CPU，用掉了四分之一。</p>
+<p>所以起步阶段用 Vercel Hobby 加 Supabase 免费档就够了，不用花服务器的钱，也不用折腾备案。</p>
+<p>但有一点要说清楚：<strong>Vercel Hobby 的条款只允许个人和非商业用途。</strong></p>
+<p>自己折腾、早期验证没问题。等站点真开始收费了，或者流量起来了，记得升级套餐，或者买台海外 VPS，用 Docker Compose 迁过去。</p>
+<h4>02 部署：Vercel + Supabase</h4>
+<p>搭起来不难，就是有两个配置特别容易报错，最好一次配对。</p>
+<p><strong>第一步：Fork 官方仓库，别用一键模板。</strong></p>
+<p>把 GitHub 上的 <code>umami-software/umami</code> Fork 到自己名下，我线上跑的是 v3.4.1。</p>
+<p>为啥要 Fork？后面改 ChatGPT 归因、跟着官方升级，都是在自己仓库里改完 <code>git push</code>，Vercel 就自动部署了。</p>
+<p>顺便提醒一句：以后升级，别在 Vercel 后台对着旧部署点 Redeploy。那个按钮只会拿旧的提交重新打一遍，新代码根本没上去。</p>
+<p><strong>第二步：Supabase 建库，拿两个连接串。</strong></p>
+<p>在 Supabase 建一个免费的 PostgreSQL 项目，区域选离主要访客近的（比如悉尼、新加坡、美东），记下来，后面要用。</p>
+<p>建好之后点顶部的 <code>Connect</code>，两个连接串都复制下来：</p>
+<ul>
+<li>Transaction pooler，6543 端口：线上运行时查询用；</li>
+<li>Session pooler，5432 端口：构建时建表、跑数据库迁移用。</li>
+</ul>
+<p>这里是我踩的第一个坑：两个端口，只填哪一个都不行。</p>
+<p>只填 5432，这个端口默认最多 15 个连接，并发一高，后台就报 <code>EMAXCONNSESSION</code>，直接 500。</p>
+<p>只填 6543，Vercel 构建时跑 <code>prisma migrate deploy</code> 又会卡死。</p>
+<p>后来翻 Umami 源码 <code>scripts/check-db.js</code> 才发现，它本来就支持两个连接串分开配。两个都配上之后，500 再也没出现过。</p>
+<p><strong>第三步：Vercel 导入仓库，填环境变量。</strong></p>
+<p>导入刚才 Fork 的仓库，先把 <code>Environment Variables</code> 填完再点部署：</p>
+<pre><code># 运行时走 6543 事务连接池，末尾参数别漏DATABASE_URL=postgresql://postgres.xxx:你的密码@aws-0-你的区域.pooler.supabase.com:6543/postgres?pgbouncer=true&amp;connection_limit=1# 构建期跑迁移专用，走 5432 端口DIRECT_DATABASE_URL=postgresql://postgres.xxx:你的密码@aws-0-你的区域.pooler.supabase.com:5432/postgres# 32 位以上随机字符，内部签名加密用APP_SECRET=自己随便生成一串32位以上的随机字符# 用同域代理转发上报才加，直接接入可先不加BUILD_GEO=1
+</code></pre>
+<p>部署完还有一件事必须做：在 Vercel 项目设置里，把 Function Region 改成跟 Supabase 同一个区。</p>
+<p>Vercel 默认是美东 <code>iad1</code>。我的 Supabase 当时在悉尼，等于每查一次库都要绕半个地球，白白多出 200 毫秒左右。</p>
+<p>改成悉尼 <code>syd1</code> 之后，这部分延迟就省下来了。我在上海测了一下，<code>/api/send</code> 上报一次 0.39 秒。</p>
+<p><strong>第四步：登录后马上改密码。</strong></p>
+<p>默认账号是 <code>admin</code>，密码 <code>umami</code>。<strong>部署完第一件事就是改密码</strong>，不然谁扫到你的地址都能登进去。</p>
+<p>改完点 <code>Add website</code>，就能拿到 <code>Website ID</code> 和追踪代码了。</p>
+<h4>03 上线之后的 3 个坑</h4>
+<h5>坑一：别用默认的 *.vercel.app 域名</h5>
+<p>Vercel 给的默认域名，国内基本连不上。我在上海测过，卡满 15 秒直接超时，状态码 000。</p>
+<p>解决办法是在 Vercel 绑一个自己的子域名，再去 Cloudflare 加一条 CNAME。有两个地方要注意：</p>
+<ul>
+<li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 <code>script.js</code> 只要 0.77 秒；</li>
+<li>子域名里别带 <code>umami</code>、<code>stats</code>、<code>analytics</code> 这类词，AdGuard、EasyPrivacy 这些拦截规则专门盯着它们。随便起个短的就行，比如 <code>m.你的域名.com</code>。</li>
+</ul>
+<h5>坑二：上了同域代理，全站 500</h5>
+<p>站多了以后，我开始担心一件事：所有站的源码里都写着同一个统计域名，别人用 BuiltWith、PublicWWW 一查，就能把这些站全串起来。</p>
+<p>所以后面的新站，我都改成了同域代理：页面只请求本站的 <code>/s/script.js</code> 和 <code>/s/api/send</code>，真正的 Umami 地址放在 Cloudflare Worker 的环境变量 <code>UMAMI_ORIGIN</code> 里。</p>
+<p>结果一上线，全是 500。</p>
+<p>查日志，报的是 <code>ENOENT</code>，找不到 <code>/var/task/geo/GeoLite2-City.mmdb</code>。当时真给我整不会了 Orz。</p>
+<p>后来翻了 <code>scripts/build-geo.js</code> 才弄明白，是三件事凑到了一起：</p>
+<ul>
+<li>经过 Worker 中转之后，为了保住访客的真实国家，我把 <code>CF-Connecting-IP</code> 塞进了 <code>payload.ip</code>；</li>
+<li>Umami 只要看到 <code>payload.ip</code>，就会去查本地的 GeoLite2 城市库；</li>
+<li>而 Vercel 构建的时候，默认是不下载这个库的。</li>
+</ul>
+<p>在环境变量里加上 <code>BUILD_GEO=1</code>，重新部署，就好了。</p>
+<p>代理这块再提醒两句安全的事：</p>
+<ul>
+<li>请求头只转发白名单里的 <code>Content-Type</code>、<code>User-Agent</code>、<code>x-umami-cache</code>，<strong>Cookie 和 Authorization 千万别转出去</strong>；</li>
+<li>给代理限制一下请求体大小（我设的 16 KB），再加个限流，免得被人刷爆额度。</li>
+</ul>
+<h5>坑三：不拦脏数据，前期的数据基本没法看</h5>
+<p>新站前期，一天也就几十个访客。</p>
+<p>我上线初期没隔离环境，本地 <code>127.0.0.1</code> 调试的时候，往正式库里刷了 138 次浏览。连 <code>/admin</code> 后台页面都带着订单号报上去了。</p>
+<p>这数据还怎么看？</p>
+<p>所以现在每个新站上线前，我都会先把这两条做好。</p>
+<p>一是只在正式域名加载。</p>
+<p>不是正式域名，一律不加载。路径是 <code>/admin</code>、<code>/share</code> 的，或者网址里带 <code>otp</code>、<code>token</code>、<code>email</code> 参数的，也直接跳过。</p>
+<p>走 Worker 代理的站，非生产环境下 <code>/s/script.js</code> 返回 200 和一段空注释，<code>/s/api/send</code> 返回 <code>{"disabled": true}</code>，这样本地控制台也不会报错。</p>
+<p>二是用 <code>umami.disabled</code> 把自己人剔掉。</p>
+<p>浏览器的 <code>localStorage</code> 里只要有 <code>umami.disabled = '1'</code>，官方脚本就会自动跳过统计。</p>
+<p>我在加载 Umami 脚本之前加了一小段开关。自己的电脑和手机带上 <code>?internal=1</code> 访问一次，之后怎么刷新都不会算进去：</p>
+<pre><code>var mark = new URLSearchParams(location.search).get('internal');if (mark === '1') localStorage.setItem('umami.disabled', '1');else if (mark === '0') localStorage.removeItem('umami.disabled');
+</code></pre>
+<p>想恢复统计，带 <code>?internal=0</code> 再访问一次就行。</p>
+<p>另外，Umami 脚本是异步加载的，自定义事件要先放进一个 <code>pending</code> 队列，等 <code>script.onload</code> 之后再补发。具体写法“三层埋点”那篇里有，这里就不重复了。</p>
+<h4>04 顺手把 ChatGPT 的流量归因修一下</h4>
+<p>如果你的站在做 GEO，已经开始有 AI 带来的流量，这一步建议加上。</p>
+<p>“三层埋点”那篇提过：11 月初我新站进了 29 个注册，自己库里记得清清楚楚，20 个来自 ChatGPT；近 7 天 UTM 里 <code>chatgpt.com</code> 也有 64 次。</p>
+<p>可打开 Umami 的来源和 AI 渠道一看，一个都没有，全算进了 Direct（直接访问）。</p>
+<p>原因很简单：<strong>ChatGPT 跳转过来不带 Referer 头，只在网址后面加了 utm_source=chatgpt.com</strong>，而 Umami 默认只认 referrer。</p>
+<p>改法有两种，看自己情况选一个。</p>
+<p><strong>改法一：改前端，适合单个站。</strong></p>
+<p>用 Umami 自带的 <code>data-before-send</code> 钩子：没有 referrer、但 <code>utm_source</code> 是 AI 助手的，就把 referrer 补上。</p>
+<p>注意顺序，钩子函数要先定义，再加载带 <code>data-before-send="fixAiReferrer"</code> 的脚本，不然脚本找不到这个函数：</p>
+<pre><code>window.fixAiReferrer =function (type, payload) {try {if (payload &amp;&amp;!payload.referrer &amp;&amp; payload.url) {var s = (newURL(payload.url, location.href).searchParams.get('utm_source') ||'')        .trim().toLowerCase().replace(/^www\./, '');var rules = [        [/^(chatgpt|openai)(\.com)?$/, 'chatgpt.com'],        [/^perplexity(\.ai)?$/, 'perplexity.ai'],        [/^claude(\.ai)?$/, 'claude.ai'],        [/^(gemini(\.google\.com)?|bard)$/, 'gemini.google.com'],        [/^copilot(\.microsoft)?(\.com)?$/, 'copilot.microsoft.com'],        [/^meta\.ai$/, 'meta.ai'],        [/^grok(\.com)?$/, 'grok.com'],        [/^(chat\.)?deepseek(\.com)?$/, 'chat.deepseek.com'],        [/^(kimi|moonshot)(\.ai|\.com)?$/, 'kimi.com']      ];for (var i =0; s &amp;&amp; i &lt; rules.length; i++) {if (rules[i][0].test(s)) { payload.referrer ='https://'+ rules[i][1] +'/'; break; }      }    }  } catch (e) {}return payload;};
+</code></pre>
+<p><strong>改法二：改服务端，适合多个站。</strong></p>
+<p>直接改自己 Fork 的仓库：在 <code>src/app/api/send/route.ts</code> 里，遇到 <code>!referrer &amp;&amp; utmSource</code> 的时候，用同样的规则补上 <code>referrerDomain</code>；再去 <code>src/lib/constants.ts</code> 的 <code>LLM_DOMAINS</code> 里，补上 <code>grok.com</code>、<code>chat.deepseek.com</code>、<code>kimi.com</code>。</p>
+<p>推上去之后 Vercel 自动发版。另外那 10 个站，前端一行代码没改，全都生效了。不到两个小时，后台的 AI 渠道就有数据了，舒服。</p>
+<p>要提醒一下：两种改法都只对新数据生效，之前的老数据不会重新算。</p>
+<p>写到这里回头看，Umami 本身其实没啥难的，基础版半小时就能跑起来。</p>
+<p>真正花时间的，是连接池、区域、域名、脏数据、AI 归因这些细节。每一个都是先出了问题，我回头去排查，才一点点补上的。</p>
+<p>所以我的建议是：先把基础版跑起来，别想着一口气全配完。哪天发现数字对不上了，再回来对着这篇补就行。</p>
+<p>同志们，先跑起来再说。</p>
+<p>好咯，今天就啰嗦到这里啦，我们明天见。</p>
+<p>往期推荐</p>
+<p>01<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a> ›</p>
+<p>02<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
+<p>03<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
+<p>合集推荐</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
+<p>END</p>
+<p>感谢你读到最后，帮我点个<strong>“赞”</strong>+<strong>“推荐”</strong>，并<strong>“分享”</strong>给更多人吧。</p>
+<p>关于作者 · 小虾米</p>
+<p>35+ 游戏前端主程 · 独立开发者</p>
+<p>我是小虾米。一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。</p>
+<p>现在，我是一名<strong>“白班搞主业，晚上搞事业”</strong>的独立开发者。</p>
+<p>这里记录的，是我用AI和代码，“两条腿走路”，最终实现工作自由的全过程。</p>
+<p>关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛 👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487880&amp;idx=1&amp;sn=b3ac86b651084ee1cd6e4f19cac7bd5e&amp;chksm=f035370ec742be18124e8fcf5178dd47ed424163182542ee50a8cdb95d190210ad75d1ae1c86#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s2-2247487858.html"><span>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集</span><time>2026-11-30</time></a><a class="rel" href="s2-2247487760.html"><span>刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘</span><time>2026-11-16</time></a><a class="rel" href="s2-2247487622.html"><span>2 群满员、3 群开闸！10 月出海做站与开源破局精选合集</span><time>2026-10-31</time></a><a class="rel" href="s2-2247486912.html"><span>粉丝破 2000！8 月出海建站与失业自救精选合集</span><time>2026-08-31</time></a><a class="rel" href="s2-2247486610.html"><span>建军节打打鸡血！谷歌 6 大建站形态与 10 种美金变现管道全拆解</span><time>2026-08-01</time></a><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a></div>
+<div class="pager"><a href="s2-2247487865.html">← 朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</a><a href="s2-2247487973.html" style="text-align:right">群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册 →</a></div>
+</div></div>
+
+</body>
+</html>

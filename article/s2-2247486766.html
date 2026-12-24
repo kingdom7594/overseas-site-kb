@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>别让隐私设置吞了收益！Web 出海站长必看的谷歌 AdSense 广告优化指南 · 网站出海知识库</title>
+<meta name="description" content="最近没怎么上站，都在各种优化已有的站点，和对之前的一些操作和内容进行复盘。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/ads.html">广告投放</a><a href="../guide.html">新手路线</a></div>
+<h1>别让隐私设置吞了收益！Web 出海站长必看的谷歌 AdSense 广告优化指南</h1>
+<div class="meta"><time>2026-08-22</time><span>·</span><a href="../topic/ads.html">广告投放</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="tags"><span class="tag">广告投放</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">转化/留存</span><span class="tag">Google Ads</span></div>
+<div class="box"><h2>摘要</h2><p>最近没怎么上站，都在各种优化已有的站点，和对之前的一些操作和内容进行复盘。</p></div>
+<div class="box"><h2>要点</h2><ul><li>01 规则与隐私盲区：被忽视的展示门槛</li><li>一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>最近没怎么上站，都在各种优化已有的站点，和对之前的一些操作和内容进行复盘。</p>
+<p>然后偶然的情况下，我发现我的 AdSense 站点的广告显示有点异常。</p>
+<p>之前我其实并没有太过于关注这块，开通了 AdSense 之后，直接开启自动广告，然后将广告代码放在网站就完事儿。</p>
+<h3>01 规则与隐私盲区：被忽视的展示门槛</h3>
+<p>最近是因为对其中一个 AdSense 站点进行订阅制改造，偶然的情况下我发现广告显示不太正常。</p>
+<p>然后还有一些规则设置，比如有些地方可以默认加载完就显示广告，有些地区就必须要接受了隐私才能出现广告。</p>
+<p>&gt; 类似这些问题 AdSense 后台可以进行设置，但是我之前并不懂啊，完全就没有设置过。</p>
+<p>所以<strong>趁着这次机会我就跟 AI 进行了沟通，然后对广告进行了一次全面的审查和优化</strong>。</p>
+<p>这次优化过程我让 AI 进行了整理，接下来我会贴在下面。</p>
+<p>大家可以看看，也可以丢给自己的 AI 让其结合自己的站点进行深度的核查，看看是否有优化的余地。</p>
+<p>提前跟大家说清楚，<strong>接下来的内容是 AI 整理的，大家有兴趣就看，没兴趣就可以直接复制之后丢给 AI！</strong></p>
+<p>●●●CODE</p>
+<pre><code># 两个工具站 AdSense 复盘：给 AI 的一套真实推理路径 ## 1. 问题从哪里开始 这次复盘来自两个已经通过 AdSense 审核的工具站。无痕刷新时，我看到广告时有时无；Clarity 的数据也很稀疏。于是我问 AI：广告和分析是否可以在同意流程完成前先加载？ 这个问题表面是速度，实际同时牵涉同意、地区、运行时、竞价、填充、布局和账户归因。我们的处理顺序是：**现象 -&gt; 假设 -&gt; 约束 -&gt; 证据 -&gt; 一类变更 -&gt; 验证**。这套顺序压住了“看到一个慢请求就立刻改代码”的冲动。 ## 2. 先把假设列完整 我们没有先指定一个答案，而是列出六类可能性： | 假设 | 要回答的问题 ||---|---|| Consent / 地区 / GPC | 默认状态和用户选择是否按地区正确传递？ || 第一方运行时 | 首屏或页面恢复是否重复走生命周期和授权刷新？ || Google 脚本、竞价、库存、填充 | 延迟来自站点，还是来自外部竞价和库存变化？ || DOM、几何、CLS | 广告晚到时，容器是否推动正文或改变首屏？ || 分析与 Clarity 依赖 | 分析是否被广告资格无谓阻塞？ || 账户归因 | 站点、主机、报表和观察窗口是否对应同一口径？ | 接着补充约束：同意流程按实际政策执行，Auto Ads 先保持，广告点击保持为零，一次只改一类变量；任何线上或后台写入都在单独确认后进行。约束不是流程装饰，而是为了让后面的结果还能解释。 ## 3. 证据顺序 第一步读真实 entrypoint、runtime 和 build 配置，确认脚本从哪里进入、生命周期如何触发。第二步做受控网络时序，区分地区、设备、缓存和冷加载条件。 第三步看 DOM 几何与 `data-ad-status`。第四步才看账户报表，把真实 impression 和 revenue 放在最终位置。 四种状态要分开记录： | 状态 | 代表事实 | 结论边界 ||---|---|---|| 请求 / HTTP | 请求发出、响应返回 | 只说明通信完成 || DOM 容器 | `ins`、iframe、wrapper 和尺寸出现 | 只说明容器生成 || Filled | `data-ad-status=filled` 且创意稳定可见 | 只说明该次 slot 填充 || Impression / revenue | 账户报表出现展示、收益 | 作为账户主口径 | iframe、HTTP 200 和 headless 样本只代表请求或容器事实，不等于收益证据。自动化样本可用于复现请求顺序，真实 coverage、CTR 或 revenue 仍以账户与生产数据为准。 ## 4. 站点 A：先修第一方运行时 站点 A 的关键发现是，首屏初始化可能重复触发生命周期和授权刷新。另一个连带问题是，分析与 Clarity 等待广告资格返回，广告链路于是变成了分析链路的前置条件。 修复按小步走： 1. 页面初始启动只走一轮；只有真实 BFCache restore 等恢复场景才刷新。2. 在性能预算允许时预加载第一方公共 runtime，让基础运行时早点进入页面。3. runtime safety 和 analytics consent 满足后，分析与 Clarity 独立启动，不等待 ad eligibility。4. 服务端输出外层广告 wrapper，并预留稳定的响应式几何空间。5. 广告脚本保持 async；未填充的首屏区域维持占位，减少布局跳动。 这不是把广告强行挪到最前面，而是把重复等待清掉，把分析和广告的依赖关系还原为各自的真实契约。外层 wrapper 也让广告晚到时正文位置稳定，CLS 更容易控制。 ## 5. 站点 B：延迟不全是站点代码 站点 B 已经相对较早触达 Google。取证后，剩余时间主要混合了 Google 脚本、竞价、库存和填充波动。 所以这里把代码因素和外部因素分开记录，优先保留 Consent，再判断是否需要更早请求。一个站点的运行时重复问题，需要经过另一站点的证据检验后再形成优化结论。 ## 6. Consent 在本案中的处理 地区默认按站点已声明政策执行；EEA、英国、瑞士等受监管地区交给 Google CMP；未知地区采用保守默认。检测到 GPC 时，可选广告、分析和 Clarity 信号按 CMP 政策进入 denied。 Consent Mode v2 的四个字段是 `ad_storage`、`analytics_storage`、`ad_user_data`、`ad_personalization`。顺序是先设置 default，再加载 Google 相关脚本；用户完成选择后，由 CMP 或 gtag update。 同时确认站点采用 Basic 还是 Advanced 模式。保留已购买的去广告权益，广告同意仍以真实选择为准。这样既能观察工程行为，也不会把“更早请求”误当成合规依据。 ## 7. Auto Ads 为什么先按住 后台的 Page exclusions、Ad load、Overlay 和手动 slot 都会改变广告数量、格式或位置。它们一起调整后，任何收益变化都缺乏清晰归因。 因此本案先保持 Auto Ads 基线。只有证据表明页面内展示仍有明确缺口时，才考虑单页、单个手动 responsive slot 的条件实验；Auto Ads 和原有加载行为继续保留。局部 Excluded area 只用于已经确认的邻近冲突，整页排除不作为默认动作。 实验需要覆盖完整的账户时区观察窗口，样本偏低时延长观察。主指标可以看 earnings/production view 与 impressions/production view 的方向，护栏指标看 CLS、LCP、engagement、page views 和政策状态。短窗口时间差只记录为相关性，不作为收益增长或因果证明。 ## 8. 验证闭环 本案实际验证包括 focused tests、构建和静态检查，多档视口下的布局矩阵，正常同意与 GPC 场景，以及只读生产 QA。广告点击保持为零，浏览器和临时环境在结束后清理。 已证明的是工程行为：请求链路可以复现，容器几何稳定，同意和 GPC 分支按预期工作。仍待账户观察的是 coverage、impressions、earnings、RPM 和真实用户体验方向。二者必须在报告里分栏写，避免把一次页面观察写成账户结论。 ## 9. 给另一个 AI 的复用流程 ### 推理清单 - [ ] 把症状按广告、分析、Consent、布局和数据归因分类。- [ ] 先读真实入口、runtime、build，再做受控网络采样。- [ ] 依次记录请求、DOM、filled、账户 impression、revenue。- [ ] 检查地区默认、CMP、GPC 和 Consent Mode v2 四字段顺序。- [ ] 把第一方重复生命周期与 Google 竞价填充分开。- [ ] 每次只改一类变量，Auto Ads 实验保留清晰基线。- [ ] 用 focused tests、视口矩阵和只读 QA 验证工程行为。- [ ] 将账户收益和因果判断标为观察项，等待完整窗口。 ### 可复制提示词 ```text我在复核两个匿名工具站，现象是广告填充不稳定且 Clarity 数据稀疏。请按“现象 -&amp;gt; 假设 -&amp;gt; 约束 -&amp;gt; 证据 -&amp;gt; 一类变更 -&amp;gt; 验证”推进。先读取真实入口、runtime 和 build，再做受控网络时序；随后检查 DOM 几何、data-ad-status 和账户报表。请分开报告请求、DOM、filled、impression、revenue，不把 iframe、HTTP 200 或 headless 样本当收益证据。同时检查地区 Consent、GPC、Consent Mode v2、第一方生命周期、Google 竞价填充、CLS/LCP 与账户归因。站点 A 重点排查重复运行时和分析等待广告资格；站点 B 先评估 Google 侧延迟成分。Auto Ads 先保持，一次只提出一类局部变更，并给出验收、停止条件、未验证项和观察窗口。
+</code></pre>
+<p>往期推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a></p>
+<p>合集推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">关键词分享</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">新手出海上站合集</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">群友出海问题系列</a></p>
+<p><strong>·······END·······</strong></p>
+<p><strong>感谢你读到最后，帮我点个“ 赞 ”+“ 推荐 ”，并“ 分享 ”给更多人吧。</strong></p>
+<p><strong>【关于作者】</strong><br />
+我是小虾米。<br />
+一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。<br />
+现在，我是一名“白班搞主业，晚上搞事业”<strong>的独立开发者。 这里记录的，是我用AI和代码，</strong>“两条腿走路”，最终实现工作自由的全过程。<br />
+关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛👇👇👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486766&amp;idx=1&amp;sn=6bfdb83a629002e30e61cf1548b5a0be&amp;chksm=f0352ba8c742a2be95b4414590d30420d7aa6c52df19e9459a8a07e72f426ee13b192b5b134e#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="2247486008.html"><span>记录一次Reddit 广告投放</span><time>2026-07-10</time></a><a class="rel" href="2247485654.html"><span>ads 广告不是你价高就投你的广告</span><time>2026-05-08</time></a><a class="rel" href="s2-2247485915.html"><span>群友流量很高却赚不到钱？拿我自己的两个站对比，揭开 AdSense 搞钱的残酷真相</span><time>2026-04-17</time></a><a class="rel" href="2247485350.html"><span>投流的作用</span><time>2026-03-30</time></a><a class="rel" href="2247485302.html"><span>复制广告，做对比测试</span><time>2026-03-26</time></a><a class="rel" href="2247485003.html"><span>ads投流总结</span><time>2026-01-29</time></a></div>
+<div class="pager"><a href="2247486099.html">← 开发产品前做一些价值判断</a><a href="2247486112.html" style="text-align:right">通过 API 分析Bing 数据 →</a></div>
+</div></div>
+
+</body>
+</html>

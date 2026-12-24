@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SEO 地基怎么打？整理了哥飞几百篇文章，我总结了这份新手出关指南 · 网站出海知识库</title>
+<meta name="description" content="前天我写了一篇复盘，聊到看了理想大佬发来的一份网站诊断记录，当时整个人就被当头一棒。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a></div>
+<h1>SEO 地基怎么打？整理了哥飞几百篇文章，我总结了这份新手出关指南</h1>
+<div class="meta"><time>2026-10-17</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 新手出海上站合集</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">需求</span><span class="tag">Cloudflare</span></div>
+<div class="box"><h2>摘要</h2><p>前天我写了一篇复盘，聊到看了理想大佬发来的一份网站诊断记录，当时整个人就被当头一棒。</p></div>
+<div class="box"><h2>要点</h2><ul><li>第一层，执行型：手里拿着清单，别人让干啥就干啥，机械打勾；</li><li>第二层，策略型：在已知的规则和框架里，懂得算账和权衡，能做出局部最优解；</li><li>第三层，原理型：真正吃透了底层搜索机制。哪怕遇到前所未有的新场景、新算法波动，自己也能推导出打法。</li><li>底层机制：HTTP 状态码、爬虫工作机制，以及谷歌搜索的四个核心阶段：抓取（Crawl） → 解析（Parse） → 索引（Index） → 查询展现（Serving）。</li><li>实操硬功：选干净无黑历史的域名；在 Cloudflare 配 DNS 解析；用 Cloudflare Pages 或 Vercel 秒级部署；埋好统计代码和 GSC 权属验证；配置 robots.txt（严防误写 Disallow 全站）；…</li><li>关键词研究（找需求）：</li><li>站内优化（On-Page SEO）：</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>前天我写了一篇<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487465&amp;idx=1&amp;sn=1c411e264d1ed4748811277bca800194&amp;scene=21#wechat_redirect">复盘</a>，聊到看了理想大佬发来的一份网站诊断记录，当时整个人就被当头一棒。</p>
+<p>说实话，发现自己太依赖 AI，思考少了，SEO 技能居然不知不觉在退化。</p>
+<p>昨天又借着<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487472&amp;idx=1&amp;sn=6f9a1eb9e3c661b1c6c18395368380ff&amp;scene=21#wechat_redirect">张璐阳老哥出海破壳赚了 2 刀的喜讯</a>，跟大家温习了“站找站、词找词”的 5 步循环。</p>
+<p>结果昨晚后台好几位虾友私信问我：</p>
+<p>&gt; “虾哥，大家都说搞出海搞 SEO 要先把地基打牢，但到底啥是基础？啥是地基啊？总不能天天拿着各种清单机械打勾吧，到底该怎么学、怎么练扎实？”</p>
+<p>可能很多刚起步的朋友，心里也一直憋着这个疑问。</p>
+<p>其实熟悉我的老读者都知道，从去年底我动念头搞出海开始，只要一遇到卡壳或者迷茫，我就会跑去死磕哥飞公众号的那几百篇干货。</p>
+<p>一遍看不懂就看两遍，反复看，反复做笔记，再拿到自己的独立站上去验证。</p>
+<p>今天索性把这些压箱底的笔记彻底抖出来，结合我这一年多真金白银买域名、上站踩坑的教训，完完整整拆解一次：</p>
+<p><strong>到底什么才是真正的 SEO 地基？哪些硬技能必须练扎实？以及怎么用一套最稳的实操路径走出新手村？</strong></p>
+<p>废话不多说，咱们直接上硬菜。</p>
+<h3>01 SEO 的“地基”到底是什么？</h3>
+<p>很多人一听到“打牢 SEO 地基”，第一反应就是去搜一份现成的“SEO 优化 Checklist”：</p>
+<p>Title 放关键词了吗？图片加 Alt 标签了吗？Sitemap 提交了吗？外链做了吗？</p>
+<p>对照着清单一项一项打勾，觉得全打上勾了，地基就算打牢了。</p>
+<p>说实话，大错特错。</p>
+<p>在出海圈子里，真正的 SEO 玩家通常分三个段位：</p>
+<ul>
+<li><strong>第一层，执行型</strong>：手里拿着清单，别人让干啥就干啥，机械打勾；</li>
+<li><strong>第二层，策略型</strong>：在已知的规则和框架里，懂得算账和权衡，能做出局部最优解；</li>
+<li><strong>第三层，原理型</strong>：真正吃透了底层搜索机制。哪怕遇到前所未有的新场景、新算法波动，自己也能推导出打法。</li>
+</ul>
+<p>发现没有？</p>
+<p>如果你脑子里只有那几张死板的清单，那你充其量只是个随时能被替代的搬砖工。</p>
+<p>一旦哪天网站不收录了，或者关键词排名往下掉，你就会两眼一抹黑，除了到处发帖问“谷歌是不是又抽风了”，根本不知道问题出在哪。</p>
+<p><strong>所谓的地基，从来不是死记硬背几十条优化条目，而是推着你从“执行型”跨越到“原理型”的底层知识和认知骨架。</strong></p>
+<p>飞哥在文章里曾说过一句特别扎心的大白话：</p>
+<p>&gt; “你一个做 SEO 工作的人，如果对谷歌搜索的工作原理不了解，就只能学会 SEO 的皮毛。”</p>
+<p>懂底层原理的人，看到一个 HTML 标签、一次状态码返回，脑子里立马能浮现出爬虫抓取和权重传递的全链路；</p>
+<p>不懂原理的人，做 SEO 就只能全凭烧香拜佛看玄学。</p>
+<h3>02 做站搞钱的五大基础板块：你的全景能力图</h3>
+<p>做独立站出海，要想真正跑通一个正向循环的商业闭环，底层其实离不开这五块大拼图：</p>
+<p>| 基础板块 | 核心目标 | 解决的关键问题 |<br />
+| ① 建站基础 | 技术地基 | 怎么低成本、高效率上线一个让搜索引擎喜欢的合格站点 |<br />
+| ② SEO 基础 | 核心地基 | 怎么让爬虫爬得到、看得懂、愿意给好词高排名 |<br />
+| ③ 推广基础 | 冷启动地基 | 怎么利用工具链顺藤摸瓜，给新站引来第一波信任和权重 |<br />
+| ④ 运营基础 | 迭代地基 | 怎么看懂后台数据波动，持续修剪和盘活老页面 |<br />
+| ⑤ AdSense 基础 | 商业化地基 | 流量进来之后，怎么稳妥高效地把真金白银揣进口袋 |</p>
+<p>这五个板块就像木桶的五块板，缺了任何一块，网站都很难持续搞到钱。</p>
+<p>下面我把这五大板块拆碎了讲。</p>
+<h3>03 关键技能逐层拆解：必须吃透的五大硬本领</h3>
+<h4>1. 建站基础（技术地基）</h4>
+<p>我们做技术出身的朋友都知道一句大实话：</p>
+<p><strong>技术地基没搭好，搜索引擎爬不到、看不懂、抓取成本还死高。后面你再怎么拼命堆内容、刷外链，也全都是事倍功半。</strong></p>
+<p>这一块必须拿下两部分能力：</p>
+<ul>
+<li><strong>底层机制</strong>：HTTP 状态码、爬虫工作机制，以及谷歌搜索的四个核心阶段：<code>抓取（Crawl） → 解析（Parse） → 索引（Index） → 查询展现（Serving）</code>。  懂了这四个阶段，很多诡异现象就想通了。比如“为啥 Ahrefs 能查到外链，GSC 后台却看不到？”——说白了，Ahrefs 爬到了不代表谷歌爬到了，谷歌爬到了不代表愿意收进索引库，中间隔着好几层权重过滤呢！</li>
+<li><strong>实操硬功</strong>：选干净无黑历史的域名；在 Cloudflare 配 DNS 解析；用 Cloudflare Pages 或 Vercel 秒级部署；埋好统计代码和 GSC 权属验证；配置 robots.txt（严防误写 Disallow 全站）；按量切分 Sitemap；设计扁平清晰的 URL 路由；以及优化核心网页指标（Core Web Vitals），确保首屏加载 LCP &lt; 2.5s。</li>
+</ul>
+<h4>2. SEO 基础（核心地基）</h4>
+<p>核心中的核心，重点死磕两件事：</p>
+<ul>
+<li><strong>关键词研究（找需求）</strong>：</li>
+<li><strong>站内优化（On-Page SEO）</strong>：</li>
+</ul>
+<h4>3. 推广基础（冷启动地基）</h4>
+<p>牢记四步工具链循环：<strong>词找词 → 词找站 → 站找词 → 站找站</strong>。</p>
+<p>新站刚上线，别去瞎买垃圾外链。老老实实去提交一批高质量免费导航站、Product Hunt、Hacker News、Reddit、X 等平台，先把第一批品牌曝光与抓取信号建立起来。</p>
+<h4>4. 运营基础（数据与迭代地基）</h4>
+<p>学会看 GSC 后台的三维数据：<strong>曝光量、点击量、平均排名</strong>。</p>
+<ul>
+<li>曝光很高但没点击？回去改 Title 和 Description，提升吸引力；</li>
+<li>连曝光都没有？检查词是不是选偏了，或者页面收录被卡住了；</li>
+<li>页面上线不是终点，定期修剪老页面、微调内容和内链，才能持续保鲜。</li>
+</ul>
+<h4>5. AdSense 基础（商业化变现地基）</h4>
+<p>流量有了，必须搞懂变现逻辑：展示数、CTR、CPC 单价以及千次展示收益（RPM）。</p>
+<p>搞清楚哪些页面类型变现效率高，在不伤害核心用户体验的前提下合理安排广告位，稳稳当当落袋为安。</p>
+<h3>04 新手村出关路线：三步打通任督二脉</h3>
+<p>看到这里，可能大家会问：</p>
+<p>“虾哥，道理我都懂了，但面对这么多板块，我一个新手到底该从哪一步迈出第一脚？”</p>
+<p>其实，哥飞在公众号里给新手开出过一套非常经典的实战训练路线。结合我自己的摸索，建议大家分这三步走：</p>
+<h4>第一步 看 100 个词、1000 个站，把手感看出来</h4>
+<p>做站之前，先做两项输入储备：</p>
+<ul>
+<li>啃透一手原典：谷歌官方《搜索中心文档》、Brian Dean《谷歌排名关键因素》、Ahrefs 的《On-Page SEO 教程》。别看二手营销号。</li>
+<li>跑通一周高强度基本功训练：</li>
+</ul>
+<p><strong>刚开始看会觉得枯燥，但当你真的一口气看完了 100 个关键词、1000 个真实网站和网页的时候，某种手感就自然生长出来了。</strong></p>
+<p>你会一眼看懂别人的页面为什么能排在前面。</p>
+<h4>第二步 放弃一站暴富！用“三个练手站”走出新手村</h4>
+<p>不要指望第一个站就能月入千刀，把目标拆解成三个阶梯站：</p>
+<ul>
+<li><strong>第一个练手站（只练跑通全流程）</strong>：  先别管什么大热词。想一个独一无二的网站名字，花十几块买个便宜域名，把解析、部署、埋统计、交 GSC、等收录的全流程跑通。 直到在谷歌搜这个独特的名字能稳排第一，这个站的使命就完成了。你证明了自己具备把站从 0 交付给搜索引擎的能力。</li>
+<li><strong>第二个练手站（练精准选词与基础外链）</strong>：  找一个每天几十次搜索、几乎零竞争的小长尾词。 用这个词做核心页面，收录后手动发几个基础外链、提交几个导航站。 静下心来观察排名从几百名开外慢慢爬进前三页、最后拿下第一页。 到了这一刻，你才会真正体会到外部信号对排名的推动力。</li>
+<li><strong>第三个练手站（练内页矩阵与树形内链）</strong>：  选一个每天几百搜索量、有一定竞争度的实用型关键词。 严格贯彻“分门别类罗列”，铺一批高质量内页，用树形内链将全站串联起来，辅以适度外链。 当内页开始获取海量长尾流量，把首页核心词抬上谷歌第一页—— <strong>恭喜你，你已经彻底走出新手村了！</strong></li>
+</ul>
+<h4>第三步 告别新手村，正式做站的死铁律——先收词，再建站！</h4>
+<p>走出新手村后，真正要去做商业站、垂直需求站的时候，千千万万记住这个铁律：</p>
+<p>很多新手最容易犯的毛病，就是顺序从一开始就反了——拍脑袋想了个点子，先把域名买了，首页手搓了三天，然后坐在电脑前发呆：“我这站该优化哪些词呢？”</p>
+<p>更稳健的顺序永远是<strong>先收词，再建站</strong>：</p>
+<p>●●●CODE</p>
+<pre><code>多入口收集词库 → 补全月搜索量与趋势 → 剔除无关词、合并同义意图 → 按搜索意图分组 → 规划页面形态 → 生成第一批 URL 规划清单 → 人工剔除薄内容页面 → 挑出最有把握的 5~10 个核心页面先行动工上线
+</code></pre>
+<p>倒推着做，你的每一个页面从诞生的第一天起，就是奔着具体搜索需求去的。</p>
+<p>能把这三步扎扎实实走通，在整个互联网里，就没有你不敢碰的词了。</p>
+<p>无非是难度高一点的词，需要投入更长的时间、做更扎实的内容和更深的外链罢了。</p>
+<h3>05 老程序员的心法：动起手来，所有问题都不是问题</h3>
+<p>最后想跟各位虾友聊聊心法。</p>
+<p>哥飞在文章里总结过九个字：<strong>“找到正确方法 + 持续执行 + 足够耐心。”</strong></p>
+<p>说实话，从去年底到今年经历过裁员、经历过全职家里蹲、经历过账号限流，再到前天发现自己太依赖 AI 导致技能退化而警醒。</p>
+<p>我最大的体会就是：<strong>在出海这条路上，围观是拿不到结果的。</strong></p>
+<p>天天在各种群里看大佬们秀 1000 刀、几万刀的收入截图，除了给自己徒增焦虑，毫无用处。</p>
+<p>不动手，那所有的未知全都是天大的问题；</p>
+<p><strong>只要动起手来，买上一个便宜域名，把代码推上去，遇到没收录就去查日志，遇到排名不动就去补内链——动起手来，所有的问题就都不再是问题。</strong></p>
+<p>今天把这套框架理清楚了，我也准备按照这套练手逻辑，在我接下来的新需求站上扎扎实实再跑一次。</p>
+<p>兄弟们，与君共勉，一起走出新手村！</p>
+<p>好咯，今天就到这里啦，我们明天见。</p>
+<p>往期推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a></p>
+<p>合集推荐：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect">关键词分享</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect">新手出海上站合集</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect">群友出海问题系列</a></p>
+<p><strong>·······END·······</strong></p>
+<p><strong>感谢你读到最后，帮我点个“ 赞 ”+“ 推荐 ”，并“ 分享 ”给更多人吧。</strong></p>
+<p><strong>【关于作者】</strong><br />
+我是小虾米。<br />
+一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。<br />
+现在，我是一名“白班搞主业，晚上搞事业”<strong>的独立开发者。 这里记录的，是我用AI和代码，</strong>“两条腿走路”，最终实现工作自由的全过程。<br />
+关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛👇👇👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487486&amp;idx=1&amp;sn=ab0e4d953793bd7f70af3d5b247d46a3&amp;chksm=f0352978c742a06e1a54c631f2d705b63065cce28d3e0b703c9f16a4a31eed561a5705dedcfa#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a><a class="rel" href="2247486284.html"><span>让 AI 每天帮我盯 SERP，新站一冒头当天就知道</span><time>2026-11-17</time></a><a class="rel" href="2247486221.html"><span>通过Google 的富媒体功能提升点击率</span><time>2026-10-10</time></a><a class="rel" href="2247486112.html"><span>通过 API 分析Bing 数据</span><time>2026-08-22</time></a><a class="rel" href="s2-2247486683.html"><span>群友 GSC 里的词曝光低到离谱？今天就把这事给说透、讲清楚</span><time>2026-08-12</time></a></div>
+<div class="pager"><a href="2247486221.html">← 通过Google 的富媒体功能提升点击率</a><a href="s2-2247487509.html" style="text-align:right">Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达” →</a></div>
+</div></div>
+
+</body>
+</html>

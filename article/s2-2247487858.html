@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集 · 网站出海知识库</title>
+<meta name="description" content="先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集</h1>
+<div class="meta"><time>2026-11-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 月度文章合集</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span></div>
+<div class="box"><h2>摘要</h2><p>先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。</p></div>
+<div class="box"><h2>要点</h2><ul><li>还是那句话：金额随意，一分也是爱，嘿嘿。</li><li>在开始盘点之前，先感慨两句：回过头看整个 11 月，这大概是我折腾 Web 出海一年多以来，节奏最猛、情绪起伏最大、也最有里程碑意义的一个月。</li><li>01 SaaS 订阅站破冰：摸索一年从 0 到 6 单，与 54 天全景复盘</li><li>后面几单来得更魔幻：紧接着谷歌搜索送来第 2 单，Bing 送来第 3 单，Direct 送来第 4 单，愣是把开单玩成了集卡游戏（老站那边倒是撞上谷歌算法更新暴跌了 80%，也算是喜忧参半 Orz）。</li><li>补一篇首单复盘：54 天、259 个注册、十几笔弃单，第一单到底是怎么来的</li><li>02 硬核基建与排雷：Cloudflare 万字踩坑、三层埋点与徽章回滚</li><li>结果紧接着就乐极生悲：本来打算分一周慢慢上徽章外链，我一时粗心没把范围交代死，AI 一口气在首页贴满 30 个徽章做成跑马灯，两三天后谷歌直接一记闷棍，流量差点清零，最低一天只剩 5 个点击。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。</p>
+<p>前几天我还在文章里跟大家说要早睡早起调作息呢，结果话音刚落，身体还是先给了个提醒。同志们，折腾归折腾，身体这个革命的本钱真不能透支。</p>
+<p>一转眼，又到月底最后一天咯。</p>
+<p>今天按例进行 11 月度总结，这篇文章也会开启赞赏。如果各位觉得这个月的分享对你有一丢丢启发，欢迎支持一波。</p>
+<p>还是那句话：金额随意，一分也是爱，嘿嘿。</p>
+<p>在开始盘点之前，先感慨两句：回过头看整个 11 月，这大概是我折腾 Web 出海一年多以来，<strong>节奏最猛、情绪起伏最大、也最有里程碑意义的一个月</strong>。</p>
+<p>月初靠着飞哥和各位虾友的支持，终于如愿加入哥飞社群；出海摸索了一年多，手头的 SaaS 订阅站这个月终于彻底破冰，累计出了 6 单，前 4 单集齐了 ChatGPT、谷歌搜索、Bing、Direct 四大渠道；中间 Claude 账号被误封，我一冲动上了 Gemini Ultra，又硬着头皮跟谷歌和 Anthropic 磨了 5 天把 125 刀的 Max 订阅捞了回来；顺手还把每天高强度自用的多 Agent 工作台 Shoal 开源了，月末在猫哥提议下又开了视频号。</p>
+<p>当然，踩的坑同样一个比一个刺激：AI 一口气往首页贴了 30 个徽章被谷歌按在地上摩擦、刚出两单 Cloudflare 数据库一天连崩两次、连写几篇长文熬到凌晨四五点差点停更……</p>
+<p>说实话，虽然累得够呛，但看着手头的东西一件件跑通，心里比之前任何时候都要踏实。</p>
+<p>接下来是我对整个 11 月份的总结。1 号到 28 号一共 28 篇日更，我按主题分成了 6 个板块，每个板块挑重点聊两句，各位可以按需取用。</p>
+<h4>01 SaaS 订阅站破冰：摸索一年从 0 到 6 单，与 54 天全景复盘</h4>
+<p>这是整个 11 月最让我激动的一条线。</p>
+<p>新站跑起来之后，11 月初我就把 YouTube、Facebook、推特、Reddit 能铺的渠道全铺开了，结果被 Reddit 封麻了，顺手还把开源视频站模板 shrimpreel 升级支持了手机扫码上传。</p>
+<p>没过几天，推文意外爆了，ChatGPT 也开始给新站送流量，连带着谷歌搜索都给了曝光和点击。</p>
+<p>好家伙，流量是有了，但死活不出单！来的全是用完免费额度就溜的白嫖党，把我急得抓狂。跑去请教飞哥之后，我干脆按流量来源分组、狠心砍掉一半免费积分继续扛。</p>
+<p>结果 11 月 12 号晚上——<strong>摸索了一年多，我的出海 SaaS 订阅站终于破冰出了第一单！</strong></p>
+<p>后面几单来得更魔幻：紧接着谷歌搜索送来第 2 单，Bing 送来第 3 单，Direct 送来第 4 单，愣是把开单玩成了集卡游戏（老站那边倒是撞上谷歌算法更新暴跌了 80%，也算是喜忧参半 Orz）。</p>
+<p>等数据沉淀了一周多，我在 21 号老老实实补上了一篇 54 天、259 个外部注册、14 笔过期弃单的完整首单复盘。<strong>出海最熬人的从来不是写代码，而是熬过漫长的零反馈期，把流量、交互和结账里的每一点摩擦抠掉</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487629&amp;idx=1&amp;sn=b5427aa64c130ebf0aeb87819c9047a0&amp;scene=21#wechat_redirect">被 Reddit 封麻了！全网铺开新站推广，顺便给开源模板升个级</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487706&amp;idx=1&amp;sn=9c9d93b98dccf1724ca92a9baa08f623&amp;scene=21#wechat_redirect">推文爆了、ChatGPT 送流！依然没开单，聊聊出海与 GEO</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487720&amp;idx=1&amp;sn=39e52df3bbc8aa2dc5b820a9053cc89f&amp;scene=21#wechat_redirect">被 GPT 推荐却死活不出单？请教哥飞后，我针对流量改了积分规则</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487732&amp;idx=1&amp;sn=3bac1ad910eaac36364b2ecc2ed924a6&amp;scene=21#wechat_redirect">GPT 推荐的全是白嫖怪？砍掉一半积分，聊聊我的出海数据链</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487739&amp;idx=1&amp;sn=4961b736ce78f8382611b1d7d5f94541&amp;scene=21#wechat_redirect">摸索一年，SaaS 订阅站终于破冰出单！致谢出海路上的贵人们</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487767&amp;idx=1&amp;sn=7b1d6fd8f739407635af2a6f95a410bf&amp;scene=21#wechat_redirect">集齐三大渠道出 3 单！老站遭暴跌 80%，优化谷歌反重力工具</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487791&amp;idx=1&amp;sn=9b2883e13dcd2a6e58e086b94879e4b1&amp;scene=21#wechat_redirect">补一篇首单复盘：54 天、259 个注册、十几笔弃单，第一单到底是怎么来的</a></p>
+<h4>02 硬核基建与排雷：Cloudflare 万字踩坑、三层埋点与徽章回滚</h4>
+<p>如果说上面是高光时刻，那这个板块全是真金白银换来的血泪教训。</p>
+<p>月初刚进哥飞社群，我把 Claude Code 追问哥飞 SEO Agent 做成了专属技能，又用自己起量的工具站给新站挂了第一条外链，算是真正尝到了“自建果园”的甜头。</p>
+<p>结果紧接着就乐极生悲：本来打算分一周慢慢上徽章外链，我一时粗心没把范围交代死，AI 一口气在首页贴满 30 个徽章做成跑马灯，两三天后谷歌直接一记闷棍，流量差点清零，最低一天只剩 5 个点击。连夜回滚自救之后，我干脆用 DeepSeek-Harness + ds-bot 把外链自动化系统彻底重构了一遍。</p>
+<p>更刺激的是刚出前两单那三天：首位海外付费用户打包导出高清大图，压缩包刚超 24 MB 就连挂 5 次，我赶紧发邮件道歉并补送 50 积分；14 号 Cloudflare D1 数据库一天连崩两次——第一次是 10 分钟跑一次的清理任务 2 小时 14 分烧光 500 万行免费读取，修完索引直接从每趟 502,500 行压到 11 行；第二次更难绷，竟是我自己连着线上库跑复盘查崩的 Orz。半夜掏 5 美金升套餐救完火，我干脆写了篇万字长文把 Cloudflare 全家桶的坑全盘了一遍。</p>
+<p>后面有群友问我首单复盘里的漏斗和渠道归因怎么做的，22 号我又兑现承诺，把这套“GA4 / Clarity / Umami + 业务事件表 + 首触归因表”的三层埋点细细拆了一遍。<strong>前期偷过的懒，早晚会在真实用户和流量进来的那天连本带利补上</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487667&amp;idx=1&amp;sn=3005ebe8c89a2b45a11a0c56f7fe45e6&amp;scene=21#wechat_redirect">把哥飞 Agent 做成技能！竞品 90% 靠 ChatGPT，聊聊自建果园</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487681&amp;idx=1&amp;sn=5cb15cf2c7fff89b151ab89be02149b2&amp;scene=21#wechat_redirect">首页贴 30 个徽章被谷歌暴击！差点清零的回滚自救实录，附哥飞Agent专属技能</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487699&amp;idx=1&amp;sn=57fd882114ae1848e75a83c2fee9b9e4&amp;scene=21#wechat_redirect">AI 偷加 30 个徽章！流量没死绝，聊聊外链自动化重构</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487760&amp;idx=1&amp;sn=395ac2d0f9877172ebff935ad5810e5e&amp;scene=21#wechat_redirect">刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487796&amp;idx=1&amp;sn=3635465bfdf8abb9a90e7b67694b5908&amp;scene=21#wechat_redirect">群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</a></p>
+<h4>03 AI 工程化与开源 Shoal：从调教单兵到多 Agent 协作</h4>
+<p>这个月另一个大头，是把跟 AI 一起干活的这套方法论彻底沉淀了下来。</p>
+<p>月初先是把哥飞 SEO Agent 接进 Claude Code，顺便提醒自己别去盲目折腾什么 super-agent 陷入精力陷阱；9 号扒完本地聊天记录，发现自己光给 Claude Code 就发了 3900 多条消息、Codex 5600 多条，干脆整理了一篇长文，把产品第一责任人、<code>AGENTS.md</code> 一处改三家生效、分级委派、交叉评审和 Windows 五大坑全写了出来。</p>
+<p>15 号又啃完 Antigravity CLI 的 508 个会话、近 7 亿提示词 Token 日志，把 91.74% 缓存偏低和后台无头调用被停号的血泪坑扒了个底朝天，顺便兑现 10 号的承诺——<strong>把多开窗口连 96 GB 内存跑 Warp 都闪崩逼出来的多 Agent 工作台 Shoal 正式开源了</strong>！</p>
+<p>20 号那篇里，朋友一句吐槽“干啥都是先写 prompt”，逼着我干脆再补一篇多 Agent 协作长文，把“单家包工头+小弟”和“三家混用一件事只能有一个主 Agent”两层规矩讲透。<strong>模型决定了智商上限，但省钱、顺手、不翻车的下限，永远得拿真实踩坑一点点抠出来</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487651&amp;idx=1&amp;sn=2309105120512eebac8819fbd2a44d3f&amp;scene=21#wechat_redirect">把哥飞 SEO 接进 Claude Code！聊聊我为什么拒绝精力陷阱</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487713&amp;idx=1&amp;sn=56ab87bfe91d6f64961ffc39153c576c&amp;scene=21#wechat_redirect">狂发 3900 多条消息、额度两次干光！我把 Claude Code 用顺手的踩坑经验全在这了</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487753&amp;idx=1&amp;sn=b89c279a5409ac166344d11c68f46215&amp;scene=21#wechat_redirect">狂跑 508 个会话！把 Antigravity CLI 调顺手，顺便开源工作台</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487786&amp;idx=1&amp;sn=73fb2911d789ca9d11d554f7a3441c20&amp;scene=21#wechat_redirect">朋友问我多个 AI 怎么配合干活，我说先定主次，他回我：干啥都是先写 prompt</a></p>
+<h4>04 封号维权与换枪体感：5 天捞回 125 刀 Max，深扒 Gemini 实测</h4>
+<p>这一块绝对是本月最具戏剧性的连续剧。</p>
+<p>13 号 Claude 账号做完 KYC 验证直接阵亡，我刚陷入 EMO，飞书弹窗就送来谷歌搜索的第 2 单，心情一秒从谷底冲上云霄，当天下午一冲动干脆开了 199.99 刀/月的 Gemini Ultra 救急。</p>
+<p>更离谱的是下半场：让 Gemini 帮我起草英文申诉，第二天凌晨账号就解封了，结果还剩 9 天的 125 刀 Max 订阅却变成了 Free！我没认栽，硬是跟 Google Play 客服过了三轮招，被 Anthropic 机器人 Fin 9 分钟关单，又钻进网页版 Get Help 才撞见人工，中间还收到一封开头写着“Hi Team”、把我这单误标成盗刷的乌龙邮件。整整磨了 5 天，17 号晚上 Max 居然悄没声儿地回来了。</p>
+<p>至于大家问得最多的 Gemini 怎么样，19 号那篇集齐四大渠道出第 4 单的文章里，我也把大实话说透了：模型确实是一线水准，但 Antigravity 客户端体验稀烂，妥妥的“拿着香喷喷的大米饭，就着屎来吃饭”。<strong>多备几家模型、别把鸡蛋全放一个篮子里，遇上风控才不会原地抓瞎</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487746&amp;idx=1&amp;sn=9d35b0b595f5ad8fa11b81f42574a55f&amp;scene=21#wechat_redirect">封号刚 EMO 扭头又出单！坐过山车后，上车 Gemini Ultra</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487774&amp;idx=1&amp;sn=38a6b6d3644248292fdda2d8437e2349&amp;scene=21#wechat_redirect">Claude 封号申诉成功了！丢掉的 125 刀 Max 订阅，磨了 5 天也回来了</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487781&amp;idx=1&amp;sn=3cc47a3df9c9c3062562b1bbcaa280fd&amp;scene=21#wechat_redirect">集齐全网四大渠道出第 4 单！深扒 Gemini：好饭就着屎吃</a></p>
+<h4>05 月末“摊煎饼”扩盘：一天上新站、游戏 Demo 与开通视频号</h4>
+<p>到了 11 月最后一周，基建稳了、工作台顺手了，我的节奏明显提了起来。</p>
+<p>为了不浪费谷歌 Ultra 赠送的算力和音视频权益，我手痒开坑做了个游戏 Demo，回到舒适区干着非但不累还特别开心，眼看着就能拉 QQ 群招募玩家内测了；25 号分享刷推挖到一个工具站需求、调研验证后秒买域名，隔天 26 号就直接把新站推上线，紧接着 27 号就启动了每日增长任务。</p>
+<p>那几天同时还跑去朋友公司驻场协助推进快要上线的合作项目，连朋友那边的游戏项目都跑出了“策划写飞书文档 → 定时扫描 → AI 开发 → 人工逐项验收推送”的半自动流程；Shoal 升级新增了对话模式；外链自动化系统也迭代收尾（27 号那天因为驻场实在抽不开身，只好抱歉把同步推迟到了这周，等整理好就同步给之前买过外链付费文章的虾友）。</p>
+<p>28 号还在 #熊猫聊出海 猫哥的提议下，顺手开通了视频号“浅水虾-虾哥”，放出了用 Gemini-4-neon 做的游戏美术生产管线视频。看着摊子铺得挺大，其实逻辑很简单——<strong>像街边摊煎饼一样，先稳住一个点，再慢慢以点带面往外扩散，绝不盲目铺开</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487814&amp;idx=1&amp;sn=670e79ece00259243b760fca2fe927bc&amp;scene=21#wechat_redirect">为了不浪费谷歌 Ultra，我手痒开坑做游戏！出海主线绝不跑偏</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487821&amp;idx=1&amp;sn=a80621d06e17a71ecb69b6c18dfd09b0&amp;scene=21#wechat_redirect">刷推挖到需求秒买域名！为什么这次我做工具站，而不是 SaaS？</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487832&amp;idx=1&amp;sn=7c75c1c32c7abc5ff3d906e3dc4dd9ff&amp;scene=21#wechat_redirect">昨天买域名今天新站上线！多 Agent 并发，聊聊我的忙而不乱</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487839&amp;idx=1&amp;sn=6f619c884c88816eceae6494675cd26e&amp;scene=21#wechat_redirect">自动化外链迭代完成却要食言？聊聊飞书联动 AI 的开发天花板</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487851&amp;idx=1&amp;sn=7d0dc3666c01fc8ee5f5efc7990a7cd7&amp;scene=21#wechat_redirect">开通视频号！附游戏美术生产管线，聊聊像摊煎饼一样出海</a></p>
+<h4>06 入群圆梦与生存实话：打破恐惧、论迹不论心与两条腿走路</h4>
+<p>最后留给老读者最熟悉的底色：心态和实话。</p>
+<p>11 月 1 号，借着哥飞特开的推荐链接和各位虾友的支持，我终于凑齐费用进了哥飞社群（16 群），也算圆了一直以来的心愿。双十一那天，我把自己在用的两个付费社群（帅张星球管“会用 AI”，哥飞社群管“用 AI 赚到钱”）坦坦荡荡写出来，有佣金说有佣金，没佣金说没佣金。</p>
+<p>月初接朋友项目后端的时候，我也怂过怕写崩，是朋友一句天塌不下来有他托底，让我放开了干——其实新手不敢上站、不敢碰大词也是一个道理，迈出第一步才能打破心里的恐惧。</p>
+<p>到了 23 号，连着写完几篇硬核长文、每天熬到凌晨四五点，我是真有点扛不住、动过停更的念头。那天干脆把最扎心的现实聊透了：上有老下有小，我现在并不是全职上站，相当大一部分精力都在朋友的合作项目上。<strong>先靠主业活下来、保住现金流，再拿副业攒底气和退路，两条腿走路才不会在半路摔倒</strong>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487636&amp;idx=1&amp;sn=9bb8124f26c99bf17245a3de6cb1c790&amp;scene=21#wechat_redirect">终于加入哥飞社群！从囊中羞涩到带货进群，聊聊出海人的论迹不论心</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487660&amp;idx=1&amp;sn=df9d3553dafb654010162a9211982c4d&amp;scene=21#wechat_redirect">怕写崩不敢接后端？从朋友托底到死磕大词，出海必须打破内心恐惧</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487725&amp;idx=1&amp;sn=242bed32b1bb1eff29860f95a83a6209&amp;scene=21#wechat_redirect">双十一不买键盘了，钱花在这两个社群：AI + 出海</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487803&amp;idx=1&amp;sn=b959db6732e1a944ae0596e0195f6f5f&amp;scene=21#wechat_redirect">凌晨四五点睡差点停更！上有老下有小，聊聊为何不全职出海</a></p>
+<p>以上就是 11 月份 1 号到 28 号的全部 28 篇日更，一篇不落。</p>
+<p>回头串起来看，8 月是失业自救与心态重建，9 月是社群爆发与跑通基础变现，10 月是开源交付与夯实地基，而这个 11 月，终于迎来了 <strong>SaaS 订阅站破冰出单、全链路基建排雷和多 Agent 工程成型</strong>。</p>
+<p>昨天因为身体原因鸽了一期，正好也逼着自己慢下来喘口气。路还长着呢，不争一时之短，得争一世之长。</p>
+<p>再次感谢这几个月一直赞赏支持我、在群里一起交流打气的各位虾友和同志们。</p>
+<p>明天就是 12 月 1 号了，先把身体养利索，新的一月，咱们继续稳步往前拱！</p>
+<p>好咯，今天就到这里啦，我们明天见！</p>
+<p>往期推荐</p>
+<p>01<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486347&amp;idx=1&amp;sn=e4659e590c7b2fe8128f5305e14242e8&amp;scene=21#wechat_redirect">自动化外链解决方案，用了的朋友都说好-V-。</a> ›</p>
+<p>02<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
+<p>03<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
+<p>合集推荐</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
+<p>END</p>
+<p>感谢你读到最后，帮我点个<strong>“赞”</strong>+<strong>“推荐”</strong>，并<strong>“分享”</strong>给更多人吧。</p>
+<p>关于作者 · 小虾米</p>
+<p>35+ 游戏前端主程 · 独立开发者</p>
+<p>我是小虾米。一名35+游戏前端主程，在经历了大半年的“自由探索”后，重返职场。</p>
+<p>现在，我是一名<strong>“白班搞主业，晚上搞事业”</strong>的独立开发者。</p>
+<p>这里记录的，是我用AI和代码，“两条腿走路”，最终实现工作自由的全过程。</p>
+<p>关注我，我们一起，成为想成为的样子。</p>
+<p>都看到这里了，你不关注一下嘛 👇</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487858&amp;idx=1&amp;sn=c672a556aed7e13b101363bf589c0cc7&amp;chksm=f03537f4c742bee2b5da0e4e0dc18a972c0be5baafaba4682ad0212feb63e36688050cf4a80b#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s2-2247487880.html"><span>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</span><time>2026-12-03</time></a><a class="rel" href="s2-2247487760.html"><span>刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘</span><time>2026-11-16</time></a><a class="rel" href="s2-2247487622.html"><span>2 群满员、3 群开闸！10 月出海做站与开源破局精选合集</span><time>2026-10-31</time></a><a class="rel" href="s2-2247486912.html"><span>粉丝破 2000！8 月出海建站与失业自救精选合集</span><time>2026-08-31</time></a><a class="rel" href="s2-2247486610.html"><span>建军节打打鸡血！谷歌 6 大建站形态与 10 种美金变现管道全拆解</span><time>2026-08-01</time></a><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a></div>
+<div class="pager"><a href="s2-2247487796.html">← 群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</a><a href="s2-2247487865.html" style="text-align:right">朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务 →</a></div>
+</div></div>
+
+</body>
+</html>
