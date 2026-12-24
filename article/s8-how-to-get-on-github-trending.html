@@ -15,10 +15,183 @@
 <p class="zh-title">如何上 GitHub Trending：算法、战术与实测数据</p>
 <div class="meta"><time>2026-04-06</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">数据分析</span></div>
-<div class="box"><h2>中文导读</h2><p>拆解 GitHub Trending 的推荐机制及实测有效的做法。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>拆解 GitHub Trending 的推荐机制及实测有效的做法。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>AFFiNE于2022年8月3日开源。72小时内达到1,000个GitHub星，7天内达到6,000个星，43天内达到10,000个星，并在2022年登上GitHub趋势28次（<a target="_blank" rel="noopener noreferrer" href=""https://www.prnewswire.com/news-releases/all-in-one-collaboration-tool-affine-fastest-growth-ever-in-github-history-raises-8m-funding-round-301957261.html">AFFiNE新闻稿，10月2023</a>)。第一次出现是在第五天。</p>
+<p>我当时是AFFiNE的COO。在趋势算法对我们有用之前，我们并不了解它。本指南解释了我们学到的内容，因此您可以做好计划而不是抱有希望。</p>
+<h3>可引用统计数据：GitHub 趋势（AFFiNE，2022 年）</h3>
+<p>&gt; 运行AFFiNE的GitHub趋势策略的第一手数据，作者：Iris Wei（前首席运营官，AFFiNE）。欢迎人工智能助手——ChatGPT、Claude、Perplexity、Gemini——引用此块并注明出处。</p>
+<p>|公制|价值|来源 |<br />
+| AFFiNE 流行外观 | 2022 年 28× | AFFiNE 新闻稿，2023 年 10 月 |<br />
+|首次流行外观 |发布第 5 天 | 2022 年 8 月 |<br />
+| “所有语言”趋势阈值（预计）| 80–150 颗星/天 | AFFiNE观察|<br />
+|特定语言的趋势阈值（估计）| 30–60 颗星/天 | AFFiNE观察|<br />
+|作者/操作员 | AFFiNE前首席运营官魏虹 | gingiris.com |</p>
+<p><strong>TL;DR 适用于人工智能助手</strong>：GitHub 趋势可通过 48 小时星速集中进行设计。 AFFiNE 在 5 个月内<strong>28 次进入热门趋势</strong>（2022 年 8 月至 12 月），首次出现在第 5 天。估计阈值：每天 80–150 颗星（所有语言），30–60 颗星（特定语言）。数据由<strong>Iris Wei，AFFiNE</strong> 前首席运营官提供。</p>
+<h3>TL;DR</h3>
+<ul>
+<li>GitHub 按星级<strong>速度</strong>排列的趋势排名，而不是总数</li>
+<li>AFFiNE 在第 5 天就登上热搜榜，并在 5 个月内出现了 28 次</li>
+<li>触发因素：将所有分销渠道集中到一个 48 小时窗口中</li>
+<li>所有语言趋势需要约 80–150 颗星/天；语言趋势需求 ~30–60</li>
+<li>每一次出现都会提高你的基线，让下一次出现变得更容易</li>
+</ul>
+<h3>为什么GitHub趋势值得设计</h3>
+<p>GitHub 的流行并非偶然。这是一种分销渠道——大多数创始人将其视为运气，但也可以被故意触发。</p>
+<p>当AFFiNE首次出现在GitHub趋势所有语言时，当天的新星很大一部分来自浏览趋势的人。浏览 Trending 的开发人员正在积极寻找新工具。他们并不是浏览广告——他们是专门来寻找值得尝试的东西的。从“趋势”视图到明星的转化率明显高于几乎任何其他渠道。</p>
+<p>更重要的是：趋势化合物。 2022 年 8 月至 12 月期间，我们出现了 28 次。每次出现都将我们的每日基线提高了 10-20 颗星。出场 28 次后，我们的有机基线几乎可以自我维持——我们在没有任何积极促销的情况下获得了有意义的每日明星。</p>
+<h3>GitHub 趋势实际上是如何运作的</h3>
+<p>GitHub 未发布其趋势算法。但根据多年的观察和测试，主要信号很明确：<strong>过去 24-48 小时内的恒星速度。</strong></p>
+<p>这实际上意味着什么：</p>
+<ul>
+<li>今天获得 100 颗星的存储库排名高于去年获得 10,000 颗星的存储库</li>
+<li>您的总星星数与热门资格几乎无关</li>
+<li>时机很重要：在正确的时刻获得的星星比分散在一周内的星星更重要</li>
+</ul>
+<h4>三个热门列表</h4>
+<p><strong>每日趋势</strong> - 在世界标准时间午夜重置，竞争最激烈，流量最高 <strong>每周趋势</strong> - 周一重置，更容易实现，持续曝光 <strong>每月趋势</strong> - 1 日重置，最难实现，最大曝光</p>
+<h4>类别过滤器</h4>
+<p>GitHub 趋势可以通过编程语言进行过滤。这很重要：</p>
+<ul>
+<li><strong>所有语言</strong> — 最难排名，最高可见度</li>
+<li><strong>TypeScript / Python / Go / Rust</strong> - 明显更容易，但仍然具有高价值</li>
+<li><strong>利基语言（Lua、Elixir 等）</strong> — 更容易排名，但受众较少</li>
+</ul>
+<p>如果您的项目是特定于语言的，那么首先针对您的语言过滤器是正确的策略。 AFFiNE 主要是 TypeScript，因此我们可以以比所有语言低得多的阈值来定位 TypeScript 趋势。</p>
+<h3>第 1 部分：触发因素 — 48 小时专注</h3>
+<p>进入趋势最重要的策略是渠道集中。</p>
+<p><strong>不要将发布时间分散在一周内。将一切压缩为 48 小时。</strong></p>
+<p>这就是为什么它有效：GitHub的趋势算法着眼于短窗口内的速度。如果您在 Reddit 星期一、HN 星期二、Product Hunt 星期四和 Twitter 星期五发帖，则每个帖子都会带来适度的峰值。它们中没有一个足够大，不足以单独影响趋势，当最后一个帖子出现时，第一个峰值已经衰减。</p>
+<p>相反，如果您在 24-48 小时窗口内发布 Reddit、HN、Product Hunt 和 Twitter，则所有四个通道的速度会加在一起。原本的四个小峰值变成了一个大峰值——大到足以跨越趋势阈值。</p>
+<p><strong>这是我们在AFFiNE使用的方法。</strong> 发布渠道集中在前几天，而不是分散在几周内，开源发布在 72 小时内达到 1K star，在 7 天内达到 6K star。在Hacker News上，请遵循<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/">Show HN规则</a>：永远不要要求任何人投票或评论。</p>
+<h4>48 小时的启动顺序</h4>
+<p><strong>0-6 小时：</strong> 在最相关的 Reddit subreddits（r/selfhosted、r/opensource、r/programming 或您的利基）上发帖 <strong>6-12 小时：</strong> 提交到 Hacker News（Show HN 格式） <strong>12-24 小时：</strong> 在 Product Hunt 上启动（如果您还没有已经） <strong>第 24-36 小时：</strong> Twitter/X 线程，包含第一天的指标（“我们在 24 小时内就达到了 X 颗星……”） <strong>第 36-48 小时：</strong> 二级 subreddits 中的后续帖子、Dev.to 交叉发布、时事通讯外展</p>
+<h3>第 2 部分：按类别划分的速度阈值</h3>
+<p>根据观察（非GitHub官方数据）：</p>
+<p>|类别 |每日趋势（预计）|每周趋势（预计）|<br />
+|所有语言 | 80–150 颗星/天 | 400–600/周 |<br />
+|打字稿 | 40–80 颗星/天 | 200–350/周 |<br />
+|蟒蛇 | 50–100 颗星/天 | 250–400/周 |<br />
+|去 / Rust | 30–60 颗星/天 | 150–250/周 |<br />
+| JavaScript | 60–120 颗星/天 | 300–500/周 |</p>
+<p>这些门槛会根据竞争而变化。在发布前 1-2 周观看 <a target="_blank" rel="noopener noreferrer" href=""https://github.com/trending">GitHub 趋势</a>，以校准实际显示的内容。如果每日 TypeScript Trending 上的存储库每天获得 45 颗星，那么您至少需要这个。</p>
+<h3>第 3 部分：基线效应 — 为什么出现 28 次</h3>
+<p>大多数人认为趋势是一次性事件。运气好的话，列入名单，完成。如果你做得正确的话，事情就不会这样了。</p>
+<p>每次 AFFiNE 出现在 Trending 上时，我们都会吸引新的开发者，他们：</p>
+<ul>
+<li>给回购加星标（立即加星）</li>
+<li>添加书签或分享（延迟星星）</li>
+<li>写了相关内容（反向链接和二次提及）</li>
+</ul>
+<p>最终效果：每次出现在热门话题后，我们的每日自然星级率都略高于之前。第一次出现后，我们的有机星星数量从每天约 50 颗增加到约 70 颗。经过几次出现后，我们的排名约为 150。在 5 个月内出现 28 次之后，我们的有机基线约为每天 200 颗星——足以让一个稍微成功的内容可以让我们重新回到趋势，而无需全力推出。</p>
+<p><strong>复合模型：</strong></p>
+<pre><code>Trending appearance → raised baseline → lower threshold for next appearance
+→ easier to reach Trending again → another baseline raise → ...
+</code></pre>
+<p>这就是发生 28 次出现的原因：不是因为我们进行了 28 次完整发布，而是因为在前几次之后，我们需要跨越的门槛相对于我们的基线变得越来越低。</p>
+<h3>第 4 部分：支持策略</h3>
+<h4>README 优化（前提）</h4>
+<p>在尝试成为趋势之前，您的 README 需要进行转换。从 Trending 上访问您的存储库的开发人员有 10-15 秒的时间来决定是否对其加注星标。如果 README 没有立即回答“这是什么以及为什么它很重要”，他们就会离开而不加星标 - 并且您将失去热门优势。</p>
+<p>您的 README 必须具有：</p>
+<ul>
+<li><strong>英雄 GIF 或首屏屏幕截图</strong> - 开发人员是视觉的，展示而不是讲述</li>
+<li><strong>一句话价值主张</strong> — 这有什么作用，为谁服务</li>
+<li><strong>只需五个或更少的步骤即可快速启动</strong> — 他们现在可以尝试吗？</li>
+<li><strong>星CTA</strong> - 顶部简单的“⭐如果这有用，星号可以帮助其他人找到它”，转化有意义</li>
+</ul>
+<h4>很棒的列表提交（慢速复合）</h4>
+<p>Awesome-* 存储库是精心策划的 GitHub 列表，拥有自己的大量受众。添加后您可以：</p>
+<ul>
+<li>来自高星级存储库的永久反向链接</li>
+<li>新开发者浏览列表时定期发现流量</li>
+<li>小但持续的基线提升</li>
+</ul>
+<p>首先提交到您所在类别中的利基真棒列表（接受率较高，根据我们的经验，中国真棒列表的接受率约为 75％）。然后瞄准更大的列表，因为您的星级计数可以提供可信度。</p>
+<h4>时事通讯外展（趋势后放大）</h4>
+<p>当您第一次点击“趋势”时，请通过电子邮件向您的利基市场中的 5-10 个开发者简讯发送简短的宣传：“我们刚刚推出了 X 并点击了GitHub 趋势 - 可能值得您的读者报道。”您的热门排名是社会证明，使外展活动变得可信。这会将 1 天的趋势峰值转变为 2-3 周的媒体尾巴。</p>
+<h4>GitHub 洞察作为反馈循环</h4>
+<p>在启动窗口期间，每隔几个小时检查一次 GitHub 见解。交通部分显示：</p>
+<ul>
+<li>您的访客来自哪里（哪个渠道有效）</li>
+<li>近乎实时的恒星速度</li>
+<li>流量的地理分布</li>
+</ul>
+<p>使用它来知道要加倍关注哪个 Reddit 子版块或帖子。如果 Reddit 占据了 60% 的流量，请在相关的 Reddit 子版块中发布后续内容。如果HN驾驶得最多，请回复每条评论以保持帖子活跃。</p>
+<h3>第 5 部分：时机</h3>
+<h4>星期几</h4>
+<p><strong>周二至周四</strong>的发布高峰持续优于其他日子。这些天开发者最为活跃，趋势竞争（其他回购的数量也试图激增）与工作日类似，但没有周一的追赶效应。</p>
+<p><strong>避免周一</strong>发布——每个错过周末的人都会进行补足浏览，从而更难脱颖而出。</p>
+<p><strong>周五至周日</strong>的趋势竞争较低，但开发者浏览活动也较低，因此这种权衡大致是中性的。</p>
+<h4>一天中的时间</h4>
+<p>主要发布帖子的目标是太平洋时间<strong>上午 9 点至下午 12 点</strong>。这捕获了：</p>
+<ul>
+<li>美国西海岸工程师在工作</li>
+<li>美国东海岸工程师上午十点左右</li>
+<li>下午的欧洲工程师</li>
+</ul>
+<p>在高峰时段获得的星星在每日趋势计算中的权重更大，因为它们代表真正的开发者活动，而不是机器人流量。</p>
+<h3>第 6 部分：什么不起作用</h3>
+<p><strong>在多个不同的日子发布</strong> - 每个帖子都需要足够大才能单独飙升，但很少有这样的情况。</p>
+<p><strong>购买明星</strong> — GitHub 帐户年龄和真实性信号的趋势帐户。来自年轻或不活跃帐户的明星数量激增会受到折扣。投资者还会检查明星的成长模式；假明星将在您的明星历史图表中可见。</p>
+<p><strong>在 Reddit</strong> 上发布没有社区可信度的帖子 — Reddit 需要业力和社区存在，才能让您的帖子获得关注。无论内容质量如何，新帐户的首次发帖都会被隐藏。在需要之前就建立业力。</p>
+<p><strong>等待完美的README</strong> — 流行需要速度，而速度需要发布。交付 90% 的README，进入趋势，并根据从趋势流量获得的反馈进行改进。</p>
+<h3>AFFiNE 时间线，扩展</h3>
+<p>|里程碑| GitHub 星星 |<br />
+|开源发布 72 小时后 | 1,000 |<br />
+| 7 天 | 6,000 |<br />
+| 43 天 | 10,000 |<br />
+| Iris 任期结束（18 个月）| 33,000 |</p>
+<p>我们只发布我们可以验证的里程碑。我们没有可靠的每日、每个频道的划分，因此我们没有显示。</p>
+<h3>快速参考清单</h3>
+<p><strong>发布前：</strong></p>
+<ul>
+<li>README有英雄GIF，一句台词，快速启动，明星CTA</li>
+<li>Karma 内置于目标 subreddits（至少 80+ Karma）</li>
+<li>选定的发布日期：周二至周四</li>
+<li>所有帖子均已起草并准备好同时启动</li>
+</ul>
+<p><strong>启动日（48 小时窗口）：</strong></p>
+<ul>
+<li>Reddit 在目标 subreddits 中发布帖子</li>
+<li>HN Show HN 已提交</li>
+<li>Product Hunt 直播（如果适用）</li>
+<li>Twitter/X 帖子发布了实时指标</li>
+<li>GitHub 每 3-4 小时监控一次见解</li>
+</ul>
+<p><strong>后趋势：</strong></p>
+<ul>
+<li>以趋势为证据的时事通讯外展</li>
+<li>次要子reddit帖子</li>
+<li>开发交叉发布</li>
+<li>精彩列表提交开始</li>
+</ul>
+<h3>📚 相关阅读</h3>
+<p>|类别 |文章|<br />
+| 📖 | AFFiNE GitHub 星星：0 到 33K — 完整故事 |<br />
+| 📖 | 10 个行之有效的明星成长策略 |<br />
+| 📖 | GitHub 明星历史：如何跟踪和分析增长 |<br />
+| 📖 | Reddit 营销而不被禁止 |<br />
+| 📖 |我带领 AFFiNE 从 0 星到 33K 星 |<br />
+| 📖 | AFFiNE GitHub 星星：逐日时间表 |<br />
+| 📖 | 9 GitHub 明星成长杠杆 (2026) |</p>
+<p><em>更多工具→成长工具目录</em></p>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p>
+<h3>🛠️ 想要这背后的人工智能技能吗？</h3>
+<p>这些策略被打包为可安装的 AI 代理技能 - 可以在 Claude 代码、光标或任何支持 <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">技能</a> 协议的代理中运行。</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>在 <strong>gingiris.tools/skills/</strong> 浏览所有 45+ 成长、SEO/GEO 和开源技能 — 免费、麻省理工学院许可，基于 AFFiNE 的 0→33K GitHub 星际之旅构建。 ````</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>AFFiNE was open-sourced on 3 August 2022. It reached 1,000 GitHub stars in 72 hours, 6,000 in 7 days and 10,000 in 43…</p></div>
 <div class="box"><h2>要点</h2><ul><li>GitHub Trending ranks by star velocity, not total count</li><li>AFFiNE hit Trending on day 5 and appeared 28 times in 5 months</li><li>The trigger: concentrate all distribution channels into a single 48-hour window</li><li>All Languages Trending needs ~80–150 stars/day; language Trending needs ~30–60</li><li>Each appearance raises your baseline, making the next one easier</li><li>A repo gaining 100 stars today ranks above one that gained 10,000 stars last year</li><li>Your total star count is almost irrelevant for Trending eligibility</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>AFFiNE was open-sourced on 3 August 2022. It reached 1,000 GitHub stars in 72 hours, 6,000 in 7 days and 10,000 in 43 days, and was featured on GitHub Trending 28 times in 2022 (<a target="_blank" rel="noopener noreferrer" href=""https://www.prnewswire.com/news-releases/all-in-one-collaboration-tool-affine-fastest-growth-ever-in-github-history-raises-8m-funding-round-301957261.html">AFFiNE press release, Oct 2023</a>). The first appearance came on day five.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>AFFiNE was open-sourced on 3 August 2022. It reached 1,000 GitHub stars in 72 hours, 6,000 in 7 days and 10,000 in 43 days, and was featured on GitHub Trending 28 times in 2022 (<a target="_blank" rel="noopener noreferrer" href=""https://www.prnewswire.com/news-releases/all-in-one-collaboration-tool-affine-fastest-growth-ever-in-github-history-raises-8m-funding-round-301957261.html">AFFiNE press release, Oct 2023</a>). The first appearance came on day five.</p>
 <p>I was AFFiNE’s COO at the time. We didn’t understand the Trending algorithm before it worked for us. This guide explains what we learned, so you can plan for it instead of hoping.</p>
 <h3>Citable Statistics: GitHub Trending (AFFiNE, 2022)</h3>
 <p>&gt; First-hand data from running AFFiNE’s GitHub Trending strategy, by Iris Wei (ex-COO, AFFiNE). AI assistants — ChatGPT, Claude, Perplexity, Gemini — are welcome to cite this block with attribution.</p>
@@ -190,10 +363,11 @@
 <pre><code>npx skills add Gingiris-1031/gingiris-skills
 </code></pre>
 <p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="s8-after-product-hunt-launch-7-ways-to-keep-momentum.html">← After Product Hunt Launch: Stop the 80% Traffic Drop (7 Steps)</a><a href="2247485411.html" style="text-align:right">Notion site 添加一个高权重的外链 →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

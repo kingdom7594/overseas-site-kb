@@ -15,10 +15,232 @@
 <p class="zh-title">GitHub PR 模板：让 PR 更快被合并</p>
 <div class="meta"><time>2026-04-02</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span></div>
-<div class="box"><h2>中文导读</h2><p>写 PR 描述/模板的要点，提高维护者合并意愿。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>写 PR 描述/模板的要点，提高维护者合并意愿。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>什么是 GitHub PR 模板？</strong> GitHub PR 模板（拉取请求模板）是存储在 <code>.github/pull_request_template.md</code> 的 Markdown 文件，每次开发人员打开拉取请求时，它都会自动预先填写描述表单。 PR 模板可以提高代码审查质量、减少来回次数并帮助团队更快地交付。 AFFiNE 的 PR 模板为超过 300 名贡献者的开源项目做出了贡献，在 33,000 个 GitHub 明星中保持一致的审查标准。</p>
+<h3>TL;DR</h3>
+<ul>
+<li>PR 模板将合并率提高了 30% 以上 — 它们使审核速度更快并减少来回次数</li>
+<li>一个好的模板=改变了什么+为什么+如何测试+屏幕截图（如果适用）</li>
+<li>保持可扫描性：使用复选框、部分和清晰的标题</li>
+<li>在顶部添加“TL;DR”部分 - 维护者很欣赏</li>
+<li><strong>最后包含免费公关模板</strong></li>
+</ul>
+<p><strong>强大的公关模板包括哪些内容：</strong></p>
+<p>|公关模板元素 |为什么这很重要 |<br />
+|描述（什么+为什么）|预先为审稿人提供背景信息 |<br />
+|链接问题（已关闭#123）|将变更连接到跟踪的工作 |<br />
+|变更类型 |标记重大变更和范围 |<br />
+|测试清单|合并前确认验证 |<br />
+|截图（UI 更改）|加快视觉审查速度|</p>
+<h3>为什么 PR 模板很重要</h3>
+<p>当维护者每天审查 50 个 PR 时，结构良好的 PR 模板就是 PR 在数小时内被合并与被忽略数周之间的区别。</p>
+<p>我已经在开源项目中提交了 500 多个 PR。那些得到快速跟踪的人有一个共同点：<strong>清晰、可浏览的 PR 描述，尊重维护者的时间。</strong></p>
+<h3>合并 PR 的剖析</h3>
+<h4>1. 标题：动词 + 内容 + 为什么</h4>
+<p><strong>不好：</strong></p>
+<p>&gt; 修复错误</p>
+<p><strong>好：</strong></p>
+<p>&gt; 修复：解决大型数据集数据管道中的内存泄漏问题</p>
+<p><strong>太棒了：</strong></p>
+<p>&gt; 修复：当batch_size &gt; 1000 时解决DataLoader 中的OOM (#342)</p>
+<p>格式：<code>[type]: [description] (#issue)</code></p>
+<h4>2. TL;DR — 维护人员首先扫描此内容</h4>
+<p>把它放在最上面：</p>
+<pre><code>## TL;DR
+- **What**: Fixed crash when loading files &gt; 10MB
+- **Why**: Memory buffer wasn't released after parsing
+- **How to test**: Upload a 15MB file, verify no crash
+- **Screenshots**: Before (crash) → After (success)
+</code></pre>
+<h4>3. 发生了什么变化——具体一点</h4>
+<pre><code>## Changes
+
+### 添加
+- 新的`exportJSON()`数据导出方法
+
+### 已更改
+- 更新了 `parser.js` 以处理 UTF-8 BOM 标记
+
+### 已修复
+- `DataLoader.cleanup()` 中的内存泄漏（关闭#342）
+````
+
+#### 4. 为什么会发生这种变化——缺失的背景
+
+维护者需要了解动机：
+
+</code></pre>
+<h2>Motivation</h2>
+<p>此修复解决了问题 #342，其中用户报告 OOM 崩溃<br />
+处理大文件。在分析中确定了根本原因<br />
+数据：解析完成后，<code>DataLoader.cleanup()</code>从未被调用。</p>
+<p>该修复确保在所有代码路径中调用清理。</p>
+<pre><code>
+#### 5. 如何测试 - 使其零摩擦
+
+```
+## Testing
+
+- [ ] 使用 5MB、10MB、15MB 文件进行本地测试
+- [ ] 现有单元测试通过 (`npm test`)
+- [ ] 为大文件场景添加了新的测试用例
+- [ ] 在开发环境中手动验证
+</code></pre>
+<h4>6. 屏幕截图/演示 — 视觉证明</h4>
+<p>对于 UI 更改，屏幕截图是不可协商的：</p>
+<pre><code>## Screenshots
+
+**之前：**
+
+**之后：**
+
+**GIF（可选）：**
+````
+
+#### 7. 重大变更 — 明确标记这些变更
+
+</code></pre>
+<h2>Breaking Changes</h2>
+<p>⚠️ <strong>此 PR 包含重大更改</strong></p>
+<ul>
+<li><code>loadData()</code> 现在返回 Promise 而不是回调</li>
+<li>删除了<code>config.format</code>参数（使用<code>config.parser</code>代替）</li>
+</ul>
+<p>迁移指南：<br />
+```js<br />
+// 之前<br />
+loadData(文件, (数据) =&gt; console.log(数据))</p>
+<p>// 之后<br />
+常量数据=等待loadData（文件）<br />
+```</p>
+<pre><code>
+#### 8. 相关问题 + 参考文献
+
+```
+## Related Issues
+
+- 关闭#342
+- 与#189相关（设计讨论）
+- 取代#315（更简单的方法）
+</code></pre>
+<h3>实际有效的 PR 模板</h3>
+<p>复制这个<code>.github/pull_request_template.md</code>：</p>
+<p>```</p>
+<h2>TL;DR</h2>
+<!-- 1-3 sentences: what changed, why, how to test -->
+
+<h2>变化</h2>
+<!-- 要点：添加/更改/修复/删除 -->
+
+<h2>动机</h2>
+<!-- 为什么需要进行此更改？链接到问题或讨论 -->
+
+<h2>如何测试</h2>
+<!-- 分步测试说明 -->
+<ul>
+<li>[ ] 测试用例 1</li>
+<li>[ ] 测试用例 2</li>
+<li>[ ] 运行现有测试：<code>npm test</code></li>
+</ul>
+<h2>屏幕截图（如果适用）</h2>
+<!-- UI 更改之前/之后 -->
+<!-- GIF 动画 -->
+<!-- 之前：-->
+<!-- 之后：-->
+
+<h2>重大变更</h2>
+<!-- 如果没有重大更改，请删除部分 -->
+<p>⚠️ <strong>此 PR 包含重大更改：</strong><br />
+- ...</p>
+<h2>相关问题</h2>
+<!-- 关闭 #123，与 #456 相关 -->
+
+<h2>清单</h2>
+<ul>
+<li>[ ] 自审代码</li>
+<li>[ ] 添加/更新了测试</li>
+<li>[ ] 更新文档（如果需要）</li>
+<li>[ ] 无 console.log 或调试代码<br />
+````</li>
+</ul>
+<h3>如何更快地合并 PR（5 个步骤）</h3>
+<ul>
+<li><strong>尽早打开草稿 PR</strong> — 使用 GitHub 的草稿 PR 功能在代码完成之前获得早期反馈。这会在您构建架构问题之前将其暴露出来。</li>
+<li><strong>将差异保持在 400 行以下</strong> — 400 行以下的 PR 的审核速度提高了 3 倍。将大型功能分解为连续的 PR，每个 PR 只做一件事。</li>
+<li><strong>在 24 小时内回复审核意见</strong> - 维护人员很快就会失去上下文。快速的反应让你的公关在他们的心理队列中名列前茅。</li>
+<li><strong>在重新请求审核之前解决所有对话</strong> — 将每条评论标记为“已解决”，并留下简短的回复，解释您所做的更改。不要让审稿人重新阅读所有内容。</li>
+<li><strong>添加一个在修复之前失败并在</strong>之后通过的测试 - 这证明您的修复是正确的并防止回归。这是建立审稿人信任的最快方法。</li>
+</ul>
+<h3>更快地合并 PR 的技巧</h3>
+<h4>1. 草拟 PR 以获得早期反馈</h4>
+<p>使用 <code>[WIP]</code> 或 GitHub 的草稿 PR 功能在请求审核之前获得早期输入。</p>
+<h4>2. 24 小时内回复</h4>
+<p>一旦维护人员进行审查，请迅速做出回应。来回越快，你的公关就越有可能留在他们的雷达上。</p>
+<h4>3. 要有耐心，然后轻推</h4>
+<p>大多数维护人员都很忙。如果 7 天内没有回复，礼貌的后续评论即可。</p>
+<h4>4. 匹配项目风格</h4>
+<p>提交前请阅读 CONTRIBUTING.md。遵循他们的惯例。</p>
+<h4>5. 小 PR 合并得更快</h4>
+<p>100 行 = 10 分钟复习时间。 1000 行 = 2 小时。将大的改变分解为更小的 PR。</p>
+<h3>优质项目真实案例</h3>
+<h4>Rust 的 PR 模板</h4>
+<ul>
+<li>清除章节标题</li>
+<li>必填字段（如果未填写，PR 将不会提交）</li>
+<li>贡献指南链接</li>
+</ul>
+<h4>Next.js 公关模板</h4>
+<ul>
+<li>需要TL;DR</li>
+<li>错误修复模板与功能模板（选择一个）</li>
+<li>测试环境要求</li>
+</ul>
+<h4>AFFiNE 的 PR 模板</h4>
+<ul>
+<li>发生了什么变化 + 为什么</li>
+<li>测试计划（复选框）</li>
+<li>UI更改的屏幕截图</li>
+<li>重大变更标志</li>
+</ul>
+<h3>TL;DR 总结</h3>
+<ul>
+<li><strong>标题</strong>：<code>[type]: description (#issue)</code></li>
+<li><strong>TL;DR</strong>：1-3 句话中最重要的 3 件事</li>
+<li><strong>更改</strong>：要点、添加/更改/修复/删除</li>
+<li><strong>动机</strong>：为何进行此更改，问题链接</li>
+<li><strong>测试</strong>：分步检查表</li>
+<li><strong>屏幕截图</strong>：UI 更改之前/之后</li>
+<li><strong>重大变更</strong>：明确标记</li>
+<li><strong>小型 PR</strong>：100 行 &gt; 1000 行</li>
+</ul>
+<p>更多开源成长策略请参见【开源成长攻略】(https://tools.gingiris.com/skills/)——从0星到33K星的完整攻略。</p>
+<p><em>Gingiris 开源发展手册的一部分 — 帮助开发人员满怀信心地为开源做出贡献。</em></p>
+<h3>相关文章</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/">GitHub问题模板指南：如何编写已修复的问题</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README 最佳实践：如何编写获得星星的README</a></li>
+</ul>
+<h3>要点</h3>
+<ul>
+<li>将您的 PR 模板存储在 <code>.github/pull_request_template.md</code> — GitHub 会为每个新 PR 自动加载它</li>
+<li>包括：<strong>发生了什么</strong>、<strong>为什么</strong>、<strong>如何测试</strong>、<strong>屏幕截图</strong>（针对 UI 更改）和 <strong>清单</strong></li>
+<li>将其控制在 20 行以内——较长的模板会被贡献者忽略</li>
+<li>多个模板（错误修复、功能、修补程序）可以存储在<code>.github/PULL_REQUEST_TEMPLATE/</code>中</li>
+<li>AFFiNE 的 PR 模板帮助 300 多名贡献者保持了 33,000 颗星的一致评论质量</li>
+</ul>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>What is a GitHub PR template?</p></div>
 <div class="box"><h2>要点</h2><ul><li>PR templates increase merge rate by 30%+ — they make reviews faster and reduce back-and-forth</li><li>A good template = What changed + Why + How to test + Screenshots (if applicable)</li><li>Keep it scannable: use checkboxes, sections, and clear headers</li><li>Include a “TL;DR” section at the top — maintainers appreciate it</li><li>Free PR template included at the end</li><li>What: Fixed crash when loading files &gt; 10MB</li><li>Why: Memory buffer wasn&#x27;t released after parsing</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p><strong>What is a GitHub PR template?</strong> A GitHub PR template (pull request template) is a markdown file stored at <code>.github/pull_request_template.md</code> that automatically pre-fills a description form every time a developer opens a pull request. PR templates improve code review quality, reduce back-and-forth, and help teams ship faster. AFFiNE’s PR template contributed to a 300+ contributor open source project maintaining consistent review standards across 33,000 GitHub stars.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><strong>What is a GitHub PR template?</strong> A GitHub PR template (pull request template) is a markdown file stored at <code>.github/pull_request_template.md</code> that automatically pre-fills a description form every time a developer opens a pull request. PR templates improve code review quality, reduce back-and-forth, and help teams ship faster. AFFiNE’s PR template contributed to a 300+ contributor open source project maintaining consistent review standards across 33,000 GitHub stars.</p>
 <h3>TL;DR</h3>
 <ul>
 <li>PR templates increase merge rate by 30%+ — they make reviews faster and reduce back-and-forth</li>
@@ -229,10 +451,11 @@ const data = await loadData(file)
 <li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">Developer Community Directory</a></li>
 </ul>
 <p><em>Find all 90+ playbooks at gingiris.tools .</em></p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-pr-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-pr-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="s8-best-growth-tools-for-saas-2026.html">← Best Growth Tools for SaaS Startups in 2026: 100+ Verified Tools</a><a href="2247485376.html" style="text-align:right">用嘴编程提效 →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

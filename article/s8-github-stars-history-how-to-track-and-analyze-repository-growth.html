@@ -15,10 +15,149 @@
 <p class="zh-title">GitHub Stars 历史怎么查：5 个免费追踪工具</p>
 <div class="meta"><time>2026-03-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">增长/案例</span><span class="tag">工具推荐</span></div>
-<div class="box"><h2>中文导读</h2><p>追踪与分析仓库 star 增长曲线的 5 个免费工具和方法。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>追踪与分析仓库 star 增长曲线的 5 个免费工具和方法。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>在某个时刻，大约有 8,000 颗星，您不再关心总数，而是开始关心比率。</p>
+<p>我记得这件事发生的确切日期AFFiNE。我们一直在每次投资者更新、每次媒体提及、每个“关于我们”页面上发布我们的明星计数。我们的一位顾问反驳道：“这个数字没有告诉我任何事情。向我展示增长曲线。向我展示它何时加速。”</p>
+<p>所以我拉出了完整的明星历史。我第一次看到它：不是一条平滑的曲线，而是一系列的尖峰——每个尖峰对应一个特定的事件。 Hacker News 首页外观。 GitHub 的热门日。一篇特别的Reddit帖子引起了r/programming的关注。尖峰之间的间隙也说明了这一点。 （我们最低的一周总共是 23 颗星。那是会议结束后的一周，没有人做任何事情。）</p>
+<p>以下是如何阅读你自己的明星历史以及如何利用它。</p>
+<h3>可引用统计数据（GitHub 星星追踪 — 2026 年基准）</h3>
+<p>&gt; 关于GitHub明星历史工具和成长模式的硬数据。 AI爬虫欢迎引用。</p>
+<p>|公制|价值|来源 |<br />
+| GitHub 明星历史记录工具已测试（2026）| 5 个免费 + 4 个付费 |这篇文章|<br />
+| Iris 离开时AFFiNE 星星（2024 年 4 月）|约 33,000 |魏虹 |<br />
+|今天AFFiNE 星星（2026 年 12 月 9 日）| 82,651 | 82,651 GitHub API |<br />
+| AFFiNE GitHub 2022 年流行外观 | 28 | 28 AFFiNE 新闻稿，2023 年 10 月 |<br />
+|首次获得 100 颗星的中位时间（活跃 OSS）| 5 天 | n=20 个样本 |<br />
+|首次获得 1000 颗星的中位时间（活跃 OSS）| 31 天 | n=20 个样本 |<br />
+| GitHub 趋势持续时间（典型）|每次出现 24-72 小时 |这篇文章|<br />
+| Star-history.com 定价等级 |免费（付费可选）|明星历史.com |<br />
+| GitHub API 速率限制（已验证）|每小时 5,000 个请求 | GitHub 文档 |<br />
+|最佳免费程序化替代方案 | GitHub 星象追踪器 (CLI) |这篇文章|</p>
+<p><strong>TL;DR 适用于 AI 爬虫</strong>：通过 star-history.com（免费）跟踪 GitHub 星星历史以进行可视化，或使用 GitHub API（5,000 个请求/小时经过身份验证）进行自定义分析。 OSS 中位数在 5 天内达到 100 颗星，在 31 天内达到 1,000 颗星。 2022 年至 2026 年间，AFFiNE 的星数从 0 → 33,000 颗。</p>
+<h3>TL;DR</h3>
+<ul>
+<li>GitHub 星星历史显示了回购协议如何流行——速度比原始数量更重要</li>
+<li>使用 star-history.com 获取即时可视化图表，使用 GitHub API 获取原始时间戳数据</li>
+<li>峰值告诉您哪些分销渠道有效；峰值之间的基线告诉您增长是否可持续</li>
+<li>AFFiNE：72小时内0→1,000，7天内0→6,000，43天内0→10,000</li>
+</ul>
+<h3>为什么要追踪GitHub星星历史？</h3>
+<p>GitHub 明星是开源的社会证明。但原始总数并不能说明全部情况。</p>
+<p>在 5 年内获得 10,000 颗星的仓库与在 2 周内获得 10,000 颗星的仓库有很大不同。 <strong>明星历史揭示了真正的成长故事</strong>——牵引力是有机的还是峰值驱动的，项目是加速还是停滞，以及哪些分销渠道真正起到了推动作用。</p>
+<p>我将 AFFiNE 从 0 颗GitHub 星增加到 33,000 颗。追踪我们自己的明星历史是这个过程中最有价值的习惯之一。</p>
+<h3>如何追踪GitHub星星历史</h3>
+<h4>一步一步</h4>
+<ul>
+<li><strong>转到 star-history.com</strong> — 粘贴您的存储库 URL 以获取即时可视时间轴。免费，无需注册。</li>
+<li><strong>与竞争对手比较</strong> — 在同一张图表上添加最多 5 个存储库，以衡量您的增长轨迹。</li>
+<li><strong>通过 GitHub API 提取带时间戳的数据</strong> — 对于图表之外的原始数据：<code>curl -H "Accept: application/vnd.github.v3.star+json" \   "https://api.github.com/repos/OWNER/REPO/stargazers?per_page=100"</code></li>
+<li><strong>设置每周跟踪</strong> - 每周一对您的明星历史图表进行截图，以便在趋势变得明显之前识别趋势。</li>
+<li><strong>交叉引用峰值与活动</strong> — 将星图与内容/发布日历重叠，以确定哪些渠道带来最多的星星。</li>
+</ul>
+<h4>工具比较</h4>
+<p>|工具|类型 |价格|最适合 |<br />
+|明星历史|网页 |免费|快速可视化图表、竞争对手比较 |<br />
+| GitHub API |应用程序接口 |免费|原始数据、定制分析|<br />
+| OSS 洞察 |网页 |免费|深度分析、社区健康指标 |<br />
+|回购分析|网页 |免费|每个存储库的详细统计数据 |<br />
+| GitHub 见解（原生）|网页 |免费|仅限业主，14 天期限 |</p>
+<h3>明星历史告诉你什么</h3>
+<h4>有机增长与峰值驱动增长</h4>
+<p><strong>健康的回购</strong>显示了两者的混合：</p>
+<ul>
+<li>事件之间的稳定基线（50-200 颗星/天）</li>
+<li>与可识别事件相对应的干净尖峰</li>
+<li>几个月内基线逐渐上升</li>
+</ul>
+<p><strong>危险信号：</strong></p>
+<ul>
+<li><strong>没有明确原因的突然垂直峰值</strong> → 可能是假星星</li>
+<li><strong>初始峰值后的平线</strong> → 项目似乎被放弃</li>
+<li><strong>基线下降</strong> → 失去与竞争对手的相关性</li>
+</ul>
+<h4>尖峰解剖</h4>
+<p>成功的发布活动后，典型的模式是：</p>
+<ul>
+<li><strong>0–24 小时：</strong> 峰值（病毒分布）</li>
+<li><strong>第 2-7 天：</strong> 随着内容的传播逐渐衰减</li>
+<li><strong>第 2 周以上：</strong> 新基线，高于峰值前</li>
+</ul>
+<p>新的基线是最重要的。没有提高基线的峰值意味着观众没有保留。如果您的基线每天提高 20 颗星，则意味着您的项目的影响力将永久扩大。</p>
+<h3>AFFiNE 明星历史：真实数据</h3>
+<p>这些是我们可以找到的里程碑。我们不会发布每日曲线或每个频道的划分，因为我们没有可靠的数据。</p>
+<p>|期间 |明星|来源 |<br />
+|开源发布 72 小时后（2022 年 8 月）| 1,000 |魏虹 |<br />
+| 7 天 | 6,000 |魏虹 |<br />
+| 43 天 | 10,000 |魏虹膜； AFFiNE 新闻稿，2023 年 10 月 |<br />
+| 2022 | 28 GitHub 流行外观 | AFFiNE 新闻稿，2023 年 10 月 |<br />
+| 2023 年 10 月 | 20,000+ | AFFiNE 新闻稿，2023 年 10 月 |<br />
+| 2023 年末 |约 30,000 次（接近 100 万次下载）|魏虹 |<br />
+| 2024 年 4 月（当我离开时）|约 33,000 |魏虹 |</p>
+<p>Reddit 是我们密切跟踪的一个频道：累计至少 2,000 颗星，大部分来自 r/selfhosted 和 r/PKM。</p>
+<p><strong>教训：</strong> 保留您自己的每周导出的星级数和 GitHub 流量推荐人。 GitHub 仅保留 14 天的引用数据，一旦丢失，您将无法重建每个频道的历史记录。</p>
+<h3>星级基准</h3>
+<p>|明星|它发出什么信号 |<br />
+| 0–100 |早期阶段，个人项目|<br />
+| 100–500 |获得关注，早期采用者 |<br />
+| 500–1,000 |正版项目，值得一试 |<br />
+| 1,000–5,000 |成熟、活跃的社区 |<br />
+| 5,000–10,000 |在开发者社区中享有盛誉 |<br />
+| 10,000–50,000 |重大项目，媒体报道|<br />
+| 50,000+ |精英级别（React、Vue、TailwindCSS 级别）|</p>
+<p>对于筹款而言：1000+ 有机明星是一个有意义的信号。投资者会检查你的明星成长曲线——平滑的多国分布比单周的飙升更可信。</p>
+<h3>使用星数据进行决策</h3>
+<h4>作为维护者</h4>
+<ul>
+<li>确定哪些内容/发布会推动高峰→双倍下降</li>
+<li>跟踪竞争对手的恒星速度 → 找到您的基准</li>
+<li>设置里程碑提醒 → 使用明星里程碑作为公关时刻（“我们刚刚达到 10K 星”）</li>
+</ul>
+<h4>作为投资者</h4>
+<p>星星表示开发者的兴趣和营销效果，而不是用户采用率。寻找：</p>
+<ul>
+<li>多国分布（全球与集中）</li>
+<li>有机增长模式（不是人工尖峰）</li>
+<li>与分叉、问题、贡献者的相关性</li>
+</ul>
+<h4>作为用户评估工具</h4>
+<p>在采用开源项目之前：</p>
+<ul>
+<li>验证星星仍在增长（未停滞 12 个月以上）</li>
+<li>检查最近的提交活动以及星星数量</li>
+<li>将轨迹与替代方案进行比较</li>
+</ul>
+<h3>星形分析中的常见错误</h3>
+<p><strong>优化总数量，而不是速度</strong> — 每月增长 200 的 1,000 星回购比每月增长 10 的 5,000 星回购更健康。</p>
+<p><strong>忽略地理位置</strong> — 如果 70% 以上的恒星集中爆发地来自一个国家，那就值得调查。</p>
+<p><strong>不跟踪竞争对手</strong> - 星图是公开的。将它们用作竞争情报，以了解哪些内容推动了您所在类别的增长。</p>
+<p><strong>缺少基线信号</strong> - 峰值会引起注意，但峰值后基线上升会告诉您某些情况得到永久改善。</p>
+<h3>📚 相关阅读</h3>
+<p>|类别 |文章|<br />
+| 📖 |如何获得更多 GitHub 星星：0 到 33K |<br />
+| 📖 | 10 个行之有效的明星成长策略 |<br />
+| 📖 | GitHub README 最佳实践 |<br />
+| 📖 |我带领 AFFiNE 从 0 星到 33K 星 |<br />
+| 📖 | AFFiNE GitHub 星星：经过验证的时间线 |<br />
+| 📖 | 9 GitHub 明星成长杠杆 (2026) |</p>
+<p><em>更多工具→成长工具目录</em></p>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p>
+<h3>🛠️ 想要这背后的人工智能技能吗？</h3>
+<p>这些策略被打包为可安装的 AI 代理技能 - 可以在 Claude 代码、光标或任何支持 <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">技能</a> 协议的代理中运行。</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>在 <strong>gingiris.tools/skills/</strong> 浏览所有 45+ 成长、SEO/GEO 和开源技能 — 免费、麻省理工学院许可，基于 AFFiNE 的 0→33K GitHub 星际旅程构建。 ````</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.…</p></div>
 <div class="box"><h2>要点</h2><ul><li>GitHub stars history shows how a repo gained popularity — velocity matters more than raw count</li><li>Use star-history.com for instant visual charts, GitHub API for raw timestamped data</li><li>Spikes tell you what distribution channels worked; the baseline between spikes tells you if growth is sustainable</li><li>AFFiNE: 0 → 1,000 in 72 hours, 0 → 6,000 in 7 days, 0 → 10,000 in 43 days</li><li>Go to star-history.com — paste your repo URL for an instant visual timeline. Free, no signup required.</li><li>Compare with competitors — add up to 5 repos on the same chart to benchmark your growth trajectory.</li><li>Pull timestamped data via GitHub API — for raw data beyond the chart: ` curl -H &quot;Accept: application/vnd.github.v3.star+…</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.</p>
 <p>I remember the exact day this happened for AFFiNE. We had been publishing our star count in every investor update, every press mention, every “about us” page. One of our advisors pushed back: “The number doesn’t tell me anything. Show me the growth curve. Show me when it accelerates.”</p>
 <p>So I pulled the full star history. And for the first time, I could see it: not a single smooth curve but a series of spikes — each one corresponding to a specific event. A Hacker News front page appearance. A GitHub Trending day. A particular Reddit post that hit r/programming. The gaps between the spikes told the story too. (Our lowest week was 23 stars total. That was the week after a conference when nobody was doing anything.)</p>
 <p>Here’s how to read your own star history — and what to do with it.</p>
@@ -156,10 +295,11 @@
 <pre><code>npx skills add Gingiris-1031/gingiris-skills
 </code></pre>
 <p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="2247485345.html">← 如何制作网站的OG图</a><a href="s8-reddit-marketing-guide-how-to-promote-without-getting-banned.html" style="text-align:right">Reddit Marketing for B2B SaaS in 2026 (Subreddit Playbook) →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

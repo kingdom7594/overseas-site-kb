@@ -16,6 +16,8 @@
 <div class="meta"><time>2026-12-03</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
 
+
+<div class="artpanel" data-panel="en">
 <div class="box"><h2>摘要</h2><p>Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。</p></div>
 <div class="box"><h2>要点</h2><ul><li>Fork 官方仓库，不用一键模板。</li><li>Supabase 建库，拿两个连接串。</li><li>Vercel 导入仓库，先填环境变量再部署。</li><li>登录后马上改密码。 默认账号 admin，密码 umami，不改的话谁扫到地址都能登录。改完点 Add website，拿到 Website ID 和追踪代码。</li><li>只填 5432，这个端口默认最多 15 个连接，并发一高后台就报 EMAXCONNSESSION，直接 500；</li><li>只填 6543，Vercel 构建时跑 prisma migrate deploy 会卡死。</li><li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 script.js 只要 0.77 秒；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。基础版半小时能跑起来，真正花时间的是连接池、区域、域名、脏数据和 AI 流量归因这些细节，下面把部署过程和踩过的坑一起写出来。</p>
@@ -144,7 +146,8 @@ else if (mark === '0') localStorage.removeItem('umami.disabled');
 <h3>小结</h3>
 <p>Umami 本身不难，基础版半小时能跑起来。真正花时间的是连接池、区域、域名、脏数据、AI 归因这些细节，每一个都是出了问题再回头排查补上的。</p>
 <p>建议先把基础版跑起来，别想一口气全配完。哪天发现数字对不上了，再对照上面的坑逐项补。</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/umami-self-host-vercel-supabase/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://qianshuixia.org/blog/umami-self-host-vercel-supabase/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="s2-2247487880.html">← 被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</a><a href="s5-2247483986.html" style="text-align:right">Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万 →</a></div>
 </div></div>

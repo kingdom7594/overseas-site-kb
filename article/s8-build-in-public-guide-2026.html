@@ -15,10 +15,76 @@
 <p class="zh-title">Build in Public 2026：把 AFFiNE 带到 33K Stars 的手册</p>
 <div class="meta"><time>2026-06-24</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">开发者营销</span></div>
-<div class="box"><h2>中文导读</h2><p>公开构建（build in public）的实践方法与案例。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>公开构建（build in public）的实践方法与案例。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>2023 年 2 月，在AFFiNE发布当天，我们做了一些当时感觉有点可怕的事情：我们分享了一切——实时攀升的星星数量、我们忙于修复的错误、Hacker News线程横向移动。 （我的联合创始人认为我发布这些凌乱的部分是疯了。）</p>
+<p>十八个月后，AFFiNE 拥有 <strong>33,000 个 GitHub 星星</strong>，而这种增长的很大一部分可以追溯到一个习惯：<strong>在公共场合建造</strong>。不是经过打磨的事后案例研究版本。现场开放版本。</p>
+<p>这就是剧本——分享什么、在哪里、多久分享一次，以及导致适得其反的错误。</p>
+<h3>关键统计数据：为什么要在公共工程中进行建筑</h3>
+<p>|杠杆|它的化合物是什么 |<br />
+|公共指标（即使很小）|信任——具体数字胜过形容词|<br />
+|分享失败，而不仅仅是胜利 |可信度——漏洞转化速度更快 |<br />
+|一致的节奏|受众——每次更新都会扩大基础 |<br />
+|正在进行的演示 |反馈——在发送错误的东西之前修复|<br />
+|公众可见的势头|社会认同——降低买家风险|<br />
+|时间范围|长达数月的飞轮，不是发射策略|</p>
+<h3>“Build in Public”的实际含义</h3>
+<p>公开构建是在构建产品时分享构建产品的<strong>真实、持续的过程</strong>，而不是之后。重点不是虚荣指标；而是。这是<strong>分配和信任</strong>。你把陌生人变成了支持你、提供反馈的观众，并成为你的第一批用户。</p>
+<p>这是<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/">进入市场策略</a> 有机信任的一半——对于开源来说，这是策略的大部分。</p>
+<h3>分享什么（5 个桶）</h3>
+<ul>
+<li><strong>指标</strong> — MRR、注册量、星级、流量。数量少就可以；具体胜过模糊。</li>
+<li><strong>决定</strong> — 为什么你选择 X 而不是 Y。人们从你的推理中学习并相信你的判断。</li>
+<li><strong>失败</strong> — 发布失败，无人使用该功能。 （我们最糟糕的Product Hunt尝试比我们最好的尝试教会了我的观众更多。）</li>
+<li><strong>里程碑</strong> — 第一个付费客户、100 颗星、重新设计。</li>
+<li><strong>幕后</strong> — WIP 演示、屏幕截图、调试的 Loom。</li>
+</ul>
+<p>“不”分享的内容：任何危及用户利益、未宣布的安全问题或内部冲突的内容。</p>
+<h3>去哪里Build in Public</h3>
+<p>根据您的用户实际所在位置选择渠道 - <strong>从您将维持的渠道开始</strong>，而不是全部五个：</p>
+<ul>
+<li><strong>X/Twitter</strong> — 独立/初创公司受众；主题+每日简短更新。</li>
+<li><strong>GitHub</strong> — 对于开发人员来说，强大的 README 和活跃问题 <em>正在</em> 公开构建。 （参见【如何获得更多GitHub星星】(https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)。）</li>
+<li><strong>Reddit</strong> — 利基社区（r/SaaS、r/selfhosted、r/indiehackers）； 90%价值，10%促销。 （<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/">Reddit 营销而不被禁止</a>。）</li>
+<li><strong>你的博客</strong> — 耐用、SEO 友好的旅程大本营。</li>
+<li><strong>Zenn / Qiita</strong> — 如果您要联系日本开发者。</li>
+</ul>
+<h3>节奏战胜强度</h3>
+<p>当你安静下来时，飞轮就会消失。可持续的节奏胜过英勇的一周：</p>
+<ul>
+<li><strong>每日式</strong>：X 上的一个小更新（一个指标、一个屏幕截图、一堂课）。</li>
+<li><strong>每周</strong>：一篇较长的文章 - 发布了什么，您学到了什么。</li>
+<li><strong>每个里程碑</strong>：当有真正的新价值时，主题或博客文章 + <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt 发布</a>。</li>
+</ul>
+<h3>适得其反的错误</h3>
+<ul>
+<li><strong>只有分享才能获胜</strong> — 读作吹牛，建立零信任。分享混乱。</li>
+<li><strong>安静下来</strong> — 安静的一个月会杀死飞轮。节奏 &gt; 强度。</li>
+<li><strong>没有故事的虚荣指标</strong> - “1,000 名访客！”如果没有背后的决定，一切就毫无意义。这是<em>用真实的数字</em>讲故事，而不是指标转储。</li>
+</ul>
+<h3>常见问题解答</h3>
+<p><strong>公开构建意味着什么？</strong> 在构建时公开共享真实的、持续的构建过程（指标、决策、失败、里程碑）——为了分发和信任，而不是虚荣。</p>
+<p><strong>我应该分享什么？</strong> 指标、决策、失败、里程碑、幕后故事。不会泄露用户信息或内部冲突。</p>
+<p><strong>哪里？</strong> 您的用户在哪里 — X、GitHub、Reddit、您的博客（日本的 Zenn/Qiita）。从一个开始。</p>
+<p><strong>它会推动增长吗？</strong> 是的，始终如一地这样做——它会在数月内增加受众、社会认同和反馈。</p>
+<p><strong>最大的错误？</strong> 只分享胜利、保持沉默和没有故事的虚荣指标。</p>
+<h3>相关阅读</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">如何获得更多GitHub星星（33K案例）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/">开源营销：完整指南</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt 启动剧本</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/">Reddit 不被封禁的营销</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/go-to-market-strategy-the-complete-2026-playbook-for-startups/">Go-to-Market 2026战略</a></li>
+</ul>
+<p><em>由 Iris Wei 撰写 - AFFiNE 的联合创始人（33,000 GitHub 星），30x Product Hunt #1 获胜者，目前正在引导 AnyRival 。 2026 年 6 月。</em></p>
+<h3>🛠️ 想要这背后的人工智能技能吗？</h3>
+<p>这些策略被打包为可安装的 AI 代理技能 - 可以在 Claude 代码、光标或任何支持 <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">技能</a> 协议的代理中运行。</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>在 <strong>gingiris.tools/skills/</strong> 浏览所有 45+ 成长、SEO/GEO 和开源技能 — 免费、麻省理工学院许可，基于 AFFiNE 的 0→33K GitHub 星际旅程构建。</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>In February 2023, on AFFiNE’s launch day, we did something that felt slightly terrifying at the time: we shared everyt…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Metrics — MRR, signups, stars, traffic. Small numbers are fine; concrete beats vague.</li><li>Decisions — why you chose X over Y. People learn from your reasoning and trust your judgment.</li><li>Failures — the launch that flopped, the feature nobody used. (Our worst Product Hunt attempt taught my audience more tha…</li><li>Milestones — first paying customer, 100 stars, a redesign.</li><li>Behind-the-scenes — WIP demos, screenshots, a Loom of you debugging.</li><li>X/Twitter — indie/startup audiences; threads + short daily updates.</li><li>GitHub — for developers, a strong README and active issues *are* building in public. (See how to get more GitHub stars.)</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>In February 2023, on AFFiNE’s launch day, we did something that felt slightly terrifying at the time: we shared everything — the star count climbing in real time, the bugs we were scrambling to fix, the Hacker News thread going sideways. (My co-founders thought I was crazy to post the messy parts.)</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>In February 2023, on AFFiNE’s launch day, we did something that felt slightly terrifying at the time: we shared everything — the star count climbing in real time, the bugs we were scrambling to fix, the Hacker News thread going sideways. (My co-founders thought I was crazy to post the messy parts.)</p>
 <p>Eighteen months later, AFFiNE had <strong>33,000 GitHub stars</strong> — and a huge share of that growth traced back to one habit: <strong>building in public</strong>. Not the polished, after-the-fact case-study version. The live, in-the-open version.</p>
 <p>This is the playbook — what to share, where, how often, and the mistakes that make it backfire.</p>
 <h3>Key Stats: Why Building in Public Works</h3>
@@ -83,10 +149,11 @@
 <pre><code>npx skills add Gingiris-1031/gingiris-skills
 </code></pre>
 <p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey.</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/06/24/build-in-public-guide-2026/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="s8-saas-seo-guide-2026.html">← SaaS SEO Strategy in 2026: The Complete Guide to Compounding Organic Growth</a><a href="s4-2247502491.html" style="text-align:right">创业者必读——如何拿下你的前10个客户？ →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

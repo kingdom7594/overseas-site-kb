@@ -16,6 +16,8 @@
 <div class="meta"><time>2026-11-09</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">Google Ads</span><span class="tag">AI 工具</span></div>
 
+
+<div class="artpanel" data-panel="en">
 <div class="box"><h2>摘要</h2><p>这篇整理的是我把 Claude Code 用顺手的几条经验：全局规则文件、项目记忆、分级委派省额度、技能、交叉评审，外加 Windows 上踩过的五个坑。</p></div>
 <div class="box"><h2>要点</h2><ul><li>它自己做到底的：读代码、改代码、跑测试、构建、排查报错、失败重试。这些本地可恢复的事，不要做到一半来问“要不要继续”。</li><li>必须先问我的：提交、推送、部署、花钱、可能删掉真实数据、需要我做产品决策的。</li><li>先说结论，再说过程。 干完活第一句话告诉我“做成了什么”或“发现了什么”，不要先写一大段思考过程。</li><li>我说的范围就是授权。 让它修页面，就修到能用为止。普通报错、测试失败、网络超时自己想办法，别动不动停下来汇报。</li><li>按请求的范围交付，不悄悄扩大，也不悄悄缩小。 我原本打算分一周慢慢往首页加徽章，结果 AI 一次加了 30 个，随后谷歌给了我一记暴击。当然是我没把范围交代死。范围一定要写死，不然 AI 的执行力会反过来坑你。</li><li>外部事实查一手来源。 平台规则、模型价格这类会变的东西，必须查官方最新说法并给可复核的链接，查不到就说查不到。</li><li>修 bug 先复现、找根因，再做最小修复。 汇报时把已验证、未验证和剩余风险分开写。我最怕“已修复”，结果根本没测。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>这篇整理的是我把 Claude Code 用顺手的几条经验：全局规则文件、项目记忆、分级委派省额度、技能、交叉评审，外加 Windows 上踩过的五个坑。不讲安装和基础命令，那些官方文档写得更好。每条规矩都是翻车之后补上的，大家按需取用。</p>
@@ -106,7 +108,8 @@
 <p>日常浏览和验收页面我用 OpenCLI，上传文件、处理弹窗、填写表单这类活交给 ego lite。有一条重要规矩：进入 Google 相关页面后，先核对当前登录的是哪个账号，不许 AI 自己猜，也不许自动切换。我的几个站挂在不同的 Google 账号下，弄错账号操作就是灾难。</p>
 <h3>小结</h3>
 <p>这些规矩没有一条是一开始就有的，都是翻车后补的：全自动开发做出一坨，补了“产品第一责任人”；额度被用光，补了“分级委派”；徽章一次加了 30 个，才明白按范围交付有多重要。所以不建议一上来就抄几百行的完美配置，大概率用不顺。先跑起来，踩一个坑，补一条规矩，它就会越来越像你自己的员工。</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://qianshuixia.org/blog/claude-code-tips-for-site-builders/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://qianshuixia.org/blog/claude-code-tips-for-site-builders/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="s7-homepage-badges-ranking-drop.html">← 首页挂 30 个导航站徽章后排名下跌：回滚与诊断的自救过程</a><a href="2247486272.html" style="text-align:right">哥飞出海社群怎么样，怎么用？ →</a></div>
 </div></div>

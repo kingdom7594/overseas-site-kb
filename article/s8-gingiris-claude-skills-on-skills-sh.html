@@ -15,10 +15,67 @@
 <p class="zh-title">用 npx 安装 Gingiris Growth Skills（先选一个工作流）</p>
 <div class="meta"><time>2026-04-22</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">英文</span><span class="tag">SEO</span><span class="tag">GEO/AI 流量</span><span class="tag">Product Hunt</span><span class="tag">GitHub 增长</span></div>
-<div class="box"><h2>中文导读</h2><p>介绍 Gingiris 在 skills.sh 开源的增长技能包及安装使用方式。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>介绍 Gingiris 在 skills.sh 开源的增长技能包及安装使用方式。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>要安装 Gingiris 增长技能，请使用当前共享存储库并选择您需要的工作流程：</strong></p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
+</code></pre>
+<p>按照提示选择您的助手和安装范围。本指南保留其原始 URL，但安装说明已于 2026 年 12 月 6 日更正。旧的独立存储库命令不应重复使用。下面的六个工作流程是一个起始选择，而不是当前库的大小。</p>
+<h3>安装之前</h3>
+<p>您需要 Node.js/npm、对包注册表和源存储库的网络访问以及兼容的助手。检查 <a target="_blank" rel="noopener noreferrer" href=""https://github.com/vercel-labs/skills">技能 CLI 文档</a> 了解当前要求和支持的助手。</p>
+<p><code>npx</code>可以下载并执行CLI包。在允许其运行之前阅读其源代码和提示；这不是零设置或零权限操作。从您可以轻松添加技能文件的项目开始。请勿将私人客户材料或凭据粘贴到公共示例中。</p>
+<p>共享的<a target="_blank" rel="noopener noreferrer" href=""https://github.com/Gingiris-1031/gingiris-skills">Gingiris技能库</a>包含源代码。技能是一组说明和支持材料，而不是独立运行的服务。你的助手仍然需要适当的工具、证据和权限。</p>
+<h3>根据您需要的输出选择一个工作流程</h3>
+<p>|技能选择器 |有用的启动任务|要检查的输出 |<br />
+| gingiris 生长探测器 |决定解决哪个增长问题 |诊断、缺失证据和专家交接 |<br />
+| gingiris-推出|准备产品发布会 |范围内的准备计划和资产清单|<br />
+| gingiris-开源 |改善开源项目的首次体验 |定位、README及分配方案 |<br />
+| gingiris-b2b-增长 |研究 SaaS 获取或激活约束 |具有验收标准的适合阶段的实验|<br />
+| gingiris-aso-增长 |规划应用商店研究任务 |关键词/本地化研究计划和证据差距 |<br />
+| gingiris-seo-geo | 姜吉里斯-seo-geo |将搜索需求与有用的页面连接起来 |页面/意图计划和单独的 SEO/GEO 测量标准 |</p>
+<p>这些是工作流程描述，不保证结果或声明每个连接的服务都可用。浏览<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/">当前技能库</a>以了解其他任务。</p>
+<h3>安装专家</h3>
+<p>对于SEO/GEO工作，选择该技能而不是安装整个集合：</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo
+</code></pre>
+<p>使用表中的选择器来执行不同的任务。查看安装程序显示的目的地。项目安装和用户范围安装影响不同的工作空间；不要仅仅为了避免出现提示而选择更广泛的范围。</p>
+<h3>验证第一次运行</h3>
+<h4>1.检查已安装的文件</h4>
+<pre><code>npx skills list
+</code></pre>
+<p>确认所选名称显示在您安装的范围内。检查相应的<code>SKILL.md</code>和参考资料。如果助手找不到它们，请检查其技能加载文档和当前项目，然后重新安装。</p>
+<h4>2.让助手识别加载的内容</h4>
+<p>尝试这个有界请求：</p>
+<p>&gt; 使用 gingiris-growth-finder。首先确定您加载的技能。我们是一个两人SaaS团队，有试用注册但激活证据有限。列出您需要的事实，区分观察结果和假设，并建议一项测试。请勿访问帐户、调用付费 API 或发布任何内容。</p>
+<p>这是一个教学示例，而不是客户案例。有用的结果应该列出缺失的输入并解释其建议。如果它发明了流量、转化率或客户访谈，那么该运行就没有通过验收。</p>
+<h4>3. 在允许外部操作之前检查可交付成果</h4>
+<p>|检查 |通过条件 |<br />
+|源已加载 |助手识别所选技能，而不仅仅是一般建议 |<br />
+|证据|提供的事实与假设和缺失数据分开|<br />
+|范围 |响应针对选定的任务，而不是生成广泛的增长日历 |<br />
+|权限|未经相关授权，不得进行账户访问、付费请求或发布 |<br />
+|下一步行动|一个有界步骤有一个所有者、输入和可观察的完成条件 |</p>
+<p>更详细的验收流程请使用【AI坐席技能评估指南】(https://tools.gingiris.com/guides/ai-agent-skill-evaluation/)。</p>
+<h3>安装并不能证明什么</h3>
+<p>安装技能不会连接 GSC、提供 API 信用、验证 GitHub 或授予对客户数据的访问权限。它不保证Google排名、AI引用、Product Hunt排名或GitHub星星。</p>
+<p>将初始运行保持为只读。当实际需要进行外部操作时，确认目标、发送的信息、预期成本和权限边界。请勿在报告中包含秘密或将其与技能文件一起提交。</p>
+<p>如果命令失败，请保留错误消息并删除敏感值。检查源 URL、选择器的拼写、Node/npm 可用性和网络访问。避免运行多个不相关的安装程序来解决无法解释的错误。</p>
+<h3>常见问题</h3>
+<h4>安装技能是否会连接我的分析或发布内容？</h4>
+<p>不会。技能提供说明和支持材料。分析访问、API 凭证、付费通话和发布权限是独立的。安装文件并不能证明这些连接有效。</p>
+<h4>我应该安装所有技能吗？</h4>
+<p>从与实际任务匹配的工作流程开始。仅在需要时添加专家，并检查助手是否可以加载。更大的集合并不能证明效果更好。</p>
+<h3>选择下一步</h3>
+<p>从<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/">技能库</a>中选择一个工作流程，运行一个真实的任务，并保留你可以实际使用的输出。如需讨论有关将结果转化为生长实验的单独咨询，请通过微信联系 Iris：<strong>15290810236</strong>，并包含您的产品、任务和您想要查看的编辑输出。添加联系人并不确认预订。如需购买资源包，请联系Wild微信<strong>staywildgrow</strong>；不包括咨询。</p>
+<h4>来源和验证边界</h4>
+<p>于 2026 年 12 月 6 日检查了六个源文件和技能 CLI README。验证了存储库可用性和记录的语法；本文并不声称在每个受支持的助手上执行了全新安装。 CLI 行为和兼容性可能会发生变化，因此在运行命令之前请参阅当前文档。</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/vercel-labs/skills">技能CLI文档</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills">金吉里斯技能来源</a></li>
+</ul></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>To install a Gingiris growth skill, use the current shared repository and select the workflow you need: ` npx skills a…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Skills CLI documentation</li><li>Gingiris skill sources</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p><strong>To install a Gingiris growth skill, use the current shared repository and select the workflow you need:</strong></p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><strong>To install a Gingiris growth skill, use the current shared repository and select the workflow you need:</strong></p>
 <pre><code>npx skills add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
 </code></pre>
 <p>Follow the prompts to choose your assistant and installation scope. This guide keeps its original URL, but the installation instructions were corrected on December 6, 2026. Old standalone-repository commands should not be reused. The six workflows below are a starting selection, not the size of the current library.</p>
@@ -74,10 +131,11 @@
 <li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/vercel-labs/skills">Skills CLI documentation</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills">Gingiris skill sources</a></li>
 </ul></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/22/gingiris-claude-skills-on-skills-sh/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/22/gingiris-claude-skills-on-skills-sh/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="2247485524.html">← 用弹窗来提升体验和转化</a><a href="s8-github-star-growth-2026.html" style="text-align:right">GitHub Star Growth: 7 Tactics That Still Work in 2026 →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

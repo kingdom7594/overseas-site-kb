@@ -15,10 +15,641 @@
 <p class="zh-title">GitHub README 模板：12 个可复制范例</p>
 <div class="meta"><time>2026-04-02</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span></div>
-<div class="box"><h2>中文导读</h2><p>12 个可直接套用的 README 模板与写法说明。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>12 个可直接套用的 README 模板与写法说明。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>** GitHub README 模板是一个现成的 README.md 结构，您可以将其复制到存储库中并填充真实的项目事实。** 正确的模板取决于您交付的内容：库需要安装和 API 示例，自托管应用程序需要屏幕截图和部署步骤，AI 代理工具需要为每个客户端设置。以下是按项目类型划分的 12 个复制粘贴模板。</p>
+<p>每个模板都使用<code>CAPITALS</code>中的占位符。替换它们，删除不适用的部分，并在发布之前在 GitHub 上预览文件。如果您宁愿填写表单而不是编辑 markdown，免费的 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_intro">GitHub README 生成器</a> 会在您的浏览器中构建第一个草稿，并将未知的详细信息保留为 TODO。</p>
+<h3>选择一个模板</h3>
+<p>|您的项目 |模板|必备栏目|<br />
+|小型仓库、脚本或实验 | 1. 最小 |它是什么、用途、许可证 |<br />
+|自托管或开源产品 | 2. 开源应用程序 |截图、快速启动、自托管、社区 |<br />
+| JavaScript / TypeScript 库 | 3. npm 包 |安装、使用示例、API 表 |<br />
+| Python 库 | 4.Python包| pip install，示例，支持的版本 |<br />
+|命令行工具 | 5. CLI工具|安装、命令、标志、示例 |<br />
+| REST 或 GraphQL 服务 | 6. API / 后端 |端点、环境变量、本地运行、身份验证 |<br />
+| AI代理，MCP服务器或代理技能 | 7. AI 代理 / MCP |客户端设置、工具列表、权限 |<br />
+|数据科学或机器学习研究 | 8. 机器学习/研究 |结果、数据、重现、引用 |<br />
+| iOS / Android / Flutter 应用 | 9. 移动应用程序 |存储链接、屏幕截图、构建步骤 |<br />
+| Monorepo 包含多个包 | 10. 莫诺雷波 |包地图、工作区命令 |<br />
+|公司或团队内部项目| 11.内部项目|所有者、操作手册、环境 |<br />
+|您的 GitHub 个人资料页面 | 12. 简介 |简介、当前工作、联系方式 |</p>
+<h3>TL;DR</h3>
+<ul>
+<li>用一句话开头，指出<strong>它是什么、它是为谁以及结果</strong>。</li>
+<li>在详细解释之前展示产品（屏幕截图或 GIF）。</li>
+<li>使用您实际运行的命令，快速启动，在<strong>五个命令或更少</strong>内达到第一个结果。</li>
+<li>将参考资料保存在<code>/docs</code>中； README 应该让某人取得第一次成功。</li>
+<li>添加贡献路径和许可证，以便人们知道他们可以使用和改进该项目。</li>
+</ul>
+<p>有关每个部分背后的推理，请阅读 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README 最佳实践</a>。</p>
+<h3>1.最小README模板</h3>
+<p>将其用于小型存储库、脚本和实验，其中长 README 会产生噪音。</p>
+<pre><code># PROJECT_NAME
+
+一句话：PROJECT_NAME 的用途以及它的用途。
+
+## 用法
+
+```bash
+COMMAND_TO_RUN
+</code></pre>
+<p>预期输出或结果：WHAT_THE_USER_SEES。</p>
+<h2>要求</h2>
+<ul>
+<li>运行时间和版本</li>
+</ul>
+<h2>许可证</h2>
+<p>LICENSE_NAME。请参阅<a target="_blank" rel="noopener noreferrer" href=""LICENSE">许可证</a>。</p>
+<pre><code>
+### 2. 开源应用README模板
+
+将其用于自托管产品和开源替代品。这是我们在 0 到 33K 星的过程中用于 AFFiNE 的 README 的结构：首先定位线，视觉证明，然后是运行实例的最快路径。
+
+```
+&lt;div align=&quot;center&quot;&gt;
+
+# PROJECT_NAME
+
+**面向观众的开源类别：无痛苦的结果。**
+
+[](https://github.com/OWNER/REPO)
+[](LICENSE)
+[](https://github.com/OWNER/REPO/releases)
+
+[网站](https://WEBSITE) · [文档](https://DOCS) · [演示](https://DEMO) · [社区](https://COMMUNITY)
+
+&lt;/div&gt;
+
+## 为什么选择 PROJECT_NAME
+
+- **BENEFIT_1** — 一行介绍其工作原理。
+- **BENEFIT_2** — 一行介绍其工作原理。
+- **BENEFIT_3** — 一行介绍其工作原理。
+
+## 快速开始
+
+```bash
+docker run -d -p PORT:PORT OWNER/IMAGE:latest
+```
+
+打开 http://localhost:PORT 并使用 DEFAULT_LOGIN_STEPS 登录。
+
+## 自托管
+
+|方法|指南|
+|---|---|
+| Docker 组合 | [docs/self-host/docker.md](docs/self-host/docker.md) |
+| Kubernetes | [docs/self-host/k8s.md](docs/self-host/k8s.md) |
+
+## PROJECT_NAME 与替代方案
+
+| |项目名称 |另类|
+|---|---|---|
+|自托管 |是的 |没有 |
+|差异|价值|价值|
+
+## 路线图
+
+请参阅[ROADMAP.md](ROADMAP.md)或[项目板](https://github.com/OWNER/REPO/projects)。
+
+## 贡献
+
+阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。好的第一期标记为 [`good first issue`](https://github.com/OWNER/REPO/labels/good%20first%20issue)。
+
+## 社区
+
+问题：[讨论](https://github.com/OWNER/REPO/discussions) · 聊天：[Discord](https://DISCORD)
+
+## 许可证
+
+LICENSE_NAME © YEAR OWNER
+
+[](https://star-history.com/#OWNER/REPO&amp;Date)
+</code></pre>
+<h3>3. npm 包README模板</h3>
+<p>将其用于 JavaScript 和 TypeScript 库。开发人员在第一个代码块中决定，因此立即显示实际用法。</p>
+<pre><code># PACKAGE_NAME
+
+[](https://www.npmjs.com/package/PACKAGE_NAME)
+[](https://bundlephobia.com/package/PACKAGE_NAME)
+[](LICENSE)
+
+一句话：PACKAGE_NAME 做什么，在哪个运行时（浏览器、Node.js，两者）。
+
+## 安装
+
+```bash
+npm install PACKAGE_NAME
+</code></pre>
+<h2>用法</h2>
+<pre><code class="language-ts">import { MAIN_FUNCTION } from &quot;PACKAGE_NAME&quot;;
+
+常量结果= MAIN_FUNCTION（输入）；
+控制台.log(结果); // 预期输出
+````
+
+## API
+
+|功能|描述 |返回|
+|---|---|---|
+| `MAIN_FUNCTION(input, options?)` |它做什么？ `TYPE` |
+
+### 选项
+
+|选项|类型 |默认 |描述 |
+|---|---|---|---|
+| `OPTION` | `TYPE` | `DEFAULT` |发生了什么变化 |
+
+## 兼容性
+
+Node.js NODE_VERSION+、ESM 和 CommonJS。包括 TypeScript 类型。
+
+## 贡献
+
+```bash
+git clone https://github.com/OWNER/REPO.git
+npm install
+npm test
+</code></pre>
+<h2>许可证</h2>
+<p>麻省理工学院</p>
+<pre><code>
+### 4.Python包README模板
+
+将其用于发布到 PyPI 的库。
+
+```
+# PACKAGE_NAME
+
+[](https://pypi.org/project/PACKAGE_NAME/)
+[](https://pypi.org/project/PACKAGE_NAME/)
+[](LICENSE)
+
+一句话：PACKAGE_NAME 做什么以及为谁服务。
+
+## 安装
+
+```bash
+pip install PACKAGE_NAME
+```
+
+## 简单示例
+
+```python
+from PACKAGE_NAME import MAIN_CLASS
+
+客户端= MAIN_CLASS（设置=“值”）
+print(client.METHOD(INPUT)) # EXPECTED_OUTPUT
+</code></pre>
+<h2>特点</h2>
+<ul>
+<li>FEATURE_1</li>
+<li>FEATURE_2</li>
+</ul>
+<h2>文档</h2>
+<p>完整文档：https://DOCS</p>
+<h2>发展</h2>
+<pre><code class="language-bash">git clone https://github.com/OWNER/REPO.git
+cd REPO
+pip install -e &quot;.[dev]&quot;
+pytest
+</code></pre>
+<h2>许可证</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 5.CLI工具README模板
+
+将其用于命令行工具。显示真实的终端会话；人们希望看到输入和输出。
+
+```
+# TOOL_NAME
+
+一句话：TOOL_NAME 从终端执行的操作。
+
+## 安装
+
+```bash
+# Homebrew
+brew install TOOL_NAME
+
+# 或 npm/pipx/cargo
+安装命令
+</code></pre>
+<h2>用法</h2>
+<pre><code class="language-bash">TOOL_NAME COMMAND [options]
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>命令</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TOOL_NAME init</code></td>
+<td>它做什么？</td>
+</tr>
+<tr>
+<td><code>TOOL_NAME run</code></td>
+<td>它做什么？</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>旗帜</th>
+<th>描述</th>
+<th>默认</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--FLAG</code></td>
+<td>它做什么？ <code>DEFAULT</code></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>示例</h2>
+<pre><code class="language-bash">$ TOOL_NAME run --FLAG VALUE
+REAL_OUTPUT
+</code></pre>
+<h2>配置</h2>
+<p>TOOL_NAME 为 <code>~/.CONFIG_FILE</code>。请参阅<a target="_blank" rel="noopener noreferrer" href=""docs/config.md">docs/config.md</a>。</p>
+<h2>许可证</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 6. API和后端服务README模板
+
+将其用于 REST 或 GraphQL 服务。读者通常是需要在本地运行或调用它的开发人员。
+
+```
+# SERVICE_NAME
+
+一句话：SERVICE_NAME 做什么以及哪些客户端使用它。
+
+## 本地运行
+
+```bash
+cp .env.example .env
+docker compose up
+```
+
+该API可在http://localhost:PORT.健康检查：`GET /health`获取。
+
+## 环境变量
+
+|变量|必填|描述 |
+|---|---|---|
+| `DATABASE_URL` |是的 |连接字符串 |
+| `API_KEY` |是的 | EXTERNAL_SERVICE | 的密钥
+
+## 身份验证
+
+发送`Authorization: Bearer TOKEN`。如何获取令牌：TOKEN_STEPS。
+
+## 端点
+
+|方法|路径|描述 |
+|---|---|---|
+| `GET` | `/RESOURCE` |资源列表 |
+| `POST` | `/RESOURCE` |创建资源 |
+
+完整参考：[OpenAPI 规范](docs/openapi.yaml)
+
+## 测试
+
+```bash
+TEST_COMMAND
+```
+
+## 部署
+
+DEPLOY_TARGET 和步骤，或链接到 [docs/deploy.md](docs/deploy.md)。
+</code></pre>
+<h3>7. AI代理和MCP服务器README模板</h3>
+<p>将其用于 MCP 服务器、代理工具和代理技能（Claude Code、Cursor、Codex 和类似客户端）。用户需要每个客户端的设置、代理获得的工具列表以及它可以接触的数据。</p>
+<pre><code># PROJECT_NAME
+
+**MCP 服务器/代理技能，让 AI 代理使用 SOURCE 执行任务。**
+
+## 代理可以做什么
+
+|工具|它有什么作用 |需求|
+|---|---|---|
+| `TOOL_1` |它做什么？对 X 的读取访问权 |
+| `TOOL_2` |它做什么？ API 密钥 |
+
+## 安装
+
+### Claude 代码
+
+```bash
+INSTALL_COMMAND_FOR_CLAUDE_CODE
+</code></pre>
+<h3>光标/其他MCP客户端</h3>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;PROJECT_NAME&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;PACKAGE_NAME&quot;],
+      &quot;env&quot;: { &quot;API_KEY&quot;: &quot;YOUR_KEY&quot; }
+    }
+  }
+}
+</code></pre>
+<h2>提示示例</h2>
+<ul>
+<li>“EXAMPLE_PROMPT_1”</li>
+<li>“EXAMPLE_PROMPT_2”</li>
+</ul>
+<h2>权限和数据</h2>
+<p>PROJECT_NAME 可以读取/写入内容。它不会 SEND_DATA_WHERE。密钥保留在您的本地环境中。</p>
+<h2>限制</h2>
+<ul>
+<li>已知限制</li>
+</ul>
+<h2>许可证</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 8.机器学习与研究README模板
+
+将其用于模型、论文和数据科学项目。再现性是主要工作。
+
+```
+# PROJECT_NAME
+
+一句话：问题、方法和标题结果。
+
+[纸质](https://PAPER) · [模型重量](https://WEIGHTS) · [演示](https://DEMO)
+
+## 结果
+
+|型号|数据集 |公制|分数 |
+|---|---|---|---|
+|项目名称 |数据集|公制 |分数 |
+|基线 |数据集 |公制 |分数 |
+
+## 设置
+
+```bash
+conda env create -f environment.yml
+conda activate ENV_NAME
+```
+
+## 数据
+
+从 SOURCE 下载数据集并将其放入`data/`。许可证：DATA_LICENSE。
+
+## 重现
+
+```bash
+python train.py --config configs/CONFIG.yaml
+python evaluate.py --checkpoint CHECKPOINT
+```
+
+使用的硬件：GPU_TYPE，训练时间TIME。
+
+## 引文
+
+```bibtex
+@article{KEY,
+  title  = {TITLE},
+  author = {AUTHORS},
+  year   = {YEAR}
+}
+```
+```
+
+### 9. 移动应用README模板
+
+将其用于 iOS、Android、Flutter 或 React Native 应用程序。
+
+```
+# APP_NAME
+
+一句话：APP_NAME可以帮助用户做什么。
+
+[App Store](https://APP_STORE_LINK) · [Google Play](https://PLAY_STORE_LINK)
+
+|首页 |特色|设置|
+|---|---|---|
+|  |  |  |
+
+## 从源代码构建
+
+要求：XCODE_OR_ANDROID_STUDIO_VERSION、FLUTTER_OR_RN_VERSION。
+
+```bash
+git clone https://github.com/OWNER/REPO.git
+cd REPO
+INSTALL_DEPENDENCIES_COMMAND
+RUN_COMMAND
+```
+
+## 架构
+
+STATE_MANAGEMENT、网络、存储 — 或链接到 [docs/architecture.md](docs/architecture.md)。
+
+## 贡献
+
+请参阅 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 许可证
+
+LICENSE_NAME
+</code></pre>
+<h3>10. Monorepo README 模板</h3>
+<p>当一个存储库包含多个应用程序和包时使用它。 README 成为一张地图。</p>
+<pre><code># PROJECT_NAME
+
+一句话：PROJECT_NAME 平台是什么。
+
+## 存储库地图
+
+|路径|它是什么 |文档 |
+|---|---|---|
+| `apps/web` |网页客户端 | [README](apps/web/README.md) |
+| `apps/server` | API服务器| [README](apps/server/README.md) |
+| `packages/ui` |共享组件| [README](packages/ui/README.md) |
+
+## 开始使用
+
+```bash
+PACKAGE_MANAGER install
+PACKAGE_MANAGER dev
+</code></pre>
+<h2>常用命令</h2>
+<table>
+<thead>
+<tr>
+<th>命令</th>
+<th>描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PACKAGE_MANAGER build</code></td>
+<td>构建所有包</td>
+</tr>
+<tr>
+<td><code>PACKAGE_MANAGER test</code></td>
+<td>运行所有测试</td>
+</tr>
+<tr>
+<td><code>PACKAGE_MANAGER --filter NAME dev</code></td>
+<td>运行一个应用程序</td>
+</tr>
+</tbody>
+</table>
+<h2>贡献</h2>
+<p>分支、提交和发布规则：<a target="_blank" rel="noopener noreferrer" href=""CONTRIBUTING.md">CONTRIBUTING.md</a>。</p>
+<h2>许可证</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 11.内部团队项目README模板
+
+将其用于公司存储库。读者是新队友或待命工程师，因此所有权和运营比营销更重要。
+
+```
+# SERVICE_NAME
+
+一句话：SERVICE_NAME 为业务做什么。
+
+| | |
+|---|---|
+|业主| TEAM_NAME (#SLACK_CHANNEL) |
+|随叫随到| ROTATION_LINK |
+|环境 |开发·登台·制作|
+|仪表板 | MONITORING_LINK |
+
+## 本地开发
+
+```bash
+SETUP_COMMANDS
+```
+
+## 部署
+
+DEPLOY_PROCESS（CI 管道、批准、回滚命令）。
+
+## 操作手册
+
+|症状|首先检查|修复|
+|---|---|---|
+| ALERT_NAME |检查 |行动|
+
+## 相关服务
+
+- UPSTREAM_SERVICE — 为什么它很重要
+- DOWNSTREAM_SERVICE — 为什么它很重要
+</code></pre>
+<h3>12.GitHub个人资料README模板</h3>
+<p>配置文件 README 位于一个公共存储库中，其名称与您的用户名 (<code>USERNAME/USERNAME</code>) 完全相同。 GitHub 在您的个人资料顶部显示其 <code>README.md</code>。</p>
+<pre><code># Hi, I'm NAME
+
+在公司的角色。我为谁构建什么。
+
+- 正在处理：[项目](https://github.com/USERNAME/PROJECT) — 一行
+- 撰写内容：[博客](https://BLOG) 的主题
+- 开放给：COLLABORATION_TYPE
+
+### 特色项目
+
+|项目|它有什么作用 |
+|---|---|
+| [项目_1](https://github.com/USERNAME/PROJECT_1) | ONE_LINE |
+| [项目_2](https://github.com/USERNAME/PROJECT_2) | ONE_LINE |
+
+### 联系方式
+
+[X](https://x.com/HANDLE) · [LinkedIn](https://linkedin.com/in/HANDLE) · 电子邮件
+````
+
+### 示例README：成品的样子
+
+完成的README按顺序回答四个问题：这是什么，它能工作吗（屏幕截图或输出），我如何运行它，以及我可以使用或更改它。这是一个简短、完整的小型 CLI 示例，其中每个占位符都被替换：
+
+</code></pre>
+<h1>csvlint</h1>
+<p>在大型 CSV 文件中的损坏行破坏您的导入之前查找它们。</p>
+<h2>安装</h2>
+<pre><code class="language-bash">pip install csvlint
+</code></pre>
+<h2>用法</h2>
+<pre><code class="language-bash">csvlint orders.csv --schema schema.json
+</code></pre>
+<p>以代码 1 退出并打印行号和每个无效行的原因。</p>
+<h2>贡献</h2>
+<p>欢迎错误报告和拉取请求。请参阅 CONTRIBUTING.md。</p>
+<h2>许可证</h2>
+<p>麻省理工学院<br />
+````</p>
+<p><code>csvlint</code> 这里是一个插图，不是真正的包装。对于较大的项目，请从上面适合您的项目类型的模板开始。</p>
+<h3>README.txt 与 README.md</h3>
+<p><code>README.txt</code> 是纯文本自述文件； a <code>README.md</code> 与用 Markdown 编写的文件相同。 GitHub 使用标题、链接、表格和图像呈现 <code>README.md</code>，而 <code>.txt</code> 文件显示为未格式化的文本。将 <code>README.md</code> 用于 GitHub 存储库。在未渲染 Markdown 的情况下，普通 <code>README.txt</code> 文件仍然有意义，例如软件下载、数据集和档案。</p>
+<p>|  | README.md | README.txt |<br />
+|格式| Markdown（标题、链接、图像、表格）|纯文本|<br />
+|在 GitHub |呈现在存储库主页上 |显示为原始文本 |<br />
+|最适合 |代码存储库、包、文档 |下载、数据集、档案 |</p>
+<p>要转换 <code>README.txt</code>，请将其重命名为 <code>README.md</code>，将节标题转换为 <code>##</code> 标题，并将命令包装在围栏代码块中。</p>
+<h3>如何将 README 模板添加到您的存储库</h3>
+<ul>
+<li><strong>创建文件。</strong> 在存储库根添加 <code>README.md</code>。 GitHub也读作<code>.github/README.md</code>和<code>docs/README.md</code>，但根是最明显的地方。</li>
+<li><strong>粘贴模板并替换每个占位符。</strong> 使用在干净的计算机上运行的命令；失败的安装步骤比缺失的部分花费更多的信任。</li>
+<li><strong>删除不适用的内容。</strong> 空的“路线图”或“屏幕截图即将推出”表明项目已被放弃。</li>
+<li><strong>在GitHub上预览。</strong>检查图像、相关链接、表格和移动设备上的第一个屏幕。</li>
+<li><strong>发布前检查。</strong> 在每次发布或发布帖子之前重新检查快速入门和屏幕截图。</li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_instructions">GitHub README 生成器</a> 在浏览器中执行步骤 1-3：填写项目事实并复制 markdown。不会执行任何操作，并且您未提供的任何内容都会标记为 TODO。</p>
+<h3>常见的README模板错误</h3>
+<p>|错误|修复|<br />
+|通用第一行（“一个强大的工具......”）|命名类别、受众和结果 |<br />
+|安装从另一个项目复制的命令 |首先在干净的机器上运行每个命令 |<br />
+|没有意义的徽章墙|保持真实的许可证、发布/版本、构建状态和社区徽章 |<br />
+|没有视觉产品的屏幕截图 |在首屏添加一张屏幕截图或 15-30 秒的 GIF |<br />
+| “欢迎贡献”，无需任何流程 |链接 CONTRIBUTING.md 并标记良好的首要问题 |<br />
+|已发布文件中留下的占位符 |提交前搜索 CAPITALS 和 TODO |</p>
+<h3>真实示例：AFFiNE、InsForge 和 Hypit</h3>
+<p>AFFiNE 的 README 显示了生产中的开源应用程序模式（模板 2）：作为 Notion 和 Miro 的开源替代方案的单行定位声明、第一个屏幕中的产品视觉效果、网站和社区的链接以及尝试或自行托管它的简短路径。请参阅<a target="_blank" rel="noopener noreferrer" href=""https://github.com/toeverything/AFFiNE">实时 AFFiNE README</a> 和 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">AFFiNE 0 → 33K GitHub 星案例研究</a> 了解围绕它的启动工作。</p>
+<p>我建议最近推出的两个产品使用相同的首屏模式：</p>
+<ul>
+<li><strong>InsForge</strong>：单行类别声明，第一个标题下的演示视频，以及要求访问者为存储库加注星标的单行。该产品的发布在 Product Hunt 上登上了 GitHub 热门产品并成为当日产品第一名；截至 2026 年 12 月 8 日，该仓库拥有 13,400 颗星。</li>
+<li><strong>Hypit</strong>：标题是“使用人工智能代理克隆任何病毒视频”，然后是演示和快速入门链接，然后是任何细节。该仓库在 2026 年 9 月 15 日发布一天后获得了 5,181 颗星，并在 2026 年 12 月 8 日获得了 32.8K 颗星。</li>
+</ul>
+<h3>常见问题解答</h3>
+<h4>什么是 GitHub README 模板？</h4>
+<p>GitHub README 模板是您复制到存储库并填写的预结构化 <code>README.md</code> 文件。一个好的模板包括一行描述、屏幕截图或演示、精确安装和运行命令的快速入门、核心功能、使用示例、贡献部分和许可证。</p>
+<h4>我应该使用哪个 README 模板？</h4>
+<p>按项目类型选择：小型存储库的最小模板、自托管产品的开源应用程序模板、npm 或 PyPI 库的包模板、命令行工具的 CLI 模板、服务的 API 模板以及用于代理工具和技能的 AI 代理/MCP 模板。配置文件自述文件使用模板 12。</p>
+<h4>如何将 README 模板添加到我的 GitHub 存储库？</h4>
+<p>在存储库根目录中创建<code>README.md</code>，粘贴模板，用真实的项目事实替换大写的每个占位符，删除不适用的部分，并在提交之前在GitHub上预览。免费的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_faq">GitHubREADME生成器</a>可以根据您的项目事实填充模板。</p>
+<h4>GitHub README 应该多长？</h4>
+<p>足够长的时间让新访问者无需离开页面即可了解该项目并获得第一个结果。小型图书馆通常需要 200-500 个单词；带有设置和屏幕截图的应用程序通常需要 500-1,500 字。将详细参考资料移至<code>/docs</code>并链接到它。</p>
+<h4>README.txt 和 README.md 有什么区别？</h4>
+<p><code>README.txt</code>是纯文本； <code>README.md</code>是用Markdown编写的。 GitHub 在存储库主页上呈现带有标题、链接、表格和图像的 <code>README.md</code>，而 <code>.txt</code> 自述文件则显示为原始文本。将 <code>README.md</code> 用于代码存储库，将 <code>README.txt</code> 用于未呈现 Markdown 的下载或数据集。</p>
+<h4>我可以为我的 GitHub 个人资料使用 README 模板吗？</h4>
+<p>是的。创建一个名称与您的GitHub用户名完全匹配的公共存储库，并添加<code>README.md</code>； GitHub 将其显示在您的个人资料顶部。模板 12 是一个起点。</p>
+<h3>后续步骤</h3>
+<ul>
+<li>使用 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_next_steps">GitHub README 生成器</a> 生成初稿。</li>
+<li>根据 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">8 点 README 最佳实践清单</a> 进行审查。</li>
+<li>使用<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/github-star-growth/">GitHub星星成长手册</a>计划README准备好后会发生什么，并使用免费的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-star-tracker/">GitHub星追踪器</a>测量结果。</li>
+</ul>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README 最佳实践：33K 星星背后的 8 条规则</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区目录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Lead with one sentence that names what it is, who it is for, and the outcome.</li><li>Show the product (screenshot or GIF) before long explanations.</li><li>Give a quick start that reaches a first result in five commands or fewer, using commands you have actually run.</li><li>Keep reference material in /docs; the README should get someone to a first success.</li><li>Add a contributing path and a license so people know they can use and improve the project.</li><li>RUNTIME_AND_VERSION</li><li>BENEFIT_1 — one line on how it works.</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p><strong>A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project facts.</strong> The right template depends on what you ship: a library needs install and API examples, a self-hosted app needs screenshots and deployment steps, and an AI agent tool needs setup for each client. Below are 12 copy-paste templates by project type.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><strong>A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project facts.</strong> The right template depends on what you ship: a library needs install and API examples, a self-hosted app needs screenshots and deployment steps, and an AI agent tool needs setup for each client. Below are 12 copy-paste templates by project type.</p>
 <p>Every template uses placeholders in <code>CAPITALS</code>. Replace them, delete sections that do not apply, and preview the file on GitHub before you publish. If you would rather fill a form than edit markdown, the free <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_intro">GitHub README Generator</a> builds the first draft in your browser and leaves unknown details as TODOs.</p>
 <h3>Pick a template</h3>
 <p>| Your project | Template | Must-have sections |<br />
@@ -755,10 +1386,11 @@ A finished README answers four questions in order: what is this, does it work (s
 <li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">Developer Community Directory</a></li>
 </ul>
 <p><em>Find all 90+ playbooks at gingiris.tools .</em></p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="2247485367.html">← 推荐一个SEO skill</a><a href="s8-kol-marketing-strategy.html" style="text-align:right">KOL Marketing Strategy: How to Find and Work with Influencers in 2026 →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

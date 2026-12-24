@@ -15,10 +15,155 @@
 <p class="zh-title">Show HN 发布指南：46,284 篇帖子数据复盘</p>
 <div class="meta"><time>2026-04-07</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Product Hunt</span></div>
-<div class="box"><h2>中文导读</h2><p>基于 4.6 万篇 Show HN 帖子的数据分析，如何提高上首页概率。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>基于 4.6 万篇 Show HN 帖子的数据分析，如何提高上首页概率。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>简短回答：</strong>当人们可以在一分钟内尝试您构建的内容时，Show HN就有效，标题清楚地说明了它是什么，并且您自己编写背景故事并留在线程中回答问题。大多数帖子几乎没有受到关注：2026 年，Show HN 的中位数为 2 分。发布时间影响不大。 HN 不允许向任何人请求点赞或评论。</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/assets/downloads/show-hn-checklist.md">下载 Show HN 启动清单 (Markdown)</a> 在您自己的笔记中跟踪准备情况、回复和注册情况。</p>
+<p>本指南分为两部分：HN实际发布的规则，以及我们在 2026 年 1 月至 11 月期间每篇 Show HN 帖子中发现的内容。</p>
+<h3>2026 年Show HN：数字</h3>
+<p>我们于 2026 年 12 月 9 日从公众 <a target="_blank" rel="noopener noreferrer" href=""https://hn.algolia.com/api">HN Algolia API</a> 中提取了 <strong>2026 年 1 月 1 日至 11 月 30 日（UTC）</strong> 期间提交的所有 Show HN 帖子：<strong>46,284 个帖子</strong>。积分和评论数均为当天数值。</p>
+<p>|结果|分享Show HN帖子|<br />
+| 2+ 点 | 65.8% |<br />
+| 5+分| 17.2% |<br />
+| 10+分 | 7.8% |<br />
+| 50+ 积分 | 2.9% |<br />
+| 100+ 积分 | 1.6% |<br />
+| 300+积分 | 0.4% |<br />
+|没有评论 | 63.0% |</p>
+<p>帖子中位数有 <strong>2 分</strong> 和 <strong>0 条评论</strong>。每天大约提交 140 个Show HN 帖子，因此工作产品和清晰的标题是最低要求，而不是优势。</p>
+<p>方法和限制：我们对标记为<code>show_hn</code>的每个项目进行了计数，按美国东部时间的提交时间对帖子进行分组，并按达到 10 分和 100 分的份额进行比较。这些是许多帖子之间的相关性，并不能证明一项更改会带来更多分数。</p>
+<h3>官方规则怎么说</h3>
+<p>HN 发布了对发布至关重要的三个页面：<a target="_blank" rel="noopener noreferrer" href=""https://news.ycombinator.com/showhn.html">Show HN 指南</a>、<a target="_blank" rel="noopener noreferrer" href=""https://news.ycombinator.com/newsguidelines.html">网站指南</a> 和 <a target="_blank" rel="noopener noreferrer" href=""https://news.ycombinator.com/newsfaq.html">常见问题解答</a>。 HN 版主还保留了一份<a target="_blank" rel="noopener noreferrer" href=""https://news.ycombinator.com/item?id=22336638">展示作品的技巧</a> 的列表。</p>
+<p><strong>什么才算Show HN</strong></p>
+<ul>
+<li>您制作的东西人们可以在计算机上运行或握在手中。对于硬件，视频或详细文章就可以了；对于书籍，示例章节。</li>
+<li>您亲自完成的不平凡的工作，并且正在讨论。现在的指南还规定：不要发布快速生成的一次性内容。</li>
+<li><strong>不是</strong>登陆页面、注册页面、筹款活动、市场测试、博客文章、时事通讯、策划列表或其他阅读材料。</li>
+<li>如果可以的话，让人们无需注册或确认电子邮件即可尝试。</li>
+</ul>
+<p><strong>如何呈现</strong></p>
+<ul>
+<li>标题以<code>Show HN:</code>开头，并说明该项目是什么或做什么。</li>
+<li>添加文字解释您如何开始研究它以及它的不同之处。如果文本没有出现在顶部，请将其作为第一条评论发布。</li>
+<li>使用事实语言。 dang 的建议称，营销或销售语言会“立即让人倒胃口”。</li>
+<li>自 2026 年 3 月起，dang 的提示还要求您<strong>手写文本，而不是使用 LLM 来生成或编辑它</strong>，因为读者对 LLM 风格的写作反应很差。</li>
+<li>使用个人用户名，而不是您的公司或项目名称。</li>
+<li>链接相关的早期HN线程。</li>
+</ul>
+<p><strong>什么是不允许的</strong></p>
+<ul>
+<li>请求朋友、同事或用户投票或评论。 HN 称助推器评论为垃圾邮件，用户会注意到它们。</li>
+<li>在任何地方征求投票、评论或提交，或自动发布。</li>
+<li>使用HN主要用于推广。</li>
+<li>重复转发相同的内容。仅当版本显着不同时，新版本的新 Show HN 才可以，并且可能每年只使用一两次。</li>
+</ul>
+<h3>五种常见说法，已检查</h3>
+<p>|声称您将在启动指南中看到|证据表明什么 |<br />
+| “高业力账户排名更高，所以先建立业力”| HN常见问题解答：“业力越多的用户发布的帖子排名越高吗？不会。”几个月的评论可以帮助您了解社区，而不是排名。 |<br />
+| “第一个小时组织10-30名支持者投票”|明确违反规则，反滥用软件会降低一些选票。 |<br />
+| “第一个小时内你需要 30-50 票赞成”| HN 不公布任何门槛。常见问题解答指出，您无法仅根据投票和时间来获得排名。 |<br />
+| “Show HN 从反对票中获得宽限期” |故事根本没有向下箭头。他们可以被标记。 |<br />
+| “仅在周二至周四东部时间上午 9 点至 10 点发布”| 2026 年的数据显示，工作日利差为 7.4%–8.4%，达到 10 个点，周末表现稍好一些。见下文。 |</p>
+<h3>发布时间重要吗？</h3>
+<p>比大多数指南说的要少。</p>
+<p><strong>白天（美国东部时间）</strong></p>
+<p>|日 |帖子 |达到10+分 |达到100+积分 |<br />
+|星期一 | 6,988 | 7.8% | 1.7% |<br />
+|周二 | 8,359 | 8,359 7.9% | 1.6% |<br />
+|周三 | 7,641 | 7,641 7.4% | 1.3% |<br />
+|星期四 | 7,492 | 7,492 7.8% | 1.5% |<br />
+|星期五 | 5,993 | 5,993 7.6% | 1.6% |<br />
+|周六 | 4,647 | 4,647 8.4% | 2.0% |<br />
+|太阳 | 5,164 | 5,164 8.4% | 1.9% |</p>
+<p><strong>按一天中的时间（美国东部时间）</strong></p>
+<p>|已提交 |帖子 |达到10+分 |达到100+积分 |<br />
+| 00:00–03:00 | 2,998 | 2,998 6.3% | 1.2% |<br />
+| 03:00–06:00 | 4,203 | 4,203 5.3% | 1.1% |<br />
+| 06:00–09:00 | 7,156 | 6.6% | 1.3% |<br />
+| 09:00–12:00 | 11,172 | 11,172 8.3% | 1.7% |<br />
+| 12:00–15:00 | 8,300 | 9.0% | 2.2% |<br />
+| 15:00–18:00 | 5,946 | 5,946 8.4% | 1.6% |<br />
+| 18:00–21:00 | 3,639 | 3,639 9.8% | 2.0% |<br />
+| 21:00–24:00 | 2,870 | 2,870 7.6% | 1.1% |</p>
+<p>最繁忙的时间段是东部时间 09:00–12:00，大约占所有 Show HN 帖子的四分之一，但不是最好的时间段。周末和下午的竞争帖子较少，表现稍好一些。东部时间深夜（03:00–06:00）最弱。</p>
+<p>该怎么做：在接下来的四到六个小时内您可以回答评论的日期和时间发布。从中国来说，12:00–15:00 ET 是冬季北京时间 01:00–04:00，因此 09:00–12:00 ET（冬季北京时间 22:00–01:00）是一个合理的折衷方案。</p>
+<h3>哪些游戏表现更好</h3>
+<p>|标题或链接功能 |帖子 |达到10+分 |达到100+积分 |<br />
+|说“开源” | 2,444 | 2,444 10.7% | 2.4% |<br />
+|没有 | 43,840 | 43,840 7.7% | 1.6% |<br />
+| 50 个字符或更少 | 7,766 | 8.9% | 2.1% |<br />
+|超过 70 个字符 | 19,301 | 19,301 7.4% | 1.5% |<br />
+|说“我建造/制作/编写/创建”| 2,243 | 2,243 9.5% | 2.2% |<br />
+|提及 AI、LLM、GPT、代理、Claude 或 MCP | 14,487 | 14,487 6.4% | 1.0% |<br />
+|没有| 31,797 | 31,797 8.5% | 1.9% |<br />
+|链接到 github.com | 16,724 | 8.6% | 1.7% |<br />
+|链接到另一个网站 | 27,369 | 27,369 7.5% | 1.6% |<br />
+|仅文本，无链接 | 2,191 | 2,191 5.8% | 1.0% |</p>
+<p>有三件事很突出：</p>
+<ul>
+<li><strong>人工智能头衔很拥挤。</strong> 2026 年的 Show HN 头衔中几乎有三分之一提到了人工智能、代理人或法学硕士，并且他们达到 100 分的可能性约为一半。如果人工智能是一个实施细节，请以产品的功能为主导。</li>
+<li><strong>开源和代码帮助链接。</strong>读者可以检查您构建的内容。这符合HN的规则，即人们必须能够尝试该事物。</li>
+<li><strong>短而个人节拍长。</strong> 50 个字符或更少的标题以及带有“我构建”字样的标题比长功能列表效果更好。</li>
+</ul>
+<p>标题示例：</p>
+<ul>
+<li>弱：<code>Show HN: The best AI-powered productivity platform for modern teams</code></li>
+<li>更好：<code>Show HN: An open-source Notion alternative that works offline</code></li>
+<li>更好：<code>Show HN: I built a CLI that turns Postgres logs into flame graphs</code></li>
+</ul>
+<h3>清单</h3>
+<p><strong>发帖之前</strong></p>
+<ul>
+<li>人们可以立即尝试，最好无需注册。如果需要注册，请提供演示帐户或视频。</li>
+<li>README 或登陆页面用一句话说明了它的作用。我们的 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=show_hn">README 生成器</a> 有助于第一个屏幕。</li>
+<li>您的服务器、速率限制和错误消息可以应对流量高峰。</li>
+<li>你已经手写了背景故事：为什么要构建它，技术上有什么不同，什么还不起作用，以及你想要什么反馈。</li>
+<li>您的 HN 用户名是个人的，您的个人资料中有一个电子邮件地址，以便版主可以与您联系。</li>
+</ul>
+<p><strong>当日</strong></p>
+<ul>
+<li>使用 <code>Show HN:</code> 前缀和背景故事文本提交。</li>
+<li>留在线程中。回答具体的技术问题，感谢人们的错误报告，并承认缺失的内容。</li>
+<li>不要要求任何人公开或私下投票或发表评论。</li>
+<li>观看注册、GitHub 星星和问题。 HN 访问会显示在分析中，并带有引荐来源网址 <code>news.ycombinator.com</code>。我们的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-star-tracker/?via=show_hn#stRepo">GitHub星追踪器</a>显示了采样的恒星历史。</li>
+</ul>
+<p><strong>之后</strong></p>
+<ul>
+<li>将反馈转化为问题并解决最常见的投诉。</li>
+<li>如果帖子没有受到关注，您可以转发少量次；请勿删除和转发。</li>
+<li>仅当版本显着不同时才重新启动，并链接上一个线程。</li>
+</ul>
+<h3>第一个文本模板</h3>
+<p>用你自己的话写下这个。 dang 的提示要求提供人工书写的文本。</p>
+<p>&gt; 我构建了 [项目] 因为 [你遇到的具体问题]。它[用一句话来描述它的作用]。您可以在[链接]上尝试，无需注册。有何不同：[一两个技术决策及其权衡]。目前还不起作用：[已知限制]。我特别希望获得有关[一个具体问题]的反馈。</p>
+<h3>我们从AFFiNE学到了什么</h3>
+<p>在 Iris Wei 在 AFFiNE 期间，其 GitHub 存储库从 0 颗星增长到 33K 星（此后已超过 80K）。开源发布在 72 小时内达到了 1K 颗星，在 7 天内达到了 6K 颗星，在 43 天内达到了 10K 颗星，其中Hacker News是多个频道中的一个，因此我们不会将这些数字单独归因于HN。</p>
+<p>关于该项目最明显的HN主题并不是发布帖子。 2023年6月，外部用户提交了【BlockSuite，AFFiNE的开源编辑器】(https://news.ycombinator.com/item?id=36505318)，评分达到243分，评论99条。人们热衷于技术理念，即具有多人支持的开源块编辑器，他们可以尝试一下。这符合上面的数据：一个具体的、可检查的项目，有一个简单的标题。</p>
+<h3>相关阅读</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">如何获得更多GitHub星星：权威指南</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/">如何登上GitHub趋势</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/18/product-hunt-launch-the-2026-playbook-for-winning-1/">Product Hunt 发布：2026 年剧本</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/30/reddit-marketing-guide-how-to-promote-without-getting-banned/">Reddit 营销而不被禁止</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/playbooks/open-source-marketing-playbook/">开源营销手册</a></li>
+</ul>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p>
+<h3>🛠️ 在你的代理中使用启动技能</h3>
+<p>本指南背后的启动工作流程被打包为Claude代码、光标和其他支持<a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">技能</a>的代理的可安装代理技能：</p>
+<pre><code>npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch
+</code></pre>
+<p>请访问 <strong>tools.gingiris.com/skills/</strong> 浏览所有技能。</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>Short answer: a Show HN works when people can try what you built in a minute, the title says plainly what it is, and y…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Something you made that people can run on their computers or hold in their hands. For hardware, a video or detailed arti…</li><li>Non-trivial work you made personally and are around to discuss. The guidelines now also say: don’t post quickly generate…</li><li>Not a landing page, sign-up page, fundraiser, market test, blog post, newsletter, curated list or other reading material…</li><li>Let people try it without signing up or confirming an email if you can.</li><li>Start the title with Show HN: and state what the project is or does.</li><li>Add text explaining how you came to work on it and what is different about it. If the text does not appear at the top, p…</li><li>Use factual language. dang’s tips say marketing or sales language is “an instant turnoff”.</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p><strong>Short answer:</strong> a Show HN works when people can try what you built in a minute, the title says plainly what it is, and you write the backstory yourself and stay in the thread to answer questions. Most posts get almost no attention: in 2026, the median Show HN had 2 points. Posting time made little difference. HN does not allow asking anyone for upvotes or comments.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><strong>Short answer:</strong> a Show HN works when people can try what you built in a minute, the title says plainly what it is, and you write the backstory yourself and stay in the thread to answer questions. Most posts get almost no attention: in 2026, the median Show HN had 2 points. Posting time made little difference. HN does not allow asking anyone for upvotes or comments.</p>
 <p><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/assets/downloads/show-hn-checklist.md">Download the Show HN launch checklist (Markdown)</a> to track readiness, replies and signups in your own notes.</p>
 <p>This guide has two parts: the rules HN actually publishes, and what we found in every Show HN post from January to November 2026.</p>
 <h3>Show HN in 2026: the numbers</h3>
@@ -162,10 +307,11 @@
 <pre><code>npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-launch
 </code></pre>
 <p>Browse all skills at <strong>tools.gingiris.com/skills/</strong>.</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="2247485411.html">← Notion site 添加一个高权重的外链</a><a href="s8-developer-community-directory-where-to-find-your-first-1000-users.html" style="text-align:right">100+ Developer Communities: Find Your First 1,000 Users (2026) →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

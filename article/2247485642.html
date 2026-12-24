@@ -16,6 +16,8 @@
 <div class="meta"><time>2026-05-06</time><span>·</span><a href="../topic/payment.html">支付与收款</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span><span class="tag">AI 工具</span></div>
 
+
+<div class="artpanel" data-panel="en">
 <div class="box"><h2>摘要</h2><p>不知道大家每次网站要接入支付是什么样的流程，我之前是创建一个Stipe 账号，然后添加webhook，手动创建自己产品，然后苦逼的去把对应的价格id 放到对应的产品上，这一套操作还挺花时间的。</p></div>
 <div class="box"><h2>要点</h2><ul><li>我就告诉claude : 参考文档docs.stripe.com/stripe-cli ，帮我安装stripe cli 即可。然后AI 会执行 stripe login 让你在网页端进行授权登录。</li><li>不知道大家每次网站要接入支付是什么样的流程，我之前是创建一个Stipe 账号，然后添加webhook，手动创建自己产品，然后苦逼的去把对应的价格id 放到对应的…</li><li>stripe cli 官方文档：docs.stripe.com/stripe-cli</li><li>这个可以按照文档里的教程安装，不过现在这些操作我一般让AI 去做了。</li><li>直接使用cli 接入支付创建产品</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>不知道大家每次网站要接入支付是什么样的流程，我之前是创建一个Stipe 账号，然后添加webhook，手动创建自己产品，然后苦逼的去把对应的价格id 放到对应的产品上，这一套操作还挺花时间的。然后发现stripe 其实提供了cli ，可以让AI 去帮我们做这一套的操作。</p>
@@ -27,7 +29,8 @@
 <p>接入这个也是口喷（我是让他基于模板修改的，大家可以根据自己的模板调整）：pro 会员是 9.9 每月的订阅费，把lifetime 换成Premium订阅，29.9每月，同时支持年费，分别是99 和 299 一年，参考文档：cli 创建对应的webhook 和 产品，完成stripe 的支付接入。</p>
 <p>不过需要注意的是，stripe cli 要创建线上产品，需要配置线上环境的密钥 sk_lice_xxxx。</p>
 <p>等待AI处理完成之后，你就会发现AI帮你创建好了对应价格的产品，webhook也按照要求，把监听的事件配置好了。也能直接在线上环境付款了。</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485642&amp;idx=1&amp;sn=08e043551ed7ddcc71a3253f50a1157d&amp;chksm=c28d2c91f5faa587d0f1bdee98145a1b5e91edefef41679125847de95063cba63c06e4685334#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485642&amp;idx=1&amp;sn=08e043551ed7ddcc71a3253f50a1157d&amp;chksm=c28d2c91f5faa587d0f1bdee98145a1b5e91edefef41679125847de95063cba63c06e4685334#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 支付与收款</h2><a class="rel" href="s7-claude-account-suspension-appeal.html"><span>Claude 封号申诉成功：KYC 后被封、订阅丢失与 5 天维权全过程</span><time>2026-11-18</time></a><a class="rel" href="s7-wise-hk-card-stripe-setup.html"><span>用 Wise 港卡注册 Stripe 收款：个人开户逐项填写笔记</span><time>2026-10-19</time></a><a class="rel" href="s2-2247487509.html"><span>Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”</span><time>2026-10-19</time></a><a class="rel" href="2247486058.html"><span>图片视频类产品的NSFW检测</span><time>2026-08-02</time></a><a class="rel" href="2247485973.html"><span>注册wise 账号</span><time>2026-07-03</time></a><a class="rel" href="2247485917.html"><span>stripe第一次遇到争议，应该怎么处理</span><time>2026-06-13</time></a></div>
 <div class="pager"><a href="s8-aso-app-store-optimization-2026.html">← ASO App Store Optimization: 7 Fixes That Still Work in 2026</a><a href="2247485648.html" style="text-align:right">不要给自己设限 →</a></div>
 </div></div>

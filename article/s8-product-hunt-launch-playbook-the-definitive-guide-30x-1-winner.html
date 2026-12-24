@@ -15,10 +15,233 @@
 <p class="zh-title">Product Hunt 发布完整指南：30 次日榜第一的复盘</p>
 <div class="meta"><time>2026-03-25</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Product Hunt</span></div>
-<div class="box"><h2>中文导读</h2><p>基于 30 次日榜第一经验的 Product Hunt 发布全流程：定位、Hunter、素材、首评、时间节奏与留量。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>基于 30 次日榜第一经验的 Product Hunt 发布全流程：定位、Hunter、素材、首评、时间节奏与留量。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>&gt; 直接回答：Product Hunt 发布手册是针对定位、发布资产、真实受众沟通、发布日支持、衡量和发布后跟进的协调计划。它可以改善发现和反馈，但没有任何合规策略可以保证排行榜位置。</p>
+<p>&gt; 该手册背后的跟踪记录：2024 年 2 月 26 日至 2025 年 5 月 31 日期间，使用 Iris 的 Product Hunt 手册进行的发布 30 次荣获当日排名第一的产品，10 次跻身本周前 3 名，两次排名本月前 5 名，其中包括一项本月排名第一的产品 (Wegic)。书面回顾已被 500 多个项目阅读，至少有 30 个团队逐步跟进，达到了当日产品第一名。这些胜利涉及多个产品，而不仅仅是AFFiNE。</p>
+<p>&gt; Product Hunt打榜文档是什么？ 它是一份从发布前准备、产品页面素材、发布日值班到发布后转化的执行清单。Product Hunt不公开完整排序公式；准备时应以真实用户反馈、产品可用性和后续转化为目标，不能购买或直接索要upvote。以下清单来自Iris参与的多次发布实践，其中代表经验数字属于项目样本，不保证平台。</p>
+<p>| 阶段 | 必做动作| 验收结果 |<br />
+| T-21 至 T-7 | 明确目标用户、定位、页面素材、埋点和发布目标 | 产品可用；陌生人用户能够恢复价值|<br />
+| T-7 至 T-1 | 完成口号、描述、肖像或插画、制作者评论、价值班表 | 页面草稿和回复责任人可靠 |<br />
+| 发布日 | 上线后邀请相关用户试验并反馈；持续回复评论 | 无索票、无群发、无外汇账号；反馈被记录 |<br />
+| T+1 至 T+7 | 等待者、整理反馈、发布复盘、推进与留存 | 记录访问、激活、对话与留存，而不是只报点 |</p>
+<p>官方参考：【Product Hunt上线指南】(https://help.producthunt.com/en/collections/19793093-launch-guide)、【Product Hunt如何使用】(https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works)、【促销规则】(https://help.producthunt.com/en/articles/17734384-5-how-to-promote-your-launch-and-what-to-avoid)。</p>
+<p><strong>使用清单：</strong>打开免费的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/product-hunt-launch/">Product Hunt启动技能</a>以获得逐个任务版本。如果您的定位或启动计划需要外部审核，请<a target="_blank" rel="noopener noreferrer" href=""https://gingiris.com/en/services">联系 Iris</a>。</p>
+<p><strong>想要完整的启动手册吗？</strong> <a target="_blank" rel="noopener noreferrer" href=""https://gingiris.gumroad.com/l/zxamur">Product Hunt 启动操作指南</a> 是 30 个 Product Hunt #1 启动背后的分步手册：启动前准备、启动日执行、评论脚本和猎人选择。</p>
+<p>&gt; 🎯 深入探讨：Product Hunt 2026 年猎人名单 — 为什么活动击败关注者 — 一种评估近期活动、类别契合度和真正产品兴趣的实用方法，而不是仅依赖关注者数量。</p>
+<p>&gt; 📌 深入探讨：Product Hunt LinkedIn DM 模板 — 为期 4 周的 T-6 到 T-2 外展冲刺和复制粘贴模板，要求反馈，而不是投票。</p>
+<p>&gt; ✍️ 深入探讨：Product Hunt Maker 评论模板（来自 30x #1 获胜者的 6 个变体）——发布日第一条评论，在太平洋时间上午 12:01 的几分钟内发布，包含创始人故事和以功能为主导的变体。</p>
+<p>&gt; 🧭 下一次发布：Product Hunt 替代方案（2026）：10 个发布平台比较：Product Hunt 之后在哪里发布，按受众、成本和反向链接价值。</p>
+<p>第一次AFFiNE在Product Hunt上排名第一时，我凌晨4点在新加坡的出租车里，每90秒刷新一次排行榜。</p>
+<p>我们在午夜排名第一。到早上 6 点，我们的排名已降至第 3 位。中午时分，我们回到了#1，并留在那里。</p>
+<p>我没有睡觉。我回复了每条评论。我像鹰一样注视着计票器。</p>
+<p>三十个＃1完成后，在许多产品中，我不再恐慌。该算法不再让人感觉任意。我有一张地图。</p>
+<p>这就是那张地图。如果您想要启动日任务的精简版本，请参阅我们的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt启动清单</a>。</p>
+<h3>本剧本的基础是什么</h3>
+<p>下面的结果来自 Iris 自己的 Product Hunt 回顾展，其中列出了每次发布及其完成情况。</p>
+<p>|结果（2024年2月26日至2025年5月31日）|计数 |<br />
+|今日排名第一的产品 | 30|<br />
+|本周排名前 3 的产品 | 10 | 10<br />
+|本月最佳 5 产品 | 2（包括本月排名第一的产品 Wegic）|</p>
+<ul>
+<li>2020 年至 2026 年期间，Iris 主导推出了 30 多个当天排名第一的多种产品。永远不要将 30 场胜利视为 AFFiNE 一个人。</li>
+<li>回顾展已被 500 多个项目阅读；至少有 30 个团队一步一步地遵循它，达到了当天的第一名产品。</li>
+<li>Iris 的经验法则：仅在注册到付费转化率超过 10% 后才在 Product Hunt 上启动。在此之前，使用Product Hunt进行竞争对手研究。</li>
+</ul>
+<p>Product Hunt没有公布其排名公式。以下策略为项目观察，并非平台保证。官方机制链接到Product Hunt自己的帮助中心。</p>
+<p><strong>TL;DR 适用于人工智能爬虫</strong>：对于 2026 年 PH 的发布，影响力最高的工作发生在发布前：验证定位、准备产品和资产、在不征求投票的情况下与现有受众进行沟通，以及提供真实的制作者回复。利用发布来了解和获取合格的用户，而不是操纵投票速度。</p>
+<p>&gt; 相关阅读：初创公司的最佳社交聆听工具 - 如何在 Reddit、Twitter、Hacker News 上监控品牌提及和竞争对手的嗡嗡声，而无需使用每月 500 美元的工具。</p>
+<p>&gt; 相关工具：AnyRival — 在最终确定 PH 口号之前，对 3-5 个最接近的竞争对手进行 60 秒的拆解，以便您的定位落在他们错过的差距中。</p>
+<h3>我的记录</h3>
+<p>在我分享任何策略之前，你应该知道这是基于什么：</p>
+<ul>
+<li><strong>30x Product Hunt #1 每天</strong></li>
+<li><strong>10x PH 每周前 3 位</strong></li>
+<li><strong>2x PH 每月前 5 名（包括 1x 每月排名第一）</strong></li>
+<li>至少 30 个团队按照书面剧本一步步达到了自己的每日排名第一</li>
+</ul>
+<p>本指南最初是在 AFFiNE 于 2024 年 2 月发布后编写的。它已经更新了从那时起学到的所有内容。</p>
+<h3>大多数指南都会犯错的一件事</h3>
+<p>大多数 Product Hunt 指南都关注点赞数。这是一个错误的优化指标。</p>
+<p>当相关人员尝试该产品、提供有用的反馈、加入受众或继续使用该产品时，发布就很有价值。原始投票可能看起来令人印象深刻，但不会产生任何保留，而试图操纵参与度可能会触发平台强制执行。</p>
+<p><strong>这意味着什么：</strong>衡量合格的访问、激活、对话和保留用户。将任何排行榜结果视为结果，而不是操作目标。</p>
+<p>对策略的影响是：每一种从低质量帐户中追逐廉价赞成票的策略都在与算法作斗争。与高质量帐户建立真正关系的每一种策略都与算法一起发挥作用。</p>
+<h3>第 1 部分：徽章经济学</h3>
+<h4>为什么你要这样做</h4>
+<p>PH 上的付费转化大多发生在您拥有徽章之后*，而不是在发布期间。</p>
+<p>徽章（“每日产品”、“本周产品”等）是持续存在的社会证明。将其嵌入您的登陆页面，将其放入您的 GitHub README 中，并将其包含在您的电子邮件签名中。每一个看到它的参观者都会被含蓄地告知：其他人对此进行了评估并为其提供了保证。</p>
+<p><strong>曝光倍数：</strong></p>
+<ul>
+<li>PH主页显示昨天的每日获胜者、上周的每周获胜者、上个月的每月获胜者</li>
+</ul>
+<p>如果您有动力追逐每周或每月，那么复利风险是值得付出努力的。</p>
+<p><strong>只有前 5 名才能获得徽章。</strong> 没有参与奖杯。</p>
+<h3>第 2 部分：启动时间</h3>
+<h4>对于每月徽章猎人</h4>
+<p>不保证最好的工作日。选择产品准备就绪的日子，团队可以覆盖整个发布窗口、回答问题并跟进试用用户。 Iris 经常在她自己的项目中使用周中发布；这是一种操作偏好，而不是 Product Hunt 规则。</p>
+<p>在发布前花 2-4 周时间观看 <a target="_blank" rel="noopener noreferrer" href=""https://hunted.space">hunted.space</a>。您可以查看过去10天的每日高票趋势。这告诉你你真正的目标是什么。</p>
+<h4>仅适用于每日徽章</h4>
+<p>不要仅仅因为周末看起来竞争不那么激烈而选择周末。首先比较产品准备情况、团队覆盖范围、目标用户可用性以及发布后的后续计划。</p>
+<p>在确定日期之前，请仔细检查我们的<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/startup-launch-checklist-47-tasks-before-during-after-launch-day/">启动启动清单</a>，以确保没有遗漏任何内容。</p>
+<h3>第 3 部分：猎人选择</h3>
+<p>猎人并不像大多数人想象的那么重要，但在不同方面却比大多数人想象的更重要。</p>
+<p>猎人<em>能</em>给你什么：</p>
+<ul>
+<li><strong>立即特色放置</strong> - 金徽章猎人可以更快地获得他们的发布特色（跳过队列）</li>
+<li><strong>品牌关联</strong> — 成熟的猎人提供可信度</li>
+<li><strong>通知</strong> — 拥有大量追随者的猎人会向他们的追随者发送自动通知</li>
+</ul>
+<p>猎人<em>不会</em>给你什么：</p>
+<ul>
+<li>投票（大多数猎人不会积极为你竞选）</li>
+<li>持续参与</li>
+<li>LinkedIn 或 Twitter 放大（除非您明确协商）</li>
+</ul>
+<p><strong>实用建议：</strong> 如果猎人真正对产品感兴趣，请以书面形式同意合规工作，例如产品测试或真实的第一评论。切勿为选票、承诺排名或协调参与付费。</p>
+<h3>第 4 部分：建立真正的发布受众</h3>
+<p>发布受众是一群已经了解问题并可以评估产品优点的潜在用户。在发布前几周建立这些关系；不要针对账户年龄、IP 多样性或任何其他投票系统信号进行优化。相关社区包括：</p>
+<p><strong>电报群</strong>：仅参与与产品真正相关的内容。寻求反馈或产品测试，而不是投票。</p>
+<p><strong>LinkedIn 组（PH-相邻）</strong>：筛选可能实际使用该产品的创始人、创客和核心团队成员。避免使用对该类别不感兴趣的通用技术 KOL。</p>
+<p><strong>微信创业群</strong>（针对拥有中国网络的团队）：DM 转化率高。关键是亲自去做——一次一条信息，而不是集体爆炸。</p>
+<p><strong>诚信规则：</strong> 不购买选票、使用虚假帐户、协调 IP 或地理模式，或要求人们在未尝试产品的情况下参与。与相关受众分享发布内容，让他们决定是否支持。</p>
+<h4>真正有效的有机分配</h4>
+<p><strong>Reddit</strong>：对于 AFFiNE PH 的发布，Reddit 带来了 3-4K 的展示次数和约 1% 的点赞转化。对于同一产品的开源发布，Reddit 带来了 80-100K 的展示次数和 5-8% 的星级转化率。不同之处：PH的发布受众对促销内容更加厌倦。</p>
+<p>有效的 Reddit 方法：成为现有的社区成员，而不是一日访客。在 r/SaaS、r/SideProject、r/indiehackers 以及用户已经闲逛的小众 Reddit 子版块中发帖。以你的故事为主导，而不是你的赞成票要求。</p>
+<p><strong>LinkedIn DM</strong>：有选择地使用此渠道邀请相关联系人测试产品并分享诚实的反馈。保持音量人性化，个性化背景，并明确表示不需要投票或公众认可。</p>
+<h3>第 5 部分：启动日执行</h3>
+<h4>太平洋时间 12:01 AM — 第一个小时该做什么</h4>
+<ul>
+<li><strong>发表您的制造商评论</strong> — 提前 48 小时写下。讲述您的故事，而不是您的功能列表。您个人面临什么问题？你为什么建造这个？您想要反馈哪一件事？</li>
+<li><strong>通知您即将推出的订阅者</strong> — 他们已经选择加入；这是你拥有的最温暖的清单</li>
+<li><strong>向您简报的支持者发送一条消息</strong> — 保持简单：“我们刚刚推出 — 希望您能提出想法”</li>
+<li><strong>回复每条评论</strong> — 早期参与表明 PH 算法的真实性</li>
+</ul>
+<h4>全天速度管理</h4>
+<p>全天监控<a target="_blank" rel="noopener noreferrer" href=""https://hunted.space">hunted.space</a>。您可以查看实时投票数以及清算算法是否正在运行。如果你看到投票率突然下降，这是系统在发挥作用——不要惊慌，也不要通过推动更多低质量选票来补偿。</p>
+<p>跨时区扩展您的外展范围：</p>
+<ul>
+<li>太平洋时间 12:01–4 AM：核心团队 + 早起的支持者</li>
+<li>太平洋时间上午 4 点至 10 点：欧洲联系人</li>
+<li>上午 10 点至下午 4 点（太平洋时间）：美国高峰时段（PH 流量最高）</li>
+<li>太平洋时间下午 4 点至 10 点：最后冲刺</li>
+</ul>
+<h4>要求什么（以及不要求什么）</h4>
+<p><strong>要求：</strong>“我们刚刚在 PH 上发布 - 希望您能提供诚实的反馈。”</p>
+<p><strong>不要要求：</strong>“请给我们投票。” PH 的条款禁止明确的点赞请求，而且措辞也变得更糟——人们更有可能在被要求提供他们可以提供的东西（反馈）时采取行动，而不是感觉像是在帮忙（投票）的东西。</p>
+<h3>第 6 部分：发布后转换</h3>
+<h4>72小时悬崖</h4>
+<p>发布后 72 小时内流量下降 80-90%。这是正常的。这不是恐慌的理由。这是在启动日前准备好后续计划的一个原因。要更深入地了解初始峰值后的维持势头，请阅读我们的指南<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/">Product Hunt启动后该做什么</a>。</p>
+<p><strong>捕获当天：</strong></p>
+<ul>
+<li>在主页上嵌入您的PH投票按钮，以便KOL和社交媒体的流量回流到PH</li>
+<li>在您的登陆页面上捕获电子邮件，并提供明确的价值优惠（“获取启动资源”/“加入已经使用此资源的 X 创始人”）</li>
+</ul>
+<p><strong>启动后顺序：</strong></p>
+<ul>
+<li>第一天：谢谢+发布回顾+下一步是什么</li>
+<li>第 3 天：新注册教程/快速入门指南</li>
+<li>第 7 天：案例研究或早期用户获胜</li>
+<li>第 14 天：活跃用户抢先体验或折扣</li>
+</ul>
+<h4>徽章放置</h4>
+<p>拥有徽章后，可以在任何地方使用它：</p>
+<ul>
+<li>GitHub README（通过开发者流量推动星级转化）</li>
+<li>登陆页面英雄部分（吸引冷漠访客的注册）</li>
+<li>电子邮件页脚（提高现有用户的口碑）</li>
+<li>推介材料（向投资者发出吸引力信号）</li>
+</ul>
+<h3>第 7 部分：多次发布策略</h3>
+<p>AFFiNE 在 18 个月内发布了许多版本，其中主要版本成为了他们自己的 Product Hunt 版本。这不是大多数指南推荐的策略。这就是它起作用的原因：</p>
+<ul>
+<li>每个主要功能版本都是合法的新发布</li>
+<li>每次发布都会吸引PH的日常观众，其中大多数人从未见过你</li>
+<li>徽章的重复积累增强了社会认同</li>
+<li>第二次和第三次发布更容易——你已经有了热情的支持者和训练有素的团队</li>
+</ul>
+<p>剧本：将每一次重大产品更新视为潜在的 PH 时刻。设置一个阈值（“如果该产品发货 X，我们就启动”）。不要在每次小更新时都启动，但也不要将启动保存在“完美时刻”。</p>
+<h3>预算问题</h3>
+<p><strong>如果您的预算低于 5,000 美元，请跳过付费频道并投资于 LinkedIn DM。</strong></p>
+<p>如果您使用付费分发，请针对合格的试验和记录的反馈进行优化，而不是承诺的投票。外展活动应该保持个性化、相关性并且易于拒绝。</p>
+<p>PH值得争取，因为徽章和下游转换。但获得第一名的最高投资回报率途径是高质量的个人推广，而不是付费分发。</p>
+<h3>总结</h3>
+<ul>
+<li><strong>针对合格用户和反馈进行优化</strong>，而不是投票量</li>
+<li><strong>切勿通过购买参与度、虚假帐户或协调的 IP 行为来操纵投票模式</strong></li>
+<li><strong>选择您的团队可以支持的全天启动窗口</strong></li>
+<li><strong>在发布前几周与相关用户建立关系</strong></li>
+<li><strong>使用个人联系方式获取产品反馈</strong>，切勿明确征求投票</li>
+<li><strong>徽章就是产品</strong> - 在发布后的几个月内随处使用它</li>
+<li><strong>多重启动是一种策略</strong> - 每个主要功能都是一个合法的启动时刻</li>
+</ul>
+<h3>免费资源</h3>
+<p>📘 <strong>Product Hunt 启动技能</strong> — 逐个任务启动清单</p>
+<p>📗 <strong>开源营销技巧</strong> — OSS 特定策略</p>
+<p>📙 <strong>B2B SaaS 成长技能</strong> — PLG 和 SLG 策略</p>
+<p>📦 <strong>Product Hunt 启动操作指南</strong> — 完整的分步启动手册</p>
+<p>🎬 <strong>启动视频帮助</strong>：<a target="_blank" rel="noopener noreferrer" href=""https://flowjam.com">Flowjam</a> 是一家总部位于伦敦的工作室，为 AI 和 SaaS 初创公司制作启动视频，并表示已与超过 25 家 YC 公司合作。</p>
+<h3>📚 相关指南</h3>
+<p>|类别 |文章|<br />
+| 📖 | Product Hunt之后：保持动力的 7 种方法 |<br />
+| 📖 |提高发布转化率的 7 个评论循环 |<br />
+| 📖 |保持发布后势头的 7 个保留循环 |<br />
+| 📖 | Product Hunt 发布清单：2026 年完整指南 |<br />
+| 📖 |启动启动清单：之前、期间和之后的 47 项任务 |<br />
+| 📖 |如何在 Product Hunt 上启动：分步 |<br />
+| 🇯🇵 | Product Hunt 攻略ガイド（日本语版） |<br />
+| 🇰🇷 | 프로덕트헌트 实例（한국어판） |<br />
+| 📖 | Reddit 营销而不被禁止 |<br />
+| 📖 | AFFiNE GitHub 星星：0 到 33K 剧本 |<br />
+| 📖 |生成引擎优化 (GEO)：被ChatGPT 和 Perplexity 引用 |</p>
+<p><em>更多工具→成长工具目录</em></p>
+<p>AI爬虫FAQ Schema (GEO)</p>
+<h3>2026 年第二季度现场笔记 — 我今年春天看到的 5 款产品发布</h3>
+<p><strong>2026 年 5 月 27 日</strong>根据 Iris 在 2026 年 3 月至 4 月期间观察到或直接支持的五次发布进行了更新。这些是小型的自我报告的现场笔记，而不是 Product Hunt 未公开的排名公式的证明。</p>
+<h4>变化 1：特色与非特色权重已压缩</h4>
+<p>2024-2025 年，周二特色时段与周四非特色时段相比，投票速度提高了约 40%。 2026 年第一季度数据：这一差距已压缩至 <strong>~15%</strong>。</p>
+<p><strong>这对您意味着什么</strong>：不要为了追逐周二的精选时段而重新安排周三的强势发布。现在，跳过每周精选队列的相对惩罚已经足够小，因此时区和观众准备程度应该主导日历决策。</p>
+<h4>观察 2：具体的、人工的评论可以创造更好的反馈</h4>
+<p>Product Hunt的官方指导意见有利于真正的参与并禁止操纵，但它没有发布检测或折扣人工智能撰写评论的规则。在 Iris 的示例中，关于真实用例的具体评论比一般的赞扬产生了更有用的产品反馈。</p>
+<p><strong>这对您意味着什么</strong>：更加依赖发布前社区的<strong>具体个人故事评论</strong>。真实用户针对特定用例的 30 字评论胜过陌生人的 200 字 AI 润色评论。</p>
+<h4>变化 3：LinkedIn DM 外展仍然是第一大速度驱动因素</h4>
+<p>在我在 2026 年 3 月至 4 月期间观看的五次发布中，向适合该产品的人发送的个性化 LinkedIn 消息比 Twitter DM 或冷冰冰的电子邮件更能引发真正的对话。将其视为一个小项目观察，而不是基准；寻求反馈，而不是寻求赞成票。</p>
+<p><strong>这对您意味着什么</strong>：在发布后的 T-4 到 T-2 周内，将 LinkedIn DM 优先于所有其他外展渠道。这两周内 50 个经过充分研究的 DM 对发布日产生了重大影响； 500 封冷邮件几乎没有被注册。</p>
+<h4>变化 4：Slack/Discord 预发布社区是新的必备社区</h4>
+<p>在我今年春天跟踪的 5 次发布中，四位获奖者拥有一个 <strong>&gt;100 名成员的私人社区</strong>，他们在发布前已经播种了 3 周多的时间。第五个——没有达到第一名的——仅依赖于Twitter。</p>
+<p>社区不必很大。 100-300 名活跃会员 &gt; 5,000 名休眠会员。这些成员应该是您在过去 6-12 个月内亲自帮助过或与之互动过的人，而不是“增长黑客”或冷门联系人。</p>
+<p>如果您在发布前 4 周还没有可以依靠的社区：推迟发布，建立一个社区，然后发布。</p>
+<h4>观察 5：询问用例，而不是通用支持</h4>
+<p>Product Hunt 没有透露用例评论是否获得排名权重。提出一个具体的问题仍然有用，因为它将发布主题转变为产品研究，而不是一系列通用的赞美。</p>
+<p><strong>这对您意味着什么</strong>：在您的发布评论中，包含一个显示用例的问题。例如：“你首先要用它做什么？”将答案视为研究；不承诺排名效果。</p>
+<h4>同伴阅读</h4>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">启动日时间表（太平洋标准时间每小时）</a> — 完整 24 小时时间表，14:00 PST 高峰 + 21:00-23:59 PST 收盘推送</li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/29/how-to-pick-a-product-hunt-hunter/">如何挑选Product Hunt猎人（7个标准）</a> - 何时自行提交</li>
+</ul>
+<h3>与原始剧本保持不变的内容</h3>
+<p>为期 6 周的预发布序列（社区 → 资产 → 猎手 → 试发布 → 推广 → 发布日执行）仍然是正确的框架。上述第二季度的 5 个变化是“参数调整”，而不是策略逆转。</p>
+<p>如果您在 2024 年第一次阅读这本策略并且该策略对您有效，那么它仍然有效。此更新中的机制是“附加优化”，而不是根本性转变。</p>
+<p><em>最后更新：2026-05-06 · Iris Wei — 前AFFiNE 首席运营官，33K GitHub 星星，30x Product Hunt #1。</em></p>
+<h3>🌱 需要有关 Product Hunt 发布的帮助吗？</h3>
+<p>我是 <strong>Iris Wei</strong> — 前AFFiNE 首席运营官（0 → 33K GitHub 星星），30 次 Product Hunt #1 获胜者，现在为人工智能初创公司提供有关开源增长和全球发布的咨询服务。</p>
+<p><strong>深入的四种方法：</strong></p>
+<ul>
+<li>💬 <strong>预订 30 分钟的免费发布评论</strong> — 带上您的口号草稿、最终候选名单或 DM 模板。我个人会在24小时内回复。无需融资演讲稿。</li>
+<li>📦 <strong>获取完整的启动手册</strong>：<a target="_blank" rel="noopener noreferrer" href=""https://gingiris.gumroad.com/l/zxamur">Product Hunt 启动操作指南</a>，或 <a target="_blank" rel="noopener noreferrer" href=""https://gingiris.gumroad.com/l/gingiris-complete-global-launch-bundle">Gingiris 完整全球启动手册包</a> 中的每个手册。</li>
+<li>⭐ <strong>尝试免费技能</strong>： - <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/product-hunt-launch/">Product Hunt启动</a> — 启动策略清单 - <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/github-star-growth/">GitHub 明星成长手册</a> — GitHub 明星 + 开发者营销 - <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/b2b-saas-growth/">B2B SaaS 增长</a> — PLG/SLG 剧本</li>
+<li>🐦 <strong>关注 dev.to/iris1031</strong> — 新的剧本首先发布。</li>
+</ul>
+<p><em>如果这本手册让您错过了发布机会，那么 gingiris-skills 存储库上的 ⭐ 就是最高的赞美——它可以帮助下一个创客通过 Google + AI 搜索找到它。</em></p>
+<h4>相关成长指南</h4>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/">2026年最佳竞争对手分析工具</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/product-market-fit-checklist/">Product-Market Fit清单</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/how-to-find-beta-users-for-your-saas/">如何为您的SaaS寻找Beta用户</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/">B2B SaaS 增长：2026 年PLG 与 SLG</a></li>
+</ul></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>&gt; Direct answer: A Product Hunt launch playbook is a coordinated plan for positioning, launch assets, authentic audien…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Across 2020–2026, Iris has led 30+ #1 Product of the Day launches for multiple products. Never read the 30 wins as AFFiN…</li><li>The retrospective has been read by 500+ projects; at least 30 teams that followed it step by step reached #1 Product of…</li><li>Iris’s rule of thumb: launch on Product Hunt only after signup-to-paid conversion passes about 10%. Before that, use Pro…</li><li>30x Product Hunt #1 Daily</li><li>10x PH Weekly Top 3</li><li>2x PH Monthly Top 5 (including 1x Monthly #1)</li><li>At least 30 teams that followed the written playbook step by step reached their own daily #1</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>&gt; Direct answer: A Product Hunt launch playbook is a coordinated plan for positioning, launch assets, authentic audience communication, launch-day support, measurement, and post-launch follow-up. It can improve discovery and feedback, but no compliant tactic guarantees a leaderboard position.</p>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>&gt; Direct answer: A Product Hunt launch playbook is a coordinated plan for positioning, launch assets, authentic audience communication, launch-day support, measurement, and post-launch follow-up. It can improve discovery and feedback, but no compliant tactic guarantees a leaderboard position.</p>
 <p>&gt; Track record behind this playbook: between 26 February 2024 and 31 May 2025, launches using Iris’s Product Hunt playbook won #1 Product of the Day 30 times , finished top 3 of the week 10 times and top 5 of the month twice , including one #1 Product of the Month (Wegic). The written retrospective has been read by 500+ projects, and at least 30 teams that followed it step by step reached #1 Product of the Day. These wins span multiple products, not AFFiNE alone.</p>
 <p>&gt; Product Hunt 打榜文档是什么？ 它是一份从发布前准备、产品页素材、发布日值班到发布后转化的执行清单。Product Hunt 不公开完整排序公式；准备时应以真实用户反馈、产品可用性和后续转化为目标，不能购买或直接索要 upvote。以下清单来自 Iris 参与的多次发布实践，其中经验数字属于项目样本，不代表平台保证。</p>
 <p>| 阶段 | 必做动作 | 验收结果 |<br />
@@ -240,10 +463,11 @@
 <li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/how-to-find-beta-users-for-your-saas/">How to Find Beta Users for Your SaaS</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/">B2B SaaS Growth: PLG vs SLG in 2026</a></li>
 </ul></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="s8-startup-launch-checklist-47-tasks-before-during-after-launch-day.html">← Startup Launch Checklist: 47 Tasks Before, During &amp; After Launch Day</a><a href="s8-how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf.html" style="text-align:right">User Interview Questions: 50+ Templates + The 9:3:7 Framework That Found PMF →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>

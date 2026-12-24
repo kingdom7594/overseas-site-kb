@@ -15,10 +15,349 @@
 <p class="zh-title">开源营销完整指南 2026</p>
 <div class="meta"><time>2026-04-03</time><span>·</span><a href="../topic/misc.html">工具·心态·公告</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">工具·心态·公告</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">增长/案例</span><span class="tag">工具推荐</span></div>
-<div class="box"><h2>中文导读</h2><p>开源项目营销体系：定位、README、社区、内容与发布。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>开源项目营销体系：定位、README、社区、内容与发布。</p></div><div class="box"><h2>中文全文</h2><div class="md"><h3>TL;DR</h3>
+<ul>
+<li>开源营销与传统营销有着根本的不同——产品即是营销</li>
+<li>GitHub是您的店面，README是您的登陆页面，社区是您的销售团队</li>
+<li>增长来自开发者信任，而不是广告支出</li>
+<li>飞轮：开源 → 社区 → 认知度 → 采用 → 贡献者 → 更好的产品 → 更多用户</li>
+</ul>
+<h3>是什么让开源营销与众不同？</h3>
+<p>传统营销是将信息推送给受众。 <strong>开源营销就是创造条件，让开发人员自己选择采用、使用和推广您的项目。</strong></p>
+<p>这听起来很简单，但它需要一种根本不同的心态：</p>
+<p>|传统营销|开源营销|<br />
+|控制消息|发布代码 |<br />
+|向观众推送|拉动社区|<br />
+|按覆盖范围付费 |通过透明度赢得信任 |<br />
+|简短的活动|永久测试，永久成长 |<br />
+|衡量转化 |衡量参与度和贡献 |</p>
+<p>核心见解：<strong>你的社区就是你的营销团队。</strong>每一位贡献者、每一位观星者、每一位与同事分享你的项目的开发人员——他们都是营销人员。</p>
+<h3>开源增长飞轮</h3>
+<p>增长飞轮解释了采用率如何复合；更难的问题是，这种信任如何在不削弱社区的情况下变成收入。 <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/08/04/open-source-ai-startup-commercialization-case-study/">匿名开源人工智能商业化案例研究</a> 展示了一家以研究为主导的初创公司如何将社区分发与其企业产品分开。</p>
+<p>成功的开源项目在飞轮上运行：</p>
+<pre><code>┌─────────────────────────────┐
+    │     Quality Open Source     │
+    │   (real value, solid code) │
+    └──────────────┬──────────────┘
+                   │
+                   ▼
+    ┌─────────────────────────────┐
+    │   Early Adopters Discover   │
+    │   (GitHub, HN, Reddit)     │
+    └──────────────┬──────────────┘
+                   │
+                   ▼
+    ┌─────────────────────────────┐
+    │    Community Forms          │
+    │  (issues, PRs, discussions) │
+    └──────────────┬──────────────┘
+                   │
+                   ▼
+    ┌─────────────────────────────┐
+    │   Word Spreads Organically  │
+    │  (organic, peer-to-peer)    │
+    └──────────────┬──────────────┘
+                   │
+                   ▼
+    ┌─────────────────────────────┐
+    │   More Contributors         │
+    │   (community builds product)│
+    └──────────────┬──────────────┘
+                   │
+                   └──► Back to Quality
+</code></pre>
+<p>每个周期都会使项目变得更好并惠及更多开发人员。这个飞轮的一个关键促进剂是<a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/">让你的仓库进入GitHub趋势</a>——即使是趋势页面上的一天也可以带来数千个新星。</p>
+<h3>第 1 阶段：基础（启动前）</h3>
+<h4>1. 构建一些值得营销的东西</h4>
+<p>这是显而易见的，但值得一提的是：<strong>最好的开源营销无法拯救平庸的产品。</strong>开发人员将尝试您的工具，阅读您的代码，并自行判断。</p>
+<p>是什么让开源项目值得营销：</p>
+<ul>
+<li>解决开发人员实际遇到的实际问题</li>
+<li>按照广告宣传的那样工作（没有损坏的快速启动）</li>
+<li>有清晰、诚实的文档</li>
+<li>积极维护</li>
+</ul>
+<h4>2. 优化您的 GitHub 形象</h4>
+<p>您的 GitHub 存储库是您的网站。在进行任何营销之前，请确保：</p>
+<p><strong>README要点：</strong></p>
+<pre><code># [Project Name]
+
+&gt; 对开发人员有意义的一行描述
+
+## 快速入门
+
+$ npm install [包]
+$ [命令] [参数]
+
+## 示例
+
+[工作代码示例 - 必须复制粘贴可运行]
+
+## 为什么会这样？
+
+[用 2-3 句话说明它解决了什么问题以及为什么它更好]
+````
+
+您的 README 是流量最高的登陆页面 - 它需要在 60 秒内将浏览器转化为用户。有关推动星级转换的 README 结构、徽章和视觉效果的详细分解，请参阅我们的 [GitHub README 最佳实践](https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/) 指南。
+
+**存储库设置：**
+
+- 添加主题：您的技术堆栈+用例（例如“cli-tool”、“生产力”、“开发人员工具”）
+- 添加描述：搜索中可见 1-2 句话
+- 启用维基和讨论
+- 为 CI/CD 设置 GitHub 操作（显示主动维护）
+
+**项目结构：**
+
+- 清晰的目录布局
+- CONTRIBUTING.md 有明确的说明
+- CODE_OF_CONDUCT.md（展现专业精神）
+- LICENSE.md（MIT 是最宽松且最常用的）
+
+### 第 2 阶段：启动
+
+#### 3. 初始网络
+
+**第 0 天：** 从认识您的人那里获得前 100 颗星。
+
+- 业界朋友和同事
+- 过去的合作者和贡献者
+- 对这个问题空间表现出兴趣的人
+
+不要假装这一点——但也不要害羞。前 100 颗星为您提供下一阶段的可信度。
+
+#### 4. 技术内容发布
+
+发布当天发布技术内容：
+
+**发布地点：**
+
+- Dev.to（开发者社区，SEO价值高）
+- Hashnode（技术博主）
+- 个人博客（如果你有的话）
+- Hacker News（提交，请勿发送垃圾邮件）
+
+**有效的内容类型：**
+
+- “我们如何构建[特定技术挑战]”——诚实的工程
+- “[工具] 与替代方案：为什么我们做出这个选择” - 比较
+- “公共建设”——透明的开发更新
+- 教程：“[你的工具]入门”
+
+#### 5. 社区平台
+
+**Reddit:**
+
+- 查找目标用户常去的 Reddit 子版块
+- 分享真正有用的内容，而不仅仅是您的项目
+- 参与讨论，而不仅仅是宣传
+- 仔细阅读 subreddit 规则——大多数禁止直接促销
+
+**Hacker News:**
+
+- 提交有趣的技术内容
+- 真实地参与评论
+- 不要推销——讨论
+- 做好接受诚实批评的准备
+
+Hacker News 是开源项目最强大的启动渠道之一，但社区有特定的规范，这可能会导致首次发布者陷入困境。提交之前请阅读我们的[完整的 Hacker News Show HN 指南](https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/)。
+
+**Twitter/X:**
+
+- 开发者生态系统在这里活跃
+- 分享幕后开发动态
+- 与您所在领域的开发人员互动
+- 使用相关主题标签（#OpenSource、#DevTools、您的技术堆栈）
+
+**Product Hunt:**
+
+- 开源开发工具的最高信号启动平台
+- 一次成功的Product Hunt发射可以在48小时内获得500–2,000颗GitHub星星
+- 请参阅 [Product Hunt 启动手册（30x #1 获胜者）](https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/) 了解完整策略
+
+### 第三阶段：社区建设
+
+#### 6. 让贡献变得简单
+
+贡献的最大障碍不是动力——而是摩擦。
+
+**CONTRIBUTING.md 应包括：**
+
+- 设置说明（首次尝试必须有效）
+- 代码风格指南
+- 如何提交良好的错误报告
+- 如何提交 PR（附示例）
+- 您正在寻找什么贡献
+
+**好的第一个问题：**
+
+- 将问题标记为“好第一个问题”或“需要帮助”
+- 让它们真正变得简单——真正的修复，而不是忙碌的工作
+- 提供解决问题所需的所有背景信息
+- 快速响应首次贡献者
+
+#### 7. 构建您的社区基础设施
+
+|频道|目的|何时开始 |
+| GitHub 讨论 |功能请求、问答 |第一天 |
+| Discord/Slack |实时聊天、社区 |当您拥有 100 多个活跃用户时 |
+| Twitter |更新、社区连接 |第一天 |
+|时事通讯 |深度更新，变更日志 |当您拥有 1000 多个用户时 |
+
+要找到合适的社区来播种您的项目，请使用我们的[开发者社区目录](https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/) — 它按语言、框架和受众规模映射了 50 多个社区。
+
+#### 8. 表彰贡献者
+
+人们为内在动机做出贡献，但认可会增强它：
+
+- 感谢发行说明中的每一位贡献者
+- 在您的文档中介绍社区项目
+- 在 Twitter 和时事通讯中大声喊叫
+- 考虑在您的 README 中添加“贡献者”部分
+- 邀请积极的贡献者参与维护者讨论
+
+### 第四阶段：可持续增长
+
+#### 9. GitHub 明星成长策略
+
+星星是开源信誉的货币。虽然它们本身是一个虚荣指标，但它们影响GitHub的发现算法——趋势页面、搜索排名和推荐提供了恒星速度的所有因素。
+
+有关将 AFFiNE 从 0 星增长到 33K 星的具体策略的数据驱动细分，请参阅我们的 [GitHub 星增长手册](https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/)。
+
+#### 10. KOL 策略
+
+开源领域的关键意见领袖是生态系统中的维护者和有影响力的开发者。
+
+**如何接近KOL：**
+
+- 真诚地参与他们的工作（为他们的存储库加注星标，分享他们的内容）
+- 提供具体的价值（而不是“请审查我的项目”）
+- 为观众提供真正有用的东西
+- 如果他们觉得有价值，就让他们有机地发现和分享
+
+&amp;gt; 💡 追踪谁已经在谈论您。在主动联系之前，请使用社交聆听工具找到已经提到过您的项目的开发人员。这些温暖的接触比冷漠的接触转化得更好。请参阅 2026 年适合初创公司的最佳社交媒体聆听工具，获取精选列表。
+
+**外展示例：**
+
+</code></pre>
+<p>Hi [Name], I noticed your work on [project] and the [specific thing they did]<br />
+was really helpful for [specific problem].</p>
+<p>我正在研究[你的项目]，我们[解决了相关问题]。<br />
+如果您认为这对您的听众有用，我很乐意<br />
+分享它。没有任何附加条件——只是觉得你可能会发现它相关。<br />
+````</p>
+<h4>11. 集成生态系统</h4>
+<p>最快的开源增长来自于成为生态系统的一部分。</p>
+<p><strong>策略：</strong></p>
+<ul>
+<li>创建与流行工具的官方集成</li>
+<li>支持主要平台（npm、PyPI、Docker Hub）</li>
+<li>构建插件/扩展生态系统</li>
+<li>在精彩列表和精选收藏中获得推荐</li>
+<li>为相关项目做出贡献（不竞争，互补）</li>
+</ul>
+<h3>第 5 阶段：维护和可持续性</h3>
+<h4>12. 保持飞轮旋转</h4>
+<p>当维护人员精疲力竭时，开源项目就会消亡。可持续性要求：</p>
+<p><strong>财务可持续性：</strong></p>
+<ul>
+<li>GitHub 赞助商</li>
+<li>开放核心模型（免费OSS，付费企业）</li>
+<li>基金会或公司支持</li>
+<li>Patreon/社区资助</li>
+</ul>
+<p><strong>精神可持续性：</strong></p>
+<ul>
+<li>设定你的时间界限</li>
+<li>赋予社区维护者权力</li>
+<li>对不适合的功能请求说不</li>
+<li>休息一下——该项目将会生存下去</li>
+</ul>
+<p><strong>社区可持续发展：</strong></p>
+<ul>
+<li>尽早招募共同维护者</li>
+<li>记录一切</li>
+<li>信任贡献者并承担更多责任</li>
+<li>有一个继任计划</li>
+</ul>
+<h4>13. 衡量开源的成功</h4>
+<p>|公制|它测量什么 |<br />
+| GitHub 星星 |认知度、可信度|<br />
+|每周活跃用户（如果可追踪）|真正的领养|<br />
+|贡献者 |社区卫生 |<br />
+|问题/PR |订婚|<br />
+|叉子|潜在影响力|<br />
+|星星/周增长率|势头|</p>
+<h3>常见的开源营销错误</h3>
+<ul>
+<li><strong>产品准备好之前的营销</strong> - 开发人员将做出判断并离开</li>
+<li><strong>忽略文档</strong> — 文档是开源的营销</li>
+<li><strong>在不提供价值的情况下要求星星</strong> - 参与度第一</li>
+<li><strong>跨社区垃圾邮件</strong> — 一篇真实的分享胜过 100 条促销帖子</li>
+<li><strong>忽视社区</strong> — 社区就是你的营销团队</li>
+<li><strong>精疲力竭</strong>——一个营销出色的死项目比什么都没有更糟糕</li>
+<li><strong>准确复制竞争对手</strong> — 找到您的差异化定位</li>
+<li><strong>没有明确的价值主张</strong> - 开发人员需要知道为什么他们应该切换</li>
+</ul>
+<h3>案例研究：AFFiNE（33K GitHub 星星）</h3>
+<p>AFFiNE 是一种开源 Notion/Miro 替代方案，使用本指南中的策略，在 18 个月内将 GitHub 星数从 0 颗增长到 33,000 颗。</p>
+<p><strong>什么有效：</strong></p>
+<ul>
+<li>打造真正差异化的产品（双向链接+看板）</li>
+<li>早期开源并具有优秀的文档</li>
+<li>在 Hacker News 上有机发布（不是发布帖子，而是“我们构建了这个”帖子）</li>
+<li>Reddit社区真实分享和讨论</li>
+<li>发现并分享生产力领域的 KOL</li>
+<li>社区有机发展——贡献者添加了功能</li>
+<li>跨平台可用性（网络、桌面、移动）减少了摩擦</li>
+</ul>
+<p><strong>关键要点：</strong> 几乎没有付费营销（创作者和Product Hunt总计约 3 万美元）。增长来自社区和开发者的信任。</p>
+<h3>结论</h3>
+<p>开源营销不是营销开源——而是关于<strong>构建开发人员真正喜欢的东西并为他们分享它创造条件。</strong></p>
+<p>飞轮在以下情况下工作：</p>
+<ul>
+<li>该产品确实有用</li>
+<li>文档非常好</li>
+<li>社区积极参与</li>
+<li>贡献受到重视</li>
+<li>该项目给人一种活力和维护的感觉</li>
+</ul>
+<p>从今天开始：优化您的 README，真正参与一个社区，并专注于您的前 100 个真实用户。</p>
+<h3>📚 相关指南</h3>
+<p>|类别 |文章|<br />
+| ⭐ | AFFiNE 33K GitHub 明星：精确的剧本（COO）|<br />
+| 📖 | Build in Public：让 AFFiNE 获得 33K 星的剧本 |<br />
+| 🚀 | Product Hunt 启动手册：30x #1 获胜者完整指南 |<br />
+| 👂 | 2026 年初创公司最佳社交媒体聆听工具 |<br />
+| 📖 |开发商营销指南|<br />
+| 📖 | GitHub 明星成长：为我们赢得 33K 星的 10 种行之有效的策略 |<br />
+| 📖 |如何登上GitHub趋势|<br />
+| 📖 | GitHub README 最佳实践 |<br />
+| 📖 |开发者社区目录：在哪里可以找到您的前 1,000 位用户 |<br />
+| 📖 |如何在Hacker News上启动（Show HN指南）|<br />
+| 📖 |如何获得更多GitHub星星 |</p>
+<p><em>更多工具→成长工具目录</em></p>
+<p><em>本指南是 Gingiris Growth Tools 系列的一部分。如需更多创业公司成长手册，请访问gingiris.com。</em></p>
+<p>gingiris-集群-v1</p>
+<h4>📚 阅读完整系列</h4>
+<p>本文是 <strong>如何获得更多 GitHub 星星：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/12/08/github-seo/">GitHub SEO：在 Google 和 GitHub 搜索中对您的存储库进行排名</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
+</ul>
+<p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p>
+<h3>🛠️ 想要这背后的人工智能技能吗？</h3>
+<p>这些策略被打包为可安装的 AI 代理技能 - 可以在 Claude 代码、光标或任何支持 <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">技能</a> 协议的代理中运行。</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>在 <strong>gingiris.tools/skills/</strong> 浏览所有 45+ 成长、SEO/GEO 和开源技能 — 免费、MIT 许可，基于 AFFiNE 的 0→33K GitHub 星际之旅构建。 ````</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
 <div class="box"><h2>英文摘要</h2><p>- Open source marketing is fundamentally different from traditional marketing — the product IS the marketing - GitHub…</p></div>
 <div class="box"><h2>要点</h2><ul><li>GitHub is your storefront, README is your landing page, community is your sales team</li><li>Growth comes from developer trust, not advertising spend</li><li>The flywheel: open source → community → awareness → adoption → contributors → better product → more users</li><li>Solves a real problem developers actually have</li><li>Works as advertised (no broken quick start)</li><li>Has clear, honest documentation</li><li>Is actively maintained</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><h3>TL;DR</h3>
+<div class="box"><h2>全文（English）</h2><div class="md"><h3>TL;DR</h3>
 <ul>
 <li>Open source marketing is fundamentally different from traditional marketing — the product IS the marketing</li>
 <li>GitHub is your storefront, README is your landing page, community is your sales team</li>
@@ -332,10 +671,11 @@ share it. No strings attached — just thought you might find it relevant.
 <pre><code>npx skills add Gingiris-1031/gingiris-skills
 </code></pre>
 <p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 工具·心态·公告</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="2247486290.html"><span>哥飞年终大会的一些感悟</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-similarweb-alternatives.html"><span>Similarweb Alternatives (2026): 9 Website Traffic Tools Compared by Price and Data Type</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="s8-saas-marketing-guide.html">← SaaS Marketing Strategy for Founders (2026): Channels by Stage &amp; $0 Tactics</a><a href="s8-developer-advocate-guide.html" style="text-align:right">Developer Advocate: The Complete Career &amp; Strategy Guide for 2026 →</a></div>
 </div></div>
-
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>
