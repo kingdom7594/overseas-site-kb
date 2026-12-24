@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped · 网站出海知识库</title>
+<meta name="description" content="It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapto…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped</h1>
+<div class="meta"><time>2026-04-29</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">SaaS/产品</span></div>
+<div class="box"><h2>摘要</h2><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapto…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Use FastMCP’s streamable_http_app() to mount an MCP HTTP transport</li><li>Wrap with a Starlette middleware that grabs Authorization: Bearer headers into a ContextVar</li><li>Mount it at /mcp on the existing FastAPI app</li><li>5 tools, each calling the same internal logic the HTTP API uses</li><li>Product Hunt Launch Checklist 2026</li><li>After Product Hunt Launch: 7 Ways to Keep Momentum</li><li>How to Pick a Product Hunt Hunter (7 Criteria)</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the laptop, watching a <code>curl</code> command return <code>HTTP 405 Method Not Allowed</code> from <code>https://www.anyrival.com/mcp</code> — the endpoint I’d just shipped 90 seconds ago.</p>
+<p>The MCP integration was supposed to be the thing that let our 39-user-deep SaaS punch above its weight. Adding <code>https://www.anyrival.com/mcp</code> to a Claude Desktop config and getting a structured competitor report inside the agent context — that’s the kind of feature that gets you onto Smithery, into directories, and into the hands of the AI builders who don’t want to context-switch out of their editor.</p>
+<p>But the curl was 405-ing. And it 405-ed for the next 47 minutes.</p>
+<p>This post is what I actually shipped — the architecture, the 3 silent failures we caught only because we ran independent code reviews on every change, and the 200 lines that ended up in production.</p>
+<h3>Key Stats</h3>
+<p>| Metric | Value |<br />
+| Lines of MCP code | 280 ( modules/mcp_app.py ) |<br />
+| Tools exposed | 5 ( analyze_competitor , get_report_status , get_report , get_report_markdown , list_my_reports ) |<br />
+| Transport | Streamable HTTP (MCP protocol 2026-04 / 2024-11-05) |<br />
+| Critical bugs caught pre-deploy | 3 (review-found) |<br />
+| Critical bugs caught post-deploy | 1 (Railway env var trailing space) |<br />
+| Time from “done” to actually working | ~6 hours |<br />
+| Listed on official MCP Registry | Yes — io.github.Gingiris-1031/analook |</p>
+<h3>What We Were Trying to Do</h3>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://www.anyrival.com/">AnyRival</a> (formerly Analook) is a competitor-analysis SaaS. You paste a URL, we pull data from 15+ sources (DataForSEO, TwitterAPI.io, Product Hunt, GitHub, Wayback Machine, etc.), and you get back a structured report with an AI verdict — <em>killer move</em>, <em>growth pattern</em>, <em>replicability</em>.</p>
+<p>The problem: every time someone wanted to use it inside an agent loop, they had to call our REST API by hand. POST <code>/api/analyze</code>, poll <code>/api/v1/status/{id}</code>, fetch <code>/api/v1/report/{id}</code>. Three round-trips, manual JSON parsing, and the agent doesn’t know what tools we have unless you spell it out.</p>
+<p>MCP solves this. One config block, the agent introspects, and <code>analyze_competitor("lovable.dev")</code> Just Works inside Claude Desktop.</p>
+<p>So I sat down to write it.</p>
+<h3>The Plan</h3>
+<ul>
+<li>Use FastMCP’s <code>streamable_http_app()</code> to mount an MCP HTTP transport</li>
+<li>Wrap with a Starlette middleware that grabs <code>Authorization: Bearer</code> headers into a <code>ContextVar</code></li>
+<li>Mount it at <code>/mcp</code> on the existing FastAPI app</li>
+<li>5 tools, each calling the same internal logic the HTTP API uses</li>
+</ul>
+<p>Sounded clean. Wasn’t.</p>
+<h3>Bug 1: The progress Schema Crash</h3>
+<p>Our code review (we use a discipline of running every diff through an independent agent that doesn’t share context with the writer) flagged this immediately:</p>
+<p>&gt; P1 — broken progress schema : analyze_competitor writes "progress": "🌐 排队中…" (a string), but the existing _run_analysis does job["progress"]["website"] = "running" expecting a dict . Will crash on first progress update.</p>
+<p>The MCP-submitted jobs would have crashed silently in the background task. The user would get a <code>job_id</code>, poll status, see <code>"running"</code> forever, and never know why.</p>
+<p>Fix: copy the schema <em>exactly</em> from the HTTP path — the dict structure with 9 module keys. Not “approximate”, not “similar”, <em>exactly</em>.</p>
+<pre><code>jobs[job_id] = {
+    &quot;status&quot;: &quot;running&quot;,
+    &quot;progress&quot;: {
+        &quot;website&quot;: &quot;pending&quot;,
+        &quot;social&quot;: &quot;pending&quot;,
+        # ... 7 more keys, all required
+    },
+    &quot;results&quot;: {},
+    # ...
+}
+</code></pre>
+<p>Lesson: when two code paths share state, the schema is the contract. Treat schema drift like an API breaking change.</p>
+<h3>Bug 2: The 8-Character UUID</h3>
+<p>Same review pass:</p>
+<p>&gt; P1 — job_id collision : uuid.uuid4().hex[:8] gives ~4B IDs, but the jobs dict is shared with HTTP-originated job_ids. Use full uuid.uuid4().hex .</p>
+<p>A simple bug. But the symptom in production would have been: two users get the same job_id, and one user sees the other’s report. <strong>A privacy leak</strong>, not a crash.</p>
+<p>Fix:</p>
+<pre><code>job_id = uuid.uuid4().hex
+while job_id in jobs:
+    job_id = uuid.uuid4().hex
+</code></pre>
+<p>Lesson: short IDs are fine for opaque slugs. They are not fine for auth-relevant identifiers in a shared dict. (I made this mistake once. Not twice.)</p>
+<h3>Bug 3: The SSRF That Wasn’t (Quite)</h3>
+<p>&gt; P2 — normalize_url_or_raise is dead code : function doesn’t exist; the fallback uses stdlib urlparse which accepts file:// , javascript: , http://localhost:8080/admin . _run_analysis then fetches that URL.</p>
+<p>The MCP <code>analyze_competitor</code> tool takes a URL from the user. Without scheme validation, an attacker calling <code>analyze_competitor("file:///etc/passwd")</code> would have made our backend fetch and try to “analyze” the local password file. Not exploitable for arbitrary read in our setup, but it was the kind of thing that ages badly.</p>
+<p>Fix: explicit scheme allowlist before any fetch.</p>
+<pre><code>if parsed.scheme not in (&quot;http&quot;, &quot;https&quot;):
+    return {&quot;error&quot;: &quot;INVALID_URL&quot;, &quot;hint&quot;: &quot;Only http/https URLs are supported&quot;}
+</code></pre>
+<p>Lesson: every user-supplied URL that gets fetched server-side is an SSRF candidate until you’ve allowlisted the scheme <em>and</em> validated the host.</p>
+<h3>The Bug We Didn’t Catch in Review (Production Found It)</h3>
+<p>Three days after shipping, I tried to demo the MCP integration to myself. Got back <code>Server analook unable to connect</code>. Checked <code>/mcp</code> — <code>HTTP 404</code>.</p>
+<p>Six hours of debugging later, the answer:</p>
+<p>In Railway’s dashboard, the environment variable was named:</p>
+<pre><code>SUPABASE_SERVICE_KEY    (with a trailing space)
+</code></pre>
+<p>You can’t see trailing spaces in Railway’s UI. Python’s <code>os.environ.get("SUPABASE_SERVICE_KEY")</code> doesn’t match <code>"SUPABASE_SERVICE_KEY "</code>. So the supabase client init returned <code>None</code>. So <code>_require_credits</code> fell through its “no Supabase = dev mode” branch. So MCP auth tools all returned <code>AUTH_REQUIRED</code>. So <code>save_report_to_db</code> silently no-op’d.</p>
+<p>Three weeks of users had been running analyses where the report only ever lived on Railway’s ephemeral container disk and got wiped on every redeploy.</p>
+<p>The fix was a one-liner. The damage was 5 lost reports, including one from a real external user.</p>
+<p>I wrote up the full diagnosis and pushed a <code>/api/debug/auth</code> endpoint that lists all <code>SUPABASE_*</code> environment variable keys (so trailing spaces become visible). Then I added a <code>_service_degraded_response()</code> helper that <strong>refuses</strong> with <code>HTTP 503</code> when <code>SUPABASE_URL</code> is set but the client failed to init — no more silent fallback to dev mode.</p>
+<p>Lesson: any time your code has an <code>if config_present: real_path else: dev_mode_fallback</code> branch, the failure mode of “config is <em>kind of</em> present but broken” needs a third path. Otherwise you ship to prod and discover the bug three weeks later from your weekly metrics report.</p>
+<h3>What’s Live Now</h3>
+<p>Five tools, behind one <code>https://www.anyrival.com/mcp</code> URL:</p>
+<pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;anyrival&quot;: {
+      &quot;url&quot;: &quot;https://www.anyrival.com/mcp&quot;,
+      &quot;headers&quot;: {
+        &quot;Authorization&quot;: &quot;Bearer &lt;YOUR_ANYRIVAL_TOKEN&gt;&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<p>Drop that into <code>~/Library/Application Support/Claude/claude_desktop_config.json</code>, restart Claude, and ask:</p>
+<p>&gt; “Use anyrival to analyze lovable.dev, then compare it side-by-side with linear.app and notion.so.”</p>
+<p>Claude will call <code>analyze_competitor</code> three times in parallel, poll <code>get_report_status</code> until done, fetch each report, and synthesize the comparison. Three minutes, 3 credits, one prompt.</p>
+<p>Full setup docs at <a target="_blank" rel="noopener noreferrer" href=""https://www.anyrival.com/docs/mcp.html">anyrival.com/docs/mcp</a>. Source code at <a target="_blank" rel="noopener noreferrer" href=""https://www.anyrival.com">anyrival.com</a>.</p>
+<h3>Three Things I’d Tell Past-Me</h3>
+<p><strong>1. Run independent code review on every commit, especially MCP-shaped ones.</strong> The agent that writes the code is the wrong agent to review it. We caught all 3 P1s before deploy because the reviewer didn’t know what we’d intended — only what we’d written.</p>
+<p><strong>2. Trailing spaces are real.</strong> Anywhere a string identifier gets typed by a human into a UI, treat trailing-space contamination as a default failure mode. Add <code>.strip()</code> in the reader, expose the <em>exact</em> keyset in a debug endpoint, and surface degraded states explicitly.</p>
+<p><strong>3. The smallest MCP server that’s actually useful is bigger than you think.</strong> The 5 tools I shipped are 280 lines of Python plus a Starlette wrapping layer plus a contextvar middleware plus 4 routes’ worth of error mapping plus session + lifespan plumbing for FastMCP. The “200 lines” in the title was aspirational — by the time I had production-ready auth + structured errors + a deploy that didn’t 404, it was 280.</p>
+<p>That’s still small. But it’s not the “5-line hello world” the demos suggest.</p>
+<p>If you’re building an MCP server for your own SaaS, <a target="_blank" rel="noopener noreferrer" href=""https://gingiris.com/en">I’m happy to chat</a> — I do open-source growth consulting and this is the kind of thing I think about full-time. The AnyRival MCP itself is on the <a target="_blank" rel="noopener noreferrer" href=""https://registry.modelcontextprotocol.io/v0/servers?search=analook">official MCP Registry</a> under <code>io.github.Gingiris-1031/analook</code>.</p>
+<p><em>Written by Iris — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.</em><em>Last updated: April 2026</em></p>
+<p>gingiris-cluster-v1</p>
+<h4>📚 Read the full series</h4>
+<p>This article is part of the <strong>Product Hunt Launch Playbook: 30x #1 Winner’s Complete Guide</strong> series. Other guides in the cluster:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt Launch Checklist 2026</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/">After Product Hunt Launch: 7 Ways to Keep Momentum</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/29/how-to-pick-a-product-hunt-hunter/">How to Pick a Product Hunt Hunter (7 Criteria)</a></li>
+</ul>
+<p><em>Find all 90+ playbooks at gingiris.tools .</em></p>
+<h3>🛠️ Want the AI-powered skills behind this?</h3>
+<p>These strategies are packaged as installable AI agent skills — ready to run inside Claude Code, Cursor, or any agent that supports the <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">skills</a> protocol.</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/29/mcp-server-saas-200-lines-3-bugs/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
+<div class="pager"><a href="s8-affine-github-stars-timeline-day-by-day.html">← AFFiNE GitHub Stars Timeline: Verified Milestones from 0 to 33K (2022–2024)</a><a href="s8-saas-marketing-on-a-budget.html" style="text-align:right">SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, AnyRival, and 30+ Launches →</a></div>
+</div></div>
+
+</body>
+</html>

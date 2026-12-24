@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Which launch drove your GitHub star spike? An AFFiNE case study · 网站出海知识库</title>
+<meta name="description" content="Start with the exact time of the post. On August 8, 2022, the public GitHub archive recorded 1,086 star events for AFF…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>Which launch drove your GitHub star spike? An AFFiNE case study</h1>
+<div class="meta"><time>2026-12-23</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Product Hunt</span><span class="tag">GitHub 增长</span><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>Start with the exact time of the post. On August 8, 2022, the public GitHub archive recorded 1,086 star events for AFF…</p></div>
+<div class="box"><h2>要点</h2><ul><li>More stars, no referral evidence. Record the timing and leave the source open. Check whether a release or another post o…</li><li>Referral visits, few successful uses. Try the installation path from a clean environment. Fix the first failed step befo…</li><li>Referrals and completed tasks. Return to the thread, answer unresolved questions and measure whether those users come ba…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><strong>Start with the exact time of the post.</strong> On August 8, 2022, the public GitHub archive recorded 1,086 star events for AFFiNE. A <a target="_blank" rel="noopener noreferrer" href=""https://news.ycombinator.com/item?id=32382685">Hacker News post</a> linked to the repository at 05:47:44 UTC. By then, <strong>362 events had already happened</strong>. That post cannot explain the first third of the day’s activity. The source of the remaining 724 is unknown.</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/assets/downloads/github-launch-attribution.csv">Download the four-event worksheet (CSV)</a>. Keep the timestamps and source URLs as examples, then add a row for each release or post you want to check.</p>
+<h3>How the team chose where to launch</h3>
+<p>In <a target="_blank" rel="noopener noreferrer" href=""https://www.xiaoyuzhoufm.com/episode/6825c4f15ccf03732b0626e3">赛博岛屿 Vol. 27, around 32:23</a>, I described looking up when AppFlowy launched, setting Google’s date range to that week and mapping roughly 40 places where it appeared. That was my research list. To repeat the exercise, save the original URL, the first visible date and what someone could actually try at each destination.</p>
+<p>One decision made it easier to follow up. We pointed people from different communities to the GitHub README. In <a target="_blank" rel="noopener noreferrer" href=""https://www.xiaoyuzhoufm.com/episode/64d4a09be490c5dee51060f2">出海相对论 #9, around 31:35–33:35</a>, I explained how I checked GitHub Insights each day to decide where to answer questions. An illustration or short demo in the README gave visitors a quick way to understand the project.</p>
+<p>Two figures from those interviews need different labels. I recalled roughly 6,000 stars in the first week in <a target="_blank" rel="noopener noreferrer" href=""https://www.xiaoyuzhoufm.com/episode/6703a38081cdab3a933cdfec">赛博岛屿 Vol. 14, around 43:33</a>. The <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-star-tracker/#launch-week">August 3–9 UTC archive query</a> returns 4,719 WatchEvents. It counts recorded events even if someone later unstarred the project. We cannot reconcile those totals from this archive alone. My <a target="_blank" rel="noopener noreferrer" href=""https://www.xiaoyuzhoufm.com/episode/6774f7f51e823e72d366a543">Reddit estimate of about 2,000 stars, around 46:49</a> covers activity across posts. It cannot be assigned to a specific day.</p>
+<h3>What changed in the 24 hours after each event?</h3>
+<p>These are four public timestamps from launch week. Each row counts <strong>all</strong> recorded star events for <code>toeverything/AFFiNE</code> in two equal windows. The links show what went live. A Hacker News submission time tells us when a link was posted, not when readers saw it.</p>
+<p>| Event (2022, UTC) | Previous 24h | Next 24h | Difference |<br />
+| Aug 4, 21:25:55 · HN → repository | 521 | 686 | +165 |<br />
+| Aug 5, 14:15:42 · GitHub release | 794 | 521 | −273 |<br />
+| Aug 7, 01:10:51 · HN → website | 540 | 881 | +341 |<br />
+| Aug 8, 05:47:44 · HN → repository | 979 | 920 | −59 |</p>
+<p>The August 5 release falls inside the first post’s follow-up window. Some stars appear in both rows, so adding those differences would double-count activity. The August 7 post pointed to the website. To investigate its +341, I would first look for HN referrals to that site, then clicks from the site to GitHub. Without those records the result stays unassigned.</p>
+<h3>Reproduce the comparison</h3>
+<p>Run the following in the <a target="_blank" rel="noopener noreferrer" href=""https://play.clickhouse.com/">ClickHouse playground</a>. Replace the repository and the UTC timestamps. Expand the date filter to cover at least 24 hours on both sides of every event. At the exact timestamp the event belongs to the second window. Inspect archive coverage before treating an empty window as zero.</p>
+<pre><code>SELECT t,
+       countIf(created_at &gt;= t - INTERVAL 24 HOUR AND created_at &lt; t) AS before_24h,
+       countIf(created_at &gt;= t AND created_at &lt; t + INTERVAL 24 HOUR) AS after_24h
+FROM (
+    SELECT created_at
+    FROM github_events
+    WHERE repo_name = 'toeverything/AFFiNE'
+      AND event_type = 'WatchEvent'
+      AND toDate(created_at, 'UTC') BETWEEN '2022-08-03' AND '2022-08-09'
+    UNION ALL
+    SELECT NULL AS created_at  -- Keep every launch even when the repository has no events.
+)
+ARRAY JOIN [
+    toDateTime('2022-08-04 21:25:55', 'UTC'),
+    toDateTime('2022-08-05 14:15:42', 'UTC'),
+    toDateTime('2022-08-07 01:10:51', 'UTC'),
+    toDateTime('2022-08-08 05:47:44', 'UTC')
+] AS t
+GROUP BY t ORDER BY t
+</code></pre>
+<p>To check the opening example, use this separate day-level query.</p>
+<pre><code>SELECT countIf(created_at &lt; toDateTime('2022-08-08 05:47:44','UTC')) AS earlier,
+       count() AS whole_day
+FROM github_events
+WHERE repo_name = 'toeverything/AFFiNE' AND event_type = 'WatchEvent'
+  AND toDate(created_at, 'UTC') = '2022-08-08'
+</code></pre>
+<p>Checked December 22, 2026. <a target="_blank" rel="noopener noreferrer" href=""https://docs.github.com/en/rest/using-the-rest-api/github-event-types#watchevent">GitHub’s WatchEvent documentation</a> explains what the event represents. The live tracker samples current stargazers. Use the archive for these historical counts.</p>
+<h3>Which channel should get your next hour?</h3>
+<ul>
+<li><strong>More stars, no referral evidence.</strong> Record the timing and leave the source open. Check whether a release or another post overlapped.</li>
+<li><strong>Referral visits, few successful uses.</strong> Try the installation path from a clean environment. Fix the first failed step before sending more people there.</li>
+<li><strong>Referrals and completed tasks.</strong> Return to the thread, answer unresolved questions and measure whether those users come back. Keep the same time window when comparing the next launch.</li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-star-tracker/?via=star_spike#stRepo">Check your repository and compare it with a peer</a>. For the longer historical series, see <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/29/affine-github-stars-timeline-day-by-day/">AFFiNE’s launch milestones</a>.</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/12/23/github-star-spike-attribution/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a><a class="rel" href="s8-similarweb-alternatives.html"><span>Similarweb Alternatives (2026): 9 Website Traffic Tools Compared by Price and Data Type</span><time>2026-12-08</time></a></div>
+<div class="pager"><a href="s4-2247504093.html">← 别人卖$299的AI建站模板，我今天免费开源了</a><a href="s7-seo-community-takeaways-2026-12-part2.html" style="text-align:right">出海站长社群讨论精华（下）：选题、变现与 SEO 误区 →</a></div>
+</div></div>
+
+</body>
+</html>

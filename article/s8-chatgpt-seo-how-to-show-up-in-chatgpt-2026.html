@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ChatGPT SEO: How to Show Up in ChatGPT in 2026 · 网站出海知识库</title>
+<meta name="description" content="It was a Tuesday afternoon in early 2026. I typed a question I already knew the answer to — “best open-source growth p…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>ChatGPT SEO: How to Show Up in ChatGPT in 2026</h1>
+<div class="meta"><time>2026-07-06</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">英文</span><span class="tag">SEO</span><span class="tag">GEO/AI 流量</span></div>
+<div class="box"><h2>摘要</h2><p>It was a Tuesday afternoon in early 2026. I typed a question I already knew the answer to — “best open-source growth p…</p></div>
+<div class="box"><h2>要点</h2><ul><li>ChatGPT SEO = getting cited inside ChatGPT’s answers, not just ranked in a list of links.</li><li>ChatGPT picks sources via retrieval-augmented generation (RAG) — it lifts the passages it trusts most.</li><li>The evidence layer (citations + statistics + citability) is the highest-leverage lever — up to 40% more visibility (KDD…</li><li>The same structured data (FAQ schema, stat tables, named authors) serves Google *and* ChatGPT — you don’t optimize twice…</li><li>Ship the checklist at the bottom, then track citations weekly.</li><li>Evidence (43%) — Every core claim carries one externally-verified quotation *or* one full-provenance statistic (value +…</li><li>Structure (12%) — A one-sentence answer up top, an H2/H3 hierarchy, a Key Stats table, and 5–8 FAQ entries with FAQPage…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>It was a Tuesday afternoon in early 2026. I typed a question I already knew the answer to — “best open-source growth playbook” — into ChatGPT, browsing on, and watched it cite four sources. Ours ranked #3 on Google for that phrase. It was nowhere in the answer.</p>
+<p>That gap — page-one on Google, invisible in ChatGPT — is the whole problem. Search didn’t get replaced; it split into two doors. <strong>ChatGPT SEO</strong> is how you win the second one.</p>
+<p>This guide is the step-by-step version: how ChatGPT actually picks sources, the one layer that moves visibility the most, and a checklist you can run today.</p>
+<h3>Key Stats</h3>
+<p>| Key Stat | Value | Source |<br />
+| GEO visibility lift from evidence | up to 40% | Aggarwal et al., GEO , KDD 2024 (arXiv 2311.09735) |<br />
+| Evidence layer share of GEO ranking weight | 43% | Gingiris GEO weighting framework (citations 16% + statistics 14% + citability 13%) |<br />
+| chatgpt seo monthly searches (US) | 480 | DataForSEO, 2026 |<br />
+| Adjacent cluster a single page can co-rank for | llm seo 880 · ai visibility 590 | DataForSEO, 2026 |<br />
+| AFFiNE organic GitHub stars | 33,000 | 0→33K in 18 months, our own project |<br />
+| gingiris.tools monthly impressions | ~32,000 | Google Search Console, 2026 |</p>
+<h3>TL;DR</h3>
+<ul>
+<li><strong>ChatGPT SEO</strong> = getting cited inside ChatGPT’s answers, not just ranked in a list of links.</li>
+<li>ChatGPT picks sources via <strong>retrieval-augmented generation (RAG)</strong> — it lifts the passages it trusts most.</li>
+<li>The <strong>evidence layer</strong> (citations + statistics + citability) is the highest-leverage lever — up to <strong>40%</strong> more visibility (KDD 2024).</li>
+<li>The same structured data (FAQ schema, stat tables, named authors) serves Google <em>and</em> ChatGPT — you don’t optimize twice.</li>
+<li>Ship the checklist at the bottom, then track citations weekly.</li>
+</ul>
+<h3>What ChatGPT SEO Actually Is</h3>
+<p>Traditional SEO earns you a <strong>position</strong> — a rank in a list of ten blue links, where the user still does the clicking and the judging. ChatGPT collapses that. It reads the sources for you and hands back one synthesized answer, citing a handful.</p>
+<p>So the unit of winning changes. On Google you’re competing to be <em>clickable</em>. In ChatGPT you’re competing to be <strong>quotable</strong> — one of the two or three passages the model trusts enough to lift into its answer.</p>
+<p>That shift rewards a different kind of page. Not the one with the most backlinks — the one that states its claims plainly and backs each with something a model can verify.</p>
+<h3>How ChatGPT Decides Which Sources to Cite</h3>
+<p>When ChatGPT browses or searches, it runs <strong>retrieval-augmented generation</strong>: fetch candidate pages, then compose an answer from the passages it trusts (Lewis et al., <em>Retrieval-Augmented Generation</em>, arXiv 2005.11401). Models have also been explicitly trained to answer <em>with</em> sources — WebGPT (Nakano et al., arXiv 2112.09332) was rewarded for citing, which is why sourced content is structurally preferred.</p>
+<p>Read those two facts together and the implication is concrete: <strong>a passage that carries its own proof is easier to cite than one that asks the model to take your word for it.</strong> A sentence like “referral loops lifted our activation by 32% over 30 days (n=120)” travels into an answer intact. “Referral loops really helped us” does not.</p>
+<h3>The Evidence Layer: The One Lever That Moves Up to 40%</h3>
+<p>Here’s the part almost nobody does.</p>
+<p>In our GEO weighting framework, the <strong>evidence layer is 43% of what makes content citable</strong> — authoritative quotations (16%), statistics with full provenance (14%), and traceable citability (13%). Structure — headings, tables, FAQ — is only 12%. Most teams pour their effort into the 12% and skip the 43%.</p>
+<p>The research agrees on direction and size. Adding citations, quotations, and statistics to content boosts its visibility in generative-engine answers <strong>by up to 40%</strong> — the single largest lever measured in Aggarwal et al., <em>GEO</em> (KDD 2024). That’s not a structure tweak. That’s the game.</p>
+<p>The discipline behind it is simple and non-negotiable: <strong>never fabricate.</strong> Tag every claim as you write — <code>[source-supported]</code> for your own verifiable data, <code>[externally-verified]</code> for a primary source you checked first, <code>[needs-citation]</code> for anything you can’t back yet (flag it, don’t invent it). Source priority runs academic papers &gt; industry reports &gt; authoritative institutions &gt; expert opinion &gt; practice cases. A single fabricated statistic, once caught, costs you the trust that makes citation possible.</p>
+<h3>The 3-Part ChatGPT SEO Stack</h3>
+<ul>
+<li><strong>Evidence (43%)</strong> — Every core claim carries one externally-verified quotation <em>or</em> one full-provenance statistic (value + sample + period + source). Cite at least one primary source per piece.</li>
+<li><strong>Structure (12%)</strong> — A one-sentence answer up top, an H2/H3 hierarchy, a Key Stats table, and 5–8 FAQ entries with FAQPage schema. This is what makes your evidence <em>extractable</em>.</li>
+<li><strong>Authority (E-E-A-T)</strong> — A named author with a real track record, a stated method, and honest limits. “Authentic voice is the best E-E-A-T signal — don’t let AI write like AI.”</li>
+</ul>
+<p>Together these are why the same page can rank on Google <strong>and</strong> get cited by ChatGPT: structured, sourced, human-signed content is what both engines reward.</p>
+<h3>How to Rank in ChatGPT: The Checklist</h3>
+<ul>
+<li><strong>Answer in the first sentence.</strong> State the takeaway before the story. Models lift the top.</li>
+<li><strong>Add a Key Stats table</strong> with a source column — the most citable object on the page.</li>
+<li><strong>Put one primary-source citation</strong> in the piece (a paper, an official report), not just your own numbers.</li>
+<li><strong>Write statistics in full</strong>: value + sample + period + source. Half a statistic doesn’t travel.</li>
+<li><strong>Add 5–8 FAQ entries</strong> and emit FAQPage JSON-LD (your CMS can generate it from frontmatter).</li>
+<li><strong>Sign it</strong> with a named author and a one-line track record.</li>
+<li><strong>Push with IndexNow</strong> to Bing so LLMs discover the update before the next Google crawl.</li>
+<li><strong>Track weekly</strong>: query ChatGPT, Perplexity, and Claude for your target terms and log whether you’re cited.</li>
+</ul>
+<h3>Measure It (or You’re Guessing)</h3>
+<p>The trap with ChatGPT SEO is that its traffic hides. Referrals from <code>chatgpt.com</code>, <code>perplexity.ai</code>, and <code>claude.ai</code> get bucketed into “Organic” or “Referral” unless you separate them. Build a dedicated <strong>AI Search</strong> channel group in GA4 that matches those referrers, drag it above Organic, and you’ll finally see the number GEO has been quietly earning you.</p>
+<p>Then close the loop the low-tech way: once a week, ask the five queries you most want to own, browsing on, and record whether your domain shows up. That weekly citation check is the only ground truth — everything else is a proxy.</p>
+<h3>Go Deeper</h3>
+<p>This article is part of the SEO &amp; GEO series. Keep reading:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/17/generative-engine-optimization-complete-guide/">Generative Engine Optimization: The Complete Guide</a> — the full method, end to end</li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/10/how-to-get-cited-by-ai-search-engines/">Get Cited by AI Search: ChatGPT, Claude, Perplexity</a> — the sister tactic</li>
+</ul>
+<h3>🛠️ Want the AI-powered skill behind this?</h3>
+<p>This whole workflow is packaged as an installable AI agent skill — ready to run inside Claude Code, Cursor, or any agent that supports the <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">skills</a> protocol.</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>Get the <strong>SEO &amp; GEO Dual-Engine Playbook</strong> specifically on <a target="_blank" rel="noopener noreferrer" href=""https://clawhub.ai/gingiris-1031/skills/gingiris-seo-geo">ClawHub</a> or <a target="_blank" rel="noopener noreferrer" href=""https://huggingface.co/Gingiris/datasets">Hugging Face</a>, or browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey.</p>
+<p><em>Last updated: 2026-07-06 · Iris Wei — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1. Advised 150+ AI startups on SEO/GEO. This is what I actually run, not theory.</em></p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/07/06/chatgpt-seo-how-to-show-up-in-chatgpt-2026/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a></div>
+<div class="pager"><a href="s8-product-launch-checklist-2026-40-tasks-template.html">← Product Launch Checklist 2026: 40 Tasks + Free Template</a><a href="2247485995.html" style="text-align:right">保持passion →</a></div>
+</div></div>
+
+</body>
+</html>

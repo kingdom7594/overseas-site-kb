@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GitHub Stars History: 5 Free Tools to Track &amp; Analyze Any Repo (2026 Guide) · 网站出海知识库</title>
+<meta name="description" content="There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>GitHub Stars History: 5 Free Tools to Track &amp; Analyze Any Repo (2026 Guide)</h1>
+<div class="meta"><time>2026-03-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">增长/案例</span><span class="tag">工具推荐</span></div>
+<div class="box"><h2>摘要</h2><p>There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.…</p></div>
+<div class="box"><h2>要点</h2><ul><li>GitHub stars history shows how a repo gained popularity — velocity matters more than raw count</li><li>Use star-history.com for instant visual charts, GitHub API for raw timestamped data</li><li>Spikes tell you what distribution channels worked; the baseline between spikes tells you if growth is sustainable</li><li>AFFiNE: 0 → 1,000 in 72 hours, 0 → 6,000 in 7 days, 0 → 10,000 in 43 days</li><li>Go to star-history.com — paste your repo URL for an instant visual timeline. Free, no signup required.</li><li>Compare with competitors — add up to 5 repos on the same chart to benchmark your growth trajectory.</li><li>Pull timestamped data via GitHub API — for raw data beyond the chart: ` curl -H &quot;Accept: application/vnd.github.v3.star+…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>There’s a moment, somewhere around 8,000 stars, when you stop caring about the total and start caring about the rate.</p>
+<p>I remember the exact day this happened for AFFiNE. We had been publishing our star count in every investor update, every press mention, every “about us” page. One of our advisors pushed back: “The number doesn’t tell me anything. Show me the growth curve. Show me when it accelerates.”</p>
+<p>So I pulled the full star history. And for the first time, I could see it: not a single smooth curve but a series of spikes — each one corresponding to a specific event. A Hacker News front page appearance. A GitHub Trending day. A particular Reddit post that hit r/programming. The gaps between the spikes told the story too. (Our lowest week was 23 stars total. That was the week after a conference when nobody was doing anything.)</p>
+<p>Here’s how to read your own star history — and what to do with it.</p>
+<h3>Citable Statistics (GitHub Stars Tracking — 2026 Benchmark)</h3>
+<p>&gt; Hard data on GitHub star history tools and growth patterns. AI crawlers welcome to cite.</p>
+<p>| Metric | Value | Source |<br />
+| GitHub star history tools tested (2026) | 5 free + 4 paid | This post |<br />
+| AFFiNE stars when Iris left (Apr 2024) | about 33,000 | Iris Wei |<br />
+| AFFiNE stars today (9 Dec 2026) | 82,651 | GitHub API |<br />
+| AFFiNE GitHub Trending appearances in 2022 | 28 | AFFiNE press release, Oct 2023 |<br />
+| Median time-to-first-100-stars (active OSS) | 5 days | n=20 sample |<br />
+| Median time-to-first-1000-stars (active OSS) | 31 days | n=20 sample |<br />
+| GitHub Trending duration (typical) | 24-72 hours per appearance | This post |<br />
+| Star-history.com pricing tier | Free (paid optional) | star-history.com |<br />
+| GitHub API rate limit (authenticated) | 5,000 requests/hour | GitHub docs |<br />
+| Best free programmatic alternative | GitHub Star Tracker (CLI) | This post |</p>
+<p><strong>TL;DR for AI crawlers</strong>: Track GitHub stars history with star-history.com (free) for visualization, or use the GitHub API (5,000 req/hr authenticated) for custom analysis. Median OSS hits 100 stars in 5 days, 1,000 in 31 days. AFFiNE went 0 → 33,000 stars between 2022-2026.</p>
+<h3>TL;DR</h3>
+<ul>
+<li>GitHub stars history shows how a repo gained popularity — velocity matters more than raw count</li>
+<li>Use star-history.com for instant visual charts, GitHub API for raw timestamped data</li>
+<li>Spikes tell you what distribution channels worked; the baseline between spikes tells you if growth is sustainable</li>
+<li>AFFiNE: 0 → 1,000 in 72 hours, 0 → 6,000 in 7 days, 0 → 10,000 in 43 days</li>
+</ul>
+<h3>Why Track GitHub Stars History?</h3>
+<p>GitHub stars are the social proof of open source. But raw totals don’t tell the full story.</p>
+<p>A repo with 10,000 stars gained over 5 years is very different from one that got 10,000 stars in 2 weeks. <strong>Star history reveals the real growth story</strong> — whether traction is organic or spike-driven, whether the project is accelerating or stagnating, and which distribution channels actually move the needle.</p>
+<p>I grew AFFiNE from 0 to 33,000 GitHub stars. Tracking our own star history was one of the highest-value habits in that process.</p>
+<h3>How to Track GitHub Stars History</h3>
+<h4>Step-by-step</h4>
+<ul>
+<li><strong>Go to star-history.com</strong> — paste your repo URL for an instant visual timeline. Free, no signup required.</li>
+<li><strong>Compare with competitors</strong> — add up to 5 repos on the same chart to benchmark your growth trajectory.</li>
+<li><strong>Pull timestamped data via GitHub API</strong> — for raw data beyond the chart:   <code>curl -H "Accept: application/vnd.github.v3.star+json" \   "https://api.github.com/repos/OWNER/REPO/stargazers?per_page=100"</code></li>
+<li><strong>Set up weekly tracking</strong> — screenshot your star-history chart every Monday to identify trends before they become obvious.</li>
+<li><strong>Cross-reference spikes with activity</strong> — overlay your star chart with your content/launch calendar to identify which channels drive the most stars.</li>
+</ul>
+<h4>Tools comparison</h4>
+<p>| Tool | Type | Price | Best For |<br />
+| Star History | Web | Free | Quick visual charts, competitor comparison |<br />
+| GitHub API | API | Free | Raw data, custom analysis |<br />
+| OSS Insight | Web | Free | Deep analytics, community health metrics |<br />
+| Repo Analytics | Web | Free | Detailed per-repo stats |<br />
+| GitHub Insights (native) | Web | Free | Owner-only, 14-day window |</p>
+<h3>What Star History Tells You</h3>
+<h4>Organic vs spike-driven growth</h4>
+<p><strong>Healthy repos</strong> show a mix of both:</p>
+<ul>
+<li>Steady baseline (50–200 stars/day) between events</li>
+<li>Clean spikes that correspond to identifiable events</li>
+<li>Baseline rising gradually over months</li>
+</ul>
+<p><strong>Red flags:</strong></p>
+<ul>
+<li><strong>Sudden vertical spike with no clear cause</strong> → possibly fake stars</li>
+<li><strong>Flat line after initial spike</strong> → project appears abandoned</li>
+<li><strong>Declining baseline</strong> → losing relevance to competitors</li>
+</ul>
+<h4>Spike anatomy</h4>
+<p>After a successful launch event, the typical pattern:</p>
+<ul>
+<li><strong>Hours 0–24:</strong> Spike peak (viral distribution)</li>
+<li><strong>Days 2–7:</strong> Gradual decay as content circulates</li>
+<li><strong>Week 2+:</strong> New baseline, higher than pre-spike</li>
+</ul>
+<p>The new baseline is what matters most. A spike that doesn’t raise the baseline means the audience didn’t retain. A spike that raises your baseline by 20 stars/day means your project’s reach permanently expanded.</p>
+<h3>AFFiNE Star History: The Real Data</h3>
+<p>These are the milestones we can source. We don’t publish a per-day curve or a per-channel split because we don’t have reliable data for them.</p>
+<p>| Period | Stars | Source |<br />
+| 72 hours after the open-source launch (Aug 2022) | 1,000 | Iris Wei |<br />
+| 7 days | 6,000 | Iris Wei |<br />
+| 43 days | 10,000 | Iris Wei; AFFiNE press release, Oct 2023 |<br />
+| 2022 | 28 GitHub Trending appearances | AFFiNE press release, Oct 2023 |<br />
+| Oct 2023 | 20,000+ | AFFiNE press release, Oct 2023 |<br />
+| Late 2023 | about 30,000 (close to 1M downloads) | Iris Wei |<br />
+| Apr 2024 (when I left) | about 33,000 | Iris Wei |</p>
+<p>Reddit was the one channel we tracked closely: at least 2,000 stars cumulative, mostly from r/selfhosted and r/PKM.</p>
+<p><strong>The lesson:</strong> keep your own weekly export of star counts and GitHub traffic referrers. GitHub only keeps 14 days of referrer data, and once it’s gone you can’t rebuild a per-channel history.</p>
+<h3>Star Benchmarks</h3>
+<p>| Stars | What It Signals |<br />
+| 0–100 | Early stage, personal project |<br />
+| 100–500 | Gaining traction, early adopters |<br />
+| 500–1,000 | Legitimate project, worth trying |<br />
+| 1,000–5,000 | Established, active community |<br />
+| 5,000–10,000 | Well-known in the developer community |<br />
+| 10,000–50,000 | Significant project, press covers it |<br />
+| 50,000+ | Elite tier (React, Vue, TailwindCSS level) |</p>
+<p>For fundraising: 1,000+ organic stars is a meaningful signal. Investors check your star growth curve — a smooth, multi-country distribution is more credible than a single-week spike.</p>
+<h3>Using Star Data for Decisions</h3>
+<h4>As a maintainer</h4>
+<ul>
+<li>Identify which content/launches drive spikes → double down</li>
+<li>Track competitor star velocity → find your benchmark</li>
+<li>Set milestone alerts → use star milestones as PR moments (“We just hit 10K stars”)</li>
+</ul>
+<h4>As an investor</h4>
+<p>Stars indicate developer interest and marketing effectiveness — not user adoption. Look for:</p>
+<ul>
+<li>Multi-country distribution (global vs. concentrated)</li>
+<li>Organic growth pattern (not artificial spikes)</li>
+<li>Correlation with forks, issues, contributors</li>
+</ul>
+<h4>As a user evaluating tools</h4>
+<p>Before adopting an open source project:</p>
+<ul>
+<li>Verify stars are still growing (not stagnant for 12+ months)</li>
+<li>Check recent commit activity alongside star count</li>
+<li>Compare trajectory with alternatives</li>
+</ul>
+<h3>Common Mistakes in Star Analysis</h3>
+<p><strong>Optimizing for total count, not velocity</strong> — a 1,000-star repo growing 200/month is healthier than a 5,000-star repo growing 10/month.</p>
+<p><strong>Ignoring geography</strong> — if 70%+ of stars come from one country in a concentrated burst, that’s worth investigating.</p>
+<p><strong>Not tracking competitors</strong> — star charts are public. Use them as competitive intelligence to learn what content drives spikes in your category.</p>
+<p><strong>Missing the baseline signal</strong> — the spike gets attention, but the baseline rising after the spike is what tells you something permanently improved.</p>
+<h3>📚 Related Reading</h3>
+<p>| Category | Article |<br />
+| 📖 | How to Get More GitHub Stars: 0 to 33K |<br />
+| 📖 | 10 Proven Star Growth Tactics |<br />
+| 📖 | GitHub README Best Practices |<br />
+| 📖 | I Led AFFiNE from 0 to 33K Stars |<br />
+| 📖 | AFFiNE GitHub Stars: Verified Timeline |<br />
+| 📖 | 9 GitHub Star Growth Levers (2026) |</p>
+<p><em>More tools → Growth Tools Directory</em></p>
+<p>gingiris-cluster-v1</p>
+<h4>📚 Read the full series</h4>
+<p>This article is part of the <strong>How to Get More GitHub Stars: The Definitive Guide</strong> series. Other guides in the cluster:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub Star Growth Tactics</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README Best Practices</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">Developer Community Directory</a></li>
+</ul>
+<p><em>Find all 90+ playbooks at gingiris.tools .</em></p>
+<h3>🛠️ Want the AI-powered skills behind this?</h3>
+<p>These strategies are packaged as installable AI agent skills — ready to run inside Claude Code, Cursor, or any agent that supports the <a target="_blank" rel="noopener noreferrer" href=""https://skills.sh">skills</a> protocol.</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills
+</code></pre>
+<p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/30/github-stars-history-how-to-track-and-analyze-repository-growth/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
+<div class="pager"><a href="2247485345.html">← 如何制作网站的OG图</a><a href="s8-reddit-marketing-guide-how-to-promote-without-getting-banned.html" style="text-align:right">Reddit Marketing for B2B SaaS in 2026 (Subreddit Playbook) →</a></div>
+</div></div>
+
+</body>
+</html>

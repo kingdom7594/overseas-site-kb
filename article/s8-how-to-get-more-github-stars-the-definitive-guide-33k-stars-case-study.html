@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>How to Get GitHub Stars: AFFiNE 0→33K Playbook (2026) · 网站出海知识库</title>
+<meta name="description" content="Reddit or Hacker News for an open-source launch?">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>How to Get GitHub Stars: AFFiNE 0→33K Playbook (2026)</h1>
+<div class="meta"><time>2026-03-25</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span></div>
+<div class="box"><h2>摘要</h2><p>Reddit or Hacker News for an open-source launch?</p></div>
+<div class="box"><h2>要点</h2><ul><li>We had one week to prepare. No grand strategy, just focused execution.</li><li>First rule: no Chinese social media for the first week — we needed clean, organic overseas data</li><li>Our retrospective attributed at least 2,000 stars to Reddit across the campaign.</li><li>Day 5: we hit #1 on GitHub Trending All Languages</li><li>72 hours → 1,000 stars. 1 week → 6,000. 43 days → 10,000</li><li>After 6,000 stars, we stopped pushing and started listening — 1v1 user calls only</li><li>Pre-seeded communities: In the weeks before launch, we were already active in relevant subreddits — commenting on other…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><strong>Reddit or Hacker News for an open-source launch?</strong> Start with Reddit when you can name a community already discussing the problem. Choose Show HN when a stranger can run the project and inspect a technical trade-off immediately. AFFiNE’s team attributed at least 2,000 GitHub stars to Reddit cumulatively, mainly from r/selfhosted and r/PKM. We lack an equivalent Hacker News count, so the case cannot tell us which channel produced more stars.</p>
+<h3>A seven-day test for your own repository</h3>
+<p>| When | What to publish or measure | Decision |<br />
+| Before launch | Show one working input and its output in the README. Ask a developer to try it without your help. | If they get stuck, fix the first failing step. |<br />
+| Day 1 | In a community that permits project posts, explain how you solved a specific problem. Disclose your role. | Record the questions people ask before they try it. |<br />
+| Day 3 | If the demo is usable, share it under the Show HN guidelines . | Record where the demo fails and answer technical questions. |<br />
+| Day 7 | Compare unique demo visitors and first successful runs per referral source over each post’s first 48 hours. Keep unknown sources separate. | Check both the number of successful runs and the proportion of visitors who succeeded. |</p>
+<p>For example, 12 successful users from 60 Reddit visitors is 20%. Fifteen from 150 HN visitors is 10%. HN brought three more successful users in this illustration. Reddit converted a larger share. Different posting days and audiences limit the comparison. GitHub’s repository-wide star count cannot resolve who came from each post.</p>
+<p><strong>Try this README edit.</strong> Replace “A flexible tool for maintainers” with “Turn a bug report into a GitHub issue form. Load the example, generate YAML and save it under .github/ISSUE_TEMPLATE/.” Try the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-issue-generator/">issue generator</a>, then put the expected output beside the command or steps in your <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/">README</a>.</p>
+<p>&gt; GitHub 涨星方法，核心不是“刷星”，而是让合适的开发者更快理解、试用并愿意收藏项目。 先把 README 做成可验证的产品入口：一句话说明用途、展示实际界面、给出最短 quick start、标明许可证和支持渠道；再把项目发布到目标用户已经活跃的社区，并持续响应 issue、release 和贡献者。GitHub 官方将 star 定义为用户保存、发现和表达支持项目的方式；下面的增长数字来自 AFFiNE 项目样本，属于 self-reported 案例，不是通用保证。</p>
+<p>| 层级 | 动作 | 可验证信号 |<br />
+| Repo conversion | README 说明用途、价值、quick start、维护者与帮助渠道 | 新访客能快速理解并运行 |<br />
+| Trust | License、CONTRIBUTING、issues、release notes、social preview | 项目状态和参与方式清晰 |<br />
+| Distribution | 在相关开发者社区发布真实 demo 或技术说明 | referral、clone/download、issue 和 star 同步观察 |<br />
+| Retention | 持续发布、回复 issue、欢迎贡献者 | returning contributors 与 release engagement |</p>
+<p>Official references: GitHub’s guides to <a target="_blank" rel="noopener noreferrer" href=""https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars">saving repositories with stars</a>, <a target="_blank" rel="noopener noreferrer" href=""https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes">README files</a>, and <a target="_blank" rel="noopener noreferrer" href=""https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview">repository social previews</a>.</p>
+<p><strong>Run the checklist:</strong> use the free <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/">GitHub Star Growth skill</a> to audit your repository before distribution.</p>
+<p>It was 2 AM on a Thursday in August 2022.</p>
+<p>I was sitting on the floor of our Shanghai office — laptop on my knees, Slack muted, watching AFFiNE’s GitHub star counter tick upward in real time.</p>
+<p>72 hours earlier: zero. Now: 1,000.</p>
+<p>I may or may not have screamed. There was nobody there to hear it. (There was also nobody there to tell me that the hardest part hadn’t started yet.)</p>
+<p>This guide covers both parts — the sprint to 1,000, and everything that came after, all the way to 33,000.</p>
+<h3>Citable Statistics: AFFiNE’s 0-to-33K GitHub Star Growth</h3>
+<p>&gt; Public counters are independently re-checkable. Milestone timing and channel attribution are Iris/AFFiNE project records and are labeled self-reported.</p>
+<p>| Metric | Value | Source |<br />
+| AFFiNE launch milestone | 1,000 stars in 72 hours (self-reported) | Iris/AFFiNE project record |<br />
+| AFFiNE current stars (Dec 2026) | 82,000+ | https://github.com/toeverything/AFFiNE |<br />
+| First-week milestone | 6,000 stars in 7 days (self-reported) | Iris/AFFiNE project record |<br />
+| Early growth milestone | 10,000 stars in 43 days (self-reported) | Iris/AFFiNE project record |<br />
+| GitHub Trending appearances | 28 times in five months | https://tools.gingiris.com/blog/2026/04/06/how-to-get-on-github-trending/ |<br />
+| Reddit contribution, cumulative | At least 2,000 stars | AFFiNE team retrospective, mainly r/selfhosted and r/PKM |</p>
+<p>After launch week, the repeatable monthly system — content cadence, Reddit and Hacker News rhythm, events and the contributor ladder — is documented in the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/github-star-growth/">GitHub stars growth playbook</a>.</p>
+<p>&gt; 📌 AFFiNE deep dives : AFFiNE GitHub Stars Timeline: Day-by-Day How AFFiNE Hit GitHub Trending 28 Times</p>
+<h3>Key Stats</h3>
+<p>| Metric | Data |<br />
+| AFFiNE GitHub stars | 33,000 |<br />
+| Time to 1,000 stars | 72 hours |<br />
+| Time to 10,000 stars | 43 days |<br />
+| GitHub Trending appearances (5 months) | 28× |<br />
+| Stars from Reddit (cumulative) | 2,000+ |<br />
+| Overseas user share | ~80% |</p>
+<h3>TL;DR</h3>
+<ul>
+<li>We had one week to prepare. No grand strategy, just focused execution.</li>
+<li>First rule: no Chinese social media for the first week — we needed clean, organic overseas data</li>
+<li>Our retrospective attributed at least 2,000 stars to Reddit across the campaign.</li>
+<li>Day 5: we hit #1 on GitHub Trending All Languages</li>
+<li>72 hours → 1,000 stars. 1 week → 6,000. 43 days → 10,000</li>
+<li>After 6,000 stars, we stopped pushing and started listening — 1v1 user calls only</li>
+</ul>
+<h3>Why I’m Writing This</h3>
+<p>When we launched AFFiNE in August 2022, I couldn’t find a guide that told the truth about how GitHub stars actually grow. Everything was surface-level: “write good docs,” “share on social media,” “build a community.” None of it told you <em>what to do in the first 48 hours</em> or <em>why the first week shapes everything that comes after</em>.</p>
+<p>This is the guide I wish I’d had. It’s based on growing AFFiNE from 0 to 33,000 GitHub stars — not as a distant observer, but as the person who ran the operation.</p>
+<h3>The Reality of Our Launch: One Week of Chaos</h3>
+<p>We had exactly one week to prepare for the open source launch. It was chaotic.</p>
+<p>The night before we went live, I told everyone on the team: <strong>don’t post anything on Chinese social media for the first week.</strong> Not a word. No WeChat Moments, no WeChat groups, nothing.</p>
+<p>This wasn’t modesty. It was strategy.</p>
+<p>Investors run scripts to check your star growth velocity and geographic distribution. At the time, AFFiNE was fundraising. If our first week of stars came predominantly from China, we’d immediately look like we’d gamed the numbers — friends and colleagues rallying to boost a vanity metric. The data needed to be clean. We needed to prove that developers around the world found us organically.</p>
+<p>So we went English-only, and we went overseas-first.</p>
+<p>The result: our star geography in the first week was approximately 19% from China, 19-21% from the US, and 10-15% from Europe. A genuine global distribution that held up to scrutiny.</p>
+<h3>What Actually Happened: The Numbers</h3>
+<p>| Milestone | Time |<br />
+| 1,000 stars | 72 hours |<br />
+| 6,000 stars | 7 days |<br />
+| 10,000 stars | 43 days |<br />
+| GitHub Trending #1 | Day 5 |<br />
+| Trending appearances (Aug–Dec 2022) | 28 times |</p>
+<p>At the time, we were told AFFiNE was among the fastest open source projects to reach 10,000 stars before the ChatGPT era. I can’t verify that claim independently, but the velocity was real.</p>
+<h3>Part 1: The First 72 Hours (0 → 1,000 Stars)</h3>
+<h4>Your network is your launchpad — and that’s OK</h4>
+<p>The first 100–300 stars will come from people you know. Don’t be embarrassed by this. It’s not cheating; it’s ignition.</p>
+<p>A new repo with 0 stars converts almost no one. The same repo with 200 stars starts converting strangers. You need to get over that threshold before any of your organic distribution tactics will work.</p>
+<p>Message developers you know directly. Not a group blast — individual messages. Keep it honest:</p>
+<p>&gt; “We just open-sourced AFFiNE. If it’s something you’d actually use, I’d love it if you checked it out.”</p>
+<p>Walk around coworking spaces if you have to. We did. Print a QR code, talk to people.</p>
+<h4>Reddit: The engine you don’t start on day one</h4>
+<p>The most useful Reddit discussions for AFFiNE came from r/selfhosted and r/PKM. Our count covers the campaign across multiple posts.</p>
+<p>But we didn’t just post on launch day and hope. The approach:</p>
+<ul>
+<li><strong>Pre-seeded communities</strong>: In the weeks before launch, we were already active in relevant subreddits — commenting on other projects, helping people with questions, building karma and credibility</li>
+<li><strong>Format research</strong>: Before posting anything, search the subreddit for similar projects. If you can find examples that weren’t removed, you’ve found a format that works. Replicate that format</li>
+<li><strong>No marketing speak</strong>: Developers have a finely tuned radar for promotional content. “Show Reddit” posts that read like press releases get buried. Write like you’re explaining something to a colleague</li>
+<li><strong>Respond to everything</strong>: Every comment is an opportunity to deepen a relationship and signal that this project is actively maintained</li>
+</ul>
+<p>Check the rules before sharing your project. When a community prohibits self-promotion, use its discussions to understand what people need and keep your project link out of the conversation.</p>
+<h4>Hacker News: high ceiling, low control</h4>
+<p>HN is unpredictable. A front-page Show HN can bring a burst of stars, but you can’t engineer it, and HN forbids asking anyone to upvote or comment. You can only make the project easy to try and explain it well.</p>
+<p>What you can control:</p>
+<ul>
+<li>Write a technical, honest headline. “Show HN: An open-source Notion alternative with local-first storage” tells readers what they can try; “Show HN: We built the best productivity app” tells them nothing</li>
+<li>Be in the comments from the first minute. HN rewards engagement</li>
+<li>Pick a time when a maintainer can reproduce reported bugs and reply to questions.</li>
+</ul>
+<h3>Part 2: Days 1–7 (1,000 → 6,000 Stars)</h3>
+<h4>GitHub Trending: the flywheel</h4>
+<p>On day five, we hit #1 on GitHub Trending All Languages.</p>
+<p>This wasn’t luck — it was the result of concentrating all distribution into a single 48-hour window. When multiple channels (Reddit, HN, Product Hunt, Twitter) push traffic simultaneously, the star velocity triggers GitHub’s Trending algorithm. And once you’re on Trending, the algorithm does your marketing for you: thousands of developers browse Trending daily, and even a few hours on the list compounds your momentum.</p>
+<p>The practical implication: don’t spread your launch across a week. Pick your best 48 hours and hit everything at once.</p>
+<p>We appeared on GitHub Trending 28 times between August and December 2022. That’s not 28 separate viral moments — it’s the compounding effect of each Trending appearance giving us a slightly higher baseline, from which the next spike could push us back onto Trending again.</p>
+<h4>Product Hunt: not for stars, for legitimacy</h4>
+<p>Product Hunt typically drives 200–600 GitHub stars from a strong launch. That’s not the reason to do it.</p>
+<p>The value of Product Hunt is the badge. “#1 on Product Hunt” on your README and your website is social proof that converts skeptical visitors. It also attracts press coverage and newsletter mentions, which compound over time.</p>
+<p>We launched on Product Hunt 30+ times over 18 months, winning daily #1 more than 20 times. Each launch reached a new audience that hadn’t seen us before. Don’t treat PH as a one-shot event.</p>
+<h4>The “no WeChat” rule, revisited</h4>
+<p>By day seven, we had 6,000 stars from a distribution that looked genuinely global. At that point, we let the team post about it in Chinese.</p>
+<p>The result was a visible spike in Chinese-origin stars — but it layered on top of an already robust organic baseline. Investors could see the shape of our growth and understand the story. The first week of restraint made the second week’s celebration credible.</p>
+<h3>Part 3: Days 8–43 (6,000 → 10,000 Stars)</h3>
+<h4>The shift from pushing to listening</h4>
+<p>After 6,000 stars, we made a deliberate change: we stopped broadcasting and started talking to users one-on-one.</p>
+<p>Every user who had exchanged five or more messages with us got a calendar invite for a 30-minute call. No agenda except “tell us how you’re using AFFiNE and what’s broken.” These conversations were more valuable than any piece of content we could have published.</p>
+<p>This is where the “consistency beats virality” principle becomes real. You can’t sustain the launch spike. What you can sustain is a cadence of:</p>
+<ul>
+<li>Weekly GitHub releases (signals active development)</li>
+<li>Regular content (one piece per week minimum)</li>
+<li>Responsive issue management (reply within 24 hours)</li>
+<li>Active community engagement</li>
+</ul>
+<p>Each of these keeps the baseline star rate slightly elevated and keeps you eligible for the next Trending spike.</p>
+<h4>Awesome Lists: slow drip, permanent</h4>
+<p>Getting added to awesome-* repositories is one of the most underrated distribution tactics for open source projects. The traffic is small but permanent — your project stays listed forever, and curated lists often have high domain authority for SEO.</p>
+<p>How we approached it:</p>
+<ul>
+<li>Find relevant awesome-* repos (search “awesome [your category]” on GitHub)</li>
+<li>Read contribution guidelines carefully — every list has different rules</li>
+<li>Open an issue before submitting a PR (shows respect for maintainers)</li>
+<li>Be patient: response times range from days to months</li>
+</ul>
+<p>One observation from our experience: Chinese awesome-lists had a significantly higher acceptance rate — roughly 75% compared to lower rates for English-language lists. Start with smaller, niche lists before targeting the high-traffic ones.</p>
+<h3>Part 4: The Credibility Architecture</h3>
+<h4>Why star geography matters to investors</h4>
+<p>When you’re raising money, sophisticated investors (especially US-based VCs) will pull your GitHub data. They’re looking for:</p>
+<ul>
+<li>Is star growth organic or artificial?</li>
+<li>Is the community genuinely global?</li>
+<li>Do stars correlate with other signals (forks, issues, PRs, contributors)?</li>
+</ul>
+<p>A repo with 10,000 stars where 80% come from one country in a single week is a red flag. A repo with 10,000 stars distributed across 100+ countries over 43 days is a credibility asset.</p>
+<p>We built our star distribution intentionally from day one because we knew what investors would look for. Design your growth to tell the right story.</p>
+<h4>The credibility threshold</h4>
+<p>| Star Count | What It Signals |<br />
+| 0–100 | Unknown — most visitors leave immediately |<br />
+| 100–500 | Enough traction to try |<br />
+| 500–1,000 | Legitimate project |<br />
+| 1,000–5,000 | Established, active community |<br />
+| 5,000+ | Developers mention it unprompted |<br />
+| 10,000+ | Fundraising asset, press writes about you |</p>
+<p>Do not optimize for a universal star threshold. Track whether README visitors understand the product, complete setup, return, open useful issues, contribute, or adopt the project; stars are one supporting signal, not the conversion itself.</p>
+<h3>Part 5: Common Mistakes</h3>
+<h4>1. Launching with 0 social proof</h4>
+<p>If your README has 0 stars when you start distribution, you’re converting maybe 5% of visitors. Get 100–200 from your network before any public promotion. Then turn on the channels.</p>
+<h4>2. Spreading your launch over a week</h4>
+<p>In the AFFiNE launch, several relevant channels were concentrated in a short window. GitHub does not publish a guaranteed Trending threshold or formula, so use coordination to support users and collect feedback—not to promise a ranking outcome.</p>
+<h4>3. No follow-up cadence</h4>
+<p>The launch spike fades within a week. If you don’t have a content cadence to maintain baseline growth, you’ll flat-line. One piece of content per week is enough: a blog post, a tutorial, a Show HN. The compounding over six months is significant.</p>
+<h4>4. A README that doesn’t convert</h4>
+<p>Your README is your landing page. It needs:</p>
+<ul>
+<li>A one-sentence value proposition</li>
+<li>A screenshot or GIF above the fold</li>
+<li>A quick-start guide in fewer than five steps</li>
+<li>A visible star CTA (“⭐ If this helps you, a star would mean a lot”)</li>
+</ul>
+<p>&gt; 📖 Related: GitHub README Best Practices — block-by-block walkthrough for the 30-second readability test · GitHub PR Template Guide · GitHub Issue Template Guide</p>
+<h4>5. Ignoring issues</h4>
+<p>Open, unanswered issues signal an abandoned project. Developers check this before trying anything. Respond within 24 hours — even if just to acknowledge and set expectations.</p>
+<h3>The Honest Part</h3>
+<p>Getting to 33,000 GitHub stars took 18 months of consistent work. The first 10,000 came fast because we executed the launch well. The next 23,000 came from sustained effort — content, community, releases, press.</p>
+<p>Stars are a credibility threshold, not a destination. The real work starts after 1,000.</p>
+<p>What I’d tell myself at the beginning: the launch is a sprint, but growth is a marathon. Design your systems for the marathon from week one.</p>
+<h3>Summary: The Playbook</h3>
+<p><strong>Week 0 (prep)</strong></p>
+<ul>
+<li>Get 100+ supporters ready (your network)</li>
+<li>Prepare README, landing page, first maker comment</li>
+<li>Choose your 48-hour launch window</li>
+</ul>
+<p><strong>Day 1–2 (launch)</strong></p>
+<ul>
+<li>Reddit (r/selfhosted, r/opensource, niche subreddits)</li>
+<li>Hacker News Show HN</li>
+<li>Product Hunt</li>
+<li>Twitter/X thread with real metrics</li>
+<li>All channels in the same 48-hour window</li>
+</ul>
+<p><strong>Day 3–7 (sustain)</strong></p>
+<ul>
+<li>Respond to every comment and issue</li>
+<li>Follow up with journalists and newsletter curators</li>
+<li>Check GitHub Insights daily — identify your star sources</li>
+</ul>
+<p><strong>Day 8+ (compound)</strong></p>
+<ul>
+<li>Weekly content cadence</li>
+<li>Submit to awesome-* lists</li>
+<li>Start 1v1 user calls after 1,000 stars</li>
+<li>Plan your next launch spike</li>
+</ul>
+<h3>Free Resources</h3>
+<p>📘 <strong>GitHub Stars Growth Playbook</strong> — the monthly system for 300+ stars</p>
+<p>📘 <strong>Open Source Launch Marketing Playbook</strong> — 0 to 10k stars, complete SOP</p>
+<p>📗 <strong>Product Hunt Launch Guide</strong> — 30x #1 winner’s playbook</p>
+<p>📙 <strong>B2B Growth Playbook</strong> — for OSS with a commercial layer</p>
+<p>📦 <strong>Open-Source Project Integrated Marketing Action Manual</strong> — the full 0 → 10K stars marketing manual</p>
+<h3>📚 Related Reading</h3>
+<p>| Category | Article |<br />
+| 📖 | Star Growth Tactics: 10 Proven Ways |<br />
+| 📖 | GitHub Stars History: How to Track Growth |<br />
+| 📖 | Build in Public: The Playbook That Took AFFiNE to 33K Stars |<br />
+| 📖 | GitHub Star Growth in 2026: Levers &amp; Framework |<br />
+| 📖 | Product Hunt Launch Playbook |<br />
+| 📖 | Reddit Marketing Without Getting Banned |<br />
+| 📖 | 9 GitHub Star Growth Levers (2026) |<br />
+| 📖 | I Led AFFiNE from 0 to 33K Stars |</p>
+<p><em>More tools → Growth Tools Directory</em></p>
+<h3>Key Takeaways</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/12/08/github-seo/">GitHub SEO: Rank Your Repo in Google and GitHub Search</a></li>
+<li><strong>README is your product page</strong>: add a GIF, one-line pitch, and 3-step Quick Start — AFFiNE saw 2.3x star rate after README optimization</li>
+<li><strong>Star velocity matters more than total count</strong> for Trending — 50 stars/day can rank you in language-specific Trending</li>
+<li><strong>Multi-channel ignition</strong>: launch on HN + Product Hunt + Reddit simultaneously for compounding effect</li>
+<li><strong>Contributors are long-term assets</strong>: 300 active contributors brought hundreds of organic stars per month through word-of-mouth</li>
+<li><strong>Language-specific Trending</strong> (TypeScript, Python, etc.) has far less competition than All Languages</li>
+<li>AFFiNE’s 33,000 stars in 3 years = roughly <strong>55 stars per day on average</strong>, achieved through systematic repeatable launches</li>
+</ul>
+<h3>What’s Changed Since Publication (2026-04 Update)</h3>
+<p><strong>AFFiNE update</strong>: stars now 33,000 (from 33k case study). Also: best launch month 2026 update — March, May, October all confirmed strong.</p>
+<p><em>Last updated: 2026-07-23 · Iris Wei — ex-AFFiNE COO, 33K GitHub stars, 30x Product Hunt #1.</em></p>
+<h4>Related growth guides</h4>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/05/27/best-competitor-analysis-tools-2026/">Best Competitor Analysis Tools 2026</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/generative-engine-optimization-tools/">Generative Engine Optimization Tools</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/12/app-store-optimization-guide/">App Store Optimization: The Complete Guide</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/">B2B SaaS Growth: PLG vs SLG in 2026</a></li>
+</ul></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
+<div class="pager"><a href="s8-how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf.html">← User Interview Questions: 50+ Templates + The 9:3:7 Framework That Found PMF</a><a href="s8-developer-marketing-101-how-to-grow-your-open-source-project.html" style="text-align:right">Developer Marketing for OSS: 7 Channels Behind 33K Stars (2026) →</a></div>
+</div></div>
+
+</body>
+</html>

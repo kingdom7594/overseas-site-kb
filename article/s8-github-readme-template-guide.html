@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GitHub README Template (2026): 12 Copy-Paste Examples · 网站出海知识库</title>
+<meta name="description" content="A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>GitHub README Template (2026): 12 Copy-Paste Examples</h1>
+<div class="meta"><time>2026-04-02</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span></div>
+<div class="box"><h2>摘要</h2><p>A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Lead with one sentence that names what it is, who it is for, and the outcome.</li><li>Show the product (screenshot or GIF) before long explanations.</li><li>Give a quick start that reaches a first result in five commands or fewer, using commands you have actually run.</li><li>Keep reference material in /docs; the README should get someone to a first success.</li><li>Add a contributing path and a license so people know they can use and improve the project.</li><li>RUNTIME_AND_VERSION</li><li>BENEFIT_1 — one line on how it works.</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><strong>A GitHub README template is a ready-made README.md structure you copy into your repository and fill with real project facts.</strong> The right template depends on what you ship: a library needs install and API examples, a self-hosted app needs screenshots and deployment steps, and an AI agent tool needs setup for each client. Below are 12 copy-paste templates by project type.</p>
+<p>Every template uses placeholders in <code>CAPITALS</code>. Replace them, delete sections that do not apply, and preview the file on GitHub before you publish. If you would rather fill a form than edit markdown, the free <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_intro">GitHub README Generator</a> builds the first draft in your browser and leaves unknown details as TODOs.</p>
+<h3>Pick a template</h3>
+<p>| Your project | Template | Must-have sections |<br />
+| Small repo, script or experiment | 1. Minimal | What it is, usage, license |<br />
+| Self-hosted or open-source product | 2. Open-source app | Screenshot, quick start, self-hosting, community |<br />
+| JavaScript / TypeScript library | 3. npm package | Install, usage example, API table |<br />
+| Python library | 4. Python package | pip install, example, supported versions |<br />
+| Command-line tool | 5. CLI tool | Install, commands, flags, examples |<br />
+| REST or GraphQL service | 6. API / backend | Endpoints, env vars, local run, auth |<br />
+| AI agent, MCP server or agent skill | 7. AI agent / MCP | Client setup, tools list, permissions |<br />
+| Data science or ML research | 8. ML / research | Results, data, reproduce, citation |<br />
+| iOS / Android / Flutter app | 9. Mobile app | Store links, screenshots, build steps |<br />
+| Monorepo with several packages | 10. Monorepo | Package map, workspace commands |<br />
+| Company or team-internal project | 11. Internal project | Owners, runbook, environments |<br />
+| Your GitHub profile page | 12. Profile | Intro, current work, contact |</p>
+<h3>TL;DR</h3>
+<ul>
+<li>Lead with one sentence that names <strong>what it is, who it is for, and the outcome</strong>.</li>
+<li>Show the product (screenshot or GIF) before long explanations.</li>
+<li>Give a quick start that reaches a first result in <strong>five commands or fewer</strong>, using commands you have actually run.</li>
+<li>Keep reference material in <code>/docs</code>; the README should get someone to a first success.</li>
+<li>Add a contributing path and a license so people know they can use and improve the project.</li>
+</ul>
+<p>For the reasoning behind each section, read <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README best practices</a>.</p>
+<h3>1. Minimal README template</h3>
+<p>Use it for small repositories, scripts, and experiments where a long README would be noise.</p>
+<pre><code># PROJECT_NAME
+
+One sentence: what PROJECT_NAME does and who it is for.
+
+## Usage
+
+```bash
+COMMAND_TO_RUN
+</code></pre>
+<p>Expected output or result: WHAT_THE_USER_SEES.</p>
+<h2>Requirements</h2>
+<ul>
+<li>RUNTIME_AND_VERSION</li>
+</ul>
+<h2>License</h2>
+<p>LICENSE_NAME. See <a target="_blank" rel="noopener noreferrer" href=""LICENSE">LICENSE</a>.</p>
+<pre><code>
+### 2. Open-source app README template
+
+Use it for self-hosted products and open-source alternatives. This is the structure we used for AFFiNE’s README on the way from 0 to 33K stars: positioning line first, visual proof, then the fastest path to a running instance.
+
+</code></pre>
+<div align="center">
+
+# PROJECT_NAME
+
+**Open-source CATEGORY for AUDIENCE: OUTCOME without PAIN.**
+
+[](https://github.com/OWNER/REPO)
+[](LICENSE)
+[](https://github.com/OWNER/REPO/releases)
+
+[Website](https://WEBSITE) · [Docs](https://DOCS) · [Demo](https://DEMO) · [Community](https://COMMUNITY)
+
+</div>
+
+<h2>Why PROJECT_NAME</h2>
+<ul>
+<li><strong>BENEFIT_1</strong> — one line on how it works.</li>
+<li><strong>BENEFIT_2</strong> — one line on how it works.</li>
+<li><strong>BENEFIT_3</strong> — one line on how it works.</li>
+</ul>
+<h2>Quick start</h2>
+<pre><code class="language-bash">docker run -d -p PORT:PORT OWNER/IMAGE:latest
+</code></pre>
+<p>Open http://localhost:PORT and sign in with DEFAULT_LOGIN_STEPS.</p>
+<h2>Self-hosting</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Guide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Docker Compose</td>
+<td><a target="_blank" rel="noopener noreferrer" href=""docs/self-host/docker.md">docs/self-host/docker.md</a></td>
+</tr>
+<tr>
+<td>Kubernetes</td>
+<td><a target="_blank" rel="noopener noreferrer" href=""docs/self-host/k8s.md">docs/self-host/k8s.md</a></td>
+</tr>
+</tbody>
+</table>
+<h2>PROJECT_NAME vs ALTERNATIVE</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>PROJECT_NAME</th>
+<th>ALTERNATIVE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Self-hosted</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>DIFFERENCE</td>
+<td>VALUE</td>
+<td>VALUE</td>
+</tr>
+</tbody>
+</table>
+<h2>Roadmap</h2>
+<p>See <a target="_blank" rel="noopener noreferrer" href=""ROADMAP.md">ROADMAP.md</a> or the <a target="_blank" rel="noopener noreferrer" href=""https://github.com/OWNER/REPO/projects">project board</a>.</p>
+<h2>Contributing</h2>
+<p>Read <a target="_blank" rel="noopener noreferrer" href=""CONTRIBUTING.md">CONTRIBUTING.md</a>. Good first issues are labeled <a target="_blank" rel="noopener noreferrer" href=""https://github.com/OWNER/REPO/labels/good%20first%20issue"><code>good first issue</code></a>.</p>
+<h2>Community</h2>
+<p>Questions: <a target="_blank" rel="noopener noreferrer" href=""https://github.com/OWNER/REPO/discussions">Discussions</a> · Chat: <a target="_blank" rel="noopener noreferrer" href=""https://DISCORD">Discord</a></p>
+<h2>License</h2>
+<p>LICENSE_NAME © YEAR OWNER</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://star-history.com/#OWNER/REPO&amp;Date"></a></p>
+<pre><code>
+### 3. npm package README template
+
+Use it for JavaScript and TypeScript libraries. Developers decide in the first code block, so show real usage immediately.
+
+</code></pre>
+<h1>PACKAGE_NAME</h1>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://www.npmjs.com/package/PACKAGE_NAME"></a><br />
+<a target="_blank" rel="noopener noreferrer" href=""https://bundlephobia.com/package/PACKAGE_NAME"></a><br />
+<a target="_blank" rel="noopener noreferrer" href=""LICENSE"></a></p>
+<p>One sentence: what PACKAGE_NAME does, in which runtime (browser, Node.js, both).</p>
+<h2>Install</h2>
+<pre><code class="language-bash">npm install PACKAGE_NAME
+</code></pre>
+<h2>Usage</h2>
+<pre><code class="language-ts">import { MAIN_FUNCTION } from &quot;PACKAGE_NAME&quot;;
+
+const result = MAIN_FUNCTION(INPUT);
+console.log(result); // EXPECTED_OUTPUT
+</code></pre>
+<h2>API</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+<th>Returns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MAIN_FUNCTION(input, options?)</code></td>
+<td>WHAT_IT_DOES</td>
+<td><code>TYPE</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Options</h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OPTION</code></td>
+<td><code>TYPE</code></td>
+<td><code>DEFAULT</code></td>
+<td>WHAT_IT_CHANGES</td>
+</tr>
+</tbody>
+</table>
+<h2>Compatibility</h2>
+<p>Node.js NODE_VERSION+, ESM and CommonJS. TypeScript types included.</p>
+<h2>Contributing</h2>
+<pre><code class="language-bash">git clone https://github.com/OWNER/REPO.git
+npm install
+npm test
+</code></pre>
+<h2>License</h2>
+<p>MIT</p>
+<pre><code>
+### 4. Python package README template
+
+Use it for libraries published to PyPI.
+
+</code></pre>
+<h1>PACKAGE_NAME</h1>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://pypi.org/project/PACKAGE_NAME/"></a><br />
+<a target="_blank" rel="noopener noreferrer" href=""https://pypi.org/project/PACKAGE_NAME/"></a><br />
+<a target="_blank" rel="noopener noreferrer" href=""LICENSE"></a></p>
+<p>One sentence: what PACKAGE_NAME does and for whom.</p>
+<h2>Installation</h2>
+<pre><code class="language-bash">pip install PACKAGE_NAME
+</code></pre>
+<h2>Quick example</h2>
+<pre><code class="language-python">from PACKAGE_NAME import MAIN_CLASS
+
+client = MAIN_CLASS(SETTING=&quot;VALUE&quot;)
+print(client.METHOD(INPUT))  # EXPECTED_OUTPUT
+</code></pre>
+<h2>Features</h2>
+<ul>
+<li>FEATURE_1</li>
+<li>FEATURE_2</li>
+</ul>
+<h2>Documentation</h2>
+<p>Full documentation: https://DOCS</p>
+<h2>Development</h2>
+<pre><code class="language-bash">git clone https://github.com/OWNER/REPO.git
+cd REPO
+pip install -e &quot;.[dev]&quot;
+pytest
+</code></pre>
+<h2>License</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 5. CLI tool README template
+
+Use it for command-line tools. Show a real terminal session; people want to see input and output.
+
+</code></pre>
+<h1>TOOL_NAME</h1>
+<p>One sentence: what TOOL_NAME does from the terminal.</p>
+<h2>Install</h2>
+<pre><code class="language-bash"># Homebrew
+brew install TOOL_NAME
+
+# or npm / pipx / cargo
+INSTALL_COMMAND
+</code></pre>
+<h2>Usage</h2>
+<pre><code class="language-bash">TOOL_NAME COMMAND [options]
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TOOL_NAME init</code></td>
+<td>WHAT_IT_DOES</td>
+</tr>
+<tr>
+<td><code>TOOL_NAME run</code></td>
+<td>WHAT_IT_DOES</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Flag</th>
+<th>Description</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--FLAG</code></td>
+<td>WHAT_IT_DOES</td>
+<td><code>DEFAULT</code></td>
+</tr>
+</tbody>
+</table>
+<h2>Examples</h2>
+<pre><code class="language-bash">$ TOOL_NAME run --FLAG VALUE
+REAL_OUTPUT
+</code></pre>
+<h2>Configuration</h2>
+<p>TOOL_NAME reads <code>~/.CONFIG_FILE</code>. See <a target="_blank" rel="noopener noreferrer" href=""docs/config.md">docs/config.md</a>.</p>
+<h2>License</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 6. API and backend service README template
+
+Use it for REST or GraphQL services. The reader is usually a developer who needs to run it locally or call it.
+
+</code></pre>
+<h1>SERVICE_NAME</h1>
+<p>One sentence: what SERVICE_NAME does and which clients use it.</p>
+<h2>Run locally</h2>
+<pre><code class="language-bash">cp .env.example .env
+docker compose up
+</code></pre>
+<p>The API is available at http://localhost:PORT. Health check: <code>GET /health</code>.</p>
+<h2>Environment variables</h2>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Required</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DATABASE_URL</code></td>
+<td>Yes</td>
+<td>Connection string</td>
+</tr>
+<tr>
+<td><code>API_KEY</code></td>
+<td>Yes</td>
+<td>Key for EXTERNAL_SERVICE</td>
+</tr>
+</tbody>
+</table>
+<h2>Authentication</h2>
+<p>Send <code>Authorization: Bearer TOKEN</code>. How to get a token: TOKEN_STEPS.</p>
+<h2>Endpoints</h2>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET</code></td>
+<td><code>/RESOURCE</code></td>
+<td>List RESOURCE</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td><code>/RESOURCE</code></td>
+<td>Create RESOURCE</td>
+</tr>
+</tbody>
+</table>
+<p>Full reference: <a target="_blank" rel="noopener noreferrer" href=""docs/openapi.yaml">OpenAPI spec</a></p>
+<h2>Tests</h2>
+<pre><code class="language-bash">TEST_COMMAND
+</code></pre>
+<h2>Deployment</h2>
+<p>DEPLOY_TARGET and steps, or link to <a target="_blank" rel="noopener noreferrer" href=""docs/deploy.md">docs/deploy.md</a>.</p>
+<pre><code>
+### 7. AI agent and MCP server README template
+
+Use it for MCP servers, agent tools, and agent skills (Claude Code, Cursor, Codex and similar clients). Users need per-client setup, the list of tools the agent gets, and what data it can touch.
+
+</code></pre>
+<h1>PROJECT_NAME</h1>
+<p><strong>An MCP server / agent skill that lets AI agents TASK using SOURCE.</strong></p>
+<h2>What the agent can do</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+<th>Needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>TOOL_1</code></td>
+<td>WHAT_IT_DOES</td>
+<td>Read access to X</td>
+</tr>
+<tr>
+<td><code>TOOL_2</code></td>
+<td>WHAT_IT_DOES</td>
+<td>API key</td>
+</tr>
+</tbody>
+</table>
+<h2>Install</h2>
+<h3>Claude Code</h3>
+<pre><code class="language-bash">INSTALL_COMMAND_FOR_CLAUDE_CODE
+</code></pre>
+<h3>Cursor / other MCP clients</h3>
+<pre><code class="language-json">{
+  &quot;mcpServers&quot;: {
+    &quot;PROJECT_NAME&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [&quot;-y&quot;, &quot;PACKAGE_NAME&quot;],
+      &quot;env&quot;: { &quot;API_KEY&quot;: &quot;YOUR_KEY&quot; }
+    }
+  }
+}
+</code></pre>
+<h2>Example prompts</h2>
+<ul>
+<li>"EXAMPLE_PROMPT_1"</li>
+<li>"EXAMPLE_PROMPT_2"</li>
+</ul>
+<h2>Permissions and data</h2>
+<p>PROJECT_NAME can READ/WRITE WHAT. It does not SEND_DATA_WHERE. Keys stay in your local environment.</p>
+<h2>Limitations</h2>
+<ul>
+<li>KNOWN_LIMITATION</li>
+</ul>
+<h2>License</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 8. Machine learning and research README template
+
+Use it for models, papers, and data science projects. Reproducibility is the main job.
+
+</code></pre>
+<h1>PROJECT_NAME</h1>
+<p>One sentence: the problem, the approach, and the headline result.</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://PAPER">Paper</a> · <a target="_blank" rel="noopener noreferrer" href=""https://WEIGHTS">Model weights</a> · <a target="_blank" rel="noopener noreferrer" href=""https://DEMO">Demo</a></p>
+<h2>Results</h2>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Dataset</th>
+<th>Metric</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PROJECT_NAME</td>
+<td>DATASET</td>
+<td>METRIC</td>
+<td>SCORE</td>
+</tr>
+<tr>
+<td>BASELINE</td>
+<td>DATASET</td>
+<td>METRIC</td>
+<td>SCORE</td>
+</tr>
+</tbody>
+</table>
+<h2>Setup</h2>
+<pre><code class="language-bash">conda env create -f environment.yml
+conda activate ENV_NAME
+</code></pre>
+<h2>Data</h2>
+<p>Download DATASET from SOURCE and place it in <code>data/</code>. License: DATA_LICENSE.</p>
+<h2>Reproduce</h2>
+<pre><code class="language-bash">python train.py --config configs/CONFIG.yaml
+python evaluate.py --checkpoint CHECKPOINT
+</code></pre>
+<p>Hardware used: GPU_TYPE, training time TIME.</p>
+<h2>Citation</h2>
+<pre><code class="language-bibtex">@article{KEY,
+  title  = {TITLE},
+  author = {AUTHORS},
+  year   = {YEAR}
+}
+</code></pre>
+<pre><code>
+### 9. Mobile app README template
+
+Use it for iOS, Android, Flutter or React Native apps.
+
+</code></pre>
+<h1>APP_NAME</h1>
+<p>One sentence: what APP_NAME helps users do.</p>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://APP_STORE_LINK">App Store</a> · <a target="_blank" rel="noopener noreferrer" href=""https://PLAY_STORE_LINK">Google Play</a></p>
+<table>
+<thead>
+<tr>
+<th>Home</th>
+<th>Feature</th>
+<th>Settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2>Build from source</h2>
+<p>Requirements: XCODE_OR_ANDROID_STUDIO_VERSION, FLUTTER_OR_RN_VERSION.</p>
+<pre><code class="language-bash">git clone https://github.com/OWNER/REPO.git
+cd REPO
+INSTALL_DEPENDENCIES_COMMAND
+RUN_COMMAND
+</code></pre>
+<h2>Architecture</h2>
+<p>STATE_MANAGEMENT, NETWORKING, STORAGE — or link to <a target="_blank" rel="noopener noreferrer" href=""docs/architecture.md">docs/architecture.md</a>.</p>
+<h2>Contributing</h2>
+<p>See <a target="_blank" rel="noopener noreferrer" href=""CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+<h2>License</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 10. Monorepo README template
+
+Use it when one repository holds several apps and packages. The README becomes a map.
+
+</code></pre>
+<h1>PROJECT_NAME</h1>
+<p>One sentence: what the PROJECT_NAME platform is.</p>
+<h2>Repository map</h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What it is</th>
+<th>Docs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>apps/web</code></td>
+<td>Web client</td>
+<td><a target="_blank" rel="noopener noreferrer" href=""apps/web/README.md">README</a></td>
+</tr>
+<tr>
+<td><code>apps/server</code></td>
+<td>API server</td>
+<td><a target="_blank" rel="noopener noreferrer" href=""apps/server/README.md">README</a></td>
+</tr>
+<tr>
+<td><code>packages/ui</code></td>
+<td>Shared components</td>
+<td><a target="_blank" rel="noopener noreferrer" href=""packages/ui/README.md">README</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Getting started</h2>
+<pre><code class="language-bash">PACKAGE_MANAGER install
+PACKAGE_MANAGER dev
+</code></pre>
+<h2>Common commands</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PACKAGE_MANAGER build</code></td>
+<td>Build all packages</td>
+</tr>
+<tr>
+<td><code>PACKAGE_MANAGER test</code></td>
+<td>Run all tests</td>
+</tr>
+<tr>
+<td><code>PACKAGE_MANAGER --filter NAME dev</code></td>
+<td>Run one app</td>
+</tr>
+</tbody>
+</table>
+<h2>Contributing</h2>
+<p>Branching, commit and release rules: <a target="_blank" rel="noopener noreferrer" href=""CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+<h2>License</h2>
+<p>LICENSE_NAME</p>
+<pre><code>
+### 11. Internal team project README template
+
+Use it for company repositories. The reader is a new teammate or the on-call engineer, so ownership and operations matter more than marketing.
+
+</code></pre>
+<h1>SERVICE_NAME</h1>
+<p>One sentence: what SERVICE_NAME does for the business.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Owner</td>
+<td>TEAM_NAME (#SLACK_CHANNEL)</td>
+</tr>
+<tr>
+<td>On-call</td>
+<td>ROTATION_LINK</td>
+</tr>
+<tr>
+<td>Environments</td>
+<td>dev · staging · production</td>
+</tr>
+<tr>
+<td>Dashboards</td>
+<td>MONITORING_LINK</td>
+</tr>
+</tbody>
+</table>
+<h2>Local development</h2>
+<pre><code class="language-bash">SETUP_COMMANDS
+</code></pre>
+<h2>Deploy</h2>
+<p>DEPLOY_PROCESS (CI pipeline, approvals, rollback command).</p>
+<h2>Runbook</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>First check</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ALERT_NAME</td>
+<td>CHECK</td>
+<td>ACTION</td>
+</tr>
+</tbody>
+</table>
+<h2>Related services</h2>
+<ul>
+<li>UPSTREAM_SERVICE — why it matters</li>
+<li>DOWNSTREAM_SERVICE — why it matters</li>
+</ul>
+<pre><code>
+### 12. GitHub profile README template
+
+A profile README lives in a public repository named exactly like your username (`USERNAME/USERNAME`). GitHub shows its `README.md` at the top of your profile.
+
+</code></pre>
+<h1>Hi, I'm NAME</h1>
+<p>ROLE at COMPANY. I build WHAT for WHOM.</p>
+<ul>
+<li>Working on: <a target="_blank" rel="noopener noreferrer" href=""https://github.com/USERNAME/PROJECT">PROJECT</a> — one line</li>
+<li>Writing about: TOPICS at <a target="_blank" rel="noopener noreferrer" href=""https://BLOG">BLOG</a></li>
+<li>Open to: COLLABORATION_TYPE</li>
+</ul>
+<h3>Featured projects</h3>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href=""https://github.com/USERNAME/PROJECT_1">PROJECT_1</a></td>
+<td>ONE_LINE</td>
+</tr>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer" href=""https://github.com/USERNAME/PROJECT_2">PROJECT_2</a></td>
+<td>ONE_LINE</td>
+</tr>
+</tbody>
+</table>
+<h3>Contact</h3>
+<p><a target="_blank" rel="noopener noreferrer" href=""https://x.com/HANDLE">X</a> · <a target="_blank" rel="noopener noreferrer" href=""https://linkedin.com/in/HANDLE">LinkedIn</a> · EMAIL</p>
+<pre><code>
+### Example README: what a finished one looks like
+
+A finished README answers four questions in order: what is this, does it work (screenshot or output), how do I run it, and can I use or change it. Here is a short, complete example for a small CLI, with every placeholder replaced:
+
+</code></pre>
+<h1>csvlint</h1>
+<p>Find broken rows in large CSV files before they break your import.</p>
+<h2>Install</h2>
+<pre><code class="language-bash">pip install csvlint
+</code></pre>
+<h2>Usage</h2>
+<pre><code class="language-bash">csvlint orders.csv --schema schema.json
+</code></pre>
+<p>Exits with code 1 and prints the line number and reason for each invalid row.</p>
+<h2>Contributing</h2>
+<p>Bug reports and pull requests are welcome. See CONTRIBUTING.md.</p>
+<h2>License</h2>
+<p>MIT<br />
+```</p>
+<p><code>csvlint</code> here is an illustration, not a real package. For larger projects, start from the template for your project type above.</p>
+<h3>README.txt vs README.md</h3>
+<p>A <code>README.txt</code> is a plain-text readme; a <code>README.md</code> is the same file written in Markdown. GitHub renders <code>README.md</code> with headings, links, tables and images, while a <code>.txt</code> file shows as unformatted text. Use <code>README.md</code> for GitHub repositories. Plain <code>README.txt</code> files still make sense where Markdown is not rendered, such as software downloads, data sets and archives.</p>
+<p>|  | README.md | README.txt |<br />
+| Format | Markdown (headings, links, images, tables) | Plain text |<br />
+| On GitHub | Rendered on the repository home page | Shown as raw text |<br />
+| Best for | Code repositories, packages, docs | Downloads, data sets, archives |</p>
+<p>To convert a <code>README.txt</code>, rename it to <code>README.md</code>, turn section titles into <code>##</code> headings and wrap commands in fenced code blocks.</p>
+<h3>How to add a README template to your repository</h3>
+<ul>
+<li><strong>Create the file.</strong> Add <code>README.md</code> at the repository root. GitHub also reads <code>.github/README.md</code> and <code>docs/README.md</code>, but the root is the most obvious place.</li>
+<li><strong>Paste a template and replace every placeholder.</strong> Use commands you have run on a clean machine; an install step that fails costs more trust than a missing section.</li>
+<li><strong>Delete what does not apply.</strong> An empty “Roadmap” or “Screenshots coming soon” signals an abandoned project.</li>
+<li><strong>Preview on GitHub.</strong> Check images, relative links, tables and the first screen on mobile.</li>
+<li><strong>Review before launches.</strong> Re-check the quick start and screenshots before every release or launch post.</li>
+</ul>
+<p>The <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_instructions">GitHub README Generator</a> does steps 1–3 in your browser: fill in your project facts and copy the markdown. Nothing is executed, and anything you do not supply stays marked TODO.</p>
+<h3>Common README template mistakes</h3>
+<p>| Mistake | Fix |<br />
+| Generic first line (“A powerful tool for…”) | Name the category, the audience and the outcome |<br />
+| Install commands copied from another project | Run every command on a clean machine first |<br />
+| Badge wall with no meaning | Keep license, release/version, build status and community badges that are true |<br />
+| No screenshot for a visual product | Add one screenshot or a 15–30 second GIF above the fold |<br />
+| “Contributions welcome” with no process | Link a CONTRIBUTING.md and label good first issues |<br />
+| Placeholders left in the published file | Search for CAPITALS and TODO before committing |</p>
+<h3>Real examples: AFFiNE, InsForge and Hypit</h3>
+<p>AFFiNE’s README shows the open-source app pattern (template 2) in production: a one-line positioning statement as an open-source alternative to Notion and Miro, product visuals in the first screen, links to the website and community, and a short path to try or self-host it. See the <a target="_blank" rel="noopener noreferrer" href=""https://github.com/toeverything/AFFiNE">live AFFiNE README</a> and the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">AFFiNE 0 → 33K GitHub stars case study</a> for the launch work around it.</p>
+<p>Two recent launches I advised use the same first-screen pattern:</p>
+<ul>
+<li><strong>InsForge</strong>: a one-line category statement, a demo video right under the first heading, and a single line asking visitors to star the repo. The launch reached GitHub Trending and #1 Product of the Day on Product Hunt; the repo had 13.4K stars on Dec 8, 2026.</li>
+<li><strong>Hypit</strong>: the headline “Clone any viral video with AI agents”, then Demo and Quickstart links before any detail. The repo had 5,181 stars one day after its Sep 15, 2026 launch and 32.8K on Dec 8, 2026.</li>
+</ul>
+<h3>FAQ</h3>
+<h4>What is a GitHub README template?</h4>
+<p>A GitHub README template is a pre-structured <code>README.md</code> file you copy into a repository and fill in. A good template includes a one-line description, a screenshot or demo, a quick start with exact install and run commands, core features, usage examples, a contributing section and a license.</p>
+<h4>Which README template should I use?</h4>
+<p>Pick by project type: the minimal template for small repos, the open-source app template for self-hosted products, the package templates for npm or PyPI libraries, the CLI template for command-line tools, the API template for services, and the AI agent / MCP template for agent tools and skills. Profile READMEs use template 12.</p>
+<h4>How do I add a README template to my GitHub repository?</h4>
+<p>Create <code>README.md</code> in the repository root, paste the template, replace every placeholder in capitals with real project facts, delete sections that do not apply, and preview it on GitHub before committing. The free <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_faq">GitHub README Generator</a> can fill the template from your project facts.</p>
+<h4>How long should a GitHub README be?</h4>
+<p>Long enough for a new visitor to understand the project and get a first result without leaving the page. Small libraries often need 200–500 words; applications with setup and screenshots usually need 500–1,500 words. Move detailed reference material into <code>/docs</code> and link to it.</p>
+<h4>What is the difference between README.txt and README.md?</h4>
+<p><code>README.txt</code> is plain text; <code>README.md</code> is written in Markdown. GitHub renders <code>README.md</code> with headings, links, tables and images on the repository home page, while a <code>.txt</code> readme is shown as raw text. Use <code>README.md</code> for code repositories and <code>README.txt</code> for downloads or data sets where Markdown is not rendered.</p>
+<h4>Can I use a README template for my GitHub profile?</h4>
+<p>Yes. Create a public repository whose name exactly matches your GitHub username and add a <code>README.md</code>; GitHub shows it at the top of your profile. Template 12 is a starting point.</p>
+<h3>Next steps</h3>
+<ul>
+<li>Generate a first draft with the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/?via=readme_next_steps">GitHub README Generator</a>.</li>
+<li>Review it against the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">8-point README best-practices checklist</a>.</li>
+<li>Plan what happens after the README is ready with the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/github-star-growth/">GitHub stars growth playbook</a>, and measure the result with the free <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-star-tracker/">GitHub Star Tracker</a>.</li>
+</ul>
+<p>gingiris-cluster-v1</p>
+<h4>📚 Read the full series</h4>
+<p>This article is part of the <strong>How to Get More GitHub Stars: The Definitive Guide</strong> series. Other guides in the cluster:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub Star Growth Tactics</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README Best Practices: 8 Rules Behind 33K Stars</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">Developer Community Directory</a></li>
+</ul>
+<p><em>Find all 90+ playbooks at gingiris.tools .</em></p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
+<div class="pager"><a href="2247485367.html">← 推荐一个SEO skill</a><a href="s8-kol-marketing-strategy.html" style="text-align:right">KOL Marketing Strategy: How to Find and Work with Influencers in 2026 →</a></div>
+</div></div>
+
+</body>
+</html>

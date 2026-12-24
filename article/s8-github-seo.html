@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search · 网站出海知识库</title>
+<meta name="description" content="Short answer: GitHub SEO is about two search engines. Google shows your repository as owner/repo: About description, s…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</h1>
+<div class="meta"><time>2026-12-08</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">英文</span><span class="tag">SEO</span><span class="tag">GitHub 增长</span></div>
+<div class="box"><h2>摘要</h2><p>Short answer: GitHub SEO is about two search engines. Google shows your repository as owner/repo: About description, s…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Repo name: use the words people search for (markdown-editor, not only a brand word), when the name is still yours to cho…</li><li>About description: start with the category and the outcome; Google uses it in the result title.</li><li>Topics: up to 20, lowercase with hyphens; use the exact terms developers search.</li><li>README: first screen = what it is, who it is for, one install command, one screenshot.</li><li>Social preview: 1280×640 image so shared links get clicked.</li><li>Links: a website, docs and posts that link to the repo help Google find and trust it.</li><li>The About description is your meta title and description. Put the category keyword in the first 60 characters.</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><strong>Short answer:</strong> GitHub SEO is about two search engines. <strong>Google</strong> shows your repository as <code>owner/repo: About description</code>, so the repo name and the first words of the About line decide whether you rank and get clicked. <strong>GitHub search</strong> matches the name, description and topics by default, and the README only with <code>in:readme</code>. Get those four fields right first; then make the README answer the searcher’s question in the first screen.</p>
+<p>This checklist comes from GitHub’s official documentation and from growing <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">AFFiNE from 0 to 33,000 GitHub stars</a> during my time as COO.</p>
+<h3>TL;DR</h3>
+<ul>
+<li><strong>Repo name:</strong> use the words people search for (<code>markdown-editor</code>, not only a brand word), when the name is still yours to choose.</li>
+<li><strong>About description:</strong> start with the category and the outcome; Google uses it in the result title.</li>
+<li><strong>Topics:</strong> up to 20, lowercase with hyphens; use the exact terms developers search.</li>
+<li><strong>README:</strong> first screen = what it is, who it is for, one install command, one screenshot.</li>
+<li><strong>Social preview:</strong> 1280×640 image so shared links get clicked.</li>
+<li><strong>Links:</strong> a website, docs and posts that link to the repo help Google find and trust it.</li>
+</ul>
+<h3>How Google shows a GitHub repository</h3>
+<p>Search Google for almost any developer tool and look at the GitHub results. The title is built from the owner, the repository name and the About description, for example <code>owner/seo-toolkit: AI-powered SEO audits for ...</code>. Three consequences:</p>
+<ul>
+<li><strong>The About description is your meta title and description.</strong> Put the category keyword in the first 60 characters.</li>
+<li><strong>The repository name carries ranking weight.</strong> A brand-only name (<code>affine</code>) needs the description to carry the keyword (<code>open-source Notion and Miro alternative</code>).</li>
+<li><strong>The README is the page body.</strong> Google reads the rendered README, so headings and the first paragraph should use the words a searcher would.</li>
+</ul>
+<h3>How GitHub search finds repositories</h3>
+<p>From GitHub’s documentation on <a target="_blank" rel="noopener noreferrer" href=""https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories">searching for repositories</a>:</p>
+<ul>
+<li>A plain repository search matches the <strong>name, description and topics</strong>.</li>
+<li><code>in:readme</code> searches README content; besides <code>in:readme</code>, repository content is not searched in repository search.</li>
+<li>Results can be sorted by relevance (default), stars, forks or recently updated, so stars and recent activity matter once you match.</li>
+</ul>
+<p>That makes the About description and topics the highest-leverage fields on GitHub itself.</p>
+<h3>GitHub SEO checklist</h3>
+<p>| Field | What to do | Rule from GitHub docs |<br />
+| Repository name | Include the category word if you can ( x-readme-generator ) | — |<br />
+| About description | Category + outcome + audience in one sentence | Searched by default; used in Google’s title |<br />
+| Website field | Link your docs or landing page | — |<br />
+| Topics | 10–20 exact search terms ( markdown-editor , local-first ) | Max 20; lowercase, numbers, hyphens; ≤50 characters |<br />
+| README first screen | One-line pitch, install command, screenshot or GIF | Shown from .github/ , root, then docs/ ; truncated after 500 KiB |<br />
+| Social preview | Branded 1280×640 image | PNG/JPG/GIF under 1 MB; at least 640×320 |<br />
+| Releases and activity | Ship tagged releases, close issues | Recently updated is a sort option |</p>
+<p>Use the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/tools/github-readme-generator/">free README generator</a> to draft a README with these sections, then edit it by hand.</p>
+<h3>README structure that ranks and converts</h3>
+<p>A README is both a landing page and an SEO page. The structure we used at AFFiNE and recommend in our <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">README best practices checklist</a>:</p>
+<ul>
+<li><strong>H1 + one-line pitch</strong> with the category word (“open-source knowledge base”, not just a slogan).</li>
+<li><strong>Visual proof</strong>: screenshot or GIF above the fold.</li>
+<li><strong>Quick start</strong>: one copy-paste command.</li>
+<li><strong>Features as user outcomes</strong>, each starting with the pain it removes.</li>
+<li><strong>Comparison</strong> (“X vs Notion”): these sections match comparison searches.</li>
+<li><strong>Community and contributing</strong> links.</li>
+</ul>
+<p>For copy-paste examples, see the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README template guide</a>.</p>
+<h3>Off-GitHub signals</h3>
+<p>Google ranks a repository page like any other page, so links and mentions matter:</p>
+<ul>
+<li><strong>Your website and docs</strong> should link to the repository with descriptive anchor text.</li>
+<li><strong>Launch posts</strong> (Product Hunt, Hacker News, DEV) create genuine links and stars at the same time; see the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/">Show HN guide</a>.</li>
+<li><strong>Awesome lists</strong>: submit only where your project genuinely fits, one by one, following each list’s contribution rules.</li>
+</ul>
+<p>Never buy stars or links. GitHub’s Acceptable Use Policies prohibit inauthentic activity such as fake accounts and bought stars, and Google’s spam policies cover link schemes.</p>
+<h3>What this looked like in real launches</h3>
+<p>Two open-source launches I advised show the same pattern in their live READMEs:</p>
+<ul>
+<li><strong>InsForge</strong> (13.4K stars on Dec 8, 2026): the first line under the logo names the category and outcome, “The all-in-one, open-source backend platform for agentic coding”. A demo video sits right under the first heading, and one line asks visitors to star the repo. At launch it reached GitHub Trending and #1 Product of the Day on Product Hunt.</li>
+<li><strong>Hypit</strong> (32.8K stars on Dec 8, 2026): the README opens with “Clone any viral video with AI agents”, followed by Demo and Quickstart links in the first screen. It had 5,181 stars one day after its Sep 15, 2026 launch and 19,901 by day 22, according to archived GitHub pages.</li>
+</ul>
+<p>In both cases the README did the job of a landing page: a visitor from Google or GitHub search could tell what the project does and try it without scrolling.</p>
+<h3>Common mistakes</h3>
+<ul>
+<li>An About line that is only a slogan (“Build the future”) with no category word.</li>
+<li>No topics, or topics that nobody searches (<code>my-project</code>).</li>
+<li>A README that opens with badges and a logo, with no description for several screens.</li>
+<li>Docs and website hosted elsewhere without linking back to the repo.</li>
+<li>Duplicate copies of the project (forks or mirrors) that compete with the main repo in Google.</li>
+</ul>
+<h3>FAQ</h3>
+<p><strong>What is GitHub SEO?</strong> Making a repository easy to find in Google, which shows <code>owner/repo: About description</code>, and in GitHub search, which matches the name, description and topics by default and the README with <code>in:readme</code>.</p>
+<p><strong>Does Google index GitHub repositories?</strong> Yes. Public repository pages appear in Google, usually titled <code>owner/repo: About description</code>.</p>
+<p><strong>How many topics can a GitHub repository have?</strong> Up to 20, using lowercase letters, numbers and hyphens, 50 characters or less each.</p>
+<p><strong>Does the README affect GitHub search?</strong> Only with the <code>in:readme</code> qualifier; default repository search uses the name, description and topics. Google reads the rendered README. Content beyond 500 KiB is truncated on GitHub.</p>
+<p><strong>What size should a GitHub social preview image be?</strong> At least 640×320, ideally 1280×640; PNG, JPG or GIF under 1 MB.</p>
+<h3>Related reading</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">How to Get GitHub Stars: AFFiNE 0→33K Playbook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/03/29/github-readme-best-practices-how-to-write-a-readme-that-gets-stars/">GitHub README Best Practices: 8-Point Checklist</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/blog/2026/04/03/open-source-marketing-the-complete-guide/">Open Source Marketing: The Complete 2026 Guide</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/github-star-growth/">GitHub Star Growth skill</a></li>
+</ul></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/12/08/github-seo/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a></div>
+<div class="pager"><a href="s8-ahrefs-alternatives.html">← Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</a><a href="s8-similarweb-alternatives.html" style="text-align:right">Similarweb Alternatives (2026): 9 Website Traffic Tools Compared by Price and Data Type →</a></div>
+</div></div>
+
+</body>
+</html>

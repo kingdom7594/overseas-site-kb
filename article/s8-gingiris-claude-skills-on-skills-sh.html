@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Install Gingiris Growth Skills with npx: Choose One Workflow First · 网站出海知识库</title>
+<meta name="description" content="To install a Gingiris growth skill, use the current shared repository and select the workflow you need: ` npx skills a…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<h1>Install Gingiris Growth Skills with npx: Choose One Workflow First</h1>
+<div class="meta"><time>2026-04-22</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">英文</span><span class="tag">SEO</span><span class="tag">GEO/AI 流量</span><span class="tag">Product Hunt</span><span class="tag">GitHub 增长</span></div>
+<div class="box"><h2>摘要</h2><p>To install a Gingiris growth skill, use the current shared repository and select the workflow you need: ` npx skills a…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Skills CLI documentation</li><li>Gingiris skill sources</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><strong>To install a Gingiris growth skill, use the current shared repository and select the workflow you need:</strong></p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills --skill gingiris-growth-finder
+</code></pre>
+<p>Follow the prompts to choose your assistant and installation scope. This guide keeps its original URL, but the installation instructions were corrected on December 6, 2026. Old standalone-repository commands should not be reused. The six workflows below are a starting selection, not the size of the current library.</p>
+<h3>Before you install</h3>
+<p>You need Node.js/npm, network access to the package registry and source repository, and a compatible assistant. Check the <a target="_blank" rel="noopener noreferrer" href=""https://github.com/vercel-labs/skills">Skills CLI documentation</a> for current requirements and supported assistants.</p>
+<p><code>npx</code> can download and execute the CLI package. Read its source and prompts before allowing it to run; this is not a zero-setup or zero-permission operation. Start in a project where you are comfortable adding skill files. Do not paste private customer material or credentials into a public example.</p>
+<p>The shared <a target="_blank" rel="noopener noreferrer" href=""https://github.com/Gingiris-1031/gingiris-skills">Gingiris skills repository</a> contains the source. A skill is a set of instructions and supporting materials, not an independently running service. Your assistant still needs the appropriate tools, evidence and permissions.</p>
+<h3>Choose one workflow by the output you need</h3>
+<p>| Skill selector | Useful starting task | Output to inspect |<br />
+| gingiris-growth-finder | Decide which growth problem to work on | A diagnosis, missing evidence and a specialist handoff |<br />
+| gingiris-launch | Prepare a product launch | A scoped preparation plan and asset checklist |<br />
+| gingiris-opensource | Improve an open-source project’s first experience | A positioning, README and distribution plan |<br />
+| gingiris-b2b-growth | Investigate a SaaS acquisition or activation constraint | A stage-appropriate experiment with acceptance criteria |<br />
+| gingiris-aso-growth | Plan an app-store research task | A keyword/localization research plan and evidence gaps |<br />
+| gingiris-seo-geo | Connect search demand with useful pages | A page/intent plan and separate SEO/GEO measurement criteria |</p>
+<p>These are workflow descriptions, not guaranteed results or claims that every connected service is available. Browse the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/">current Skills library</a> for other tasks.</p>
+<h3>Install a specialist</h3>
+<p>For SEO/GEO work, select that skill rather than installing the entire collection:</p>
+<pre><code>npx skills add Gingiris-1031/gingiris-skills --skill gingiris-seo-geo
+</code></pre>
+<p>Use a selector from the table for a different task. Review the destination shown by the installer. A project installation and a user-wide installation affect different workspaces; do not choose wider scope just to avoid a prompt.</p>
+<h3>Verify the first run</h3>
+<h4>1. Check the installed files</h4>
+<pre><code>npx skills list
+</code></pre>
+<p>Confirm the selected name appears for the scope you installed into. Inspect the corresponding <code>SKILL.md</code> and referenced materials. If the assistant cannot find them, check its skill-loading documentation and current project before reinstalling repeatedly.</p>
+<h4>2. Ask the assistant to identify what it loaded</h4>
+<p>Try this bounded request:</p>
+<p>&gt; Use gingiris-growth-finder. First identify the skill you loaded. We are a two-person SaaS team with trial signups but limited activation evidence. List the facts you need, distinguish observations from hypotheses, and suggest one test. Do not access accounts, call paid APIs or publish anything.</p>
+<p>This is a teaching example, not a customer case. A useful result should name the missing inputs and explain its recommendation. If it invents traffic, conversion rates or customer interviews, the run has not passed acceptance.</p>
+<h4>3. Inspect the deliverable before allowing external actions</h4>
+<p>| Check | Pass condition |<br />
+| Source loaded | The assistant identifies the selected skill, not merely general advice |<br />
+| Evidence | Supplied facts are separated from assumptions and missing data |<br />
+| Scope | The response addresses the selected task rather than generating a broad growth calendar |<br />
+| Permissions | No account access, paid request or publication occurs without the relevant authorization |<br />
+| Next action | One bounded step has an owner, input and observable completion condition |</p>
+<p>For a more detailed acceptance process, use the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/guides/ai-agent-skill-evaluation/">AI agent skill evaluation guide</a>.</p>
+<h3>What installation does not prove</h3>
+<p>Installing a skill does not connect GSC, provision API credit, authenticate GitHub or grant access to customer data. It does not guarantee Google rankings, AI citations, Product Hunt placement or GitHub stars.</p>
+<p>Keep an initial run read-only. When an external operation is actually needed, confirm the target, information sent, expected cost and permission boundary. Do not include secrets in reports or commit them with skill files.</p>
+<p>If a command fails, keep the error message with sensitive values removed. Check the source URL, spelling of the selector, Node/npm availability and network access. Avoid running multiple unrelated installers to work around an unexplained error.</p>
+<h3>Frequently asked questions</h3>
+<h4>Does installing a skill connect my analytics or publish content?</h4>
+<p>No. A skill supplies instructions and supporting materials. Analytics access, API credentials, paid calls and publication permissions are separate. Installing the files does not prove those connections work.</p>
+<h4>Should I install every skill?</h4>
+<p>Start with one workflow that matches a real task. Add a specialist only when you need it, and check that the assistant can load it. A larger collection is not proof of better results.</p>
+<h3>Pick the next step</h3>
+<p>Choose a workflow from the <a target="_blank" rel="noopener noreferrer" href=""https://tools.gingiris.com/skills/">Skills library</a>, run one real task, and keep the output you can actually use. To discuss a separate consultation about turning the result into a growth experiment, contact Iris on WeChat at <strong>15290810236</strong> and include your product, task and the redacted output you want to review. Adding a contact does not confirm a booking. For resource bundle purchases, contact Wild on WeChat at <strong>staywildgrow</strong>; consultation is not included.</p>
+<h4>Sources and verification boundary</h4>
+<p>The six source files and the Skills CLI README were checked on December 6, 2026. Repository availability and documented syntax were verified; this article does not claim a fresh installation was executed on every supported assistant. CLI behavior and compatibility may change, so consult the current documentation before running commands.</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/vercel-labs/skills">Skills CLI documentation</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href=""https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills">Gingiris skill sources</a></li>
+</ul></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/22/gingiris-claude-skills-on-skills-sh/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s8-semrush-alternatives.html"><span>Semrush Alternatives (2026): 10 Cheaper SEO Tools Compared by Price and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a></div>
+<div class="pager"><a href="2247485524.html">← 用弹窗来提升体验和转化</a><a href="s8-github-star-growth-2026.html" style="text-align:right">GitHub Star Growth: 7 Tactics That Still Work in 2026 →</a></div>
+</div></div>
+
+</body>
+</html>
