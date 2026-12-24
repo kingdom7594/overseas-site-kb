@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
 <h1>Cloudflare D1、R2、Workers 踩坑复盘：免费额度与限制清单</h1>
-<div class="meta"><time>2026-11-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="meta"><time>2026-11-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">服务器</span><span class="tag">域名邮箱</span><span class="tag">GEO/AI 流量</span></div>
 <div class="box"><h2>摘要</h2><p>我的出海 SaaS 订阅站今年 5 月起全部放在 Cloudflare 上，11 月刚出单，三天内连续出了三类事故：R2 大文件导出连挂 5 次、D1 数据库一天读取额度被跑光两次，其中一次还是我自己查崩的。</p></div>
 <div class="box"><h2>要点</h2><ul><li>R2 导出失败： 第一位海外付费用户导出高清大图压缩包，超过 24 MB 就报错，连着失败 5 次。我发邮件道歉，并补送了 50 积分。</li><li>D1 第一次崩： 11 月 14 日凌晨四点多，每天 500 万行的免费读取额度被跑光，网站停摆，直到早上 8 点额度刷新才恢复。</li><li>D1 第二次崩： 白天刚发布了涉及 45 个文件的优化，晚上九点多又把新一天的额度用光，我在半夜 10 点半花 5 美元升级套餐救火。事后查账单发现，第二次的主因是我自己在另一个终端直接连线上库跑统计查询。</li><li>128 MB 内存上限不变。 单个运行实例的内存是同一节点上同时进来的请求共用的。</li><li>D1 单线程排队和单次调用最多 6 个并发连接不变。 慢查询照样堵死数据库。免费版超额至少会报错提醒，付费版如果不修慢查询，账单会悄悄涨上去。</li><li>单条查询最多 5 段 UNION ALL 不变。 超了直接报错 7500。</li><li>媒体文件表已有 6,152 条历史记录，任务每次都把全部记录从头过一遍，而不是先挑出真正标记了删除的那几条；</li></ul></div>

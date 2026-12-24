@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/ads.html">广告投放</a><a href="../guide.html">新手路线</a></div>
 <h1>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单</h1>
-<div class="meta"><time>2026-08-22</time><span>·</span><a href="../topic/ads.html">广告投放</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="meta"><time>2026-08-22</time><span>·</span><a href="../topic/ads.html">广告投放</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">广告投放</span><span class="tag">转化/留存</span><span class="tag">Google Ads</span><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
 <div class="box"><h2>摘要</h2><p>如果你开通 AdSense 后只做了“开自动广告、贴代码”，可能漏掉了展示规则和隐私同意设置。</p></div>
 <div class="box"><h2>要点</h2><ul><li>读真实的 entrypoint、runtime 和 build 配置，确认脚本从哪里进入、生命周期如何触发。</li><li>做受控的网络时序采样，区分地区、设备、缓存和冷加载条件。</li><li>看 DOM 几何和 data-ad-status。</li><li>最后才看账户报表，把真实 impression 和 revenue 放在最终位置。</li><li>页面初始启动只走一轮，只有真实的 BFCache restore 等恢复场景才刷新。</li><li>在性能预算允许时预加载第一方公共 runtime。</li><li>runtime safety 和 analytics consent 满足后，分析与 Clarity 独立启动，不再等待 ad eligibility。</li></ul></div>

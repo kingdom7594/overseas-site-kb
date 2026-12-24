@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
 <h1>Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结</h1>
-<div class="meta"><time>2026-11-15</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="meta"><time>2026-11-15</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">心态/复盘</span></div>
 <div class="box"><h2>摘要</h2><p>这篇整理我高强度使用谷歌 Antigravity CLI（简称 agy）的调优经验。</p></div>
 <div class="box"><h2>要点</h2><ul><li>382 个无头单次调用，每次都是冷启动</li><li>22 次 5 分钟断流，其中 14 次重试后缓存归零</li><li>碎读文件撑爆 25 万 Token，触发压缩，缓存断档</li><li>在 agy 内审稿，调用原生的 gemini-reviewer 只读子代理</li><li>外部工具和脚本走官方 GEMINI_API_KEY，与本地 agy 登录态完全隔离</li><li>我开通 Ultra 后，把所有后台无头调用的口子都堵上了</li><li>给快搜 MCP 加“跨文件批量替换”的写工具：被 Codex 判为 P0 否决。</li></ul></div>

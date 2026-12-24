@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
 <h1>本地部署 Qwen3.8-27B：Ollama 太慢，改用 llama.cpp</h1>
-<div class="meta"><time>2026-08-25</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="meta"><time>2026-08-25</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">AI 工具</span></div>
 <div class="box"><h2>摘要</h2><p>这篇记录我在 Windows 电脑上本地部署 Qwen3.8-27B 开源模型的全过程。</p></div>
 <div class="box"><h2>要点</h2><ul><li>模型名称是 Qwen/Qwen3.8-27B，27B 稠密模型，64 层</li><li>原生支持文字、图片和视频，原生上下文 262,144 tokens，可通过 YaRN 扩展到 100 万 tokens</li><li>Apache 2.0 许可，支持 Transformers、vLLM、SGLang、llama.cpp、Ollama、LM Studio 等</li><li>原始 BF16 权重约 53.8GB，适合内存混合加载但速度低；3 到 4 bit 量化最适合这台硬件</li><li>上下文 32768</li><li>CPU/GPU 占比 49% / 51%</li><li>显存占用约 15.8GB，系统内存占用约 63.4GB</li></ul></div>

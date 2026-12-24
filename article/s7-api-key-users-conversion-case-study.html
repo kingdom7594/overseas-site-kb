@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a></div>
 <h1>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</h1>
-<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">产品与定价</span><span class="tag">服务器</span><span class="tag">Stripe</span><span class="tag">订阅/付费</span><span class="tag">AI 工具</span></div>
 <div class="box"><h2>摘要</h2><p>这篇复盘一个出海 AI 生图 SaaS 的第一笔 20 美元积分包订单。</p></div>
 <div class="box"><h2>要点</h2><ul><li>从必应搜索进入首页，43 秒内用 Google 一键登录完成注册；</li><li>注册后不到 2 分钟，进入 Integrations 页面，创建了一把带写权限的 API Key；</li><li>约 9 分钟后，他的 AI 客户端通过 MCP 连上服务端，先调用 get_account 查询余额和报价；</li><li>接着让 AI 生成了 4 张候选图，还没跑任何一张高画质成品，就进入账单页停留 71 秒，跳过 5 美元包和月付订阅，用 Stripe Link 不到 90 秒买下 20 美元、450 积分的包。</li><li>第一笔 12 美元月付的用户是先付费、后建 API Key，所以不是“建了 Key 就会付费”，更像是愿意折腾 API 的人本来就是最认真的用户；</li><li>7 人是很小的样本，我不会据此下结论，比如必应渠道很强或 20 美元包很好卖。但 7 人里有 5 人付费，这群人值得重点关注。</li><li>4 张候选图花了 4 分（受 2 并发限制，默认 4 张候选被拆成 2+2 两轮）；</li></ul></div>
