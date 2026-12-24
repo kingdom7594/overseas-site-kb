@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>stripe 测试续费逻辑小技巧</h1>
+
 <div class="meta"><time>2025-12-02</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span></div>
+
 <div class="box"><h2>摘要</h2><p>分享一个测试stripe 续费逻辑的小技巧。</p></div>
 <div class="box"><h2>要点</h2><ul><li>背景是我有个用户自动续费了，发现用户续费了，但是积分没有到账，修改了这个问题，但是这种场景很难测试。</li><li>没想到stripe的订阅时间，可以是一天，这样的话就可以自己设置一个一天的订阅，然后测试自动续费了，看到时候第二天续费订阅的时候，积分是否到账。</li><li>如果是某些webhook 事件失败了，还可以在stripe的开发后台里面的webhook 重试一下</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>分享一个测试stripe 续费逻辑的小技巧。</p>

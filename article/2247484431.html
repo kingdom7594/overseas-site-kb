@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>多语言自动检测提醒</h1>
+
 <div class="meta"><time>2025-11-18</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">SEO</span></div>
+
 <div class="box"><h2>摘要</h2><p>我们可能网站辛辛苦苦适配了多语言，但是并没有自动识别，需要用户手动切换多语言，这个其实是可能影响转化率的。</p></div>
 <div class="box"><h2>要点</h2><ul><li>试想一下，如果你打开一个网站，是你完全不熟悉的语言，你是不是可能很快就关掉了网站，而不是自己手动去切换多语言，之前我的表情包网站就是这样，我默认是英文的，用户基…</li><li>所以我们可以基于用户的ip去给用户一个提示，我看到你的国家是 xx 是否切换为 xx</li><li>实现起来也是很简单</li><li>在服务端请求ipapi.co/json、ipinfo.io/json 之类的接口（有一定的免费额度），拿到用户的国家代码，展示对应的提醒。</li><li>如果用户之前切换过多语言，可以前端记录用户选择，后续就以用户选择的语音为准。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>我们可能网站辛辛苦苦适配了多语言，但是并没有自动识别，需要用户手动切换多语言，这个其实是可能影响转化率的。</p>

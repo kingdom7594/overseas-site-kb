@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Claude Code 使用经验：规则文件、记忆、省额度与交叉评审实战</h1>
+
 <div class="meta"><time>2026-11-09</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">Google Ads</span><span class="tag">AI 工具</span></div>
+
 <div class="box"><h2>摘要</h2><p>这篇整理的是我把 Claude Code 用顺手的几条经验：全局规则文件、项目记忆、分级委派省额度、技能、交叉评审，外加 Windows 上踩过的五个坑。</p></div>
 <div class="box"><h2>要点</h2><ul><li>它自己做到底的：读代码、改代码、跑测试、构建、排查报错、失败重试。这些本地可恢复的事，不要做到一半来问“要不要继续”。</li><li>必须先问我的：提交、推送、部署、花钱、可能删掉真实数据、需要我做产品决策的。</li><li>先说结论，再说过程。 干完活第一句话告诉我“做成了什么”或“发现了什么”，不要先写一大段思考过程。</li><li>我说的范围就是授权。 让它修页面，就修到能用为止。普通报错、测试失败、网络超时自己想办法，别动不动停下来汇报。</li><li>按请求的范围交付，不悄悄扩大，也不悄悄缩小。 我原本打算分一周慢慢往首页加徽章，结果 AI 一次加了 30 个，随后谷歌给了我一记暴击。当然是我没把范围交代死。范围一定要写死，不然 AI 的执行力会反过来坑你。</li><li>外部事实查一手来源。 平台规则、模型价格这类会变的东西，必须查官方最新说法并给可复核的链接，查不到就说查不到。</li><li>修 bug 先复现、找根因，再做最小修复。 汇报时把已验证、未验证和剩余风险分开写。我最怕“已修复”，结果根本没测。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>这篇整理的是我把 Claude Code 用顺手的几条经验：全局规则文件、项目记忆、分级委派省额度、技能、交叉评审，外加 Windows 上踩过的五个坑。不讲安装和基础命令，那些官方文档写得更好。每条规矩都是翻车之后补上的，大家按需取用。</p>

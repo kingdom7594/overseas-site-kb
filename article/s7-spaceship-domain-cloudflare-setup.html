@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Spaceship 买域名并绑定 Cloudflare：新手保姆级步骤</h1>
+
 <div class="meta"><time>2026-05-07</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span><span class="tag">服务器</span></div>
+
 <div class="box"><h2>摘要</h2><p>买好域名之后怎么绑定到 Cloudflare，是不少新手遇到的第一道门槛。</p></div>
 <div class="box"><h2>要点</h2><ul><li>在 Cloudflare 添加域名。</li><li>拿到 Cloudflare 分配的 Name Server。</li><li>回到 Spaceship，把名称服务器改成 Cloudflare 的。</li><li>登录 Cloudflare 仪表盘（dash.cloudflare.com）。</li><li>点击左侧的 Add a domain（添加域）按钮。</li><li>输入你在 Spaceship 刚注册好的域名，点击 Continue。</li><li>选择套餐，直接选最下面的 Free（免费）套餐，继续。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>买好域名之后怎么绑定到 Cloudflare，是不少新手遇到的第一道门槛。我的做法是：在 Spaceship 买域名，在 Cloudflare 添加这个域名并选 Free 套餐，拿到两个 Name Server，再回到 Spaceship 把名称服务器改成 Custom DNS，等几分钟 DNS 生效即可。以下流程截至 2026 年 5 月，界面以实际页面为准。</p>

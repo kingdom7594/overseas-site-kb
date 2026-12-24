@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>多个 AI 编程助手怎么配合：主次分工、任务包与交叉评审</h1>
+
 <div class="meta"><time>2026-11-20</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">Discord</span><span class="tag">AI 工具</span></div>
+
 <div class="box"><h2>摘要</h2><p>多个 AI 配合做事，最关键的是先定主次，再把规则一条条写下来：一件事只有一个主 Agent，交给外援的活写成自包含的任务包，重要改动让另一家模型只读评审。</p></div>
 <div class="box"><h2>要点</h2><ul><li>子代理说“测试通过”却没写跑了几个，其实可能一个都没跑，于是补了“汇报必须带测试数”。</li><li>额度被两次用光，于是补了“分级委派”。</li><li>AI 自己写自己审什么问题都看不出，于是补了“交叉评审”。</li><li>第一层：只用一家，怎么在一家内部分工；</li><li>第二层：有两三家，怎么让它们互相配合。</li><li>Opus：理解需求、出方案、写任务包、看改动、最后验收；</li><li>Sonnet：照着任务包写代码、修 bug、写测试；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>多个 AI 配合做事，最关键的是先定主次，再把规则一条条写下来：一件事只有一个主 Agent，交给外援的活写成自包含的任务包，重要改动让另一家模型只读评审。这篇是我日常使用 Claude Code、Codex、Antigravity 三家混用的做法，适合我的不一定适合你，请按自己的情况调整。</p>

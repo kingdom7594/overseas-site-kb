@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>年度会员为啥没给积分</h1>
+
 <div class="meta"><time>2026-03-16</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">产品与定价</span><span class="tag">SEO</span><span class="tag">订阅/付费</span></div>
+
 <div class="box"><h2>摘要</h2><p>今天来分享一下我年度会员没给积分的坑，我是1月份第一次出了年度会员，2月休息了一个月，在应该给用户赠送积分的时候，去看了一下，没有自动赠送，当时休息就手动赠送，打算后面修复一下。</p></div>
 <div class="box"><h2>要点</h2><ul><li>今天来分享一下我年度会员没给积分的坑，我是1月份第一次出了年度会员，2月休息了一个月，在应该给用户赠送积分的时候，去看了一下，没有自动赠送，当时休息就手动赠送…</li><li>这个问题其实就是自己没有设置每日定时任务，每天就没有触发积分的发放逻辑（积分过期逻辑也是类似的），其实在mksaas 的定时任务里面也写的很清楚，但是这部分以为…</li><li>那么怎么处理这个问题？</li><li>在ADVANCED 配置上请求凭证，设置一个账号密码，后续定时请求会带上这个账号密码，你的接口可以验证账号密码，避免任何人都可以请求你的积分发放接口。</li><li>在环境变量里面配置上 CRON_JOBS_USERNAME，CRON_JOBS_PASSWORD 就是第4步设置的账号密码，这个mksaas 预设的环境变量…</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>今天来分享一下我年度会员没给积分的坑，我是1月份第一次出了年度会员，2月休息了一个月，在应该给用户赠送积分的时候，去看了一下，没有自动赠送，当时休息就手动赠送，打算后面修复一下。结果一忙，给忘了，直到今天有用户告诉我他没有收到积分，我到后台一看，已经3个年费会员没给积分了，然后赶快修复了这个问题。</p>

@@ -10,11 +10,13 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped</h1>
+<p class="zh-title">200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug</p>
 <div class="meta"><time>2026-04-29</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">SaaS/产品</span></div>
-<div class="box"><h2>摘要</h2><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapto…</p></div>
+<div class="box"><h2>中文导读</h2><p>给 SaaS 接入远程 MCP server 的实现过程与踩坑。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Gingiris 出海增长 Blog），中文标题与导读为编译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="box"><h2>英文摘要</h2><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapto…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Use FastMCP’s streamable_http_app() to mount an MCP HTTP transport</li><li>Wrap with a Starlette middleware that grabs Authorization: Bearer headers into a ContextVar</li><li>Mount it at /mcp on the existing FastAPI app</li><li>5 tools, each calling the same internal logic the HTTP API uses</li><li>Product Hunt Launch Checklist 2026</li><li>After Product Hunt Launch: 7 Ways to Keep Momentum</li><li>How to Pick a Product Hunt Hunter (7 Criteria)</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the laptop, watching a <code>curl</code> command return <code>HTTP 405 Method Not Allowed</code> from <code>https://www.anyrival.com/mcp</code> — the endpoint I’d just shipped 90 seconds ago.</p>
 <p>The MCP integration was supposed to be the thing that let our 39-user-deep SaaS punch above its weight. Adding <code>https://www.anyrival.com/mcp</code> to a Claude Desktop config and getting a structured competitor report inside the agent context — that’s the kind of feature that gets you onto Smithery, into directories, and into the hands of the AI builders who don’t want to context-switch out of their editor.</p>

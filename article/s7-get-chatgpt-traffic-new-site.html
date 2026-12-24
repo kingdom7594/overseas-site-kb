@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</h1>
+
 <div class="meta"><time>2026-12-16</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">SEO</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+
 <div class="box"><h2>摘要</h2><p>GEO（让 ChatGPT 这类 AI 搜索推荐你的网站）没有“加个文件就必爆”的做法，里面确实有运气成分，但有一套顺序可以照着做：先放行爬虫，再主动提交索引，把页面写成能被直接引用的答案，补站外背书，修好归因，最后把进来的流量接住。</p></div>
 <div class="box"><h2>要点</h2><ul><li>状态码全部是 200。本机冒充 UA 只是初步信号，有的 CDN 会按 IP 校验官方爬虫，遇到 403 就去 Cloudflare 的 Security Events 看命中了哪条规则；</li><li>原始源码里能直接搜到核心功能、套餐价格和正文，去掉标签后正文最好不少于 800 字符。</li><li>GSC 和 Bing Webmaster Tools 都绑定，提交完整的 sitemap.xml；</li><li>接入 IndexNow，key 文件放站点根目录，把推送写进发布脚本，每次上新页或改核心页，部署完推一次；</li><li>一周后去 Bing Webmaster 查看，如果页面全卡在“已发现但未爬网”，就用每天的手动提交配额，把首页、定价页、对比页、核心工具页分批推一遍。</li><li>竞品替代页和对比页，如 /compare/竞品A-alternative/、/compare/竞品A-vs-竞品B/、/compare/best-xx-tools/。</li><li>单一痛点页和免费小工具页。把用户工作流里最烦的一小步拆出来单独做成页面。我后台数据里，免费资源页的会话量甚至比首页还多；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>GEO（让 ChatGPT 这类 AI 搜索推荐你的网站）没有“加个文件就必爆”的做法，里面确实有运气成分，但有一套顺序可以照着做：先放行爬虫，再主动提交索引，把页面写成能被直接引用的答案，补站外背书，修好归因，最后把进来的流量接住。</p>

@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Google Analysis 事件上报</h1>
+
 <div class="meta"><time>2025-11-24</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">数据分析</span></div>
+
 <div class="box"><h2>摘要</h2><p>今天分享一下，Google Analysis 自定义收集事件，收集到的事件，可以在报告-&gt;查看用户互动度和留存率 -&gt; 事件 里面查看。</p></div>
 <div class="box"><h2>要点</h2><ul><li>官方文档：<a href="https://support.google.com/analytics/answer/9234069?hl=zh-Hans&amp;ref_topic=13367566&amp;sjid=11941205814201191673-NC" target="_blank" rel="noopener noreferrer">https://support.google.com/analytics/answer/9234069?hl=zh-Hans&amp;ref_topic=13367566&amp;sjid=11941205814201191673-NC</a></li><li>上报后，方便分析自己产品的一些情况。</li><li>收集事件，其实就是在前端调用gtag，传递一些参数即可。</li><li>` gtag(&#x27;event&#x27;, &#x27;&lt;event_name&gt;&#x27;, {// 推荐参数（GA4 内置支持）value: 99.99, // 事件价值currency:…</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>今天分享一下，Google Analysis 自定义收集事件，收集到的事件，可以在报告-&gt;查看用户互动度和留存率 -&gt; 事件 里面查看。</p>

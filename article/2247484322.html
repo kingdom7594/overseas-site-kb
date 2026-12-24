@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>如何配置子域名</h1>
+
 <div class="meta"><time>2025-11-04</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span></div>
+
 <div class="box"><h2>摘要</h2><p>今天分享如何配置子域名。主要就是DNS配置一下CNAME（指向目标域名）或者 A（指向 IP）或者R2 （存储），和主域名配置大差不差。区别就是要子域名的名称。</p></div>
 <div class="box"><h2>要点</h2><ul><li>类型：CNAME</li><li>名称：wan25</li><li>内容：xxx.vercel.app</li><li>分工清晰 比如：blog.xxx.com 写文章，api.xxx.com 放接口，cdn.xxx.com 放存储；</li><li>SEO 独立：主站做品牌，子域名做工具/长尾词；</li><li>安全隔离：出问题只影响子域，不拖主站；他们之间也是不同项目，比如你可以直接把博客放到github的静态页面</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>今天分享如何配置子域名。主要就是DNS配置一下CNAME（指向目标域名）或者 A（指向 IP）或者R2 （存储），和主域名配置大差不差。区别就是要子域名的名称。</p>

@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理</h1>
+
 <div class="meta"><time>2026-12-10</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">服务器</span><span class="tag">定价</span><span class="tag">AI 工具</span></div>
+
 <div class="box"><h2>摘要</h2><p>这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色差…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Gemini 网页端新绘图工作台（gemini.google.com/image）：直接走订阅额度，自带「提示词 / 调整风格 / 选择 / 调整大小 / 清除」五个编辑工具，还支持选「图片 / GIF」格式。</li><li>AI Studio Playground 每日内置配额：AI Pro 和 AI Ultra 都自带 gemini-nano-banana-3 的每日配额，按天重置，前提是不要绑定 API Key。</li><li>每月 API 赠金：AI Pro 送 $10/月，AI Ultra 送 $40/月（5x）或 $100/月（20x），有效期 12 个月，用于外部代码调 API。</li><li>纯透明区域占 65.77%，不透明主体占 31.30%，半透明抗锯齿边缘占 2.93%；</li><li>半透明边缘像素里亮度高于 220 的“白边高光像素”只占 1.78%，在黑底和品红底上几乎看不到杂色白边，龙须、披风末端和马尾细丝都切得干净。</li><li>左下角“高举蓄力”格里，戟头方向翻到了左边；</li><li>右下角“横扫挥戟”幅度太保守，与待机姿势拉不开打击感；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色差、轮廓对齐和叠回误差。结论是，它没有“干掉 Photoshop”，但原生透明底、图层分解、法线贴图和深度图已经把 AI 生图推进到“半成品工程资产”的门槛；动作精灵表、严苛品牌色和复杂海报拆层仍要靠程序或人工兜底。</p>

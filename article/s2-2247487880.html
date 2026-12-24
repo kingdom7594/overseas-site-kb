@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</h1>
+
 <div class="meta"><time>2026-12-03</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span></div>
+
 <div class="box"><h2>摘要</h2><p>昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。</p></div>
 <div class="box"><h2>要点</h2><ul><li>涉及我自己站点的域名、ID 和配置，我都隐去了；</li><li>适合我的，不一定适合你们，挑用得上的参考就行。</li><li>Transaction pooler，6543 端口：线上运行时查询用；</li><li>Session pooler，5432 端口：构建时建表、跑数据库迁移用。</li><li>Cloudflare 那边关掉小黄云，选 DNS only。绑好之后我在上海测，加载 script.js 只要 0.77 秒；</li><li>子域名里别带 umami、stats、analytics 这类词，AdGuard、EasyPrivacy 这些拦截规则专门盯着它们。随便起个短的就行，比如 m.你的域名.com。</li><li>经过 Worker 中转之后，为了保住访客的真实国家，我把 CF-Connecting-IP 塞进了 payload.ip；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。</p>

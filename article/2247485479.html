@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>clarity API获取分析网站数据</h1>
+
 <div class="meta"><time>2026-04-15</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">服务器</span><span class="tag">数据分析</span></div>
+
 <div class="box"><h2>摘要</h2><p>今天分享一个clarity 的API，初期看了clarity 录屏，优化网站体验后，我们其实是需要追踪网站的数据的，但是可能没有那么多时间去看，这个时候就可以用到Data Export API，可以把Clarity 后台的数据的直接获取…</p></div>
 <div class="box"><h2>要点</h2><ul><li>文档地址：<a href="https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-data-export-api" target="_blank" rel="noopener noreferrer">https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-data-export-api</a></li><li>今天分享一个clarity 的API，初期看了clarity 录屏，优化网站体验后，我们其实是需要追踪网站的数据的，但是可能没有那么多时间去看，这个时候就可以用…</li><li>首先在 Clarity 后台 setting-&gt; data export 生成一个 API Token，然后复制保存好这个token, 它只会显示一次</li><li>然后参考官方文档的接口请求示例，复制curl 请求示例，token 需要换成上面创建的token ，之后让AI 去获取对应的数据，拿到这些数据可以去做你想要的分…</li><li>` curl --location &#x27;<a href="https://www.clarity.ms/export-data/api/v1/project-live-insigh…" target="_blank" rel="noopener noreferrer">https://www.clarity.ms/export-data/api/v1/project-live-insigh…</a></li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>今天分享一个clarity 的API，初期看了clarity 录屏，优化网站体验后，我们其实是需要追踪网站的数据的，但是可能没有那么多时间去看，这个时候就可以用到Data Export API，可以把Clarity 后台的数据的直接获取到，可以转存到自己的后端数据库，或者本地结合AI分析，帮你快速完成每日用户行为分析。</p>

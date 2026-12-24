@@ -18,6 +18,7 @@
 - 全部目录（主题导航 + 每篇摘要 + 原文链接）：https://kingdom7594.github.io/overseas-site-kb/INDEX.md
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
 - 工具库（201 个出海增长工具，整理自 Gingiris tools.gingiris.com）：https://kingdom7594.github.io/overseas-site-kb/tools.html
+- 增长博客列表（Gingiris 出海增长 Blog 75 篇英文长文，支持中文/English 浏览）：https://kingdom7594.github.io/overseas-site-kb/blog.html
 - 主题页：`https://kingdom7594.github.io/overseas-site-kb/topic/<slug>.html`
   主题 slug：`demand` 需求与选品 · `seo` SEO · `backlink` 外链 · `traffic` 流量与社媒 · `ads` 广告投放 · `payment` 支付与收款 · `product` 产品与定价 · `build` 建站与开发 · `data` 数据分析 · `cases` 案例与复盘 · `misc` 工具·心态·公告
 - 文章页（摘要 + 要点 + 全文 + 原文链接）：`https://kingdom7594.github.io/overseas-site-kb/article/<id>.html`

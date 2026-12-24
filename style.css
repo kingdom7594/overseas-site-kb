@@ -125,3 +125,16 @@ footer{border-top:1px solid var(--line);margin-top:20px;padding:22px 0 40px;colo
 .tools-hero h1{font-size:30px}
 .toolnote{font-size:12.5px;color:var(--muted);line-height:1.8;margin:8px 0 0}
 @media(max-width:820px){.toolslayout{grid-template-columns:1fr}.toolnav{position:static;display:flex;flex-wrap:wrap;gap:4px;padding:8px;max-height:none}.toolnav .catbtn{width:auto;padding:5px 10px}.toolnav .n{margin-left:5px}}
+.langswitch{display:flex;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);flex:0 0 auto}
+.langbtn{border:0;background:none;color:var(--muted);font:inherit;font-size:13.5px;padding:11px 16px;cursor:pointer}
+.langbtn.on{background:var(--accent);color:#fff;font-weight:650}
+@media (prefers-color-scheme:dark){.langbtn.on{color:#08201d}}
+.bcard{display:flex;flex-direction:column;gap:7px}
+.bcard .btitle{color:inherit}
+.bcard .btitle:hover{text-decoration:none;color:var(--accent)}
+.bcard h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:650}
+.bcard .tsub{font-size:12.5px;color:var(--muted);line-height:1.5}
+.bcard .bfoot{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;margin-top:2px;padding-top:4px;border-top:1px dashed var(--line)}
+.bcard .bfoot a{color:var(--accent)}
+.zh-title{font-size:16.5px;color:var(--muted);margin:-2px 0 10px;font-weight:500;line-height:1.6}
+h1 .h1sub{display:inline-block;font-size:16px;font-weight:500;color:var(--muted);margin-left:8px;vertical-align:middle}

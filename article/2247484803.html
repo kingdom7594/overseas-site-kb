@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>stripe 收款设置，避免不必要的损耗</h1>
+
 <div class="meta"><time>2026-01-02</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span><span class="tag">收款/提现</span></div>
+
 <div class="box"><h2>摘要</h2><p>起因是我昨天偶然发现，stripe 费用那里的扣费，有一笔货币兑换费用，因为我收款是用港币收款的，但用户支付的是美元，这个费用是2%。</p></div>
 <div class="box"><h2>要点</h2><ul><li>我就调整了一下收款的类型，改成了美元收款。</li><li>右上角设置，选择商家，银行账号与货币，添加结算货币。</li><li>而且我之前购买美元产品，也都是用的这个账号，所以那里也就有货币的转化费用，现在直接美元购买，相当于少了2次磨损了。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>起因是我昨天偶然发现，stripe 费用那里的扣费，有一笔货币兑换费用，因为我收款是用港币收款的，但用户支付的是美元，这个费用是2%。</p>

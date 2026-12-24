@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>cloudflare 自动化部署</h1>
+
 <div class="meta"><time>2026-06-01</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
+
 <div class="box"><h2>摘要</h2><p>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。</p></div>
 <div class="box"><h2>要点</h2><ul><li>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么…</li><li>核心点就是cloudflare 的 CLI，只需要你配置上对应的密钥就可以实现这些能力</li><li>D1 数据库</li><li>wrangler d1 create my-db # 创建数据库</li><li>R2 存储桶</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。</p>

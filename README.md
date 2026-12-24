@@ -14,6 +14,7 @@
 - 在线访问：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
 - 出海增长工具库（201 个工具，整理自 Gingiris）：https://kingdom7594.github.io/overseas-site-kb/tools.html
+- 出海增长博客（Gingiris 出海增长 Blog 75 篇英文长文，中英文双语浏览）：https://kingdom7594.github.io/overseas-site-kb/blog.html
 - Agent 使用说明：https://kingdom7594.github.io/overseas-site-kb/agent-guide.md
 - 全量目录：https://kingdom7594.github.io/overseas-site-kb/INDEX.md
 

@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘</h1>
+
 <div class="meta"><time>2026-11-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+
 <div class="box"><h2>摘要</h2><p>前两天刚跟大家报喜，手头的出海 SaaS 订阅站终于连出两单——第一单 12 刀来自 ChatGPT，第二单 29 刀来自谷歌搜索。昨天周日，我又顺手把折腾了好久的多 Agent 工作台 Shoal 开源了。</p></div>
 <div class="box"><h2>要点</h2><ul><li>第一位海外付费用户来网站打包导出高清大图，压缩包刚超过 24 MB 就一直报错，连着失败了 5 次。最后我赶紧发邮件道歉，又补送了 50 积分才把人家安抚好；</li><li>紧接着 11 月 14 号那天，数据库一天之内连崩了两次：第一次是凌晨四点多，把每天 500 万行的免费读取额度跑光了，网站直接罢工，干熬到早上 8 点刷新额度才恢复；结果白天刚让 AI 改完 45 个文件发上去，晚上九点多又把新一天的额度…</li><li>更难绷的是，事后拉出后台账单一查第二次崩库的原因，小丑竟是我自己——当时我在另一个终端窗口里做数据复盘，图省事直接连着线上数据库跑了几条统计查询，生生把额度给查没了 Orz。</li><li>Pages / Static Assets 是店门口的菜单册：网页 HTML、样式表、前端脚本和小图标全放这儿，看多少次都不花钱，加载也快，但它只管展示静态内容，不干复杂逻辑。</li><li>Workers 是站在全球各地门口接单的服务员：不用提前开机预热，随叫随到。但他只适合干点传话、验身份、记笔账的轻活——免费版每次接单干活的 CPU 时间只有 10 毫秒，单实例一共也就 128 MB 内存。</li><li>D1 是收银台上的单线程记账本：本质上是一个云端单线程 SQLite 小数据库。查某笔订单、扣个用户积分特别稳；但因为同一时刻只有一个账房先生在翻本子，但凡有条慢查询逼着他把几万页账本从头翻到尾，后面排队的正常用户就全得干等着。</li><li>R2 是免过路费的后院大冷库：专门存用户上传的大图、生成的视频和打包好的 ZIP 压缩包。它最大的好处是免出站流量费，哪怕哪天海外用户猛下几百 G 的文件，也不用担心一觉醒来收到天价流量账单。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>前两天刚跟大家报喜，手头的出海 SaaS 订阅站终于连出两单——第一单 12 刀来自 ChatGPT，第二单 29 刀来自谷歌搜索。昨天周日，我又顺手把折腾了好久的多 Agent 工作台 Shoal 开源了。</p>

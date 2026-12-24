@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案</h1>
+
 <div class="meta"><time>2026-11-22</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
 <div class="tags"><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span><span class="tag">服务器</span></div>
+
 <div class="box"><h2>摘要</h2><p>我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。首单复盘里的漏斗、转化率、各渠道出单数，都是这套东西跑出来的。</p></div>
 <div class="box"><h2>要点</h2><ul><li>GA4：看渠道、做漏斗探索，还能关联 GSC；</li><li>Clarity：看录屏回放和热力图，用户到底在页面上干了啥一看便知；</li><li>Umami：不种 Cookie，不用弹同意横幅也能统计，拿来兜底。</li><li>只在线上正式域名加载。本地开发、预发环境一律不加载，不然自己调试的数据全混进去。</li><li>分享页、管理后台，以及地址里带登录验证码、邀请 token 的页面，不加载任何统计，免得 token 随页面地址发给第三方。</li><li>Cookie 同意。欧洲经济区、英国、瑞士的访客要先在横幅上点同意，GA4 和 Clarity 才启动；其他地区默认启动，但浏览器带了 GPC（全局隐私控制）信号的不启动。Umami 不种 Cookie，一直开着。</li><li>访客还没选择时事件先排队，同意后补发，拒绝则直接丢掉。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。首单复盘里的漏斗、转化率、各渠道出单数，都是这套东西跑出来的。</p>

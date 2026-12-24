@@ -10,10 +10,12 @@
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>创建一个claude skill 减少重复操作</h1>
+
 <div class="meta"><time>2026-01-04</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span></div>
+
 <div class="box"><h2>摘要</h2><p>这个skill 是我开发过程中，比较常见的操作，就是网页上需要图片，我需要自己手动去使用nano banana 去生成网页所需要的图，挺耗费时间的。现在有了skill ，这部分工作也可以让claude code 自己去完成了。</p></div>
 <div class="box"><h2>要点</h2><ul><li>来看看是怎么创建吧</li><li>常规是需要在claude.ai 里面 的头像-&gt;setting-&gt;capabilities-&gt;skills 把skill creator 打开，然后让cc使用s…</li><li>就需要手动去把skill creator从github 下载下来放到对应的配置文件目录下，如果不知道目录，可以问一下cc ，我的是在用户主目录的.claude/…</li><li>之后就可以正常创建skill 了，描述你的需求即可。</li><li>因为需要调用api 需要知道如何调用，我就把kie 的文档也提供给它了。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>这个skill 是我开发过程中，比较常见的操作，就是网页上需要图片，我需要自己手动去使用nano banana 去生成网页所需要的图，挺耗费时间的。现在有了skill ，这部分工作也可以让claude code 自己去完成了。</p>
