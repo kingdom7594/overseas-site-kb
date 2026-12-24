@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 帮你查看分析网站数据 · 网站出海知识库</title>
+<meta name="description" content="今天分享使用google analysis mcp 让AI帮你分析网站数据，直接问AI你的网站数据，不用再用找各个入口去苦逼的分享网站数据了。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a></div>
+<h1>AI 帮你查看分析网站数据</h1>
+<div class="meta"><time>2026-03-04</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>今天分享使用google analysis mcp 让AI帮你分析网站数据，直接问AI你的网站数据，不用再用找各个入口去苦逼的分享网站数据了。</p></div>
+<div class="box"><h2>要点</h2><ul><li><a href="https://console.cloud.google.com/auth/overview" target="_blank" rel="noopener noreferrer">https://console.cloud.google.com/auth/overview</a></li><li>参考 <a href="http://cloud.google.com/sdk/docs/install" target="_blank" rel="noopener noreferrer">http://cloud.google.com/sdk/docs/install</a> 查看自己系统的安装方式，我的MAC 操作是 下载压缩包，解压 cd 到解压的google-cloud-sdk 目录。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>今天分享使用google analysis mcp 让AI帮你分析网站数据，直接问AI你的网站数据，不用再用找各个入口去苦逼的分享网站数据了。 官方使用文档：https://github.com/googleanalytics/google-analytics-mcp</p>
+<h3>python 环境</h3>
+<p>首先是需要有基本的pyhton 环境，并且python 版本是要求大于3.10的，大家需要检查或者安装一下python 然后需要安装一下pipx，可以参考文档 https://pipx.pypa.io/stable/#install-pipx</p>
+<p>运行pipx run cowsay -t moooooo, 出现下面图片就说明，环境是OK的</p>
+<h3>Google Cloud 配置</h3>
+<p>启用 Google Analytics Data API 和 Google Analytics Admin API ，点击下面2个点击，点击启用即可 https://console.cloud.google.com/apis/library/analyticsadmin.googleapis.com https://console.cloud.google.com/apis/library/analyticsdata.googleapis.com</p>
+<p>在 auth 页面（打开下面地址）选择客户端，创建一个客户端获取密钥，并且下载对应的json</p>
+<p>https://console.cloud.google.com/auth/overview</p>
+<h3>安装gcloud cli</h3>
+<p>参考 http://cloud.google.com/sdk/docs/install 查看自己系统的安装方式，我的MAC 操作是 下载压缩包，解压 cd 到解压的google-cloud-sdk 目录。终端运行./install.sh 然后一直回车确定</p>
+<p>执行命令，YOUR_CLIENT_JSON_FILE换成前面下载的 json 的完全路径</p>
+<pre><code>gcloud auth application-default login \  --scopes https://www.googleapis.com/auth/analytics.readonly,https://www.googleapis.com/auth/cloud-platform \  --client-id-file=YOUR_CLIENT_JSON_FILE
+</code></pre>
+<p>执行后，就会打开网页让你进行Google登录确认。登录后，终端会返回一个路径，这个时候要复制这个路径，配置mcp 的时候需要用到</p>
+<h3>配置mcp</h3>
+<p>在你mcp的配置文件夹里面，加上下面analysis-mcp的配置, 替换里面的环境变量， PATH_TO_CREDENTIALS_JSON 是上一步登录后的复制的路径， YOUR_PROJECT_ID可以到之前下载的 json 里面找到 project_id</p>
+<pre><code>{  &quot;mcpServers&quot;: {    &quot;analytics-mcp&quot;: {      &quot;command&quot;: &quot;pipx&quot;,      &quot;args&quot;: [        &quot;run&quot;,        &quot;analytics-mcp&quot;      ],      &quot;env&quot;: {        &quot;GOOGLE_APPLICATION_CREDENTIALS&quot;: &quot;PATH_TO_CREDENTIALS_JSON&quot;,        &quot;GOOGLE_PROJECT_ID&quot;: &quot;YOUR_PROJECT_ID&quot;      }    }  }}
+</code></pre>
+<p>配置完成后，你就可以像老板一样问AI 你网站的情况了</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485106&amp;idx=1&amp;sn=efb8bae854c9f6bf9b84ad6f4c98ac38&amp;chksm=c28d22e9f5faabffe6ba1fd3ac25065857cdc974a15e050fdab22930e1ec7322c856b22296ed#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="2247485849.html"><span>通过 gsc api，让AI帮你分析数据</span><time>2026-06-03</time></a><a class="rel" href="2247485824.html"><span>clarity 看AI访问引用情况</span><time>2026-05-30</time></a><a class="rel" href="2247485668.html"><span>计算网站的获客成本</span><time>2026-05-10</time></a><a class="rel" href="2247485479.html"><span>clarity API获取分析网站数据</span><time>2026-04-15</time></a><a class="rel" href="2247485270.html"><span></span><time>2026-03-22</time></a><a class="rel" href="2247484996.html"><span>Stripe API 分析数据</span><time>2026-01-28</time></a></div>
+<div class="pager"><a href="2247485091.html">← 提升用户留存</a><a href="2247485111.html" style="text-align:right">网站变现效率 →</a></div>
+</div></div>
+
+</body>
+</html>

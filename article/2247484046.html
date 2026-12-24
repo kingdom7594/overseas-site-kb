@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>cloudflare 绑定域名邮箱 · 网站出海知识库</title>
+<meta name="description" content="很多时候接入支付，是要求你网站绑定一个域名邮箱，那么怎么快速设置你的域名邮箱呢？">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>cloudflare 绑定域名邮箱</h1>
+<div class="meta"><time>2025-10-05</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span><span class="tag">服务器</span></div>
+<div class="box"><h2>摘要</h2><p>很多时候接入支付，是要求你网站绑定一个域名邮箱，那么怎么快速设置你的域名邮箱呢？</p></div>
+<div class="box"><h2>要点</h2><ul><li>首先需要cloudflare 需要绑定对应的域名服务器，如果已经绑定了vercel，他也能自动扫描对应的DNS，还是很方便的。</li><li>一、添加域名服务器：</li><li>输入你的域名</li><li>选择免费计划</li><li>检查DNS是否引入了，我的新域名就把所有的DNS移除了</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>很多时候接入支付，是要求你网站绑定一个域名邮箱，那么怎么快速设置你的域名邮箱呢？</p>
+<p>首先需要cloudflare 需要绑定对应的域名服务器，如果已经绑定了vercel，他也能自动扫描对应的DNS，还是很方便的。</p>
+<p>一、添加域名服务器：</p>
+<p>1、主页添加域</p>
+<p>2、输入你的域名</p>
+<p>3、选择免费计划</p>
+<p>4、检查DNS是否引入了，我的新域名就把所有的DNS移除了</p>
+<p>5.绑定对应的域名服务器。我用的是spaceship ，选择NameServer ，自定义nameServer。输入前面cloudflare 的域名服务器地址。</p>
+<p>6.等待域名服务器生效，我一般是10分钟，有时会久一些</p>
+<p>二、添加电子邮件转发</p>
+<p>绑定完成后，在对应的电子邮件里面，开始使用电子邮件路由</p>
+<p>然后输入邮箱的前缀，输入一个要转发到的邮箱。</p>
+<p>之后就按照提示一直继续流程就创建好了。</p>
+<p>这个方案创建邮箱很简单，也是免费，不过有个问题是，这里只是邮件的转发，不能使用这个邮箱去回复用户，适合初期审核网站快速添加联系方式。</p>
+<p>初期可以直接使用这个方案，后续用户量起来了，需要用这个邮箱直接回复用户的时候，或者邮箱注册的时候。可以考虑使用cloudflare 的worker 或者 resend去发现邮箱，每天可以免费100封邮件，也可以考虑使用zoho去注册一个邮箱。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484046&amp;idx=1&amp;sn=5cd6101bbc8eaa493ca4f28d53a52481&amp;chksm=c28d26d5f5faafc37f80a19bc8604b01dec859cea164162a2124a737f3697ff341a15f4431f0#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a></div>
+<div class="pager"><a href="2247484034.html">← 创建claude code命令，减少重复操作</a><a href="2247484056.html" style="text-align:right">通过词根找需求 →</a></div>
+</div></div>
+
+</body>
+</html>

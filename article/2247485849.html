@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>通过 gsc api，让AI帮你分析数据 · 网站出海知识库</title>
+<meta name="description" content="之前分享过通过 google-analytics-mcp 可以让AI 帮你分析总结你网站的数据了，这里还差一个GSC 的数据，我们可以直接用GSC 的API 和结合AI 来分析对应的数据。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a></div>
+<h1>通过 gsc api，让AI帮你分析数据</h1>
+<div class="meta"><time>2026-06-03</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">GSC</span><span class="tag">服务器</span><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>之前分享过通过 google-analytics-mcp 可以让AI 帮你分析总结你网站的数据了，这里还差一个GSC 的数据，我们可以直接用GSC 的API 和结合AI 来分析对应的数据。</p></div>
+<div class="box"><h2>要点</h2><ul><li>分析哪些页面曝光高但是转化低，去优化标题</li><li>哪些页面需要去优化关键字</li><li>哪些词值得去规划成一些新的页面</li><li>对比最近一段时间的数据，增加、下跌是哪些词，为什么下跌</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>之前分享过通过 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485106&amp;idx=1&amp;sn=efb8bae854c9f6bf9b84ad6f4c98ac38&amp;scene=21#wechat_redirect">google-analytics-mcp</a> 可以让AI 帮你分析总结你网站的数据了，这里还差一个GSC 的数据，我们可以直接用GSC 的API 和结合AI 来分析对应的数据。 API 文档：https://developers.google.com/webmaster-tools/about?hl=zh-cn</p>
+<h3>配置API 所需要的凭证</h3>
+<p>打开Google cloud 搜索 Google Search Console API ，可以用下面的链接快捷打开 https://console.cloud.google.com/marketplace/product/google/searchconsole.googleapis.com</p>
+<p>顶部可以切换不同的项目，然后启用。</p>
+<p>启用之后，可以到凭证里面创建凭证，使用OAuth 客户端ID，应用类型选择桌面应用，然后随便起个你知道的名称，创建，然后下载对应的JSON文件。然后把下载的JSON文件重命名为 credentials.json，保存到你要分析的工程目录下。</p>
+<h3>直接问AI GSC 相关的信息</h3>
+<p>这里我是用的codex，我直接告诉他</p>
+<pre><code>我想要通过和你聊天的形式，你分析GSC的相关数据，你通过GSC的API 去获取数据。对应API 凭证是credentials.json
+</code></pre>
+<p>然后AI 就一通操作，把该搭建的环境弄好，同时你浏览器同意一下认证，就可以和AI聊天，让AI帮你分析GSC 的相关数据了。比如我下面就是我指定某个网站，让AI帮我分析机会点，怎么去做。</p>
+<p>有了这些数据你可以让AI做很多事情了。比如：</p>
+<ul>
+<li>分析哪些页面曝光高但是转化低，去优化标题</li>
+<li>哪些页面需要去优化关键字</li>
+<li>哪些词值得去规划成一些新的页面</li>
+<li>对比最近一段时间的数据，增加、下跌是哪些词，为什么下跌</li>
+</ul>
+<p>其实你还可以把数据库（只读权限）、Google analytics mcp ，GSC 这些数据都打通，让AI拥有更多的上下文，能够帮你更好的去做决策。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485849&amp;idx=1&amp;sn=a80cab22deb5b2e485de129b4e91cc8d&amp;chksm=c28d2dc2f5faa4d418a3e0d7b56717af92f7701b604b00603c8023a236fe055b6b244ec1689a#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="2247485824.html"><span>clarity 看AI访问引用情况</span><time>2026-05-30</time></a><a class="rel" href="2247485668.html"><span>计算网站的获客成本</span><time>2026-05-10</time></a><a class="rel" href="2247485479.html"><span>clarity API获取分析网站数据</span><time>2026-04-15</time></a><a class="rel" href="2247485270.html"><span></span><time>2026-03-22</time></a><a class="rel" href="2247485106.html"><span>AI 帮你查看分析网站数据</span><time>2026-03-04</time></a><a class="rel" href="2247484996.html"><span>Stripe API 分析数据</span><time>2026-01-28</time></a></div>
+<div class="pager"><a href="2247485842.html">← 最值得关注的网站出海X博主大合集</a><a href="2247485854.html" style="text-align:right">让用户先看到，再付费 →</a></div>
+</div></div>
+
+</body>
+</html>

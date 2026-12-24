@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>快速集成客服聊天框 · 网站出海知识库</title>
+<meta name="description" content="今天分享crisp 客服聊天框，我们一般会在网站留联系邮箱，但是这样用户联系你的成本太高，如果遇到问题用户可能就放弃你的网站，可能也会有一些致命的BUG 无法被发现。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>快速集成客服聊天框</h1>
+<div class="meta"><time>2025-10-17</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+<div class="box"><h2>摘要</h2><p>今天分享crisp 客服聊天框，我们一般会在网站留联系邮箱，但是这样用户联系你的成本太高，如果遇到问题用户可能就放弃你的网站，可能也会有一些致命的BUG 无法被发现。</p></div>
+<div class="box"><h2>要点</h2><ul><li>首先进入<a href="https://app.crisp.chat/" target="_blank" rel="noopener noreferrer">https://app.crisp.chat/</a> 网站进行登录注册。</li><li>今天分享crisp 客服聊天框，我们一般会在网站留联系邮箱，但是这样用户联系你的成本太高，如果遇到问题用户可能就放弃你的网站，可能也会有一些致命的BUG 无法被…</li><li>那么如何集成呐？</li><li>在 控制台 &gt; Settings &gt; Workspace Settings &gt; Setup &amp; Integrations。</li><li>我使用的是mksaas 模板，是只需要配置NEXT_PUBLIC_CRISP_WEBSITE_ID 为Website id 的值就可以了。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>今天分享crisp 客服聊天框，我们一般会在网站留联系邮箱，但是这样用户联系你的成本太高，如果遇到问题用户可能就放弃你的网站，可能也会有一些致命的BUG 无法被发现。如果页面有一个客服聊天框，用户可以及时的反馈问题，那么就能减少这方面的折损。 同时用一个聊天框反馈问题，也会显得你的网站更加的专业，也能让用户更加信任你的网站，促进支付转化。</p>
+<p>那么如何集成呐？</p>
+<p>首先进入https://app.crisp.chat/ 网站进行登录注册。</p>
+<p>在 控制台 &gt; Settings &gt; Workspace Settings &gt; Setup &amp; Integrations。找到 Website ID。</p>
+<p>我使用的是mksaas 模板，是只需要配置NEXT_PUBLIC_CRISP_WEBSITE_ID 为Website id 的值就可以了。</p>
+<p>同时在对应的 website.tsx 配置文件中将 enableCrispChat 设置为 true 就开启了这个功能。</p>
+<p>如果是其他模板其实就是HEAD插入一段代码，这个集成的代码也可以在上面Setup &amp; Integrations 页面找到，可以试试让AI直接给你加上这个功能。</p>
+<p>接入之后crisp的后台就能够收到消息了。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484174&amp;idx=1&amp;sn=81cce9abcbbe317179cffd07b6ff584e&amp;chksm=c28d2755f5faae4314c3dc280cbca282c99eb9adc9cf456d6e4a95eedbe61eb5791c35c6dd9c#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a></div>
+<div class="pager"><a href="2247484164.html">← 推特营销找对标的4种方式</a><a href="2247484184.html" style="text-align:right">跟着AI快速部署服务器 →</a></div>
+</div></div>
+
+</body>
+</html>

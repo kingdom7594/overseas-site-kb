@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gmail 实现域名邮箱发邮件 · 网站出海知识库</title>
+<meta name="description" content="之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>Gmail 实现域名邮箱发邮件</h1>
+<div class="meta"><time>2026-07-18</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">域名</span><span class="tag">服务器</span><span class="tag">域名邮箱</span></div>
+<div class="box"><h2>摘要</h2><p>之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮…</p></div>
+<div class="box"><h2>要点</h2><ul><li>设置页快捷入口： mail.google.com/mail/u/0/#settings/accounts 在设置页面的账号与导入，添加其他电子邮件地址，然后会有一个本人的验证，我用手机进行了验证。</li><li>之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resen…</li><li>设置应用专用密码</li><li>应用专用密码是要在后续信息验证时用到的，这个前提需要是Google账号要开启2步验证，大家没开启的可以自行开启，然后可以用下面的快捷入口去设置对应的应用专用密码…</li><li>添加其他电子邮件地址</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>之前分享过 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484046&amp;idx=1&amp;sn=5cd6101bbc8eaa493ca4f28d53a52481&amp;scene=21#wechat_redirect">使用cloudflare的邮件转发服务绑定域名邮箱</a> ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮箱回复感觉也是不太好，有个朋友告诉我其实gmail 也是可以设置域名邮箱回复的，今天就分享下用Gmail 实现域名邮箱发邮件。</p>
+<h3>设置应用专用密码</h3>
+<p>应用专用密码是要在后续信息验证时用到的，这个前提需要是Google账号要开启2步验证，大家没开启的可以自行开启，然后可以用下面的快捷入口去设置对应的应用专用密码。 https://myaccount.google.com/apppasswords 输入一个应用名称，比如我输入的是域名邮箱，点击创建，就会生成一个密码，保存这个密码，后续会用到</p>
+<h3>添加其他电子邮件地址</h3>
+<p>设置页快捷入口： mail.google.com/mail/u/0/#settings/accounts 在设置页面的账号与导入，添加其他电子邮件地址，然后会有一个本人的验证，我用手机进行了验证。 验证通过后输入一个名称和你的域名邮箱，名称我也用的域名，然后点击下一步。</p>
+<p>4b2683f9687bfbe118d5f3ac7d3b462d.png</p>
+<p>然后配置一个smtp 服务器， 这里用到的smtp 服务器是 smtp.gmail.com，端口是465 用户名是你的个人gmail 邮箱 密码，就是前面创建的应用专用密码。</p>
+<p>输入完成后，点击添加账号</p>
+<p>这个时候就会向你的域名邮箱发一封确认邮件，收到确认邮件之后，点击确认就成功绑定上你的域名邮件了。</p>
+<h3>使用域名邮箱回复</h3>
+<p>在回复用户或者新建邮件时，点击发件人那里，会出现一个下拉选项，这个时候选择域名邮箱进行回复或者发邮件即可。</p>
+<p>用户侧收到的邮件就是对应域名邮箱发送的邮件，但是这个方式回复的可能有时会一个异常提示，说：发件人无法验证，可能存在假冒</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247486026&amp;idx=1&amp;sn=c0cc1bb007063be8fd63041e6b027d1e&amp;chksm=c28d2e11f5faa7070e34696096bc778750924e8170f56a33ce9d692ecebab84adab89bca7197#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a><a class="rel" href="2247485561.html"><span>跟着免费的保姆级教程，上线自己的网站</span><time>2026-04-25</time></a></div>
+<div class="pager"><a href="2247486016.html">← 查看外链的几种方式</a><a href="2247486036.html" style="text-align:right">新页面自动IndexNow →</a></div>
+</div></div>
+
+</body>
+</html>

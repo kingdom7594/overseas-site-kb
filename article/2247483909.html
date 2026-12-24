@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>基于模板的上站SOP · 网站出海知识库</title>
+<meta name="description" content="分享一下我基于mksaas 模板的上站SOP 一、复制模板 1.拉取模板代码，复制 2.调整合适的主题 二、修改环境变量 1. supabase 环境变量，初始数据库生成迁移 2. 登录环境变量，支持Google登录 三、部署上线 1.…">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>基于模板的上站SOP</h1>
+<div class="meta"><time>2025-09-21</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">建站</span></div>
+<div class="box"><h2>摘要</h2><p>分享一下我基于mksaas 模板的上站SOP 一、复制模板 1.拉取模板代码，复制 2.调整合适的主题 二、修改环境变量 1. supabase 环境变量，初始数据库生成迁移 2. 登录环境变量，支持Google登录 三、部署上线 1.…</p></div>
+<div class="box"><h2>要点</h2><ul><li>新建github仓库</li><li>部署vercel上线（这一步尽早做，避免做了一大堆之后，前端没问题，服务端部署通不过）</li><li>四、修改落地页（此时没有功能）</li><li>找到核心关键词，让AI围绕核心关键词生成对应多个section的文档，注意词的数量和核心关键词密度。</li><li>让claude code 根据文档，逐个修改首页的各section，图片我是统一使用一张占位图。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>分享一下我基于mksaas 模板的上站SOP</p>
+<p>一、复制模板</p>
+<p>1.拉取模板代码，复制</p>
+<p>2.调整合适的主题</p>
+<p>二、修改环境变量</p>
+<ol>
+<li>
+<p>supabase 环境变量，初始数据库生成迁移</p>
+</li>
+<li>
+<p>登录环境变量，支持Google登录</p>
+</li>
+</ol>
+<p>三、部署上线</p>
+<p>1.新建github仓库</p>
+<p>2.部署vercel上线（这一步尽早做，避免做了一大堆之后，前端没问题，服务端部署通不过）</p>
+<p>四、修改落地页（此时没有功能）</p>
+<p>1.找到核心关键词，让AI围绕核心关键词生成对应多个section的文档，注意词的数量和核心关键词密度。</p>
+<p>2.让claude code 根据文档，逐个修改首页的各section，图片我是统一使用一张占位图。首页是我之前已经调试好的模板，大家可以使用模板自由组合。</p>
+<p>3.修改网站协议和服务政策</p>
+<p>4.修改icon</p>
+<p>五、增加统计</p>
+<p>1.Google Analysis</p>
+<p>2.plausible</p>
+<p>3.clarity</p>
+<p>六、域名上线提交（早上线拿排名，也避免功能没有做出来就不上站了，起码可以看到这个关键词的流量）</p>
+<p>1.检查canonical</p>
+<p>2.sitemap 只添加首页</p>
+<p>3.cloudflare 绑定域名（开启Crawler Hints），后续也可以设置邮箱、存储</p>
+<p>4.vercel 绑定域名</p>
+<p>5.提交GSC</p>
+<p>七、打磨功能</p>
+<p>1、找到合适API，接入基本能力</p>
+<p>2、参考相关网站，确认实现方式。</p>
+<p>3、采用精品工具站的策略，在首页加上AI能力</p>
+<p>4、之前相关的占位图片，替换为实际效果图</p>
+<p>八、接入支付</p>
+<p>基于自己的定价策略，设置不同的套餐</p>
+<p>测试环境测试支付是否正常</p>
+<p>提交支付审核</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247483909&amp;idx=1&amp;sn=377b088a4626c93095242f9c2b4a6f13&amp;chksm=c28d265ef5faaf48d345031b5bd7a4a6a52e781439c77ff7d0f8c5967f60c6263ea6e921f9fa#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a></div>
+<div class="pager"><a href="2247483904.html">← reddit营销注意事项</a><a href="2247483923.html" style="text-align:right">自动发推营销 →</a></div>
+</div></div>
+
+</body>
+</html>

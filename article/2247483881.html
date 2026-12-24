@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>API调试 · 网站出海知识库</title>
+<meta name="description" content="今天分享postman 调试api ,避免你用AI的代码测试了半天，你一直怀疑是代码有问题，结果发现是平台或者某些参数错误。通过post测试就能减少这类坑点。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>API调试</h1>
+<div class="meta"><time>2025-09-17</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span></div>
+<div class="box"><h2>摘要</h2><p>今天分享postman 调试api ,避免你用AI的代码测试了半天，你一直怀疑是代码有问题，结果发现是平台或者某些参数错误。通过post测试就能减少这类坑点。</p></div>
+<div class="box"><h2>要点</h2><ul><li>打开<a href="https://www.postman.com/" target="_blank" rel="noopener noreferrer">https://www.postman.com/</a> ，然后登录。</li><li>选择send request</li><li>我们以fal调用nano banana 为例。</li><li>先在官网找到curl 请求，然后复制调用示例</li><li>输入复制的curl 请求，到postman网站，找到import ，粘贴对应的curl，比如这里就是</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>今天分享postman 调试api ,避免你用AI的代码测试了半天，你一直怀疑是代码有问题，结果发现是平台或者某些参数错误。通过post测试就能减少这类坑点。</p>
+<p>打开https://www.postman.com/ ，然后登录。</p>
+<p>选择send request</p>
+<p>我们以fal调用nano banana 为例。</p>
+<p>先在官网找到curl 请求，然后复制调用示例</p>
+<p>输入复制的curl 请求，到postman网站，找到import ，粘贴对应的curl，比如这里就是</p>
+<pre><code>curl --request POST \--url https://queue.fal.run/fal-ai/gemini-25-flash-image/edit \--header &quot;Authorization: Key $FAL_KEY&quot; \--header &quot;Content-Type: application/json&quot; \--data '{&quot;prompt&quot;: &quot;make a photo of the man driving the car down the california coastline&quot;,&quot;image_urls&quot;: [&quot;https://storage.googleapis.com/falserverless/example_inputs/nano-banana-edit-input.png&quot;,&quot;https://storage.googleapis.com/falserverless/example_inputs/nano-banana-edit-input-2.png&quot;]}
+</code></pre>
+<p>可以选择保存或者不保存，我选择保存到test的合集</p>
+<p>现在就导入成功了，看到这里需要有个$FAL_KEY，我们把这里替换为对应的key</p>
+<p>key添加完成后，点击send 就可以看到对应的请求了，不过这里是异步的，只返回的request_id</p>
+<p>，按照同样的方式，我再调用api里面另外一个接口请求就能获取结果了</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247483881&amp;idx=1&amp;sn=dd38923efa0bf23e857cc725a8a9cfde&amp;chksm=c28d25b2f5faaca4ea0849163f5c681ef2845b426a91cdcd9fec036550fb86b99928dab7ff57#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a></div>
+<div class="pager"><a href="2247483850.html">← 图片也能做SEO</a><a href="2247483892.html" style="text-align:right">如何查看成功网站的来时路 →</a></div>
+</div></div>
+
+</body>
+</html>

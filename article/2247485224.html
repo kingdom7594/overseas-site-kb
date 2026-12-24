@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stripe 重复接入新网站 · 网站出海知识库</title>
+<meta name="description" content="一般有3种操作方式，新建产品、新建账号、新建组织。新建组织这个我没有用过，我们来聊一下新建产品和账号。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a></div>
+<h1>Stripe 重复接入新网站</h1>
+<div class="meta"><time>2026-03-18</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span></div>
+<div class="box"><h2>摘要</h2><p>一般有3种操作方式，新建产品、新建账号、新建组织。新建组织这个我没有用过，我们来聊一下新建产品和账号。</p></div>
+<div class="box"><h2>要点</h2><ul><li>新建产品：共用一个 Stripe，配置产品简单，资金管理集中，但是用户看到的网站信息可能是另外网站的，可能一个网站出问题，其他网站被连带了。</li><li>新建账号：配置更繁琐一些，资金管理也更分散，但是每个网站信息独立，支付相关的信息都是对应的网站的信息，会一定程度上隔离其他网站带来的风险。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>一般有3种操作方式，新建产品、新建账号、新建组织。新建组织这个我没有用过，我们来聊一下新建产品和账号。</p>
+<h3>新建产品</h3>
+<p>新建产品和之前分享的<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484124&amp;idx=1&amp;sn=f410f74c2e97737a2793fceb2ba34a49&amp;scene=21#wechat_redirect">产品配置</a>差不多，具体细节可以看之前的分享<br />
+1、首先在产品目录配置你新的产品的名称、价格、收费方式<br />
+2、在webhook 里面添加新的接收端，按照之前的方式，筛选要监听的事件，输入新的Webhook 名称和URL即可</p>
+<p>3、然后同样的方式复制密钥，价格配置到网站即可</p>
+<h3>新建账号</h3>
+<p>1、点击左上角的账号，选择创建，选择创建账户，然后我选择的是创建单独的账户</p>
+<p>2、然后接下来的流程就是和<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484110&amp;idx=1&amp;sn=4fe5ad8ca9b23269a1a67a74512e5417&amp;scene=21#wechat_redirect">Stripe 注册的流程</a>基本是一致的，可以去看看之前的注册流程分享<br />
+3、创建商家的流程直接选择之前创建过的商家</p>
+<p>4、最后修改一下网站的url 和 账单描述符 为新的网站。</p>
+<p>5、然后也是前面说的产品配置流程</p>
+<h3>这2种方式的优缺点</h3>
+<p>新建产品：共用一个 Stripe，配置产品简单，资金管理集中，但是用户看到的网站信息可能是另外网站的，可能一个网站出问题，其他网站被连带了。</p>
+<p>新建账号：配置更繁琐一些，资金管理也更分散，但是每个网站信息独立，支付相关的信息都是对应的网站的信息，会一定程度上隔离其他网站带来的风险。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485224&amp;idx=1&amp;sn=e6464715e73e6f363d713aedb1aad25d&amp;chksm=c28d2373f5faaa6506eaf80f02ec7ed250172d5a19674baa781131405273392d7e7ce52255cb#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 支付与收款</h2><a class="rel" href="2247485973.html"><span>注册wise 账号</span><time>2026-07-03</time></a><a class="rel" href="2247485917.html"><span>stripe第一次遇到争议，应该怎么处理</span><time>2026-06-13</time></a><a class="rel" href="2247485757.html"><span>Stripe、Paypal、Creem政策对比</span><time>2026-05-21</time></a><a class="rel" href="2247485737.html"><span>paypal 收款提现</span><time>2026-05-19</time></a><a class="rel" href="2247485729.html"><span>办理水星银行用于收款</span><time>2026-05-18</time></a><a class="rel" href="2247485711.html"><span>Paypal 接入网站进行收款</span><time>2026-05-16</time></a></div>
+<div class="pager"><a href="2247485216.html">← 做好积分控制</a><a href="2247485245.html" style="text-align:right">怎么提升AI的审美 →</a></div>
+</div></div>
+
+</body>
+</html>

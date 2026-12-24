@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>cloudflare 自动化部署 · 网站出海知识库</title>
+<meta name="description" content="昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>cloudflare 自动化部署</h1>
+<div class="meta"><time>2026-06-01</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
+<div class="box"><h2>摘要</h2><p>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。</p></div>
+<div class="box"><h2>要点</h2><ul><li>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么…</li><li>核心点就是cloudflare 的 CLI，只需要你配置上对应的密钥就可以实现这些能力</li><li>D1 数据库</li><li>wrangler d1 create my-db # 创建数据库</li><li>R2 存储桶</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>昨天分享了有些重复性高的固定流程，可以考虑用skill 去提效，提到了我用到的cloudflare 自动部署，创建数据库和R2，配置环境变量，有一些朋友问我怎么弄的，今天就来分享一下这个流程。</p>
+<p>核心点就是cloudflare 的 CLI，只需要你配置上对应的密钥就可以实现这些能力</p>
+<p><strong>D1 数据库</strong></p>
+<pre><code>wrangler d1 create my-db        # 创建数据库
+</code></pre>
+<p><strong>R2 存储桶</strong></p>
+<pre><code>wrangler r2 bucket create my-bucket   # 创建存储桶
+</code></pre>
+<p><strong>环境变量</strong></p>
+<pre><code>wrangler secret bulk .env.production  # 批量推送密钥到 Worker
+</code></pre>
+<p><strong>部署</strong></p>
+<pre><code>wrangler deploy   # 部署 Worker
+</code></pre>
+<p>CDN 子域名那一步是调 Cloudflare 的 REST API 绑定的，wrangler 暂时没有直接的命令，但 API 文档里有现成的 curl 示例，AI 直接拿来用了。</p>
+<p>如果你不是cloudflare 的全家桶，其实vercel 、supabase 这些也是有CLI的，也可以放到你的工作流程里面进行提效。</p>
+<h3>创建skill</h3>
+<p>创建这种skill 其实也很简单，因为TanStarter文档写的比较全面（需要TanStarter的朋友可以用droidHZ，可以优惠20美金），我是大白话告诉 AI即可，然后测试调整一下细节：</p>
+<pre><code>我在用 TanStarter 模板，每次上线新站都要重复创建 D1 数据库、创建 R2 存储桶、 环境变量配置。帮我写一个 skill，以后只要告诉它域名，自动配置上线。使用xcrawl 获取参考文档：https://docs.tanstarter.dev/docs/deploymenthttps://docs.tanstarter.dev/docs/databasehttps://docs.tanstarter.dev/docs/storage
+</code></pre>
+<p>不过这里需要注意下，一个skill 不要做得很大，这样的效果很不好，反而可能浪费token和时间。一个skill 就是专注一件事情。不要一上来就想要把自动化做好（不然可能很花时间，效果也不一定好），一点点的把自己日常工作流程简化为skill，部分流程提效，然后组装起来。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485836&amp;idx=1&amp;sn=a154a710fa24e974590be4dc6ce5964d&amp;chksm=c28d2dd7f5faa4c1fc10d3d3aafbdc4cc3a662d3962d3829c48bee0be9a01080f7b6bbd4eacb#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a><a class="rel" href="2247485561.html"><span>跟着免费的保姆级教程，上线自己的网站</span><time>2026-04-25</time></a></div>
+<div class="pager"><a href="2247485829.html">← 出海创业的熵减思维</a><a href="2247485842.html" style="text-align:right">最值得关注的网站出海X博主大合集 →</a></div>
+</div></div>
+
+</body>
+</html>

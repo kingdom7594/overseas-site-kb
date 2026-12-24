@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>全栈框架TanStack使用体验 · 网站出海知识库</title>
+<meta name="description" content="前两天看见逗总分享shipany 的tanstack 版本也要发布了，网站测试的效果很好。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>全栈框架TanStack使用体验</h1>
+<div class="meta"><time>2026-06-07</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">服务器</span></div>
+<div class="box"><h2>摘要</h2><p>前两天看见逗总分享shipany 的tanstack 版本也要发布了，网站测试的效果很好。</p></div>
+<div class="box"><h2>要点</h2><ul><li>网站的打开速度，应该是提升非常明显的了，以前next js 项目打开会慢一些，为了解决网站打开慢的问题，我尝试过好几次优化，但是发现优化都有限，现在用上了tan…</li><li>之前next js 项目，搭配vercel 部署，提交代码就能上线也是非常丝滑，但是有个问题就是vercel的账单价格相对于cloudflare 来说还是贵一些…</li><li>现在用上 tanstack ,因为有cloudflare 的cli ，都使用ai 把R2存储、数据库、worker 都直接绑定部署上，上线网站一样的很简单丝滑…</li><li>不过唯一可能有点担忧的就是cloudflare 的worker 上限是10MB ，AI 倒是告诉我这个不容易超。</li><li>开发的话，因为现在都是AI 开发，我也差异点没怎么感受到，就是可能之前熟悉的nextjs 的目录结构，现在要重新熟悉下。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>前两天看见逗总分享shipany 的tanstack 版本也要发布了，网站测试的效果很好。刚好最近自己也用fox 大佬的 tanstarter 一段时间，群友也是推荐tanstack，我现在新站都从Nextjs + vercel 迁移到 Tanstack + cloudflare 了。 今天来分享一下我TanStack 的使用体验。</p>
+<h3>打开速度</h3>
+<p>网站的打开速度，应该是提升非常明显的了，以前next js 项目打开会慢一些，为了解决网站打开慢的问题，我尝试过好几次优化，但是发现优化都有限，现在用上了tanstack 感觉就非常的丝滑，比我之前next js 优化后的效果好很多。</p>
+<h3>项目部署</h3>
+<p>之前next js 项目，搭配vercel 部署，提交代码就能上线也是非常丝滑，但是有个问题就是vercel的账单价格相对于cloudflare 来说还是贵一些，还有单独用了三方数据库也会贵一些。</p>
+<p>现在用上 tanstack ,因为有cloudflare 的cli ，都使用ai 把R2存储、数据库、worker 都直接绑定部署上，上线网站一样的很简单丝滑，而且可以把这个流程AI自动化。all in cloudflare 成本也更低。</p>
+<p>不过唯一可能有点担忧的就是cloudflare 的worker 上限是10MB ，AI 倒是告诉我这个不容易超。</p>
+<h3>开发</h3>
+<p>开发的话，因为现在都是AI 开发，我也差异点没怎么感受到，就是可能之前熟悉的nextjs 的目录结构，现在要重新熟悉下。</p>
+<p>总结下来就是网站速度快，部署丝滑，成本更低，如果有需要tanstarter 模板的，可以用优惠码DROIDHZ，有20美金的优惠。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485876&amp;idx=1&amp;sn=9a7b46f1f1781b4517913a71900b0e63&amp;chksm=c28d2deff5faa4f97b7712085eb98abd97cd38803141eb2510c141828181a604c56a980a5169#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a><a class="rel" href="2247485561.html"><span>跟着免费的保姆级教程，上线自己的网站</span><time>2026-04-25</time></a></div>
+<div class="pager"><a href="2247485868.html">← 推荐大家都可以去看看ahrefs 的博客</a><a href="2247485882.html" style="text-align:right">看看工具类出海APP 是怎么做的 →</a></div>
+</div></div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>stripe自动设置优惠 · 网站出海知识库</title>
+<meta name="description" content="今天分享如何使用stripe 设置优惠，在用户购买时，自动设置上优惠码，无需手动填写(如需手动填写，可以直接设置allow_promotion_codes为true，用户可以填写上自己得到的优惠码)。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a></div>
+<h1>stripe自动设置优惠</h1>
+<div class="meta"><time>2025-10-31</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span><span class="tag">定价</span></div>
+<div class="box"><h2>摘要</h2><p>今天分享如何使用stripe 设置优惠，在用户购买时，自动设置上优惠码，无需手动填写(如需手动填写，可以直接设置allow_promotion_codes为true，用户可以填写上自己得到的优惠码)。</p></div>
+<div class="box"><h2>要点</h2><ul><li><a href="https://docs.stripe.com/payments/checkout/discounts" target="_blank" rel="noopener noreferrer">https://docs.stripe.com/payments/checkout/discounts</a></li><li>今天分享如何使用stripe 设置优惠，在用户购买时，自动设置上优惠码，无需手动填写(如需手动填写，可以直接设置allow_promotion_codes为tr…</li><li>首先是stripe平台上新增一个优惠券，然后填写上优惠名称，折扣，持续次数</li><li>创建完成后，需要在stripe的支付代码的checkout逻辑里，添加上discounts信息和优惠码id，注意一定要去掉allow_promotion_cod…</li><li>官方参考文档：</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>今天分享如何使用stripe 设置优惠，在用户购买时，自动设置上优惠码，无需手动填写(如需手动填写，可以直接设置allow_promotion_codes为true，用户可以填写上自己得到的优惠码)。</p>
+<p>首先是stripe平台上新增一个优惠券，然后填写上优惠名称，折扣，持续次数</p>
+<p>创建完成后，需要在stripe的支付代码的checkout逻辑里，添加上discounts信息和优惠码id，注意一定要去掉allow_promotion_codes，否则请求支付时，会报错。</p>
+<p>官方参考文档：</p>
+<p>https://docs.stripe.com/payments/checkout/discounts</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484292&amp;idx=1&amp;sn=1969b605a8b0bd47262099359f65b911&amp;chksm=c28d27dff5faaec9b5f0500e374420c45f50b8e863e81cd99fa4bb5fab4782dcc999d0099b4b#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 支付与收款</h2><a class="rel" href="2247485973.html"><span>注册wise 账号</span><time>2026-07-03</time></a><a class="rel" href="2247485917.html"><span>stripe第一次遇到争议，应该怎么处理</span><time>2026-06-13</time></a><a class="rel" href="2247485757.html"><span>Stripe、Paypal、Creem政策对比</span><time>2026-05-21</time></a><a class="rel" href="2247485737.html"><span>paypal 收款提现</span><time>2026-05-19</time></a><a class="rel" href="2247485729.html"><span>办理水星银行用于收款</span><time>2026-05-18</time></a><a class="rel" href="2247485711.html"><span>Paypal 接入网站进行收款</span><time>2026-05-16</time></a></div>
+<div class="pager"><a href="2247484283.html">← 推特营销起号</a><a href="2247484297.html" style="text-align:right">搜索引擎思维做网站 →</a></div>
+</div></div>
+
+</body>
+</html>

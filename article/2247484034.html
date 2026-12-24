@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>创建claude code命令，减少重复操作 · 网站出海知识库</title>
+<meta name="description" content="在不同项目中，不知道大家会不会有让 claude code 做重复的事，比如： SEO 检查 基于关键词生成SEO内容 与其每次都重新输入，不如做成 个人命令，方便在任何项目里面都能调用。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>创建claude code命令，减少重复操作</h1>
+<div class="meta"><time>2025-10-04</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
+<div class="box"><h2>摘要</h2><p>在不同项目中，不知道大家会不会有让 claude code 做重复的事，比如： SEO 检查 基于关键词生成SEO内容 与其每次都重新输入，不如做成 个人命令，方便在任何项目里面都能调用。</p></div>
+<div class="box"><h2>要点</h2><ul><li>其实就是创建一个md文件，三步就能实现</li><li>一、找到.claude 路径（我的是在用户路径下），创建一个commands 目录</li><li>二、在里面建一个 .md 文件，文件名就是命令名，比如：</li><li>我创建了一个SEO检查的命令，名称就叫 seo-check.md</li><li>三、在文件里写上你想让 Claude 执行的提示语，比如：</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>在不同项目中，不知道大家会不会有让 claude code 做重复的事，比如：</p>
+<p>SEO 检查</p>
+<p>代码检查</p>
+<p>基于关键词生成SEO内容</p>
+<p>与其每次都重新输入，不如做成 个人命令，方便在任何项目里面都能调用。</p>
+<p>其实就是创建一个md文件，三步就能实现</p>
+<p>一、找到.claude 路径（我的是在用户路径下），创建一个commands 目录</p>
+<p>二、在里面建一个 .md 文件，文件名就是命令名，比如：</p>
+<p>我创建了一个SEO检查的命令，名称就叫 seo-check.md</p>
+<p>三、在文件里写上你想让 Claude 执行的提示语，比如：</p>
+<pre><code>You are an SEO expert. Check the SEO quality of the following page:Page: $ARGUMENTSPlease analyze from the following aspects:1. Title tag quality and keyword usage2. Meta description clarity and length3. Heading structure (H1/H2/H3)4. Internal linking opportunities5. Image alt text usage6. Content quality and keyword density7. Page load speed and mobile friendliness8. Overall recommendations for improvementProvide a clear, structured report.
+</code></pre>
+<p>里面用 $ARGUMENTS 接收参数</p>
+<p>在 .md 文件里加上 $ARGUMENTS，就能在调用时传不同的内容。这里就是调用时传入页面</p>
+<p>调用就是用文档名称就可以使用了。</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484034&amp;idx=1&amp;sn=6573e8234b7eaa45c766fd3e694ec5b8&amp;chksm=c28d26d9f5faafcf090b642332ab02af502f3fe0ec72fee62ceb8d35d93e1bd3701749a42500#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="2247486026.html"><span>Gmail 实现域名邮箱发邮件</span><time>2026-07-18</time></a><a class="rel" href="2247485876.html"><span>全栈框架TanStack使用体验</span><time>2026-06-07</time></a><a class="rel" href="2247485836.html"><span>cloudflare 自动化部署</span><time>2026-06-01</time></a><a class="rel" href="2247485689.html"><span>分享遇到的3个vercel 账单暴涨的问题</span><time>2026-05-13</time></a><a class="rel" href="2247485662.html"><span>Claude Code 真正的玩法，全在官方文档里</span><time>2026-05-09</time></a><a class="rel" href="2247485567.html"><span>前期上线网站成本有多低</span><time>2026-04-26</time></a></div>
+<div class="pager"><a href="2247484026.html">← 一键部署上线</a><a href="2247484046.html" style="text-align:right">cloudflare 绑定域名邮箱 →</a></div>
+</div></div>
+
+</body>
+</html>
