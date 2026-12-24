@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户），共 320 篇，2025-09-14 ~ 2026-12-18。
+来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解），共 321 篇，2025-09-14 ~ 2026-12-18。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -24,7 +24,7 @@
 - **产品与定价**（32 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
 - **建站与开发**（45 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（19 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
-- **案例与复盘**（13 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
+- **案例与复盘**（14 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
 - **工具·心态·公告**（28 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
 
 ## 需求与选品（43 篇）
@@ -119,7 +119,7 @@
 ## SEO（57 篇）
 
 - 2026-12-16 · [群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487973.html)（浅滩小虾米） — 昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。  
-  归档：`articles/317-群友追问-怎么让-GPT-抬一手-新站拿-ChatGPT-流量的-6-步实操手册-7973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487973&idx=1&sn=29f12af479c96689ef50fcfbc49db0ef&chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd
+  归档：`articles/318-群友追问-怎么让-GPT-抬一手-新站拿-ChatGPT-流量的-6-步实操手册-7973.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487973&idx=1&sn=29f12af479c96689ef50fcfbc49db0ef&chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd
 - 2026-12-01 · [朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487865.html)（浅滩小虾米） — 一晃就进 12 月了，今年最后一个月咯。  
   归档：`articles/315-朋友问新站上线后每天该干啥-别光刷-GSC-了-聊聊我怎么定增长任务-7865.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487865&idx=1&sn=f6913f668608845f9f04ac9c65fbf3a1&chksm=f03537ffc742bee9d978cf067d8159566c5a83d4fb43d759c8958e256353584f171d887f874f#rd
 - 2026-11-17 · [让 AI 每天帮我盯 SERP，新站一冒头当天就知道](https://kingdom7594.github.io/overseas-site-kb/article/2247486284.html) — 之前我看关键词排名，都是偶尔人工去搜一下。排名变了反应不及时，常常过了很久才突然发现，自己做的词有个新站已经做上去了。  
@@ -481,7 +481,7 @@
 ## 建站与开发（45 篇）
 
 - 2026-12-18 · [别人卖$299的AI建站模板，我今天免费开源了](https://kingdom7594.github.io/overseas-site-kb/article/s4-2247504093.html)（刘小排r） — 前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。  
-  归档：`articles/320-别人卖-299的AI建站模板-我今天免费开源了-4093.md` · 原文：https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd
+  归档：`articles/321-别人卖-299的AI建站模板-我今天免费开源了-4093.md` · 原文：https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd
 - 2026-12-03 · [被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487880.html)（浅滩小虾米） — 昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。  
   归档：`articles/316-被问最多的-Umami-自建指南-Vercel-Supabase-免费挂十几个站-7880.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487880&idx=1&sn=b3ac86b651084ee1cd6e4f19cac7bd5e&chksm=f035370ec742be18124e8fcf5178dd47ed424163182542ee50a8cdb95d190210ad75d1ae1c86#rd
 - 2026-11-30 · [订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487858.html)（浅滩小虾米） — 先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。  
@@ -612,10 +612,12 @@
 - 2025-09-19 · [我常用的流量分析与市场情报工具推荐](https://kingdom7594.github.io/overseas-site-kb/article/s3-2247488934.html)（stackzeng） — 在日常数据研究和市场分析中，我常用以下几个平台来获取网站流量、用户趋势及移动应用市场情报，涵盖了网站端与移动端两个维度。  
   归档：`articles/007-我常用的流量分析与市场情报工具推荐-8934.md` · 原文：https://mp.weixin.qq.com/s/UH7DKzoBZCgj75bao24Vug#rd
 
-## 案例与复盘（13 篇）
+## 案例与复盘（14 篇）
 
 - 2026-12-17 · [复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487983.html)（浅滩小虾米） — 昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。  
-  归档：`articles/319-复盘第一笔-20-刀大单-建了-API-Key-的-7-个人-5-个付了费-7983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487983&idx=1&sn=b2cce0aac301c7d23b0f9540c05d28c9&chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd
+  归档：`articles/320-复盘第一笔-20-刀大单-建了-API-Key-的-7-个人-5-个付了费-7983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487983&idx=1&sn=b2cce0aac301c7d23b0f9540c05d28c9&chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd
+- 2026-12-03 · [Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万](https://kingdom7594.github.io/overseas-site-kb/article/s5-2247483986.html)（技术刘出海记） — Raphael AI 是怎么拿到流量的 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万 综述报告｜数据截至 2026 年 11 月 26 日 ·刘小排，一位引起我注意的男人。不想说话，先看下面数据！  
+  归档：`articles/317-Raphael-AI-是怎么拿到流量的-一个独立开发者的免费-AI-生图站-如何-3986.md` · 原文：https://mp.weixin.qq.com/s/Li6-YRFFGUCSnsOPMg9i7A#rd
 - 2026-09-28 · [从流量平台挖掘异常流量，学习别人的流量渠道打法](https://kingdom7594.github.io/overseas-site-kb/article/2247486207.html) — 早上好，朋友们！ 之前分享过taaft 获取流量，可以用同样的思路在其他平台去做类似的操作获取。但是会有个问题，就是去哪里找这样的平台，应该怎么去做。今天分享一下怎么去挖这些渠道和这些渠道的打法。  
   归档：`articles/301-从流量平台挖掘异常流量-学习别人的流量渠道打法-6207.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486207&idx=1&sn=5b7bfc2d8d4476bc863943c83ce81418&chksm=c28d2ea4f5faa7b2c8d5b33993508c7f8486abd5ae3140c7ee8c0021dcca26a1e655b76d0a07#rd
 - 2026-09-20 · [贵阳游学感悟，执行力之外，还有细节和复盘](https://kingdom7594.github.io/overseas-site-kb/article/2247486200.html) — 最近参加了小龙哥组织贵阳的线下游学活动，收获很多。我发现很多大佬除了执行力很强外，在细节和复盘方面都做的很到位。个人感觉想要快点拿到结果也一定要在这些方面下功夫。  
@@ -644,7 +646,7 @@
 ## 工具·心态·公告（28 篇）
 
 - 2026-12-16 · [哥飞年终大会的一些感悟](https://kingdom7594.github.io/overseas-site-kb/article/2247486290.html) · 公告/推广 — 最近参加完哥飞年终大会，收获还是蛮多的，也有很多朋友总结分享了这次大会的干货。  
-  归档：`articles/318-哥飞年终大会的一些感悟-6290.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486290&idx=1&sn=c4c8b03e2078ddee838204b6293199ba&chksm=c28d2f09f5faa61f5a805cdf4149773cbc73443aaa5c247ef887835f5335ab4d67154725f8ae#rd
+  归档：`articles/319-哥飞年终大会的一些感悟-6290.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486290&idx=1&sn=c4c8b03e2078ddee838204b6293199ba&chksm=c28d2f09f5faa61f5a805cdf4149773cbc73443aaa5c247ef887835f5335ab4d67154725f8ae#rd
 - 2026-11-11 · [哥飞出海社群怎么样，怎么用？](https://kingdom7594.github.io/overseas-site-kb/article/2247486272.html) · 公告/推广 — 最近哥飞社群双十一优惠，好多朋友也是趁着这个机会，通过我的邀请码进入了社群。  
   归档：`articles/310-哥飞出海社群怎么样-怎么用-6272.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486272&idx=1&sn=7264a7fae7aae9cecd8b1f7ed4f0a85a&chksm=c28d2f1bf5faa60d8abf167b4ef2e02ad398794502bf4305a99859d5920190cd21377168a1a8#rd
 - 2026-11-01 · [出海社群双十一超低折扣，明年开始涨价了](https://kingdom7594.github.io/overseas-site-kb/article/2247486239.html) · 公告/推广 — 今天分享一下哥飞社群的双十一优惠，是限时7折，1820，明年也会涨价，价格变成5200，想要加入的朋友，现在是抄底的时候。  

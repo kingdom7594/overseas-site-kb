@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a></div>
 <h1>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</h1>
-<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
+<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
 <div class="tags"><span class="tag">案例与复盘</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
 <div class="box"><h2>摘要</h2><p>昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。</p></div>
 <div class="box"><h2>要点</h2><ul><li>从必应搜索进首页，43 秒就用 Google 一键登录完成了注册；</li><li>注册完不到 2 分钟，他没急着在网页里生图，而是直接点进 Integrations 页面，建了一把带写权限的 API Key；</li><li>过了大概 9 分钟，他的 AI 客户端通过 MCP 连上了我的服务端，先调了一遍 get_account 查余额和报价；</li><li>接着让 AI 帮他生成了 4 张候选图，一张高画质成品都还没跑，就直接点进账单页停留 71 秒，跳过 5 刀和月付订阅，用 Stripe Link 不到 90 秒买下了 20 刀的 450 积分包。</li><li>前面 4 张候选图花了 4 分（因为 2 并发上限，默认的 4 张候选还被拆成了 2+2 两轮）；</li><li>接着 2 条高画质任务花了 40 分，24 小时累计已经到了 44 分；</li><li>第 3 条再要 20 分，44 + 20 = 64 &gt; 50，直接触发 429 拦截。</li></ul></div>
@@ -110,7 +110,7 @@
 <p>朝着深海出发的浅水虾，走慢点没关系，方向不偏就行。</p>
 <p>都看到这里了，点下方名片一起折腾 👇</p></div></div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487983&amp;idx=1&amp;sn=b2cce0aac301c7d23b0f9540c05d28c9&amp;chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="2247486290.html"><span>哥飞年终大会的一些感悟</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487858.html"><span>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集</span><time>2026-11-30</time></a><a class="rel" href="2247486272.html"><span>哥飞出海社群怎么样，怎么用？</span><time>2026-11-11</time></a><a class="rel" href="s2-2247487622.html"><span>2 群满员、3 群开闸！10 月出海做站与开源破局精选合集</span><time>2026-10-31</time></a><a class="rel" href="2247486227.html"><span>梳理下最近新词出单的几个复盘</span><time>2026-10-25</time></a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="2247486290.html"><span>哥飞年终大会的一些感悟</span><time>2026-12-16</time></a><a class="rel" href="s5-2247483986.html"><span>Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万</span><time>2026-12-03</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487858.html"><span>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集</span><time>2026-11-30</time></a><a class="rel" href="2247486272.html"><span>哥飞出海社群怎么样，怎么用？</span><time>2026-11-11</time></a><a class="rel" href="s2-2247487622.html"><span>2 群满员、3 群开闸！10 月出海做站与开源破局精选合集</span><time>2026-10-31</time></a></div>
 <div class="pager"><a href="2247486290.html">← 哥飞年终大会的一些感悟</a><a href="s4-2247504093.html" style="text-align:right">别人卖$299的AI建站模板，我今天免费开源了 →</a></div>
 </div></div>
 
