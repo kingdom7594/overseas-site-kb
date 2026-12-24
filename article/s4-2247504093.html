@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>别人卖$299的AI建站模板，我今天免费开源了 · 网站出海知识库</title>
+<meta name="description" content="前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a></div>
+<h1>别人卖$299的AI建站模板，我今天免费开源了</h1>
+<div class="meta"><time>2026-12-18</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「刘小排r」 · 单篇精选</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span></div>
+<div class="box"><h2>摘要</h2><p>前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。</p></div>
+<div class="box"><h2>要点</h2><ul><li>先交代它是什么：一套面向编程 Agent 的全栈 AI 产品建站底座，底层直接从我自己多个产品里提炼出来，其中单一个 Raphael AI 就跑着 300 万月活，几个产品加起来跑过上千万月活，按 MIT 协议免费开源，拿去做收费商业产品就…</li><li>官网在 <a href="https://builder.a7s.ai/zh/，" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/zh/，</a></li><li>开源仓库在 <a href="https://github.com/A7s-AI/a7s-builder（请大家帮忙点一个star" target="_blank" rel="noopener noreferrer">https://github.com/A7s-AI/a7s-builder（请大家帮忙点一个star</a>）。</li><li>举三个最直观的例子：如果你要做一个能跑代码、能分析数据的 Agent 产品，那必须用到隔离沙箱；如果你要做一个类似无限画布的 AIGC Agent 产品，像 Lovart 那样，就不一定需要沙箱；如果你做的是套壳类 AIGC 产品，那肯定完…</li><li>界限我直接说透：如果你团队已经铁了心沿用 Next.js、自建 Kubernetes 和 PostgreSQL，别硬套 A7s Builder，选 Supastarter 这种 Next.js 商业方案更顺手。</li><li>「请先读 <a href="https://builder.a7s.ai/start.md" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/start.md</a> ，然后问我想做什么产品。先在我本地做一版能跑的给我试。」</li><li>官网地址：<a href="https://builder.a7s.ai/zh/" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/zh/</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>前几天我推了自己做的网站统计工具 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a>（a7s.ai），今天轮到它的另一半正式登场了：<strong>A7s Builder</strong>。</p>
+<p>先交代它是什么：一套面向编程 Agent 的全栈 AI 产品建站底座，底层直接从我自己多个产品里提炼出来，其中单一个 Raphael AI 就跑着 300 万月活，几个产品加起来跑过上千万月活，<strong>按 MIT 协议免费开源，拿去做收费商业产品就行</strong>。</p>
+<p>官网在 <strong>https://builder.a7s.ai/zh/</strong>，</p>
+<p>开源仓库在 <strong>https://github.com/A7s-AI/a7s-builder</strong>（请大家帮忙点一个star）。</p>
+<p>海外类似的全栈商业模板，便宜的一套卖 299 美元，贵一点的甚至卖到上千美元。今天我直接 MIT 免费开源了。</p>
+<p><strong>其实我刚才这个说法可能有点太谦虚了。</strong></p>
+<p><strong>因为那些做出 299 美元模板卖给你的人，他们自己并做不出来 Raphael AI 这种几百万月活的工具，所以他们 299 美元的模板到底靠不靠谱，是要打一个问号的。</strong></p>
+<p><strong>一、299 美元买的模板，可能是个草台班子</strong></p>
+<p>这话不是凭空挑刺。</p>
+<p>去年，市面上有一个非常流行、卖 299 美元的收费建站模板，突然爆出了一次大规模安全事故。</p>
+<p>那天有位朋友急匆匆给我发微信提醒，我点开一看直接看乐了：这套收费模板的登录和注册页面写漏了配置，随便在终端敲一条 curl 命令去扫目标网站的 /sign-in 路径，直接就能从网页源码里把 google_client_secret、github_client_secret、stripe_secret_key、r2_secret_key、resend_api_key、kie_api_key 这六把服务端核心密钥全扒下来。</p>
+<p>朋友知道我有网站也用了这套别人的商业Starter，就赶紧私聊我，让我尽快修复，并且在微信里甩了四个字：<strong>草台班子</strong>。</p>
+<p>等模板作者匆忙把漏洞补上的时候，群里已经有倒霉的站长被连夜刷掉了好几千美元。</p>
+<p>我不点名这是哪家产品，这个漏洞去年也早就修掉了。我把这张聊天记录翻出来，只想讲一个大家平时很容易忽略的现实。</p>
+<p>写一个看着漂亮的演示站，和扛住几百万真实用户、每天真金白银过账的生产系统，完全是两回事。</p>
+<p>很多卖商业模板的人，自己压根没操盘过大规模真产品，平时录宣传视频全走最顺利的那一条路。可你真花 299 美元买回去挂上收款按钮，死的全在那些没人爱写的脏活里：只剩 1 个积分，用户手快连点两下并发查余额，账本直接扣成负数；支付平台网络抖动重发了两遍回调，白白多送一倍积分；用户买 100 积分用了 30 分申请全额退款，剩下 70 分照样白嫖；团队把离职员工踢出去了，对方的旧浏览器标签页和旧 API Key 还能继续花团队钱。</p>
+<p>别说卖 299 美元的模板，很多人自己拿 Codex 从零“许愿式编程”搓网站，也全栽在这一关。首页半小时就能搓出来，真敢打开收款链接，后台分分钟乱成一锅粥。</p>
+<p><strong>二、从千万月活底盘提炼，再人肉配 Codex 死磕 16 轮盲审</strong></p>
+<p>现在满大街都在吹“AI 写生产代码”，但 90% 的玩法根本经不起推敲。</p>
+<p>很多人让 AI 写完代码，顺手在同一个聊天框里问一句：“帮我检查下有没有安全漏洞和 Bug？”</p>
+<p>AI 照例顺着夸你两句“架构清晰、逻辑严谨、边界处理到位”，你美滋滋就敢推上生产环境收美元了。这跟让考生自己给自己判满分有什么区别？</p>
+<p>我做 A7s Builder 没走“拍脑袋让 AI 从零现搓”那条路。</p>
+<p>第一步，先把我自己手上多个产品里能提炼出来的基础架构一点点抽出来做底盘。这些产品加起来跑过<strong>月活上千万真实用户</strong>，像登录、积分账本、并发扣费、回调对账、私有存储这些脏活，早就在真实大流量里撞过无数次南墙、踩平过无数个坑。</p>
+<p>底盘提炼成型之后，我上了<strong>人肉把关 + GPT-6.3-Codex 深度审核</strong>的双重保险。核心架构边界和账务逻辑我自己人肉逐块盯死，同时拉了另一个独立 Bot，调度 <strong>GPT-6.3-Codex（ GPT-6.3 Astra xhigh）</strong> 当红队死对头，对整个代码仓做<strong>跨模型独立只读盲审</strong>。</p>
+<p>前几天写 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247504018&amp;idx=1&amp;sn=1908976f315cb5f412ac3fb8ae163c9b&amp;scene=21#wechat_redirect">GPT-6.3 Astra</a> 的时候我刚吐槽过，GPT 家族天生爱挑刺、怕担责、满嘴免责声明，拿来写公众号文章烦死人，拿来做代码红队简直是天选之子。</p>
+<p>第一轮盲审报告砸回来，当场亮了红灯：拦下 4 个发布阻断、15 个重要漏洞。比如用户刚注销账号，几秒后旧订阅的续费回调正好撞进来，系统居然还顺手给已注销账号发了积分；老数据库往新版本升级时，人工调正负分直接撞上了旧表的检查约束。</p>
+<p>修完打回再审，不放行就继续修。就这么死磕了整整 <strong>16 轮独立盲审</strong>。</p>
+<p>审到第 10 轮、第 16 轮的时候，连我自己都看愣了：它已经开始疯狂模拟“同一毫秒内收到两条互相冲突的订阅续费回调、并且网络乱序到达”的极端竞态，在本地真实数据库里一口气跑了 <strong>3,701 次签名回调投递、62,461 次库层实核</strong>，硬是把 72 种事件全排列全压成了零孤行、零外键报错。</p>
+<p>抠到最后连我都有点受不了。正式开源之后，我专门给自家 Bot 立了条新规矩：<strong>以后日常审社区 PR，Codex 最多只审 1 轮，只卡 P0 和阻塞项，别把提交代码的活人给审疯了。</strong></p>
+<p>把这 16 轮抠出来的硬东西落到架构上，主要就是三件事。</p>
+<p><strong>第一，账务规则全压进数据库层，绝不指望应用代码自觉。</strong></p>
+<p>跨模式一共 <strong>43 张 D1 应用表</strong>，单是商业账务模块就有 <strong>37 张表和 26 个库层触发器</strong>，其中 5 个触发器直接管积分。余额不够，数据库层直接 RAISE(ABORT) 拦死；结账有 45 秒租约防重复下单；整包全额退款自动收回没用完的积分，已经消耗掉的部分标出来转站主人工复核；移出团队成员时，触发器同步重置会话并吊销团队密钥。</p>
+<p><strong>第二，底座锁死纯 Cloudflare 全家桶，全程官方最新 cf CLI，彻底禁掉 wrangler。</strong></p>
+<p>以前搭个出海站，Vercel、Supabase、AWS S3、Resend 外加一台任务机，光伺候五家平台的账号和环境变量就够喝一壶。A7s Builder 只要你手里有一个 Cloudflare 账号，Workers、D1 数据库、私有 R2 存储、Queues 异步队列、Containers 视频渲染与代码沙箱、Cloudflare Email、Turnstile 无感防刷全部打通。</p>
+<p>至于为什么彻底禁掉 wrangler，因为 Cloudflare 新发布的官方 cf CLI 覆盖三千多个完整 API，默认返回 JSON 还自带 cf cli search，天生就是给 AI Agent 干活设计的。生成出来的项目还内置一份终身生效的 AGENTS.md，防止第二天你新开窗口时，Agent 照着旧记忆把 wrangler.toml 塞回来把架构改散。</p>
+<p><strong>第三，避免大炮打蚊子，按产品形态自动适配最合适的架构。</strong></p>
+<p>做 AI 产品最容易犯的毛病就是大炮打蚊子，不管做什么，上来就把全套重型组件全堆到脸上，结果开发慢、运维重、云账单白花钱。不同的应用，本来就该配不同的技术架构选项和技术栈。</p>
+<p>举三个最直观的例子：如果你要做一个能跑代码、能分析数据的 Agent 产品，那必须用到隔离沙箱；如果你要做一个类似无限画布的 AIGC Agent 产品，像 Lovart 那样，就不一定需要沙箱；如果你做的是套壳类 AIGC 产品，那肯定完全不用沙箱。</p>
+<p>要把这种架构选型决策做对，需要不少一线工程积累，很多新手和小白用户未必有这个背景知识来判断，也不知道该勾选哪些模块。所以我认真打磨了这份 <strong>START.md</strong>，让 AI 用自然语言先问清楚你的需求，再自动帮你挑出最合适、不臃肿的技术架构和模块组合。</p>
+<p>底层一共拆成 10 个物理模块，第一版先轻装跑通核心流程，真有客户要买会员、建团队或者补沙箱了，再用 --add 按需增量装进去，绝不会把你辛辛苦苦爆改好的首页 src/routes/index.tsx 冲掉。后台开个开关，还能吐出 /agent.md、REST 接口和流式 HTTP /mcp，让外部 Agent 拿用户授权后直接代下单、查进度、扣积分，超时重试共用 taskKey 也不会扣两遍。</p>
+<p><strong>三、还没正式发文章，学生已经靠它收了近 300 美元</strong></p>
+<p>12 月 14 日晚上我把 A7s Builder 推上 GitHub，15 日在公众号悄悄发了一篇一百多字的内测短文，压根还没正式推广。</p>
+<p>这三天半里跑出来的真实结果，比我自己吹一百句都管用。</p>
+<p>最让我开心的一个案例，来自我的学生临江仙。他昨天发了一篇一万六千多字、带 56 张实拍截图的详细实战文章（并且公众号文章都是复制到我的风格😂）：<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>。</p>
+<p>他平时常和朋友打德州扑克，觉得市面上专业的 GTO 软件又贵又只扔一堆冷冰冰的概率表，从不解释“为什么这手牌要加注”。于是他备好 26,194 个真实策略节点的数据，拿 A7s Builder 配 Codex 和 GPT-6.3 Astra，做了个叫 Muckless（muckless.com）的德州扑克 AI 教练网站。</p>
+<p>从备好需求文档到网站完整上线，<strong>他只花了一个下午；发布不到一周，已经收到近 300 美元真钱。</strong></p>
+<p>他的实操复盘里有两个细节很耐看。</p>
+<p>一个是权限和成本。上云授权时，Cloudflare 浏览器默认页一次勾了 477 项权限，连账单和 DNS 改动全在里面。Codex 扫了一眼立刻叫停，改走官方 cf CLI 重新发起最小范围申请，把权限硬压成了只要 5 项。接通大模型后，他实测跑完一手牌的 AI 深度拆解，真实成本只有 0.001041 美元，差不多七厘人民币，同一手牌重看直接命中缓存不扣二次分。</p>
+<p>另一个是很多人最担心的“模板感”。临江仙半小时跑完第一版本地预览时，他自己也嫌首页显得廉价，而且把三个免费工具全摆在首屏，淹没了真正收费的 AI 拆解卖点。</p>
+<p>他没动主线代码，直接让 Codex 出了三版高保真静态 HTML 挑方向，几轮微调之后，把首屏改成了下面右边这个深墨绿配黑卡的扑克质感。两张图并排看，谁能看出来底子是同一套开源模板？</p>
+<p>|  |  |<br />
+| Muckless 第一版本地预览（初稿） | 爆改后正式上线首屏（muckless.com） |</p>
+<p>上线同步私有仓库前，他顺手跑完了一轮全量验收：277 项本地自动化测试、84 项正式站检查、74 项 SEO 网址检查全部通过，Cloudflare 生产流量 100% 承接。</p>
+<p>更让我惊喜的，是仓库里自己长出来的社区活力。</p>
+<p>临江仙在测大模型时撞过一个线上小坑：Cloudflare Worker 默认缺一个 redirect 兼容开关。他刚记进问题清单，转头就发现开源仓已经修好了。</p>
+<p>出手填坑的，是社区里冒出来的一位神人开发者 <strong>@netlogs</strong>。</p>
+<p>这老哥一边拿 A7s Builder 做自己的真产品，一边顺手把碰到的每一个生产细节全提成了高质量 PR 扔回主仓。短短两天，<strong>他一个人就干进了 11 个 PR</strong>，从支付跳回早于回调时的自动轮询、账单门户返回保留当前语言，到直接撑起 v1.1.0 里程碑的 Google One Tap、多语 SEO 路径、博客正文按需加载和静态资源一年强缓存。</p>
+<p>再加上帮着修 Windows 兼容的 @jidekaixin2dian、修独立版 pnpm 的 @dao1oad 等几位开发者，开源才 84 个小时，还没发过一篇正经推广文章，仓库已经拿了 <strong>173 个 Star、72 个 Fork、连发 15 个版本，收到 16 个社区 PR 并合入了 13 个</strong>，也被 awesome-cloudflare、awesome-tanstack-start 等 10 个高星开源目录主动收了进去。</p>
+<p>买闭源付费模板，你撞了坑只能干等作者什么时候想起来修；MIT 开源把代码摊在阳光下，大家真拿去做生意，坑是全社区一起帮你填的。</p>
+<p><strong>四、怎么选，以及我凭什么免费开源</strong></p>
+<p>聊到选型，海外主流商业模板整体价位普遍在 200 到 1,500 美元之间。我挑海外最知名、卖得也最贵的 <strong>Supastarter（249 到 1,499 美元）</strong> 做个直接的 1v1 对照，大家一眼就能看明白各自适合什么场景。</p>
+<p>界限我直接说透：如果你团队已经铁了心沿用 Next.js、自建 Kubernetes 和 PostgreSQL，别硬套 A7s Builder，选 Supastarter 这种 Next.js 商业方案更顺手。</p>
+<p>顺带说一句，<strong>如果你现在已经是 ShipAny 或者 MkSaaS 的付费用户，其实完全可以继续用原版，他们俩的代码质量也挺高的</strong>，没必要为了换而换。A7s Builder 是给还没买过模板、或者想直接跑在纯 Cloudflare 体系上用 Agent 干活的朋友，多一个免费开源的硬底座。</p>
+<p>那花这么多功夫打磨、连磕 16 轮红队盲审的工程底盘，我直接 MIT 免费送，图什么？</p>
+<p>我就不装什么无私奉献的圣人了，这笔商业账极其简单，就一句话：</p>
+<p><strong>用 A7s Builder 做出产品，用 A7s Analytics 看懂增长。</strong></p>
+<p>建站只是上半场，产品上线后最难的是知道用户从哪来、在哪一步掉头走了、哪篇帖子或哪个 AI 助手带来了真付款。A7s Builder 里已经把 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a> 的第一方代理、支付收入归因和本机 pnpm growth draft 改版工作流全接顺了。</p>
+<p>你在我这儿免费拿底座把产品做出来，上线顺手接上免费额度很高的 A7s Analytics 看数据；等哪天你的产品跑爆了、月流量上到百万千万级，自然会来买 A7s Analytics 的付费套餐。你先赚到钱，我再赚你后面的服务费，这才是能做十年的正经生意。</p>
+<p><strong>五、复制一句话就能试</strong></p>
+<p>这套模板和传统脚手架最大的区别在于用法。你不用先 clone 一大坨代码啃半天文档，只要把官网首屏这句话复制给你的编程 Agent：</p>
+<p>「请先读 https://builder.a7s.ai/start.md ，然后问我想做什么产品。先在我本地做一版能跑的给我试。」</p>
+<p>Agent 会自己读完这份 1,400 多行的自包含启动手册，检查你的本机环境、和你对齐需求边界，免 Docker、免模型密钥，几分钟先在你自己电脑上跑出一个免费可交互的本地预览版。</p>
+<p>如果你脑子里还比较模糊，连做什么产品都没拿准，也照样能发过去。我们在 START.md 里顺手埋了个小彩蛋，Agent 发现你想法还没钉死时，会弹出「AI 刘小排」免费产品顾问的小程序码，陪你先免费抠清具体用户和痛点再动手。</p>
+<p><strong>我其实觉得，我这套 Starter 是不需要教程的。把 start.md 直接发给你的 Agent，你的 Agent 自己就能一步步指导你把产品做出来。</strong>不过，如果你对自己的技术实力不太放心，想先看一遍完整实操心里才有底，不妨把我学生临江仙的这篇文章<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>直接当成详细教程来看，照着里面的 56 张实拍截图走一遍就全明白了。</p>
+<p>不想折腾本机环境的，打开官网 https://builder.a7s.ai/zh/ 也能免登录直接点着试站内三个交互案例（动画 MV 工作室、视频博主报价助手、电商对账助手），先看看这套底座能跑出什么成色。</p>
+<p>工具组合上，我现在手头最稳的搭配依然是 <strong>GPT-6.3 Astra</strong> 配 Codex 或者 <strong>Orca</strong>（Claude Code 和 Antigravity 也完全兼容）。这次开源后三天半连发 15 个版本，仓库里的 Issue 响应、PR 复测和发版流，很大一部分其实就是我搭的两个 Orca Bot 在后面盯着跑的。</p>
+<p>最后借临江仙复盘里最打动我的一段话收个尾。</p>
+<p>跑完整个从想法到收美元的流程后，他回头一算，花时间最久的压根不在写代码和接支付上，全耗在了「写最初的需求文档」和「磨首页第一屏」。</p>
+<p>当登录、账本、支付、部署这些工程脏活被开源底座和 AI 压成一下午的活儿之后，你终于没法再拿“技术太难”当借口了。剩下的全部精力，都得拿去正面回答那个最要命的问题：</p>
+<p><strong>「为什么是我？」</strong></p>
+<p>官网地址：https://builder.a7s.ai/zh/</p>
+<p>开源仓库（MIT）：https://github.com/A7s-AI/a7s-builder</p>
+<p>Agent 启动手册：https://builder.a7s.ai/start.md</p>
+<p>东西全摊在这儿了，免费开源，拿去用就行。用顺手了或者踩到什么新坑，直接去 GitHub 仓库提 Issue 或 PR，我们一起把它磨得更趁手。</p>
+<p>如果你用A7s Builder做出来了满意的产品，欢迎把截图和网址发到评论区！</p>
+<p>AI这么厉害，我们就别袖手旁边了，加入我，成为Builder，亲手做出属于你的产品代表作，才算没有辜负这个时代！</p>
+<p>期待你的大作！</p></div></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以公众号为准）。</span><a class="btn" href="https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s2-2247487973.html"><span>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</span><time>2026-12-16</time></a><a class="rel" href="s2-2247487880.html"><span>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因</span><time>2026-12-03</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487858.html"><span>订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集</span><time>2026-11-30</time></a><a class="rel" href="2247486284.html"><span>让 AI 每天帮我盯 SERP，新站一冒头当天就知道</span><time>2026-11-17</time></a><a class="rel" href="s2-2247487760.html"><span>刚出单数据库一天连崩两次！Cloudflare 全家桶万字踩坑复盘</span><time>2026-11-16</time></a></div>
+<div class="pager"><a href="s2-2247487983.html">← 复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</a><span></span></div>
+</div></div>
+
+</body>
+</html>

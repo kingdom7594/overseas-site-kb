@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具），共 318 篇，2025-09-14 ~ 2026-12-17。
+来源：微信公众号 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选，A7s Builder / AI 建站相关），共 319 篇，2025-09-14 ~ 2026-12-18。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -22,7 +22,7 @@
 - **广告投放**（15 篇）— Google Ads、Reddit 广告、投流基础、目标设置与投放实操。 → `topics/ads.md` · https://kingdom7594.github.io/overseas-site-kb/topic/ads.html
 - **支付与收款**（22 篇）— Stripe/PayPal/Creem 注册、收款提现、手续费、防封与争议处理。 → `topics/payment.md` · https://kingdom7594.github.io/overseas-site-kb/topic/payment.html
 - **产品与定价**（32 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
-- **建站与开发**（44 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
+- **建站与开发**（45 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（19 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
 - **案例与复盘**（12 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
 - **工具·心态·公告**（28 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
@@ -478,8 +478,10 @@
 - 2025-09-14 · [定价策略](https://kingdom7594.github.io/overseas-site-kb/article/2247483834.html) — 成本定价：确保每次调用都不亏，并覆盖支付/CDN/客服等隐性成本，然后确定一个毛利率去进行定价。  
   归档：`articles/001-定价策略-3834.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483834&idx=1&sn=22dac165080f5243dafe1751bdf04599&chksm=c28d25e1f5faacf755dcf36a58d50afda5f35fa8634c9db28416f7b555627a9d0a5371feec2a#rd
 
-## 建站与开发（44 篇）
+## 建站与开发（45 篇）
 
+- 2026-12-18 · [别人卖$299的AI建站模板，我今天免费开源了](https://kingdom7594.github.io/overseas-site-kb/article/s4-2247504093.html)（刘小排r） — 前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。  
+  归档：`articles/319-别人卖-299的AI建站模板-我今天免费开源了-4093.md` · 原文：https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd
 - 2026-12-03 · [被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487880.html)（浅滩小虾米） — 昨天刚从朋友那边回到家。前几天病了一场，积压的事情得一件件捡起来了。  
   归档：`articles/315-被问最多的-Umami-自建指南-Vercel-Supabase-免费挂十几个站-7880.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487880&idx=1&sn=b3ac86b651084ee1cd6e4f19cac7bd5e&chksm=f035370ec742be18124e8fcf5178dd47ed424163182542ee50a8cdb95d190210ad75d1ae1c86#rd
 - 2026-11-30 · [订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487858.html)（浅滩小虾米） — 先跟各位道个歉：昨天 29 号因为身体原因，鸽了一期 Orz。  
