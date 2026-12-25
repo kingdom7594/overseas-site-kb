@@ -23,7 +23,7 @@
     cards.innerHTML = rows.map(function(a){
       var tags = (a.g||"").split("|").filter(Boolean).slice(0,5).map(function(t){ return '<span class="tag">'+esc(t)+'</span>'; }).join("");
       return '<a class="card" href="article/'+a.i+'.html">'
-        + '<div class="top"><span class="cat">'+esc(a.n)+'</span><span>'+esc(a.d)+' · '+esc(a.sn||'')+(a.ad?' · <span class="badge">公告/推广</span>':'')+'</span></div>'
+        + '<div class="top"><span class="cat">'+esc(a.n)+'</span><span>'+esc(a.d)+' · '+esc(a.sn||'')+(a.ad?' · <span class="badge">公告/推广</span>':'')+(a.rm?' · <span class="badge">原文已下架</span>':'')+'</span></div>'
         + '<h3>'+esc(a.t)+'</h3>'
         + '<p>'+esc(a.s)+'</p>'
         + '<div class="tags">'+tags+'</div></a>';

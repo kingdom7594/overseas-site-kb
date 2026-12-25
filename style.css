@@ -94,6 +94,11 @@ p.secsub{margin:0 0 14px;color:var(--muted);font-size:13.5px}
 .ref{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:13.5px;color:var(--ink)}
 .ref:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
 .ref i{font-style:normal;color:var(--muted);font-size:11.5px}
+.bp-steps{margin:8px 0 12px;padding-left:22px}
+.bp-steps li{margin:5px 0;line-height:1.75}
+.bfrom{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.bfrom:hover{color:var(--accent)}
+.navsub{font-size:13px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:20px;padding:22px 0 40px;color:var(--muted);font-size:12.5px;line-height:1.8}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 .topbar a.on{color:var(--ink);font-weight:650}

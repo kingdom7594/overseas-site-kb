@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Stripe 产品配置 · 网站出海知识库</title>
-<meta name="description" content="早上好，朋友们，昨天分享了Stripe注册，今天分享一下stripe 产品配置 主要是 私钥，webhook，产品创建 找到私钥配置到环境变量中 在左下方的开发人员找到webhook，打开后，选择添加事件 输入筛选要监听的事件 - in…">
+<meta name="description" content="早上好，朋友们，昨天分享了Stripe注册，今天分享一下stripe 产品配置 主要是 私钥，webhook，产品创建 找到私钥配置到环境变量中在左下方的开发人员找到webhook，打开后，选择添加事件 输入筛选要监听的事件 - inv…">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a></div>
 <h1>Stripe 产品配置</h1>
 
 <div class="meta"><time>2025-10-11</time><span>·</span><a href="../topic/payment.html">支付与收款</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
@@ -18,24 +18,20 @@
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>早上好，朋友们，昨天分享了Stripe注册，今天分享一下stripe 产品配置 主要是 私钥，webhook，产品创建 找到私钥配置到环境变量中 在左下方的开发人员找到webhook，打开后，选择添加事件 输入筛选要监听的事件 - in…</p></div>
+<div class="box"><h2>摘要</h2><p>早上好，朋友们，昨天分享了Stripe注册，今天分享一下stripe 产品配置 主要是 私钥，webhook，产品创建 找到私钥配置到环境变量中在左下方的开发人员找到webhook，打开后，选择添加事件 输入筛选要监听的事件 - inv…</p></div>
 <div class="box"><h2>要点</h2><ul><li>invoice.paid</li><li>checkout.session.completed</li><li>customer.subscription.created</li><li>4242 4242 4242 4242 - 成功支付</li><li>4000 0000 0000 3220 - 需要 3D 安全认证</li><li>4000 0000 0000 9995 - 资金不足失败</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>早上好，朋友们，昨天分享了<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484110&amp;idx=1&amp;sn=4fe5ad8ca9b23269a1a67a74512e5417&amp;scene=21#wechat_redirect">Stripe注册</a>，今天分享一下stripe 产品配置 主要是 私钥，webhook，产品创建</p>
-<p>找到私钥配置到环境变量中</p>
-<p>在左下方的开发人员找到webhook，打开后，选择添加事件</p>
+<p>找到私钥配置到环境变量中在左下方的开发人员找到webhook，打开后，选择添加事件</p>
 <p>输入筛选要监听的事件</p>
 <ul>
 <li>invoice.paid</li>
 <li>checkout.session.completed</li>
 <li>customer.subscription.created</li>
 <li>customer.subscription.updated</li>
-<li>customer.subscription.deleted    选择创建webhook 端点，输入一个名称，和对应 Webhook URL</li>
+<li>customer.subscription.deleted选择创建webhook 端点，输入一个名称，和对应 Webhook URL</li>
 </ul>
 <p>image.png</p>
-<p>创建完成之后，就可以复制对应webhook的密钥后续去使用</p>
-<p>创建对应的产品，在产品目录里面，选择创建产品</p>
-<p>输入是名称，对应是订阅还是一次性收费，注意收费的币种，选择是按月收费还是按年收费</p>
-<p>复制你的价格id 到环境变量里面</p>
+<p>创建完成之后，就可以复制对应webhook的密钥后续去使用创建对应的产品，在产品目录里面，选择创建产品输入是名称，对应是订阅还是一次性收费，注意收费的币种，选择是按月收费还是按年收费复制你的价格id 到环境变量里面</p>
 <p>本地测试的话，可以使用Stripe CLI 本地转发</p>
 <p>沙盒环境，是有对应的虚拟卡可以测试支付 https://docs.stripe.com/testing</p>
 <ul>

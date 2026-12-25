@@ -17,6 +17,8 @@
 - 首页（可搜索，可按主题/来源筛选）：https://kingdom7594.github.io/overseas-site-kb/
 - 全部目录（主题导航 + 每篇摘要 + 原文链接）：https://kingdom7594.github.io/overseas-site-kb/INDEX.md
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
+- 进阶路线：https://kingdom7594.github.io/overseas-site-kb/advanced.html
+- 最佳实战（SOP 清单）：https://kingdom7594.github.io/overseas-site-kb/best.html
 - 工具库（201 个出海增长工具，整理自 Gingiris tools.gingiris.com）：https://kingdom7594.github.io/overseas-site-kb/tools.html
 - 增长博客列表（Gingiris 出海增长 Blog 75 篇英文长文，支持中文/English 浏览；每篇文章页含中文译文与 English 原文切换）：https://kingdom7594.github.io/overseas-site-kb/blog.html
 - 主题页：`https://kingdom7594.github.io/overseas-site-kb/topic/<slug>.html`
