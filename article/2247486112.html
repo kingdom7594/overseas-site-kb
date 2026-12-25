@@ -14,13 +14,13 @@
 <h1>通过 API 分析Bing 数据</h1>
 
 <div class="meta"><time>2026-08-22</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/data.html">数据分析</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「网站出海每日分享」</span></div>
-<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">数据分析</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span></div>
 
 
 <div class="artpanel" data-panel="en">
 <div class="box"><h2>摘要</h2><p>之前分享过通过 api 和mcp 获取 gsc和Google Analytics 的数据，我最近把多个网站的这些平台的数据都整合到一起，方便整体的数据查看和归因分析。</p></div>
 <div class="box"><h2>要点</h2><ul><li>GetQueryStats：关键词数据 — 获取 Top Queries，可以拿到 Query / Clicks / Impressions 等</li><li>GetPageStats：页面数据 — 看哪些 URL 获得了展示和点击。</li><li>GetPageQueryStats：页面 → 关键词 — 指定一个页面，看它对应的搜索词。</li><li>GetQueryPageStats：关键词 → 页面 — 指定一个关键词，看对应页面的流量表现。</li><li>GetRankAndTrafficStats：整站流量 — 获取整站按日期的 Clicks / Impressions。</li><li>分析网站页面存在哪些问题可以优化，收录是否有问题</li><li>看看哪些页面在上升还是下降，可以从哪里进行优化</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>之前分享过通过 api 和mcp 获取 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485849&amp;idx=1&amp;sn=a80cab22deb5b2e485de129b4e91cc8d&amp;scene=21#wechat_redirect">gsc</a>和<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485106&amp;idx=1&amp;sn=efb8bae854c9f6bf9b84ad6f4c98ac38&amp;scene=21#wechat_redirect">Google Analytics</a> 的数据，我最近把多个网站的这些平台的数据都整合到一起，方便整体的数据查看和归因分析。发现还缺少一些数据，比如bing 其实也是有对应的API 可以去获取到类似GSC的数据的。今天就来分享一下通过api 获取到bing的数据。</p>
+<div class="box"><h2>全文</h2><div class="md"><p>之前分享过通过 api 和mcp 获取 <a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485849&amp;idx=1&amp;sn=a80cab22deb5b2e485de129b4e91cc8d&amp;scene=21#wechat_redirect">gsc</a>和<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247485106&amp;idx=1&amp;sn=efb8bae854c9f6bf9b84ad6f4c98ac38&amp;scene=21#wechat_redirect">Google Analytics</a> 的数据，我最近把多个网站的这些平台的数据都整合到一起，方便整体的数据查看和归因分析。发现还缺少一些数据，比如bing 其实也是有对应的API 可以去获取到类似GSC的数据的。今天就来分享一下通过api 获取到bing的数据。</p>
 <p>官方接口文档：learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces</p>
 <p>这里面有很多api 查询bing 数据，常见的包括：</p>
 <ul>

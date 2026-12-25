@@ -56,6 +56,18 @@
 <h2>打回 Issue</h2>
 <ul>
 <li>issue id: 01a2aabd-1dec-7b7a-b5cb-fc5c29d517e0（BUS-338，已指派「知识库维护」，priority high）</li>
+</ul>
+<h2>复检记录（第 1 次）</h2>
+<ul>
+<li>时间：2026-12-25 10:16（Asia/Shanghai）</li>
+<li>复检对象：维护第 1 轮修复（归档仓库 <code>21a24a8</code>，公开站点 <code>677a7dc</code>），仅复检 P0-1 与 P1-3，顺带核对 P1-8。</li>
+<li>结论：<strong>通过</strong>（打回阻塞项已解除；剩余 P1-1/P1-2/P1-4/P1-5/P1-6/P1-7 与 P2 由维护明确列为本轮未修，留待第 2 轮，不阻塞本次复检）。</li>
+<li>条目状态：</li>
+<li><strong>P0-1 已解决</strong>：<code>curated/best-practices.json</code>「GEO / ChatGPT 流量六步」<code>desc</code> 与 6 条 <code>steps</code> 已按来源 <code>kb/articles/428-新站怎么拿到-ChatGPT-流量-GEO-六步实操清单-site.md</code> 六步重写（① 爬虫放行 OAI-SearchBot/ChatGPT-User + Cloudflare Bot Preference Sync/WAF 排查 + SPA 预渲染 + curl 冒烟 ② GSC/Bing/IndexNow 提交索引 ③ AI 可引用答案 ④ 站外背书 ⑤ Referer / utm_source=chatgpt.com 归因 ⑥ 免费额度/付费墙/一次性小包/简化结账），与原文逐条一致；<code>articles</code> 已补「独立站数据埋点怎么做」；<code>kb/best-practices.md</code> 与线上 <code>best.html</code> 已含新步骤（<code>OAI-SearchBot</code> 命中）。</li>
+<li><strong>P1-3 已解决</strong>：<code>reports/2026-12-25.md</code> 已补写，日期 2026-12-25、new 0 / updated 2（<code>s2-2247486559</code>、<code>s2-2247487150</code>）/ removed 0 / failed 0、validate_rc=0 errors=0 warnings=6、精选层改动与 QA 建议落实说明齐全，与 <code>data/update_report.json</code>（2026-12-25 08:16:36，updated 2）及 <code>QUALITY.md</code> 一致；重建后 <code>site/updates.html</code> 与线上 <code>updates.html</code> 均渲染「知识库更新日报 2026-12-25」（注：页面内「暂无更新日志」字样只出现在本期质检报告正文引用中，日志列表已正常展示当天日报）。</li>
+<li><strong>P1-8 顺带已解决</strong>：<code>advanced.html</code> 顶栏已含「最佳实战」，文章页（<code>s2-2247486559</code>）顶栏 7 入口齐全并含「分类」；归档仓库 <code>gen_site.py</code> 统一顶栏模板；<code>validate.py</code> 占位符检查跳过 <code>updates.html</code> 后仍能检查正文页，未放过真实泄漏。</li>
+<li><strong>仍待后续</strong>：P1-1（8 篇 NLLB 乱码译文）、P1-2（67 篇 Google 译文术语误译）、P1-4（摘要寒暄化）、P1-5（外链锚文本/流量门槛跨文冲突）、P1-6（今日两篇未进精选层）、P1-7（PH SOP 归因）及 P2 各项未修，维护已在 <code>reports/2026-12-25.md</code> 如实记录，留待第 2 轮处理。</li>
+<li>复核通过项证据：在临时副本运行 <code>python3 pipeline.py --no-fetch</code> 重建 <code>kb/articles.json</code> 与 <code>site/</code> 后运行 <code>python3 validate.py</code>，结果 <code>RESULT: errors=0 warnings=6</code>、<code>rc=0</code>（6 条 warning 与原报告一致：3 篇短笔记、2247484673 无要点且短、8 篇 NLLB 备用译文）；线上 <code>index/guide/advanced/best/tools/blog/updates</code> 均 HTTP 200；<code>updates.html</code> 展示 2026-12-25 日报；<code>best.html</code> 含新 GEO 六步要点与 <code>OAI-SearchBot</code>。</li>
 </ul></div></div><div class="box rep"><div class="rephead"><b>2026-12-25</b><span class="vbadge v-na">更新</span></div><div class="md"><h1>知识库更新日报 2026-12-25</h1>
 <ul>
 <li>更新日期：2026-12-25（自动更新 08:16:36）</li>
@@ -63,23 +75,41 @@
 <li>更新文章：</li>
 <li><code>s2-2247486559</code> 群友挖出长尾词却不知道怎么建站？我直接甩出这份“金字塔”自救指南</li>
 <li><code>s2-2247487150</code> 2026 年搞 Web 出海怎么找外链？大白话拆透高质量获取路径</li>
-<li>自动校验：<code>validate_rc=0</code>，<code>errors=0</code>，<code>warnings=6</code>（3 篇短笔记 2247484248/2247484382/2247484507、2247484673 无要点且仅 83 字、8 篇 s8 使用 NLLB 备用译文）</li>
+<li>自动校验：<code>validate_rc=0</code>，<code>errors=0</code>，<code>warnings=9</code>（第 1 轮为 6 条：3 篇短笔记 2247484248/2247484382/2247484507、2247484673 无要点且仅 83 字、8 篇 s8 使用 NLLB 备用译文；第 2 轮新增 2 条 s8 英文极短摘要 warning 与 1 条「8 篇 NLLB 备用译文仍含乱码字符（站点已隐藏待重译）」warning）</li>
 <li>全库规模：435 篇；s8 译文 Google 67 / 备用机翻 8 / 缺失 0；站点页数 453；工具 201；死链 0</li>
 </ul>
 <h2>精选层改动</h2>
 <ul>
 <li><code>curated/best-practices.json</code>「GEO / ChatGPT 流量六步」：按质检 P0-1 修正，<code>desc</code> 与 <code>steps</code> 改为来源文章《新站怎么拿到 ChatGPT 流量：GEO 六步实操清单》的六步——① 爬虫放行（OAI-SearchBot / ChatGPT-User、Cloudflare Bot Preference Sync 排查、SPA 预渲染、curl 冒烟）② GSC/Bing/IndexNow 提交索引 ③ 写成 AI 可直接引用的答案 ④ 站外背书 ⑤ 归因（Referer / utm_source=chatgpt.com）⑥ 流量承接（免费额度/付费墙/一次性小包/简化结账）；<code>articles</code> 补入 <code>独立站数据埋点怎么做</code>（<code>s7-three-layer-analytics-tracking</code>）作为归因延伸。</li>
-<li>同步重建 <code>kb/best-practices.md</code> 与站点 <code>best.html</code>。</li>
+<li><code>curated/best-practices.json</code>「外链建设行动地图」：按质检 P1-6 补入 2026-09-12 更新文章《2026 年搞 Web 出海怎么找外链？》（<code>s2-2247487150</code>）与《外链有什么用、怎么获取》，步骤补入抄竞品外链、Google 高级搜索指令挖资源页/客座投稿页（inurl:resources、"write for us" 等）、Similarweb 验真实流量、三看三不碰，以及「1k+ 起筛 / 高竞争 10 万+」分档口径。</li>
+<li><code>curated/best-practices.json</code>「Product Hunt 发布 SOP」：按质检 P1-7 将 <code>from</code> 改为多来源（Product Hunt Launch Playbook / Win Product Hunt #1 / After Product Hunt Launch / Product Hunt 首评模板），时间线对齐来源的 T-21 至 T-7、T-7 至 T-1、发布日、T+1 至 T+7；「30 分钟内回复」标注出自 Win Product Hunt #1，「80–90% 流量回落」标注出自 After Product Hunt Launch。</li>
+<li><code>curated/guide.json</code>「建站、部署上线」与 <code>curated/advanced.json</code>「内容与内页规模化」：按质检 P1-6 补入《群友挖出长尾词却不知道怎么建站？》（<code>s2-2247486559</code>），并在进阶路线写明金字塔页面层级（首页/子目录/分类页/内页/文章页）与先 MVP 验证再扩页的节奏。</li>
+<li>同步重建 <code>kb/best-practices.md</code>、<code>kb/guide.md</code>、<code>kb/advanced.md</code> 与站点 <code>best.html</code>、<code>guide.html</code>、<code>advanced.html</code>。</li>
+</ul>
+<h2>第 2 轮修复（P1 遗留项 + P2 部分）</h2>
+<ul>
+<li><strong>P1-1（8 篇 NLLB 备用译文乱码）</strong>：<code>validate.py</code> 增加 <code>⁇</code> / <code>QXQ</code> / <code>�</code> 检查（Google 译文出现即 ERROR，NLLB 备用译文报 WARNING），并检查文章 HTML 页面是否残留乱码（当前 0 页）；<code>gen_site.py</code> 对 NLLB 备用译文文章默认展示 English 原文 + 中文标题/导读，隐藏损坏的中文全文并显示说明；Google 翻译接口当前仍 429，暂未重译，接口恢复后删除对应 <code>data/s8_zh/*.json</code> 跑 <code>translate_s8.py</code> 即可替换。</li>
+<li><strong>P1-2（67 篇 Google 译文术语误译）</strong>：新增 <code>polish_s8_terms.py</code> 对 <code>data/s8_zh/*.json</code> 做术语后处理并执行（61 篇有改动）：<code>GitHub 星星/GitHub 明星</code>→<code>GitHub Stars</code>，<code>星星/明星</code>→<code>Star</code>，<code>剧本</code>→<code>实战手册</code>，<code>发射台</code>→<code>跳板</code>，<code>发射</code>→<code>发布</code>，<code>交通</code>→<code>流量</code>，<code>管道</code>→<code>管线</code>，<code>试验质量/检查试验/合格的试验/试验重点</code>→<code>试用…</code>；残留：<code>明星/剧本/发射/交通/管道/星星</code> 在 Google 译文中已清零（「后链」1 处经核实为「然后链接」误报，未替换）。<code>validate.py</code> 增加术语黑名单警告（当前 0 命中）。</li>
+<li><strong>P1-4（摘要寒暄化）</strong>：<code>build_kb.py</code> 重写 <code>extract_summary</code>——去掉段首寒暄/日期/系列前言/过渡段与引用块，优先取「先说结论」段并从多个实质段落累积到 45–118 字；<code>s2-2247486559</code> 摘要现为「这问题问得太特么专业了，可以说是从“选好词”到“建好站”最最核心的分水岭。很多兄弟在这儿搞不清楚…」，<code>s2-2247487150</code> 摘要现为「先说结论，获取外链最高性价比的方式，永远是抄竞品作业。同行能排在 Google 首页…」；全库 &lt;30 字摘要从 53 篇降到 2 篇（仅 2 篇 s8 英文短摘要）；<code>validate.py</code> 增加摘要 &lt;30 字或纯寒暄/过渡模式 warning（当前命中 2 篇 s8 英文短摘要）。</li>
+<li><strong>P1-5（外链锚文本与流量门槛跨文冲突）</strong>：新增 <code>data/editorial_notes.json</code> 机制（<code>build_kb.py</code> 构建时把编者注附到正文末尾，不改原始抓取数据、不会被下次抓取覆盖）；在 <code>s2-2247487150</code> 与 <code>s7-backlink-building-action-map</code> 互加「编者注（观点时效）」并互相链接到对方文章页：说明 2026-01-28 与 2026-09-12 两个时期的观点差异、2026 年 Google 收紧精准锚文本与垃圾外链的背景，并给出按预算/竞争度分档的流量门槛与锚文本结论（品牌词 + 裸链为主、精准词 ≤10%）；同时同步到精选层外链节措辞。</li>
+<li><strong>P1-6（今日两篇未进精选层）</strong>：见上「精选层改动」。</li>
+<li><strong>P1-7（PH SOP 归因不符）</strong>：见上「精选层改动」。</li>
+<li><strong>P2（部分）</strong>：① 分类收紧：<code>build</code> 类移除「上线」「github」两个易误触发词（全库分类变化：build 65→63，cases 16→17，traffic 60→61）；② 标签收紧：<code>数据分析</code> 去掉「gsc」触发词，正文命中阈值改为出现 ≥2 次（标题/摘要命中不受限），<code>s2-2247487150</code> 不再带 <code>build</code> 分类与 <code>数据分析</code> 标签；③ <code>gen_site.py</code> 的 <code>data.js</code> 中 75 篇 s8 摘要优先使用 <code>data/gblog_zh.json</code> 中文导读；④ 文章页 CTA 对命中价格/费率/平台政策关键词的文章加统一时效提示（「文中价格/费率/平台政策为发文时信息…以各官网最新说明为准」）。</li>
+<li><strong>附带修复</strong>：<code>gen_site.py</code> 内链属性补齐不再产生重复双引号（此前影响 138 个页面的内联链接，已修复为正常链接属性），<code>validate.py</code> 死链检查当前 0。</li>
+<li><strong>仍未做（P2，非阻塞）</strong>：<code>s2-2247487150</code> 邮件模板单行换行恢复；其余 P2 视下轮处理。</li>
 </ul>
 <h2>本轮质检（BUS-338）建议落实情况</h2>
 <ul>
-<li>P0-1（GEO 六步引用错误、漏关键步骤）：已落实，见上。</li>
-<li>P1-3（日报缺失、<code>updates.html</code> 无当天日志）：已落实，本文件补齐并重建站点，<code>updates.html</code> 已出现 2026-12-25 更新报告。</li>
-<li>P1-8（<code>advanced.html</code> 顶栏缺「最佳实战」、文章页顶栏缺「分类」）：已落实，<code>gen_site.py</code> 统一全部页面顶栏为 新手路线/进阶路线/最佳实战/分类/工具/博客/日志，重建并同步公开站点。</li>
-<li>P1-1（8 篇 NLLB 译文乱码重译 + 默认展示 English 原文）：本轮未修，待下一轮用 <code>translate_s8.py</code> 重译并补 <code>validate.py</code> 检查。</li>
-<li>P1-2（67 篇 Google 译文术语误译）：本轮未修，待下一轮做术语表后处理与术语黑名单 warning。</li>
-<li>P1-4（摘要寒暄化）、P1-5（外链锚文本/流量门槛跨文冲突）、P1-6（今日两篇未进精选层）、P1-7（Product Hunt SOP 归因）：本轮未修，待下一轮处理。</li>
-<li>P2 各项（标签收紧、邮件模板换行、s8 中文摘要、统一时效提示）：本轮未修。</li>
+<li>P0-1（GEO 六步引用错误、漏关键步骤）：已落实（第 1 轮），见上。</li>
+<li>P1-3（日报缺失、<code>updates.html</code> 无当天日志）：已落实（第 1 轮），本文件补齐并随第 2 轮更新，重建后 <code>updates.html</code> 出现 2026-12-25 日报。</li>
+<li>P1-8（<code>advanced.html</code> 顶栏缺「最佳实战」、文章页顶栏缺「分类」）：已落实（第 1 轮），<code>gen_site.py</code> 统一全部页面顶栏为 新手路线/进阶路线/最佳实战/分类/工具/博客/日志，重建并同步公开站点。</li>
+<li>P1-1（8 篇 NLLB 译文乱码重译 + 默认展示 English 原文）：部分落实——校验与默认隐藏 English 展示已做，Google 仍 429 暂未重译（待接口恢复后替换）。</li>
+<li>P1-2（67 篇 Google 译文术语误译）：已落实，见第 2 轮修复。</li>
+<li>P1-4（摘要寒暄化）：已落实，见第 2 轮修复。</li>
+<li>P1-5（外链锚文本/流量门槛跨文冲突）：已落实，见第 2 轮修复。</li>
+<li>P1-6（今日两篇未进精选层）：已落实，见「精选层改动」。</li>
+<li>P1-7（Product Hunt SOP 归因）：已落实，见「精选层改动」。</li>
+<li>P2：分类/标签收紧、data.js 中文摘要、统一时效提示已落实；邮件模板换行等其余 P2 待后续。</li>
 </ul></div></div>
 <div class="cta"><span>想直接看内容？</span><a class="btn" href="index.html">回到知识库首页 →</a></div>
 </div></div>

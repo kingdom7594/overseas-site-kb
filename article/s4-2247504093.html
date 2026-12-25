@@ -20,7 +20,7 @@
 <div class="artpanel" data-panel="en">
 <div class="box"><h2>摘要</h2><p>前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。</p></div>
 <div class="box"><h2>要点</h2><ul><li>先交代它是什么：一套面向编程 Agent 的全栈 AI 产品建站底座，底层直接从我自己多个产品里提炼出来，其中单一个 Raphael AI 就跑着 300 万月活，几个产品加起来跑过上千万月活，按 MIT 协议免费开源，拿去做收费商业产品就…</li><li>官网在 <a href="https://builder.a7s.ai/zh/，" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/zh/，</a></li><li>开源仓库在 <a href="https://github.com/A7s-AI/a7s-builder（请大家帮忙点一个star" target="_blank" rel="noopener noreferrer">https://github.com/A7s-AI/a7s-builder（请大家帮忙点一个star</a>）。</li><li>举三个最直观的例子：如果你要做一个能跑代码、能分析数据的 Agent 产品，那必须用到隔离沙箱；如果你要做一个类似无限画布的 AIGC Agent 产品，像 Lovart 那样，就不一定需要沙箱；如果你做的是套壳类 AIGC 产品，那肯定完…</li><li>界限我直接说透：如果你团队已经铁了心沿用 Next.js、自建 Kubernetes 和 PostgreSQL，别硬套 A7s Builder，选 Supastarter 这种 Next.js 商业方案更顺手。</li><li>「请先读 <a href="https://builder.a7s.ai/start.md" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/start.md</a> ，然后问我想做什么产品。先在我本地做一版能跑的给我试。」</li><li>官网地址：<a href="https://builder.a7s.ai/zh/" target="_blank" rel="noopener noreferrer">https://builder.a7s.ai/zh/</a></li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>前几天我推了自己做的网站统计工具 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a>（a7s.ai），今天轮到它的另一半正式登场了：<strong>A7s Builder</strong>。</p>
+<div class="box"><h2>全文</h2><div class="md"><p>前几天我推了自己做的网站统计工具 <a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a>（a7s.ai），今天轮到它的另一半正式登场了：<strong>A7s Builder</strong>。</p>
 <p>先交代它是什么：一套面向编程 Agent 的全栈 AI 产品建站底座，底层直接从我自己多个产品里提炼出来，其中单一个 Raphael AI 就跑着 300 万月活，几个产品加起来跑过上千万月活，<strong>按 MIT 协议免费开源，拿去做收费商业产品就行</strong>。</p>
 <p>官网在 <strong>https://builder.a7s.ai/zh/</strong>，</p>
 <p>开源仓库在 <strong>https://github.com/A7s-AI/a7s-builder</strong>（请大家帮忙点一个star）。</p>
@@ -44,7 +44,7 @@
 <p>我做 A7s Builder 没走“拍脑袋让 AI 从零现搓”那条路。</p>
 <p>第一步，先把我自己手上多个产品里能提炼出来的基础架构一点点抽出来做底盘。这些产品加起来跑过<strong>月活上千万真实用户</strong>，像登录、积分账本、并发扣费、回调对账、私有存储这些脏活，早就在真实大流量里撞过无数次南墙、踩平过无数个坑。</p>
 <p>底盘提炼成型之后，我上了<strong>人肉把关 + GPT-6.3-Codex 深度审核</strong>的双重保险。核心架构边界和账务逻辑我自己人肉逐块盯死，同时拉了另一个独立 Bot，调度 <strong>GPT-6.3-Codex（ GPT-6.3 Astra xhigh）</strong> 当红队死对头，对整个代码仓做<strong>跨模型独立只读盲审</strong>。</p>
-<p>前几天写 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247504018&amp;idx=1&amp;sn=1908976f315cb5f412ac3fb8ae163c9b&amp;scene=21#wechat_redirect">GPT-6.3 Astra</a> 的时候我刚吐槽过，GPT 家族天生爱挑刺、怕担责、满嘴免责声明，拿来写公众号文章烦死人，拿来做代码红队简直是天选之子。</p>
+<p>前几天写 <a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247504018&amp;idx=1&amp;sn=1908976f315cb5f412ac3fb8ae163c9b&amp;scene=21#wechat_redirect">GPT-6.3 Astra</a> 的时候我刚吐槽过，GPT 家族天生爱挑刺、怕担责、满嘴免责声明，拿来写公众号文章烦死人，拿来做代码红队简直是天选之子。</p>
 <p>第一轮盲审报告砸回来，当场亮了红灯：拦下 4 个发布阻断、15 个重要漏洞。比如用户刚注销账号，几秒后旧订阅的续费回调正好撞进来，系统居然还顺手给已注销账号发了积分；老数据库往新版本升级时，人工调正负分直接撞上了旧表的检查约束。</p>
 <p>修完打回再审，不放行就继续修。就这么死磕了整整 <strong>16 轮独立盲审</strong>。</p>
 <p>审到第 10 轮、第 16 轮的时候，连我自己都看愣了：它已经开始疯狂模拟“同一毫秒内收到两条互相冲突的订阅续费回调、并且网络乱序到达”的极端竞态，在本地真实数据库里一口气跑了 <strong>3,701 次签名回调投递、62,461 次库层实核</strong>，硬是把 72 种事件全排列全压成了零孤行、零外键报错。</p>
@@ -63,7 +63,7 @@
 <p><strong>三、还没正式发文章，学生已经靠它收了近 300 美元</strong></p>
 <p>12 月 14 日晚上我把 A7s Builder 推上 GitHub，15 日在公众号悄悄发了一篇一百多字的内测短文，压根还没正式推广。</p>
 <p>这三天半里跑出来的真实结果，比我自己吹一百句都管用。</p>
-<p>最让我开心的一个案例，来自我的学生临江仙。他昨天发了一篇一万六千多字、带 56 张实拍截图的详细实战文章（并且公众号文章都是复制到我的风格😂）：<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>。</p>
+<p>最让我开心的一个案例，来自我的学生临江仙。他昨天发了一篇一万六千多字、带 56 张实拍截图的详细实战文章（并且公众号文章都是复制到我的风格😂）：<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>。</p>
 <p>他平时常和朋友打德州扑克，觉得市面上专业的 GTO 软件又贵又只扔一堆冷冰冰的概率表，从不解释“为什么这手牌要加注”。于是他备好 26,194 个真实策略节点的数据，拿 A7s Builder 配 Codex 和 GPT-6.3 Astra，做了个叫 Muckless（muckless.com）的德州扑克 AI 教练网站。</p>
 <p>从备好需求文档到网站完整上线，<strong>他只花了一个下午；发布不到一周，已经收到近 300 美元真钱。</strong></p>
 <p>他的实操复盘里有两个细节很耐看。</p>
@@ -86,14 +86,14 @@
 <p>那花这么多功夫打磨、连磕 16 轮红队盲审的工程底盘，我直接 MIT 免费送，图什么？</p>
 <p>我就不装什么无私奉献的圣人了，这笔商业账极其简单，就一句话：</p>
 <p><strong>用 A7s Builder 做出产品，用 A7s Analytics 看懂增长。</strong></p>
-<p>建站只是上半场，产品上线后最难的是知道用户从哪来、在哪一步掉头走了、哪篇帖子或哪个 AI 助手带来了真付款。A7s Builder 里已经把 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a> 的第一方代理、支付收入归因和本机 pnpm growth draft 改版工作流全接顺了。</p>
+<p>建站只是上半场，产品上线后最难的是知道用户从哪来、在哪一步掉头走了、哪篇帖子或哪个 AI 助手带来了真付款。A7s Builder 里已经把 <a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&amp;mid=2247503993&amp;idx=1&amp;sn=68cd788a32a850e7781da69346bfd5b0&amp;scene=21#wechat_redirect">A7s Analytics</a> 的第一方代理、支付收入归因和本机 pnpm growth draft 改版工作流全接顺了。</p>
 <p>你在我这儿免费拿底座把产品做出来，上线顺手接上免费额度很高的 A7s Analytics 看数据；等哪天你的产品跑爆了、月流量上到百万千万级，自然会来买 A7s Analytics 的付费套餐。你先赚到钱，我再赚你后面的服务费，这才是能做十年的正经生意。</p>
 <p><strong>五、复制一句话就能试</strong></p>
 <p>这套模板和传统脚手架最大的区别在于用法。你不用先 clone 一大坨代码啃半天文档，只要把官网首屏这句话复制给你的编程 Agent：</p>
 <p>「请先读 https://builder.a7s.ai/start.md ，然后问我想做什么产品。先在我本地做一版能跑的给我试。」</p>
 <p>Agent 会自己读完这份 1,400 多行的自包含启动手册，检查你的本机环境、和你对齐需求边界，免 Docker、免模型密钥，几分钟先在你自己电脑上跑出一个免费可交互的本地预览版。</p>
 <p>如果你脑子里还比较模糊，连做什么产品都没拿准，也照样能发过去。我们在 START.md 里顺手埋了个小彩蛋，Agent 发现你想法还没钉死时，会弹出「AI 刘小排」免费产品顾问的小程序码，陪你先免费抠清具体用户和痛点再动手。</p>
-<p><strong>我其实觉得，我这套 Starter 是不需要教程的。把 start.md 直接发给你的 Agent，你的 Agent 自己就能一步步指导你把产品做出来。</strong>不过，如果你对自己的技术实力不太放心，想先看一遍完整实操心里才有底，不妨把我学生临江仙的这篇文章<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>直接当成详细教程来看，照着里面的 56 张实拍截图走一遍就全明白了。</p>
+<p><strong>我其实觉得，我这套 Starter 是不需要教程的。把 start.md 直接发给你的 Agent，你的 Agent 自己就能一步步指导你把产品做出来。</strong>不过，如果你对自己的技术实力不太放心，想先看一遍完整实操心里才有底，不妨把我学生临江仙的这篇文章<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzY4MzU0MzM3MQ==&amp;mid=2247483843&amp;idx=1&amp;sn=a720a1de02110bb1e3b8761f00c3eb05&amp;scene=21#wechat_redirect">《拿刘小排的开源模板一下午做个站，不到一周收了近 $300（全流程复盘）》</a>直接当成详细教程来看，照着里面的 56 张实拍截图走一遍就全明白了。</p>
 <p>不想折腾本机环境的，打开官网 https://builder.a7s.ai/zh/ 也能免登录直接点着试站内三个交互案例（动画 MV 工作室、视频博主报价助手、电商对账助手），先看看这套底座能跑出什么成色。</p>
 <p>工具组合上，我现在手头最稳的搭配依然是 <strong>GPT-6.3 Astra</strong> 配 Codex 或者 <strong>Orca</strong>（Claude Code 和 Antigravity 也完全兼容）。这次开源后三天半连发 15 个版本，仓库里的 Issue 响应、PR 复测和发版流，很大一部分其实就是我搭的两个 Orca Bot 在后面盯着跑的。</p>
 <p>最后借临江仙复盘里最打动我的一段话收个尾。</p>
@@ -108,7 +108,7 @@
 <p>AI这么厉害，我们就别袖手旁边了，加入我，成为Builder，亲手做出属于你的产品代表作，才算没有辜负这个时代！</p>
 <p>期待你的大作！</p></div></div>
 </div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://mp.weixin.qq.com/s/4BVg8aS6kbI4XI4yC8TJyg#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a></div>
 <div class="pager"><a href="s7-seo-community-takeaways-2026-12.html">← 出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</a><a href="s8-github-star-spike-attribution.html" style="text-align:right">Which launch drove your GitHub star spike? An AFFiNE case study →</a></div>
 </div></div>

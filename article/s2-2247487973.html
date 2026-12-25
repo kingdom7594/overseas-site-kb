@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册 · 网站出海知识库</title>
-<meta name="description" content="昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。">
+<meta name="description" content="昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。 这个心情我太懂了。 做老词新站，谷歌沙盒期动不动三五个月不起量，每天打开 GSC 都是一排大光蛋，换谁心态都得崩。">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -14,11 +14,11 @@
 <h1>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册</h1>
 
 <div class="meta"><time>2026-12-16</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：微信公众号「浅滩小虾米」 · 群友出海问题系列</span></div>
-<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">Cloudflare</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">GEO/AI 流量</span></div>
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。</p></div>
+<div class="box"><h2>摘要</h2><p>昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。 这个心情我太懂了。 做老词新站，谷歌沙盒期动不动三五个月不起量，每天打开 GSC 都是一排大光蛋，换谁心态都得崩。</p></div>
 <div class="box"><h2>要点</h2><ul><li>状态码是不是全部 200。本机冒充 UA 只是初步信号，有的 CDN 会按 IP 校验官方爬虫，遇到 403 就去 Cloudflare 的 Security Events 看命中了哪条规则；</li><li>原始源码里能不能直接搜到核心功能、套餐价格和正文。去掉标签后，正文最好不少于 800 字符。</li><li>GSC 和 Bing Webmaster Tools 都绑上，交完整的 sitemap.xml；</li><li>接上 IndexNow，key 文件放站点根目录，推送写进发布脚本，每次上新页、改核心页，部署完顺手推一次；</li><li>一周后去 Bing Webmaster 看看，页面要是全卡在“已发现但未爬网”，就用每天的手动提交配额，把首页、定价页、对比页、核心工具页分批推一遍。</li><li>竞品替代页和对比页，比如 /compare/竞品A-alternative/、/compare/竞品A-vs-竞品B/、/compare/best-xx-tools/。</li><li>单一痛点页和免费小工具页。把用户工作流里最烦人的一小步拆出来，单独做成一个页面。我后台的数据里，免费资源页的会话量甚至比首页还多；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。</p>
 <p>外链没催动几个人，倒是有两位朋友前后脚引用了昨天的文章，追着问同一句话：</p>
@@ -45,7 +45,7 @@
 <p><code>ChatGPT-User</code> 不管收录，但用户在对话里让 ChatGPT 打开你网页时，靠的就是它。挡了它，AI 就读不到你实时的正文和价格。</p>
 <p>第二个坑是 Cloudflare。</p>
 <p>我自己的 <code>robots.txt</code> 明明一个字没动，结果 <code>Bot Preference Sync</code> 按后台的 AI 爬虫策略，自动往前面插了一段规则，把 <code>ChatGPT-User</code> 和 <code>Claude-User</code> 挡在了门外；防训练爬虫的策略还顺手把 <code>PerplexityBot</code> 拦成了 <code>403</code>。</p>
-<p>怎么发现的、怎么放行的，<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487760&amp;idx=1&amp;sn=395ac2d0f9877172ebff935ad5810e5e&amp;scene=21#wechat_redirect">Cloudflare 那篇万字复盘</a>第五节写得很细，这里就不重复了。用 Cloudflare 的同志，后台那两个开关一定要去看一眼。</p>
+<p>怎么发现的、怎么放行的，<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487760&amp;idx=1&amp;sn=395ac2d0f9877172ebff935ad5810e5e&amp;scene=21#wechat_redirect">Cloudflare 那篇万字复盘</a>第五节写得很细，这里就不重复了。用 Cloudflare 的同志，后台那两个开关一定要去看一眼。</p>
 <p>第三个坑是前端空壳。</p>
 <p>用 React、Vue 写单页应用，没做 SSR 或预渲染的话，爬虫抓回去就是一个空 <code>&lt;div&gt;</code>。</p>
 <p>我早期定价页的价格是 JS 调接口拉的，测了好几轮，ChatGPT 死活不知道我卖多少钱。后来改成预渲染，把方案名、价格、额度直接写进 HTML，第二天它就把每一档价格都答出来了。</p>
@@ -62,7 +62,7 @@
 <p>至于根目录的 <code>/llms.txt</code>，半小时就能写完，顺手放上去就行，别指望靠它翻身。</p>
 <h4>02 第二步：别干等爬虫路过</h4>
 <p>新站往服务器上一扔就佛系等着，这是最亏的。</p>
-<p>11 月 6 号那天，<code>OAI-SearchBot</code> 一个小时带渲染抓了我全站 349 次，抓完不到两个小时，第一个 ChatGPT 来的注册就进来了。那时候必应几乎还没收录我的页面（详细过程在<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487791&amp;idx=1&amp;sn=9b2883e13dcd2a6e58e086b94879e4b1&amp;scene=21#wechat_redirect">首单复盘</a>里）。</p>
+<p>11 月 6 号那天，<code>OAI-SearchBot</code> 一个小时带渲染抓了我全站 349 次，抓完不到两个小时，第一个 ChatGPT 来的注册就进来了。那时候必应几乎还没收录我的页面（详细过程在<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487791&amp;idx=1&amp;sn=9b2883e13dcd2a6e58e086b94879e4b1&amp;scene=21#wechat_redirect">首单复盘</a>里）。</p>
 <p>所以 OpenAI 确实有自己的抓取链路，不是百分百等必应。</p>
 <p>但必应照样得第一时间接上。</p>
 <p>ChatGPT 搜索背后接的是第三方搜索服务，业内普遍认为必应是大头。而且我这个站，从必应来的用户还直接出过单。两条腿走路，总比单押一条稳。</p>
@@ -112,7 +112,7 @@
 <p>ChatGPT 回答里的链接，用户点进来时经常不带 <code>Referer</code>，只在网址后面挂一个 <code>utm_source=chatgpt.com</code>。</p>
 <p>11 月 6 号到 8 号，我数据库里清清楚楚记着三天进了 48 个 ChatGPT 注册，结果打开 Umami 一看，根本看不出是 ChatGPT 来的，全躺在“直接访问”里。</p>
 <p>这个归因要是没修，很可能奥特曼早就在给你送饭了，你还以为 GEO 一点用没有，一气之下把站给弃了。</p>
-<p>修法就一句话：首次落地时同时认 Referer 和 <code>utm_source</code>，存进 <code>cookie</code> 或 <code>localStorage</code>，注册时把首次来源写进用户表。具体代码和自己人怎么剔除，在<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487796&amp;idx=1&amp;sn=3635465bfdf8abb9a90e7b67694b5908&amp;scene=21#wechat_redirect">三层埋点</a>那篇里都写了；用 Umami 的，可以看 12 月 3 号那篇自建指南的最后一节。</p>
+<p>修法就一句话：首次落地时同时认 Referer 和 <code>utm_source</code>，存进 <code>cookie</code> 或 <code>localStorage</code>，注册时把首次来源写进用户表。具体代码和自己人怎么剔除，在<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487796&amp;idx=1&amp;sn=3635465bfdf8abb9a90e7b67694b5908&amp;scene=21#wechat_redirect">三层埋点</a>那篇里都写了；用 Umami 的，可以看 12 月 3 号那篇自建指南的最后一节。</p>
 <p>再说被骗。</p>
 <p>千万别拿自己天天聊天的主账号去问“推荐个 XX 工具”。它记得你在做这行，顺嘴就把你推出来了，这纯属自己骗自己。</p>
 <p>要开一个临时聊天，而且<strong>发第一句话之前就选“不个性化”（Unpersonalized）</strong>。临时聊天默认也会用你已有的记忆，开聊之后就改不了了。</p>
@@ -125,7 +125,7 @@
 <h4>06 第六步：流量来了，得接得住</h4>
 <p>这一步跟拿流量没关系，但决定了你最后是赚了吆喝，还是赚了美金。</p>
 <p>ChatGPT 刚开始给我送流量那阵子，注册天天涨，付费死活是 <code>0</code>，来的几乎全是用完免费额度就走的白嫖党，我还得倒贴生成成本 Orz。</p>
-<p>这段的来龙去脉，<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487791&amp;idx=1&amp;sn=9b2883e13dcd2a6e58e086b94879e4b1&amp;scene=21#wechat_redirect">首单复盘</a>第四节写得比较全，这里只说结论：</p>
+<p>这段的来龙去脉，<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487791&amp;idx=1&amp;sn=9b2883e13dcd2a6e58e086b94879e4b1&amp;scene=21#wechat_redirect">首单复盘</a>第四节写得比较全，这里只说结论：</p>
 <ul>
 <li>免费额度够用户跑通一遍、看到效果就行，真要拿完整成品、高频使用，就该撞上付费墙；</li>
 <li>月付之外，一定留一个几美金的一次性小包。陌生老外一上来就订十几二十刀的月付，心理门槛很高。我后台已经有老哥先买小包试水、用爽了回头复购，还有小包老用户直接升了月付；</li>
@@ -146,11 +146,11 @@
 <p><strong>动起手来，所有问题都不是问题；不动手，那一切全都是问题。</strong></p>
 <p>好咯，今天就啰嗦到这里啦，我们明天见。</p>
 <p>往期推荐</p>
-<p>01<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487894&amp;idx=1&amp;sn=fc5ef2c7fa22fd248cbbbeec5a6fd1b2&amp;scene=21#wechat_redirect">自动化外链 2.0：7288 条渠道筛掉七成，我把整套系统重做成了 AI 一键安装的“傻瓜包”</a> ›</p>
-<p>02<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
-<p>03<a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
+<p>01<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487894&amp;idx=1&amp;sn=fc5ef2c7fa22fd248cbbbeec5a6fd1b2&amp;scene=21#wechat_redirect">自动化外链 2.0：7288 条渠道筛掉七成，我把整套系统重做成了 AI 一键安装的“傻瓜包”</a> ›</p>
+<p>02<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486457&amp;idx=1&amp;sn=0c259c36958283270d71a811dde2c7a7&amp;scene=21#wechat_redirect">一篇文章讲透：我是怎么用 GSC + GA4 + AI Agent，把两个暴跌小站救回来的</a> ›</p>
+<p>03<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247486706&amp;idx=1&amp;sn=3324daf8def9eaa2e8934430a2f7727b&amp;scene=21#wechat_redirect">新站上线怎么抓初始外链？甩出这份 2026 版全网权威外链与实体构建全景指南</a> ›</p>
 <p>合集推荐</p>
-<p><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4761179210805149697#wechat_redirect"># 月度文章合集</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4526260457279062017#wechat_redirect"># 关键词分享</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4518568555620597764#wechat_redirect"># 新手出海上站合集</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzYyNDYzNjkwNQ==&amp;action=getalbum&amp;album_id=4523846142261460993#wechat_redirect"># 群友出海问题系列</a></p>
 <p>END</p>
 <p>感谢你读到最后，觉得有参考价值，顺手点个<strong>“赞”</strong>+<strong>“推荐”</strong>，转给同样在折腾的朋友。</p>
 <p>关于作者 · 浅水虾</p>
@@ -161,7 +161,7 @@
 <p>朝着深海出发的浅水虾，走慢点没关系，方向不偏就行。</p>
 <p>都看到这里了，点下方名片一起折腾 👇</p></div></div>
 </div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487973&amp;idx=1&amp;sn=29f12af479c96689ef50fcfbc49db0ef&amp;chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&amp;mid=2247487973&amp;idx=1&amp;sn=29f12af479c96689ef50fcfbc49db0ef&amp;chksm=f0353763c742be7592c1f6b5145e7f591f8f5a379a26f0a5a529ed40c23ddb89193c8ada1c4d#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-get-chatgpt-traffic-new-site.html"><span>新站怎么拿到 ChatGPT 流量：GEO 六步实操清单</span><time>2026-12-16</time></a><a class="rel" href="s8-ahrefs-alternatives.html"><span>Ahrefs Alternatives (2026): 10 SEO Tools Compared by Price, Free Plan and Use Case</span><time>2026-12-08</time></a><a class="rel" href="s8-github-seo.html"><span>GitHub SEO (2026): How to Make Your Repository Rank in Google and GitHub Search</span><time>2026-12-08</time></a><a class="rel" href="s8-saas-content-marketing.html"><span>SaaS Content Marketing (2026): A Funnel-First Strategy for Trials and Retention</span><time>2026-12-08</time></a></div>
 <div class="pager"><a href="s7-nano-banana-3-review.html">← Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理</a><a href="s7-get-chatgpt-traffic-new-site.html" style="text-align:right">新站怎么拿到 ChatGPT 流量：GEO 六步实操清单 →</a></div>
 </div></div>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案 · 网站出海知识库</title>
-<meta name="description" content="我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。首单复盘里的漏斗、转化率、各渠道出单数，都是这套东西跑出来的。">
+<meta name="description" content="我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -13,12 +13,12 @@
 <div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
 <h1>独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案</h1>
 
-<div class="meta"><time>2026-11-22</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
-<div class="tags"><span class="tag">GSC</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">域名</span><span class="tag">服务器</span></div>
+<div class="meta"><time>2026-11-22</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
+<div class="tags"><span class="tag">GSC</span><span class="tag">Vercel</span><span class="tag">域名</span><span class="tag">服务器</span><span class="tag">GEO/AI 流量</span></div>
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。首单复盘里的漏斗、转化率、各渠道出单数，都是这套东西跑出来的。</p></div>
+<div class="box"><h2>摘要</h2><p>我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。</p></div>
 <div class="box"><h2>要点</h2><ul><li>GA4：看渠道、做漏斗探索，还能关联 GSC；</li><li>Clarity：看录屏回放和热力图，用户到底在页面上干了啥一看便知；</li><li>Umami：不种 Cookie，不用弹同意横幅也能统计，拿来兜底。</li><li>只在线上正式域名加载。本地开发、预发环境一律不加载，不然自己调试的数据全混进去。</li><li>分享页、管理后台，以及地址里带登录验证码、邀请 token 的页面，不加载任何统计，免得 token 随页面地址发给第三方。</li><li>Cookie 同意。欧洲经济区、英国、瑞士的访客要先在横幅上点同意，GA4 和 Clarity 才启动；其他地区默认启动，但浏览器带了 GPC（全局隐私控制）信号的不启动。Umami 不种 Cookie，一直开着。</li><li>访客还没选择时事件先排队，同意后补发，拒绝则直接丢掉。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。首单复盘里的漏斗、转化率、各渠道出单数，都是这套东西跑出来的。</p>
 <p>先说明三点：适合我的不一定适合你；站点信息已隐去，函数名和事件名做了简化；我的站跑在 Cloudflare 上，数据库是 D1（SQLite），但这套思路跟技术栈关系不大。</p>
@@ -212,8 +212,8 @@ window.fixAiReferrer = function (type, payload) {
 <h3>小结</h3>
 <p>埋点没有多高深的技术，难的是想清楚到底要回答什么问题。一上来埋几十上百个事件却一个都不看，是在假装勤奋。我的习惯是反过来：先有问题，再有埋点。“用户为什么不付钱”答不上来了，就去补能回答它的那几个事件。</p></div></div>
 </div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://qianshuixia.org/blog/three-layer-analytics-tracking/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s2-2247487796.html"><span>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</span><time>2026-11-22</time></a><a class="rel" href="s7-what-to-measure-ga4-ai-citations.html"><span>网站数据该统计什么：从 GA4 到 AI 引用的完整数据链</span><time>2026-08-30</time></a><a class="rel" href="s2-2247486887.html"><span>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</span><time>2026-08-30</time></a><a class="rel" href="s7-adsense-privacy-consent-revenue.html"><span>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单</span><time>2026-08-22</time></a><a class="rel" href="2247486112.html"><span>通过 API 分析Bing 数据</span><time>2026-08-22</time></a></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://qianshuixia.org/blog/three-layer-analytics-tracking/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s7-new-site-growth-plan.html"><span>新站上线后每天做什么：12 周增长计划与每日执行清单</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487865.html"><span>朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务</span><time>2026-12-01</time></a><a class="rel" href="s2-2247487796.html"><span>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</span><time>2026-11-22</time></a><a class="rel" href="s7-what-to-measure-ga4-ai-citations.html"><span>网站数据该统计什么：从 GA4 到 AI 引用的完整数据链</span><time>2026-08-30</time></a><a class="rel" href="s2-2247486887.html"><span>别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</span><time>2026-08-30</time></a></div>
 <div class="pager"><a href="s2-2247487796.html">← 群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲</a><a href="s2-2247487858.html" style="text-align:right">订阅站破冰出 6 单、开源 Shoal！11 月出海实战与 AI 工程精选合集 →</a></div>
 </div></div>
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理 · 网站出海知识库</title>
-<meta name="description" content="这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色差…">
+<meta name="description" content="这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色…">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -14,11 +14,11 @@
 <h1>Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理</h1>
 
 <div class="meta"><time>2026-12-10</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
-<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">服务器</span><span class="tag">定价</span><span class="tag">AI 工具</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">定价</span><span class="tag">AI 工具</span><span class="tag">数据分析</span></div>
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色差…</p></div>
+<div class="box"><h2>摘要</h2><p>这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色…</p></div>
 <div class="box"><h2>要点</h2><ul><li>Gemini 网页端新绘图工作台（gemini.google.com/image）：直接走订阅额度，自带「提示词 / 调整风格 / 选择 / 调整大小 / 清除」五个编辑工具，还支持选「图片 / GIF」格式。</li><li>AI Studio Playground 每日内置配额：AI Pro 和 AI Ultra 都自带 gemini-nano-banana-3 的每日配额，按天重置，前提是不要绑定 API Key。</li><li>每月 API 赠金：AI Pro 送 $10/月，AI Ultra 送 $40/月（5x）或 $100/月（20x），有效期 12 个月，用于外部代码调 API。</li><li>纯透明区域占 65.77%，不透明主体占 31.30%，半透明抗锯齿边缘占 2.93%；</li><li>半透明边缘像素里亮度高于 220 的“白边高光像素”只占 1.78%，在黑底和品红底上几乎看不到杂色白边，龙须、披风末端和马尾细丝都切得干净。</li><li>左下角“高举蓄力”格里，戟头方向翻到了左边；</li><li>右下角“横扫挥戟”幅度太保守，与待机姿势拉不开打击感；</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><p>这篇是对谷歌 Nano Banana 3 的实测整理：我用自己的 Google AI Ultra 账号，在 Gemini 网页端和 Google AI Studio 里跑了 9 个真实生产场景，并用 Python 逐像素核验了边缘、色差、轮廓对齐和叠回误差。结论是，它没有“干掉 Photoshop”，但原生透明底、图层分解、法线贴图和深度图已经把 AI 生图推进到“半成品工程资产”的门槛；动作精灵表、严苛品牌色和复杂海报拆层仍要靠程序或人工兜底。</p>
 <p>这次官方更新的重点不是“画得多好看”，而是把原生透明底、图层分解、3D 法线贴图、深度图和 4:1 超宽横幅放进了模型。我手头有一个自研的三国像素风游戏 Demo，还有一个图文方向的出海站，这些能力正好砍在日常的活上，所以测试全部对照这两类真实需求。能直接接进生产流的我放原图和像素数据，翻车的也原样放出。</p>
@@ -129,7 +129,7 @@
 <h3>小结</h3>
 <p>Nano Banana 3 的价值在于把透明底、拆层、法线和深度图变成了原生能力：我的实测里透明边缘白边仅 1.78%，法线图轮廓对齐 99.42%，4:1 拆 3 层叠回 MAE 为 7.29。它的短板同样具体：精灵表帧间不一致、快模式拆层会拉伸图层、Hex 色值会被光照改写。额度上，用 AI Studio 内置配额就不要绑 API Key，预付款账号要保证余额大于 $0。以上价格与额度均截至 2026 年 12 月，请以官方文档为准。</p></div></div>
 </div>
-<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://qianshuixia.org/blog/nano-banana-3-review/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://qianshuixia.org/blog/nano-banana-3-review/#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s4-2247504093.html"><span>别人卖$299的AI建站模板，我今天免费开源了</span><time>2026-12-18</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12.html"><span>出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识</span><time>2026-12-18</time></a><a class="rel" href="s7-api-key-users-conversion-case-study.html"><span>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法</span><time>2026-12-17</time></a><a class="rel" href="s2-2247487983.html"><span>复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费</span><time>2026-12-17</time></a></div>
 <div class="pager"><a href="s8-similarweb-alternatives.html">← Similarweb Alternatives (2026): 9 Website Traffic Tools Compared by Price and Data Type</a><a href="s2-2247487973.html" style="text-align:right">群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册 →</a></div>
 </div></div>

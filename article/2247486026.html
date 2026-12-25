@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Gmail 实现域名邮箱发邮件 · 网站出海知识库</title>
-<meta name="description" content="之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮…">
+<meta name="description" content="之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人…">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -18,9 +18,9 @@
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮…</p></div>
+<div class="box"><h2>摘要</h2><p>之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人…</p></div>
 <div class="box"><h2>要点</h2><ul><li>设置页快捷入口： mail.google.com/mail/u/0/#settings/accounts 在设置页面的账号与导入，添加其他电子邮件地址，然后会有一个本人的验证，我用手机进行了验证。</li><li>之前分享过 使用cloudflare的邮件转发服务绑定域名邮箱 ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resen…</li><li>设置应用专用密码</li><li>应用专用密码是要在后续信息验证时用到的，这个前提需要是Google账号要开启2步验证，大家没开启的可以自行开启，然后可以用下面的快捷入口去设置对应的应用专用密码…</li><li>添加其他电子邮件地址</li></ul></div>
-<div class="box"><h2>全文</h2><div class="md"><p>之前分享过 <a target="_blank" rel="noopener noreferrer" href=""https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484046&amp;idx=1&amp;sn=5cd6101bbc8eaa493ca4f28d53a52481&amp;scene=21#wechat_redirect">使用cloudflare的邮件转发服务绑定域名邮箱</a> ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮箱回复感觉也是不太好，有个朋友告诉我其实gmail 也是可以设置域名邮箱回复的，今天就分享下用Gmail 实现域名邮箱发邮件。</p>
+<div class="box"><h2>全文</h2><div class="md"><p>之前分享过 <a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247484046&amp;idx=1&amp;sn=5cd6101bbc8eaa493ca4f28d53a52481&amp;scene=21#wechat_redirect">使用cloudflare的邮件转发服务绑定域名邮箱</a> ，但是一直存在一个问题，就是只能收邮件，发邮件的话，还是很不方便，我之前新发邮件是使用resend发送新邮件，回复用户问题是用的自己个人的gmail 邮箱回复，但是用个人邮箱回复感觉也是不太好，有个朋友告诉我其实gmail 也是可以设置域名邮箱回复的，今天就分享下用Gmail 实现域名邮箱发邮件。</p>
 <h3>设置应用专用密码</h3>
 <p>应用专用密码是要在后续信息验证时用到的，这个前提需要是Google账号要开启2步验证，大家没开启的可以自行开启，然后可以用下面的快捷入口去设置对应的应用专用密码。 https://myaccount.google.com/apppasswords 输入一个应用名称，比如我输入的是域名邮箱，点击创建，就会生成一个密码，保存这个密码，后续会用到</p>
 <h3>添加其他电子邮件地址</h3>
