@@ -75,8 +75,8 @@
 <li>更新文章：</li>
 <li><code>s2-2247486559</code> 群友挖出长尾词却不知道怎么建站？我直接甩出这份“金字塔”自救指南</li>
 <li><code>s2-2247487150</code> 2026 年搞 Web 出海怎么找外链？大白话拆透高质量获取路径</li>
-<li>自动校验：<code>validate_rc=0</code>，<code>errors=0</code>，<code>warnings=9</code>（第 1 轮为 6 条：3 篇短笔记 2247484248/2247484382/2247484507、2247484673 无要点且仅 83 字、8 篇 s8 使用 NLLB 备用译文；第 2 轮新增 2 条 s8 英文极短摘要 warning 与 1 条「8 篇 NLLB 备用译文仍含乱码字符（站点已隐藏待重译）」warning）</li>
-<li>全库规模：435 篇；s8 译文 Google 67 / 备用机翻 8 / 缺失 0；站点页数 453；工具 201；死链 0</li>
+<li>自动校验：<code>validate_rc=0</code>，<code>errors=0</code>，<code>warnings=7</code>（3 篇短笔记 2247484248/2247484382/2247484507、2247484673 无要点且仅 83 字、2 篇 s8 英文极短摘要 s8-github-issue-template-guide / s8-product-market-fit-checklist）</li>
+<li>全库规模：435 篇；s8 译文 Google 67 / AI 模型 8 / 备用机翻 0 / 缺失 0；站点页数 453；工具 201；死链 0</li>
 </ul>
 <h2>精选层改动</h2>
 <ul>
@@ -88,7 +88,7 @@
 </ul>
 <h2>第 2 轮修复（P1 遗留项 + P2 部分）</h2>
 <ul>
-<li><strong>P1-1（8 篇 NLLB 备用译文乱码）</strong>：<code>validate.py</code> 增加 <code>⁇</code> / <code>QXQ</code> / <code>�</code> 检查（Google 译文出现即 ERROR，NLLB 备用译文报 WARNING），并检查文章 HTML 页面是否残留乱码（当前 0 页）；<code>gen_site.py</code> 对 NLLB 备用译文文章默认展示 English 原文 + 中文标题/导读，隐藏损坏的中文全文并显示说明；Google 翻译接口当前仍 429，暂未重译，接口恢复后删除对应 <code>data/s8_zh/*.json</code> 跑 <code>translate_s8.py</code> 即可替换。</li>
+<li><strong>P1-1（8 篇 NLLB 备用译文乱码）</strong>：已重译完成——新增 <code>translate_s8_llm.py</code>，在 Google 接口仍 429 时改用现有 <code>opencode-go/qwen3.8-flash</code> AI 模型逐篇翻译（保留 Markdown 结构、链接、代码与英文品牌/工具名，术语表统一），覆盖 8 篇 <code>data/s8_zh/*.json</code>（<code>engine=llm-qwen3.8-flash</code>，语义可读、无 <code>⁇</code>/<code>QXQ</code>/<code>�</code>、无「明星/剧本/发射/交通/管道」误译），站点恢复展示中文全文并标注「AI 模型翻译（opencode-go/qwen3.8-flash）」。同时保留兜底：<code>validate.py</code> 增加 <code>⁇</code> / <code>QXQ</code> / <code>�</code> 检查（非 NLLB 译文出现即 ERROR，NLLB 备用译文报 WARNING）并检查文章 HTML 页面（当前 0 页残留）；<code>gen_site.py</code> 对 NLLB 备用译文文章默认展示 English 原文 + 中文导读并隐藏损坏的中文全文。</li>
 <li><strong>P1-2（67 篇 Google 译文术语误译）</strong>：新增 <code>polish_s8_terms.py</code> 对 <code>data/s8_zh/*.json</code> 做术语后处理并执行（61 篇有改动）：<code>GitHub 星星/GitHub 明星</code>→<code>GitHub Stars</code>，<code>星星/明星</code>→<code>Star</code>，<code>剧本</code>→<code>实战手册</code>，<code>发射台</code>→<code>跳板</code>，<code>发射</code>→<code>发布</code>，<code>交通</code>→<code>流量</code>，<code>管道</code>→<code>管线</code>，<code>试验质量/检查试验/合格的试验/试验重点</code>→<code>试用…</code>；残留：<code>明星/剧本/发射/交通/管道/星星</code> 在 Google 译文中已清零（「后链」1 处经核实为「然后链接」误报，未替换）。<code>validate.py</code> 增加术语黑名单警告（当前 0 命中）。</li>
 <li><strong>P1-4（摘要寒暄化）</strong>：<code>build_kb.py</code> 重写 <code>extract_summary</code>——去掉段首寒暄/日期/系列前言/过渡段与引用块，优先取「先说结论」段并从多个实质段落累积到 45–118 字；<code>s2-2247486559</code> 摘要现为「这问题问得太特么专业了，可以说是从“选好词”到“建好站”最最核心的分水岭。很多兄弟在这儿搞不清楚…」，<code>s2-2247487150</code> 摘要现为「先说结论，获取外链最高性价比的方式，永远是抄竞品作业。同行能排在 Google 首页…」；全库 &lt;30 字摘要从 53 篇降到 2 篇（仅 2 篇 s8 英文短摘要）；<code>validate.py</code> 增加摘要 &lt;30 字或纯寒暄/过渡模式 warning（当前命中 2 篇 s8 英文短摘要）。</li>
 <li><strong>P1-5（外链锚文本与流量门槛跨文冲突）</strong>：新增 <code>data/editorial_notes.json</code> 机制（<code>build_kb.py</code> 构建时把编者注附到正文末尾，不改原始抓取数据、不会被下次抓取覆盖）；在 <code>s2-2247487150</code> 与 <code>s7-backlink-building-action-map</code> 互加「编者注（观点时效）」并互相链接到对方文章页：说明 2026-01-28 与 2026-09-12 两个时期的观点差异、2026 年 Google 收紧精准锚文本与垃圾外链的背景，并给出按预算/竞争度分档的流量门槛与锚文本结论（品牌词 + 裸链为主、精准词 ≤10%）；同时同步到精选层外链节措辞。</li>
@@ -103,7 +103,7 @@
 <li>P0-1（GEO 六步引用错误、漏关键步骤）：已落实（第 1 轮），见上。</li>
 <li>P1-3（日报缺失、<code>updates.html</code> 无当天日志）：已落实（第 1 轮），本文件补齐并随第 2 轮更新，重建后 <code>updates.html</code> 出现 2026-12-25 日报。</li>
 <li>P1-8（<code>advanced.html</code> 顶栏缺「最佳实战」、文章页顶栏缺「分类」）：已落实（第 1 轮），<code>gen_site.py</code> 统一全部页面顶栏为 新手路线/进阶路线/最佳实战/分类/工具/博客/日志，重建并同步公开站点。</li>
-<li>P1-1（8 篇 NLLB 译文乱码重译 + 默认展示 English 原文）：部分落实——校验与默认隐藏 English 展示已做，Google 仍 429 暂未重译（待接口恢复后替换）。</li>
+<li>P1-1（8 篇 NLLB 译文乱码重译 + 默认展示 English 原文）：已落实——8 篇已用 AI 模型（<code>opencode-go/qwen3.8-flash</code>）重译覆盖，乱码清零；校验/默认隐藏兜底仍保留。</li>
 <li>P1-2（67 篇 Google 译文术语误译）：已落实，见第 2 轮修复。</li>
 <li>P1-4（摘要寒暄化）：已落实，见第 2 轮修复。</li>
 <li>P1-5（外链锚文本/流量门槛跨文冲突）：已落实，见第 2 轮修复。</li>
