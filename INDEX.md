@@ -410,7 +410,7 @@
   归档：`articles/211-Word-of-Mouth-Marketing-The-Complete-Gui-ting.md` · 原文：https://tools.gingiris.com/blog/2026/04/03/word-of-mouth-marketing/
 - 2026-04-02 · [27 Social Listening Tools Compared (Free → $100/mo) [2026]](https://kingdom7594.github.io/overseas-site-kb/article/s8-best-social-media-listening-tools-startups-2026.html)（Gingiris Blog） — What are the best social media listening tools for startups?  
   归档：`articles/194-27-Social-Listening-Tools-Compared-Free--2026.md` · 原文：https://tools.gingiris.com/blog/2026/04/02/best-social-media-listening-tools-startups-2026/
-- 2026-04-02 · [GitHub Issue Template: How to Get More Contributions and Build Community](https://kingdom7594.github.io/overseas-site-kb/article/s8-github-issue-template-guide.html)（Gingiris Blog） — What is a GitHub issue template?  
+- 2026-04-02 · [GitHub Issue Template: How to Get More Contributions and Build Community](https://kingdom7594.github.io/overseas-site-kb/article/s8-github-issue-template-guide.html)（Gingiris Blog） — GitHub Issue 模板：如何获得更多贡献和社区——用 Issue 模板降低参与门槛、获得更多贡献者的做法。  
   归档：`articles/195-GitHub-Issue-Template-How-to-Get-More-Co-uide.md` · 原文：https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/
 - 2026-04-02 · [KOL Marketing Strategy: How to Find and Work with Influencers in 2026](https://kingdom7594.github.io/overseas-site-kb/article/s8-kol-marketing-strategy.html)（Gingiris Blog） — What is KOL marketing? KOL marketing (Key Opinion Leader marketing) is a strategy where brands partner with influenti…  
   归档：`articles/198-KOL-Marketing-Strategy-How-to-Find-and-W-tegy.md` · 原文：https://tools.gingiris.com/blog/2026/04/02/kol-marketing-strategy/
@@ -601,7 +601,7 @@
   归档：`articles/228-B2B-SaaS-Growth-Strategy-PLG-vs-SLG-in-2-2026.md` · 原文：https://tools.gingiris.com/blog/2026/04/11/b2b-saas-growth-strategy-plg-vs-slg-2026/
 - 2026-04-03 · [如何从0做到2w+ 付费用户的](https://kingdom7594.github.io/overseas-site-kb/article/2247485383.html) — 上周末去参加了生财的AI大会，有一个和我同一期的深海圈圈友郭东超，讲述了他的小程序从0到月营收百万的分享，感觉很有收获，他的增长路径也是十分清晰，今天复盘总结了一下，分享给大家，对我们的网站出海也是十分有启发的。  
   归档：`articles/212-如何从0做到2w-付费用户的-5383.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247485383&idx=1&sn=6d3947b3dabf702e21e99d6b1e9be8ce&chksm=c28d239cf5faaa8a85f323da2c5aa82e1af0322052f5168e623d55f7376095732e014735d2ef#rd
-- 2026-04-03 · [Product-Market Fit: 25 Signs You Have It + The Complete Measurement Checklist](https://kingdom7594.github.io/overseas-site-kb/article/s8-product-market-fit-checklist.html)（Gingiris Blog） — What is product-market fit (PMF)?  
+- 2026-04-03 · [Product-Market Fit: 25 Signs You Have It + The Complete Measurement Checklist](https://kingdom7594.github.io/overseas-site-kb/article/s8-product-market-fit-checklist.html)（Gingiris Blog） — PMF 检查清单：25 个信号 + 衡量方法——判断是否达到 PMF 的 25 个信号与衡量指标。  
   归档：`articles/208-Product-Market-Fit-25-Signs-You-Have-It--list.md` · 原文：https://tools.gingiris.com/blog/2026/04/03/product-market-fit-checklist/
 - 2026-03-25 · [User Interview Questions: 50+ Templates + The 9:3:7 Framework That Found PMF](https://kingdom7594.github.io/overseas-site-kb/article/s8-how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf.html)（Gingiris Blog） — TL;DR: HeyGen’s founder conducted 937 user interviews in 6 months to find product-market fit. This is the exact frame…  
   归档：`articles/177-User-Interview-Questions-50-Templates-Th--pmf.md` · 原文：https://tools.gingiris.com/blog/2026/03/25/how-to-conduct-user-interviews-the-937interview-framework-that-found-pmf/
