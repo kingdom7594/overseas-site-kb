@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>一台服务器如何托管多个网站？从 DNS 到 WordPress · 网站出海知识库</title>
+<meta name="description" content="买了一台云服务器，装上 1Panel，面板里又出现了 OpenResty、PHP、MySQL、Docker 和 WordPress。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>一台服务器如何托管多个网站？从 DNS 到 WordPress</h1>
+
+<div class="meta"><time>2026-11-24</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>买了一台云服务器，装上 1Panel，面板里又出现了 OpenResty、PHP、MySQL、Docker 和 WordPress。</p></div>
+<div class="box"><h2>要点</h2><ul><li>找到服务器：域名是给人记的名字；DNS 负责把域名查成 IP；IP 是服务器在网络上的地址；端口是同一台机器上区分不同服务的编号，网页默认用 80（HTTP）和 443（HTTPS），远程登录 SSH 默认用 22。</li><li>接待请求：Nginx、OpenResty、Apache 都是 Web 服务器，负责接住浏览器的请求，然后直接返回文件，或者转交给后面的程序。OpenResty 是在 Nginx 基础上加了 Lua 脚本等能力的版本。</li><li>生成页面：WordPress 是用 PHP 写的建站程序，管文章、产品页、后台、主题和插件。PHP 负责运行这些代码；PHP-FPM 是一组常驻的 PHP 进程，专门等 Web 服务器把「需要运行代码」的请求交过来。</li><li>保存数据：MySQL 和 MariaDB 都是数据库，存文章、设置、用户等内容。WordPress 用其中一个就够，不需要两个都装。</li><li>运行和管理（访客感觉不到）：VPS 或云服务器提供 CPU、内存、磁盘和网络；Linux 是装在上面的操作系统；Docker 把每个程序连同它需要的运行环境装进相互隔离的「容器」里运行，Docker Compose 用一个配置文件一次启动多…</li><li>可选的外部服务：Cloudflare 可以只替你做 DNS，也可以开启代理，让访客先连 Cloudflare 的服务器，再由它去连你的服务器。</li><li>现成的文件，比如图片、CSS、JavaScript，或者配置好由它直接读取的缓存页面，OpenResty 从磁盘读出来就返回，不用经过 PHP。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>买了一台云服务器，装上 1Panel，面板里又出现了 OpenResty、PHP、MySQL、Docker 和 WordPress。它们各管什么？想再建一个网站，是不是还得再买一个 IP，或者再占一个公网端口？</p>
+<p>通常不需要。一台服务器、一个公网 IP，就能同时运行多个互不相干的网站。真正限制网站数量的，是 CPU、内存、磁盘这些资源，以及你能接受多大的「一台机器出问题，几个站一起停」的风险，而不是 IP 或端口的个数。</p>
+<p>下面用一家虚构的阀门企业网站做例子，按 2026-11-24 查阅的技术文档解释各部分怎么配合。示例域名、IP 和端口都是教学用的，不是真实服务器的记录；本文没有做实机压力测试。</p>
+<h3>一、先认识这些名字</h3>
+<p>先打个比方，只用来记住各自的位置：服务器是一栋办公楼，IP 是这栋楼的门牌地址，端口是楼的某一扇门（网页访问走 443 号门），域名是访客要找的公司名。同一栋楼里可以有很多家公司，访客在门口说出要找哪家，前台就带访客去对应的楼层。这个前台就是 Web 服务器，下文也叫它「Web 入口」：占着 80 和 443 端口、第一个接到访问请求的那个程序。比喻到此为止，真实的规则在第二、三节。</p>
+<p>按访客的请求依次碰到谁，这些名字可以分成六组：</p>
+<ul>
+<li>找到服务器：域名是给人记的名字；DNS 负责把域名查成 IP；IP 是服务器在网络上的地址；端口是同一台机器上区分不同服务的编号，网页默认用 80（HTTP）和 443（HTTPS），远程登录 SSH 默认用 22。</li>
+<li>接待请求：Nginx、OpenResty、Apache 都是 Web 服务器，负责接住浏览器的请求，然后直接返回文件，或者转交给后面的程序。OpenResty 是在 Nginx 基础上加了 Lua 脚本等能力的版本。</li>
+<li>生成页面：WordPress 是用 PHP 写的建站程序，管文章、产品页、后台、主题和插件。PHP 负责运行这些代码；PHP-FPM 是一组常驻的 PHP 进程，专门等 Web 服务器把「需要运行代码」的请求交过来。</li>
+<li>保存数据：MySQL 和 MariaDB 都是数据库，存文章、设置、用户等内容。WordPress 用其中一个就够，不需要两个都装。</li>
+<li>运行和管理（访客感觉不到）：VPS 或云服务器提供 CPU、内存、磁盘和网络；Linux 是装在上面的操作系统；Docker 把每个程序连同它需要的运行环境装进相互隔离的「容器」里运行，Docker Compose 用一个配置文件一次启动多个容器；1Panel、宝塔是图形化的管理面板，帮你生成配置、装软件、管证书和备份。</li>
+<li>可选的外部服务：Cloudflare 可以只替你做 DNS，也可以开启代理，让访客先连 Cloudflare 的服务器，再由它去连你的服务器。</li>
+</ul>
+<p>这不是一份必须全部安装的清单。Web 服务器选一个对外，数据库选一个；Docker 和面板只是安装、管理的方式，不是 WordPress 的一部分，不用它们也能直接在系统上安装。</p>
+<h3>二、从输入网址到看到网页</h3>
+<p>假设采购人员打开 <code>https://valves.example.com/products/flange/</code>，而且这次没有现成的缓存可用，每一步都要真的走一遍。</p>
+<p>图中实线是请求，虚线是返回的内容，编号对应下面四步。</p>
+<p>第一步，查地址。浏览器先问 DNS：valves.example.com 在哪？得到示例 IP <code>203.0.113.10</code>。查到的结果会缓存一段时间，下次不用再问。DNS 只告诉浏览器去哪里，网页内容并不经过 DNS。</p>
+<p>如果域名在 Cloudflare 开启了代理（控制台里的橙色云朵），DNS 给出的是 Cloudflare 服务器的地址：浏览器先连 Cloudflare，再由 Cloudflare 去连你自己的服务器（下文称源站）。只用 Cloudflare 做 DNS（灰色云朵）时，网页流量不经过 Cloudflare。</p>
+<p>第二步，发请求。网址以 <code>https://</code> 开头又没写端口，浏览器就连这个 IP 的 443 端口。关键在于，请求里写明了要访问哪个域名、哪个路径：加密握手时，浏览器通过 SNI（服务器名称指示）告诉服务器域名，服务器据此挑选对应的证书；握手之后的 HTTP 请求再用 Host 头写一次域名（HTTP/2、HTTP/3 里叫 :authority），连同路径 <code>/products/flange/</code>。OpenResty 就是凭域名和路径，决定把这个请求交给谁。</p>
+<p>第三步，准备页面。OpenResty 先看请求的是什么：</p>
+<ul>
+<li>现成的文件，比如图片、CSS、JavaScript，或者配置好由它直接读取的缓存页面，OpenResty 从磁盘读出来就返回，不用经过 PHP。</li>
+<li>产品页这种要现场生成的页面，OpenResty 通过 FastCGI 协议（Web 服务器把请求转给 PHP 时用的格式）交给 PHP-FPM。PHP-FPM 运行 WordPress 的代码：WordPress 根据路径判断这是哪个产品，到数据库取出名称、参数、图片地址，再套上主题模板，拼出一整页 HTML。如果装了 SEO 插件，它会在这一步写入页面标题、canonical（告诉搜索引擎哪个网址是正式版本）和结构化数据。</li>
+</ul>
+<p>第四步，原路返回。生成好的 HTML 经 PHP-FPM 交回 OpenResty，再由 OpenResty 发回浏览器。浏览器读到 HTML 后，会按里面的引用再发几个请求去取样式、脚本和图片，这些请求多半走第三步里「现成文件」那条路。</p>
+<p>数据库里存的是产品名称、价格、正文这些原料，不是做好的网页；把原料拼成网页的是 WordPress 和主题模板。所以页面显示不对时，问题可能在数据，也可能在模板或插件。</p>
+<p>采购人员提交询价表单，是另一次新的请求，路线相同，只是这次要写入数据：表单插件先检查填写的内容，再按设置把询盘存进数据库或 CRM（客户关系管理系统），或者通过 SMTP（发邮件用的协议）通知销售。有的表单只发邮件、不留记录，所以不能默认询盘一定存进了数据库。上线前用一条测试询盘同时核对三处：页面上的提示、后台记录（如果有）、销售的收件箱。WordPress 的发信函数返回成功，只说明发送这一步没有报错，不说明对方已经收到。</p>
+<h3>三、为什么多个网站可以共用 443？</h3>
+<p>先把三样东西分开：网站是一组内容和功能，IP 是机器的地址，端口是这台机器上某个服务的编号。端口跟着服务走，不跟着网站走，所以一个网站不需要独占一个端口。</p>
+<p>假设一台机器上有两个互不相干的网站：</p>
+<ul>
+<li><code>valves.example.com</code> 是 WordPress 企业站。</li>
+<li><code>notes.example.net</code> 是静态博客。</li>
+</ul>
+<p>两个域名可以指向同一个 IP，也都用 443。真正占着 443 的只有一个程序：OpenResty。它收到请求后，看请求里写的域名，查自己的站点配置：<code>valves.example.com</code> 交给 WordPress（这里假设 WordPress 跑在容器里，第五节讲另一种接法），<code>notes.example.net</code> 直接读博客的文件目录。WordPress 和博客都不碰 443。</p>
+<p>这种做法的正式名称是基于名称的虚拟主机（name-based virtual hosting），意思是一个 Web 服务器按域名区分，同时服务多个网站。注意它是 Web 服务器配置里的概念，和云厂商卖的「虚拟主机」套餐不是一回事：后者是多个用户共用一台服务器、每人只能管理自己网站目录的托管产品。</p>
+<p>图里 OpenResty 对两个网站的处理方式不同。对 WordPress 是反向代理：OpenResty 替访客向后面的程序发请求，拿到结果再转交访客。对静态博客是直接读文件返回，不需要反向代理。</p>
+<p>那什么时候会端口冲突？两个程序都想自己占着同一个端口的时候。比如 OpenResty 已经在监听 443，又装了一个也配置成监听 443 的 Apache，后启动的那个会报 <code>Address already in use</code> 而启动失败。解决办法是只让一个程序对外，另一个退到内部端口，由前者转发过去。判断冲突时要看监听地址、协议和端口三者是否撞在一起：TCP 443 和 UDP 443 是两个不同的入口，后者是 HTTP/3 用的。实际情况用第七节的 <code>ss</code> 命令查。</p>
+<p>容器的端口又是另一回事。默认设置下，每个 Docker 容器有自己独立的网络，像一台小机器，里面的 80 端口只属于这个容器。所以两个 WordPress 容器可以各自监听内部的 80，互不冲突，OpenResty 通过 Docker 的内部网络分别找到它们。只有把容器端口发布到宿主机（例如 <code>-p 8080:80</code>，意思是宿主机的 8080 转到容器的 80），才会占用宿主机的端口，这时两个容器就不能都发布到宿主机的同一个端口。</p>
+<p>一个常见的坑：在容器里写 <code>127.0.0.1</code>，指的是这个容器自己，不是宿主机。OpenResty 装在容器里时，把转发地址写成 <code>127.0.0.1:8080</code>，连不到宿主机上监听 8080 的服务。</p>
+<p>后端程序既然只需要让 OpenResty 访问到，就不必对公网开放。不要为了建新网站，随手在防火墙放开 8080 或数据库的 3306 端口。</p>
+<h3>四、80 和 443 到底能不能不用？</h3>
+<p>浏览器地址栏里不写端口时，<code>http://</code> 默认连 80，<code>https://</code> 默认连 443。这说的是访客那一侧；服务器内部的程序用什么端口，访客看不到，也不用关心。</p>
+<p>| 做法 | 服务器要对外开放 | 网址带端口 |<br />
+| 直接提供 HTTPS | 443，80 常留作跳转 | 不带 |<br />
+| Cloudflare 代理 | 443，由 Cloudflare 来连 | 不带 |<br />
+| Cloudflare Tunnel | 不必开放 80 和 443 | 不带 |<br />
+| 公开非标准端口 | 例如 8443 | 带，如 :8443 |</p>
+<p>80 端口通常有两个用途，关掉之前要分别想清楚：</p>
+<ul>
+<li>申请证书。Let's Encrypt 的 HTTP-01 验证方式，要从公网访问你服务器的 80 端口，确认域名归你。改用 DNS-01 验证（在 DNS 里添加一条指定的记录）就不需要 80。</li>
+<li>把 <code>http://</code> 跳转到 <code>https://</code>。有人输入 <code>http://valves.example.com</code> 时，是 80 上的服务把这次访问转到 HTTPS。源站关掉 80 以后，这个跳转要交给前面的代理（比如 Cloudflare）来做，否则用 <code>http://</code> 访问的人可能打不开网站。</li>
+</ul>
+<p>Cloudflare Tunnel 走的是反方向：服务器上运行的 cloudflared 程序主动向 Cloudflare 建立连接，访客的请求从这条连接送进来，再转给你在本机配置的服务，例如 <code>localhost:8080</code>。因为连接由服务器主动发起，防火墙不必对公网开放 80 和 443。访客用的仍是普通的 <code>https://</code> 网址，不需要输入 8080。</p>
+<p>网址里带端口（如 <code>https://valves.example.com:8443/</code>）技术上可行，但长期运营的网站一般没有必要。端口成了网址的一部分，带端口和不带端口是两个不同的地址，跳转、规范网址和代理配置都要多管一层；经过 Cloudflare 代理时，也只能用它支持的少数几个端口。Google 的 robots.txt 规则同样按协议、主机和端口分别生效。这不等于 Google 看到 8443 就会给页面降权。</p>
+<h3>五、两种 WordPress 部署方式，选一套即可</h3>
+<p>两种方式的区别在于：WordPress 的 PHP 代码由谁来运行，以及 OpenResty 后面还有没有第二个 Web 服务器。</p>
+<p>方案 A：OpenResty + PHP-FPM。OpenResty 是唯一的 Web 服务器：图片、CSS 这些文件它自己从 WordPress 目录里读，需要运行 PHP 时，用 FastCGI 交给 PHP-FPM。所以 OpenResty 和 PHP-FPM 都要能读到同一份 WordPress 文件。两者之间可以通过 Unix socket（同一台机器上两个程序之间通信用的一种特殊文件）连接，也可以通过只在内部可达的 TCP 端口连接。PHP-FPM 和数据库同样可以放进容器，方案 A 不等于不用 Docker。</p>
+<p>方案 B：OpenResty + WordPress 官方 Apache 镜像。这个容器自带 Apache 和 PHP，WordPress 在容器里就能完整运行，不需要另装 PHP-FPM。外层 OpenResty 负责 HTTPS 和证书，再用普通 HTTP 把请求转给容器里的 Apache，相当于两层 Web 服务器，图片等文件通常也由容器里的 Apache 返回。</p>
+<p>方案 B 要多处理一件事：访客用的是 HTTPS，WordPress 却只看到内层的 HTTP。不告诉它的话，它可能生成 <code>http://</code> 开头的链接，或者在强制 HTTPS 时陷入无限跳转。常规做法是外层代理加上 <code>X-Forwarded-Proto: https</code> 请求头，并让 WordPress 识别它；WordPress 的 HTTPS 文档给了配置写法，官方镜像自动生成的配置文件也已包含这段判断。</p>
+<p>Docker Compose 用一个配置文件写清楚要启动哪些容器（入口、WordPress、数据库）、它们怎么互相连接、数据存在哪里，换一台机器也能照着重建。但它不会自动替你做隔离和备份。要提前想清楚两件事：哪些数据要放在容器外面长期保存（数据卷），哪些容器之间允许互相访问。检验标准是把容器删掉重建，网站内容还在。WordPress 要备份两部分：文件（上传的图片、主题、插件、<code>wp-config.php</code> 等配置）和数据库，缺一不可；重要网站还要真的演练一次恢复。</p>
+<p>1Panel、宝塔这类面板只是管理工具，帮你生成配置、安装运行环境、申请证书、设置备份。访客访问网站不经过面板，所以面板打不开不代表网站挂了，反过来也一样。排查时分别检查 Web 服务器、PHP 和数据库。</p>
+<p>如果这台机器上已经有一个 OpenResty 在接待公网访问，建新网站时就在它里面新增一份站点配置，再接上新的后端程序，不要再装一个 Web 服务器去抢 80 和 443。动手前先查清现有的端口和网络（见第七节）；有些一键安装脚本会自带 Web 服务器，可能把原来的入口换掉，安装前先看清它会装什么。</p>
+<h3>六、同机多站，会不会影响 SEO？</h3>
+<p>共享主机是很常见的托管方式。不能仅凭几个域名解析到同一个 IP，就断定它们会被 Google 降权，也没必要为了所谓独立 IP 权重专门买服务器。Google Search Central 讲换主机时，关注的是网站能不能被正常访问和抓取；它的 HTTP 状态码文档写明，持续的服务器错误会影响抓取。官方的 AskGooglebot 系列也专门回答过共享主机的问题（可在其频道查找 2021 年的 Is shared hosting ok?）。</p>
+<p>真正要留意的是下面四件事。它们都来自「同一台机器」，和「同一个 IP」无关。</p>
+<p>| 风险 | 表现 | 怎么发现 |<br />
+| 资源争用 | A 站备份或大量查询占满资源，B 站变慢或报 502/503 | 看 CPU、内存、磁盘、响应时间和错误日志 |<br />
+| 分流配错 | 访问 A 域名却打开 B 的页面，或测试域名露出正式内容 | 逐个域名打开，核对页面、证书、canonical 和站点地图 |<br />
+| 安全连带 | 一个站被入侵，如果共用账号或权限，其他站也受牵连 | 查文件权限、运行账号、数据库账号 |<br />
+| 单点故障 | 磁盘满、网络断或入口配置写错，所有站一起停 | 每个域名单独做在线监测，确认备份能恢复 |</p>
+<p>同一台服务器上的网站可以共用一个数据库服务，但每个网站应该有自己的数据库和权限有限的账号，不要都用 root。容器、文件权限和资源限额能减少网站之间的互相影响，但宿主机本身出故障时，上面的网站会一起受影响。如果某个客户站对可用性要求高，把它放到单独的机器或托管服务上，通常比在同一台机器上继续叠加隔离措施更省事。</p>
+<p>还要分清一件事：如果几个站互相大量复制内容、互相加链接来抬排名，问题出在这些行为本身，与 IP 是否相同无关。把它们分散到不同的 IP，并不能让这些做法变得符合 Google 的垃圾内容政策。</p>
+<h3>七、新建一个站之前，先做一次小验收</h3>
+<p>不用先买新服务器。先在 Linux 上用几条只读命令看清现状（需要有相应的工具和权限；下面的命令没有在某台真实服务器上运行过）：</p>
+<pre><code># 哪些程序在等待连接：协议、地址、端口、进程
+sudo ss -lntup
+
+# 如果用了 Docker：有哪些容器、哪些网络
+docker ps
+docker network ls
+
+# 内存和磁盘还剩多少
+free -h
+df -h
+
+# 上线后，从外部网络检查示例域名
+curl -I https://valves.example.com/
+</code></pre>
+<p><code>ss</code> 只能看到本机有哪些程序在等待连接；外面能不能连进来，还要看云厂商的安全组和服务器防火墙。另外，Docker 发布端口时会自己改写防火墙规则，发布出去的端口不受 ufw 规则的限制，Docker 官方文档专门说明了这一点。如果 OpenResty 跑在容器里，它看到的文件路径和 <code>127.0.0.1</code> 都是容器内部的，不要和宿主机上的同名路径混为一谈。</p>
+<p>新站上线后，逐个域名验收：</p>
+<ul>
+<li>DNS 指向正确，证书有效，<code>http://</code> 会跳转到 <code>https://</code>；用服务器 IP 或一个没配置过的域名访问时，不会意外打开某个正式网站。</li>
+<li>首页、产品页、图片和后台都正常，每个域名返回的都是自己的内容。</li>
+<li>站点地图、robots.txt、canonical 都指向正式域名。测试站用密码等访问控制挡住，不要靠 robots.txt 保密：它本身谁都能读，也只约束遵守规则的爬虫。</li>
+<li>提交一条真实的测试表单，按第二节说的三处核对，不只看页面上的提交成功提示。</li>
+<li>数据库和网站文件都有备份；同时监测每个站的响应时间、5xx 错误和服务器资源。出现资源争用时，先找出是哪个站、哪个任务，再决定优化、限额还是迁走。</li>
+</ul>
+<p>一台机器还是多台机器，取决于维护成本、可用性要求和业务风险：个人博客和小型展示站通常可以先共用一台；客户站如果在合同里约定了可用性、合规或恢复要求，就按这些要求单独设计。</p>
+<p>如果想了解不用传统 WordPress 服务器这一套的代价，可以读<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/astro-workers-vs-wordpress/">《不用 WordPress 的代价：一个博客自建了哪些东西》</a>。本文讨论的是常见的自建架构，不代表某一种部署方式在所有流量、插件或安全要求下都更合适。</p>
+<p>写作说明：GPT-6.2 查阅资料并起草，Claude Opus 5.5 改写正文、重绘三张流程图；作者要求发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://eigentime.org/zh/blog/how-websites-work-on-one-server/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s11-website-traffic-no-inquiries.html">← 为什么网站有了流量，却没有人来咨询？</a><a href="s10-dataset-backlinks-with-one-dataset.html" style="text-align:right">一份数据集，如何拆成 12 个外链入口？ →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

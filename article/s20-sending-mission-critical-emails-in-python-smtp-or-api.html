@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sending mission-critical emails in Python: SMTP or API? · 网站出海知识库</title>
+<meta name="description" content="用 Python 发送关键邮件：选 SMTP 还是 API？——从 Python 应用发邮件需权衡前期效率与长期灵活性。文章比较 SMTP 标准协议与 API 方案在关键邮件场景中的取舍。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Sending mission-critical emails in Python: SMTP or API?</h1>
+<p class="zh-title">用 Python 发送关键邮件：选 SMTP 还是 API？</p>
+<div class="meta"><time>2026-04-29</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">Newsletter</span><span class="tag">流量与社媒</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>从 Python 应用发邮件需权衡前期效率与长期灵活性。文章比较 SMTP 标准协议与 API 方案在关键邮件场景中的取舍。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>用 Python 发送关键邮件：选 SMTP 还是 API？——从 Python 应用发邮件需权衡前期效率与长期灵活性。文章比较 SMTP 标准协议与 API 方案在关键邮件场景中的取舍。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/email-delivery">Email delivery</a> April 29th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/gsvoboda">Greg Svoboda</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api&amp;title=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Email</a></li>
+</ul>
+<p>If you need to send emails from an application, it’s a good idea to think about how your usage changes over time. As with many technology choices, there’s a tradeoff between up-front efficiency and long-term flexibility.</p>
+<p>You have two main choices for sending emails through your Python application. The first is SMTP — the standard protocol for outgoing email. The second option sidesteps SMTP's complexities by using an email provider’s API for richer functionality.</p>
+<p>This article compares <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/send-email/python">sending email in Python</a> using SMTP and API. SMTP is quick to set up—especially with a library like smtplib—but it won't scale as your app grows, puts you at risk of spam flags, and makes diagnosing problems complex. An API setup takes a little longer, but it yields dividends with features you can leverage in many ways.</p>
+<h3>Go lean with SMTP</h3>
+<p>SMTP is a basic, universal protocol for <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/smtp-service">sending email</a>. Direct SMTP implementation is as close as you can get to DIY email, but even the <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=xB6u9zeRMpY">simplest sending setup</a> still requires a third-party SMTP server.</p>
+<p>Technically speaking, you could <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/guides/everything-you-need-to-know-about-smtp">host your own SMTP server</a>, but it’s rarely a good tradeoff. Inbox providers pay close attention to <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/how-to-check-your-ip-reputation">sender reputation</a> to determine which emails make it through. An established SMTP service helps ensure your emails are actually delivered. The code below uses the Postmark SMTP servers.</p>
+<h4>Start fast with common tools (like smtplib)</h4>
+<p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-smtp">Sending email with SMTP</a> is straightforward and very similar in any application. Once set up, the advantage is that you can try a new service without completely overhauling your application — you can change SMTP service providers using the same code.</p>
+<p>To implement SMTP in a Python application, use the built-in library called <a target="_blank" rel="noopener noreferrer" href="https://docs.python.org/3/library/smtplib.html">smtplib</a> and follow these steps:</p>
+<p><strong>1. Import smtplib</strong></p>
+<p>You don’t need to install any new libraries — the SMTP module is included when you install Python. Just import it, along with MIMEText, which helps with email formatting:</p>
+<pre><code>import smtplib
+from email.mime.text import MIMEText
+</code></pre>
+<p><strong>2. Set up your SMTP server</strong></p>
+<p>The structure of this section of code stays the same for all SMTP servers and accounts, but you must update the details and credentials:</p>
+<pre><code>SMTP_SERVER = &quot;smtp.postmarkapp.com&quot;  # Replace with your SMTP server
+SMTP_PORT = 587  # Update with your port. We recommend using a TLS-enabled port
+SMTP_USER = &quot;string12345&quot;  # Your SMTP server username/token
+SMTP_PASS = &quot;passwordstring98765&quot;  # Your SMTP server password
+FROM_ADDR = “no-reply@mailservice.com” # Your sender email address
+</code></pre>
+<p>Though we haven’t done it in this example, it’s a good idea to store your credentials as environment variables so they’re not exposed in public code.</p>
+<p><strong>3. Create an email message</strong></p>
+<p>The variables above can be reused across multiple email functions. Each function should create an email object:</p>
+<pre><code>to_addr = &quot;recipient@example.com&quot;
+subject = &quot;SMTP Test&quot;   
+body = &quot;Hello world! This is an SMTP service test!&quot;
+
+    # Create the email object
+test_message = MIMEText(body, &quot;plain&quot;)  # &quot;plain&quot; means text-only email
+test_message[&quot;Subject&quot;] = subject
+test_message[&quot;To&quot;] = to_addr
+</code></pre>
+<p><strong>4. Send the email message</strong></p>
+<p>Pull all the pieces together in your script:</p>
+<pre><code>with smtplib.SMTP(SMTP_SERVER, SMTP_PORT) as server:
+        server.starttls()  # Secure connection
+        server.login(SMTP_USER, SMTP_PASS)
+        server.sendmail(FROM_ADDR, to_addr, test_message.as_string())
+
+print(&quot;Email sent successfully!&quot;)
+</code></pre>
+<p>This script is adaptable and flexible, within the limits of SMTP itself.</p>
+<h4>Prepare for growing pains</h4>
+<p>SMTP is a fine place to start, but it will not scale readily as your application grows in size and complexity.</p>
+<p>The “S” in SMTP stands for “simple,” but it could also stand for “self-serve.” Compared to using an API, direct SMTP implementations offer fewer features and less observability.</p>
+<p>SMTP doesn’t offer automatic retry, message batching, or queueing, all of which can significantly improve your delivery rates. If delivery fails, it can’t help you discover the reason. You could build these features yourself, but it would require expertise across many aspects of application architecture and email functionality.</p>
+<p>SMTP is a good technology to understand, and can be useful for simple applications. But for many developers, building a feature-rich application around SMTP is not worth the trouble.</p>
+<h3>Access flexibility and features with an API</h3>
+<p>The second route is to integrate with a reputable email service like Postmark via its API. You still leverage their SMTP servers, but you also gain access to structured tools, logs, and reports that make your app more flexible and invaluable as it scales.</p>
+<p>An <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-api">email API</a> transforms requests from your application into instructions for a network of connected SMTP servers and other related services.</p>
+<p>Imagine taking a load of packages to a business center, where a professional at the counter determines the most appropriate and reliable service for your needs. An API is more than a mail carrier — it’s a service bundler that unlocks functionality SMTP alone can’t deliver.</p>
+<h4>SDKs speed up setup</h4>
+<p>It’s certainly possible to <a target="_blank" rel="noopener noreferrer" href="https://realpython.com/api-integration-in-python/">call an API</a> directly from your application. In a modern Python app, you’re likely to use the <a target="_blank" rel="noopener noreferrer" href="https://pypi.org/project/requests/">requests</a> module. It’s a well-traveled path and takes only a little legwork to establish.</p>
+<p>A code base filled with HTTP requests can get messy quickly, though, and it can be time-consuming to set up, especially if you intend to use it in multiple parts of your application.</p>
+<p>SDKs speed up the setup process, help you discover features, and lower the risk of errors in your code. In Python, <a target="_blank" rel="noopener noreferrer" href="https://docs.python-guide.org/writing/style/">working with an SDK</a> often helps keep your code base more “<a target="_blank" rel="noopener noreferrer" href="https://docs.python-guide.org/writing/style/">Pythonic</a>” — cleaner, more concise, and more readable.</p>
+<p>To use Postmark’s new Python SDK to send a single email, follow these steps:</p>
+<p><strong>1. Install the Python SDK</strong></p>
+<p>Postmark has SDKs available in many languages, some <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/integration/official-libraries">officially supported</a> and others maintained by <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/integration/community-libraries">the Postmark community</a>.</p>
+<p>For a Python application, <a target="_blank" rel="noopener noreferrer" href="https://pypi.org/project/postmark-python/">download the package here</a> and set up your credentials.</p>
+<p>Save your credentials and sender email address as environment variables.</p>
+<p><strong>2. Import modules</strong></p>
+<p>In the file where you intend to send an email, import the following modules, and load your environment variables:</p>
+<pre><code>import asyncio
+import os
+
+import postmark
+
+try:
+   from dotenv import load_dotenv
+
+   load_dotenv()
+except ImportError:
+   pass
+
+SENDER = os.environ[&quot;POSTMARK_SENDER_EMAIL&quot;]
+</code></pre>
+<p><strong>3. Create an email function</strong></p>
+<p>APIs offer many more sending options than SMTP alone, like <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/templates-api">templates</a>, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bounce-api">bounce tracking</a>, and <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bulk-email">bulk messaging</a>. If you take this route, explore what’s available. This is the most basic email sending function:</p>
+<pre><code>async def main():
+   async with postmark.ServerClient(os.environ[&quot;POSTMARK_SERVER_TOKEN&quot;]) as client:
+
+response = await client.outbound.send(
+           postmark.Email(
+               sender=SENDER,
+               to=&quot;receiver@example.com&quot;,
+               subject=&quot;SMTP Test&quot;,
+               text_body=&quot;Hello world! This is a test of the Python API.&quot;,
+               metadata={&quot;user_id&quot;: &quot;12345&quot;},
+             )
+           )
+        print(f&quot;Sent (model): {response.message_id}&quot;)
+
+asyncio.run(main())
+</code></pre>
+<p>So far, we’ve mostly done what we did with smtplib above. But using the API offers two key advantages.</p>
+<p>First, the built-in Email class ensures your messages are properly formatted, increasing the likelihood of successful delivery. Second, an API gives you access to response codes.</p>
+<p><strong>4. Get confirmation</strong></p>
+<p>One of the most valuable reasons to use an API is observability — you get much more information about what happens after you send an email.</p>
+<p>The sending method above is wrapped in an async function that returns a response from the API. If your email sends correctly, the response looks like this:</p>
+<pre><code>HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+    &quot;To&quot;: &quot;receiver@example.com&quot;,
+    &quot;SubmittedAt&quot;: &quot;2014-02-17T07:25:01.4178645-05:00&quot;,
+    &quot;MessageID&quot;: &quot;0a129aee-e1cd-480d-b08d-4f48548ff48d&quot;,
+    &quot;ErrorCode&quot;: 0,
+    &quot;Message&quot;: &quot;OK&quot;
+}
+</code></pre>
+<p>Even with this very basic level of tracking, you already have more insight into what happened to your email than with SMTP.</p>
+<p>Other fields in the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/email-api">Email</a> class provide even more detail, like whether the recipient opened the email or clicked links — you can get this information by sending the MessageID to the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/messages-api">Messages</a> endpoint. The <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/stats-api">Stats</a> endpoint aggregates details across all your sent messages so you can see trends.</p>
+<h4>Build scalable, adaptable email functionality</h4>
+<p>Setting up an API is definitely more work than setting up SMTP directly, but the payoff for your time is much greater.</p>
+<p>An API can give you access to features like bulk sending and scheduled sending, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/webhooks-overview">webhooks</a> for monitoring behavior and errors, and automatic retry — none of which are available with SMTP alone. Features like these allow you to build a more robust email program that can develop alongside your application.</p>
+<h3>Re-evaluate as you grow</h3>
+<p>Choosing the best way to implement email means keeping an eye on your needs as they evolve. Your application is likely to grow over time, so pay attention to your changing use cases and don’t stick to a method that no longer works for you.</p>
+<p>If you’re not quite ready to invest in setting up an API, SMTP can be a fine place to start. But you can migrate email sending methods anytime, whether you’re thinking of switching from SMTP to an API or <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/migration-guides/">switching email service providers</a>. It may be much less of a challenge than you expect, and the benefits may be significant.</p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api&amp;title=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Sending%20mission-critical%20emails%20in%20Python%3A%20SMTP%20or%20API%3F&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-mission-critical-emails-in-python-smtp-or-api">Email</a></li>
+</ul>
+<h4>Greg Svoboda</h4></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/sending-mission-critical-emails-in-python-smtp-or-api" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="2247485589.html">← 复盘一个网站的转化链路</a><a href="2247485599.html" style="text-align:right">ahrefs免费帮你诊断SEO问题 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>不用 WordPress 的代价：一个博客自建了哪些东西 · 网站出海知识库</title>
+<meta name="description" content="这个博客用 Astro 生成静态页面，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，内容是 Git 仓库里的 Markdown。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>不用 WordPress 的代价：一个博客自建了哪些东西</h1>
+
+<div class="meta"><time>2026-11-20</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">建站</span><span class="tag">Cloudflare</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>这个博客用 Astro 生成静态页面，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，内容是 Git 仓库里的 Markdown。</p></div>
+<div class="box"><h2>要点</h2><ul><li>访客统计、点赞和投票：/api/stats 等四个公开接口，数据存在 Cloudflare KV。</li><li>联系表单：留言先存进 KV，再经 Cloudflare Email Routing 发通知邮件；Turnstile 人机验证不通过就拒收；没有存储绑定时接口返回 503，表单页改为提示读者发邮件，不收存不下来的留言。</li><li>媒体：小图片随文章放在仓库里，大文件和视频放 R2，经 Worker 的 /media/* 读出。</li><li>笔记控制台：笔记存在 D1，公开的笔记由每 5 分钟一次的定时任务批量提交成仓库文件。</li><li>站内搜索：Pagefind 在构建时生成静态索引，搜索在浏览器里完成。</li><li>付费文章：x402 协议，接在 HTTP 402 上，目前只在测试网演示，没有启用主网收款。</li><li>GitHub 账号和 CMS 用的 GitHub App 私钥。CMS 靠它开分支、提 PR，拿到私钥就能以 CMS 的身份往仓库写分支。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这个博客用 Astro 生成静态页面，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，内容是 Git 仓库里的 Markdown。我用过 WordPress，这个站没有用它，理由是一句话：不需要维护服务器，攻击面小。</p>
+<p>这篇用仓库里能数出来的东西核对这句话：它省掉了什么，为此自建了什么，攻击面实际搬到了哪里。WordPress 一侧只引用 2026-11-20 打开核对过的官方文档，没有搭一套 WordPress 做对照。</p>
+<h3>省掉的部分是真的</h3>
+<p>WordPress 官方推荐的运行环境是 PHP 8.3 及以上、MariaDB 10.11 或 MySQL 8.4 及以上，外加 HTTPS。官方加固手册要求始终更新到最新版本，旧版本不再获得安全更新。也就是说，用 WordPress 就要有一台运行 PHP 和数据库的机器，并且持续给核心、主题和插件打补丁。5.5 起插件和主题可以逐个开启自动更新，但开不开、更新后会不会互相冲突，仍然要有人管。</p>
+<p>这个站的生产环境里没有这样一台机器。页面在 GitHub Actions 里构建成文件，由 Cloudflare 边缘直接返回，访问一篇文章不执行任何代码，也没有数据库查询。没有 PHP 版本要升级，没有数据库要打补丁；后台在 Cloudflare Access 后面，未登录的请求到不了 CMS。</p>
+<p>代码只在 <code>wrangler.toml</code> 的 <code>run_worker_first</code> 列出的路径上运行，截至 2026-11-20 共 33 条。除去改名跳转和下线路径，真正承载功能的是 <code>/api/*</code>、<code>/cms-api/*</code>、<code>/cms-auth/*</code>、<code>/console/*</code>、<code>/media/*</code>、<code>/x402/*</code> 这几组。其余路径上，就算 Worker 代码写错了，也碰不到静态页面。</p>
+<h3>为此自建的东西</h3>
+<p>WordPress 核心自带、或者装个插件就有的功能，这里每一样都要自己接。下表左边一列只写官方文档里核对过的内容。</p>
+<p>| 功能 | WordPress | 本站 |<br />
+| 后台编辑 | 核心自带后台 | /admin/ 自研 CMS：Cloudflare Access 校验身份，GitHub App 开分支、提 PR；合并、部署、撤稿都在 CMS 之外 |<br />
+| 评论 | 核心自带评论和审核，防垃圾评论建议装 Akismet 等插件 | 嵌入 Giscus，读者要有 GitHub 账号；第一方评论的方案已经定了，还没实施 |<br />
+| 定时发布 | 文章状态 future ，核心自带 | 只有快讯（WIRE）有定时发布；普通文章写了未来日期就保持草稿 |<br />
+| 站点地图 | 5.5 起默认输出 /wp-sitemap.xml | 构建时由 @astrojs/sitemap 生成 |<br />
+| 双语 | 官方文档说不开箱支持，需要社区插件 | 路由层分 /zh/ 、 /en/ ，同一篇文章的两个语言版本共用一个 contentId ，译文有翻译状态字段，未审的机翻不能发布 |</p>
+<p>下面这些在 WordPress 里通常靠插件，本文没有逐个核对具体插件，只列本站的做法：</p>
+<ul>
+<li>访客统计、点赞和投票：<code>/api/stats</code> 等四个公开接口，数据存在 Cloudflare KV。同一访客的重复计数用加盐的每日访客哈希去重，盐 25 小时后自动过期，计数键不用裸 IP 的哈希。没有 KV 绑定时接口返回 501，额度用完时降级，不返回 500。</li>
+<li>联系表单：留言先存进 KV，再经 Cloudflare Email Routing 发通知邮件；Turnstile 人机验证不通过就拒收；没有存储绑定时接口返回 503，表单页改为提示读者发邮件，不收存不下来的留言。</li>
+<li>媒体：小图片随文章放在仓库里，大文件和视频放 R2，经 Worker 的 <code>/media/*</code> 读出。</li>
+<li>笔记控制台：笔记存在 D1，公开的笔记由每 5 分钟一次的定时任务批量提交成仓库文件。</li>
+<li>站内搜索：Pagefind 在构建时生成静态索引，搜索在浏览器里完成。</li>
+<li>付费文章：x402 协议，接在 HTTP 402 上，目前只在测试网演示，没有启用主网收款。</li>
+</ul>
+<h3>攻击面变小了，也搬了家</h3>
+<p>去掉服务器以后，攻击面没有消失，主要搬到了账号和凭据上：</p>
+<ul>
+<li>GitHub 账号和 CMS 用的 GitHub App 私钥。CMS 靠它开分支、提 PR，拿到私钥就能以 CMS 的身份往仓库写分支。</li>
+<li>Cloudflare 账号和部署用的 API token。token 存在 GitHub Actions 的 secrets 里，Worker 的密钥存在 Cloudflare 里。</li>
+<li>构建时执行的 npm 依赖。依赖代码在 CI 里有完整的执行权限，产物直接上线。</li>
+<li>仍然公开的那几组 Worker 接口。它们的约束写在代码和配置里：只接受校验过的路径，限流，缺绑定时明确返回 501。</li>
+</ul>
+<p>账号层面的错误，仓库里记过一次：在第二台机器上执行 <code>wrangler secret put</code>，终端打印 Success，生产密钥却存进了另一个 Cloudflare 账号。之后 <code>wrangler.toml</code> 写死了 <code>account_id</code>，任何写密钥或部署之前先跑 <code>npm run check:cf-account</code>，比对当前登录的账号。完整经过在<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/success-signal-from-the-target/">《命令说成功，目标没变》</a>。</p>
+<h3>代价：仓库里能数出来的部分</h3>
+<p>截至 2026-11-20，这个仓库从 2026-05-29 起有 752 个提交，<code>package.json</code> 里有 70 个 npm 脚本，<code>scripts/</code> 下有 96 个文件，<code>.github/workflows/</code> 下有 7 个工作流，<code>docs/</code> 下有 38 份 Markdown 文档。这是一个站点加一个自研 CMS、一个控制台和几项自动化的总量，不全是博客本身。</p>
+<p>不维护服务器，换来的是维护构建和部署的管线：</p>
+<ul>
+<li>部署依赖 GitHub Actions 的额度。私有仓库的免费分钟用完以后，部署在启动前就被拒，站点停在旧版本，经过见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/github-actions-minute-quota-deployment/">《GitHub Actions 免费分钟耗尽》</a>。</li>
+<li>数据离开 Git 的地方仍然要备份。访客统计在 KV 里，所以有一个每周一运行的 Backup KV 工作流，并且做过离线恢复演练。</li>
+<li>平台的免费层限制会直接变成设计约束。Free 计划在边缘拒绝超过 100 MiB 的请求体，Worker 根本收不到，所以大视频要走 R2 控制台上传。KV 免费层每天 1,000 次写入，要和统计共用，笔记因此改存 D1。免费账号一共 5 个 Cron Trigger，这个 Worker 用了一个。</li>
+<li>中间层越多，「命令说成功、目标没变」的机会越多：缓存的构建、没进路由的 Worker 代码、CI 里看不见新文件的 diff。这一类问题在仓库里有六次记录，就是上面链接的那篇。</li>
+</ul>
+<h3>什么时候还是选 WordPress</h3>
+<p>如果网站要交给其他人通过 CMS 稳定地维护，并且要让不太懂技术的人有修改页面的基础能力，我还是会选 WordPress。</p>
+<p>这个站的 CMS 恰好说明了差距在哪：</p>
+<ul>
+<li>它只编辑博客、项目和快讯的 Markdown 正文与字段。页面结构、导航、页脚这些要改代码，再经过构建和部署。</li>
+<li>它只负责开分支、提 PR，合并和部署在 GitHub 上完成。接手的人要能看懂 PR，或者有人替他合并。</li>
+<li>新增一个编辑者，要同时改 Cloudflare Access 的策略和 Worker 里的编辑者名单（<code>CMS_ALLOWED_EMAILS</code>，一个 secret）。只放宽其中一道，不会给出写权限。</li>
+<li>截至 2026-11-10，生产环境里端到端验证过的只有读取和标签修改，文章保存和发布请求还没有在生产走通过。</li>
+</ul>
+<p>这些都是一个人自用时可以接受的取舍，交给别人「稳定维护」时就是门槛。</p>
+<p>下面是根据上面的清单做的推断：需要会员、电商这类插件生态里现成的功能，又不想碰构建管线时，WordPress 省下的工作量也更大，服务器维护是它对应的价钱。反过来，内容以文章为主、动态功能少且边界清楚、维护者愿意把内容放进 Git 并自己维护代码，静态站加少量 Worker 的路线成立。这个站的动态功能越加越多，上面那张自建清单就越长；每加一项，都在消耗「不用维护服务器」换来的那部分余量。所以这里的规则是：一个功能必须有明确的维护、内容、部署或读者价值才上线，否则先记进路线图。</p>
+<h3>边界</h3>
+<ul>
+<li>选型理由和「什么时候还是选 WordPress」的条件来自作者的陈述，本文没有替作者补充其他动机。</li>
+<li>WordPress 一侧只用了 2026-11-20 打开的官方文档，插件生态没有逐个核对；托管主机会接过多少服务器维护，取决于具体主机，本文没有比较。</li>
+<li>代价只统计了仓库里能数的量，不含花费的时间，也不含 Cloudflare 一侧的账单。</li>
+</ul>
+<p>写作说明：Claude Opus 5.5 根据作者的陈述、仓库与 WordPress 官方文档起草，作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/astro-workers-vs-wordpress/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s7-multi-agent-ai-coding-workflow.html">← 多个 AI 编程助手怎么配合：主次分工、任务包与交叉评审</a><a href="s11-marketing-channels-one-system.html" style="text-align:right">我理解的营销：不同渠道各做什么 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

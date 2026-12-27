@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Introducing IP Allowlisting · 网站出海知识库</title>
+<meta name="description" content="Postmark 推出 IP 白名单功能——IP 白名单让开发者指定可调用邮件发送 API 的基础设施，与令牌范围、轮换配合，增加一层安全保护。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Introducing IP Allowlisting</h1>
+<p class="zh-title">Postmark 推出 IP 白名单功能</p>
+<div class="meta"><time>2026-09-08</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Newsletter</span></div>
+
+<div class="box"><h2>中文导读</h2><p>IP 白名单让开发者指定可调用邮件发送 API 的基础设施，与令牌范围、轮换配合，增加一层安全保护。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>Postmark 推出 IP 白名单功能——IP 白名单让开发者指定可调用邮件发送 API 的基础设施，与令牌范围、轮换配合，增加一层安全保护。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Allowlisting only applies to email-sending endpoints. SMTP sends aren&#x27;t checked against your ranges. If you don&#x27;t use SM…</li><li>It&#x27;s configured in the UI by design. Keeping allowlist changes out of the API adds another layer of control over who can…</li><li>Each Server and your account each keep their own settings. If you run a large fleet, set your account ranges as the defa…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/product-news">Product news</a> September 8th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/postmarkteam">Postmark team</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Introducing%20IP%20Allowlisting%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting&amp;title=Introducing%20IP%20Allowlisting">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Introducing%20IP%20Allowlisting&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Email</a></li>
+</ul>
+<p>Good security is layered and each layer does a job the others can't. Scoping a token to a Server limits what it reaches. Rotating a token limits how long it lasts. Neither can say anything about where a request came from.</p>
+<p>We've been hard at work to ship a new layer of protection that can.</p>
+<p><strong>IP Allowlisting</strong> is a new Postmark security feature that lets you name the infrastructure your email should come from. It's available now on all Postmark plans at no extra cost. It's off until you turn it on.</p>
+<h3>How IP Allowlisting works</h3>
+<p>You add up to 10 IP ranges, in CIDR format, that are allowed to send email using the Postmark API. Send requests from outside those ranges are rejected with a 403 status code that includes the IP the request came from.</p>
+<p>You can set your ranges in two places:</p>
+<p><strong>On a Server.</strong> The ranges apply to that Server, covering every Message Stream on it. This is where we'd suggest starting.</p>
+<p><strong>On your account.</strong> The ranges apply to every Server you have. When a Server has ranges of its own they will override account level settings.</p>
+<p>That's it! A straightforward security control to protect your API sending. Protect individual Servers or across your account.</p>
+<p>Set your Allowlist ranges on the account or Server.</p>
+<p>If you don't write CIDR blocks often, it's a quick 30 seconds to get familiar with them and the correct notation. CIDR blocks allow you to enable a grouped collection of IP addresses (aka ranges.) A CIDR block is an IP address followed by a suffix that says how many addresses it covers. The smaller the suffix, the wider the range:</p>
+<p>Markup</p>
+<pre><code>198.51.100.24/32    one address, and only that address
+203.0.113.0/24      256 addresses: 203.0.113.0 through 203.0.113.255
+203.0.0.0/16        65,536 addresses: 203.0.0.0 through 203.0.255.255
+</code></pre>
+<p>So a /32 pins the allowlist to a single machine, and a /24 covers a subnet. Most teams end up somewhere in that span.</p>
+<p>Where you find your own ranges depends on how you send. A single VM has a static public IP you can read off your provider's dashboard. Cloud workloads behind a NAT Gateway send from the gateway's addresses, not the individual instances. On-premise infrastructure sends from whatever egress your network team has configured, and they'll know it.</p>
+<p>The one that matters is the IP your API requests actually arrive from, which isn't always the one you'd guess. If you're unsure, a blocked request will tell you: the 403 response includes the IP Postmark detected.</p>
+<h3>Is IP Allowlisting right for you?</h3>
+<p>Allowlisting earns its keep when your API sending comes from a known, stable set of IPs. It could be your own servers, a fixed cloud egress, or a managed NAT gateway. If you can name the IPs your email should come from, you can reject everything else.</p>
+<p>It's a particularly good fit if you send on behalf of your own customers, operate under a compliance regime that expects network-level controls, or run sending from infrastructure a security team already governs.</p>
+<p>If your sending IPs change often or can't be enumerated — serverless with no NAT layer, autoscaling fleets with no fixed egress, sending triggered from CI runners — allowlisting will work against you. You'd be updating ranges constantly, and any range you miss blocks your own email. In that case it isn't the right tool, and leaving it off is a reasonable answer.</p>
+<h3>How to turn it on without blocking your own email</h3>
+<p>The failure mode here isn't subtle: a range that's missing one of your own IPs blocks your own sending. Two things prevent it.</p>
+<p><strong>Start wider than you think you need.</strong> A range that's broader than necessary still rejects everything outside your infrastructure. A range that's too narrow rejects you. Narrow it once you've confirmed what's actually sending.</p>
+<p><strong>Test on a Server you don't depend on.</strong> Spin up a test Server, add your ranges there, and send to it from your production environment. If those sends go through, your ranges cover the infrastructure you really send from. If they don't, the 403 names the IP you missed, and nothing real was at stake.</p>
+<p><strong>Note:</strong> Like we mentioned above, start at the Server scope rather than the account scope. Account ranges apply to every Server at once, so an incomplete range affects all of your API sending. Prove your ranges on one Server, then widen.</p>
+<p>Once your ranges are in place, you turn the allowlist on. Nothing is enforced until you do, and you can switch it back off at any point — which is also the fastest fix if a send you expected gets rejected.</p>
+<h3>Good to know</h3>
+<p>A few things to plan around as you set this up.</p>
+<ul>
+<li><strong>Allowlisting only applies to email-sending endpoints</strong>. SMTP sends aren't checked against your ranges. If you don't use SMTP on a Server, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-smtp">disabling it there</a> adds another layer of protection. Your other API calls — managing Templates, reading stats, handling suppressions — work from any IP with a valid token; allowlisting is a control on sending specifically.</li>
+<li><strong>It's configured in the UI by design.</strong> Keeping allowlist changes out of the API adds another layer of control over who can touch your sending protections.</li>
+<li><strong>Each Server and your account each keep their own settings.</strong> If you run a large fleet, set your account ranges as the default and override only the Servers that send from somewhere different.</li>
+</ul>
+<p><strong>Note:</strong> Allowlisting is a control on Postmark's send path, not a firewall or a WAF. It decides which IPs can send email through your account, and it doesn't change network-level security rules that sit in front of Postmark. An IP on your allowlist can still be blocked by protections outside Postmark's send path.</p>
+<p>We're already looking at what comes next here, and the teams using it will shape that. If there's something you need it to do, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/contact">tell us</a>.</p>
+<h3>How IP Allowlisting differs from dedicated and shared IPs</h3>
+<p>Two different things share the word "IP" here and they're worth separating.</p>
+<p>Dedicated and shared IPs are about the address your email is sent <em>from</em> — the sending identity receiving mail servers see, and what your sending reputation attaches to. Shared IPs are the default on Postmark: carefully vetted pools, which is what lets you start sending without warming anything up. Dedicated IPs are an add-on for higher-volume senders.</p>
+<p>IP Allowlisting is about the address your API requests arrive <em>from</em> — your application's egress, not Postmark's sending infrastructure. Turning it on doesn't change which IPs your email is delivered from, and it has no bearing on reputation or warmup.</p>
+<p>It's also the reverse of allowlisting Postmark's IPs inside your own firewall. There, you're deciding what your network accepts from us. Here, you're deciding what we accept from you.</p>
+<h3>Set it up</h3>
+<p>If your API sending comes from IPs you can name, allowlisting is a few minutes of work for a real reduction in where a token can be used.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/ip-allowlisting">Set up IP Allowlisting →</a></p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Introducing%20IP%20Allowlisting%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting&amp;title=Introducing%20IP%20Allowlisting">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Introducing%20IP%20Allowlisting&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Frestrict-email-sending-api-with-ip-allowlisting">Email</a></li>
+</ul>
+<h4>Postmark team</h4>
+<p>Hi, we’re the humans behind Postmark! When you see this signature, you’ll know the piece was written collaboratively by our remote-first team distributed across the globe.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://postmarkapp.com/blog/restrict-email-sending-api-with-ip-allowlisting" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="2247486138.html">← 分享一些邮件召回小技巧，成功召回266美金付款</a><a href="s2-2247487124.html" style="text-align:right">2026 年搞 Web 出海死等收录？大白话拆透外链底层逻辑 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

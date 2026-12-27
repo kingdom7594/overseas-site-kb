@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inside Clay’s GTM machine · 网站出海知识库</title>
+<meta name="description" content="深入 Clay 的 GTM 机器——Clay 的评分模型是 GTM 关键，但多数团队仍依赖表格和静态 CRM；Clay 团队将直播讲解如何构建账户与线索评分模型。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Inside Clay’s GTM machine</h1>
+<p class="zh-title">深入 Clay 的 GTM 机器</p>
+<div class="meta"><time>2026-11-08</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Growth Unhinged」 · 定价与 GTM</span></div>
+<div class="tags"><span class="tag">定价</span><span class="tag">B2B/SaaS</span><span class="tag">产品与定价</span><span class="tag">英文</span><span class="tag">增长/案例</span></div>
+
+<div class="box"><h2>中文导读</h2><p>Clay 的评分模型是 GTM 关键，但多数团队仍依赖表格和静态 CRM；Clay 团队将直播讲解如何构建账户与线索评分模型。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Growth Unhinged），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>深入 Clay 的 GTM 机器——Clay 的评分模型是 GTM 关键，但多数团队仍依赖表格和静态 CRM；Clay 团队将直播讲解如何构建账户与线索评分模型。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Qualified account, contact is a decision maker:Goes directly to an AE, who they can book with right on Clay’s website.</li><li>Not qualified account or contact:Routed to a self-serve path.</li><li>Fit score (0 to 100)</li><li>Predicted contract value (this is a dollar value that’s unbounded, it’s the 90th percentile ARR of the 25 most similar c…</li><li>Intent signals (ex: are they hiring for a ton of BDR roles right now?)</li><li>Engagement score (i.e. how engaged are they with Clay specifically?)</li><li>Sales-assist reps work accounts with 50-350 employees (they get 60 accounts each)</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>Growth Unhinged is proudly supported by Clay</p>
+<p><em>Scoring models are the (very) underappreciated backbone of every GTM motion. Get them right and reps know exactly who to pursue. Get them wrong and you immediately lose rep trust. Most teams still run scoring models in spreadsheets or static CRM fields that go stale when buying signals inevitably shift.</em></p>
+<p><em>My friends at Clay — Sabrina Glaser (GTM &amp; AI) and Weston Clarke (PM) — are hosting a</em><a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/livestreams/how-to-build-an-account-and-lead-scoring-model-in-clay-live-workshop-template?utm_source=all&amp;utm_medium=influencerpartner&amp;utm_campaign=KylePoyar_newsletter_Nov26">live workshop</a><em>on building an account and lead scoring model directly in Clay Workflows. You’ll build the model in real time and leave with a template you can adapt to your own weights.</em><a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/livestreams/how-to-build-an-account-and-lead-scoring-model-in-clay-live-workshop-template?utm_source=all&amp;utm_medium=influencerpartner&amp;utm_campaign=KylePoyar_newsletter_Nov26">Save your seat for Wednesday, November 11 at 9am PT / 12pm ET here.</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/livestreams/how-to-build-an-account-and-lead-scoring-model-in-clay-live-workshop-template?utm_source=all&amp;utm_medium=influencerpartner&amp;utm_campaign=KylePoyar_newsletter_Nov26">Save your seat</a></p>
+<p>There seem to be two ways to win in GTM right now: being exceptional at automation and being exceptional at relationships.</p>
+<p>Both ends of this barbell are working. The space in between is falling flat.</p>
+<p>But automation and relationships don’t need to be at odds with each other. Readers tell me they’re inspired by Clay as a rare company that strikes this delicate balance. (You also ranked Clay #2 on the <a target="_blank" rel="noopener noreferrer" href="https://www.growthunhinged.com/p/2026-state-of-b2b-gtm-report?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">list of ‘must try’ GTM tools</a> this year.)</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Clay</a> makes infrastructure to launch and run self-learning GTM plays. They popularized the term GTM engineer in 2023 and have among the best in-house teams focused on automating GTM workflows. Meanwhile, Clay goes big on what’s hard to automate: storytelling, design, education, local meetups, a flagship IRL conference (<a target="_blank" rel="noopener noreferrer" href="https://sculpt.clay.com/?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Sculpt</a>).</p>
+<p>I turned to <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/osmansheikh/?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Osman Sheikhnureldin</a>, an early employee and Clay’s head of GTM engineering, to explore exactly how Clay automates GTM without losing the human touch. We unpacked their 17 best automated GTM workflows that you can replicate. Keep reading to go deep into account scoring, routing, meeting prep, automated follow-ups, and much more.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.growthunhinged.com/subscribe?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Subscribe</a></p>
+<h3>Top of funnel: Find, score, and route accounts</h3>
+<p>Clay’s first goal is to prioritize where the sales team invests in relationship building. These workflows cover data enrichment, propensity scoring, territory planning, qualification, and routing.</p>
+<p>Why this matters: Clay has 250,000 accounts in Salesforce and 850,000 users. Prioritizing the right accounts matters more than finding new ones.</p>
+<h4>1. Third-party enrichment and fit scoring</h4>
+<p>Every account gets enriched with standard firmographic data points (headcount, headcount within specific departments and teams) along with custom AI research fields. I found Clay’s custom research fields to be particularly interesting since this data is so much easier to gather at scale now and becomes the foundation for personalization.</p>
+<p>Clay tags each account with their primary personas and segments (i.e. who the account sells to) and whether they have a product-led growth (PLG) motion vs. sales-led vs. a hybrid of the two. Clay will also estimate the account’s total addressable market (TAM) since that’s a part of how teams use Clay.</p>
+<p>This data gets translated into a fit score from 0 to 100 (low fit → best fit) and written to a Salesforce field. The <a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/blog/how-clay-identifies-tier-1-accounts?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">inputs for the fit score</a>: company size, business model (B2B vs. B2C), GTM motion (PLG, sales-led, hybrid), headcount in sales and operations, data warehouse, CRM, whether competitive products are in use, region, funding stage, and revenue trajectory.</p>
+<p>Each data point has supporting evidence into why it matters. Osman investigated Clay’s top customers by ARR, for example, and found that these customers have 10%+ of their headcount in sales or GTM. A high sales headcount indicates that the account is actively investing in GTM, making it a great fit for Clay.</p>
+<h4>2. Score-based routing</h4>
+<p>Clay then maps accounts into tiers based on the fit score (mentioned above) along with the seniority of the inbound contact. Each tier triggers a different set of actions:</p>
+<ul>
+<li><strong>Qualified account, contact is a decision maker:</strong>Goes directly to an AE, who they can book with right on Clay’s website.</li>
+<li><strong>Qualified account, contact isn’t a decision maker:</strong>Goes to an SDR for the first call (Clay calls these ClayDRs), then can get handed off to an AE.</li>
+<li><strong>Not qualified account or contact:</strong>Routed to a self-serve path.</li>
+</ul>
+<h4>3. Propensity scoring (weekly top 5 accounts for each rep)</h4>
+<p>The fit score is one of four inputs that roll up into an overall buying propensity score, which is what Clay uses to help a rep prioritize their accounts. This runs within a rep’s book every week and automatically flags the top 5 highest priority accounts to work.</p>
+<p>The components of Clay’s propensity score:</p>
+<ul>
+<li>Fit score (0 to 100)</li>
+<li>Predicted contract value (this is a dollar value that’s unbounded, it’s the 90th percentile ARR of the 25 most similar closed-won customers)</li>
+<li>Intent signals (ex: are they hiring for a ton of BDR roles right now?)</li>
+<li>Engagement score (i.e. how engaged are they with Clay specifically?)</li>
+</ul>
+<p>Clay’s engagement score incorporates factors like website visits, social activity, product usage, and event and livestream attendance. All get smushed together as an indicator that they’re actively interested in Clay.</p>
+<h4>4. Territory planning</h4>
+<p>For a long time, Clay didn’t have sales territories and a rep’s book was exclusively inbound accounts. They <a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/blog/sales-territory-planning?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">moved to defined territories</a> earlier this year.</p>
+<p>At Clay, an account is added to a territory when its weighted Account Fit Score reaches above 60, it has no open opportunity, and there’s no assigned rep.</p>
+<ul>
+<li><strong>Sales-assist reps</strong> work accounts with 50-350 employees (they get 60 accounts each)</li>
+<li><strong>SL1/SL2 sales-led reps</strong> work accounts with 350-3,000 employees (50 accounts each)</li>
+<li><strong>SL3 sales-led reps</strong> work on 3,000+ employee accounts (45 accounts each)</li>
+</ul>
+<h4>5. Contact sourcing</h4>
+<p>When a rep gets assigned an account, Clay proactively sources the most relevant contacts based on the personas that they know are involved in deals. It might sound trivial, but this can be a huge time saver for reps.</p>
+<h4>6. Ingesting and surfacing signals in Slack</h4>
+<p>Clay tracks signals at both the account-level as well as at the contact-level (this is triggered by AEs/SDRs for their own contacts). Signals get pushed out as Slack alerts and live in Terra, a custom rep UI that Clay built. It brings together product usage, past job history, initiatives heard on calls, and why any prior deal was closed-lost.</p>
+<h4>7. New hire and job changer signal workflow</h4>
+<p>The GTM engineering team has dedicated workflows for certain signals like a new hire or a job changer. Outreach drafts are generated automatically, but reps edit and approve them before they go out (human-in-the-loop).</p>
+<p>If Clay spots a new executive hire at a target account, the play pulls the job posting that got that person hired or the job posting that’s closest to the job title. It looks up what that person was hired to do, which goes into the outbound copy.</p>
+<p>If a Clay user or champion changes jobs, the play looks up how that person engaged with Clay in their last job (ex: product user, champion) and tailors the message based on that context.</p>
+<p><strong>Related:</strong><a target="_blank" rel="noopener noreferrer" href="https://www.growthunhinged.com/p/the-new-battleground-in-gtm?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">4 GTM plays that combine first-party and third-party data</a></p>
+<h3>Mid funnel: Prepare for every call</h3>
+<p>At this stage reps have their accounts, know the right contacts, and have an initial demo scheduled. The GTM workflows shift toward making sure reps are prepped with all the right context before each conversation and keeping stalled deals moving.</p>
+<h4>8. Pre-demo email</h4>
+<p>Three days before a demo call is scheduled to occur, Clay takes what the prospect submitted on the lead form and tailors a pre-demo email accordingly. (“We saw you’re interested in X. What else should I know before we talk?”)</p>
+<p>This gets sent to the contact that came inbound along with everyone else added to the calendar invite. The AE reviews and approves the email before it’s sent.</p>
+<h4>9. Pre-meeting research brief</h4>
+<p>At the start of each week, reps get a research brief about every account they’ll be meeting with. This is done for every meeting and the brief changes based on how many meetings the rep has had with the account.</p>
+<p>If it’s the first meeting, the brief focuses on what the prospect put on the form, who they are, and who they sell to. They use Clay to figure out the top 3 use cases for the account (this also draws from the custom data about whether the prospect has a product-led, sales-led, or hybrid GTM motion). The brief also researches the people at the account, whether they’ve used Clay before, whether they’re already a product user, and whether they’ve had access to Clay at a prior job.</p>
+<p>If it’s a second meeting (or later), the brief recaps past calls, open next steps, and new stakeholders.</p>
+<h4>10. Stalled deal outreach</h4>
+<p>For deals that have been stuck in a specific stage for a while, Clay will pull additional contacts to reach out to. This includes the most senior GTM contact they can find at the account.</p>
+<p>Clay has found that a sales leader to sales leader connection is one of their most effective plays for getting these deals unstuck. Reps can click a button to queue up an email that would go out from their Head of Sales (<a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/beccalindquist/?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Becca</a>). It lands in Becca’s Gmail drafts for her to edit and send manually.</p>
+<h4>11. Live org charts</h4>
+<p>Clay’s Majors team works complex Fortune 500 deals. These span multiple teams and business units that might not talk to each other. A big pain here is simply figuring out who reports to who and what each team’s mandate is.</p>
+<p>They’ve built an account agent that pulls from both internal activity (i.e. call transcripts and email activity that mention reporting structures) and external job posts (i.e. a Claygent finds current and archived job postings since that’s a rich source of information about a company’s reporting structure). This org chart workflow is live, meaning that it stays up to date as there are new learnings from calls and emails.</p>
+<h3>Bottom of funnel: Follow through and anticipate objections</h3>
+<p>This next phase focuses on capturing what happened on calls, turning it into follow-ups in the rep’s voice, and proactively handling potential objections that could block a deal.</p>
+<h4>12. Post-call follow-up in the rep’s voice</h4>
+<p>Once a rep has a call, they get a follow-up email that’s sitting in their email drafts. Follow-ups aren’t novel. What’s special is that Clay writes them in the rep’s own voice.</p>
+<p>To do that Clay’s GTM engineers pull into Snowflake all the non-automated things that the rep has either sent or said on calls. That gets turned into a prompt that models how the rep naturally writes (common words or phrases, tone of voice, sentence length, etc.).</p>
+<h4>13. Automated CRM updates</h4>
+<p>In addition to the follow-up email, the rep gets a form pre-filled with what to update in CRM based on the call. The rep just has to confirm the form. This speeds up CRM hygiene. It’s similar to features seen in Gong or Momentum, but more customizable to Clay’s sales process.</p>
+<h4>14. Best next steps workflow</h4>
+<p>This workflow is probably the hardest to build (and Osman admitted that it’s in beta). Clay has pulled together information buried in its closed won and lost deals to compile a list of things that the best reps do to help them win. Other reps probably don’t know about these since they rarely get documented.</p>
+<p>The workflow extracts from calls, Slack and email all the things that need to happen to move the deal a stage ahead. It’s a mix of to-do items whether they’re on the prospect’s side or on Clay’s side. For example, the prospect might owe a list of contacts to get on a trial account or an introduction to procurement. Or the Clay AE might owe a comparison doc of Clay vs. a different vendor or an intro to an expert on Salesforce integrations with Clay.</p>
+<p>Importantly, it also identifies the most likely objections on the deal and how to proactively respond to those objections. Today this lives outside the Clay product, but the team has plans to build this in.</p>
+<h4>15. Multi-threading workflow</h4>
+<p>One example of a potential objection: there’s rarely just one decision maker in an enterprise deal and the sales team doesn’t have a relationship with every stakeholder who matters. Clay’s multi-threading workflow pulls who was on prior calls and who’s engaged, then finds the next people to multi-thread with (i.e. not just who’s already in the CRM).</p>
+<h3>Post-sale: Seamless hand-offs and account health scoring</h3>
+<p>Historically, post-sale hasn’t had as much of a GTM engineering focus at Clay. That’s changing quickly with workflows for the sales to CX hand-off and account health scoring.</p>
+<h4>16. Sales to CX hand-off</h4>
+<p>When a deal closes, a hand-off gets automatically created via Clay with all the context on the deal so CSMs have what they need to know. It surfaces which use cases the account wants to do first and then what else they could do after that.</p>
+<p>There’s also a workflow the CSM can fire that auto-generates a kick-off deck specific to the account. These decks pull account data from Salesforce, calls from Gong, and credit usage from Snowflake. (Clay runs a similar workflow to <a target="_blank" rel="noopener noreferrer" href="https://www.clay.com/blog/automated-slide-deck-creation?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">automate QBR decks</a>, which they estimate saves 90 hours per CSM each quarter.)</p>
+<h4>17. Account health scoring</h4>
+<p>As the customer uses Clay, GTM engineering built a workflow to tag accounts with a score to identify who’s at the highest risk of churn. The score is built on product data (i.e. credit burn vs. what was purchased), what’s said on calls and in shared Slack channels (every enterprise account has one), and third-party signals on the account itself (ex: did they have a round of layoffs, did the champion on the deal leave).</p>
+<p>Thanks for reading Growth Unhinged! To support my work, please subscribe or share this post.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.growthunhinged.com/subscribe?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">Subscribe</a></p>
+<h3>What to steal from Clay</h3>
+<p>Three things stood out from Clay’s process that I think are worth replicating:</p>
+<ul>
+<li><strong>Treat each workflow like a building block.</strong>Some of these workflows seem pretty trivial on their own. But when it’s done right, everything can be repurposed toward a different team or part of the buyer journey. All of a sudden there’s compounding value.</li>
+<li><strong>Data informs, then people act.</strong>There’s a human-in-the-loop component to nearly every workflow covered here. The data allows people to build better relationships: they talk to the right people, they show up prepared, and they follow through.</li>
+<li><strong>The most important data is specific to their business.</strong> The best data points either come from Clay’s specific understanding of their target customer (ex: pulling in custom data about GTM motions and sales headcount) or Clay’s <a target="_blank" rel="noopener noreferrer" href="https://www.growthunhinged.com/p/the-new-battleground-in-gtm?utm_source=www.growthunhinged.com&amp;utm_medium=newsletter&amp;utm_campaign=inside-clay-s-gtm-machine">proprietary first-party data</a> (ex: champions, product usage). This makes it hard to copy.</li>
+</ul>
+<p>Clay shows you don't have to pick an end of the barbell. Automate everything around the relationship so your people can spend their time on it.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://www.growthunhinged.com/p/inside-clay-s-gtm-machine" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a><a class="rel" href="s9-agentaos.ai.html"><span>第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%</span><time>2026-12-25</time></a><a class="rel" href="s9-autoreels.co.html"><span>第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%</span><time>2026-12-25</time></a><a class="rel" href="s9-immo1.io.html"><span>第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%</span><time>2026-12-25</time></a></div>
+<div class="pager"><a href="s10-start-a-small-overseas-business.html">← 出海赚钱的路很多，我想先跑通一门小生意</a><a href="s7-claude-code-tips-for-site-builders.html" style="text-align:right">Claude Code 使用经验：规则文件、记忆、省额度与交叉评审实战 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

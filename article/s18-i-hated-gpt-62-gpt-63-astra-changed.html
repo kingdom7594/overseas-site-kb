@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind. · 网站出海知识库</title>
+<meta name="description" content="我讨厌 GPT-6.2。GPT-6.3 Astra 改变了我的看法。——作者试用 OpenAI GPT-6.3 Astra 与 Codex 持久模式，72 小时完成多子代理清理、删除近 25 万行代码，并指出不足与换模型场景。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.</h1>
+<p class="zh-title">我讨厌 GPT-6.2。GPT-6.3 Astra 改变了我的看法。</p>
+<div class="meta"><time>2026-12-11</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Lenny&#x27;s Newsletter」 · 产品与增长</span></div>
+<div class="tags"><span class="tag">增长/案例</span><span class="tag">B2B/SaaS</span><span class="tag">产品与定价</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>作者试用 OpenAI GPT-6.3 Astra 与 Codex 持久模式，72 小时完成多子代理清理、删除近 25 万行代码，并指出不足与换模型场景。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Lenny&#x27;s Newsletter），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>我讨厌 GPT-6.2。GPT-6.3 Astra 改变了我的看法。——作者试用 OpenAI GPT-6.3 Astra 与 Codex 持久模式，72 小时完成多子代理清理、删除近 25 万行代码，并指出不足与换模型场景。</p></div>
+<div class="box"><h2>要点</h2><ul><li>How Persistent Mode addressed one of my most frustrating GPT-6.2 experiences</li><li>How I removed nearly 250,000 lines of code across three repos with Persistent Mode</li><li>Why Astra is a great engineer but a terrible PM</li><li>How to use side chats during Persistent Mode without losing context to compaction</li><li>How to pair Persistent Mode with computer use for front-end QA</li><li>How I built painterly 3D scenes and animated shorts largely in code</li><li>Astra’s creative “slop tells,” from octopuses to lighthouses</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>I got early access to <strong>OpenAI’s GPT-6.3 Astra</strong> and the new <strong>Persistent Mode in Codex</strong>, and I’ve had so much fun building with them. In this solo review, I walk through what I built in the last 72 hours: a 70-subagent overnight cleanup of one monorepo, nearly 250,000 lines of code removed across three repos, automated front-end QA, accounting, and painterly animated shorts and interactive scenes built in code. I also cover where Astra still falls short and when I still switch models.</p>
+<p><strong>Listen or watch on YouTube , Spotify , or Apple Podcasts</strong></p>
+<h4>What you’ll learn:</h4>
+<ul>
+<li>How Persistent Mode addressed one of my most frustrating GPT-6.2 experiences</li>
+<li>How I removed nearly 250,000 lines of code across three repos with Persistent Mode</li>
+<li>Why Astra is a great engineer but a terrible PM</li>
+<li>How to use side chats during Persistent Mode without losing context to compaction</li>
+<li>How to pair Persistent Mode with computer use for front-end QA</li>
+<li>How I built painterly 3D scenes and animated shorts largely in code</li>
+<li>Astra’s creative “slop tells,” from octopuses to lighthouses</li>
+<li>Everyday work it handled well: closing books, a vendor discount, stock research, and a front-end redesign</li>
+</ul>
+<h4>Brought to you by:</h4>
+<p><strong>WorkOS</strong>—Make your app Enterprise Ready, with SSO, SCIM, RBAC, and more</p>
+<p><strong>Vanta</strong>—Automate compliance and simplify security</p>
+<h4>In this episode, we cover:</h4>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY">00:00</a>) I’m back on Codex with GPT-6.3 Astra</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=143s">02:23</a>) The GPT-6.2 Annoyance Bench</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=247s">04:07</a>) Astra pricing and token efficiency</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=279s">04:39</a>) Codex Persistent Mode</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=440s">07:20</a>) Cleaning up three repos</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=523s">08:43</a>) The 12-hour, 70-subagent run</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=621s">10:21</a>) Adversarial review and nine PRs</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=779s">12:59</a>) Tunnel vision: great engineer, terrible PM</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=833s">13:53</a>) When to use Persistent Mode (and side chats)</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=892s">14:52</a>) Where Astra loses the plot</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=952s">15:52</a>) The AI platform it built</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1033s">17:13</a>) QA with computer use</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1162s">19:22</a>) Video work and where Codex still struggles</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1265s">21:05</a>) Painterly Blender worlds and an interactive owl</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1388s">23:08</a>) The dancing-people benchmark</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1561s">26:01</a>) Reusing the style as a skill</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1623s">27:03</a>) A custom C++ CPU renderer</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1694s">28:14</a>) The visual equivalent of an em dash</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1748s">29:08</a>) Closing the books and stock research</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1800s">30:00</a>) Front-end taste test</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1838s">30:38</a>) The Bugatti multiplication worksheets</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1880s">31:20</a>) My Astra verdict: what to try first</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=L5Hz5RimWWY&amp;t=1946s">32:26</a>) Why I wanted to make video games</p>
+<h4>Tools referenced:</h4>
+<p>• GPT-6.3 Astra (OpenAI):</p>
+<p>• OpenAI Codex (Desktop app + Persistent Mode):</p>
+<p>• Claude Opus 5.5: <a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/claude-opus-5-5">https://www.anthropic.com/claude-opus-5-5</a></p>
+<p>• Google Gemini 4 Neon: <a target="_blank" rel="noopener noreferrer" href="https://aistudio.google.com/docs/models/gemini-4-neon">https://aistudio.google.com/docs/models/gemini-4-neon</a></p>
+<p>• Blender: <a target="_blank" rel="noopener noreferrer" href="https://www.blender.org/">https://www.blender.org/</a></p>
+<p>• Granola: <a target="_blank" rel="noopener noreferrer" href="https://www.granola.ai/">https://www.granola.ai/</a></p>
+<h4>Other references:</h4>
+<p>• Previous How I AI episode - <em>Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark</em>: <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=HnUtw3IWT3k">https://www.youtube.com/watch?v=HnUtw3IWT3k</a></p>
+<p>• Previous How I AI episode - <em>5 AI video workflows I actually use</em>: <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=7DID1W1d7Pc">https://www.youtube.com/watch?v=7DID1W1d7Pc</a></p>
+<p>• Arena (Peter’s custom C++ CPU 3D renderer inspiration): <a target="_blank" rel="noopener noreferrer" href="https://lmarena.ai/">https://lmarena.ai/</a></p>
+<h4>Where to find Claire Vo:</h4>
+<p>ChatPRD: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/">https://www.chatprd.ai/</a></p>
+<p>Website: <a target="_blank" rel="noopener noreferrer" href="https://clairevo.com/">https://clairevo.com/</a></p>
+<p>LinkedIn: <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/clairevo/">https://www.linkedin.com/in/clairevo/</a></p>
+<p>X: <a target="_blank" rel="noopener noreferrer" href="https://x.com/clairevo">https://x.com/clairevo</a></p>
+<p>Production and marketing by <a target="_blank" rel="noopener noreferrer" href="https://penname.co/">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/cdn-cgi/l/email-protection">[email protected]</a>.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a><a class="rel" href="s9-agentaos.ai.html"><span>第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%</span><time>2026-12-25</time></a><a class="rel" href="s9-autoreels.co.html"><span>第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%</span><time>2026-12-25</time></a><a class="rel" href="s9-immo1.io.html"><span>第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%</span><time>2026-12-25</time></a></div>
+<div class="pager"><a href="s19-apptweaks-2026-product-highlights-win-the-app-stores-and-ai-search.html">← AppTweak’s 2026 product highlights: Win the app stores and AI search</a><a href="s9-studizy.html" style="text-align:right">第 28 期，一个人做的 Studizy，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 331% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

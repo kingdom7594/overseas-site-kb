@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>不用服务器的 B2B 询盘链路：Workers、D1 与飞书 · 网站出海知识库</title>
+<meta name="description" content="这是一个 B2B 采购服务站的询盘链路：页面全部静态输出，只有提交表单时才运行一段 Cloudflare Worker 代码，询盘存进 D1（Cloudflare 托管的 SQLite 数据库），通知发到飞书内部群。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>不用服务器的 B2B 询盘链路：Workers、D1 与飞书</h1>
+
+<div class="meta"><time>2026-11-01</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>这是一个 B2B 采购服务站的询盘链路：页面全部静态输出，只有提交表单时才运行一段 Cloudflare Worker 代码，询盘存进 D1（Cloudflare 托管的 SQLite 数据库），通知发到飞书内部群。</p></div>
+<div class="box"><h2>要点</h2><ul><li>隐藏的蜜罐字段有值，就当作机器人：跳到感谢页，但不入库、不通知。</li><li>检查请求体大小、必填项、字段长度和邮箱格式。字段长度上限集中定义在 Worker 里，表单组件改字段时两处必须一起改。</li><li>拿表单带上来的 Turnstile 令牌调用 siteverify，在服务端确认人机验证。只在浏览器里放验证组件不算数，攻击者可以绕过页面直接向接口提交。</li><li>写入 D1，按日期和自增 ID 生成形如 XX-YYMM-NNNN 的询盘编号。这个编号和时间戳，以后是认定「这个买家是我们带来的」的依据。</li><li>给飞书群机器人发通知。通知失败不影响买家提交，结果写进 notify_status 字段；另有一条命令列出没发送成功的记录，每周补查一次。</li><li>用 303 跳转到感谢页，URL 带上编号。任何一步出错，都带着错误原因跳回表单，已填内容从浏览器的 sessionStorage 恢复。</li><li>D1 是原始记录，只有我方能查。表结构只能通过新增迁移文件修改，已经执行过的迁移文件不再动。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这是一个 B2B 采购服务站的询盘链路：页面全部静态输出，只有提交表单时才运行一段 Cloudflare Worker 代码，询盘存进 D1（Cloudflare 托管的 SQLite 数据库），通知发到飞书内部群。链路在 2026 年 10 月 29 日部署，表单还没对外开放；文末的验证清单写明了哪些环节在生产环境测过、哪一环还没有。项目背景见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/b2b-sourcing-site-five-months/">藏工厂还是公开工厂</a>。文中的域名、项目名和账号信息都换成了占位符。</p>
+<h3>一次提交经过哪些步骤</h3>
+<p>站点用 Workers Static Assets 托管：静态页面由 Cloudflare 直接返回，不执行代码。Wrangler 配置里的 <code>run_worker_first</code> 只列了 <code>/api/*</code>，Worker 只在这个路径上运行。</p>
+<pre><code>{
+  &quot;name&quot;: &quot;example-web&quot;,
+  &quot;account_id&quot;: &quot;&lt;业务账号 ID&gt;&quot;,
+  &quot;main&quot;: &quot;worker/index.ts&quot;,
+  &quot;routes&quot;: [{ &quot;pattern&quot;: &quot;example.com&quot;, &quot;custom_domain&quot;: true }],
+  &quot;workers_dev&quot;: false,
+  &quot;preview_urls&quot;: false,
+  &quot;assets&quot;: {
+    &quot;directory&quot;: &quot;./dist&quot;,
+    &quot;binding&quot;: &quot;ASSETS&quot;,
+    &quot;not_found_handling&quot;: &quot;404-page&quot;,
+    &quot;run_worker_first&quot;: [&quot;/api/*&quot;]
+  },
+  &quot;d1_databases&quot;: [
+    {
+      &quot;binding&quot;: &quot;DB&quot;,
+      &quot;database_name&quot;: &quot;inquiries&quot;,
+      &quot;database_id&quot;: &quot;&lt;D1 数据库 ID&gt;&quot;,
+      &quot;migrations_dir&quot;: &quot;worker/migrations&quot;
+    }
+  ]
+}
+</code></pre>
+<p>表单 POST 到 <code>/api/inquiry</code>，Worker 按顺序处理：</p>
+<ul>
+<li>隐藏的蜜罐字段有值，就当作机器人：跳到感谢页，但不入库、不通知。</li>
+<li>检查请求体大小、必填项、字段长度和邮箱格式。字段长度上限集中定义在 Worker 里，表单组件改字段时两处必须一起改。</li>
+<li>拿表单带上来的 Turnstile 令牌调用 siteverify，在服务端确认人机验证。只在浏览器里放验证组件不算数，攻击者可以绕过页面直接向接口提交。</li>
+<li>写入 D1，按日期和自增 ID 生成形如 <code>XX-YYMM-NNNN</code> 的询盘编号。这个编号和时间戳，以后是认定「这个买家是我们带来的」的依据。</li>
+<li>给飞书群机器人发通知。通知失败不影响买家提交，结果写进 <code>notify_status</code> 字段；另有一条命令列出没发送成功的记录，每周补查一次。</li>
+<li>用 303 跳转到感谢页，URL 带上编号。任何一步出错，都带着错误原因跳回表单，已填内容从浏览器的 sessionStorage 恢复。</li>
+</ul>
+<p>飞书自定义机器人开了签名校验。算法是用「时间戳 + 换行 + 密钥」作为 HMAC-SHA256 的密钥，对空字符串签名，再做 base64。Worker 里用 Web Crypto 实现：</p>
+<pre><code>async function feishuSign(timestamp: string, secret: string): Promise&lt;string&gt; {
+  const key = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(`${timestamp}\n${secret}`),
+    { name: 'HMAC', hash: 'SHA-256' },
+    false,
+    ['sign'],
+  );
+  const signature = await crypto.subtle.sign('HMAC', key, new Uint8Array());
+  return btoa(String.fromCharCode(...new Uint8Array(signature)));
+}
+</code></pre>
+<p>请求体里同时带 <code>timestamp</code> 和 <code>sign</code>。机器人返回 <code>code: 0</code> 才算发送成功，其他情况把状态码和错误信息原样写进 <code>notify_status</code>，方便事后补发。</p>
+<h3>每个位置能看到什么</h3>
+<p>一条询盘里有买家公司、联系人、邮箱和电话，四个位置看到的内容不一样：</p>
+<ul>
+<li>D1 是原始记录，只有我方能查。表结构只能通过新增迁移文件修改，已经执行过的迁移文件不再动。</li>
+<li>飞书多维表格是工作用的 CRM，管阶段推进和跟进提醒。现阶段每条询盘人工录入，大约一分钟一条；每月超过约 20 条、人工录入明显拖累时，再让 Worker 直接写入。</li>
+<li>通知群只放自己人。通知正文就是询盘内容，包括联系方式，所以这个群不能拉工厂的人。</li>
+<li>工厂先只收到去标识的需求简报：产品、数量、规格和目标市场，不含买家名称和联系方式。工厂确认能做、买家也同意之后，才做引荐。</li>
+</ul>
+<p>这样分，原因在商业模式里：网站只按成交收提成，买家一旦被直接介绍给工厂，之后能证明来源的只有询盘编号、时间戳和引荐记录。</p>
+<h3>上线前的两个开关</h3>
+<p>站点在正式公开之前就要能访问，好让合作方和潜在买家看页面。为此有两个开关：</p>
+<ul>
+<li><code>inquiry.enabled</code>：为 false 时，表单照常渲染，但只能看不能提交，页面上标着「submission disabled」。构建时还要求填了 Turnstile 站点密钥，两个条件都满足才生成能提交的表单。打开它的前提是隐私政策定稿，因为表单会收集个人信息。</li>
+<li><code>seo.noindex</code>：为 true 时每个页面输出 <code>noindex, nofollow</code>，<code>robots.txt</code> 是 <code>Disallow: /</code>。仓库里的内容检查脚本会读上线清单，清单没全部勾选时，把它改成 false 的提交过不了 pre-commit。</li>
+</ul>
+<h3>独立账号和域名迁移</h3>
+<p>这个站放在一个专为这项业务新建的 Cloudflare 账号里，和个人的其他项目分开。域名原先在个人账号下，通过 Cloudflare Registrar 注册，所以用 Registrar 自带的账号间迁移：</p>
+<ul>
+<li>在目标账号添加这个域名，选一个套餐（免费套餐即可），记下目标账号 ID。</li>
+<li>在原账号的域名管理页提交迁移。前提包括：注册超过 10 天、DNSSEC 已关闭、注册人邮箱已验证。</li>
+<li>目标账号的邮箱会收到确认邮件，要在 5 天内确认。</li>
+</ul>
+<p>官方文档写明，除了 WHOIS 联系信息，原账号里的配置都不会跟过去，迁移后 30 天内不能转到其他注册商。实际操作中有三点值得事先知道：</p>
+<ul>
+<li>新账号给这个域名分配了一对和原来不同的名称服务器（nameserver，指定由哪组 DNS 服务器负责解析这个域名）。这次迁移确认后，注册局的记录很快自动切到了新的一对，不用手动改；新账号里的域名随后变为 Active。</li>
+<li>Email Routing（Cloudflare 的邮件转发）要在新账号重新开启。添加域名时，DNS 扫描会把 MX、SPF、DKIM 记录带过去，但转发规则不会。目标邮箱（destination address）是按账号登记的，同一个收件邮箱在新账号要重新验证一次。</li>
+<li>添加域名的向导会提示根域名和 www 缺少 A 或 CNAME 记录，不要急着补。Workers Custom Domain 部署时会自己建 DNS 记录；文档写明，主机名上已有 CNAME 记录时无法创建 Custom Domain。</li>
+</ul>
+<h3>部署凭据</h3>
+<p>部署不用 <code>wrangler login</code> 的个人登录，而用业务账号自己的账号级 API 令牌：</p>
+<ul>
+<li>Wrangler 配置里写死 <code>account_id</code>。这样即使本机的个人登录能看到多个账号，也不会误部署到别的账号。账号 ID 不是密钥，可以进 Git。</li>
+<li>令牌用 Cloudflare 控制台的「Edit Cloudflare Workers」模板，加一项 D1 编辑权限；Workers Routes 的写权限只限这个域名；设了有效期。</li>
+<li>令牌和三个 Worker 密钥（Turnstile 密钥、飞书 webhook 地址、签名密钥）放在仓库外一个权限为 600 的 env 文件里，不进 Git，也不贴进任何聊天。</li>
+</ul>
+<p>部署时从 env 文件取出三个 Worker 密钥，写进一个只有自己可读的临时文件，用 <code>--secrets-file</code> 和代码一起上传，部署完立即删除：</p>
+<pre><code>ENV_FILE=~/.config/example/deploy.env
+set -a; . &quot;$ENV_FILE&quot;; set +a
+(umask 077; grep -E '^(TURNSTILE_SECRET_KEY|FEISHU_WEBHOOK_URL|FEISHU_WEBHOOK_SECRET)=' \
+  &quot;$ENV_FILE&quot; &gt; &quot;$TMPDIR/worker-secrets.env&quot;)
+npx astro build
+npx wrangler deploy --secrets-file &quot;$TMPDIR/worker-secrets.env&quot;
+rm -f &quot;$TMPDIR/worker-secrets.env&quot;
+</code></pre>
+<p>部署输出把这三项列在「Environment Variable」一栏，看起来像明文变量。用 <code>wrangler secret list</code> 确认，三项的类型都是 <code>secret_text</code>，也就是加密存储的密钥。</p>
+<h3>验证了什么，没验证什么</h3>
+<p>| 检查 | 方法 | 结果 |<br />
+| 页面可访问、不被收录 | 逐个请求主要页面 | 均为 200，含 noindex, nofollow ； robots.txt 为 Disallow: / |<br />
+| 404 与默认地址 | 请求不存在的路径和 workers.dev 地址 | 404 页正常；workers.dev 返回 404 |<br />
+| 接口方法 | GET /api/inquiry | 405 |<br />
+| 人机验证 | 字段齐全、带伪造令牌的 POST | 303 跳回表单， error=verification |<br />
+| 飞书通知 | 按同一签名算法直接发一条测试消息 | code 0 ，群里收到 |<br />
+| 密钥存储 | wrangler secret list | 三项均为 secret_text |<br />
+| 生产数据库写入 | — | 未测 |</p>
+<p>最后一项没测。要在生产环境走通「验证通过 → 写库 → 通知」，需要一个能通过 Turnstile 的令牌。最省事的办法，是把生产密钥临时换成 Cloudflare 公布的「总是通过」测试密钥，发一条测试询盘，再换回来。负责部署的编码代理尝试这么做时，被它自己的权限层以「削弱安全设置」为由拦下，这一步就没有绕过。已经确认的部分包括：链路代码在本地用测试密钥和本地 D1 跑过端到端测试；生产环境的数据库绑定和表结构已核对；伪造令牌会被拒绝；通知签名正确。剩下的写库环节，等开放表单时用浏览器真实提交一次，那正是买家实际会走的路径。</p>
+<h3>费用</h3>
+<p>这条链路用到的服务都在免费额度里：Workers 免费套餐每天 10 万次请求，D1 免费套餐有 5 GB 存储，Turnstile 和 Email Routing 都不收费。固定支出只有域名续费，Registrar 按成本价收费；控制台的通知写明，.com 从 2026 年 11 月 1 日起由 10.46 美元调到 11.17 美元。</p>
+<h3>边界</h3>
+<p>文中的配置和结果来自 2026 年 10 月 29 日的一次实际部署。截至写作时表单未开放，生产环境的写库路径还没经过真实流量。Cloudflare 控制台的界面文字和权限名称会变，以官方文档为准。</p>
+<p>写作说明：Claude Opus 5.5 依据项目仓库与部署会话记录起草并绘制示意图；作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://eigentime.org/zh/blog/serverless-b2b-inquiry-pipeline/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s11-b2b-sourcing-site-five-months.html">← 藏工厂还是公开工厂：一个 B2B 采购服务站的五个月</a><a href="2247486239.html" style="text-align:right">出海社群双十一超低折扣，明年开始涨价了 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

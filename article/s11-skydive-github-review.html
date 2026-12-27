@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>让 Skydive 翻三个仓库，下一步做哪个？ · 网站出海知识库</title>
+<meta name="description" content="把接下来两周投给一个项目，时间尺、视频剪辑工具、求职工具，选哪个？ Skydive 在浏览器里翻了三个公开仓库，选了时间尺。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>让 Skydive 翻三个仓库，下一步做哪个？</h1>
+
+<div class="meta"><time>2026-12-20</time><span>·</span><a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">产品与定价</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>把接下来两周投给一个项目，时间尺、视频剪辑工具、求职工具，选哪个？ Skydive 在浏览器里翻了三个公开仓库，选了时间尺。</p></div>
+<div class="box"><h2>要点</h2><ul><li>写作说明：GPT-6.3 Astra 初筛仓库、核对资料、撰文及剪辑，Qwen3-TTS 配音，作者触发实录并决定发布。</li><li>视频保留了实际操作和最后的回答，剪去了准备与等待，部分浏览片段放慢。</li><li>三个候选是怎么来的</li><li>2026 年 12 月 20 日，通过 GitHub 公开接口列出 wowayou 的仓库，共 63 个。</li><li>先按公开关注、近期维护和试用门槛挑出三个有不同优势的候选，再请 Skydive 比较。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>把接下来两周投给一个项目，时间尺、视频剪辑工具、求职工具，选哪个？</p>
+<p>Skydive 在浏览器里翻了三个公开仓库，选了时间尺。最值得回看的几秒钟，是它从 GitHub 的问题列表里点开一条已经关闭的反馈。要是只抄仓库首页的数字，这条证据很容易漏掉。</p>
+<p>视频保留了实际操作和最后的回答，剪去了准备与等待，部分浏览片段放慢。浏览器工具栏和桌面已裁掉，章节标题和旁白是剪辑时加的。</p>
+<h3>三个候选是怎么来的</h3>
+<p>2026 年 12 月 20 日，通过 GitHub 公开接口列出 <a target="_blank" rel="noopener noreferrer" href="https://github.com/wowayou?tab=repositories">wowayou 的仓库</a>，共 63 个。去掉 3 个从别处派生的仓库和 3 个归档仓库，还剩 57 个。里面有部署镜像、个人主页及配套工具，一个仓库未必对应一个独立产品。</p>
+<p>先按公开关注、近期维护和试用门槛挑出三个有不同优势的候选，再请 Skydive 比较。它实际浏览的是这三个，初筛在录屏之前完成。</p>
+<p>| 候选 | 当天星标 | 可以直接核对的进展 | 试用要准备什么 |<br />
+| time-logger 时间尺 | 13 | 12 月 17 日发布 v1.17.0，新增可选的单日复盘表盘 | 打开网页即可记录 |<br />
+| agent-cutline | 0 | 12 月 15 日有推送，仓库已有帧检查、剪辑和验证流程 | 本地粗剪要有 Python、FFmpeg 和素材 |<br />
+| one-stop-job | 3 | 项目介绍标有 [STOP] ，v0.2.3 留有多平台安装包 | 可直接安装桌面包，源码部署另需环境 |</p>
+<p>录制时的问题限定了两周，要求给出两条依据和一个反例。这个期限影响取舍。两周足够观察几个人能否完成一次操作，很难据此判断长期收入或市场大小。</p>
+<h3>一次返回手势，为什么比星标更有用</h3>
+<p>11 月 25 日，有人在<a target="_blank" rel="noopener noreferrer" href="https://github.com/wowayou/time-logger/issues/45">第 45 号问题</a>里描述了使用场景。把网页版时间尺添加到安卓主屏幕，打开「记一条」，临时又不想记。手指从屏幕边缘滑回，预期是关掉表单，实际却离开了整个应用。</p>
+<p>如果修成无条件拦截返回，也会出错。在时间轴上没有任何弹层的时候，人应该能正常离开。有删除确认框时，退一步应该回到编辑页。只看“返回键可用”几个字，验收不了这两个边界。</p>
+<p>第二天，这条问题关闭。维护者在评论里贴出 <a target="_blank" rel="noopener noreferrer" href="https://github.com/wowayou/time-logger/releases/tag/v1.15.4">v1.15.4 的发布记录</a>，列出了三星 Galaxy S23 上的测试结果。边缘滑回先收起软键盘，再关闭表单，保留草稿。确认删除时返回，回到发起删除的位置。没有面板时可以离开。</p>
+<p>这条记录能证明有人在具体设备上用到了这个功能，维护者能把反馈变成可复查的改动。它没有告诉我们提问者后来还用不用，也不能代表所有安卓设备。</p>
+<h3>什么情况下会改选</h3>
+<p>Skydive 给出的反例是求职。如果眼前的任务是让求职者尽快跑完岗位筛选流程，one-stop-job 已经有可下载的安装包，试一次完整流程的收益可能更高。立项之前还要弄清项目标记停更的原因，安装包可下载也不保证今天的外部数据源仍然可用。</p>
+<p>还有一个容易低估的候选。若手上每周都有录屏要剪，Agent Cutline 可以拿同一批素材测量从原片到可发布成片需要几次人工返工。这个指标比它目前的星标数更能回答是否值得继续开发。这条实录用 Agent Cutline 和 FFmpeg 重剪过。只剪一条片子，还看不出它能省下多少返工。</p>
+<h3>两周后拿什么决定去留</h3>
+<p>按“尽快验证真实使用需求”这个目标，时间尺排在前面。它有可以直接试用的入口，有一条由其他 GitHub 账号提交的具体反馈，也能从发布记录核对修复结果。</p>
+<p>建议的下一步是邀请五位自愿试用者，第一天不讲解，观察能否独立完成记录、取消和找回草稿。第二天不提醒，只在约定的回访时问是否又打开过。无须收集个人时间线。如果多数人第一次就卡住，先修入口。如果都能完成却没人回来，先问清楚记录时间解决了什么问题，再决定是否继续做表盘。</p>
+<p>这是待做的试验。五个人的结果只用于安排下一轮工作，不能当成留存率。</p>
+<p>录屏之前还有一个插曲。Skydive 在这台机器上一度连第一条任务都发不出去，排查过程见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/skydive-windows-gpu/">双显卡笔记本上的连接失败</a>。</p>
+<p>写作说明：GPT-6.3 Astra 初筛仓库、核对资料、撰文及剪辑，Qwen3-TTS 配音，作者触发实录并决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/skydive-github-review/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a><a class="rel" href="s9-agentaos.ai.html"><span>第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%</span><time>2026-12-25</time></a><a class="rel" href="s9-autoreels.co.html"><span>第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%</span><time>2026-12-25</time></a><a class="rel" href="s9-immo1.io.html"><span>第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%</span><time>2026-12-25</time></a></div>
+<div class="pager"><a href="s9-vocallab.ai.html">← 第 36 期，2 到 5 人小团队做的 VocalLab AI，2026 年 11 月真实收款 3,758 美元，比 3 个月前涨了 272%</a><a href="s11-skydive-windows-gpu.html" style="text-align:right">Skydive 提示连接失败，换张显卡就好了？ →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

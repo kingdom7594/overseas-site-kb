@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Moving to a CDN without overwhelming your origin (or blocking Googlebot) · 网站出海知识库</title>
+<meta name="description" content="迁移到 CDN 时避免压垮源站或屏蔽 Googlebot——文章讲部署 CDN 可降低延迟并保护源站，但迁移阶段可能压垮源站或误屏蔽 Googlebot，需平稳过渡。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Moving to a CDN without overwhelming your origin (or blocking Googlebot)</h1>
+<p class="zh-title">迁移到 CDN 时避免压垮源站或屏蔽 Googlebot</p>
+<div class="meta"><time>2026-11-11</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「Google Search Central Blog」 · 官方 SEO 博客</span></div>
+<div class="tags"><span class="tag">Google 官方</span><span class="tag">SEO</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>文章讲部署 CDN 可降低延迟并保护源站，但迁移阶段可能压垮源站或误屏蔽 Googlebot，需平稳过渡。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Google Search Central Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>迁移到 CDN 时避免压垮源站或屏蔽 Googlebot——文章讲部署 CDN 可降低延迟并保护源站，但迁移阶段可能压垮源站或误屏蔽 Googlebot，需平稳过渡。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Slower and slower responses decrease crawl rate. Google&#x27;s automated crawling infrastructure continuously monitors the he…</li><li>Fast and stable responses speed up crawling. When a server responds quickly and consistently, our systems interpret that…</li><li>Fast edge responses signal to Google&#x27;s crawlers that it&#x27;s safe to crawl faster.</li><li>As crawlers work through those large numbers of URLs for the first time, every uncached URL triggers a cache miss that p…</li><li>If you need to block bots, allow verified bots in your CDN and firewall settings. Most major CDNs and WAFs offer a built…</li><li>Pre-warm your caches before opening the floodgates. Before routing all traffic through the new CDN, programmatically fet…</li><li>Use 429 or 503 if you need a temporary brake. If crawl volume is still putting critical load on your origin while caches…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>Wednesday, November 11, 2026</p>
+<p>Deploying a Content Delivery Network (CDN) to distribute your site's assets across fast, globally distributed edge servers closer to users can be a major upgrade for any growing site: it lowers visitor latency and shields your origin server (the backend source of truth holding your original content) from heavy traffic.</p>
+<p>Sounds perfect, right? Well... the transition phase can be a bit weird.</p>
+<p>We sometimes hear from site owners that right after putting their site behind a CDN, crawler traffic to their server spikes almost immediately, which is exactly what they were trying to fix. Before those edge servers populate their caches, both user visits and crawler requests still need to be fetched directly from the origin.</p>
+<p>When moving to a CDN, it's useful to review both how <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawl-budget">crawl budget</a> works and how to <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate">reduce Google's crawl rate</a> in emergencies. This blog post aims to walk you through what to expect with such a move and some of the challenges involved. It's also why we suited up (with hardhat and firehose) to walk you through navigating the transition in <a target="_blank" rel="noopener noreferrer" href="https://youtu.be/alGu2A97c98">Episode 5 of The Non-Canonical Cabinet</a>. If you ever moved to a CDN and wondered about all the new traffic, or if you want to avoid accidentally knocking your site out of Search, this is for you!</p>
+<h3>So why is everything crawling everywhere all at once?</h3>
+<p>When you switch over to the CDN, that surge in crawler traffic may happen because of how Google's crawling infrastructure calculates your site's <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawl-budget#crawl-capacity-limit">crawl capacity limit</a> (also known as <em>hostload</em>):</p>
+<ul>
+<li><strong>Slower and slower responses decrease crawl rate.</strong> Google's automated crawling infrastructure continuously monitors the health and responsiveness of your host server. When response times increase, our crawlers slow down so we don't overwhelm your server and to avoid degrading user experience on your site.</li>
+<li><strong>Fast and stable responses speed up crawling.</strong> When a server responds quickly and consistently, our systems interpret that speed as a sign of healthy, capable infrastructure. Provided there is <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawl-budget#crawl-demand">crawl demand</a>, the crawl capacity limit gradually goes up.</li>
+</ul>
+<p>The moment your DNS points to a fast CDN edge network, connection times and response times drop dramatically. To our crawling systems, it looks like your server just got a massive hardware upgrade, so our crawlers start ramping up their request rate to match.</p>
+<h3>The problem. Cache miss on the edge servers it is.</h3>
+<p>A higher crawl rate wouldn't be an issue if the CDN absorbed all of those requests at the edge. The catch is that <strong>a brand-new CDN starts with an empty (cold) cache</strong>.</p>
+<p>On the very first request for a URL at an edge location, the CDN doesn't have a copy of that asset (HTML documents, CSS, JavaScript, images, and so on) yet; it's a <strong>cache miss</strong>. To fulfill the request, the edge server has to "walk" all the way back to your origin server, fetch the response, store a cacheable copy for itself, and then serve the client. Only subsequent requests for that same cached URL become <strong>cache hits</strong> served directly from the edge without bothering your origin. (In our video, the edge server was represented by a rubber chicken running back and forth to a stack of sticky notes. Networking diagrams are subjective.)</p>
+<p>Basically, the real bottleneck during a CDN launch is still the origin server.</p>
+<p>Human visitors usually cluster around a relatively small set of popular pages (your homepage, top articles, or active promotions) which warm up in the CDN cache quickly. Crawlers do the exact opposite. Their job is to systematically explore the breadth of your URL inventory.</p>
+<p>Now combine those two behaviors:</p>
+<ul>
+<li>Fast edge responses signal to Google's crawlers that it's safe to crawl faster.</li>
+<li>As crawlers work through those large numbers of URLs for the first time, <strong>every uncached URL triggers a cache miss</strong> that passes straight through to your origin server.</li>
+</ul>
+<p>Crawlers don't ramp up their crawl rate immediately, and many CDNs include built-in connection pacing that helps smooth out traffic spikes. Even so, until your edge caches are populated (warmed up), your CDN isn't acting as a shield yet, your origin server is still doing the heavy lifting.</p>
+<h3>You shall not crawl! When blanket bot protection goes too far</h3>
+<p>Seeing an unexpected surge of automated requests in origin logs right after a migration can understandably make admins nervous, if it's unclear to them why this is happening. It's tempting to look at spiking request graphs when the cache is warming up, and to try to address this by logging into the CDN dashboard and turning on blanket bot protection. To quote Cherry, <em>"BOTS SHALL NOT PASS"!</em></p>
+<p>The problem with <strong>blanket</strong> security rules is right there in the name: without exemptions, they treat all automated traffic the same, including the traffic from crawlers that you care about. When a CDN or Web Application Firewall (WAF) flags automated requests and intercepts them with a challenge like <a target="_blank" rel="noopener noreferrer" href="https://wikipedia.org/wiki/CAPTCHA">CAPTCHA</a>, Google's crawlers fail the test. (Googlebot has many talents; spotting traffic lights and chickens is not one of them. In fact even Gary cannot solve them sometimes.)</p>
+<p>Leaving blanket bot protection enabled without exempting verified crawlers leaves crawlers basically stuck on an error page that's not useful for Search, or other products relying on crawled data. From our perspective, your website appears deliberately restricted or broken. If left in place, our crawlers will back off, and your pages, shopping listings, and your chicken pictures will begin to drop out of Search.</p>
+<h3>How to train your CDN (without scorching your origin)</h3>
+<p>You don't need to employ a fire marshal to deploy a CDN; you need the right expectations, and a game plan, such as:</p>
+<ul>
+<li><strong>If you need to block bots, allow verified bots in your CDN and firewall settings.</strong> Most major CDNs and WAFs offer a built-in toggle or managed rule to allow known / verified bots, letting your preferred crawlers bypass CAPTCHA challenges while still filtering unwanted traffic (you can identify our crawlers via <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests">Google's published IP ranges</a>). Or better yet, configure your robots.txt file or use rules to target specific unwanted bots rather than blocking all automated clients.</li>
+<li><strong>Pre-warm your caches before opening the floodgates.</strong> Before routing all traffic through the new CDN, programmatically fetch your highest-traffic, upcoming peak-traffic pages (such as promotional or seasonal launches), and most frequently crawled URLs through the CDN at a controlled pace so edge caches are ready to serve traffic. Or, if unlike Gary you actually have friends, ask them to access two distinct URLs each; that works too.</li>
+<li><strong>Use 429 or 503 if you need a temporary brake.</strong> If crawl volume is still putting critical load on your origin while caches warm up, configure your server or CDN rate-limiting rules to return a <code>429 (Too Many Requests)</code> or <code>503 (Service Unavailable)</code> HTTP status code for a short window (a few hours, or 1-2 days at most) as documented in our guide to <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/crawling/docs/crawlers-fetchers/reduce-crawl-rate">urgently reducing the Google crawl rate</a>.</li>
+</ul>
+<h3>TL;DR Recap (Who Puts a TL;DR at the End?!)</h3>
+<p>Before you wrap an ethernet cable around the server cabinet and call it a day, remember three things when moving to a CDN:</p>
+<ul>
+<li><strong>Faster responses mean faster crawling:</strong> Low CDN edge latency signals to Google's crawlers that your site is healthy and can handle a higher crawl rate.</li>
+<li><strong>Caches only shield you on the second visit:</strong> On a cold cache, the first request for every unique URL is a cache miss that goes straight to your origin server. Pre-warm your caches where you can.</li>
+<li><strong>If necessary, exempt verified crawlers from bot challenges:</strong> Don't let blanket WAF or CAPTCHA rules block Google's crawlers with <code>403</code> walls or challenge pages; use verified-bot exemptions, and lean on temporary <code>429</code> or <code>503</code> responses if your origin genuinely needs a breather.</li>
+</ul>
+<h3>Are you not entertained? Watch the Episode!</h3>
+<p>Watch the <a target="_blank" rel="noopener noreferrer" href="https://youtu.be/alGu2A97c98">Season 1 finale (Episode 5) of The Non-Canonical Cabinet</a>! We explain network architecture using a plastic construction hardhat, a smoking filing cabinet, and a rubber chicken standing in as an edge server, none of which, we're fairly certain, were in our original job descriptions.</p>
+<p>Interested in the full Season 1? We attempted to break URLs and robots.txt. We yapped about <code>404</code>s and redirects. <a target="_blank" rel="noopener noreferrer" href="https://youtube.com/playlist?list=PLA5nlsl_mFKE&amp;si=aaJCF7umWKQfimh9">Watch all 5 episodes</a>. We guarantee poultry overload.</p>
+<p>Got a weird edge case you want us to pull from the (slightly toasted) cabinet next season (budget pending)? Leave a comment on <a target="_blank" rel="noopener noreferrer" href="https://youtu.be/alGu2A97c98">the video</a>.</p>
+<p>Keep your caches warm, your firewalls tidy, and your rubber chickens bubble-wrapped!</p>
+<p>Posted by <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/authors/cherry-prommawin">Cherry</a>, <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/authors/gary-illyes">Gary</a>, empty-cache chicken, a bubble-wrapped chicken, and an alarm blaring in the background.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://developers.google.com/search/blog/2026/11/crawling-cdn" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s13-979.html.html"><span>Web出海之善用变体词和GPT</span><time>2026-12-26</time></a><a class="rel" href="s10-red-ocean-is-demand-blue-ocean-is-phrasing.html"><span>红海的是需求，蓝海的是说法</span><time>2026-12-26</time></a><a class="rel" href="s10-new-site-rise-and-collapse.html"><span>新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则</span><time>2026-12-26</time></a><a class="rel" href="s7-google-traffic-drop-diagnosis.html"><span>网站流量突然下跌怎么查：处罚、算法还是故障</span><time>2026-12-25</time></a><a class="rel" href="s7-keyword-cannibalization-gsc.html"><span>博客流量涨了却没订单：用 GSC 排查关键词蚕食</span><time>2026-12-25</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a></div>
+<div class="pager"><a href="2247486272.html">← 哥飞出海社群怎么样，怎么用？</a><a href="s10-reddit-community-workflow.html" style="text-align:right">Reddit 运营笔记：从社区调研到每周复盘 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

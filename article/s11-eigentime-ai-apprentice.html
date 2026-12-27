@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>让 AI 教我维护博客，为什么又让它代做？ · 网站出海知识库</title>
+<meta name="description" content="第二步已经提交了。 那天是 9 月 12 日，有一篇文章要发，另外还整理了十几个文件，改了 AI 在这个仓库里干活要守的规矩。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>让 AI 教我维护博客，为什么又让它代做？</h1>
+
+<div class="meta"><time>2026-12-27</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>第二步已经提交了。 那天是 9 月 12 日，有一篇文章要发，另外还整理了十几个文件，改了 AI 在这个仓库里干活要守的规矩。</p></div>
+<div class="box"><h2>要点</h2><ul><li>写作说明：gpt-6.3-astra 根据任务卡、代做日志和提交记录起草和润色，作者决定发布。</li><li>AI 教我维护博客，第一张任务卡的第三步是这么写的：</li><li>&gt; 提交前先看清楚暂存了什么，这是这张卡的重点动作</li><li>要是图省事，一次全交上去，以后想单独撤掉文章就麻烦了。</li><li>在 Git 里，挑出来准备提交的东西放在暂存区。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>AI 教我维护博客，第一张任务卡的第三步是这么写的：</p>
+<p>&gt; 提交前先看清楚暂存了什么，这是这张卡的重点动作</p>
+<p>第二步已经提交了。</p>
+<p>那天是 9 月 12 日，有一篇文章要发，另外还整理了十几个文件，改了 AI 在这个仓库里干活要守的规矩。教我维护博客这件事本身，也在这批改动里。</p>
+<p>要是图省事，一次全交上去，以后想单独撤掉文章就麻烦了。于是第一道题是把文章挑出来，连同记录已发布内容的锁文件、这次的更新说明，凑齐 3 个文件，单独做一次提交。</p>
+<p>在 Git 里，挑出来准备提交的东西放在暂存区。卡片第三步给的命令，去掉控制翻页的选项，写出来是这样：</p>
+<pre><code>git diff --cached --stat
+</code></pre>
+<p>照卡片的顺序做，到这里应该什么也看不到。恰好挑了 3 个文件，交完是空的。把教我发文章的那份文件也一块儿交了，照样是空的。</p>
+<p>好在那天的两个提交还在。用 <code>git show --stat</code> 各看一遍，文章那次确实只有 3 个文件，另一次 16 个。</p>
+<p>第一张卡的状态填的是「已完成」，底下接着写了这张卡自身的两个缺陷。第二张卡再用到这条命令，已经把它挪到了提交之前，还特意给「提交之前」加了粗。</p>
+<h3>加一个账号，怎么连个人介绍也要改</h3>
+<p>隔了一个月，10 月 11 日，又是第三步。给博客加一个社交账号，按卡片要打开本机的一份配置文件。那台电脑上压根没有这个文件。</p>
+<p>倒是有一份示例。照维护手册的说法，复制一份出来，填上账号就行。示例里连个人介绍、首页文案都填好了，只是旧了些。</p>
+<p>麻烦就在填好了。生成页面配置的工具会把有内容的字段一起写进去，照这个办法往下做，新账号挂上去了，首页也要跟着换回旧文案。</p>
+<p>这次交回给了 AI。新建的文件里只放中英文两组社交链接，生成出来的配置多了 8 行，别处没动。维护手册里教人从示例复制的那句话也改了。</p>
+<p>要弄清楚旧文案怎么会跑回来，得去看那个工具是怎么写的。要觉得这事不大对，倒是第一张卡教的那点东西就够用。提交前把改动摊开来看看，加一个账号，怎么还有一整段自我介绍？</p>
+<h3>也有题目出得好好的</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/docs-consolidation-with-agent/">上次写到这套安排</a>，文章已经写完了，就差发布。整理项目文档超出了我当时的练习范围，归 AI 做。把整理过程写成文章，发到博客上，正好轮到我练。AI 停在草稿，出了张任务卡。</p>
+<p>我又让它代发了。</p>
+<p>仓库里给我定的级别是 L1，用现成的脚本做日常内容维护。这一级的活，照约定 AI 得等我做完了再来检查。再高一级，它可以带着我做。不过我随时可以说「直接来」，这一次就归它做，往练习日志里记一笔。</p>
+<p>到 12 月 26 日，这组文章起草之前，光是当月的日志里就有 17 条「代做」。</p>
+<p>这就算少练了 17 次吗？跨模块改代码，本来就该由 AI 接手。出了生产事故，或者要动密钥，也不能拿来练手，有些还得两边一起做。偏偏这些事记在日志里，跟代发一篇文章用的是同一个标记。</p>
+<p>12 月 12 日那一条，前后两件事甚至分属不同的级别。给小游戏写篇项目记录归我这个级别。要让试玩版也能从本站下载，得改资料库允许收录的文件类型，连检查程序也得改。到了 20 日，发两篇文章和替换配音视频又分开记了两条。替换视频还得管到浏览器里拖一下进度条，服务器该从哪儿开始往回传，这就远远超出发文章的范围了。</p>
+<p>不过 12 月 2 日那条没什么好分的。整理并发布<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/wsl2-ffmpeg-oom-postmortem/">剪辑时内存不够用的复盘</a>，原本可以自己练，是我说了「直接来」。</p>
+<p>代做一次要记一笔，自己看懂了一处改动，用不着记。想从这份日志里算出有多少活是 AI 干的，连个分母都找不到。</p>
+<p>要试试第一张卡教的东西还记得多少，拿 9 月那两个提交就行。遮住提交说明，光看文件名，先挑出撤掉文章时该留下的东西，再打开每个文件看改了什么，对一遍。用不着真撤一篇文章。</p>
+<p>要从 L1 毕业，仓库里写的是不看文档，独立发完一篇文章。现在那一栏填的还是 L1。</p>
+<p>这组文章起草的事，日志里也记了。排在那 17 条上面，末尾是这么写的：</p>
+<p>&gt; 审稿和发布留给业主。</p>
+<p>写作说明：gpt-6.3-astra 根据任务卡、代做日志和提交记录起草和润色，作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/eigentime-ai-apprentice/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a><a class="rel" href="s19-best-aso-tools.html"><span>Best ASO tools 2026: 14 tools compared by price and use</span><time>2026-12-18</time></a></div>
+<div class="pager"><a href="s13-979.html.html">← Web出海之善用变体词和GPT</a><a href="s11-eigentime-autopilot.html" style="text-align:right">个人博客六天多了七次提交，谁在更新？ →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

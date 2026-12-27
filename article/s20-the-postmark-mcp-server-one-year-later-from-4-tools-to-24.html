@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Postmark MCP server, one year later: from 4 tools to 24 · 网站出海知识库</title>
+<meta name="description" content="Postmark MCP 服务器一年回顾：从 4 个工具到 24 个——一年前 Postmark Labs 推出实验性 MCP 服务器，让 AI 助手通过 Postmark 发邮件；最初仅 4 个工具，如今已扩展到 24 个。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>The Postmark MCP server, one year later: from 4 tools to 24</h1>
+<p class="zh-title">Postmark MCP 服务器一年回顾：从 4 个工具到 24 个</p>
+<div class="meta"><time>2026-07-21</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">Newsletter</span><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">工具推荐</span></div>
+
+<div class="box"><h2>中文导读</h2><p>一年前 Postmark Labs 推出实验性 MCP 服务器，让 AI 助手通过 Postmark 发邮件；最初仅 4 个工具，如今已扩展到 24 个。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>Postmark MCP 服务器一年回顾：从 4 个工具到 24 个——一年前 Postmark Labs 推出实验性 MCP 服务器，让 AI 助手通过 Postmark 发邮件；最初仅 4 个工具，如今已扩展到 24 个。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Identity. We wanted MCP-driven traffic to be unmistakably attributable to this server in Postmark&#x27;s own logs — not blend…</li><li>Control. One hardened client means one place that owns auth headers, a request timeout, and consistent error mapping, so…</li><li>Fewer moving parts. Dropping the SDK, and a second HTTP dependency alongside it, left the runtime with three dependencie…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/product-news">Product news</a> July 21st, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/jtorres">Jabal Torres</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24&amp;title=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Email</a></li>
+</ul>
+<p>About a year ago, we introduced something experimental from <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/postmark-labs-teaching-ai-to-speak-email-with-our-new-mcp-server">Postmark Labs</a>: an <a target="_blank" rel="noopener noreferrer" href="https://modelcontextprotocol.io/">MCP</a> server that let an AI assistant send email through Postmark. It shipped with exactly one useful tool, sendEmail, plus three supporting ones (four total). You gave it a recipient, a subject, and a body, and it sent. We said at the time we'd started with a single Postmark server "because we had to start somewhere."</p>
+<p>A lot has happened since. The project graduated from Labs and became the official <a target="_blank" rel="noopener noreferrer" href="https://www.npmjs.com/package/@activecampaign/postmark-mcp">@activecampaign/postmark-mcp</a> package, and along the way, we learned a lot about what it actually takes to put an AI assistant in front of a production <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer">email API</a> responsibly. The latest release, <strong>v2.1.1</strong>, ships <strong>24 tools</strong> across eight categories: sending, templates, message search, delivery diagnostics, bounces, suppressions, stats, and webhooks. But the tool count isn't really the story. The story is what a year of running this thing taught us: designing tools for an AI agent is a different discipline than wrapping an API, and once your server has an official name, everything downstream of that name needs to earn it.</p>
+<h3>From one endpoint to a whole surface</h3>
+<p>The original four tools mirrored individual Postmark endpoints directly. Getting from there to 24 the naive way — one tool per endpoint, mechanically — is where we started. But somewhere around tool ten, we realized that users interacting with an AI assistant don't conceptualize their needs as API calls. They approach it with human inquiries. That reframing shaped everything that mattered about the v2.0 release.</p>
+<h3>Designing for outcomes, not endpoints</h3>
+<p>The best example of that shift doesn't map to a single Postmark endpoint at all. It's called diagnoseDelivery, and it exists to answer one very human question: <em>did my email actually reach this person, and if not, why?</em></p>
+<p>Before, answering that meant a five-step investigation across the dashboard: search <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/messages-api">outbound messages</a>, pull the message details, read the event timeline, check the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/suppressions-api">suppression list</a>, check the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bounce-api">bounce log</a> — then assemble a story out of five separate answers. That's a reasonable workflow for a person with a browser tab open. It's a bad one to make an AI agent orchestrate call by call, guessing at the next step each time.</p>
+<p>So diagnoseDelivery does it in one call. It fans those lookups out in parallel, tolerates any single one failing, and returns a synthesized answer:</p>
+<pre><code>Delivery Diagnosis: recipient@example.com
+────────────────────────────────────────────────
+
+Suppression: not suppressed on stream &quot;outbound&quot;
+
+Most recent message:
+  MessageID: fadeae4e-fb04-4102-9303-9876078c7b81
+  Subject:   Welcome to MyApp
+  Sent:      2026-04-27T18:42:19.0000000-04:00
+  Status:    Sent
+  Events:    Delivered, Opened×2, Clicked
+
+Bounce history: none
+
+Recommended action:
+  Email was delivered. If recipient says they didn't see it, check their
+  spam folder or ask them to whitelist the sender domain.
+</code></pre>
+<p>The Recommended action line is the point. The tool doesn't hand back five payloads and leave the model to infer what they mean together — it hands back a judgment, and the judgment changes based on <em>why</em> a recipient is suppressed (a spam complaint is permanent; a hard <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bounce-api">bounce</a> may be reactivatable; a manual suppression can just be removed). That's the pattern we kept coming back to across the whole surface: collapse the multi-step human workflow into one outcome-shaped call, rather than exposing the steps and hoping the model reconstructs the workflow correctly every time.</p>
+<h3>Being identifiable, on purpose</h3>
+<p>Here's a decision that looks backwards until you know why: starting in v2.0.0, none of the 24 tools use Postmark's official Node SDK anymore. Every one of them goes through a single small HTTP client built on native fetch.</p>
+<p>Three reasons drove that, in order of how much they mattered:</p>
+<ul>
+<li><strong>Identity.</strong> We wanted MCP-driven traffic to be unmistakably attributable to this server in Postmark's own logs — not blended in as anonymous SDK calls, indistinguishable from any other integration. v2.1.0 pushed this further: the server now captures the <em>connecting</em> MCP client's own name and version during the handshake and carries that identity through to every outbound request and log line, alongside an optional operator-supplied label (AGENT_LABEL) for teams running multiple instances who want to tell them apart in their own traffic.</li>
+<li><strong>Control.</strong> One hardened client means one place that owns auth headers, a request timeout, and consistent error mapping, so a Postmark <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/overview#error-codes">ErrorCode</a> surfaces the same way no matter which of the 24 tools triggered it.</li>
+<li><strong>Fewer moving parts.</strong> Dropping the SDK, and a second HTTP dependency alongside it, left the runtime with three dependencies total: the <a target="_blank" rel="noopener noreferrer" href="https://github.com/modelcontextprotocol/typescript-sdk">MCP SDK</a> itself, dotenv, and <a target="_blank" rel="noopener noreferrer" href="https://zod.dev/">zod</a>, all pinned to exact versions to keep the supply chain narrow and auditable.</li>
+</ul>
+<p>The tradeoff is real — we gave up the SDK's convenience and now track Postmark's API shape ourselves. For a server whose entire job is to be a clean, observable bridge between an AI agent and an email provider, that tradeoff was worth it.</p>
+<h3>Make misuse fail loudly, and make risk visible</h3>
+<p>AI agents make a specific kind of mistake: they call a tool confidently with not-quite-enough information. So the mutating tools validate <em>before</em> they touch the API. createWebhook won't run without at least one trigger enabled, and — since v2.1.0 — won't accept a non-HTTPS URL at all; an optional allowlist lets teams restrict it further to their own domains (see our <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/webhooks-overview">webhook setup guide</a> for how to configure it). editTemplate requires at least one field to actually change. sendEmailWithTemplate rejects a call that supplies both templateId and templateAlias instead of exactly one.</p>
+<p>None of that is clever. It's the difference between a tool that fails with a sentence the model can recover from, and one that silently no-ops or burns an API call for nothing. When your caller is a probabilistic system, fail-fast isn't a nicety — it's part of the interface contract.</p>
+<p>v2.1.0 extended that same instinct to the client side of the interface: all 24 tools are now annotated with readOnlyHint, destructiveHint, and idempotentHint, so any MCP client can show a risk indicator or gate a destructive call before it runs — a delete, a webhook creation, a real send — without having to guess from the tool's name what it's about to do. And logs are PII-reduced by default now: email addresses get masked to their first and last character before anything is written, with a LOG_EMAIL_FULL escape hatch for teams that explicitly want full addresses in their own logs.</p>
+<h3>First major release</h3>
+<p>The least glamorous change, and maybe the most important one: we started treating this like software other people depend on.</p>
+<p>v2.0.0 was a proper <a target="_blank" rel="noopener noreferrer" href="https://semver.org/">semver</a> major, because it was a breaking one — the Node floor moved from 16 to 20. v2.1.0 added a 52-test automated suite across three tiers — unit tests for logging and masking, offline validation of webhook and annotation behavior, and end-to-end checks of the env-var wiring — on top of the two smoke-test harnesses that already exercised every read-only tool and ran full create-edit-delete lifecycles, including real sends that clean up after themselves, against a live account before anything shipped. v2.1.1 added a prepublishOnly gate so a broken build literally can't reach npm. Small, unglamorous, exactly the kind of thing that turns "a project" into "a package with an owner."</p>
+<h3>A year of perspective</h3>
+<p>The four-tool version answered "can you do this?" The 24-tool version, three releases later, answers a better question: "what should this actually be?" The biggest change isn't the tool count — it's that we stopped thinking about wrapping endpoints and started thinking about how an agent experiences a tool: the questions it asks, the mistakes it's prone to, the judgments it wants handed to it instead of assembled itself.</p>
+<p>If you want to look under the hood, the project lives on <a target="_blank" rel="noopener noreferrer" href="https://github.com/ActiveCampaign/postmark-mcp">GitHub</a> and ships to npm as <a target="_blank" rel="noopener noreferrer" href="https://www.npmjs.com/package/@activecampaign/postmark-mcp">@activecampaign/postmark-mcp</a>.</p>
+<p>We'd love to hear how you're using it, and what you think the next 24 tools should look like. Drop a note through our <a target="_blank" rel="noopener noreferrer" href="https://forms.gle/zVdZLAJPM81Vo2Wh8">feedback form</a> or find us at <a target="_blank" rel="noopener noreferrer" href="https://x.com/postmarkapp">@postmarkapp</a>.</p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24&amp;title=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=The%20Postmark%20MCP%20server%2C%20one%20year%20later%3A%20from%204%20tools%20to%2024&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fthe-postmark-mcp-server-one-year-later-from-4-tools-to-24">Email</a></li>
+</ul>
+<h4>Jabal Torres</h4></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://postmarkapp.com/blog/the-postmark-mcp-server-one-year-later-from-4-tools-to-24" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="2247486026.html">← Gmail 实现域名邮箱发邮件</a><a href="s7-microsoft-clarity-bounce-analysis.html" style="text-align:right">新站用户秒退怎么查：用 Microsoft Clarity 录屏看透跳出原因 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

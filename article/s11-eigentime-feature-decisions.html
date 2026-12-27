@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 加功能很快，个人博客在哪里停手？ · 网站出海知识库</title>
+<meta name="description" content="演示一个列表标题的动效，鼠标移到第一个标题上，停一下，就看完了。 要看它在这个博客上为什么只留了一天，鼠标得接着往下走。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI 加功能很快，个人博客在哪里停手？</h1>
+
+<div class="meta"><time>2026-12-27</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>演示一个列表标题的动效，鼠标移到第一个标题上，停一下，就看完了。 要看它在这个博客上为什么只留了一天，鼠标得接着往下走。</p></div>
+<div class="box"><h2>要点</h2><ul><li>写作说明：gpt-6.3-astra 根据设计决策、视频处理代码和小岛选型记录起草和润色，作者决定发布。</li><li>11 月 9 日，eigentime 的列表标题加了个效果。</li><li>当时把过渡速度降到原来的二十分之一，截下来的画面里，有一帧字被横着分成了上下两种颜色。</li><li>有个变化倒是一直都在，连鼠标没碰过的标题也不例外。</li><li>这么写，打印文章列表时，得管字还在不在。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>演示一个列表标题的动效，鼠标移到第一个标题上，停一下，就看完了。</p>
+<p>要看它在这个博客上为什么只留了一天，鼠标得接着往下走。</p>
+<p>11 月 9 日，eigentime 的列表标题加了个效果。鼠标移上去，青绿色从字底下往上填，260 毫秒填满。从首页第一行划到最后一行，沿途每个标题都要来一遍。鼠标所到的那一行，底色本来就会变，标题也会变色。新添的这 260 毫秒，刚好够看清颜色是怎么填上去的。</p>
+<p>当时把过渡速度降到原来的二十分之一，截下来的画面里，有一帧字被横着分成了上下两种颜色。鼠标移开，字底下还剩一条色带。慢放能看清这条色带怎么来的，至于平常扫一遍列表有多少人会留意到，截图说不准。</p>
+<p>有个变化倒是一直都在，连鼠标没碰过的标题也不例外。为了让颜色填进字形，得先把字本身设成透明，再拿背景把字画出来。</p>
+<p>这么写，打印文章列表时，得管字还在不在。系统强制配色时也得管。读者在系统里选了减少动态效果，还得给他一个不靠这段过渡也能正常读的标题。首页、博客、标签、排行和项目列表，用的都是这一套。</p>
+<p>11 月 10 日，填色撤了。现在鼠标移上去，或者用键盘把焦点移过来，标题变成青绿色，字底下多一条 1 像素的细线。日期和编号下面没有。即使分不清颜色，也看得出眼下指着哪一行。</p>
+<h3>第三个视频怎么办</h3>
+<p>一处动效，写在一个地方，五处列表都有了。12 月给两篇 Skydive 文章换配音视频，倒是特意把两个文件的地址一一写进了配置。以后再放第三个视频，它不会自动跟着走这条路。</p>
+<p>这两个视频，一个在<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/skydive-windows-gpu/">双显卡排障</a>里，一个在<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/skydive-github-review/">仓库比较</a>里。浏览器自带的播放器就有进度条。等视频缓冲到后半段再往后拖，跟刚开始播就拖到后半段，手上是同一个动作，到了服务器这边，差别就大了。</p>
+<p>还没缓冲到的那一段，播放器得向服务器要。它可以把要从第几个字节读到第几个字节写进请求里。原来的静态服务收到了，回给它的却是从头开始的整份文件。进度条换成什么样，这个答复也不会变。</p>
+<p>现在这两个地址收到请求，先经过 Cloudflare Worker，一小段在服务端运行的程序。底下的静态服务已经给了所要的片段，就照原样转过去。给的是整份视频，才由这段程序按请求截取，限于一次只要一段、范围有效的情形。文章里还是原来那个播放器。</p>
+<p>改到哪儿算够，在这两篇文章里可以试出来。单独要一段，拿回来的字节对得上；打开文章，拖到还没缓冲的地方，也能接着播。</p>
+<p>既然管用，为什么不让所有视频都走这条路？</p>
+<p>静态服务有时没告诉程序文件有多长。这时为了切出一小段，程序得先把整个文件读完。眼下这两条短片，每条都不到 11 MiB。下一个文件有多大，还不知道。哪天要放一部长片，怎么读这个文件，就得再想一次。</p>
+<h3>有一回，AI 建议少留些代码</h3>
+<p>照上面的做法，博客里有座<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/play/tau-station/">能走进去的方块小岛</a>，似乎也该把用不着的部分剔掉。τ 站用的 Homecraft 引擎有 48 个 JavaScript 文件，连岛上用不到的天气、宠物，读者打开时也得一并下载。</p>
+<p>当时 AI 建议留下搭房子等造型用的小件，漫游的部分自己写。还有个更省事的做法，岛仍然是那座岛，从上面看，能转动，只是人不能进去走了。</p>
+<p>我选了剩下的那条路，48 个文件原样留下。</p>
+<p>这跟第三个视频的情形恰好反过来。视频多写一条通用规则，以后不管多大的文件都归这段程序处理。小岛少留些现成代码，以后人怎么走、镜头怎么跟、手机上怎么操作，反倒都归这个博客管了。</p>
+<p>自己补上漫游，当时估的是 1,000 到 1,500 行。没真写出第二套来，这个数只能算估计。哪天人物走不动了，或者镜头被挡住了，自己写的就从这千把行里查。留下 Homecraft 也躲不过排障，真查进引擎里去，面对的是别人写的一万多行。</p>
+<h3>到了换版本那天</h3>
+<p>现在岛上的建筑、栏目和文章数据都放在引擎外面。Homecraft 固定在一个版本，上游发了新版，本站这座岛还照旧。每次构建之前，脚本会把引擎文件逐一核对一遍，看当初留下的那一份，后来动过没有。</p>
+<p>真有个毛病非得在本地改，也可以改。哪一个文件，为什么改，得单独记下来。等下一版引擎也修了这个毛病，换回上游原件，检查还会提醒把那条登记删掉。</p>
+<p>保留整套引擎和自己重写，一年下来哪样省事，还没有两份账可比。眼下倒是有两个数，翻一下仓库就知道。</p>
+<p>岛上用了多少个现成的 JavaScript 文件？光 Homecraft 引擎就有 48 个。</p>
+<p>其中有几个为这座岛打过补丁，换版本时得单独照看？</p>
+<p>截至 12 月 26 日，补丁清单是空的。</p>
+<p>写作说明：gpt-6.3-astra 根据设计决策、视频处理代码和小岛选型记录起草和润色，作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/eigentime-feature-decisions/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s13-974.html.html"><span>Web 出海之聊聊 AI 视频流行词站</span><time>2026-12-22</time></a></div>
+<div class="pager"><a href="s11-eigentime-autopilot.html">← 个人博客六天多了七次提交，谁在更新？</a><a href="s11-eigentime-six-months.html" style="text-align:right">半年后再看 eigentime，还是个博客吗？ →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

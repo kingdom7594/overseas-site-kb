@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>WordPress 询盘站：从样稿到可维护 · 网站出海知识库</title>
+<meta name="description" content="一个海外采购者打开企业站，要先判断有没有合适的产品，再决定是否值得询价；接手站点的运营者要能改产品、找回询盘，出错时还能退回去。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>WordPress 询盘站：从样稿到可维护</h1>
+
+<div class="meta"><time>2026-12-01</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>一个海外采购者打开企业站，要先判断有没有合适的产品，再决定是否值得询价；接手站点的运营者要能改产品、找回询盘，出错时还能退回去。</p></div>
+<div class="box"><h2>要点</h2><ul><li>首页给出两个入口：一个通向标准家具目录，另一个通向全屋定制说明。两条路最终都能指向询价入口，前面需要回答的问题却不同。</li><li>虚构示例：采购 24 个同规格衣柜，重点是尺寸、材料和可选配置；为 12 套公寓规划柜体，得先整理户型、数量、饰面和希望分别报价的部分。</li><li>可以保留的分工是：先由人确认要做的采购任务、暂不做的功能和演练边界；AI 辅助准备部署配置、区块稿、重建方式与检查步骤；再由人对照浏览器和后台结果拍板。记录里没有原始提示词或确切工时的环节，到此为止，不重写成逐轮对话。</li><li>写作说明：gpt-6.2-sol 据项目验收材料整理本文。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>一个海外采购者打开企业站，要先判断有没有合适的产品，再决定是否值得询价；接手站点的运营者要能改产品、找回询盘，出错时还能退回去。两个人需要的是同一套网站，却不靠同一套验收。</p>
+<p>这次用板式家具做了一个独立 WordPress 样站。它不是客户官网，也没有交易记录可以用来评估获客。想看页面与验收证据，可以先打开<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/website-lab/b2b-lead-gen-homepage/">建站实验室里的样站记录</a>；这篇讲从需求到交接时，哪些设计和操作值得保留。</p>
+<h3>先确定买家来办哪件事</h3>
+<p>首页给出两个入口：一个通向标准家具目录，另一个通向全屋定制说明。两条路最终都能指向询价入口，前面需要回答的问题却不同。</p>
+<p>虚构示例：采购 24 个同规格衣柜，重点是尺寸、材料和可选配置；为 12 套公寓规划柜体，得先整理户型、数量、饰面和希望分别报价的部分。前者宜先看能不能买到合适的产品，后者不必先在目录里找一个并不存在的型号。没有经过核对的工厂照片、认证、起订量和交期，不用来填满页面；首期也没有做购物车、付款或图纸上传。</p>
+<p>第一轮演练确认首页的两个入口能到达对应页面，并从定制说明进入询价页。这能验证分流和导航，不能说明买家一定能判断产品适配，也不能说明打开询价页时已自动带入产品来源。</p>
+<h3>把常改的内容留在后台</h3>
+<p>如果首页只是把静态页面嵌进 WordPress，接手人每次改参数仍要找开发者。这里用原生区块维护正文，用主题管页眉、导航和外观，用独立的产品目录插件管理产品与产品族；后者不依赖主题。多页共用的询价横幅做成同步样板，改一处会影响所有引用位置。表单的字段和留存记录交给 Fluent Forms，不写进主题。</p>
+<p>2026 年 11 月 24 日做的白名单打包和配置检查，只能说明运行包与配置符合预期，不算站点验收。25 日，Astra 版在空白的 WordPress Playground（用完可丢弃的预览环境）用一份配方重建了页面、媒体、表单和主题设置，并用自动化浏览器确认区块可编辑、预览修改不会直接改前台。预览环境的数据库和运行方式与公开站不同。26 日上线时，没有把初始化配方对着已经有数据的站再跑一遍：发布记录显示，旧页面与原表单留在原处，新增产品和同步样板，切换前后的既有测试条目逐一核对。</p>
+<p>教运营者修改页面，最好从一个可逆的小动作开始。实际演练选了定制采购页：先预览草稿，发布后再核对前台；之后更改一个小标题，刷新看到新文字，再从修订历史恢复，刷新看到原文。后台显示「更新成功」不算最后一步。产品目录虽已展示样例，接手人能否独立新增产品、归类和换图，仍需另做验收。</p>
+<h3>询盘留档和邮件送达分开验</h3>
+<p>一次可核对的测试，有一个旁人看得出来的标记。内网用未登录窗口提交合成需求，请求把门板与五金分别报价。回到后台，可以核到记录正文、访客身份类型和表单所在页。缺少需求正文或邮箱格式不对时，早期浏览器用例也没有生成新条目；这不替代服务端校验、去重和垃圾提交测试。</p>
+<p>公开发布那天的验收记录还记了一次合成提交：前台提示记录成功，后台条目数加一，而且只找到一条对应测试记录。随后在博客案例里补做的是匿名只读浏览，没有再往表单写入。前者证明该次测试留档，后者证明访客可以走到询价页。两者都不证明邮件送达，更不是客户询盘或成交。</p>
+<p>交接时应把邮箱通知列为独立的一项：用批准的测试收件箱，核对收到的内容、失败时后台能否查到记录，以及是否重复通知。别把前台的「已记录」改写成「已发邮件」。</p>
+<h3>备份必须通过一次恢复</h3>
+<p>网站不是一个可以单靠 Git 找回的文件夹。代码和运行配置可通过版本管理回退；文章、产品、询盘在数据库里，图片和其他文件另有存储。样站在同机用独立的 WordPress 与 MariaDB，由 Docker Compose 描述运行方式，避免为了练新站而读取或改动旧站数据库。恢复时另用一套环境、卷和凭据，也不能让演练站对外发件。</p>
+<p>在有记录的初始演练里，AI 助手在本地复算离机备份的校验值，站点负责人在服务器执行隔离恢复，再核对草稿状态、正文和特色图片关联。校验值回答「文件是不是同一份」，隔离恢复回答「能不能用它还原指定内容」。两者都需要做。上线前另生成并校验过业务版备份，但现有记录没有证明能从它找回实际的产品和合成询盘，不能拿初始草稿的结果代替。</p>
+<h3>怎样把协作留给下一个接手人</h3>
+<p>可以保留的分工是：先由人确认要做的采购任务、暂不做的功能和演练边界；AI 辅助准备部署配置、区块稿、重建方式与检查步骤；再由人对照浏览器和后台结果拍板。记录里没有原始提示词或确切工时的环节，到此为止，不重写成逐轮对话。</p>
+<p>把下一次练习缩成三个可以重做的动作：在测试站新增并归类一个产品；用合成需求分别核对后台留档和获准的测试邮箱；在隔离环境恢复一份带产品图和合成询盘的业务版备份。每项只写环境、版本、怎么做、在哪看到变化、还有什么没验。公开样站保留不请求搜索引擎收录的设置；真实客户素材授权、正式索引策略和获客效果，都属于下一份交付，不从这份演练里推断。</p>
+<p>写作说明：gpt-6.2-sol 据项目验收材料整理本文。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/wordpress-inquiry-site-handover/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s7-new-site-growth-plan.html">← 新站上线后每天做什么：12 周增长计划与每日执行清单</a><a href="s14-search-generative-ai-insights.html" style="text-align:right">Deeper insights into your Search generative AI and property group performance in Search Console →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

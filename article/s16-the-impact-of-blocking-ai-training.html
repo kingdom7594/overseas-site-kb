@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The impact of blocking AI training bots · 网站出海知识库</title>
+<meta name="description" content="屏蔽 AI 训练爬虫的影响——本文讨论屏蔽 AI 训练爬虫的影响，并预告12月15日 AI 可见性工作坊与 AirOps 直播。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>The impact of blocking AI training bots</h1>
+<p class="zh-title">屏蔽 AI 训练爬虫的影响</p>
+<div class="meta"><time>2026-11-30</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「Growth Memo」 · SEO 与增长</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">SEO</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>本文讨论屏蔽 AI 训练爬虫的影响，并预告12月15日 AI 可见性工作坊与 AirOps 直播。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Growth Memo），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>屏蔽 AI 训练爬虫的影响——本文讨论屏蔽 AI 训练爬虫的影响，并预告12月15日 AI 可见性工作坊与 AirOps 直播。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Sites that block only GPTBot get cited 30% less in ChatGPT.</li><li>Brand mentions for those same sites stay within 7% of peers on all 5 engines (0.93x to 1.04x).</li><li>Small sites are the exception. Outside the top 1 million, blockers lose mentions too, by 27% to 29% when you compare the…</li><li>About 36% of blockers use Cloudflare’s managed robots.txt, which blocks AI training bots by default but was retired on S…</li><li>The other 64% write the rule themselves and see a bigger drop (4.5 vs 6.9, or 0.7x).</li><li>This second group leans toward publishers that are actively fighting AI through lawsuits or licensing talks with OpenAI…</li><li>What the model remembers also matters. In “What Drives AI Citations?</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>This Memo was sent to 31,104 subscribers. Welcome to +122 new readers! Sign up for free to get new insights every week, or sign up for Premium to get exclusive tools and frameworks that make you more effective. 2 (free) events you should join before the year ends: 1/ Over 85 people sign up for my 45 min lightning workshop about <a target="_blank" rel="noopener noreferrer" href="https://maven.com/p/9ef1bc/how-to-measure-and-win-ai-search-visibility">Measuring and Winning AI Visibility</a> on December 15th, 1:30 PM EST. 2/ AirOps and I are doing a live stream around <a target="_blank" rel="noopener noreferrer" href="https://open.substack.com/live-stream/470936?utm_source=live-stream-scheduled-upsell">A new approach to measuring the impact of AI Visibility</a>, this Friday at 11a EST / 5p CEST.</p>
+<p>Training an AI model costs as much as a Marvel movie. Training Grok 4 cost $490M, which is $90M more than making <em>Avengers: Doomsday</em>. Like a movie, once a model is out, you can’t edit it anymore. What the model learned in training is locked until the next run.</p>
+<p><em>Estimated compute cost of the final training run for selected models, 2017 to 2026, by lab and type of estimate.</em></p>
+<p>A site that blocks AI training bots sits out of that training run. Until recently, I hadn’t seen much evidence that being included in training data matters for visibility. This week’s analysis changed my mind.</p>
+<p>The concept of <em>parametric knowledge</em>, or what AI models know from training data, has recently found more <a target="_blank" rel="noopener noreferrer" href="https://graphite.io/research/parametric-knowledge-optimization">attention</a> across the industry. I get the pros and cons: web retrieval is costlier than answering from “memory.” And, of course, models are biased towards more visible brands when they’re trained on the web, simply because those brands show up. We saw this when models started to use more fan-out queries containing “<a target="_blank" rel="noopener noreferrer" href="https://promptwatch.com/data/chatgpt-site-operator-fanouts">site:</a>” searches that hint at opinions about which brands matter for a category. But training data has a lag, since training cut-off times are often months behind model releases, and it’s very hard to even know what sources models use for training.</p>
+<p>To get to the bottom of<a target="_blank" rel="noopener noreferrer" href="https://library.growth-memo.com/p/parametric-knowledge-optimization">parametric knowledge optimization</a>, I collaborated with <a target="_blank" rel="noopener noreferrer" href="https://www.airops.com/">AirOps</a> (disclosure: I’m an advisor) on a large data pull that compares sites that block GPTBot, OpenAI’s training crawler, with matched sites that allow it. Here’s what I found:</p>
+<ul>
+<li>Sites that block only GPTBot get cited 30% less in ChatGPT.</li>
+<li>Brand mentions for those same sites stay within 7% of peers on all 5 engines (0.93x to 1.04x).</li>
+<li>Small sites are the exception. Outside the top 1 million, blockers lose mentions too, by 27% to 29% when you compare the same brands across ChatGPT, Gemini, and Perplexity.</li>
+</ul>
+<h3>Blocking training bots hurts citations</h3>
+<p>ChatGPT, which tends to drive the most leads out of the AI engines from my experience, shows a visible downside of blocking training bots. ChatGPT cited sites that block OpenAI’s training crawler (GPTBot), but still let in its search bots (OAI-SearchBot and ChatGPT-User) are cited about <strong>30% less</strong> than matched sites that allow every OpenAI bot: 3.9 vs 5.6 citations per 10,000 answers.</p>
+<p><em>ChatGPT citations per 10,000 answers for sites that block OpenAI’s bots and similar sites that allow them, by type of block.</em></p>
+<p>The gap depends on how the site block was set up:</p>
+<ul>
+<li>About 36% of blockers use Cloudflare’s managed robots.txt, which blocks AI training bots by default but was retired on September 15 in favor of Bot Preference Sync, and they see a smaller drop (0.8x).</li>
+<li>The other 64% write the rule themselves and see a bigger drop (4.5 vs 6.9, or 0.7x).</li>
+</ul>
+<p>Why these gaps? A few explanations:</p>
+<ul>
+<li>This second group leans toward publishers that are actively fighting AI through lawsuits or licensing talks with OpenAI, so some of the gap may come from who these sites are rather than the block itself.</li>
+<li>What the model remembers also matters. In “What Drives AI Citations? Content, Retrieval and Model Knowledge in Generative Engine Optimization (GEO)” (<a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.15033">Chen and Koudas</a>, Oct 2026), websites in ChatGPT’s memory were ranked 1.4x higher in recommendations and have 1.6x the odds of being cited at equal rank.</li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.openai.com/api/docs/bots">OpenAI’s crawler docs</a> say it may use one crawl for both bots when a site allows both. A site that blocks GPTBot could have thinner search coverage until OAI-SearchBot catches up.</li>
+</ul>
+<h3>Mentions are more robust</h3>
+<p>As I wrote in <a target="_blank" rel="noopener noreferrer" href="https://www.growth-memo.com/p/denominaitor">DenominAItor</a>: “There is no fixed relationship between citations and mentions on the engine level.” And that seems to persist for training exclusion as well.</p>
+<p>The common view is that brand mentions come mostly from what a model learned in training, while citations come from live retrieval. A few sources say this directly:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://graphite.io/research/parametric-knowledge-optimization">Graphite’s parametric knowledge paper</a> says answers without search “come from the LLM’s parametric knowledge.”</li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/abs/2610.15033">Chen and Koudas (Toronto, Oct 2026)</a> write: “Pages are cited only after they are retrieved, whereas brands can be named from memory.”</li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://ahrefs.com/blog/ai-citations-vs-impressions-study/">Ahrefs</a> found ChatGPT linked only 26.9% of the times it mentioned Ahrefs.</li>
+<li>My<a target="_blank" rel="noopener noreferrer" href="https://www.growth-memo.com/p/the-ghost-citation-problem">ghost citations study with Semrush</a> found 25.1% of appearances were mentions with no citation.</li>
+</ul>
+<p>A before/after comparison (measuring 8 weeks before and after an exclusion) finds a ~3% decrease. But when considering the confidence interval, which runs from 77 to 123 by the end of the experiment, it’s hard to get a clear read from the data.</p>
+<p>Consider this: It’s unlikely that ChatGPT trained and released a new model within those 8 initial weeks. So we need to consider much longer time durations for tests. (Probably months.)</p>
+<p><em>ChatGPT brand mentions for sites that added a GPTBot block, indexed to the eight weeks before the block (= 100), with the confidence interval.</em></p>
+<p>This finding makes sense when we look at how models are trained. Web text is collected into a <a target="_blank" rel="noopener noreferrer" href="https://library.growth-memo.com/p/training-data">training set</a>, cleaned, and used to teach a model to predict the next token. That’s where visibility of brand entities matters the most.</p>
+<p>After that pretraining run, the model is tuned, tested, and released. When someone later asks a question, the deployed model generates an answer. In models like ChatGPT, search crawlers fetch current pages to ground that answer.</p>
+<p>What a model knows about a brand comes from thousands of third-party pages like Reddit, Wikipedia, reviews, and YouTube transcripts. Blocking your own site leaves all of that in the training set.</p>
+<p>That spread also makes visibility hard to manage once you run several brands in several markets. <strong>This week’s sponsor, Semrush,</strong> shows how Groupe SEB, the world’s largest cookware manufacturer, handled it.</p>
+<p>Local teams with their own strategies and budgets threatened to splinter Groupe SEB’s visibility across brands and markets. The company built one shared system for SEO and AI search on Semrush for Enterprise, with global benchmarks and local execution. Brand visibility rose by up to 59% across markets.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://enterprise.semrush.com/customer-stories/groupe-seb/?utm_source=newsletter&amp;utm_medium=influencers&amp;utm_campaign=socialorganic_partners_growthmemo&amp;utm_term=social_organic&amp;utm_content=kevinindig_november30">Read SEB's story</a></p>
+<h3>Big sites and publishers block the most</h3>
+<p>Now, if you’ve been a regular Growth Memo reader for a while, you already know I like to slice and dice data to understand the nuance.</p>
+<p>Roughly 1 in 10 of the biggest sites block GPTBot, compared with about 1 in 37 small sites. If you were to walk on a street with 10 big department stores, that’s like one on your route that has its doors locked. But for smaller shops? You’d have to walk past 37 to find a closed one. The gap gets bigger when you count only the sites that wrote the GPTbot block themselves: The top 1,000 are 12 times more likely to do it.</p>
+<p>As I wrote in <a target="_blank" rel="noopener noreferrer" href="https://www.growth-memo.com/p/should-you-block-gptbot">Should you block GPTbot?</a>: “790 of the top 1,000 sites have a business model that’s not incentivized to give generative AI their data.” Yet, only 9.6% of the top 1K block GPTBot.</p>
+<p>This is not surprising, since larger sites have more to lose. Think about Amazon being disintermediated by AI agents and losing ad revenue, or <em>The Wall Street Journal</em> being scraped without receiving traffic.</p>
+<p><em>Share of sites that block GPTBot by site popularity, split into Cloudflare default and site-written rules.</em></p>
+<p>Publishers are 2x as likely to block GPTBot as marketplaces or educational sites: 14% vs. ~7%. Other counts run much higher. <em>Press Gazette</em> reported in January 2026 that 8 in 10 of the world’s biggest news websites block AI training bots, and HasData’s July 2026 baseline puts GPTBot blocks at 50.5% of news publishers.</p>
+<p>My read: This data spans brands of every size, while those counts look only at the biggest newsrooms. It may also count only sites that block training bots and allow search bots, which would leave out newsrooms that block both.</p>
+<p><em>Share of sites that block GPTBot by site type and industry, split into Cloudflare default and site-written rules.</em></p>
+<p>To my surprise, banks, insurance, and e-commerce sites do not use out-of-the-box Cloudflare defaults. The rates are small, but each seems like a deliberate call, probably by legal or compliance teams.</p>
+<p>Only 2.2% of B2B software companies block ChatGPT’s training bots. That’s 3x less than marketplaces and 6x less than publishers. My take is that B2B companies have more to lose than to win when blocking because brand visibility matters so much more for a vertical with long sales cycles.</p>
+<h3>Only small sites lose mentions</h3>
+<p>Blocking GPTBot goes along with fewer ChatGPT mentions only for small sites. <strong>Sites outside the top 1 million that block it get named 41% less often</strong> than similar sites that allow it. Every bigger size band sits within 10% of its peers, and top 1,000 blockers get named 11% more often.</p>
+<p><em>ChatGPT brand mention rate for brands that block GPTBot and similar brands that allow it, by site popularity.</em></p>
+<p>Smaller sites are less likely to have a known brand that’s mentioned and discussed across the web. A top-1,000 brand shows up across news, Wikipedia, Reddit, reviews, and YouTube transcripts. Their own site is a tiny share of what a model learns about them. Smaller sites probably rely more on allowing ChatGPT’s training bot to crawl because they have a lower presence outside their own site (my theory).</p>
+<p>Exclusions affect media sites disproportionally more (50%) and e-commerce sites less. I expect large retailers with anti-scraping teams like Amazon to skew the data a bit.</p>
+<p><em>ChatGPT brand mention rate for brands that block GPTBot and similar brands that allow it, by site type and industry.</em></p>
+<h3>Impact depends on site type</h3>
+<p>Gemini, Perplexity, AI Mode, and AI Overviews show the same gaps: Small sites and publishers trail their peers on every engine. The gaps look like a pattern of the sites that block more than an effect of the block.</p>
+<p>Gemini might be a partial exception. Cloudflare’s managed robots.txt, which 70% of small blockers used, also blocked Google-Extended, Google’s opt-out for Gemini training. Perplexity is harder to explain that way: The file left search crawlers alone, and small blockers still trail there at 0.58x.</p>
+<p>On sectors, e-commerce brands that block are named more often between 1.4 and 1.8x on every engine, which fits the big-retailer explanation. Famous retailers get named everywhere whether or not they block. Publishers are below 0.7x across every engine.</p>
+<p><em>Brand mention rate of GPTBot blockers relative to similar brands, by site type, industry, and AI engine.</em></p>
+<p>Perplexity is the most extreme for publishers (0.29x) and small sites (0.58x). It answers almost entirely from live retrieval. So, a broad AI-crawler block would hit Perplexity hardest. AI Mode sits in between because it mixes Google’s index with more model generation than AI Overviews.</p>
+<p>On size, only the outside-1M row is clearly below peers on every engine.</p>
+<p><em>Brand mention rate of GPTBot blockers relative to similar brands, by site popularity and AI engine.</em></p>
+<p>AI Overviews show the smallest gap for small sites, at 0.89x for small sites and 0.66x for publishers. It’s built on Google’s search index and rankings, which cover nearly every site, so it reflects how pages rank more than how well a model knows the brand.</p>
+<h3>Could LLM training runs be the next Google Dance?</h3>
+<p>Whether you block the bots or not, the training periods present an opportunity that looks quite similar to SEO patterns of 2 decades ago.</p>
+<p>In the early 2000s, Google refreshed its index about once a month. SEOs made changes, waited for the next update, and only then learned whether their changes worked to influence search results. The industry called it the<a target="_blank" rel="noopener noreferrer" href="https://library.growth-memo.com/p/google-dance">Google Dance</a>.</p>
+<p>Parametric knowledge works in a similar way today. What a model learned in training is locked until the next run, and models ship months after their training cutoff. A GPTBot block added today can only show up once a model that’s trained without easy access to the brand’s site actually ships.</p>
+<p>Citations run on a faster clock: Search crawlers fetch pages live, so the 30% citation gap is visible at a quicker speed. Sites that block GPTBot see the retrieval cost sooner, but won’t know the training cost until a model or two later.</p>
+<p>But the wait is shrinking between training cutoffs and model ship dates:</p>
+<p>The gap between training cutoff and release is closing, and labs are on track for concurrent training with more fluid releases. Google went the same way: the monthly dance gave way to continuous SERP fluctuations based on evolving understanding of intent, and Google now behaves like a<a target="_blank" rel="noopener noreferrer" href="https://library.growth-memo.com/p/complex-adaptive-system">complex-adaptive system</a>. Once model training gets there, we’ll be able to (hopefully) measure parametric knowledge optimization much faster.</p>
+<p>Until then, treat a GPTBot block as a bet you can’t really grade for months, although the citation cost is measurable on a shorter timeline. Re-check mentions after every major model release.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://www.growth-memo.com/p/the-impact-of-blocking-ai-training" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s13-979.html.html"><span>Web出海之善用变体词和GPT</span><time>2026-12-26</time></a><a class="rel" href="s10-red-ocean-is-demand-blue-ocean-is-phrasing.html"><span>红海的是需求，蓝海的是说法</span><time>2026-12-26</time></a><a class="rel" href="s10-new-site-rise-and-collapse.html"><span>新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则</span><time>2026-12-26</time></a><a class="rel" href="s7-google-traffic-drop-diagnosis.html"><span>网站流量突然下跌怎么查：处罚、算法还是故障</span><time>2026-12-25</time></a><a class="rel" href="s7-keyword-cannibalization-gsc.html"><span>博客流量涨了却没订单：用 GSC 排查关键词蚕食</span><time>2026-12-25</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a></div>
+<div class="pager"><a href="s10-google-search-operators-backlinks.html">← 一条搜索框命令挖一批外链：我会用 Google 指令先找这三类页面</a><a href="s2-2247487865.html" style="text-align:right">朋友问新站上线后每天该干啥？别光刷 GSC 了，聊聊我怎么定增长任务 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

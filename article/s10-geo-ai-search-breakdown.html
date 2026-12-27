@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>出海 GEO 实战：AI 怎么搜、怎么拆问题，又为什么推荐竞品 · 网站出海知识库</title>
+<meta name="description" content="问四个 AI「哪款视频工具适合做带运镜的产品广告」，四个都提到 Higgsfield。 ChatGPT 把它放在第一档，Claude 列在第二位，Gemini 放进「其他选项」，Perplexity 排到第六。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>出海 GEO 实战：AI 怎么搜、怎么拆问题，又为什么推荐竞品</h1>
+
+<div class="meta"><time>2026-12-17</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/demand.html">需求与选品</a> / <a href="../topic/seo.html">SEO</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Otoo」 · 出海实操笔记</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">SEO</span><span class="tag">GSC</span><span class="tag">竞品/对标</span><span class="tag">Cloudflare</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>问四个 AI「哪款视频工具适合做带运镜的产品广告」，四个都提到 Higgsfield。 ChatGPT 把它放在第一档，Claude 列在第二位，Gemini 放进「其他选项」，Perplexity 排到第六。</p></div>
+<div class="box"><h2>要点</h2><ul><li>选型用 best、top、review、alternatives 和 vs。</li><li>功能与场景用 camera motion control、orbit shot、9:16 export 和 for product ads。</li><li>预算与动作用 under $50、pricing、free、calculator 和 compressor。</li><li>商业价值看用户能否顺着这个问题进入产品。一个两人电商团队在比 9:16 和预算，通常比只查术语定义的人更接近选型。把主要限制写进题目，才能看出 AI 推荐的理由。</li><li>搜索意图打开同地区的 Google 结果，记录前排是可用工具、榜单、教程还是视频。</li><li>竞争难度逐个打开前排结果，看有没有小站靠更具体的内容排上去，以及自己的页面能不能补足对方缺的实测或步骤。第三方难度分只用于筛选。对于 best、vs 和 review，我还会看 AI 里竞品是否已被推荐，以及能不能找到一页可争取的引用来源。</li><li>评测和媒体。 优先找覆盖相同用户、还在更新、确实被引用的文章。邮件控制在约 150 个英文词。提到具体文章和一个值得补的对比维度，附可复现样片、价格和限制，给作者自己试用的入口。试用或佣金关系如实披露。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>问四个 AI「哪款视频工具适合做带运镜的产品广告」，四个都提到 Higgsfield。ChatGPT 把它放在第一档，Claude 列在第二位，Gemini 放进「其他选项」，Perplexity 排到第六。同一个「有提及」，背后是四种不同的推荐结果。</p>
+<p>我把 YIHUI 的 69 分 20 秒 GEO 实战课重新过了一遍。这次沿着 Higgsfield 案例往下拆，从一句英文问题到模型搜过的词，再到它真正引用的网页。最后落到具体动作：改哪一页、找哪篇站外评测、怎么处理 AI 给出的 404 链接。</p>
+<p>之前的<a target="_blank" rel="noopener noreferrer" href="https://otoo.me/geo-execution-notes/">《GEO 实战笔记》</a>适合先看全貌。想跟着做，可以直接用文中的搜索词和<a target="_blank" rel="noopener noreferrer" href="https://otoo.me/geo-ai-search-breakdown/geo-prompt-tracker.xlsx">英文问题记录表</a>。</p>
+<h3>AI 怎么把一句话变成多次搜索</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=343s">05:43 开始讲查询扩展</a>。视频在 OpenSEO 输入的原题是：</p>
+<pre><code>1What are the best AI video generators with camera motion control for product ads?
+</code></pre>
+<p>这里同时有三层条件：用户在选<strong>视频工具</strong>，场景是<strong>产品广告</strong>，关键能力是<strong>运镜控制</strong>。再加上视频后半段给出的两人女装独立站例子，约束就具体了：没有专业摄影师，需要推拉镜头和 9:16 竖屏，每月预算 50 美元以内。</p>
+<p>模型可以结合预训练获得的知识回答。启用联网检索时，系统还可以从搜索结果取回当前资料，再结合这些资料组织答案。检索增强生成（RAG）说的是这个过程。查询扩展（query fan-out）发生在取资料时，系统可能把一题拆成多条相关查询。拆几条、搜哪些词会随问题、模型和产品入口变化。表格前两行来自 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1763s">29:23 的实际结果画面</a>，第三行来自 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=384s">06:24 的示意图</a>，最后两行是我补的。</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 要解决的问题 | 可以怎么搜 | 找什么证据 |<br />
+| 哪些工具适合广告 | best AI video generator camera motion control product ads 2026 | 同场景下能做哪些镜头，样片用了哪个模型 |<br />
+| Higgsfield 有哪些控制 | Higgsfield Seedance camera presets site:higgsfield.ai | 官网具体功能，适用版本和限制 |<br />
+| 怎样做环绕镜头 | product ad orbit shot AI | 从商品图开始的录屏，确认运镜方向和效果 |<br />
+| 能否交付竖屏成片 | AI video generator 9:16 export watermark | 能否直接生成 9:16、清晰度、水印和后期裁切 |<br />
+| 50 美元够用吗 | AI video generator under $50 per month for product ads | 套餐价格、每条消耗的点数、失败重试的成本 |</p>
+<p>我会把这些问题归到「运镜、竖屏交付、成本」三个主题。功能页放能证明运镜的实际样片，规格页交代生成与导出的限制，对比页把同一场景的成本摆在一张表里。答案有缺口时，往往能落到一个明确的事实，例如「能不能直接出 9:16」，也能找到一页适合补它。</p>
+<p>视频还对比了五个入口的引用倾向。从课程展示的样本看，Google AI 概览会混用专业站点、讨论帖和视频，Gemini 值得多看 YouTube 和问答社区，ChatGPT 要留意媒体和评测榜单，Perplexity 可以对照 Google 自然结果，Claude 可以检查官方文档和开源仓库。实际做一条题时，我会按该题的引用清单决定先查哪里。</p>
+<h3>怎么搜到值得追踪的题</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1395s">23:15 的选词演示</a>从种子词和修饰词开始。种子词先写十个，像 <code>ai video generator</code>、<code>product video maker</code>、<code>image to video</code>、<code>video ad maker</code>。修饰词围绕用户要做的事补齐：</p>
+<ul>
+<li><strong>选型</strong>用 <code>best</code>、<code>top</code>、<code>review</code>、<code>alternatives</code> 和 <code>vs</code>。</li>
+<li><strong>功能与场景</strong>用 <code>camera motion control</code>、<code>orbit shot</code>、<code>9:16 export</code> 和 <code>for product ads</code>。</li>
+<li><strong>预算与动作</strong>用 <code>under $50</code>、<code>pricing</code>、<code>free</code>、<code>calculator</code> 和 <code>compressor</code>。</li>
+</ul>
+<p>可以让 AI 先给候选，验证时用两套入口。<strong>OpenSEO → Keyword Research</strong> 选目标国家，输入种子词，查看搜索量、CPC 和 SERP 再导出。课程画面里美国区 <code>ai video generator</code> 的月搜索量估算为 246,000，CPC 为 6.05 美元。加上 <code>best</code> 后，画面显示月搜索量 22,200，CPC 为 12.72 美元。这是当时的工具估算，CPC 反映广告竞价，是否值得做还得看产品契合度和结果页。</p>
+<p><strong>OpenSEO → AI Visibility → Prompt Research</strong> 从业务词打开候选问题，查看对应的来源。当前文档说明，它会为指定主题生成美式英语候选问题并检查 ChatGPT 引用。这里得到的是可测试的表达和来源线索。要补上真实需求证据，我还会翻 Search Console 已有查询、Google「其他用户还问了」和客服里反复出现的问题。</p>
+<p>我给每个词做三次判断：</p>
+<ul>
+<li><strong>商业价值</strong>看用户能否顺着这个问题进入产品。一个两人电商团队在比 9:16 和预算，通常比只查术语定义的人更接近选型。把主要限制写进题目，才能看出 AI 推荐的理由。</li>
+<li><strong>搜索意图</strong>打开同地区的 Google 结果，记录前排是可用工具、榜单、教程还是视频。OpenSEO 的 <strong>Rank Tracking</strong> 会标记 <code>AI</code>、<code>Video</code> 等结果特征。基础定义已经在首屏答完时，我会降低拿点击的预期。像 <code>video aspect ratio calculator</code> 这类要填尺寸才能得到结果的需求，则适合做可操作的工具。</li>
+<li><strong>竞争难度</strong>逐个打开前排结果，看有没有小站靠更具体的内容排上去，以及自己的页面能不能补足对方缺的实测或步骤。第三方难度分只用于筛选。对于 <code>best</code>、<code>vs</code> 和 <code>review</code>，我还会看 AI 里竞品是否已被推荐，以及能不能找到一页可争取的引用来源。</li>
+</ul>
+<p>最后选 <strong>20–30 道代表题</strong>。无品牌题用来测自然推荐，品牌题用来查价格、功能和链接是否正确。例子包括 <code>Which AI video tools can export 9:16 product ads under $50 a month?</code>、<code>What camera controls does Higgsfield Cinema Studio offer?</code> 和 <code>Where can I find Higgsfield's plans and pricing?</code>。配套表放了 24 道题，可以把示例品类和品牌换成自己的。</p>
+<h3>怎么用 OpenSEO 拆 Higgsfield 和竞品</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=779s">12:59 进入诊断</a>，<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1025s">17:05 跑模型</a>。先写品牌实体表：主品牌 Higgsfield、产品 Cinema Studio 和 Ads Studio、功能 Genjutsu 和 Higgsfield MCP。然后列出希望被准确关联的能力和可核对的官网 URL。运镜数量、4K、可用套餐这些事实要按产品、模型版本和日期核对。</p>
+<p>在 <strong>Prompt Explorer</strong> 粘贴原题，在 <strong>Highlight brand</strong> 填 <code>Higgsfield</code>。勾选四个模型，打开 <strong>Allow web search</strong>，地区选美国，点 <strong>Run</strong>。品牌放在高亮字段，原题保持中性。地区选项对支持它的模型生效。课程在这一轮展示的结果如下。</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 模型 | 课程画面里的位置 | 值得复核的细节 |<br />
+| ChatGPT | 放在运镜控制的第一档 | 把 Seedance / Cinema Studio 和 30 多种运镜预设联系起来，核对它说的是哪个版本 |<br />
+| Claude | 列在 Runway 之后，第二位 | 提到 70 多种预设，追查这个数字对应哪个产品和来源 |<br />
+| Gemini | 优先推荐 TensorShots、Runway 等，Higgsfield 在其他选项中 | 对比前排工具得到的推荐理由，检查「可预测的镜头控制」有没有具体演示 |<br />
+| Perplexity | Kling 4.0 第一，Higgsfield 第六 | 把 Higgsfield 概括为竖屏社媒广告预设工具，核对是否漏掉广告制作和运镜控制 |</p>
+<p>这四行记录的是视频当时的一轮答案。<strong>画面里出现的 30+ 和 70+ 是模型的描述。</strong> 我要点开 <strong>Cited Sources</strong>，找到支持该句的原文和日期。课程中 Claude 引用的有 <em>Best AI Video Generator for Marketing and Ads in 2026</em> 等第三方横评。再往下的 <strong>Related queries the model considered</strong> 可以看到工具返回的检索线索。记下「哪一题 → 哪段回答 → 哪条查询或引用 → 支持哪条事实」，下次才知道应该改官网、补样片，还是请评测站更新。</p>
+<p>留档时，我会逐行记录问题原文、引擎和入口、日期、地区、是否成功、有无提及、有无官网引用、推荐理由和原始来源。<strong>Prompt Explorer</strong> 用 API 做单次比较。<strong>Prompt Tracking</strong> 负责保存主题、题目和定期趋势，部分引擎采集消费者界面，Claude 与 Perplexity 在 Tracking 也走 API。挑关键题到对应产品界面复问，保存入口。固定设置后按题复测。工具没有返回答案时记「失败」，与成功回答中未提及分开。</p>
+<p>课程给了六种诊断结果，我会直接对应到工作项：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 缺口 | 如何发现 | 先做什么 |<br />
+| 可见度 | 无品牌选型题反复提竞品 | 查前排竞品和引用源，挑一条自己有证据支撑的题 |<br />
+| 定位 | 有品牌名，推荐理由还停留在旧功能 | 补适用人群、功能和限制，核对旧评测来源 |<br />
+| 主题 | 有核心功能，回答运镜题时却漏掉 | 在已有功能页补可独立引用的说明和样片 |<br />
+| 内容形态 | 引用集中在比较表和录屏 | 给比较页加同口径实测，或录一条能复现的教程 |<br />
+| 站外提及 | 同一篇第三方评测多次提竞品 | 核对收录条件，提供试用和具体测试材料 |<br />
+| 品牌搜索 | GSC 中品牌加核心功能的查询很少 | 结合自家曝光和站外来源观察，给功能命名保持一致 |</p>
+<p>站内选旧页时，打开 <strong>GSC Insights → Striking distance</strong>，按曝光查看约在第 5–20 名、与问题匹配的页面。站外看 <strong>Prompt Tracking → Citations</strong> 的 Pages 和 Domains，优先读多个回答反复引用的同一篇。要看竞品是否稳定被提到，用 <strong>Competitors</strong> 对照同一组题。视频在 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=3737s">62:17</a> 还演示了另一个项目 Skillry，15 道非品牌题得到答案，品牌提及和官网引用均为 0/15，GitHub 和 Skills.sh 等来源频繁出现。这份报告已经能指出该去查哪些目录和第三方页面。</p>
+<p>在 Claude Code 或 Codex 里，可以连接 OpenSEO MCP，再安装 <strong>AI Prompt Research</strong> 和 <strong>AI Visibility Audit</strong> 技能，按客户端文档调用 <code>/ai-prompt-research</code> 和 <code>/ai-visibility-audit</code>。前者找候选问题，后者读取追踪结果、引用和官网证据。托管版 Research 和 Explorer 有套餐与用量要求，Tracking 发起前会给出消耗预估。手动做时，把同一句发到各产品的联网搜索入口，用记录表保存回答即可。</p>
+<h3>站内、站外和 YouTube 怎么改</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1813s">30:13 的执行章节</a>可以沿一条题落地。我会挑「两人电商团队如何做 9:16 运镜广告」，先检查是否已有能回答它的页面。</p>
+<h4>站内给出答案和证据</h4>
+<p>每个 H2 的第一段直接回答问题，写全品牌、功能、条件和版本。比如一段「Cinema Studio 支持哪些运镜」要能单独读懂，配一条从选镜头到生成的录屏，再说明哪类镜头仍要手动调整。原生生成、导出尺寸和放大后的分辨率分别给出。课程演示中，AI 摘要把 Higgsfield 写成最高 1080p，而官方已有 4K 能力。我会进一步核对 4K 适用的模型，以及是否要经过放大步骤，核好后再把准确范围写到官网并联系旧评测更新。</p>
+<p><strong>榜单</strong>给按场景分的短名单和对照表，<strong>实测</strong>写明素材、模型版本、设置、生成次数和失败样本，<strong>X vs Y</strong> 按同一条件对比，把哪类人适合哪款说具体。翻新旧页时更新价格、限制、截图和样片。Ahrefs 的虚构品牌实验里，Gemini 和 Perplexity 的部分回答采信了外部虚构的创始人或产量信息。写官网 FAQ 时，我会把公开的价格、规格和发布日期集中放到容易找到的页面。无法公开的信息也可以明确说明披露范围。</p>
+<h4>站外从已被引用的页面找目标</h4>
+<p>课程在 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=2386s">39:46</a> 用 Citations 找反复引用的网站，再用 Google 补候选。下面第一条来自画面，其他是按同一方法扩展的查法。搜索运算符先缩小范围，是否已经收录仍要打开正文确认。</p>
+<pre><code>1intitle:best &quot;ai video generator&quot; -higgsfield
+2&quot;product ads&quot; &quot;camera control&quot; &quot;Runway&quot; -higgsfield
+3site:reddit.com &quot;higgsfield&quot; &quot;camera control&quot;
+4site:youtube.com &quot;higgsfield&quot; &quot;product ads&quot;
+</code></pre>
+<ul>
+<li><strong>评测和媒体。</strong> 优先找覆盖相同用户、还在更新、确实被引用的文章。邮件控制在约 150 个英文词。提到具体文章和一个值得补的对比维度，附可复现样片、价格和限制，给作者自己试用的入口。试用或佣金关系如实披露。</li>
+<li><strong>Reddit、Quora 和行业论坛。</strong> 找相关且仍可回复的讨论，遵守版规。先把问题答完整，再说明自己与产品的关系。比如先讲如何为 9:16 运镜留安全边，再附一条适用的工具步骤。</li>
+<li><strong>自己维护的外部渠道。</strong> YouTube、LinkedIn、Medium 或 Substack 可以分发具体教程和规格更新，回链官网当前版本。不同渠道围绕各自读者写。</li>
+</ul>
+<h4>视频做成可搜索、可跳转、可复现的教程</h4>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=2650s">44:10 的 YouTube 部分</a>先去 Google 看结果页是否有视频卡片，再看排前面的片子是录屏演示还是口播。对应到这条题，可以拍 <code>How to Make a 9:16 Product Ad with Camera Motion in Higgsfield</code>。把词写进标题，简介前两行交代产出和官网链接，按「导入商品图 → 设置竖屏 → 选择运镜 → 生成与导出」加时间戳。录制时说清品牌和功能名，上传校对过的字幕。相关且已有搜索曝光的创作者，也可以从 Citations 的 YouTube 来源里筛出来。</p>
+<h3>六项技术检查，以及 54:28 的 404</h3>
+<ul>
+<li><strong>检查抓取控制。</strong> 打开 <code>/robots.txt</code>，同时看 CDN 的 Bot 规则和实测响应。OpenAI 的搜索索引用 <code>OAI-SearchBot</code>，训练用 <code>GPTBot</code>，<code>ChatGPT-User</code> 代表用户触发访问。Anthropic 对应 <code>Claude-SearchBot</code>、<code>ClaudeBot</code> 和 <code>Claude-User</code>。Perplexity 对应 <code>PerplexityBot</code> 和 <code>Perplexity-User</code>。搜索、训练与用户请求的规则需要分别看，用户触发访问也有各家的处理方式。Google Search 抓取看 Googlebot。Google-Extended 管理特定 Google 生成式产品的训练和检索用途，Google Search 的生成式功能另有 Search Console 设置。课程提到的 <code>/llms.txt</code> 可以提供文档导航，Google 当前没有把它作为进入 AI 搜索功能的要求。</li>
+<li><strong>检查 HTML。</strong> 在 Chrome DevTools 的命令菜单运行 <strong>Disable JavaScript</strong>，刷新价格页和功能页。同时查看初始 HTML 是否含正文、价格和关键链接。只剩加载状态时，可让 Claude Code 或 Codex 检查能否静态生成或服务端渲染公开页面。改完用 <strong>Enable JavaScript</strong> 恢复并复测。</li>
+<li><strong>检查响应和性能。</strong> 在 OpenSEO <strong>Site Audit</strong> 输入站点和合理的页数上限，先看被阻止的页面、5xx、内部失效链接和响应慢的页面。用可选 Lighthouse 或浏览器工具定位图片与脚本影响，修后重跑同一范围。</li>
+<li><strong>检查标题层级。</strong> 打开 AITDK 扩展，看 <strong>Headings</strong>。主标题用 H1，主题用 H2，细节用 H3。抽一个小节单独读，确认功能、条件和适用范围都能看懂。</li>
+<li><strong>检查结构化数据。</strong> Schema 与页面可见事实保持一致。用适用类型和 Google 的测试工具检查字段。Google 当前没有要求面向 AI 搜索的专用 Schema。</li>
+<li><strong>检查 AI 链接的 404。</strong> 用站点日志拿响应状态和路径，再用来源数据或模型回答定位是哪条推荐送来的。一个可修的例子就在 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=3268s">54:28</a>。</li>
+</ul>
+<p>这一段演示里，访客问价格，AI 给出 <code>/pricing</code>，而真实页面是 <code>/plans</code>。我会每一两周查一次 <strong>4xx 日志</strong>，按请求路径、来源和访问量分组。GA4 可以筛 AI 来源下的落地页或自定义 404 事件，前提是错误页能发出事件。HTTP 状态以服务端或 CDN 日志再确认。随后点开原回答里的链接，排除临时请求失败、旧链和测试流量。</p>
+<p>如果 <code>/pricing</code> 的意图明确，<code>/plans</code> 是长期对应页面，就加一条 <strong>301</strong>。Cloudflare Pages 的静态站可以在发布目录的 <code>_redirects</code> 写：</p>
+<pre><code>1/pricing /plans 301
+</code></pre>
+<p>部署后检查旧路径先返回 <strong>301</strong>，<code>Location</code> 指到真实地址，目标返回 <strong>200</strong>。同时把官网、站点地图和可改的外部链接统一到正式 URL。没有等价内容的路径保留 404，避免把找 API 文档和找价格的人全送去首页。</p>
+<p>Ahrefs 的原始研究用收到访问的<strong>不同 URL</strong>做样本，以标题里的 “404” 或 “not found” 识别疑似错误页。AI 来源平均约 0.43%，Google 来源约 0.15%，比值约 2.87。ChatGPT 在这个样本中的比例是 1.01%。这个分母是 URL 数，实务上优先修有真实访问且目的明确的路径。<a target="_blank" rel="noopener noreferrer" href="https://ahrefs.com/blog/how-often-do-ai-assistants-hallucinate-links/">查看原始研究</a>。</p>
+<h3>怎么看结果和算投入</h3>
+<p>从 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=3319s">55:19</a> 开始，课程用几组数据分别回答「出现了吗」「有人点吗」「点完做了什么」。</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 想知道什么 | 去哪里看 | 怎么读 |<br />
+| 被哪些模型推荐、链接指向哪里 | OpenSEO → Prompt Tracking，查看 Prompts、Competitors、Citations | 按引擎和样本数记录提及率、官网引用率和介绍准确度 |<br />
+| Google 的 AI 功能带来多少曝光和点击 | Search Console → Generative AI performance | 有报告的站点可以看 AI Overviews 和 AI Mode 的点击与曝光，按页面、地区或设备查差异 |<br />
+| 哪些 AI 来源带来注册或付费 | GA4 → 流量获取、落地页、关键事件 | 看会话来源和实际入口，绑定注册、试用和付费 |<br />
+| 搜索爬虫是否访问过核心页 | Cloudflare → AI Crawl Control，按爬虫、路径和状态筛 | 请求数表示抓取活动。观察 403、404 和核心页覆盖 |<br />
+| 哪些用户看到推荐后自己找来 | 注册或支付完成页的简短问卷 | 问「你是怎么知道我们的？」并保留 AI 工具和其他选项，和可识别会话去重 |</p>
+<p>GA4 已有默认 <strong>AI Assistant</strong> 渠道。如果需要自己的分组，在 <strong>管理 → 数据显示 → 渠道组</strong> 复制一个组，新建 <strong>AI Traffic</strong>，按实际的会话来源匹配 <code>chatgpt.com</code>、<code>claude.ai</code>、<code>perplexity.ai</code> 等，把它放到 <strong>Referral</strong> 前。保存后在「流量获取」选择该组，和会话来源、落地页一起核对。App 或用户自行搜品牌带来的访问可能归到 Direct 或 Organic Search。Cloudflare 的 <strong>Markdown for Agents</strong> 可以为请求 <code>Accept: text/markdown</code> 的客户端提供 Markdown 表示，先检查站点套餐与实测响应。</p>
+<p>我会用 <strong>成功回答数</strong>做提及率和官网引用率的分母，同时报告成功覆盖。比如 20 道题有 18 道返回，其中 6 道提及，就记「6/18，覆盖 18/20」。复测比较同一批题、同一引擎和入口。财务上只给可识别且去重的付费客户做收入或毛利归因，再减去内容、外联和工具成本。曝光单独记。Ahrefs 的 30 天个案中，AI 搜索贡献 0.5% 的流量和 12.1% 的注册，注册转化率约为传统自然搜索的 23 倍。换成自己的站，验证环节还要走到实际付费。</p>
+<h3>第一轮怎么开始</h3>
+<ul>
+<li>检查 robots、CDN 和关键页面的初始 HTML，确认入口能访问。</li>
+<li>配 GA4 来源渠道和用户来源问卷。</li>
+<li>按 20–30 道核心问题存基线，同时导出 GSC 的搜索现状。</li>
+<li>选 5–10 个有匹配需求的老页面，补明确结论、最新规格和实际示例。两三周后按同样条件复测。</li>
+<li>从 Citations 和 Google 挑十个外部来源。每周处理少量高相关评测与讨论，每月核对提及、引用和事实准确率，每季度重做竞品分析。</li>
+</ul>
+<h3>参考</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA">出海 GEO 完全指南（2027 版）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://openseo.so/docs/ai-visibility">OpenSEO AI Visibility 文档</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://openseo.so/features/ai-search-prompts">OpenSEO Prompt Explorer</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://openseo.so/docs/skills">OpenSEO 的 Claude Code 与 Codex 技能</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://aitdk.com/extension">AITDK SEO Extension</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google 搜索生成式 AI 优化指南</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/webmasters/answer/16984139">Search Console 生成式 AI 效果报告</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/analytics/answer/13051316">GA4 自定义渠道组与 AI Assistant 示例</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.cloudflare.com/ai-crawl-control/">Cloudflare AI Crawl Control</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://higgsfield.ai/seedance/2.5">Higgsfield Seedance 2.5 的生成规格</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://ahrefs.com/blog/how-often-do-ai-assistants-hallucinate-links/">Ahrefs 的 AI 链接 404 研究</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://ahrefs.com/blog/ai-vs-made-up-brand-experiment/">Ahrefs 的虚构品牌实验</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/">Ahrefs 的 AI 来源注册转化个案</a></li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://otoo.me/geo-ai-search-breakdown/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="s9-autoclip.dev.html">← 第 33 期，Autoclip，2026 年 11 月真实收款 1.8 万美元，比 3 个月前涨了 136%</a><a href="s10-overseas-site-four-essentials.html" style="text-align:right">先放下 9 万字干货：出海做站的四个本质 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

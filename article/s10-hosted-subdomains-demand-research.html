@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>从 vercel.app 找需求：我会怎样筛选有流量的小网站 · 网站出海知识库</title>
+<meta name="description" content="找产品方向时，我想多看一些已经有人找到、有人使用的小网站。 它们可能只有一个功能，甚至还在使用托管平台提供的默认域名，但这些页面背后，常常藏着一个具体的任务。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>从 vercel.app 找需求：我会怎样筛选有流量的小网站</h1>
+
+<div class="meta"><time>2026-11-13</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/demand.html">需求与选品</a> / <a href="../topic/seo.html">SEO</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Otoo」 · 出海实操笔记</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">需求</span><span class="tag">Cloudflare</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>找产品方向时，我想多看一些已经有人找到、有人使用的小网站。 它们可能只有一个功能，甚至还在使用托管平台提供的默认域名，但这些页面背后，常常藏着一个具体的任务。</p></div>
+<div class="box"><h2>要点</h2><ul><li>vercel.com 是平台本身的网站。</li><li>某个项目.vercel.app 可能是一个具体的工具、演示、游戏或内容站。</li><li>vercel.app、github.io、netlify.app、pages.dev</li><li>web.app、firebaseapp.com、surge.sh</li><li>amplifyapp.com、azurestaticapps.net、deno.dev</li><li>onrender.com、ondigitalocean.app、herokuapp.com</li><li>railway.app、fly.dev、koyeb.app</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>找产品方向时，我想多看一些已经有人找到、有人使用的小网站。它们可能只有一个功能，甚至还在使用托管平台提供的默认域名，但这些页面背后，常常藏着一个具体的任务。顺着流量、关键词和使用过程往下看，比只收藏一个网址更有意思。</p>
+<p>最近整理了一个很实用的观察入口：<strong>从 vercel.app 这类托管平台的子域名，寻找已经出现搜索流量的项目，再拆解它们在满足什么需求。</strong></p>
+<p>这和我之前整理的<a target="_blank" rel="noopener noreferrer" href="https://otoo.me/new-sites-demand-validation/">新站监控与需求验证</a>可以接起来。新站名单让我看到站长正在尝试什么，流量和使用线索则让我继续追问：谁在找它，为什么找它，还有哪一步没有被做好？</p>
+<p>我想把这个过程整理成一套能反复使用的方法。</p>
+<h3>一、为什么从托管平台的默认域名开始看</h3>
+<p>一个项目部署到 Vercel 之后，会获得以 <code>.vercel.app</code> 结尾的地址。站长可以绑定自己的域名，也可以直接把这个地址分享出去。</p>
+<p>这里要先分清两个对象：</p>
+<ul>
+<li><code>vercel.com</code> 是平台本身的网站。</li>
+<li><code>某个项目.vercel.app</code> 可能是一个具体的工具、演示、游戏或内容站。</li>
+</ul>
+<p>对我来说，后者值得看。很多想法会先以很轻的形式上线：做出一个能运行的页面，发到社区，看看有没有人感兴趣。独立域名、品牌和完整的商业方案，可能还没来得及准备。</p>
+<p>这些项目让我有机会观察到一些很细的需求。比如，把一组图片排成网格、计算一份播放列表的总时长，或者为某个游戏做一个辅助计算器。范围很小，却可能对应一个反复发生的任务。</p>
+<p>不过，我不会只凭整个 <code>vercel.app</code> 的流量上涨，就推断所有小网站都在增长。头部项目的变化，也可能把整体曲线拉起来。真正有用的工作，还是要继续拆到具体的网址和关键词。</p>
+<p>先看整体变化，再拆到具体项目。截图时间为 2025 年 5 月至 2026 年 4 月，图片来源：Web.Cafe。点击图片可查看大图。</p>
+<p>默认域名也只是一种发现入口。一个站长没有换域名，可能是项目还小，也可能是觉得现有地址已经够用。要不要继续研究，得看他做的东西和用户为什么来。</p>
+<h3>二、先建立一个小范围的观察池</h3>
+<p>我想先查自己熟悉的 <code>vercel.app</code> 和 <code>github.io</code>，再从下面的清单里挑几组轮流看。有了线索就往具体项目里走，不急着一次查完。</p>
+<h4>静态站点、前端页面和小工具</h4>
+<ul>
+<li><code>vercel.app</code>、<code>github.io</code>、<code>netlify.app</code>、<code>pages.dev</code></li>
+<li><code>web.app</code>、<code>firebaseapp.com</code>、<code>surge.sh</code></li>
+<li><code>amplifyapp.com</code>、<code>azurestaticapps.net</code>、<code>deno.dev</code></li>
+</ul>
+<h4>应用托管与部署相关的线索</h4>
+<ul>
+<li><code>onrender.com</code>、<code>ondigitalocean.app</code>、<code>herokuapp.com</code></li>
+<li><code>railway.app</code>、<code>fly.dev</code>、<code>koyeb.app</code></li>
+<li><code>northflank.app</code>、<code>code.run</code>、<code>zeabur.app</code>、<code>sevalla.app</code></li>
+</ul>
+<h4>AI 建站、在线开发和可视化产品</h4>
+<ul>
+<li><code>replit.app</code>、<code>bolt.host</code>、<code>lovable.app</code></li>
+<li><code>bubbleapps.io</code>、<code>softr.app</code></li>
+</ul>
+<h4>平台入口与历史地址</h4>
+<ul>
+<li><code>netlify.com</code>：留作查找平台资料、项目讨论和迁移线索的入口。找默认项目地址时，我会优先查 <code>netlify.app</code>。</li>
+<li><code>glitch.me</code>：留作历史项目线索。<a target="_blank" rel="noopener noreferrer" href="https://blog.glitch.com/post/changes-are-coming-to-glitch">Glitch 已在 2025 年 7 月 8 日停止项目托管</a>，旧链接可能跳到别处，我会顺着它找项目现在的地址。</li>
+</ul>
+<p>这些分组只是方便查找。具体项目可能是前端页面、完整应用，也可能已经迁到了独立域名，打开后再判断。</p>
+<h4>收集网址时，先处理好重复和跳转</h4>
+<ul>
+<li><strong>保留完整项目路径。</strong><a target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> 的一个账号下面可能有多个项目，例如 <code>账号.github.io/项目名/</code>，不能只按账号名合并。</li>
+<li><strong>同一项目的多个地址放在一起。</strong><a target="_blank" rel="noopener noreferrer" href="https://firebase.google.com/docs/hosting/quickstart">Firebase Hosting</a> 的 <code>web.app</code> 与 <code>firebaseapp.com</code> 地址，可能指向同一个项目。</li>
+<li><strong>跟着最终入口走。</strong><a target="_blank" rel="noopener noreferrer" href="https://developers.cloudflare.com/pages/configuration/custom-domains/">Cloudflare Pages</a> 的默认地址可能跳到独立域名。发现时的网址和最终地址，我都会留下。</li>
+<li><strong>分清预览和正式站点。</strong><a target="_blank" rel="noopener noreferrer" href="https://vercel.com/docs/domains/working-with-domains">Vercel</a> 和 <a target="_blank" rel="noopener noreferrer" href="https://docs.netlify.com/manage/domains/get-started-with-domains/">Netlify</a> 的部署预览，不一定是用户真正使用的入口。</li>
+</ul>
+<p>github.io 的着陆页列表里，项目路径同样值得保留。图片来源：Web.Cafe；图中为当时的报表数据。点击图片可查看大图。</p>
+<p>这份观察池的价值，是以后可以回来看。同一个项目的功能、流量趋势和入口地址有没有变化，往往比第一次看到时更有信息量。</p>
+<h3>三、在 Similarweb 里，先看着陆页和关键词</h3>
+<p>这一步我想找的是：哪些具体页面已经从搜索里获得点击，这些点击又来自什么词。</p>
+<p>可以在 Similarweb 中找到 <strong>Landing Pages，也就是“着陆页”</strong> 功能。相关入口通常位于关键词研究、Website Explorer 或搜索分析模块，界面版本可能不同，按功能名寻找更直接。</p>
+<p>从关键词研究找到着陆页功能。图片来源：Web.Cafe，具体菜单位置以当前界面为准。</p>
+<p>一次查询，我会按这个顺序整理：</p>
+<ul>
+<li><strong>输入要研究的域名。</strong> 比如 <code>vercel.app</code>，再确认结果里能看到具体项目的子域名或页面。</li>
+<li><strong>先看自然搜索页面。</strong> 把自然搜索和付费搜索分开，弄清楚自己研究的是什么流量。</li>
+<li><strong>固定时间、地区和设备。</strong> 比如最近 28 天或某个完整月份，后续比较沿用相同口径。</li>
+<li><strong>先按点击量看一遍。</strong> 了解哪些页面已经形成一定规模，再看增长和新增点击。</li>
+<li><strong>展开感兴趣页面的关键词。</strong> 看主要搜索词、相关词和趋势，而不只看域名长什么样。</li>
+<li><strong>打开网站实际体验。</strong> 把报表里的关键词，和页面真正提供的功能对起来。</li>
+</ul>
+<p>把项目网址、点击趋势和主要关键词放在一起看，再挑值得体验的站。图片来源：Web.Cafe；图中为当时的报表数据。点击图片可查看大图。</p>
+<p>如果账号看不到对应报表，我会先核对当前套餐能访问哪些数据。免费的网站概览里看不到某个项目，不足以说明它没有人使用，也没必要为了凑一份名单，把不同工具、不同时间的数字拼在一起。</p>
+<h4>表格里的几个数，分别说明什么</h4>
+<p>| 字段 | 我会怎样理解 |<br />
+| Clicks | 相关搜索点击量的估算，用来比较页面的搜索表现。 |<br />
+| Clicks Share | 在当前分析范围内，这个页面占了多少点击份额。 |<br />
+| Change | 对比期的点击变化，需要和原来的基数一起看。 |<br />
+| Clicks Trend | 点击随时间怎样变化，是持续、反复波动，还是某一段突然冲高。 |<br />
+| Keywords | 在所选口径下，页面覆盖了多少搜索关键词。 |<br />
+| Top Keyword | 给这个页面带来最多点击的关键词，适合拿来理解用户意图。 |</p>
+<p>这里的 Clicks 和网站概览里的 Visits 不是一个指标。我会分别记录，不把搜索点击量直接写成全站访问量，更不会据此推算付费人数。</p>
+<p>看到增长百分比时，也想多看一眼绝对变化。用一组示意数字来说，从 2 次到 20 次是增长 900%，从 2,000 次到 3,000 次是增长 50%。后者增加的点击更多，也许更值得先打开看看。</p>
+<p>Similarweb 对 <strong>New clicks</strong> 的说明，是当月估算点击大于 0、上月为 0。它提示的是工具观察到的点击变化，不能直接当作网站上线日期。</p>
+<p>所以我会把“首次发现”“首次看到流量”和“能找到的上线时间”分开记。一个老项目，可能刚好在最近获得了关注。</p>
+<h3>四、打开网站后，我想回答这五个问题</h3>
+<p>找到一个有流量的地址，只是开始。接下来，我想自己走一遍它最重要的使用过程。</p>
+<h4>1. 谁会在什么情况下需要它</h4>
+<p>先试着用一句话描述：</p>
+<p>&gt; 谁，在什么场景下，需要把什么输入变成什么结果？</p>
+<p>“图片工具”太宽泛；“把几张图片按固定尺寸排成一张网格图”，就已经可以想象具体操作了。</p>
+<p>如果一句话还说不清楚，我会继续看页面示例和用户讨论，先弄懂这件事。</p>
+<h4>2. 搜索词和功能是否对得上</h4>
+<p>有人搜的是一个通用任务，也有人已经知道产品名字，只是在找入口。</p>
+<p>我会把这两种搜索分开看。通用任务词能帮助理解需求；产品名、人物名、事件名带来的搜索，则需要继续了解它为什么有传播。</p>
+<p>一个站获得了很多点击，可能因为它服务了稳定的日常任务，也可能赶上了一场考试、比赛或短期热点。这些项目都值得观察，但做产品时要考虑的使用周期很不一样。</p>
+<h4>3. 用户怎样完成核心操作</h4>
+<p>我想亲自看一下：输入什么，点击哪里，多久能得到结果，结果能否直接拿走或继续使用。</p>
+<p>页面做得简单，有时恰好说明任务足够集中。一个按钮、一次计算，就可能已经解决了问题。</p>
+<p>如果操作过程中有明显的重复输入、等待或返工，我会把那一步记下来。它比“界面可以更漂亮”更接近一个值得改进的地方。</p>
+<h4>4. 用户原来还能怎样解决</h4>
+<p>这个功能可能已经存在于大工具里，也可能用表格、脚本或手工就能完成。</p>
+<p>我想知道，人们为什么仍然来找这个小站：步骤更少，不用注册，手机上方便，还是结果格式刚好合适？</p>
+<p>理解这个选择，才容易判断一个更小、更顺手的产品有没有空间。</p>
+<h4>5. 它的流量为什么能持续</h4>
+<p>看完功能，再回头看关键词和趋势，往往会更容易理解数据。</p>
+<p>如果一个工具能反复完成同一项任务，我会继续找用户是否回来使用的线索；如果主要靠一次分享带来关注，就再看热度过去以后还有没有持续的搜索。</p>
+<p>有流量让我愿意多研究一步。至于愿不愿意付费、能否覆盖成本，还需要另外了解。</p>
+<h3>五、怎样判断这里有没有我能做的机会</h3>
+<p>我不想只凭“这个站看起来很旧”“它还没有独立域名”，就决定做一个类似产品。</p>
+<p>更值得留下的机会，是能说出一个具体的改进：</p>
+<ul>
+<li>操作里有一段重复劳动，可以替用户省掉。</li>
+<li>输出结果不能直接使用，需要用户再加工一次。</li>
+<li>手机上很难完成，但用户恰好经常在手机上处理。</li>
+<li>核心功能有用，使用说明却不清楚，第一次来的人容易卡住。</li>
+<li>一类用户有更具体的输入、格式或语言要求，现有工具没有照顾到。</li>
+</ul>
+<p>这些方向需要逐个核对。技术上容易重做，不代表用户有足够强的理由换过来。</p>
+<h4>SEO 的改进，也要回到具体页面</h4>
+<p>我会搜一下相关任务词，看看当前结果主要提供什么：在线工具、教程、下载文件，还是某个品牌的入口。</p>
+<p>如果用户想马上完成操作，就先把工具本身做好，再考虑标题、说明、示例、加载速度和移动端体验。如果用户主要是在找一个特定项目的名字，就要先弄懂那个名字为什么被记住。</p>
+<p>“我能把 SEO 做得更完整”可以成为一个研究方向，但我还想找到更具体的依据：搜索结果缺了什么，现有页面哪里没有回答用户的问题，我准备怎样补上。</p>
+<p>这样，改进就能落在产品和内容上，而不只是换个域名、换个样式。</p>
+<h3>六、没有付费报表时，可以先怎样找</h3>
+<p>我会先围绕一个自己关心的任务，用搜索和公开项目资料找线索。</p>
+<p>比如，下面这些只是可以尝试的查询写法：</p>
+<pre><code>1site:vercel.app &quot;image grid&quot;
+2site:github.io &quot;playlist duration&quot;
+3site:pages.dev &quot;calculator&quot;
+4site:netlify.app &quot;converter&quot;
+5site:web.app &quot;planner&quot;
+</code></pre>
+<p>这里的关键词应该随着兴趣继续缩小。与其一直搜 <code>AI tool</code>，我更愿意搜某个输入、输出或操作动作。</p>
+<p>Google 的 <code>site:</code> 查询可以帮助发现页面，但不会给出完整的网站名单，也不能用结果顺序判断流量大小。我会把找到的地址当作候选，继续打开体验、查看公开介绍。</p>
+<p>GitHub README 中的在线演示链接、工具目录、Product Hunt 和 Reddit 讨论，也能补充项目背景。尤其是用户描述“原来怎样做、为什么换到这个工具”的内容，值得单独记下。</p>
+<p>用这些办法，可以先找到具体产品和问题。下一步再根据已有的数据条件，决定是否值得查更细的流量信息。</p>
+<h3>七、给每个值得看的项目留一张记录卡</h3>
+<p>名单一多，很容易只剩下网址和一句“有意思”。我想让每条记录都能帮助自己继续行动。</p>
+<pre><code>1发现日期：[我第一次看到它的时间]
+ 2发现来源：[报表、搜索结果或讨论链接]
+ 3原始地址：[完整网址，保留项目路径]
+ 4当前入口：[最终跳转地址，与同产品的其他地址]
+ 5
+ 6目标用户：[谁会用]
+ 7具体任务：[输入什么，想得到什么]
+ 8现有办法：[用户原来怎么处理]
+ 9核心搜索词：[功能词、品牌词或事件词]
+10
+11流量记录：[工具、时间范围、地区、设备、指标和趋势]
+12使用观察：[实际走过的步骤，哪里顺手、哪里卡住]
+13可能切口：[我能改善的一个具体环节]
+14下一步：[再查什么、找谁聊，或做什么小验证]
+</code></pre>
+<p>没有找到的信息可以先空着。对我更有帮助的是，在记录里看清自己已经知道什么，以及接下来要补哪一块。</p>
+<p>我会把这些项目分成三个简单状态：<strong>值得继续看、准备验证、暂时放下。</strong> 不一定每个有流量的站，都要变成自己的待办。</p>
+<h3>八、把一个线索，变成一次小验证</h3>
+<p>假设我发现了一个图片网格工具，搜索词和实际功能都指向同一个任务。我想继续做的，会是确认某类用户究竟在哪一步花时间。</p>
+<p>可以先找几位有类似任务的人，请他们讲讲最近一次是怎样完成的。需要多张固定规格的输出，还是只想偶尔拼一张图？现有工具缺的是批量处理，还是导出格式？</p>
+<p>有了具体答案，再用一个简单页面或脚本，先把其中一小段做好。让他们处理一份真实材料，看看结果能否直接使用，下一次还有没有同样的需要。</p>
+<p>如果几次交流下来，发现现有工具已经足够好，那也是很有用的进展。我可以把这个方向放下，继续看别的线索。</p>
+<p>我想给自己留一个不太重的节奏：每周看少量候选，挑几个亲自体验，最后只带着一个具体问题去找人聊。先把观察、判断和验证接起来，再考虑做多大。</p>
+<p><strong>默认域名里的小网站，提供的是一个很好的观察窗口。</strong> 我希望顺着它们看见的，是用户正在完成什么任务，以及自己能先把哪一步做得更好。</p>
+<h3>参考</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://new.web.cafe/topic/z0vu7k8587">如何利用 Vercel.app 等网站托管平台子域名来挖掘最新有新增流量的新网站、新需求</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.similarweb.com/hc/en-us/articles/17226212657693-Using-Landing-Pages">Using Landing Pages</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site">site: search operator</a></li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://otoo.me/hosted-subdomains-demand-research/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s12-issue-165.html">← 独立开发变现周刊（第165期） : AI视频代运营：月入3.8万美元</a><a href="s7-antigravity-cli-tips.html" style="text-align:right">Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

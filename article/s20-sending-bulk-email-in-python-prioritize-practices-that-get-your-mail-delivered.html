@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sending bulk email in Python? Prioritize practices that get your mail delivered · 网站出海知识库</title>
+<meta name="description" content="用 Python 发送批量邮件？优先采用能提升送达率的做法——批量邮件常被误解为垃圾邮件，面临送达率、编排和进垃圾箱等问题。文章建议优先采用确保邮件送达的实践。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Sending bulk email in Python? Prioritize practices that get your mail delivered</h1>
+<p class="zh-title">用 Python 发送批量邮件？优先采用能提升送达率的做法</p>
+<div class="meta"><time>2026-07-14</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Newsletter</span></div>
+
+<div class="box"><h2>中文导读</h2><p>批量邮件常被误解为垃圾邮件，面临送达率、编排和进垃圾箱等问题。文章建议优先采用确保邮件送达的实践。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>用 Python 发送批量邮件？优先采用能提升送达率的做法——批量邮件常被误解为垃圾邮件，面临送达率、编排和进垃圾箱等问题。文章建议优先采用确保邮件送达的实践。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Mailbox providers use sender reputation scores to keep bad actors out of inboxes. Bad reputations mean undelivered mail.</li><li>Your score combines signals from your domain, your content, and how recipients engage with your emails.</li><li>Recipients read emails from senders they trust, improving your reputation. If they ignore, delete, unsubscribe, or repor…</li><li>Marketing and advertising partners</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/email-delivery">Email delivery</a> July 14th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/gsvoboda">Greg Svoboda</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered&amp;title=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Email</a></li>
+</ul>
+<p>Bulk email has a reputation problem, but users often misplace the blame.</p>
+<p>Recipients associate bulk email with spam, inbox clutter, and irrelevant marketing campaigns. Senders associate it with poor deliverability, complicated orchestration, and the constant fear of landing in spam folders.</p>
+<p>If you handle bulk email, these problems may sound familiar. The DIY Python approach — install <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/sending-mission-critical-emails-in-python-smtp-or-api">smtplib</a>, divvy up your mailing list in a CSV file, set up a loop function, hope for the best — all but guarantees delivery problems. The mail itself isn’t the problem, though.</p>
+<p>Done properly, bulk email remains one of the most effective ways to communicate with customers at scale. The challenge is that mailbox providers aggressively punish bad sending behavior, even when it’s unintentional.</p>
+<p>Successful bulk email happens when you prioritize your reputation and choose professional-quality tools to maintain it.</p>
+<p>We’ll start with a high-level look at why we focus on reputation and then offer guidance on bulk email sending.</p>
+<p>Reputation: The start and end goal of successful bulk email</p>
+<p>Bulk email helps build relationships, educate customers, promote products, and keep brand image fresh. It can be tempting to dive in and start chipping away at those goals, but it’s strategy that wins the race every time.</p>
+<p>Before sending anything to your bulk mailing list, let alone automating your bulk mail with Python code, turn your attention to your <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/how-to-check-your-ip-reputation">sender reputation</a>:</p>
+<ul>
+<li>Mailbox providers use sender reputation scores to keep bad actors out of inboxes. Bad reputations mean <a target="_blank" rel="noopener noreferrer" href="https://www.salesforce.com/marketing/email/deliverability/">undelivered mail</a>.</li>
+<li>Your score combines signals from your domain, your content, and <a target="_blank" rel="noopener noreferrer" href="https://blog.hubspot.com/marketing/metrics-email-marketers-should-be-tracking">how recipients engage</a> with your emails.</li>
+<li>Recipients read emails from senders they trust, <a target="_blank" rel="noopener noreferrer" href="https://blog.hubspot.com/sales/average-email-open-rate-benchmark">improving your reputation</a>. If they ignore, delete, unsubscribe, or report messages as spam, your <a target="_blank" rel="noopener noreferrer" href="https://www.smtp.com/blog/technical/how-does-sender-reputation-affect-email-delivery/">reputation declines</a>.</li>
+</ul>
+<p>The most successful bulk senders understand that reputation, deliverability, and engagement are tightly connected. And they only start sending when reputation management plans are in place.</p>
+<p>You could write a Python script to start dispatching marketing emails today — but it’s not a good choice without a solid foundation.</p>
+<h3>Manage your sender reputation proactively</h3>
+<p>Mailbox providers evaluate the entire ecosystem around it to determine your <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/guides/how-to-improve-domain-reputation-for-better-email-deliverability">sender reputation</a>. Once your reputation begins to decline, it can be difficult to isolate a cause and find the changes that will fix it.</p>
+<p>Beyond the standard advice, like implementing <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/guides/dmarc">DMARC</a>, practicing good <a target="_blank" rel="noopener noreferrer" href="https://www.spamhaus.org/resource-hub/dns/10-dns-best-practices-to-keep-your-domain-reputation-in-check/">DNS hygiene</a>, adhering to <a target="_blank" rel="noopener noreferrer" href="https://www.cyberdefensemagazine.com/gdpr-ccpa-a-cios-essential-guide-to-email-compliance/">anti-spam laws</a>, and maintaining <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/how-to-reduce-spam-complaints-in-your-transactional-emails">clean recipient lists</a>, a few factors are especially important for bulk email.</p>
+<h4>Reputation extends beyond your sending domain</h4>
+<p>While engagement metrics impact your sender reputation the most, other factors matter too. Many email marketers overlook the influence of other companies and domains associated with your content, including:</p>
+<ul>
+<li>Marketing and advertising partners</li>
+<li>Linked third-party websites</li>
+<li>Image hosting domains</li>
+<li>Shared branding assets</li>
+<li>External tracking links</li>
+</ul>
+<p>If your emails include links to low-quality or suspicious domains, or if domains with poor reputations frequently point back to you or use your branding, your reputation score can suffer.</p>
+<h4>Your email service provider matters, too</h4>
+<p>Your email service provider (ESP) has a major impact on your bulk email deliverability. If you use the same ESP for bulk and transactional mail, find one with expertise in both. Ideally, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/support/article/how-to-create-and-send-through-message-streams">separate transactional mail and bulk mail</a> behind the scenes, as we do with Postmark’s Message Streams.</p>
+<p>A strong ESP maintains <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/the-false-promises-of-dedicated-ips">high-quality shared domains</a> and is an active member of the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/when-spambots-attack-protecting-your-forms-from-abuse">email anti-abuse</a> community. Look for an established ESP with a <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/podcast/solving-extreme-email-deliverability-mysteries">long deliverability track record</a>. Some deliverability issues require direct communication between providers and mailbox operators.</p>
+<p>When reputation score alone isn’t enough, an ESP with strong industry relationships can often resolve issues faster and more effectively.</p>
+<h4>Watch bounce trends carefully</h4>
+<p>Bounce management practices for bulk email differ from practices for transactional mail. With transactional mail, permanent bounces happen infrequently. Most bounces are transient; retry at least once.</p>
+<p>Bulk mail lists generate more permanent (hard) bounces, which require immediate attention — but not necessarily immediate action.</p>
+<p>Hard bounces quickly damage your reputation, rapidly leading to more deliverability problems. A slight increase in reputation-related bounces can reveal a developing problem before inbox placement drops significantly. Pay close attention to emerging patterns.</p>
+<p>Be conservative with retries on bulk lists, though. If inbox providers see a problem, continuing to push volume can make the situation worse. Instead, pause, reassess, and fix the underlying issue before sending again.</p>
+<h4>Use webhooks to see what’s happening in real time</h4>
+<p>Your ESP matters to your success in managing bounces and understanding engagement, too. A good ESP provides a variety of <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/webhooks-api">webhooks</a> that let you customize alerts and data for quick notifications:</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/bounce-webhook">Bounce webhooks</a> ensure you know about hard bounces immediately, and provide a nice way to organize SMTP error messages.</li>
+<li>Find out right away if someone <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/spam-complaint-webhook">reports you as spam</a> so you can nip bigger problems in the bud.</li>
+<li>Refine your email campaigns with detailed data from <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/open-tracking-webhook">open tracking</a> and <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/subscription-change-webhook">subscription change</a> webhooks.</li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/ActiveCampaign/postmark-python/blob/main/examples/async/webhooks/create_webhook.py">Creating a webhook</a> with the Postmark Python SDK takes just a few lines of code:</p>
+<pre><code>import asyncio
+async def main():
+    wh = await client.webhooks.create(
+        url=&quot;https://example.com/webhook&quot;,
+        message_stream=&quot;outbound&quot;,
+        triggers={
+            &quot;Open&quot;: {&quot;Enabled&quot;: True, &quot;PostFirstOpenOnly&quot;: False},
+            &quot;Click&quot;: {&quot;Enabled&quot;: True},
+            &quot;Bounce&quot;: {&quot;Enabled&quot;: True, &quot;IncludeContent&quot;: False},
+            &quot;SpamComplaint&quot;: {&quot;Enabled&quot;: True, &quot;IncludeContent&quot;: False},
+        },
+    )
+    print(f&quot;Created webhook ID: {wh.id}&quot;)
+    print(f&quot;URL:     {wh.url}&quot;)
+    print(f&quot;Opens:   {wh.triggers.open.enabled}&quot;)
+    print(f&quot;Bounces: {wh.triggers.bounce.enabled}&quot;)
+asyncio.run(main())
+</code></pre>
+<p>If you connect that webhook to a Slack notification or Jira ticket, your team receives automatic notifications. The data comes back as JSON objects, like this:</p>
+<pre><code>{
+  &quot;RecordType&quot;: &quot;Bounce&quot;,
+  &quot;MessageStream&quot;: &quot;outbound&quot;,
+  &quot;ID&quot;: 4323372036854775807,
+  &quot;Type&quot;: &quot;HardBounce&quot;,
+  &quot;TypeCode&quot;: 1,
+  &quot;Name&quot;: &quot;Hard bounce&quot;,
+  &quot;Tag&quot;: &quot;Test&quot;,
+  &quot;MessageID&quot;: &quot;883953f4-6105-42a2-a16a-77a8eac79483&quot;,
+  &quot;Metadata&quot; : {
+    &quot;a_key&quot; : &quot;a_value&quot;,
+    &quot;b_key&quot;: &quot;b_value&quot;
+   },
+  &quot;ServerID&quot;: 23,
+  &quot;Description&quot;: &quot;The server was unable to deliver your message (ex: unknown user, mailbox not found).&quot;,
+  &quot;Details&quot;: &quot;Test bounce details&quot;,
+  &quot;Email&quot;: &quot;john@example.com&quot;,
+  &quot;From&quot;: &quot;sender@example.com&quot;,
+  &quot;BouncedAt&quot;: &quot;2019-11-05T16:33:54.9070259Z&quot;,
+  &quot;DumpAvailable&quot;: true,
+  &quot;Inactive&quot;: true,
+  &quot;CanActivate&quot;: true,
+  &quot;Subject&quot;: &quot;Test subject&quot;,
+  &quot;Content&quot;: &quot;&lt;Full dump of bounce&gt;&quot;
+}
+</code></pre>
+<p>Populate data to a dashboard so you can see trends and details clearly.</p>
+<p>When you improve targeting and send better email, engagement improves. When engagement improves, so does deliverability.</p>
+<h3>Transactional and bulk mail: Keep them separate!</h3>
+<p>Businesses generally send two categories of email: <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/what-is-transactional-email-and-how-is-it-used">transactional</a> and bulk or broadcast.</p>
+<p>Transactional email is expected, urgent, and highly individualized. Bulk email, often used for marketing, is less time-sensitive, not triggered by user action, and is more likely to generate spam complaints.</p>
+<p>When these two categories share infrastructure, mailbox providers may begin classifying transactional messages as marketing traffic, which can lead to issues like delayed password resets, missing receipts, or undelivered onboarding messages.</p>
+<p>Separating traffic protects your most critical emails.</p>
+<p>It also prevents traffic jams and backlogs for your bulk mail, reducing friction and keeping costs down.</p>
+<h3>DIY solution? Batch API? Separate ESP? Or a better way?</h3>
+<p>To set up separate pipelines for your transactional email and bulk email, you have choices, but they’re not created equal, and won’t get you equal results.</p>
+<h4>Python built-ins won’t deliver</h4>
+<p>The first temptation for many Python developers is to DIY it. Python has a wealth of <a target="_blank" rel="noopener noreferrer" href="https://dev.to/extinctsion/send-bulk-emails-in-python-using-mail-senderpy-243o">built-in libraries</a> that you could use to cobble together your own solution.</p>
+<p>Remember that <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/guides/how-to-choose-transactional-email-provider">your ESP’s reputation</a> affects your deliverability, though — DIY solutions mean building your own reputation from scratch, plus handling rate limiting and bounce messages on your own. The process is time-consuming, buggy, and unreliable.</p>
+<h4>Batch sending has its own role</h4>
+<p>Some ESPs offer <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-api/batch-emails">batch sending</a> from their email APIs. While it’s possible to send one-to-many email using batch APIs, sending true bulk mail this way has drawbacks:</p>
+<ul>
+<li>Need to fully define every message separately</li>
+<li>Repeated uploads of duplicate content</li>
+<li>Very large payload sizes</li>
+<li>More data travels across the network</li>
+<li>Senders often need manual throttling logic</li>
+</ul>
+<p>Batch APIs work well when messages differ substantially between recipients, but they become inefficient at scale, especially when you send mostly one type of content, like a newsletter.</p>
+<h4>Avoid the headache of two ESPs</h4>
+<p>Perhaps you already use an ESP for your transactional mail that you’re happy with. But if that ESP doesn’t fully support bulk messaging, you’re short-changing your own email marketing efforts.</p>
+<p>Among the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/transactional-email-providers">top transactional email API providers</a>, most don’t offer a robust bulk email service and can’t guarantee bulk mail will stay separate from transactional mail.</p>
+<p>Still, adding a second ESP — with a new API, a new dashboard, and new credentials — might not appeal to you. The options for third-party bulk email solutions tend to fall at the two extremes, with beginner-friendly options like MailChimp on one end, and bare-bones services like Amazon SES on the other.</p>
+<p>Most of us need something in the middle, without a lot of heavy lifting. If you want to automate your bulk email without upending your existing transactional mail service, Postmark offers a unique value proposition.</p>
+<h3>The Easy Fix: Postmark’s Bulk API</h3>
+<p>Postmark offers two distinct advantages for Python developers who need bulk email support.</p>
+<p>Instead of redefining the message repeatedly, with <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bulk-email">Postmark’s Bulk API</a>, you:</p>
+<ul>
+<li>Define the message content once</li>
+<li>Pass recipient-specific variables separately</li>
+<li>Let Postmark compile the individual messages</li>
+</ul>
+<p>This creates:</p>
+<ul>
+<li>Smaller payloads</li>
+<li>Faster uploads</li>
+<li>Cleaner application code</li>
+<li>Better scalability</li>
+<li>Reduced network overhead</li>
+</ul>
+<p>The Bulk API also automatically optimizes sending speed.</p>
+<p>Mailbox providers can react negatively when they receive too much email too quickly. Intelligent throttling helps maximize inbox placement, saving devs the effort of building complex delivery-pacing systems.</p>
+<h4>Integrating the Python Bulk API is just like using Postmark for transactional mail</h4>
+<p>Postmark offers something unique among email APIs — full support for bulk email with the same tools you use to automate transactional email.</p>
+<p><strong>Note: The Bulk API ( /email/bulk ) isn't enabled by default.  Postmark requires you to contact support to activate it on your account first, separate from normal transactional/batch sending. If you haven't done that, this code will fail with an error even once fixed.</strong></p>
+<p>Installing the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/updates/python-sdk-now-available">Python SDK</a> in your application lets you manage mass marketing emails and critical transactional mail with a single set of parameters, data sources, and credentials.</p>
+<p>Postmark provides consistent <a target="_blank" rel="noopener noreferrer" href="https://github.com/ActiveCampaign/postmark-python/wiki/Email-Sending">model definitions and methods</a>, then handles the separation of concerns behind the scenes. This best-of-both-worlds scenario gives you top-quality professional email management and familiar, straightforward implementation:</p>
+<pre><code>import asyncio
+import postmark
+from postmark.models.outbound import BulkEmail, BulkRecipient
+
+async def main():
+    async with postmark.ServerClient(&quot;YOUR_SERVER_TOKEN&quot;) as client:
+        response = await client.outbound.send_bulk(
+            BulkEmail(
+                sender=&quot;you@example.com&quot;,
+                subject=&quot;Hello {{FirstName}}, We've got news!&quot;,
+                html_body=&quot;&lt;p&gt;Hi {{FirstName}}, We've loved having you as a customer since {{CustomerSince}}. As you know, we're always evolving! Read on for more news!&lt;/p&gt;&quot;,
+                text_body=&quot;Hi {{FirstName}}, We've loved having you as a customer since {{CustomerSince}}. As you know, we're always evolving! Read on for more news!&quot;,
+                message_stream=&quot;broadcast&quot;,
+                messages=[
+                    BulkRecipient(
+                        to=&quot;alice@example.com&quot;,
+                        template_model={&quot;FirstName&quot;: &quot;Alice&quot;, &quot;CustomerSince&quot;: &quot;2021&quot;},
+                    ),
+                    BulkRecipient(
+                        to=&quot;bob@example.com&quot;,
+                        template_model={&quot;FirstName&quot;: &quot;Bob&quot;, &quot;CustomerSince&quot;: &quot;2024&quot;},
+                    ),
+                ],
+            )
+        )
+        print(f&quot;Bulk request ID: {response.id}  Status: {response.status}&quot;)
+
+        status = await client.outbound.get_bulk_status(response.id)
+        print(f&quot;{status.percentage_completed:.0f}% of {status.total_messages} messages sent&quot;)
+
+asyncio.run(main())
+</code></pre>
+<p>You can easily send a personalized email to thousands of recipients without worrying about rate limiting or throttling, and get clear, detailed information about message delivery.</p>
+<p>If you’re sending newsletters, product announcements, platform notifications, or other large-scale campaigns, the Postmark Bulk API is an ideal fit. If you already use Postmark for transactional mail, you don’t even need to install any new tools.</p>
+<p>If you’re still not sure about the best option, take the <a target="_blank" rel="noopener noreferrer" href="https://form.typeform.com/to/MWIUFyBX?typeform-source=wildbit.typeform.com">Transactional vs Broadcast Message Streams quiz</a> to find out what we recommend for your specific needs.</p>
+<h3>A good bulk email API controls key variables so you can grow</h3>
+<p>A lot of bulk email advice ultimately comes down to three simple principles:</p>
+<ul>
+<li><strong>Follow the rules</strong>: Adhere to DMARC requirements, GDPR, and CAN-SPAM, and unsubscribe policies.</li>
+<li><strong>Avoid behavior that looks spammy:</strong>Maintain clean lists, respect subscriber preferences, and send only high-quality email.</li>
+<li><strong>Use infrastructure specially designed for bulk mail deliverability</strong>: The easiest way to do that is to choose an ESP that matches your needs.</li>
+</ul>
+<p>You probably already know about the first two. The third principle could be the most important variable, though, and it’s not one you can take on alone.</p>
+<p>The <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bulk-email">Postmark Bulk API</a> gives teams a scalable way to manage both transactional and bulk email from one platform while keeping the infrastructure properly separated. Using the Postmark Python SDK gives you quick access to all this functionality in a single package.</p>
+<p>By defining content once and letting Postmark automatically optimize delivery speed, teams can send large-scale campaigns more efficiently without sacrificing deliverability.</p>
+<p>Postmark has <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/podcast/why-emails-bounce-and-how-to-handle-them-responsibly">focused on deliverability</a> for years. Our reputation depends on our ability to keep protecting yours. For <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/send-email/python">Python developers</a>, there’s never been a better time to make us part of your email team.</p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered&amp;title=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Sending%20bulk%20email%20in%20Python%3F%20Prioritize%20practices%20that%20get%20your%20mail%20delivered&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fsending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered">Email</a></li>
+</ul>
+<h4>Greg Svoboda</h4></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/sending-bulk-email-in-python-prioritize-practices-that-get-your-mail-delivered" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="2247486016.html">← 查看外链的几种方式</a><a href="2247486026.html" style="text-align:right">Gmail 实现域名邮箱发邮件 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

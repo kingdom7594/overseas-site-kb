@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide · 网站出海知识库</title>
+<meta name="description" content="🎙️ How I AI：GPT-6.3 Astra 评测 + Metaview 如何实现全公司 90% AI 采用——Claire 用 72 小时实测 GPT-6.3 Astra 和 Codex Persistent Mode，并介绍 Metaview 全员 AI 采用。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide</h1>
+<p class="zh-title">🎙️ How I AI：GPT-6.3 Astra 评测 + Metaview 如何实现全公司 90% AI 采用</p>
+<div class="meta"><time>2026-12-14</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Lenny&#x27;s Newsletter」 · 产品与增长</span></div>
+<div class="tags"><span class="tag">增长/案例</span><span class="tag">B2B/SaaS</span><span class="tag">产品与定价</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>Claire 用 72 小时实测 GPT-6.3 Astra 和 Codex Persistent Mode，并介绍 Metaview 全员 AI 采用。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Lenny&#x27;s Newsletter），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>🎙️ How I AI：GPT-6.3 Astra 评测 + Metaview 如何实现全公司 90% AI 采用——Claire 用 72 小时实测 GPT-6.3 Astra 和 Codex Persistent Mode，并介绍 Metaview 全员 AI 采用。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Codex Persistent Mode fixes one of GPT-6.2’s most frustrating limitations. Claire’s biggest complaint with GPT-6.2 was t…</li><li>AI can now clean up the technical debt created by fast prototyping. Across ChatPRD, cxo.dev, and JibJob, Claire removed…</li><li>GPT-6.3 Astra is an exceptional engineer and a poor product strategist. Claire found that its efficiency sometimes came…</li><li>Persistent Mode needs to be turned off for simple tasks, and side chats matter when it stays on. It is useful for reprod…</li><li>Persistent Mode combined with computer use creates a powerful QA loop. While reviewing a large ChatPRD cleanup, Claire a…</li><li>Painterly 3D scenes and animated shorts can now be built largely in code. Claire used Blender Grease Pencil and a custom…</li><li>The biggest creative bottleneck is often vocabulary, not intelligence. A few unfamiliar words about a custom CPU rendere…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><h4>I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.</h4>
+<p>Listen now on <strong>YouTube • Spotify • Apple Podcasts</strong></p>
+<p>&gt; Brought to you by: WorkOS —Make your app enterprise-ready, with SSO, SCIM, RBAC, and more Vanta —Automate compliance and simplify security</p>
+<p>In this solo episode, Claire puts GPT-6.3 Astra and Codex Persistent Mode through 72 hours of real work, from an overnight code cleanup involving 70 subagents to front-end QA, accounting, stock research, and animated 3D scenes. She shares where Astra opens up new creative possibilities, where it loses the plot, and why she’s back on Codex.</p>
+<h5>Biggest takeaways:</h5>
+<ul>
+<li><strong>Codex Persistent Mode fixes one of GPT-6.2’s most frustrating limitations.</strong> Claire’s biggest complaint with GPT-6.2 was that it gave up too early. Persistent Mode gives Codex a multi-hour or overnight time horizon and, paired with GPT-6.3 Astra’s improved token efficiency, lets her hand off much larger problems before bed.</li>
+<li><strong>AI can now clean up the technical debt created by fast prototyping.</strong> Across ChatPRD, cxo.dev, and JibJob, Claire removed nearly 250,000 lines of code, including tests, documentation, libraries, and old UI components. In one overnight run, 70 subagents removed 117,000 lines, added 64,000, centralized duplicated logic, and kept 8,000 tests passing.</li>
+<li><strong>GPT-6.3 Astra is an exceptional engineer and a poor product strategist.</strong> Claire found that its efficiency sometimes came at the expense of complete thinking, especially during long autonomous runs. She trusts Astra to execute a well-defined specification, but not to decide what product should be built.</li>
+<li><strong>Persistent Mode needs to be turned off for simple tasks, and side chats matter when it stays on.</strong> It is useful for reproducing bugs, code review, and frame-by-frame video inspection, but it can wildly overwork a basic request. In long threads, side chats also let Claire ask questions or create skills without losing context to compaction.</li>
+<li><strong>Persistent Mode combined with computer use creates a powerful QA loop.</strong> While reviewing a large ChatPRD cleanup, Claire asked Codex to test the preview environment. It spent nearly two hours working through the app, checking the front end, finding bugs, and verifying that the first pull request was safe to merge.</li>
+<li><strong>Painterly 3D scenes and animated shorts can now be built largely in code.</strong> Claire used Blender Grease Pencil and a custom C++ CPU renderer to push Astra beyond the usual space shooters and race cars. The model still struggles with human anatomy, but once a visual style is encoded into a skill, it can be reused across new ideas.</li>
+<li><strong>The biggest creative bottleneck is often vocabulary, not intelligence.</strong> A few unfamiliar words about a custom CPU renderer produced a dramatically different result from Claire’s usual Blender prompts. Repeated use also exposes Astra’s creative defaults, including “Every…” openings, unexpected octopuses and lighthouses, and oversize capital letters.</li>
+<li><strong>GPT-6.3 Astra is Claire’s “fun” model and a genuine creative unlock.</strong> She still uses Claude Code for certain animations and Gemini with Antigravity for short-form video edits, but Astra helps bridge the gap between the games, films, and software people imagine and what they can actually build.</li>
+</ul>
+<h5>Detailed workflow walkthroughs from this episode:</h5>
+<p>↳ Automate Front-End QA Testing for a Preview Deployment Using an AI Agent: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent">https://www.chatprd.ai/how-i-ai/workflows/automate-front-end-qa-testing-for-a-preview-deployment-using-an-ai-agent</a><br />
+↳ Create Interactive, Painterly Animations Using AI and Blender: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/how-i-ai/workflows/create-interactive-painterly-animations-using-ai-and-blender">https://www.chatprd.ai/how-i-ai/workflows/create-interactive-painterly-animations-using-ai-and-blender</a></p>
+<h4>How Metaview Hit 90% AI Adoption Company-Wide | Nick Mayhew</h4>
+<p>Listen now on <strong>YouTube • Spotify • Apple Podcasts</strong></p>
+<p>&gt; Brought to you by: WorkOS —Make your app enterprise-ready, with SSO, SCIM, RBAC, and more Auros —The human network behind AI</p>
+<p>Metaview went from less than 20% to nearly 90% weekly AI adoption in under a year. In this episode, Member of Product Staff <strong>Nick Mayhew</strong> walks through how the company’s ops and finance teams used Claude Code and an MCP to turn a spreadsheet into a live analytics system, then shows Rook, Metaview’s internal Slack coding agent, which has helped merge more than 1,600 PRs. He also shares what building these systems taught Metaview about hands-on adoption, agent design, and controlling costs.</p>
+<h5>Biggest takeaways:</h5>
+<ul>
+<li><strong>The useful metric is not how many people have an AI license but what they do with it.</strong> Nick’s system tracks usage by person, department, product, and tool, revealing patterns a license report would miss. It even showed UK SDRs shipping code.</li>
+<li><strong>Non-engineers understand more about data than they realize.</strong> Metaview’s operations and finance teams built the analytics warehouse with Claude Code despite having no SQL background. People who build financial models already understand clean schemas and sources of truth. Claude Code gives them a new interface for that knowledge.</li>
+<li><strong>Spreadsheets fail when their hidden context lives with one person.</strong> Metaview replaced a master spreadsheet full of undocumented patches and joins with a database connected through an MCP. Now anyone can ask questions and get answers without relying on a single data expert.</li>
+<li><strong>Better models can create sudden adoption spikes.</strong> Metaview’s usage jumped after the release of Opus 5.5 because the agents immediately became more capable. Nick’s lesson is to avoid over-engineering the surrounding system and let model improvements compound the returns on that investment.</li>
+<li><strong>Building an internal coding agent is also a product education program.</strong> Metaview’s Slack agent, Rook, has helped merge more than 1,600 pull requests across 3,500 sessions. The lessons Nick learned in the process now shape the recruiting agents Metaview sells to customers.</li>
+<li><strong>2027 may be the year of optimizing agent costs.</strong> Nick expects companies to adopt frontier models first, see the bill, and then route simpler tasks to cheaper alternatives. Metaview is already considering who controls model selection and whether employees should be able to cap their own spending.</li>
+<li><strong>High adoption makes the remaining non-users visible.</strong> Metaview has reached 88% weekly AI adoption, and the remaining 12% are mostly people on leave. Tracking usage makes it possible to identify who is getting value and who needs a different kind of support.</li>
+<li><strong>Agents remove the friction that keeps people from doing what they enjoy.</strong> Nick started writing more because Opus 5.5 made the blank page less intimidating, and he played more piano after an AI shopping agent handled the hassle of finding sheet music. Remove the annoying step before an activity, and people do more of it.</li>
+</ul>
+<h5>Detailed workflow walkthroughs from this episode:</h5>
+<p>↳ Query Your Company’s AI Adoption Data Using a Custom Claude Connector: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/how-i-ai/workflows/query-your-company-s-ai-adoption-data-using-a-custom-claude-connector">https://www.chatprd.ai/how-i-ai/workflows/query-your-company-s-ai-adoption-data-using-a-custom-claude-connector</a><br />
+↳ Use a Slack Agent for Automated Meeting Preparation: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/how-i-ai/workflows/use-a-slack-agent-for-automated-meeting-preparation">https://www.chatprd.ai/how-i-ai/workflows/use-a-slack-agent-for-automated-meeting-preparation</a></p>
+<p>If you’re enjoying these episodes, reply and let me know what you’d love to learn more about: AI workflows, hiring, growth, product strategy—anything.</p>
+<p>Catch you next week,<br />
+Lenny</p>
+<p><em>P.S. Want every new episode delivered the moment it drops? Hit “Follow” on your favorite podcast app.</em></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a><a class="rel" href="s9-agentaos.ai.html"><span>第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%</span><time>2026-12-25</time></a><a class="rel" href="s9-autoreels.co.html"><span>第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%</span><time>2026-12-25</time></a><a class="rel" href="s9-immo1.io.html"><span>第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%</span><time>2026-12-25</time></a></div>
+<div class="pager"><a href="s19-play-store-keyword-research.html">← Play Store keyword research in 2026: best practices to skyrocket app visibility</a><a href="s9-hooked.so.html" style="text-align:right">第 31 期，一个人做的 Hooked，2026 年 11 月真实收款 7,374 美元，比 3 个月前涨了 222% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

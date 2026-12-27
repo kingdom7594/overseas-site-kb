@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Google 搜索与 SEO：原理、AI 搜索和效果衡量 · 网站出海知识库</title>
+<meta name="description" content="这篇按 Google 官方文档，把网页从被抓取到出现在搜索结果里的过程、2026 年 AI 搜索带来的变化，以及怎样衡量 SEO 对询盘的影响串成一条线。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Google 搜索与 SEO：原理、AI 搜索和效果衡量</h1>
+
+<div class="meta"><time>2026-11-25</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>这篇按 Google 官方文档，把网页从被抓取到出现在搜索结果里的过程、2026 年 AI 搜索带来的变化，以及怎样衡量 SEO 对询盘的影响串成一条线。</p></div>
+<div class="box"><h2>要点</h2><ul><li>为 AI 准备 llms.txt 之类的专用文件或特殊标记。Google 搜索不使用它们；为别的服务维护这类文件也无妨，对在 Google 的表现没有帮助也没有损害。</li><li>为了让 AI 理解，把内容切成碎块。Google 的系统能理解一页里的多个主题。</li><li>在网上制造不真实的品牌提及。</li><li>为每一种可能的搜索说法单独写内容。如果主要目的是操纵排名或 AI 回答，这样做违反 Google 的规模化内容滥用政策。</li><li>引用情况：用一组固定查询定期抽查，记下日期、地区、语言、查询、回答和来源网址。AI 回答随时间和环境变化，一次截图代表不了整体。</li><li>业务结果：GA4、访问日志、CRM，以及客户自己填写的获知渠道。</li><li>6 月 3 日：Search Console 推出生成式 AI 效果报告，8 月 31 日起覆盖全球所有网站。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这篇按 Google 官方文档，把网页从被抓取到出现在搜索结果里的过程、2026 年 AI 搜索带来的变化，以及怎样衡量 SEO 对询盘的影响串成一条线。事实截至 2026 年 11 月 25 日，来源列在文末；流程图是简化模型；文中的工厂、关键词和业务数字都是虚构示例。</p>
+<p>例子统一用一家做不锈钢法兰的外贸工厂。想先看不带术语的版本，可以读<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-in-plain-language/">搜索引擎优化到底怎么做？</a>；这篇更偏官方机制和测量方法。</p>
+<h3>一、搜索引擎在替谁做选择</h3>
+<p>一位美国采购员要买不锈钢法兰。他在 Google 上搜索，想找的是规格对得上、质量可靠、能按期供货的产品和供应商。Google 想给他有用、可靠的结果；工厂想要询盘和订单。三方的目标有重叠，但不相同。如果工厂的网站恰好提供了采购员要的信息，Google 又能发现、理解并推荐它，双方才有机会联系上。</p>
+<p><strong>SEO 是让有用的信息更容易被搜索引擎发现、理解，并被用户用上。</strong></p>
+<p>排名只是中间结果。曝光、访问、询盘、订单是四个阶段，前一个数字好看，后一个不一定跟着来。</p>
+<h3>二、Google 怎样找到并挑选网页</h3>
+<p>Google 不会等你按下回车才去访问整个互联网。它持续发现和读取网页，整理成索引；搜索发生时，再从索引里挑出结果。<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/fundamentals/how-search-works">官方文档</a>把这个过程分成抓取、编入索引、呈现搜索结果三段。</p>
+<p>排查问题时三段不够细，可以拆成六步，每一步单独验证：</p>
+<p>| 阶段 | 做什么 | 怎么验证 |<br />
+| 发现 | 知道网址存在 | 有无内链、是否在站点地图 |<br />
+| 抓取 | 拿到网页 | 状态码、robots.txt |<br />
+| 渲染 | 执行脚本，读出内容 | 网址检查的实时测试截图 |<br />
+| 索引 | 收录，选定代表网址 | 网址检查的索引状态 |<br />
+| 排名 | 针对查询挑选结果 | 真实搜索结果 |<br />
+| 呈现 | 决定展示形式 | 链接、图片或 AI 回答来源 |</p>
+<p>每一步都可能失败：提交站点地图不等于会被抓取，抓取不等于会被索引，索引也不等于会有曝光。页面没有流量时，先找出断在哪一步，再决定做什么。网页还没被索引，讨论它的点击率就没有意义。</p>
+<h4>为什么是这个网页</h4>
+<p>图里的三个页面是虚构示例。对搜「316 stainless steel flange supplier」的采购员，只写「高品质、价格优惠」的 A 和反复堆产品名的 B 都帮不上忙；C 给了尺寸、材质、检测、交期和询价入口，能让他往下走。</p>
+<p>Google 的系统做的是类似的判断：查询背后想做什么，网页与之是否相关，内容是否可靠、好用，再加上地区、语言、时间等情境。Google 没有公布能让站长算出名次的权重表，所以这张图只能说明 C 更有机会，推不出 C 一定排第一。</p>
+<h4>算法为什么一直在改</h4>
+<p>网页、需求和竞争者都在变，几年前最合适的结果今天未必还是。核心更新是对排名系统的大范围调整，排名下降不等于网站受了处罚。Google 请外部的搜索质量评估员给结果打分，用来衡量改动效果；按<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/search/howsearchworks/how-search-works/rigorous-testing/">官方说法</a>，这些评分不直接影响排名。</p>
+<p>写作时，2026 年 11 月核心更新已于 11 月 24 日推出完毕。同一天 Google 预告了 12 月核心更新，内容是改进系统对相关内容（包括较长、较复杂的问题）的理解和排序，以及给开启了个性化的用户改进个性化结果。12 月这次在写作时还没开始，进度以 <a target="_blank" rel="noopener noreferrer" href="https://status.search.google.com/">Search Status Dashboard</a> 为准。</p>
+<h3>三、日常工作按什么顺序做</h3>
+<p>这七层是一个工作顺序框架，不对应 Google 的排名因素：下层没做好，上层的投入多半白费。站内每一层都有更详细的文章，这里只讲要点和最常见的坑。</p>
+<h4>1. 从真实需求出发</h4>
+<p>关键词是需求留下的线索。同一种产品，搜索的说法不同，想做的事也不同（虚构示例，不是实测搜索量）：</p>
+<p>| 搜索表达 | 想做什么 | 适合的页面 |<br />
+| what is a flange | 认识产品 | 知识介绍 |<br />
+| 304 vs 316 flange | 比较材质 | 选型指南 |<br />
+| flange dimensions chart | 查尺寸 | 参数表 |<br />
+| ANSI B16.5 flange | 确认标准 | 标准与产品页 |<br />
+| flange manufacturer | 找厂家 | 企业与系列页 |<br />
+| custom flange supplier | 找定制 | 定制服务页 |</p>
+<p>实际选题从销售反复被问到的问题开始，再用 Search Console 里的搜索词、目标市场和真实搜索结果核对。含义相近的查询由一个页面覆盖即可，不必一词一页。</p>
+<h4>2. 让网页进得了索引</h4>
+<p>技术 SEO 处理网页进入搜索系统的障碍：状态码、robots.txt、noindex、站点地图、规范网址（canonical）、要靠脚本才显示的内容、内部链接和移动端可用性。</p>
+<p>最直接的工具是 <a target="_blank" rel="noopener noreferrer" href="https://search.google.com/search-console/">Search Console</a> 的网址检查。输入重要产品页的完整网址，看索引状态、是否允许索引、Google 选择的规范网址和上次抓取时间；再跑一次实时测试，看当前的 HTML 和渲染截图。</p>
+<p>有两处容易混。已编入索引的版本和实时测试的版本不是同一份，实时测试通过只说明此刻技术上可以抓取，不保证会被收录。robots.txt 管的是抓取，不能可靠地把网页移出索引；要用 noindex，就得让爬虫抓得到这个网页，才读得到这条指令。</p>
+<h4>3. 把网站结构理清</h4>
+<p>产品中心帮客户找产品，行业应用说明产品解决什么问题，技术资料帮助选型。尺寸表应该链到对应的产品，产品页也应该找得到适用的技术资料；描述准确的内部链接同时帮读者和搜索系统理解页面关系。工业品目录按结构分还是按用途分，<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/industrial-catalog-sku-pages/">这篇用一张报价单比较过两套做法</a>。</p>
+<p>已有网站不要为了网址好看大批改地址。确实要迁移，先列出旧网址到新网址的对照表和重定向计划。</p>
+<h4>4. 写别人写不出的内容</h4>
+<p>网上已经有大量通用定义和改写过的竞品介绍。写一页之前先回答：读者为什么需要这一页，而不是别处已有的那些？Google 的<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">生成式 AI 搜索优化指南</a>同样要求内容有自身价值，不要批量生产别处轻易就能找到的信息。</p>
+<p>工业品企业手里往往已经有这类素材，只是还没变成网页：规格书可以变成参数和选型表，检测记录可以变成质量控制说明，销售常被问的问题可以变成采购问答，经客户授权的反馈可以变成应用案例，工程师的经验可以写成技术指南，车间和发货现场可以拍成实拍图和视频。</p>
+<p>E-E-A-T 指经验（Experience）、专业性（Expertise）、权威性（Authoritativeness）和可信度（Trustworthiness）。它是 Google 描述内容质量的框架，没有一个能查到的独立分数。其中可信度最要紧：资料从哪来，凭什么可信，适用到哪为止。没有相应事实时先去收集证据，不要编资历、检测报告、客户案例或参数。AI 可以帮忙整理，替代不了事实来源。旧内容怎样变成负担，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-content-asset-technical-debt-lessons/">从几千次网站提交记录重看 SEO</a>。</p>
+<h4>5. 在站外有真实的声誉</h4>
+<p>值得做的站外工作包括行业媒体报道、真实经销商的介绍、展会名录、行业协会资料，以及有价值的内容被其他网站引用。外链不是越多越好，要看相关性、真实价值和是否符合 Google 的垃圾内容政策；不要买链接，也不要把第三方工具的 DA、DR 当成 Google 的内部评分。展开见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/link-building-evidence-risk/">外链建设：从链接价值、获取方式到风险控制</a>。</p>
+<h4>6. 让访客能完成下一步</h4>
+<p>采购员到了产品页，要能看懂产品、核对规格、判断这家企业靠不靠得住，再找到询价按钮、企业邮箱、即时通讯、电话或资料下载。在手机和电脑上各走一遍：表单能不能提交，邮件是否送达，销售看不看得到。按钮被点击不等于收到了询盘。有流量没询盘时怎么查，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/website-traffic-no-inquiries/">为什么网站有了流量，却没有人来咨询？</a></p>
+<p>Core Web Vitals（核心网页指标）衡量加载、响应和视觉稳定性。改善它们有价值，但性能分到 100 不会让网页排到第一。</p>
+<h4>7. 按证据迭代</h4>
+<p>每次优化写下对象、问题证据、预期变化、实施日期和观察指标。一次只改一组可控的东西；所有页面同时改，事后分不清哪一项起了作用。第八节的虚构案例按这个方式走了一遍。</p>
+<h3>四、AI 搜索改变了什么</h3>
+<p>传统搜索给出一组链接，由读者自己阅读、比较。生成式 AI 搜索（Google 的 AI 概览和 AI 模式）会检索多份资料，先组织出一段回答，再列出支持来源。两种形态在同一个结果页上并存。</p>
+<p>GEO（生成式引擎优化）指专门争取内容在 AI 搜索里被看到、被引用的工作。Google 在<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">生成式 AI 搜索优化指南</a>里的立场是：从 Google 搜索的角度看，为生成式 AI 搜索做优化就是为搜索体验做优化，仍然属于 SEO。要投入的还是那几样：可抓取、可索引的技术基础，可靠且独特的内容，清晰的页面组织，以及合适的图片和视频。真正变的是检索方式、呈现方式、点击行为和衡量方法。不限于 Google 的 GEO 讨论，站内有<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/geo-answer-engine-visibility/">答案引擎可见性</a>和<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/geo-training-vs-retrieval/">训练语料与检索引用</a>两篇。</p>
+<h4>复杂问题会被拆开</h4>
+<p>复杂问题可能被模型扩展成一组相关查询，分别检索后再汇总，Google 称为查询扇出（query fan-out）。指南举的例子是：用户问长满杂草的草坪怎么处理，扩展查询可能包括草坪用的除草剂、不用化学药剂除草、怎样预防杂草。下图用法兰选型画了同样的过程，是示意图，不是工程建议，也不代表 Google 的实际流程。</p>
+<p>一个页面不必回答整个复杂问题，把其中一部分答好，也可能成为来源之一。但被引用没有保证。</p>
+<h4>Google 说可以不做的事</h4>
+<p>同一份指南点名了几种对 Google 搜索没有用的做法：</p>
+<ul>
+<li>为 AI 准备 llms.txt 之类的专用文件或特殊标记。Google 搜索不使用它们；为别的服务维护这类文件也无妨，对在 Google 的表现没有帮助也没有损害。</li>
+<li>为了让 AI 理解，把内容切成碎块。Google 的系统能理解一页里的多个主题。</li>
+<li>在网上制造不真实的品牌提及。</li>
+<li>为每一种可能的搜索说法单独写内容。如果主要目的是操纵排名或 AI 回答，这样做违反 Google 的规模化内容滥用政策。</li>
+</ul>
+<p>结构化数据不是 AI 搜索的前提，也没有专门为它准备的 schema.org 标记；继续用它的理由是争取富媒体搜索结果。以上都只针对 Google 搜索，其他 AI 搜索平台以各自的文档为准。</p>
+<h4>被引用不等于有访问</h4>
+<p><a target="_blank" rel="noopener noreferrer" href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/">Pew Research Center 2025 年 7 月 22 日发表的研究</a>分析了 900 名美国成年人自愿分享的 2025 年 3 月浏览记录。出现 AI 概览的搜索页，有 8% 的访问点击了传统搜索结果；没有 AI 概览的，这个比例是 15%。在有概览的访问里，点击概览中来源链接的只占 1%。</p>
+<p>这是观察性研究。出现 AI 概览的查询和不出现的查询本来就不同，两组之差不能当成 AI 概览对某个网站点击量的因果影响。</p>
+<p>对商业网站，更值得投入的是读者必须到站才能用上的东西：真实数据、工具、完整规格，以及采购、定制、报价、售后这些业务能力。品牌被看到和客户转化，要分开衡量。</p>
+<h4>怎样观测</h4>
+<p>Search Console 现在有独立的<a target="_blank" rel="noopener noreferrer" href="https://support.google.com/webmasters/answer/16984139">生成式 AI 效果报告</a>，统计网站链接在 AI 概览和 AI 模式里的展示次数，可以按页面、国家、设备和日期查看。它只有展示次数，没有点击和查询词；这些展示已经算在总体效果报告里，两份报告不能相加。网站如果选择了不出现在 Google 搜索的 AI 功能里，报告也就没有数据。</p>
+<p>其余部分只能自己记：</p>
+<ul>
+<li>引用情况：用一组固定查询定期抽查，记下日期、地区、语言、查询、回答和来源网址。AI 回答随时间和环境变化，一次截图代表不了整体。</li>
+<li>业务结果：GA4、访问日志、CRM，以及客户自己填写的获知渠道。</li>
+</ul>
+<p>其他 AI 平台带来的访问，有时能从 HTTP Referer 认出来源，但这个字段经常缺失，不能把认不出来源的流量都算到 AI 头上。如果想限制内容在 Google 生成式 AI 中的用途，Google 11 月 24 日新增了一篇控制方式的说明，可以按自己的授权需要设置。</p>
+<h3>五、2026 年的官方变化</h3>
+<p>截至 11 月 25 日，和网站经营者直接相关的公告如下。预告的事项要等正式上线才算数。</p>
+<ul>
+<li>6 月 3 日：Search Console 推出生成式 AI 效果报告，8 月 31 日起覆盖全球所有网站。</li>
+<li>9 月 24 日：效果报告加入网页多模态搜索的数据，覆盖 Lens、Android 的圈定即搜、向 Google 搜索上传图片和 Chrome 右键搜图。</li>
+<li>11 月 12 日：新增文档，说明怎样用 HTTP Referer 识别来自 Google 搜索的流量。</li>
+<li>11 月 16 日：Search Analytics API 加入品牌查询分类、网页多模态数据，以及在一次请求里按多个国家或设备筛选。</li>
+<li>11 月 24 日：文档新增排名专区，以及生成式 AI 内容控制、来源引用两篇说明；11 月核心更新推出完毕，同时预告 12 月核心更新。</li>
+</ul>
+<p>API 的品牌查询分类只对符合条件的资源开放，其他资源的返回结果里一行数据都没有。自动报表要把没有数据、没有权限、不满足条件和真的是零分开处理，缺失不能写成 0。</p>
+<h3>六、怎样衡量对业务的影响</h3>
+<p>四套数据各管一段。<a target="_blank" rel="noopener noreferrer" href="https://search.google.com/search-console/">Search Console</a> 回答 Google 怎样发现、展示这个网站，用户点了什么；<a target="_blank" rel="noopener noreferrer" href="https://analytics.google.com/">Google Analytics</a> 回答访客到站后做了什么；<a target="_blank" rel="noopener noreferrer" href="https://trends.google.com/">Google Trends</a> 回答市场的搜索兴趣怎样变化，它给的是相对值，不是搜索量；CRM 或业务记录回答询盘是否真实、有效、最后有没有成交。</p>
+<p>Search Console 的点击数和 GA4 的会话数本来就对不上：两者的计数方式、时区、数据处理和归因都不一样，<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console">Google 有专门的说明</a>。</p>
+<p>常用指标和最容易看错的地方：</p>
+<p>| 指标 | 怎么算 | 容易看错的地方 |<br />
+| 重要页面收录率 | 已收录 ÷ 应收录 | 分母只算该索引的业务页 |<br />
+| CTR | 点击 ÷ 曝光 | 新词排名低时会拉低 |<br />
+| 平均位置 | 有曝光时的平均 | 不是固定名次，要分维度看 |<br />
+| 非品牌搜索 | 去掉品牌词的表现 | 品牌分类不是人人可用 |<br />
+| AI 搜索展示 | GSC 生成式 AI 报告 | 已含在总体报告里 |<br />
+| 有效询盘率 | 有效 ÷ 收到的询盘 | 「有效」先和销售定口径 |</p>
+<p>平均位置为什么会骗人，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/search-console-one-impression-ranking/">排名第 3，却只有 1 次曝光</a>；哪些数字值得进月报，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-monthly-report-metric-cuts/">SEO 月报砍指标</a>。</p>
+<h4>自己调一下增长模型</h4>
+<p>SEO 业务增长模拟器 · 虚构参数</p>
+<p>月搜索曝光：20000</p>
+<p>搜索点击率：3%</p>
+<p>访问询盘转化率：2%</p>
+<p>有效询盘率：50%</p>
+<p>有效询盘成交率：20%</p>
+<p>预计搜索点击 600 次 · 询盘 12.0 个 · 有效询盘 6.0 个 · 订单 1.20 笔<br />
+订单是初始参数的 1.00 倍</p>
+<p>公式：点击 = 曝光 × 点击率；询盘 = 点击 × 访问询盘转化率；有效询盘 = 询盘 × 有效询盘率；订单 = 有效询盘 × 成交率。默认参数（20,000 次曝光、3% 点击率、2% 询盘转化率、50% 有效询盘率、20% 成交率）得出 600 次点击、12 个询盘、6 个有效询盘和 1.2 笔订单。这些参数都是虚构的，不是行业平均；订单出现小数，是因为它是期望值。</p>
+<p>拖动任意一个滑块就会发现：订单是五个数连乘出来的，哪一环提高一半，订单都提高一半。各环节的区别不在算术，而在改善的难度和成本。把点击率从 3% 提到 4.5% 可能要改写一批标题和摘要，把询盘转化率从 2% 提到 3% 也许只需要修好一个提交失败的表单。先找改起来最便宜的那一环。</p>
+<p>模型假设一次点击就是一次访问，忽略重复访问、跨月成交和归因损失。真实分析要用实际的访问和销售数据。</p>
+<h3>七、数据变了，先查哪里</h3>
+<p>四组曲线是虚构的教学示意，形状只提示排查方向，不能单凭形状认定原因。</p>
+<p>| 现象 | 可能原因 | 下一步 |<br />
+| 曝光升、点击不变 | 新词位置低、意图或结果样式变化 | 分页面、查询、设备查 CTR，看实际结果页 |<br />
+| 曝光和点击都降 | 网站故障、索引、需求或竞争变化 | 查技术状态、改动记录、市场趋势 |<br />
+| 访问升、询盘不变 | 来的人不对、信任不足或表单问题 | 分落地页和来源，完整走一遍询价 |<br />
+| 访问降、有效询盘升 | 流量构成变化或统计口径变动 | 先核实有效询盘口径，再评估投入 |</p>
+<p>不要只看全站平均。按产品系列和查询意图分组看长期变化；有条件时对照去年同期或没改动过的页面，排除季节、市场和算法更新的干扰。</p>
+<p>核心更新推出完毕后，Google 建议至少等满一周再分析，拿更新后的一周和更新开始前的一周比。小幅排名波动不值得为此改写全站；网站故障则要马上查，不必等。完整的排查顺序见 <a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-foundations-diagnosis-framework/">SEO 基础：从抓取、索引到转化的诊断框架</a>，询盘这一端见 <a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/b2b-inquiry-four-layer-diagnosis/">B2B 外贸站询盘少，应该先查哪一层？</a></p>
+<h3>八、虚构案例：一个法兰系列的增长实验</h3>
+<p>一家虚构的工业品企业，选不锈钢法兰系列做第一轮优化。下面的数字都是虚构示例，不能用来评价行业水平。</p>
+<h4>基线</h4>
+<p>先记下目标产品系列过去 28 天的数据：</p>
+<p>| 指标 | 虚构基线 |<br />
+| 目标产品页 | 12 |<br />
+| 已收录产品页 | 9 |<br />
+| 搜索曝光 | 12,000 |<br />
+| 搜索点击 | 240 |<br />
+| CTR | 2% |<br />
+| 自然搜索访问 | 220 |<br />
+| 真实询盘 | 4 |<br />
+| 有效询盘 | 2 |</p>
+<h4>假设</h4>
+<p>现有产品页可能缺少材质、尺寸、压力等级和应用资料，搜索需求覆盖不全，采购员也难以选型。补上经过核实的产品信息，同时修好重要页面的发现和索引问题，再看相关曝光、访问和有效询盘有没有改善。动手前先看现有页面、真实搜索结果和业务数据，确认这个假设站得住。</p>
+<h4>实施清单</h4>
+<p>执行清单（只在本次阅读内勾选）</p>
+<p>记录优化前的 GSC、GA4 与 CRM 数据</p>
+<p>检查抓取、索引及规范网址</p>
+<p>收集销售与工程师提供的真实资料</p>
+<p>分析目标搜索结果及采购需求</p>
+<p>完善规格、图片、应用说明与内部链接</p>
+<p>检查标题、摘要及移动端体验</p>
+<p>测试表单、邮箱与询盘接收</p>
+<p>验证分析事件，记录修改日期</p>
+<p>每周观察目标页面与相关搜索词</p>
+<p>完成阶段复盘，确定下一轮优化</p>
+<p>不需要每天发文章。每次改动记下网址、改动前后、原因、日期和验证证据。</p>
+<h4>追踪真实询盘</h4>
+<p>| 事件名 | 触发条件 | 来源 |<br />
+| click_email | 点击企业邮箱 | 自定义 |<br />
+| click_phone | 点击电话号码 | 自定义 |<br />
+| click_whatsapp | 点击即时通讯 | 自定义 |<br />
+| quote_form_start | 开始填写询价 | 自定义 |<br />
+| generate_lead | 系统收到真实询盘 | GA4 推荐 |<br />
+| qualify_lead | 销售确认有效 | GA4 推荐 |<br />
+| close_convert_lead | 商机成交 | GA4 推荐 |</p>
+<p>这些事件都要自己配置才会有。上线前真实提交一次表单，确认服务器收到、邮件送达、分析事件只触发一次。邮箱和电话的点击不算询盘。去重尽量用 CRM 里的线索编号，不要把邮箱、电话这类能识别个人的信息传进分析平台。</p>
+<h4>观察节奏</h4>
+<p>第 0 天定基线、目标和追踪；第 1 周实施，确认改动已生效；第 2 周看抓取和索引；第 3–4 周看相关曝光、点击和访问；第 2–3 个月评估有效询盘，决定要不要继续投入。这是建议的观察节奏，不是 Google 的抓取周期，也不是 SEO 见效的时限。样本少就延长观察，不拿一次波动证明因果；条件允许时选一个相似但没改动的系列做对照，并记下同期的其他营销活动和网站改动。</p>
+<h3>九、可以放下的说法</h3>
+<p>| 常见说法 | 更合理的理解 |<br />
+| 每篇必须 2,000 字 | 长度取决于需求 |<br />
+| 关键词密度有固定比例 | 自然、准确地表达 |<br />
+| 每天更新就能排名 | 信息变了才值得更新 |<br />
+| 老域名一定有优势 | 不保证 |<br />
+| 性能满分就排第一 | 速度只是体验的一部分 |<br />
+| 提交站点地图就会收录 | 只是帮助发现 |<br />
+| AI 写的内容一定受罚 | 看质量和是否滥用 |<br />
+| E-E-A-T 有独立评分 | 它是理解质量的框架 |<br />
+| GEO 会取代 SEO | 在 Google 搜索里两者是同一套基础 |</p>
+<h3>边界</h3>
+<ul>
+<li>流程图和七层模型是根据公开资料做的归纳，不是 Google 的内部实现或排名公式。</li>
+<li>法兰企业、关键词示例、模拟器参数、诊断曲线和案例数字都是虚构示例，没有使用任何真实客户数据。</li>
+<li>2026 年的变化截至 11 月 25 日。之后的变化看 <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs">Search Central 文档</a>、<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/updates">文档更新记录</a>、<a target="_blank" rel="noopener noreferrer" href="https://status.search.google.com/">Search Status Dashboard</a> 和 <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog">Search Central 博客</a>。读到一条新变化，先问四件事：改了什么，影响哪类网站，影不影响自己的业务，怎样验证。第三方工具和行业讨论可以提供线索，判断要回到原始来源和自己的站点数据。</li>
+</ul>
+<p>写作说明：GPT-6.2 调研、起草初稿并绘图；Claude Opus 5.5 核对来源，改写正文与模拟器。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://eigentime.org/zh/blog/google-search-seo-growth-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s13-979.html.html"><span>Web出海之善用变体词和GPT</span><time>2026-12-26</time></a><a class="rel" href="s10-red-ocean-is-demand-blue-ocean-is-phrasing.html"><span>红海的是需求，蓝海的是说法</span><time>2026-12-26</time></a><a class="rel" href="s10-new-site-rise-and-collapse.html"><span>新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则</span><time>2026-12-26</time></a><a class="rel" href="s7-google-traffic-drop-diagnosis.html"><span>网站流量突然下跌怎么查：处罚、算法还是故障</span><time>2026-12-25</time></a><a class="rel" href="s7-keyword-cannibalization-gsc.html"><span>博客流量涨了却没订单：用 GSC 排查关键词蚕食</span><time>2026-12-25</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a></div>
+<div class="pager"><a href="s15-how-google-gets-information.html">← How Does Google Get Its Information? 7 Ways (2026)</a><a href="s15-ai-sentiment-analysis.html" style="text-align:right">AI Sentiment Analysis for Brands: How to Track and Improve What AI Says About You →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>找到关键词后，我用产品 5W2H 决定第一版做什么 · 网站出海知识库</title>
+<meta name="description" content="搜到 invoice to Excel，我就可以开始做工具了吗？ 先想象一个月底的场景。 小店老板收到了十几张供应商发票，要把日期、发票号和金额录进一张表。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/demand.html">需求与选品</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>找到关键词后，我用产品 5W2H 决定第一版做什么</h1>
+
+<div class="meta"><time>2026-12-13</time><span>·</span><a href="../topic/demand.html">需求与选品</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「Otoo」 · 出海实操笔记</span></div>
+<div class="tags"><span class="tag">需求与选品</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">Vercel</span><span class="tag">域名</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>搜到 invoice to Excel，我就可以开始做工具了吗？ 先想象一个月底的场景。 小店老板收到了十几张供应商发票，要把日期、发票号和金额录进一张表。</p></div>
+<div class="box"><h2>要点</h2><ul><li>榜单。 看 Hugging Face 的 Spaces 或工具榜，挑有演示的项目，记下它能让哪一步变得可行。模型表现是技术线索，需求还要去找用户确认。</li><li>托管子域名。</li><li>其他语言。 先找当地人实际使用的说法。例如从 Base64 扩到日语 Base64 デコード 和韩语 Base64 디코딩，再看当地搜索结果。做发票工具还要核对日期、小数、币种和当地票据里的字段，翻译按钮只是其中一步。</li><li>我能做好哪一步？ 拿同一份样本试竞品，看看有没有一个错误或一个多余步骤可以解决。</li><li>盘子多大？ 看搜索趋势和不同渠道的讨论，找同一个任务反复出现的证据。</li><li>天花板多高？ 看一个用户做得勤不勤，有没有重复使用或持续付费的可能。</li><li>小站能不能分到一点？ 选一类够得着的人，写清楚他们会从哪个词、哪个社区或哪个朋友那里找到我。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>搜到 <code>invoice to Excel</code>，我就可以开始做工具了吗？先想象一个月底的场景。小店老板收到了十几张供应商发票，要把日期、发票号和金额录进一张表。转出一份 Excel 只是中间一步。金额错了还要回头找原件，省下的时间可能全花在核对上。</p>
+<p>这篇把不晚分享里的八种找词方法接到产品 5W2H 上。我用一个假设的发票工具，走一遍从发现候选词、理解原来的做法，到决定第一版做到哪儿。案例里的查询是调研起点，成本数字是用来演算的假设。</p>
+<h3>一、先找词，方法 1 到 4</h3>
+<h4>1. 刷导航站，看今天上了什么</h4>
+<p>找一个每天会更新的产品目录，打开「最新发布」，挑三个在给同一类人做工具的站。先读它们的首页标题，再点功能页，记下用户放进去的东西和最后拿走的结果。假如同一周看到好几个工具都在做发票整理，我会把 <code>invoice extraction</code> 和 <code>invoice to excel</code> 一起记下来。目录能看到站长在尝试什么，接下来还需要找到使用者的说法。</p>
+<h4>2. 拆词根，按六个位置组合</h4>
+<p>我会分别写下<strong>动作、输入、输出、修饰、场景、人群</strong>。例如 <code>extract</code> 是动作，<code>supplier invoices</code> 是输入，<code>Excel</code> 是输出，<code>batch</code> 是修饰，<code>month-end bookkeeping</code> 是场景，<code>small retailers</code> 是人群。素材里的 <code>remove / photo / video / AI 或 free / ecommerce / seller</code> 也是同一套拆法。</p>
+<p>一条查询先挑两三个有用的信息。<code>batch invoice to excel</code> 强调一批处理，<code>extract invoice totals</code> 强调要拿到的字段，<code>invoice data entry for small retailers</code> 则可以帮我找小店现在怎么记账。三条分别搜，看看自然结果里是在线工具、财务软件、公式，还是人工服务。</p>
+<h4>3. 换同义词，再把输入和输出调过来</h4>
+<p>「图片」可以从 <code>photo</code>、<code>image</code>、<code>picture</code> 扩到 <code>drawing</code>、<code>sketch</code>、<code>illustration</code>、<code>painting</code>、<code>artwork</code>、<code>graphic</code> 和 <code>pic</code>。其中有的是照片，有的是画稿，用户手里有的素材不同，先保留原话，再看搜索结果能不能由同一页承接。</p>
+<p>反着想也有用。图片转文字可能是 OCR，文字转图片可能是在做文字卡片，也可能在生成插图。把「发票转 Excel」倒过来，就成了从表格生成发票。用户得先填模板、确认编号，再把票发给客户。这是一套新的流程，可以单独记下来。</p>
+<h4>4. 新词出来时，顺手查它前后还有什么事</h4>
+<p>看到 <code>Nano Banana</code>，可以多查一个用途，比如 <code>Nano Banana upscaler</code>。再去看讨论里的原话，分清用户想让模糊图片变清晰、把尺寸放大，还是在找现成的工具入口。原先的热词也许很快过去，下游的动作还能继续查。发票工具也是一样，识别完文件之后，用户还得核金额、导出，偶尔还要找回某一张原件。</p>
+<h3>二、换入口找机会，方法 5 到 8</h3>
+<h4>5. 顺着大产品，找它没覆盖的那一步</h4>
+<p>看到 Suno、Sora 或 Gemini 相关的下载、编辑需求，我会先查官方支持的流程，再看用户实际卡在哪里。可以从用户有权处理的文件入手，比如把已导出的音视频按项目批量重命名，或把字幕转换成剪辑软件能导入的格式。临时处理一批文件可以用网页，频繁在同一个界面操作可以考虑插件，需要随手拍照上传时再看 App。上游一改就会失效的功能，我会先算一遍维护成本。</p>
+<h4>6. 看榜单、托管子域名和其他语言的搜索结果</h4>
+<ul>
+<li><strong>榜单。</strong> 看 Hugging Face 的 Spaces 或工具榜，挑有演示的项目，记下它能让哪一步变得可行。模型表现是技术线索，需求还要去找用户确认。</li>
+<li><strong>托管子域名。</strong> 可以搜 <code>site:vercel.app "invoice to excel"</code>，或换成 <code>site:github.io</code>。点开能用的页面，看看它做了什么。出现在搜索结果里的小站还可以继续查，流量要另找证据。 <a target="_blank" rel="noopener noreferrer" href="https://otoo.me/hosted-subdomains-demand-research/">从 vercel.app 找需求</a></li>
+<li><strong>其他语言。</strong> 先找当地人实际使用的说法。例如从 <code>Base64</code> 扩到日语 <code>Base64 デコード</code> 和韩语 <code>Base64 디코딩</code>，再看当地搜索结果。做发票工具还要核对日期、小数、币种和当地票据里的字段，翻译按钮只是其中一步。</li>
+</ul>
+<h4>7. 找老需求，看 AI 究竟省了哪一步</h4>
+<p>发票转 Excel 以前要手工录，AI 可以先提取字段。其他例子也可以这样拆。服装模特图先出试穿样图，播客剪视频先按字幕找可剪片段，老照片上色先生成底稿再手调。找词时分别搜原来的说法和带 <code>AI</code> 的说法，在 Google Trends 里固定地区、放到同一张过去 12 个月的图上看走势，再打开现成产品的定价页。产品上再记一次账，把等待、校对和返工一起算进去。发票识别哪怕很快，金额还得逐张重查，用户就未必愿意换。</p>
+<h4>8. 从社媒找原话，再查大站新加了什么页面</h4>
+<p>去 TikTok、YouTube 和 Reddit 找相关演示，优先读评论里具体的追问，例如「十几个 PDF 要一个个传吗」或「能保留原文件名吗」。把原句、链接和日期一起存下来，后面可以再回去看上下文。</p>
+<p>也可以留两份大站公开的 sitemap，隔一周比一下新增 URL，打开几个页面确认是新功能还是改了地址。看到一个值得研究的页，我会问四句。</p>
+<ul>
+<li><strong>我能做好哪一步？</strong> 拿同一份样本试竞品，看看有没有一个错误或一个多余步骤可以解决。</li>
+<li><strong>盘子多大？</strong> 看搜索趋势和不同渠道的讨论，找同一个任务反复出现的证据。</li>
+<li><strong>天花板多高？</strong> 看一个用户做得勤不勤，有没有重复使用或持续付费的可能。</li>
+<li><strong>小站能不能分到一点？</strong> 选一类够得着的人，写清楚他们会从哪个词、哪个社区或哪个朋友那里找到我。</li>
+</ul>
+<h3>三、用产品 5W2H 决定第一版做什么</h3>
+<p>假设前面收到了 <code>invoice to Excel</code>、<code>batch invoice to Excel</code> 和 <code>extract invoice totals</code>。我先拿「小店月底录一批供应商发票」来填 5W2H。每一行都写到可以问用户、试样本，或者测出一个结果。</p>
+<ul>
+<li><strong>Who</strong> 谁会用？用表格做账的小店店主或助理。先找能演示上个月怎样录发票的人。</li>
+<li><strong>What</strong> 用户要拿到什么？一批可复制文字的 PDF 转成一份 Excel。一张发票一行，保留原文件名、发票号、日期、币种和总额。</li>
+<li><strong>Why</strong> 为什么愿意换？现在要在 PDF 和表格之间来回切换。要验证的是，从上传到核完结果的总用时能省多少。</li>
+<li><strong>When</strong> 什么时候用？月末集中录账。访谈时问上一次在哪天、处理了多少张、哪类票据花时间最多。</li>
+<li><strong>Where</strong> 在哪儿完成？用户可能从搜索页进来，在电脑浏览器里处理，最后把 Excel 带回原来的记账流程。先把上传到下载这段走通。</li>
+<li><strong>How</strong> 第一版怎么做？上传 PDF，提取字段，标出缺值或疑似识别错误。用户按原文件核对后，再导出。第一版先跑能提取文本的 PDF。</li>
+<li><strong>How much</strong> 成本多少，用户愿付多少？测每批的解析、模型、重试和处理时间。让用户体验用时差异，再请有兴趣的人试付一批。</li>
+</ul>
+<p>成本可以先拿一批来算。假设 20 份单页发票，解析与模型每页平均 0.02 美元，处理一遍就是 0.40 美元。如果有 5 页各重跑一次，就再加 0.10 美元。<strong>0.50 美元只覆盖这批的解析与模型。</strong> 存储、人工支持和获客得另外记。要看用户省了多少，记下同一批发票从打开 PDF 到核完 Excel 的时间。</p>
+<h3>四、留一个能做完的验证</h3>
+<ul>
+<li><strong>先看上次怎么做。</strong> 找 3 位符合场景的人，请他们用脱敏样本演示。每人记一批有多少张、操作需要多久、最常在哪一步返工。</li>
+<li><strong>用同一批样本对照。</strong> 拿 10 份脱敏或合成发票，准备人工核对过的结果。放进一份缺日期的和一份扫出来的 PDF。检查金额、币种和原文件能不能逐一对应，抽不出内容的那份要明确提示。</li>
+<li><strong>交一份能导入的 Excel。</strong> 让对方拿回原来的记账表试试，记下总耗时、需要修改的行数和每批成本。如果一直卡在导入，就先调整列名和格式。如果三个人里有两个人愿意拿下一批再来试，再问他们最常见的发票格式，决定要不要做扫描件或自动对账。</li>
+</ul>
+<p>同一套问题也能用在商品图、播客和 Base64 工具上。每找到一个有点兴趣的词，我就先留这一小段。没有答案的那行，就是下次要做的调研。</p>
+<pre><code>原词、发现日期和来源
+Who　哪一类人刚做过这件事？
+What　手头有什么，要带走什么？
+Why　现在怎么做，哪一步最费劲？
+When　多久做一次，一次做多少？
+Where　在哪找、在哪里做、结果交到哪？
+How　第一版要完成哪几步，怎么验收？
+How much　花多少钱和时间，用户会付多少？
+下一步　找谁、拿什么样本、要确认哪件事？
+</code></pre>
+<p>如果手里已经有一长列候选词，可以先用另一篇里的练习表去重分组，再带最值得查的一条回来填这七问。 <a target="_blank" rel="noopener noreferrer" href="https://otoo.me/keyword-research-playbook/">28 种找词方法怎么用？我拿四行数据试了三个工具站</a></p>
+<h3>参考</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://otoo.me/make-websites-make-money/">做了十几个网站，为什么还是赚不到钱</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://huggingface.co/spaces">Hugging Face Spaces</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://ai.google.dev/gemini-api/docs/image-generation">Image generation with Gemini</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/trends/answer/4365533?hl=en">FAQ about Google Trends data</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap">Build and submit a sitemap</a></li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://otoo.me/product-5w2h/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 需求与选品</h2><a class="rel" href="s13-979.html.html"><span>Web出海之善用变体词和GPT</span><time>2026-12-26</time></a><a class="rel" href="s10-red-ocean-is-demand-blue-ocean-is-phrasing.html"><span>红海的是需求，蓝海的是说法</span><time>2026-12-26</time></a><a class="rel" href="s10-new-site-rise-and-collapse.html"><span>新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则</span><time>2026-12-26</time></a><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a></div>
+<div class="pager"><a href="s10-five-free-backlink-sources.html">← 给新站找免费外链，我会先查这五个地方</a><a href="s10-new-site-cold-start.html" style="text-align:right">老词做新站，我会用这 8 个方法冷启动 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

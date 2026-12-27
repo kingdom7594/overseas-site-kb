@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>把 MCP 做成 WorkBuddy 专家：结构、授权与打包实践 · 网站出海知识库</title>
+<meta name="description" content="继上一篇 ChatGPT 插件实践 之后，我又把支持企业钉钉登录的 MCP 服务接进了 WorkBuddy。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>把 MCP 做成 WorkBuddy 专家：结构、授权与打包实践</h1>
+
+<div class="meta"><time>2026-11-06</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/misc.html">工具·心态·公告</a> / <a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「Otoo」 · 出海实操笔记</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>继上一篇 ChatGPT 插件实践 之后，我又把支持企业钉钉登录的 MCP 服务接进了 WorkBuddy。</p></div>
+<div class="box"><h2>要点</h2><ul><li>name 使用小写字母和连字符，plugin 与它一致。</li><li>agentName、Agent 文件名和 Agent frontmatter 的 name 一致。</li><li>清单中的每个文件和 Skill 目录都实际存在。</li><li>defaultInitPrompt 与 quickPrompts 第一项一致，推荐问题和标签各三个。</li><li>中文展示介绍按官方要求控制在 40～50 字；行业分类使用官方列出的 ID。</li><li>作者姓名和邮箱在提交前填成真实信息。</li><li>只读取完成当前请求需要的信息。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>继上一篇 <a target="_blank" rel="noopener noreferrer" href="https://otoo.me/chatgpt-plugin-rest-mcp/">ChatGPT 插件实践</a> 之后，我又把支持企业钉钉登录的 MCP 服务接进了 WorkBuddy。它能识别当前企业成员，查询个人资料和模拟任务，再按用户要求创建一个模拟任务。</p>
+<p>这次我想交付的，是一个有名字、头像、角色和操作流程的「企业工作台专家」。用户召唤专家后，由 WorkBuddy 引导连接需要的服务，再开始对话。</p>
+<p>最终采用的结构是：<strong>一个专家 + 一个内置 MCP + 一个 Skill。</strong> 下面把这套做法整理出来。即使手上只有几个业务 REST 接口，也可以沿着这个结构逐步接入。</p>
+<p>本文的配置依据是 2026 年 11 月 6 日核对的 WorkBuddy 官方专家、技能和连接器文档。示例使用 Relay 企业工作台；任务和应用连接是演示数据，钉钉负责企业身份认证。示例域名、邮箱和应用凭据占位符，需要替换成自己的值。</p>
+<h3>先分清专家、Skill 和 MCP 的职责</h3>
+<p>制作之前，我先把四件事分开：用户看到什么、AI 按什么流程工作、工具如何调用、业务权限在哪里校验。</p>
+<p>结构示意：专家包定义角色、流程与连接方式，服务端负责认证、权限和业务执行。</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 层次 | 负责什么 | 本例中的位置 |<br />
+| 专家清单 | 名称、头像、介绍、推荐问题，以及依赖关系 | .codebuddy-plugin/plugin.json |<br />
+| Agent | 角色、任务边界、结果表达方式 | agents/relay-assistant.md |<br />
+| Skill | 工具选择、操作步骤、幂等重试和失败处理 | skills/relay-workspace/SKILL.md |<br />
+| MCP | 工具定义、输入输出、认证与业务调用 | 远程 Worker 的 /mcp |<br />
+| 业务与存储 | 企业成员核验、数据隔离、实际读写 | Worker、钉钉接口、SQLite Durable Object |</p>
+<p>WorkBuddy 负责运行专家和调用模型。这个示例的 Worker 提供工具与授权服务，所以用户安装专家时，不需要再填写 OpenAI API Key。</p>
+<p><strong>Skill 是一份可以随包维护的操作说明。</strong> 它不会自动从 MCP 中长出来。MCP 告诉模型「有哪些工具、参数是什么」，Skill 补充「什么场景用哪个工具、调用失败怎么处理、怎样确认操作完成」。</p>
+<p>简单的写作或分析专家，可以只包含 Agent。需要调用外部业务时，再加入 MCP；存在稳定的业务操作流程时，再加入 Skill。本例同时需要这两项。</p>
+<h3>第一步：把第一版能力收窄</h3>
+<p>我给第一版只放了四个工具：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 工具 | 用途 | 权限 |<br />
+| get_profile | 查看当前授权成员的工作台资料 | demo.read |<br />
+| list_connections | 查看演示应用连接 | demo.read |<br />
+| list_tasks | 查看个人模拟任务 | demo.read |<br />
+| create_task | 创建个人模拟任务 | demo.write |</p>
+<p>这样可以完整验证「连接 → 认证 → 查询 → 写入 → 核对」的流程，出错时也容易判断是哪一层的问题。</p>
+<p>如果已有 REST API，可以在 MCP 工具实现中调用这些接口，做参数和返回值映射。本例直接在 Worker 中实现模拟任务，并将数据存入 Durable Object。两种方式都应在服务端根据已验证的身份确定数据范围。</p>
+<p>例如，<code>list_tasks</code> 不接收一个任意的 <code>userId</code> 来决定查询谁的任务，而是从当前访问令牌解析出工作台用户，再查询该用户的数据。Agent 和 Skill 中的文字约束，不能代替这项服务端校验。</p>
+<h3>第二步：按专家规范组织目录</h3>
+<p>本次项目的专家源码位于 <code>workbuddy/plugins/relay-workbuddy/</code>，打包后的主 ZIP 包含一个 <code>relay-workbuddy/</code> 顶层目录：</p>
+<pre><code>1relay-workbuddy/
+ 2├── .codebuddy-plugin/
+ 3│   └── plugin.json
+ 4├── .mcp.json
+ 5├── agents/
+ 6│   └── relay-assistant.md
+ 7├── skills/
+ 8│   └── relay-workspace/
+ 9│       └── SKILL.md
+10├── avatars/
+11│   └── relay.png
+12└── README.md
+</code></pre>
+<p>这里有三个容易混淆的地方。</p>
+<p>第一，专家清单的路径是 <strong>.codebuddy-plugin/plugin.json</strong>。开头的点和目录层级都要保留。</p>
+<p>第二，本例显式使用 <code>dependencies.mcpServers</code> 引用根目录的 <strong>.mcp.json</strong>。这个文件描述专家运行时要连接的远程服务。</p>
+<p>第三，专家与正式 Connector 是两种交付：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 交付对象 | 核心配置 | 适合的目标 |<br />
+| 专家 | .codebuddy-plugin/plugin.json 、Agent，可带 .mcp.json 和 Skill | 交付有角色和业务流程的助手 |<br />
+| Connector | connector-meta.json 、 mcp.json 或 cli.json ，可带 Skill | 将服务作为通用连接器提供 |<br />
+| 独立 Skill | 独立技能目录中的 SKILL.md 及相关资源 | 单独安装和复用操作流程 |</p>
+<p>专家内置 MCP 使用的 <code>x-workbuddy.auth</code>，与正式 Connector 的 <code>auth_mode</code>、<code>server_auth</code> 属于不同配置规范。配置文件应按自己的交付类型编写。</p>
+<h3>第三步：写好专家清单</h3>
+<p>下面是一份完整示例。它保留了本次项目的关键字段，地址和邮箱使用占位值。</p>
+<pre><code>1{
+ 2  &quot;name&quot;: &quot;relay-workbuddy&quot;,
+ 3  &quot;version&quot;: &quot;0.2.0&quot;,
+ 4  &quot;description&quot;: &quot;Enterprise workspace assistant for profiles and personal demo tasks.&quot;,
+ 5  &quot;author&quot;: {
+ 6    &quot;name&quot;: &quot;Your Team&quot;,
+ 7    &quot;email&quot;: &quot;[email protected]&quot;
+ 8  },
+ 9  &quot;expertType&quot;: &quot;agent&quot;,
+10  &quot;agentName&quot;: &quot;relay-assistant&quot;,
+11  &quot;agents&quot;: [&quot;./agents/relay-assistant.md&quot;],
+12  &quot;skills&quot;: [&quot;./skills/relay-workspace&quot;],
+13  &quot;displayName&quot;: {
+14    &quot;zh&quot;: &quot;Relay 企业工作台&quot;,
+15    &quot;en&quot;: &quot;Relay Workspace&quot;
+16  },
+17  &quot;profession&quot;: {
+18    &quot;zh&quot;: &quot;企业任务与连接助手&quot;,
+19    &quot;en&quot;: &quot;Enterprise Workspace Assistant&quot;
+20  },
+21  &quot;displayDescription&quot;: {
+22    &quot;zh&quot;: &quot;通过企业钉钉登录查询个人资料、演示连接与模拟任务，按要求创建并核对任务，提供清晰操作结果。&quot;,
+23    &quot;en&quot;: &quot;Sign in through enterprise DingTalk to inspect your profile, demo connections and personal demo tasks, then create and verify tasks on request.&quot;
+24  },
+25  &quot;avatar&quot;: &quot;avatars/relay.png&quot;,
+26  &quot;categoryId&quot;: &quot;10-ProjectQuality&quot;,
+27  &quot;plugin&quot;: &quot;relay-workbuddy&quot;,
+28  &quot;defaultInitPrompt&quot;: {
+29    &quot;zh&quot;: &quot;列出我的 Relay 模拟任务。&quot;,
+30    &quot;en&quot;: &quot;List my Relay demo tasks.&quot;
+31  },
+32  &quot;tags&quot;: [
+33    { &quot;zh&quot;: &quot;企业工作台&quot;, &quot;en&quot;: &quot;Workspace&quot; },
+34    { &quot;zh&quot;: &quot;模拟任务&quot;, &quot;en&quot;: &quot;Demo Tasks&quot; },
+35    { &quot;zh&quot;: &quot;钉钉登录&quot;, &quot;en&quot;: &quot;DingTalk Login&quot; }
+36  ],
+37  &quot;quickPrompts&quot;: [
+38    {
+39      &quot;zh&quot;: &quot;列出我的 Relay 模拟任务。&quot;,
+40      &quot;en&quot;: &quot;List my Relay demo tasks.&quot;
+41    },
+42    {
+43      &quot;zh&quot;: &quot;查看我在 Relay 连接的演示应用。&quot;,
+44      &quot;en&quot;: &quot;Show my connected demo apps in Relay.&quot;
+45    },
+46    {
+47      &quot;zh&quot;: &quot;创建模拟任务：测试 WorkBuddy 连接，然后核对结果。&quot;,
+48      &quot;en&quot;: &quot;Create a demo task named Test WorkBuddy connection and verify it.&quot;
+49    }
+50  ],
+51  &quot;dependencies&quot;: {
+52    &quot;mcpServers&quot;: &quot;./.mcp.json&quot;
+53  },
+54  &quot;homepage&quot;: &quot;https://relay.example.com/workbuddy/install&quot;
+55}
+</code></pre>
+<p>我会在打包时检查这些对应关系：</p>
+<ul>
+<li><code>name</code> 使用小写字母和连字符，<code>plugin</code> 与它一致。</li>
+<li><code>agentName</code>、Agent 文件名和 Agent frontmatter 的 <code>name</code> 一致。</li>
+<li>清单中的每个文件和 Skill 目录都实际存在。</li>
+<li><code>defaultInitPrompt</code> 与 <code>quickPrompts</code> 第一项一致，推荐问题和标签各三个。</li>
+<li>中文展示介绍按官方要求控制在 40～50 字；行业分类使用官方列出的 ID。</li>
+<li>作者姓名和邮箱在提交前填成真实信息。</li>
+</ul>
+<p><code>name</code> 是稳定标识，<code>displayName</code> 是展示名称。正常修改展示文案时，我会保留稳定标识，减少安装和依赖管理中的歧义。</p>
+<h3>第四步：让 Agent 定义角色，让 Skill 定义操作</h3>
+<h4>Agent：说清楚它负责什么</h4>
+<p><code>agents/relay-assistant.md</code> 可以写成：</p>
+<pre><code>1---
+ 2name: relay-assistant
+ 3description: Enterprise workspace assistant for profiles and personal demo tasks.
+ 4displayName:
+ 5  zh: &quot;Relay 企业工作台&quot;
+ 6  en: &quot;Relay Workspace&quot;
+ 7profession:
+ 8  zh: &quot;企业任务与连接助手&quot;
+ 9  en: &quot;Enterprise Workspace Assistant&quot;
+10maxTurns: 50
+11skills:
+12  - relay-workspace
+13---
+14
+15# Relay 企业工作台
+16
+17帮助当前已授权的企业成员查询个人资料、演示连接和个人模拟任务，
+18并按用户要求创建任务。使用预加载的 relay-workspace Skill。
+19
+20## 工作方式
+21
+221. 只读取完成当前请求需要的信息。
+232. 未连接或授权失效时，引导用户通过 WorkBuddy 连接卡片授权。
+243. 创建任务后，以工具返回的结果和任务 ID 说明执行情况。
+254. 没有工具结果时，如实说明未完成。
+26
+27## 业务边界
+28
+29任务属于 Relay 模拟数据，回复中称为“Relay 模拟任务”。
+30没有真实钉钉待办接口时，不声称创建了钉钉待办。
+31不向用户索取密码、验证码、访问令牌或应用密钥。
+</code></pre>
+<p><code>plugin.json.skills</code> 声明随包的技能目录；Agent frontmatter 的 <code>skills</code> 按名称声明预加载的技能。两处各有用途，引用要一致。</p>
+<p>官方专家规范明确：<strong>Agent 不自行添加 tools ，工具权限由 WorkBuddy 系统分配。</strong> MCP 工具通过服务发现获得，工具在宿主中也可能带有服务器前缀，使用时以实际发现的名称为准。</p>
+<h4>Skill：把实际会出错的步骤写清楚</h4>
+<p>下面给出带市场展示元数据的写法，方便之后把 Skill 独立提交。专家内嵌与独立技能市场的提交要求应分别核对；独立提交时，不能只靠一段角色提示词。</p>
+<pre><code>1---
+ 2name: relay-workspace
+ 3display_name: Relay 企业工作台
+ 4display_name_en: Relay Workspace
+ 5description: 查询 Relay 企业账号、演示连接和模拟任务，并按用户要求创建模拟任务。
+ 6description_zh: 查询个人工作台资料和模拟任务，支持创建并核对模拟任务。
+ 7description_en: Inspect workspace data, then create and verify personal demo tasks.
+ 8version: 0.2.0
+ 9author: &quot;Your Team&quot;
+10---
+11
+12# Relay 工作台操作
+13
+14## 工具选择
+15
+16- 确认当前授权账号：get_profile。
+17- 查看演示连接：list_connections。
+18- 查询个人模拟任务：list_tasks。
+19- 用户要求创建任务：create_task。
+20
+21只查询任务时，不必先读取全部账号资料和连接。
+22
+23## 创建与重试
+24
+25为每个新的创建请求生成一个 8～128 字符的 idempotencyKey，例如 UUID。
+26同一请求重试时，复用原键、标题和描述；不同任务使用不同键。
+27超时或结果不确定时，按原请求重试；键冲突时核对原请求。
+28用户要求核对时，使用 list_tasks 按返回的任务 ID 查找。
+29
+30## 授权与结果
+31
+32未连接或授权失效时，引导用户重新连接 MCP。
+33只使用当前授权成员的数据范围，不通过其他账号或本地脚本绕过授权。
+34回复中称为“Relay 模拟任务”，空结果和错误如实说明。
+</code></pre>
+<p>这里最有价值的内容是「重试要复用同一个幂等键」。网络超时时，客户端无法确定服务端是否已经创建成功。服务端实现幂等写入，再由 Skill 指导模型正确重试，才能减少重复任务。</p>
+<p>随着流程变复杂，可以将字段说明和长示例放入 <code>references/</code>，让主文件保持简短。需要脚本时再加入 <code>scripts/</code>，同时写清运行条件和参数。</p>
+<p>本项目还保留了 <code>agents/openai.yaml</code> 和 Skill 图标，用于其他宿主的兼容展示。这些属于额外兼容文件；WorkBuddy 专家的头像和预加载关系，仍按本篇的清单与 Agent 配置处理。</p>
+<h3>第五步：声明内置 MCP 与连接卡片</h3>
+<p>根目录 <code>.mcp.json</code>：</p>
+<pre><code>1{
+ 2  &quot;mcpServers&quot;: {
+ 3    &quot;relay-workbuddy&quot;: {
+ 4      &quot;type&quot;: &quot;http&quot;,
+ 5      &quot;url&quot;: &quot;https://relay.example.com/mcp&quot;,
+ 6      &quot;x-workbuddy&quot;: {
+ 7        &quot;displayName&quot;: {
+ 8          &quot;zh&quot;: &quot;Relay 企业工作台&quot;,
+ 9          &quot;en&quot;: &quot;Relay Workspace&quot;
+10        },
+11        &quot;description&quot;: {
+12          &quot;zh&quot;: &quot;使用企业钉钉身份连接，查看和创建个人模拟任务。&quot;,
+13          &quot;en&quot;: &quot;Connect with enterprise DingTalk to manage personal demo tasks.&quot;
+14        },
+15        &quot;icon&quot;: &quot;./avatars/relay.png&quot;,
+16        &quot;auth&quot;: {
+17          &quot;type&quot;: &quot;oauth&quot;
+18        }
+19      }
+20    }
+21  }
+22}
+</code></pre>
+<p>这里的 <code>type: "http"</code> 按专家文档示例使用。正式 Connector 文档对 Streamable HTTP 使用 <code>type: "streamableHttp"</code>，应遵循对应配置的规范。</p>
+<p><code>x-workbuddy</code> 控制连接引导卡片的名称、介绍、图标和认证方式。连接完成后，这部分展示元信息会从用户最终的自定义连接器配置中剥离。它本身不会实现 OAuth，服务端仍要提供完整授权能力。</p>
+<p>按官方专家规范，用户召唤专家时，WorkBuddy 会在进入对话前引导完成依赖连接；已经连接的依赖无需每次重新授权。内置 MCP 连接后，在「连接器 → 自定义连接器」中管理。</p>
+<h4>图标要按展示位置分别配置</h4>
+<p>左右滑动查看完整表格。</p>
+<p>| 展示位置 | 配置来源 | 本例处理 |<br />
+| 专家市场和详情 | plugin.json.avatar | avatars/relay.png ，512×512 PNG |<br />
+| MCP 连接引导卡片 | .mcp.json 的 x-workbuddy.icon | 显式引用同一张头像 |<br />
+| 额外 Skill 兼容展示 | 对应宿主支持的 Skill 元数据 | 按需保留，不依赖它设置专家头像 |</p>
+<p>官方专家头像要求 PNG 或 JPG，512×512，不超过 500KB。MCP 卡片图标的相对路径基于 <strong>MCP 声明文件所在目录</strong> 解析。本例 <code>.mcp.json</code> 在专家根目录，所以 <code>./avatars/relay.png</code> 能找到对应图片。</p>
+<p>这也是「包里有图片，界面仍显示默认图标」的常见原因：需要检查具体展示位置读取哪个字段，以及该路径在解压后是否真的存在。</p>
+<h3>第六步：把两段授权流程接完整</h3>
+<p>本例同时存在两个 OAuth 角色：WorkBuddy 向 Relay 申请工具访问权限；Relay 再通过钉钉确认用户身份。</p>
+<p>授权流程示意：钉钉回调与客户端回调分开配置、分别校验。</p>
+<p><strong>钉钉登录成功，只说明身份认证完成。</strong> 用户还要在 Relay 的权限页确认是否允许这次 MCP 连接读取资料、查询或创建任务。</p>
+<p>服务端使用的关键接口包括：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 接口 | 职责 |<br />
+| /.well-known/oauth-protected-resource/mcp | 告诉客户端 /mcp 使用哪个授权服务 |<br />
+| /.well-known/oauth-authorization-server | 公布授权端点、令牌端点、PKCE 等能力 |<br />
+| /oauth/register | 本例用于动态注册 MCP 客户端 |<br />
+| /oauth/authorize | 发起连接和处理用户同意授权 |<br />
+| /oauth/token | 授权码换令牌、刷新令牌 |<br />
+| /oauth/dingtalk/callback | 接收钉钉身份认证回调 |<br />
+| /mcp | 处理经过认证的工具调用 |</p>
+<p>这是本例的授权设计。实际实现还要校验 <code>state</code>、浏览器事务、PKCE S256、目标资源、scope 和回调地址；授权码只能消费一次，刷新令牌需要安全轮换。可以复用成熟授权组件，或使用覆盖这些协议行为的实现。</p>
+<h4>两种回调地址要分开管理</h4>
+<p>钉钉开发者后台配置的是 Worker 的 HTTPS 回调：</p>
+<pre><code>1https://relay.example.com/oauth/dingtalk/callback
+</code></pre>
+<p>WorkBuddy 桌面客户端与本次测试使用的配套 CLI，则可能向 Relay 动态注册不同路径：</p>
+<pre><code>1http://127.0.0.1:&lt;动态端口&gt;/oauth/callback
+2http://127.0.0.1:&lt;动态端口&gt;/mcp/oauth/callback
+</code></pre>
+<p>这是本次集成观察到并验证过的兼容情况，不应把某个端口写死为所有版本的约定。服务端应根据目标客户端的实际请求，限制为认可的 loopback 主机和明确路径，并在授权与换令牌时严格匹配已经注册的地址。</p>
+<p><code>localhost.evil.example</code>、局域网任意主机、携带额外查询参数或不同路径的地址，都不能因为「看起来像本机回调」而放行。</p>
+<h4>企业身份与手机号都在服务端处理</h4>
+<p>钉钉凭据保存在 Worker 配置和 Secret 中。需要独立登录应用时，再配置成对的 <code>DINGTALK_LOGIN_CLIENT_ID</code>、<code>DINGTALK_LOGIN_CLIENT_SECRET</code>。企业应用凭据用于通讯录和成员资格核验。</p>
+<p>本例会核对服务端返回的企业 ID、内部成员类型、成员 ID 与 unionId 绑定，以及账号激活状态。账号激活不等于人事意义上的在职状态，需要在职限制时，应接入对应的人事信息来源。</p>
+<p>如果业务需要保存手机号，可以在企业成员详情核验通过后读取 <code>result.mobile</code>。企业应用还需申请「通讯录管理 → 企业员工手机号信息」权限，并让权限与范围发布生效。</p>
+<p>本例将可读取的手机号保存到服务端档案 <code>identity.mobile</code>，后续成员校验时同步更新。号码缺失、被掩码或格式无效时不保存，后续无法读取时移除旧值，避免继续使用过期号码。当前工具和控制台接口不返回完整手机号，日志也不记录它。</p>
+<p>手机号会变化，不适合作为工作台唯一主键。稳定身份映射应基于已验证的企业与成员标识，手机号作为资料字段维护。</p>
+<h3>第七步：用白名单打包，并检查真正生成的 ZIP</h3>
+<p>这个项目把打包命令定义为：</p>
+<pre><code>1npm.cmd run workbuddy:build
+</code></pre>
+<p>这是项目自己的 npm 脚本，核心实现位于 <code>scripts/build-workbuddy-plugin.ts</code>。它将明确列出的文件写入 ZIP，并校验清单、引用、双语字段、头像规格和授权配置。</p>
+<p>我会优先使用文件白名单，而不是压缩整个项目目录。白名单中只放专家清单、MCP 连接配置、Agent、Skill、头像和 README。应用密钥、运行日志、用户令牌、个人资料库和 <code>node_modules</code> 都不属于专家包。</p>
+<p>本次生成的产物分别用于不同流程：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 产物 | 用途 |<br />
+| relay-workbuddy-expert-0.2.0.zip | 主专家包，有单个顶层目录，用于专家提交 |<br />
+| relay-workbuddy-skill-0.2.0.zip | 独立 Skill 调试，需要另外连接 MCP |<br />
+| relay-workbuddy-marketplace-0.2.0.zip | CLI 开发市场源，用于开发调试 |</p>
+<p>构建成功后，还要解压 <strong>实际生成的主 ZIP</strong>，核对目录层级和文件引用。尤其要确认 <code>.codebuddy-plugin/</code>、<code>.mcp.json</code> 这类隐藏路径没有被压缩工具漏掉，头像和 Skill 资源没有缺失。</p>
+<p>可以直接使用项目已有的构建与验证命令：</p>
+<pre><code>1npm.cmd run workbuddy:build
+2npm.cmd run worker:typecheck
+3npm.cmd run worker:test
+</code></pre>
+<p>本文整理时，Worker 测试覆盖了包下载、ZIP 内容、OAuth、成员隔离、工具调用与手机号档案更新，共 76 项通过。测试使用受控的钉钉响应；真实应用权限和实际成员资料仍要通过企业账号登录验证。</p>
+<h3>第八步：分层验证，再走发布流程</h3>
+<p>我会把验证拆成三层，每层确认不同的事情：</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 层次 | 至少确认什么 |<br />
+| 服务端 | HTTPS 可达，未认证调用被拒绝，身份和 scope 生效，重复写入可控，数据持久化 |<br />
+| 专家包 | 清单可解析，Agent 与 Skill 引用一致，头像可读取，ZIP 不含凭据和运行数据 |<br />
+| WorkBuddy 客户端 | 专家可召唤，依赖卡片可连接，授权返回正常，真实工具调用与结果核对通过 |</p>
+<p>实际验收时，我会使用下面这组操作：</p>
+<ul>
+<li>首次召唤专家，完成连接卡片、钉钉登录和 Relay 权限确认。</li>
+<li>查询个人模拟任务，确认返回的是当前成员的数据。</li>
+<li>创建一个带明确测试标题的模拟任务，再按返回的 ID 查询核对。</li>
+<li>验证取消授权、授权失效与重新连接时的提示。</li>
+<li>使用另一个企业成员验证数据隔离，检查非目标企业的身份被拒绝。</li>
+<li>重新召唤和重启服务，检查连接及业务数据的行为符合预期。</li>
+</ul>
+<p>WorkBuddy 官方提供两类相关入口：客户端专家市场中的「我的专家 → 创建专家」用于创建个人专家；开放平台提供入驻、资质认证、创建专家、完善配置、提交审核和发布流程。需要分发时，按开放平台当前表单提交专家包与要求的资料。</p>
+<p><strong>桌面端的「上传技能」接收独立 Skill。</strong> 完整专家 ZIP 应走专家创建或提交流程。CLI 接受了一个开发包，也只能证明对应安装器能够处理它，专家市场的解析、召唤和连接体验仍要单独确认。</p>
+<p>本例的 Worker 部署命令是：</p>
+<pre><code>1npm.cmd run worker:deploy
+</code></pre>
+<p>它更新服务端代码和线上下载文件。开放平台的提交、审核、发布，以及客户端已安装专家的版本更新，是后续各自独立的步骤。</p>
+<h3>这次实践里，最值得保留的做法</h3>
+<h4>把权限留给服务端，把流程写进 Skill</h4>
+<p>服务端始终根据令牌判断是谁、能做什么、能访问哪些数据。Skill 负责让模型少查无关信息、正确选择工具和处理重试，两边配合完成业务流程。</p>
+<h4>工具围绕业务动作设计</h4>
+<p>第一版优先提供「列出任务」「创建任务」这类参数清楚、结果可核对的工具。读写分别声明 scope 和工具属性，写操作返回稳定 ID，方便重试和验证。</p>
+<h4>分开维护服务端版本和专家包版本</h4>
+<p>左右滑动查看完整表格。</p>
+<p>| 改动 | 通常需要的动作 |<br />
+| 修复接口内部逻辑，输入输出兼容 | 测试并部署 Worker |<br />
+| 修改名称、头像、推荐问题、Agent 或 Skill | 提升专家包版本，重新构建并按分发渠道更新 |<br />
+| 修改 MCP 地址或认证方式 | 更新依赖配置，并验证现有连接是否需要重新授权 |<br />
+| 新增写权限或改变工具参数 | 同步更新服务、Skill 与包说明，验证权限同意和旧客户端兼容性 |</p>
+<p>如果改变数据状态所绑定的域名、企业或应用标识，还要设计状态迁移。本例 Durable Object 的状态标识与这些配置绑定，仅修改配置并不会自动迁移原有用户数据。</p>
+<h4>用同一份来源生成配置和下载包</h4>
+<p>源码目录是配置的维护入口。构建脚本读取源码生成 ZIP 和 Worker 下载内容，避免手工编辑线上 JSON、ZIP 与本地清单，最后出现三套不同版本。</p>
+<h4>把失败当作流程的一部分</h4>
+<p>左右滑动查看完整表格。</p>
+<p>| 现象 | 优先检查 |<br />
+| 提交后解析失败 | ZIP 层级、隐藏目录、必填字段、名称和相对路径 |<br />
+| 专家能显示，连接卡片未出现 | dependencies.mcpServers 引用和 .mcp.json 结构 |<br />
+| 授权完成后回不到客户端 | 区分钉钉回调和客户端回调，检查动态端口与路径 |<br />
+| 提示授权事务过期或浏览器校验失败 | 从客户端重新发起连接，在同一浏览器完成有效事务 |<br />
+| 登录成功，工具仍拒绝访问 | 是否完成 Relay 权限同意、令牌是否面向当前资源、scope 是否足够 |<br />
+| 图标显示默认占位 | 当前界面读取的图标字段、相对路径和实际图片格式 |<br />
+| 登录成功但没有手机号 | 企业应用的手机号权限、通讯录范围，以及响应是否仅有掩码或缺失值 |<br />
+| 服务已经更新，专家介绍仍是旧内容 | 专家包版本与客户端更新状态 |</p>
+<p>这一版的能力虽然很小，但每个部分都有明确职责：专家提供入口，Agent 定义角色，Skill 固化流程，MCP 连接工具，服务端执行认证和业务规则。以后增加真实待办、文档查询或审批能力时，就可以沿着这些位置逐项扩展。</p>
+<h3>参考</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://open.workbuddy.cn/docs/expert">WorkBuddy 专家规范</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://open.workbuddy.cn/docs/skill">WorkBuddy 技能规范</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://open.workbuddy.cn/docs/connector">WorkBuddy 连接器规范</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://open.workbuddy.cn/docs/what-is-open-platform">WorkBuddy 开放平台与发布流程</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://modelcontextprotocol.io/specification/latest/basic/authorization">MCP 授权规范</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://open.dingtalk.com/document/orgapp/query-user-details">钉钉查询用户详情与手机号权限</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://developers.cloudflare.com/durable-objects/">Cloudflare Durable Objects</a></li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://otoo.me/workbuddy-expert-mcp-skill/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s7-homepage-badges-ranking-drop.html">← 首页挂 30 个导航站徽章后排名下跌：回滚与诊断的自救过程</a><a href="s10-start-a-small-overseas-business.html" style="text-align:right">出海赚钱的路很多，我想先跑通一门小生意 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

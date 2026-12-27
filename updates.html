@@ -12,7 +12,7 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
 <header class="hero"><h1>知识库更新日志</h1><p class="sub">这里展示读者关心的变化：新增 / 更新了哪些文章、精选层（新手路线 / 进阶路线 / 最佳实战）有什么调整、当日质检是否通过。完整维护记录与质检报告默认折叠在每条日志底部，供审阅与 Agent 追溯。</p>
-<div class="stats"><span class="stat">数据最近更新 <b>2026-12-27 08:04</b></span><span class="stat">文章发布日期 <b>2024-09-23 ~ 2026-12-25</b></span><span class="stat">每日 <b>08:00</b> 更新 · <b>09:00</b> 质检</span><span class="stat">共 <b>3</b> 天记录</span></div>
+<div class="stats"><span class="stat">数据最近更新 <b>2026-12-27 16:04</b></span><span class="stat">文章发布日期 <b>2024-09-23 ~ 2026-12-27</b></span><span class="stat">每日 <b>08:00</b> 更新 · <b>09:00</b> 质检</span><span class="stat">共 <b>3</b> 天记录</span></div>
 </header>
 <div class="box rep"><div class="rephead"><b>2026-12-27</b><span class="vbadge v-na">新增 2</span><span class="vbadge v-na">更新 1</span><span class="vbadge v-na">下架 0</span><span class="vbadge v-ok">质检 APPROVE</span></div><div class="usec">新增文章</div><ul class="ulist"><li><a href="article/s7-keyword-cannibalization-gsc.html">博客流量涨了却没订单：用 GSC 排查关键词蚕食</a><span class="note"> · 浅滩小虾米博客 · SEO · 2026-12-25</span></li><li><a href="article/s7-google-traffic-drop-diagnosis.html">网站流量突然下跌怎么查：处罚、算法还是故障</a><span class="note"> · 浅滩小虾米博客 · SEO · 2026-12-25</span></li></ul><div class="usec">更新文章</div><ul class="ulist"><li><a href="article/s7-seo-community-takeaways-2026-12-part2.html">出海站长社群讨论精华（下）：选题、变现与 SEO 误区</a><span class="note"> · 正文更新（hash 变化）：补充 rel 出站链接属性说明、人工处罚撤销流程与官方链接，新增指向《网站流量突然下跌怎么查》等站内文章的链接与公开资料；摘要/分类/标签相应保持可读准确。</span></li></ul><div class="usec">精选层 / 路线与最佳实战更新</div><div class="md"><ul>
 <li><code>curated/best-practices.json</code>：</li>
@@ -20,8 +20,8 @@
 <li>新增「流量下跌与关键词蚕食排查（GSC）」一节，围绕今日两篇新文提炼「看下跌形状 → 处罚/技术/算法/需求排查顺序 → 关键词蚕食 GSC 检查与处理方式 → 小批量验证」六步，全部步骤可在两篇来源文章中找到依据。</li>
 </ul></div><p class="note" style="margin:8px 0 0">抓取提示：今日有 9 篇旧文抓取瞬时失败，已复核缓存正文无变化，不影响阅读。</p><details class="raw"><summary>查看完整维护记录（面向 Agent / 审阅）</summary><div class="md"><h1>知识库更新日志 2026-12-27</h1>
 <ul>
-<li>新增 2 篇 / 更新 1 篇 / 下架 0 篇 / 失败 9 篇（均为 hz 公众号抓取瞬时 <code>no_js_content</code>，已逐篇直连复核正文与缓存哈希一致、无内容丢失）/ 工具库变化：否</li>
-<li>validate：errors=0 warnings=6（5 条为既有短笔记/无要点提示，1 条为上述 9 篇瞬时抓取失败；详见 QUALITY.md）</li>
+<li>新增 2 篇 / 更新 1 篇 / 下架 0 篇 / 失败 9 篇（均为 hz 旧文抓取瞬时 <code>no_js_content</code>，已逐篇复核缓存哈希一致、无内容丢失，沿用缓存不告警）/ 工具库变化：否；16:04 另完成 12 个新来源的首批导入 168 篇（见文末「新来源接入」）</li>
+<li>validate：errors=0 warnings=5（5 条为既有短笔记/无要点提示；详见 QUALITY.md）</li>
 </ul>
 <h2>新增</h2>
 <ul>
@@ -61,6 +61,14 @@
 <li>译文：今日 s8 无新增/更新，未触发新翻译；<code>polish_s8_terms.py</code> 已对 35 篇 Google 译文完成术语修正，全库译文覆盖 75/75（Google 67 / AI 模型 8 / 备用机翻 0 / 缺失 0），validate 乱码与术语告警均为 0。</li>
 <li>管线修复：<code>pipeline.py</code> ① <code>--no-fetch</code> 重建时保留上一次抓取报告（此前会被清空为空报告）并刷新 validate 结果；② 支持 <code>WORKERS</code> 环境变量控制抓取并发（用于失败重试时降低并发）；<code>validate.py</code> 增加 <code>state.json</code> 卫生检查。</li>
 <li>已升级人工：无。</li>
+</ul>
+<h2>新来源接入（补充，16:04）</h2>
+<ul>
+<li>应需求首批接入 12 个 RSS/Atom 来源，首次导入 168 篇，全库 437 → 605 篇（validate errors=0 warnings=5；站点 623 页、死链 0）：</li>
+<li>中文：闷声赚美金 s9（27）、Otoo s10（25）、eigentime s11（20）、独立开发变现周刊 s12（13）、独元殇 Web 出海 s13（10）</li>
+<li>英文：Google Search Central Blog s14（10）、Ahrefs Blog s15（10）、Growth Memo s16（6）、Growth Unhinged s17（15）、Lenny's Newsletter s18（9）、AppTweak ASO Blog s19（15）、Postmark Blog s20（8）</li>
+<li>跳过 12 篇付费墙/正文过短条目（Growth Memo 9、Lenny's Newsletter 3）；英文源 73 篇已生成中文标题+导读（AI 模型 <code>opencode-go/qwen3.8-flash</code>，全文保留英文原文）。</li>
+<li>新来源均按 <code>recent_days=60 / old_refresh_days=14</code> 分层抓取；<code>sources.json</code> 已登记 20 个来源；<code>translate_content.py</code> 负责英文源中文标题/导读增量更新。</li>
 </ul></div></details><details class="raw"><summary>查看当日质检报告（APPROVE）</summary><div class="md"><h1>知识库质检报告 2026-12-27</h1>
 <p>结论：APPROVE</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>b0a6773</code>「daily: 知识库更新 2026-12-27」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更为：新增 2 篇（<code>s7-google-traffic-drop-diagnosis</code>、<code>s7-keyword-cannibalization-gsc</code>）、更新 1 篇（<code>s7-seo-community-takeaways-2026-12-part2</code>）、下架 0、失败 9；构建层改动：<code>build_kb.py</code> 全量 s8 中文导读摘要与标签规则修复、<code>polish_s8_terms.py</code> 35 篇 Google 译文术语替换、<code>pipeline.py</code> <code>--no-fetch</code> 保留上次抓取报告与 <code>WORKERS</code> 并发参数、<code>validate.py</code> 增加 <code>state.json</code> 卫生检查；精选层 <code>curated/best-practices.json</code> 补入 Show HN 渠道与「流量下跌与关键词蚕食排查（GSC）」一节。已在临时副本执行 <code>python3 pipeline.py --no-fetch</code> 重建并运行 <code>python3 validate.py</code>：<code>validate_rc=0</code>、<code>errors=0</code>、<code>warnings=6</code>，与 <code>QUALITY.md</code> 完全一致。未新建打回 issue（无 P0 / 非 BLOCK）。</p>
@@ -309,7 +317,7 @@
 </ul></div></details></div>
 <div class="cta"><span>想直接看内容？</span><a class="btn" href="index.html">回到知识库首页 →</a></div>
 </div></div>
-<div class="site-updated">数据最近更新：<b>2026-12-27 08:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-25 · <a href="updates.html">查看更新日志</a></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="updates.html">查看更新日志</a></div>
 
 </body>
 </html>

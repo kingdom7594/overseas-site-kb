@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 时代，版本号命名法已经不合理了！ · 网站出海知识库</title>
+<meta name="description" content="三个数字依次是 大版本（大改动）、小版本（增加功能） 、补丁号（小修复）。 比如 emlog 5.3.1">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI 时代，版本号命名法已经不合理了！</h1>
+
+<div class="meta"><time>2026-12-26</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「独元殇 Web 出海」 · Web 出海笔记</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>三个数字依次是 大版本（大改动）、小版本（增加功能） 、补丁号（小修复）。 比如 emlog 5.3.1</p></div>
+<div class="box"><h2>要点</h2><ul><li>是这篇文章： <a href="https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html" target="_blank" rel="noopener noreferrer">https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</a> ，我今天在 RSS 订阅里发现的。</li><li>AI 时代，最经典的、最友好的这个版本号命名法（SemVer），已经接近淘汰：</li><li>这个命名法的标准文档在 <a href="https://semver.org/lang/zh-CN/" target="_blank" rel="noopener noreferrer">https://semver.org/lang/zh-CN/</a></li><li>但是，有大佬指出，这个可能不适应 AI 开发时代。</li><li>并且提出了更新的一种命名法，叫 Data-ver ，比如 v2026.12.25，这个更适合 AI 时代的软件命名。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>AI 时代，最经典的、最友好的这个版本号命名法（SemVer），已经接近淘汰：</p>
+<p>三个数字依次是 大版本（大改动）、小版本（增加功能） 、补丁号（小修复）。比如 emlog 5.3.1</p>
+<p>这个命名法的标准文档在 <a target="_blank" rel="noopener noreferrer" href="https://www.ccgxk.com/content/plugins/safe_redirect/go.php?url=https%3A%2F%2Fsemver.org%2Flang%2Fzh-CN%2F">https://semver.org/lang/zh-CN/</a></p>
+<p>但是，有大佬指出，这个可能不适应 AI 开发时代。而以后 AI 开发时代，是主流中的主流，以后也不用推广了。</p>
+<p>是这篇文章： <a target="_blank" rel="noopener noreferrer" href="https://www.ccgxk.com/content/plugins/safe_redirect/go.php?url=https%3A%2F%2Fmike.daless.io%2Fposts%2F2026%2F12%2Fsemantic-versioning-is-dead.html">https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html</a> ，我今天在 RSS 订阅里发现的。</p>
+<p>并且提出了更新的一种命名法，叫 Data-ver ，比如 v2026.12.25，这个更适合 AI 时代的软件命名。并且也做了一个小网站来设立这个标准： <a target="_blank" rel="noopener noreferrer" href="https://www.ccgxk.com/content/plugins/safe_redirect/go.php?url=https%3A%2F%2Fdate-ver.com%2F">https://date-ver.com/</a> ，哈哈哈</p>
+<p>原因很简单。</p>
+<p>以前车马很慢，爱一个人会久一点.... 以前手敲键盘开发很慢，所以需要清晰的分类来标注，以保证更好的向后兼容性。这个版本号，主要给人看的。古法开发代码升级和维护成本高昂，需要控制好每尺度工作量和风险。</p>
+<p>而现在 AI 开发，版本更新非常频繁，也无需考虑这个问题了。</p>
+<p>所以直接忽略掉那些精度，就保留一个标识日期（v2026.12.25），表示这个版本是最新版本，方便 AI 看，也方便人类识别。就和 deepseek 做的一样。就比如 deepseek 的最新版本是： DeepSeek-V4.1-Flash-1214 。</p>
+<p>（如果是在同一天发布多个版本呢？那就后面加一个点，后面递增序列号，比如 V20251115.1、V20251115.2、V20251115.3）</p>
+<p>AI 开发的很快，每天都会发现一些新 bug ，延迟升级，延迟越久，风险越大。直接就这样更新吧！反正 AI 开发新版本，代价很低，很廉价！</p>
+<p>当然，这也意味着.... 如果你的软件项目，无法快速更新，那它就会被淘汰....</p>
+<p>请注意！这文章，目前我们不能傻傻的遵循，因为 语义化版本 肯定还是有优势的，不能听风就是雨！</p>
+<p>首先，目前的软件供应链，之所以 语义化版本 是因为这个可以区分 稳定版本和预览版本，以及可有可无的小更新、小补丁。</p>
+<p>不是很多系统我们都用 AI 去不断生产的，还有很多软件我们对稳定性要求很高！V20251115.3 这种版本很难让我们知道哪个是稳定版本。起码心里觉得很突兀。</p>
+<p>以前的三段式，其实能披露很多信息，现在没法传递这个管理变更的很多信息了，尤其是企业内部对于代码的责任划分、多人协作上，会造成一定困扰。</p>
+<p>反正有利有弊，起码，那些基石类的经过时间考验的著名的老开源库，还不能这样改。但是新项目，可以试试看。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://www.ccgxk.com/978.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s13-974.html.html"><span>Web 出海之聊聊 AI 视频流行词站</span><time>2026-12-22</time></a></div>
+<div class="pager"><a href="s12-issue-171.html">← 独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元</a><a href="s9-cardealertracker.app.html" style="text-align:right">第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

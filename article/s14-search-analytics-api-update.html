@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>New filtering and reporting capabilities in the Search Analytics API · 网站出海知识库</title>
+<meta name="description" content="Search Analytics API 新增过滤与报告能力——Search Analytics API 现已支持品牌查询过滤、Web 多模态搜索报告以及多国家/多设备筛选，便于自定义报表和自动化工作流。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>New filtering and reporting capabilities in the Search Analytics API</h1>
+<p class="zh-title">Search Analytics API 新增过滤与报告能力</p>
+<div class="meta"><time>2026-11-16</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「Google Search Central Blog」 · 官方 SEO 博客</span></div>
+<div class="tags"><span class="tag">Google 官方</span><span class="tag">英文</span><span class="tag">SEO</span><span class="tag">数据分析</span></div>
+
+<div class="box"><h2>中文导读</h2><p>Search Analytics API 现已支持品牌查询过滤、Web 多模态搜索报告以及多国家/多设备筛选，便于自定义报表和自动化工作流。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Google Search Central Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>Search Analytics API 新增过滤与报告能力——Search Analytics API 现已支持品牌查询过滤、Web 多模态搜索报告以及多国家/多设备筛选，便于自定义报表和自动化工作流。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Branded queries: Group or filter your data by brandedClassification to compare branded and non-branded performance. As i…</li><li>Web multimodal: Set type to webMultimodal to get performance data from Google Lens, Circle to Search on Android, and ima…</li><li>Multi-country and multi-device filters: Use the new filterLists field to filter by several countries or devices in a sin…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>Monday, November 16, 2026</p>
+<p>Over the past year, we introduced several updates to the Search Console Performance report to help you better slice and understand your traffic, including the <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/2025/11/search-console-branded-filter">branded queries filter</a>, <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc">web multimodal search reporting</a>, and <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/googlesearchcentral_today-were-updating-the-search-console-performance-activity-7513191530648727552-CsMa">multi-country and multi-device filtering</a>.</p>
+<p>Today, we're bringing all three capabilities to the <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API</a>, following ecosystem requests to make this data available for custom reporting and automated workflows.</p>
+<h3>How these updates help website owners and developers</h3>
+<p>These API features make it easier for site owners, international businesses, and third-party tool builders to automate reporting at scale. Instead of stitching together separate requests or maintaining complex keyword regex lists, you can now query a group of countries (such as EMEA, LATAM, or DACH) and device combinations in a single API call, and automatically segment branded from non-branded traffic in your dashboards.</p>
+<p>You can also pipe search metrics directly into your dashboards and monitoring workflows to track multimodal performance alongside other Google Search results. Because these filters work together, you can slice your data even further, such as monitoring brand growth across specific regional hubs or seeing which pages perform best in multimodal search across key markets and devices.</p>
+<h3>How to pull the new data from the Search Analytics API</h3>
+<p>We've added three new options to the <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API</a>:</p>
+<ul>
+<li><strong>Branded queries</strong>: Group or filter your data by <code>brandedClassification</code> to compare branded and non-branded performance. As in Search Console, this data is only available for <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/2025/11/search-console-branded-filter#rollout-and-availability">eligible properties</a>. For other properties, the response won't include any rows.</li>
+<li><strong>Web multimodal</strong>: Set <code>type</code> to <code>webMultimodal</code> to get performance data from Google Lens, Circle to Search on Android, and image uploads in Google Search. This data will also be available in BigQuery for properties with an active <a target="_blank" rel="noopener noreferrer" href="https://support.google.com/webmasters/answer/12917675">bulk data export</a>.</li>
+<li><strong>Multi-country and multi-device filters</strong>: Use the new <code>filterLists</code> field to filter by several countries or devices in a single request.</li>
+</ul>
+<p>For the full details, including supported values and combinations, see the <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/webmaster-tools/v1/searchanalytics/query">Search Analytics API documentation</a>.</p>
+<p>We hope these additions make it easier to automate your search performance reporting. If you have any questions or feedback, please reach out to us on <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/showcase/googlesearchcentral/">LinkedIn</a> or post in the <a target="_blank" rel="noopener noreferrer" href="https://support.google.com/webmasters/threads?thread_filter=(category:search_console)">Google Search Central Community</a>.</p>
+<p>Posted by <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/authors/daniel-waisberg">Daniel Waisberg</a>, <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/authors/nati-yosephian">Nati Yosephian</a>, <a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/blog/authors/karin-gadasi">Karin Gadasi</a>, Search Console team.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://developers.google.com/search/blog/2026/11/search-analytics-api-update" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s13-979.html.html"><span>Web出海之善用变体词和GPT</span><time>2026-12-26</time></a><a class="rel" href="s10-red-ocean-is-demand-blue-ocean-is-phrasing.html"><span>红海的是需求，蓝海的是说法</span><time>2026-12-26</time></a><a class="rel" href="s10-new-site-rise-and-collapse.html"><span>新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则</span><time>2026-12-26</time></a><a class="rel" href="s7-google-traffic-drop-diagnosis.html"><span>网站流量突然下跌怎么查：处罚、算法还是故障</span><time>2026-12-25</time></a><a class="rel" href="s7-keyword-cannibalization-gsc.html"><span>博客流量涨了却没订单：用 GSC 排查关键词蚕食</span><time>2026-12-25</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a></div>
+<div class="pager"><a href="s7-cloudflare-d1-r2-workers-pitfalls.html">← Cloudflare D1、R2、Workers 踩坑复盘：免费额度与限制清单</a><a href="2247486284.html" style="text-align:right">让 AI 每天帮我盯 SERP，新站一冒头当天就知道 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

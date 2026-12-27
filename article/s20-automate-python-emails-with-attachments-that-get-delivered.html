@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Automate Python emails with attachments that get delivered · 网站出海知识库</title>
+<meta name="description" content="用 Python 自动化发送带附件的邮件并确保送达——关键邮件如收据、订单确认、合同和数字资产需要附件，但附件会提高退信率并影响送达。文章介绍确保自动可靠送达的要点。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Automate Python emails with attachments that get delivered</h1>
+<p class="zh-title">用 Python 自动化发送带附件的邮件并确保送达</p>
+<div class="meta"><time>2026-06-30</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">Newsletter</span><span class="tag">流量与社媒</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>关键邮件如收据、订单确认、合同和数字资产需要附件，但附件会提高退信率并影响送达。文章介绍确保自动可靠送达的要点。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>用 Python 自动化发送带附件的邮件并确保送达——关键邮件如收据、订单确认、合同和数字资产需要附件，但附件会提高退信率并影响送达。文章介绍确保自动可靠送达的要点。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Follow general email guidelines</li><li>Understand where problems happen and how to spot them</li><li>Create processes that put best practices in motion</li><li>Automate to scale your success for a higher volume</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/email-delivery">Email delivery</a> June 30th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/gsvoboda">Greg Svoboda</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered&amp;title=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Email</a></li>
+</ul>
+<p>Some of the most important emails require attachments, such as receipts, order confirmations, contracts, or digital assets. You need those emails to arrive automatically and reliably when customers and partners expect them.</p>
+<p>But attachments tend to increase bounce rates due to either security concerns, reduced engagement signals, or inbox provider policies, making deliverability harder to guarantee.</p>
+<p>A few key practices help you get top-tier deliverability when email attachments really matter:</p>
+<ul>
+<li>Follow general email guidelines</li>
+<li>Understand where problems happen and how to spot them</li>
+<li>Create processes that put best practices in motion</li>
+<li>Automate to scale your success for a higher volume</li>
+</ul>
+<p>Below, we’ll show you how to implement these practices in a Python application.</p>
+<p>Why emails with attachments fail delivery</p>
+<p>Email bounces happen for a host of reasons. If you send attachments and see bounces, those files are likely causing delivery failures.</p>
+<h4>Attachments pose security risks</h4>
+<p>Phishing and malware attacks often use attachments, so inbox providers scrutinize them closely:</p>
+<ul>
+<li>Providers automatically block anything executable or compressed (e.g., .7z, .rar, .exe). This policy often extends to .zip files.</li>
+<li>Providers see red flags when you send unsolicited attachments, especially from new domains, even for “safe” file types like PDFs.</li>
+</ul>
+<h4>Attachments affect sender reputation</h4>
+<p>Recipients tend to avoid opening messages with unexpected attachments. Lower open rates, in turn, harm your <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/how-to-check-your-ip-reputation">domain reputation</a>, making it even harder to deliver your emails.</p>
+<p>Improving your deliverability starts with digging into exactly where you’re having problems. The first resource to consult is SMTP bounce messages.</p>
+<p>Study your bounce messages</p>
+<p>If your emails regularly bounce back, it’s fair to assume the underlying issue is the file attachments. You can find out more by examining the error reports.</p>
+<p>The <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/manual#activity-and-statistics">Postmark dashboard</a> helps you make sense of errors. If you don’t have the tool set up, you can look into the bounce messages in your sending inbox.</p>
+<p>This SMTP error message shows what you might see when an attachment causes an email to bounce:</p>
+<pre><code>From: Mail Delivery System MAILER-DAEMON@recipient-isp.com
+To: sender@yourdomain.com
+Date: Wednesday, Apr 22, 2026, 3:28 PM
+Subject: Undeliverable: Project Files Update
+Delivery has failed to these recipients or groups:
+recipient@example.com
+Your message was rejected by the recipient's email system because it was flagged as a security risk or spam. 
+
+Diagnostic information for administrators:
+Generating server: example.com
+recipient@example.com
+#554 5.7.1 Service unavailable; Message rejected: Attachment content triggered security policy (SPAM-FILTER-ATTACHMENT) ##
+Original message headers:
+Return-Path: sender@yourdomain.com
+Received: from yourdomain.com (192.168.1.100) by example.com
+(10.0.0.1) with Microsoft SMTP Server id 15.1.2507.35; Wed, 22 Apr 2026 15:27:55 -0700
+Subject: Project Files Update
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary=&quot;--boundary_12345&quot;
+----boundary_12345
+Content-Type: application/x-zip-compressed; name=&quot;invoice_details.zip&quot;
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename=&quot;invoice_details.zip&quot;
+</code></pre>
+<p>At a high level, this report shows that the inbox provider flagged your email as a security risk. The specific SMTP error code <code>554 5.7.1</code> indicates that your attachment triggered the inbox security policy. The attached file is a <code>.zip</code> — compressed files are more likely to cause problems than some other attachment types.</p>
+<p>Error code 554 often indicates a problem with attachments. Depending on the security policies your inbox providers use, you might see the following errors.</p>
+<p>| Code | Message | Meaning |<br />
+| 450 | Requested mail action not taken: mailbox unavailable. | Temporary bounce, often due to rate limiting or “greylisting” because of suspicious behavior (including attachments). Retry. |<br />
+| 550 | Requested action not taken: mailbox unavailable. | Permanent rejection, otherwise similar to 450 . Non-specific, but attachments a likely cause if sent. |<br />
+| 550 5.7.1 | Policy/security rejection | Email violated a security policy. Attachment content is a likely cause. |<br />
+| 552 | Requested mail action aborted: exceeded storage allocation. | Attachment and/or message size are too large to be stored, or mailbox is full. |<br />
+| 552 5.3.4 | Message too big: The attachment exceeds the server's per-message size limit. | Total size of message and attachments is too large. |<br />
+| 552 5.6.2 | Attachment too large | Attachment itself is too large. |<br />
+| 552 5.7.1 | Policy violation: Message blocked due to spam-related content or security policies. | Attachment size and content/format both triggered the bounce. |<br />
+| 554 | Transaction has failed | Message rejected. Attachments a likely cause if sent. |<br />
+| 554 5.6.0 | Unsupported content | Attachment type is banned by policy. |<br />
+| 554 5.7.1 | Security policy violation | Attachment flagged as potential threat. |</p>
+<p>Different error codes can indicate the same problems — attachments that are too large or that raise security red flags due to content or file type.</p>
+<h3>Secure delivery for your attachments, every time</h3>
+<p>Are we suggesting you stop sending attachments? Of course not. After all, some attachments must be sent. So how do you ensure delivery on those critical files? </p>
+<p>Let’s review best practices for sending automated attachments, then the basics of implementing them in a Python application.</p>
+<h3>Best practices for sending attachments</h3>
+<p>Regardless of what your bounce messages show, there are three hard rules:</p>
+<ul>
+<li><strong>Follow size limits:</strong>Inbox provider policies vary, so scope all your emails to the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/support/article/1056-what-are-the-attachment-and-email-size-limits">smallest allowed file sizes</a>:  - Keep <code>TextBody</code> and <code>HtmlBody</code> under 5 MB each. - Limit your total message size, <em>including attachments</em>, to 10 MB<strong>.</strong> - Be conservative with size limits, because <a target="_blank" rel="noopener noreferrer" href="https://inventivehq.com/blog/why-does-base64-increase-file-size">encryption increases file size</a>. A 15 MB attachment can easily grow to over 20 MB after base64 encoding.</li>
+<li><strong>Send only allowed file types:</strong>  - PDFs are the most widely allowed file type. - Standard file types like .docx, .xlsx, .pptx, .csv, .txt, .rtf, .jpg, .png, .bmp, .mp3/4, .wav, and .eml are also widely allowed.   - Note that older Microsoft Office filetypes (.doc, xls, ppt) are often flagged by many corporate email gateways or security tools. - Check your email API to see which <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-api">attachment types</a> they allow. Stricter limits help maintain deliverability.</li>
+<li><strong>Avoid red flags:</strong>  - Executable files (.exe, .bat, .sh, .scr, and .vbs) get your emails blocked. <a target="_blank" rel="noopener noreferrer" href="https://assets.barracuda.com/assets/docs/dms/2025-email-threats-report.pdf">Nearly 90% of binary files</a> in email are malicious. Scripts, including .vbs files, aren’t as commonly abused, but are still <a target="_blank" rel="noopener noreferrer" href="https://www.malwarebytes.com/blog/threat-intel/2025/11/we-opened-a-fake-invoice-and-fell-down-a-retro-xworm-shaped-wormhole">not a good risk</a>. - Avoid HTML files, the <a target="_blank" rel="noopener noreferrer" href="https://www.kaspersky.com/resource-center/threats/malicious-html-attachments">most commonly weaponized file type</a>. - QR codes in an email body or attachment can disguise malicious links. <a target="_blank" rel="noopener noreferrer" href="https://assets.barracuda.com/assets/docs/dms/2025-email-threats-report.pdf">68% of malicious PDFs now contain QR codes</a>. Inbox providers increasingly block them all out of caution. - Skip .svg files, which are used for a <a target="_blank" rel="noopener noreferrer" href="https://www.cloudflare.com/cloudforce-one/research/svgs-the-hackers-canvas/">growing number of malicious attacks</a>. In fact, .svg attacks <a target="_blank" rel="noopener noreferrer" href="https://hoxhunt.com/guide/phishing-trends-report">increased 50-fold</a> in 2025.</li>
+</ul>
+<p>Best practices for attachments include “softer” guidelines, as well. You may need to adapt these, but following them closely improves delivery rates.</p>
+<ul>
+<li><strong>Send attachments sparingly. Only send information in an attachment when that’s truly the best format:</strong>  - If the content fits in the email body without too much formatting, put it there. Use <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/templates-api">tested templates</a> where possible. - Send event information in body text or a secure invitation link, as <a target="_blank" rel="noopener noreferrer" href="https://hoxhunt.com/guide/phishing-trends-report">.ics files are a growing tool for phishing attacks</a>. - Spam filters find it easier to parse <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/user-guide/send-email-with-api/send-a-single-email">embedded images</a>, so opt for these over small .jpg or other image file attachments. - Reserve attachments for critical documents such as invoices, detailed receipts, and contracts, or for digital assets such as transparent image files.</li>
+<li><strong>Maintain a high</strong><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/how-to-check-your-ip-reputation">sender reputation</a><strong>score for any mail server sending attachments. Use a dedicated server for</strong><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/what-is-transactional-email-and-how-is-it-used">transactional emails</a><strong>and send attachments from that domain:</strong>  - <strong>Don’t send attachments to bulk mailing lists or from bulk email servers. Keep attachments out of marketing emails.</strong> - Only send attachments that recipients are highly likely to open. They won’t click on unsolicited attachments (and they shouldn’t!).</li>
+<li><strong>Use a file format that’s easy to open and hard to exploit. You need your attachments to be delivered</strong><em>and</em><strong>opened to keep your reputation score high:</strong>  - Use PDF files whenever possible. Standard document formats like .doc(x), .xls(s), and .ppt(x) are no less safe than PDFs, but PDFs are more deliverable:  - Outdated inbox security policies may still treat PDFs as more secure than other document formats. - PDFs are a universal open standard, so all recipients can open them. - For image files, use .jpg or .png if you need transparency. - Avoid sending compressed files. If you must, use .zip.</li>
+<li><strong>Use secure links for larger or executable files. Transactional email recipients already have a relationship with you, so you can ask them to log in to access valuable files. Keep the most sensitive information out of email and store it where you have more control over access.</strong></li>
+</ul>
+<p>These guidelines help you deliver your most important files successfully. Next, we’ll show you the basics of how to do this in a Python application.</p>
+<h3>Use built-in Python libraries to send attachments</h3>
+<p>The code sample below shows the most basic way to send an email with an attachment. It uses two built-in Python modules to send a ready .pdf file.</p>
+<pre><code>import smtplib
+from email.message import EmailMessage
+
+# Create the email
+msg = EmailMessage()
+msg['Subject'] = 'Receipt Attachment'
+msg['From'] = 'your_email@example.com'
+msg['To'] = 'recipient@sample.com'
+msg.set_content('Hello,\n\nThis is a test email with an attached receipt.\n')
+
+# Attach a file
+file_path = 'example_receipt.pdf'
+with open(file_path, 'rb') as f:
+file_data = f.read()
+file_name = f.name
+
+msg.add_attachment(file_data, maintype='application', subtype='pdf', filename=file_name)
+
+# Send the email via SMTP server
+smtp_server = 'smtp.example.com'
+smtp_port = 587
+
+with smtplib.SMTP(smtp_server, smtp_port) as server:
+server.starttls() # Secure the connection
+server.login('your_email@example.com', 'your_password')
+server.send_message(msg)
+
+print(&quot;Email sent successfully!&quot;)
+</code></pre>
+<p>This code is a bare-bones way of sending email. You can integrate it into an automated workflow triggered by an application event.</p>
+<h4>Automate for efficiency and consistency</h4>
+<p>You already know that you should only send essential attachments automatically — receipts, invoices, and contracts, all documents your users expect. </p>
+<p>The automatic trigger for these messages is user action in your application. In this scenario, human involvement can derail efficiency. Design, test, and monitor your process carefully, then let it run hands-off to ensure delivery.</p>
+<p>Here’s a simple automation script that takes data from an in-application event to create an attachment and send an email:</p>
+<pre><code>import smtplib
+from email.message import EmailMessage
+import os
+
+def generate_receipt(order):
+    &quot;&quot;&quot;Create a simple text receipt file.&quot;&quot;&quot;
+    filename = f&quot;receipt_{order['order_id']}.txt&quot;
+
+    with open(filename, 'w') as f:
+        f.write(f&quot;Order ID: {order['order_id']}\n&quot;)
+        f.write(f&quot;Customer: {order['customer_name']}\n&quot;)
+        f.write(f&quot;Email: {order['customer_email']}\n\n&quot;)
+        f.write(&quot;Items:\n&quot;)
+
+        total = 0
+        for item in order['items']:
+            line_total = item['price'] * item['quantity']
+            total += line_total
+            f.write(f&quot;- {item['name']} (x{item['quantity']}): ${line_total:.2f}\n&quot;)
+
+        f.write(f&quot;\nTotal: ${total:.2f}\n&quot;)
+
+    return filename
+
+def send_email_with_attachment(to_email, subject, body, reply_to, attachment_path):
+    &quot;&quot;&quot;Send email with attachment.&quot;&quot;&quot;
+    msg = EmailMessage()
+    msg['Subject'] = subject
+    msg['From'] = 'your_email@example.com'
+    msg['Reply-To'] = reply_to 
+    msg['To'] = to_email
+    msg.set_content(body)
+
+    # Attach file
+    with open(attachment_path, 'rb') as f:
+        file_data = f.read()
+        file_name = os.path.basename(f.name)
+
+    msg.add_attachment(file_data, maintype='application', subtype='octet-stream', filename=file_name)
+
+    # Send email
+    with smtplib.SMTP('smtp.example.com', 587) as server:
+        server.starttls()
+        server.login('your_email@example.com', 'your_password')
+        server.send_message(msg)
+
+def process_purchase(order):
+    &quot;&quot;&quot;Simulates handling a completed purchase.&quot;&quot;&quot;
+    print(f&quot;Processing order {order['order_id']}...&quot;)
+
+    # Step 1: Generate receipt
+    receipt_file = generate_receipt(order)
+
+    # Step 2: Send confirmation email
+    subject = f&quot;Your Order Confirmation #{order['order_id']}&quot;
+    body = f&quot;&quot;&quot;Hi {order['customer_name']},
+
+Thank you for your purchase! Your order has been processed successfully.
+
+Please find your receipt attached.
+
+Best regards,
+Your Store Team
+&quot;&quot;&quot;
+    send_email_with_attachment(
+        order['customer_email'],
+        subject,
+        body,
+       reply_to='orders@example.com',
+        receipt_file
+    )
+
+    # Optional: clean up the receipt file
+    os.remove(receipt_file)
+
+    print(&quot;Order processed and email sent.&quot;)
+
+# ---- Example usage (simulated purchase event) ----
+if __name__ == &quot;__main__&quot;:
+    sample_order = {
+        &quot;order_id&quot;: &quot;12345&quot;,
+        &quot;customer_name&quot;: &quot;Jane Doe&quot;,
+        &quot;customer_email&quot;: &quot;customer@sample.com&quot;,
+        &quot;items&quot;: [
+            {&quot;name&quot;: &quot;T-shirt&quot;, &quot;price&quot;: 19.99, &quot;quantity&quot;: 2},
+            {&quot;name&quot;: &quot;Hat&quot;, &quot;price&quot;: 14.99, &quot;quantity&quot;: 1}
+        ]
+    }
+
+    # This simulates the trigger after a successful checkout/payment
+    process_purchase(sample_order)
+</code></pre>
+<p>Automating receipt creation and message sending means you know exactly what you sent and when. This approach helps you avoid sending a bad file type, as attachments always go out from the same mail server.</p>
+<p>In theory, this could create an attachment that’s too large, but it’s extremely unlikely. You could add a validation method to address that concern if your application calls for it.</p>
+<p>Notice that the email uses a <code>reply_to</code> field in the header. It’s a good idea to set up an inbox for inbound customer emails. The mailbox you use for automated sending will receive a lot of SMTP reports and other automated messages, and <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/why-are-my-emails-going-to-spam#7-you-dont-have-a-working-reply-to-address-set-up">no-reply addresses</a> often set off spam filters.</p>
+<p>One final adjustment can make your automated messages more efficient. Larger messages with attachments slow servers and delay delivery. Send attachments as a background job instead of sending messages synchronously in <code>process_purchase</code>. In production, use a third-party tool to handle message queues.</p>
+<h3>Next-level deliverability for Python email with Postmark</h3>
+<p>The best way to <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/glossary/email-deliverability">improve attachment deliverability</a> is to use an email service with a strong track record. Postmark makes <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/glossary/email-deliverability">deliverability affordable and accessible</a>, in part by maintaining completely separate services for transactional and bulk email.</p>
+<p>In even better news for Python developers, Postmark recently introduced a new <a target="_blank" rel="noopener noreferrer" href="https://github.com/ActiveCampaign/postmark-python">Python library</a>. Simply import it into your application with the commands <code>pip install postmark-python</code> and <code>import postmark</code>.</p>
+<p>The package gives you access to templates that help you reduce the number of attachments you send, and built-in checks to ensure the attachments and messages you do send are compatible with inbox security policies.</p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered&amp;title=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Automate%20Python%20emails%20with%20attachments%20that%20get%20delivered&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fautomate-python-emails-with-attachments-that-get-delivered">Email</a></li>
+</ul>
+<h4>Greg Svoboda</h4></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/automate-python-emails-with-attachments-that-get-delivered" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a><a class="rel" href="s11-skydive-windows-gpu.html"><span>Skydive 提示连接失败，换张显卡就好了？</span><time>2026-12-20</time></a></div>
+<div class="pager"><a href="s2-2247486394.html">← 群友新站上线不知道干啥？我掏出压箱底的自学方案，顺便聊点扎心的大白话</a><a href="2247485953.html" style="text-align:right">轻装上阵，重新出发 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

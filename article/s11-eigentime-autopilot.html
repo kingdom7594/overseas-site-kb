@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>个人博客六天多了七次提交，谁在更新？ · 网站出海知识库</title>
+<meta name="description" content="12 月 20 日，给两篇 Skydive 文章换了配音视频。 本地的 eigentime 就停在这里。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>个人博客六天多了七次提交，谁在更新？</h1>
+
+<div class="meta"><time>2026-12-27</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>12 月 20 日，给两篇 Skydive 文章换了配音视频。 本地的 eigentime 就停在这里。</p></div>
+<div class="box"><h2>要点</h2><ul><li>写作说明：gpt-6.3-astra 对照提交差异、同步脚本和部署核对记录起草和润色，作者决定发布。</li><li>摊到日历上，六天里每天都有一次，周一两次。</li><li>改过的文件一共 8 个。</li><li>最后添进来的一条，日期在四天前</li><li>12 月 26 日那次提交里，快讯标题是 llm-anthropic 0.32，来源是 Simon Willison。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>12 月 20 日，给两篇 Skydive 文章换了配音视频。本地的 eigentime 就停在这里。到 26 日同步代码，GitHub 上的主分支已经往前走了 7 次提交。</p>
+<p>摊到日历上，六天里每天都有一次，周一两次。摊到<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/archive/">写作归档</a>里，这 7 次提交加起来，一条也没添。</p>
+<p>改过的文件一共 8 个。六条快讯各占一个文件，每添一条，都要改同一份内容锁。剩下的一个是周一更新的 GitHub 项目快照。博客文章目录还是 20 日的样子。</p>
+<h3>最后添进来的一条，日期在四天前</h3>
+<p>12 月 26 日那次提交里，快讯标题是 <code>llm-anthropic 0.32</code>，来源是 Simon Willison。打开文件，日期写着 12 月 22 日。</p>
+<p>22 日是原文的日期，26 日才轮到本站收录。要是图省事，拿 Git 的提交时间给快讯标日期，这条消息就凭空新鲜了四天。</p>
+<p>本站在 GitHub Actions 上设了个定时任务，每天把各个订阅源里的条目放在一起挑。地址已经收过的不要，缺日期或摘要的也不要。余下的按来源权重、新鲜度、关键词等排下来，照现在的配置，一轮最多取一条。</p>
+<p>脚本会去掉一些标题末尾的站名，把过长的标题截短。摘录也从订阅源给的文字里截，整个过程没用语言模型。原文是英文，到了中文<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/wire/">快讯栏</a>里还是英文，旁边标着「来源摘录 · 自动发布」。</p>
+<h3>GitHub 收到了，读者呢？</h3>
+<p>平时从电脑把文章推到主分支，GitHub 就会开始部署。照这样推想，既然在 GitHub 上已经能翻到 <code>llm-anthropic 0.32</code>，等一会儿，网站也就该更新了。</p>
+<p>自动发的快讯，等多久都未必有用。脚本推送时用的是 GitHub Actions 临时发给这次任务的凭证 <code>GITHUB_TOKEN</code>。用它推上去的提交，不会再触发平时那套收到推送就部署的工作流。</p>
+<p>那份被改了六次的内容锁，在这里还派上了一个用场。它不存摘录全文，只记已发布条目的网址路径、日期等身份信息。添了一条快讯，锁里就多一条记录。同步任务发现锁变了，就会在推送之后另行请求部署主分支。接下来才是重新构建网站、发布、检查一组线上地址。</p>
+<p>再往前倒一步，脚本怎么知道有东西可推？这个站的快讯曾经在这里<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/success-signal-from-the-target/">空转了 11 天</a>。每天新写出来的文件，恰好是 Git 还不认识的文件。直接看工作区里哪些文件改过了，看不见它。现在先把快讯和内容锁一起放进 Git 暂存区，看这次准备提交的东西跟上一版差在哪儿。没有差别，到这里就停。</p>
+<p>12 月 26 日的核对记录里，本地、远端和部署成功的那一版，编号都是 <code>c914baf</code>，线上路由检查也过了。记录能对到这里。至于这条快讯排在公开列表的什么位置，标题和来源链接对不对，旁边有没有自动摘录的标记，还得去列表里看。</p>
+<h3>周一为什么多了一次</h3>
+<p>周一多出来的那次提交里，有一个新名字 <code>agent-cutline</code>，还有几个仓库的推送时间和星标数变了。<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/projects/">项目页</a>读的是这份本地快照，省得每来一个读者就去问一遍 GitHub。下个周一再问，快照没变，就不会有这一次提交。</p>
+<p>同一页上的应用截图倒是每天都重看。脚本用浏览器打开应用，拿新画面跟旧图比，差别小就沿用旧图。一个应用可以很久不改，首屏上却有一样东西天天准时变。要是把它也算进去，比较出来的差别就有一部分跟应用改没改毫无关系。</p>
+<p>所以给「万家灯火」截图时，首屏省掉了当天的日期。</p>
+<p>还有些改动，明明已经有了，也先不提交。<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/notes/">公开思考</a>里的笔记是我写的。一句话来回改几遍，每保存一次就让整个网站重新部署一遍，未免太勤。后台每 5 分钟看一次队列，最近 10 分钟没再改，就把攒下来的改动一起提交。要是一直在改，最早那条等满 1 小时，也就不等了。</p>
+<p>这么一来，哪天少了一次提交，光翻 Git 记录反倒看不出缘故。笔记可能还在排队。截图得看浏览器到底打开了应用没有，打开了才谈得上画面没变。快讯也得看订阅源读回来没有，所有来源都读失败了，跟读了一圈没挑出一条，是两回事。</p>
+<h3>多出来的第 8 页</h3>
+<p>回到开头那件事。六条快讯，怎么一条都没进写作归档？</p>
+<p>快讯栏里，来源链接下面有时是一段摘录，有时是对这条消息的判断。两者只放一种。只有带判断、已经复核的快讯才进归档。这六条全是摘录。</p>
+<p>可它们还是改动了归档里的一条旧链接。</p>
+<p>12 月 20 日，中文快讯一共 135 条，每页 20 条，排到第 7 页。到了 26 日，多了六条，正好 141 条。按那天的版本把网站构建出来，第 8 页上孤零零地挂着一条消息：6 月 30 日，关于 Claude Sonnet 5 的发布。</p>
+<p>从六月的写作归档里点过去，链接得把人送到第 8 页。那六条不算写作的摘录，算页码的时候，一条也不能漏。</p>
+<p>写作说明：gpt-6.3-astra 对照提交差异、同步脚本和部署核对记录起草和润色，作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/eigentime-autopilot/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s13-974.html.html"><span>Web 出海之聊聊 AI 视频流行词站</span><time>2026-12-22</time></a></div>
+<div class="pager"><a href="s11-eigentime-ai-apprentice.html">← 让 AI 教我维护博客，为什么又让它代做？</a><a href="s11-eigentime-feature-decisions.html" style="text-align:right">AI 加功能很快，个人博客在哪里停手？ →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

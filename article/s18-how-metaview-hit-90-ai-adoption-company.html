@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>How Metaview hit 90% AI adoption company-wide | Nick Mayhew · 网站出海知识库</title>
+<meta name="description" content="Metaview 如何实现全公司 90% AI 采用 | Nick Mayhew——Nick Mayhew 演示 Metaview 用 Claude Code 和 MCP 把内部表格转为自然语言查询数据库，提升全员数据使用。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>How Metaview hit 90% AI adoption company-wide | Nick Mayhew</h1>
+<p class="zh-title">Metaview 如何实现全公司 90% AI 采用 | Nick Mayhew</p>
+<div class="meta"><time>2026-12-09</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「Lenny&#x27;s Newsletter」 · 产品与增长</span></div>
+<div class="tags"><span class="tag">增长/案例</span><span class="tag">B2B/SaaS</span><span class="tag">产品与定价</span><span class="tag">英文</span></div>
+
+<div class="box"><h2>中文导读</h2><p>Nick Mayhew 演示 Metaview 用 Claude Code 和 MCP 把内部表格转为自然语言查询数据库，提升全员数据使用。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Lenny&#x27;s Newsletter），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>Metaview 如何实现全公司 90% AI 采用 | Nick Mayhew——Nick Mayhew 演示 Metaview 用 Claude Code 和 MCP 把内部表格转为自然语言查询数据库，提升全员数据使用。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Why tracking AI use by tool tells you more than counting licenses</li><li>How ops and finance built the analytics warehouse with Claude Code</li><li>The MCP that lets anyone query company data in plain English</li><li>How Metaview’s head of finance started shipping PRs</li><li>Build vs. buy: what Metaview learned from developing Rook</li><li>The October/November adoption jump and the Opus 5.5 moment</li><li>Why 2027 is about agent cost optimization</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><strong>Nick Mayhew</strong> is a Member of Product Staff at Metaview, which builds AI agents for recruiters. When he joined about two years ago, Metaview ran its internal tracking from one master spreadsheet that only one person really understood. Since then, Metaview’s ops team and head of finance have used Claude Code to move that data into an analytics database wrapped in an MCP, so anyone can ask questions in plain English and get answers from live company data. In this episode, Nick demos a live query showing 88% weekly AI adoption and a week-by-week dashboard by team and tool, then shows Rook, Metaview’s internal Slack coding agent with over 3,500 sessions and 1,600 merged PRs.</p>
+<p><strong>Listen or watch on YouTube , Spotify , or Apple Podcasts</strong></p>
+<h4>What you’ll learn:</h4>
+<ul>
+<li>Why tracking AI use by tool tells you more than counting licenses</li>
+<li>How ops and finance built the analytics warehouse with Claude Code</li>
+<li>The MCP that lets anyone query company data in plain English</li>
+<li>How Metaview’s head of finance started shipping PRs</li>
+<li>Build vs. buy: what Metaview learned from developing Rook</li>
+<li>The October/November adoption jump and the Opus 5.5 moment</li>
+<li>Why 2027 is about agent cost optimization</li>
+<li>Why leaders need to build agents hands-on</li>
+</ul>
+<h4>Brought to you by:</h4>
+<p><strong>WorkOS</strong>—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more</p>
+<p><strong>Auros</strong>—The human network behind AI</p>
+<h4>In this episode, we cover:</h4>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU">00:00</a>) Intro</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=113s">01:53</a>) Sub-20% to 90%: the adoption curve</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=228s">03:48</a>) From spreadsheets to a database anyone can query</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=743s">12:23</a>) Live query: AI adoption by department</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=998s">16:38</a>) Breaking down Claude Chat vs. Claude Code vs. Cowork</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1088s">18:08</a>) SDR usage breakdown</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1122s&amp;pp=0gcJCWMAwfN6Pr3D">18:42</a>) Building the week-by-week dashboard</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1243s">20:43</a>) What drove the October/November inflection</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1348s">22:28</a>) Rook: Metaview’s internal Slack coding agent</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1488s">24:48</a>) Build vs. buy: what building Rook actually taught them</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1744s">29:04</a>) Why you have to get hands-on to understand agents</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=1812s">30:12</a>) Cost and optimization: what changes in 2027</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=2028s">33:48</a>) What Nick is building and playing with right now</p>
+<p>(<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=keqwPfcIDgU&amp;t=2185s">36:25</a>) Prompting when Claude won’t cooperate</p>
+<h4>Tools referenced:</h4>
+<p>• Claude Code: <a target="_blank" rel="noopener noreferrer" href="https://claude.com/product/claude-code">https://claude.com/product/claude-code</a></p>
+<p>• ChatGPT/Codex: <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com">https://chatgpt.com</a></p>
+<p>• Rook (Metaview’s internal Slack agent): <a target="_blank" rel="noopener noreferrer" href="https://www.metaview.ai/resources/blog/how-we-built-one-harness-for-every-metaview-agent">https://www.metaview.ai/resources/blog/how-we-built-one-harness-for-every-metaview-agent</a></p>
+<p>• Salesforce: <a target="_blank" rel="noopener noreferrer" href="https://www.salesforce.com">https://www.salesforce.com</a></p>
+<p>• Slack: <a target="_blank" rel="noopener noreferrer" href="https://slack.com">https://slack.com</a></p>
+<p>• MCP (Model Context Protocol): <a target="_blank" rel="noopener noreferrer" href="https://modelcontextprotocol.io">https://modelcontextprotocol.io</a></p>
+<h4>Other references:</h4>
+<p>• Bending Spoons Q3 2026 results (AI inference cost per pull request): <a target="_blank" rel="noopener noreferrer" href="https://bendingspoons.com/documents/financials/2026/bsp-20260930x6k-20261119-210314.pdf">https://bendingspoons.com/documents/financials/2026/bsp-20260930x6k-20261119-210314.pdf</a></p>
+<p>• Coinbase AI spend vs. token usage chart (Brian Armstrong on X): <a target="_blank" rel="noopener noreferrer" href="https://x.com/brian_armstrong/status/2070670644577280109">https://x.com/brian_armstrong/status/2070670644577280109</a></p>
+<h4>Where to find Nick:</h4>
+<p>LinkedIn: <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/nicholas-mayhew/">https://www.linkedin.com/in/nicholas-mayhew/</a></p>
+<p>Metaview: <a target="_blank" rel="noopener noreferrer" href="https://metaview.ai">https://metaview.ai</a></p>
+<h4>Where to find Claire Vo:</h4>
+<p>ChatPRD: <a target="_blank" rel="noopener noreferrer" href="https://www.chatprd.ai/">https://www.chatprd.ai/</a></p>
+<p>Website: <a target="_blank" rel="noopener noreferrer" href="https://clairevo.com/">https://clairevo.com/</a></p>
+<p>LinkedIn: <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/clairevo/">https://www.linkedin.com/in/clairevo/</a></p>
+<p>X: <a target="_blank" rel="noopener noreferrer" href="https://x.com/clairevo">https://x.com/clairevo</a></p>
+<p>Production and marketing by <a target="_blank" rel="noopener noreferrer" href="https://penname.co/">https://penname.co/</a>. For inquiries about sponsoring the podcast, email <a target="_blank" rel="noopener noreferrer" href="https://www.lennysnewsletter.com/cdn-cgi/l/email-protection">[email protected]</a>.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a><a class="rel" href="s9-agentaos.ai.html"><span>第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%</span><time>2026-12-25</time></a><a class="rel" href="s9-autoreels.co.html"><span>第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%</span><time>2026-12-25</time></a><a class="rel" href="s9-immo1.io.html"><span>第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%</span><time>2026-12-25</time></a></div>
+<div class="pager"><a href="s17-gamma-creator-playbook.html">← Inside Gamma&#x27;s creator playbook</a><a href="s7-nano-banana-3-review.html" style="text-align:right">Nano Banana 3 实测：9 个生产场景哪些能用，价格与额度整理 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

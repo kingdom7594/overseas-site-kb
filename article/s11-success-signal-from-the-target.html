@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>命令说成功，目标没变：六次假成功复盘 · 网站出海知识库</title>
+<meta name="description" content="这个博客是 Astro 生成的静态站，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，发布和定时任务跑在 GitHub Actions 里。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>命令说成功，目标没变：六次假成功复盘</h1>
+
+<div class="meta"><time>2026-11-20</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「eigentime」 · SEO 与独立站</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>这个博客是 Astro 生成的静态站，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，发布和定时任务跑在 GitHub Actions 里。</p></div>
+<div class="box"><h2>要点</h2><ul><li>六个例子都来自同一个仓库，不能用来推断这类故障在别的项目里有多常见。</li><li>表里「只有目标能产生的信号」一列，是事后为每个例子选的验收方式，不代表每一次都按它做过验收。</li><li>发生过的事、当时的输出和后续修复，以仓库里的事故记录、提交历史和当前代码为准。第五例的路由机制另外对照了 Cloudflare 文档。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>这个博客是 Astro 生成的静态站，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，发布和定时任务跑在 GitHub Actions 里。从 2026 年 7 月到 9 月，仓库里记下了六次同一形状的故障：命令打印成功、退出码 0，要做的那件事却没有发生。下面六个例子都来自仓库的事故记录，原始输出照录；最后一节写这种记录能说明什么、不能说明什么。</p>
+<p>2026-08-12 同一天里第三次撞上之后，我把它定成这个仓库的一类缺陷，记作「reported success, changed nothing」，并写下一条验收规则：<strong>验收用的信号，必须只有目标本身才能产生。</strong></p>
+<h3>一、密钥存进了另一个账号</h3>
+<p>第二台机器上执行 <code>wrangler secret put X402_SESSION_SECRET</code>，终端打印 <code>✨ Success! Uploaded secret</code>。但那台机器登录的是另一个 Cloudflare 账号，那个账号里没有这个 Worker。wrangler 在非交互 shell 里替人对「要不要创建新 Worker」答了 yes，于是生产密钥被存进了一个新建的空 Worker。</p>
+<p>「Success」是 wrangler 对它自己那一步的判断：上传成功了。它不知道、也不负责判断这是不是你想要的账号。</p>
+<p>现在的做法是在 <code>wrangler.toml</code> 里写死 <code>account_id</code>。登录的账号不对，命令会直接失败，不会再新建一个 Worker。另外加了 <code>npm run check:cf-account</code>，对比 <code>wrangler whoami</code> 和写死的账号 ID，在任何密钥写入或部署之前跑。</p>
+<h3>二、锁文件「更新了 64 条」，一个字节没变</h3>
+<p><code>content.lock.json</code> 记录每篇已发布文章的 URL 和身份字段，CI 会对照它。一次在 <code>main</code> 上执行 <code>npm run content:lock</code>，输出是 <code>Updated content.lock.json with 64 published entries.</code>，可要发布的文章在另一个分支上。64 条进，64 条出，文件没变，它本该消掉的 CI 报错还在。</p>
+<p>这条输出的问题在于：即使命令什么也没做，它打印的内容也一样。现在脚本逐条打印 <code>+</code>、<code>-</code>、<code>~</code>，没有变化时直接说没有变化。</p>
+<h3>三、构建打印 Complete!，插件没有跑</h3>
+<p>改了 <code>astro.config.mjs</code> 里的一个 rehype 插件（处理 Markdown 产出 HTML 的插件），<code>npm run build</code> 打印 <code>[build] Complete!</code>。Astro 的内容缓存提供了上一次的产物，新插件根本没执行。构建确实完成了，完成的是旧东西。</p>
+<p>对策是改了 Markdown 或 rehype 插件之后用 <code>npm run build:clean</code>，先删缓存再构建。它解决不了「你以为改了，其实没生效」的一般问题，只是把这一条已知路径堵上。</p>
+<h3>四、测试把漏洞写成了预期</h3>
+<p>x402 付费文章的会话令牌里有签发时间 <code>iat</code>。测试 fixture 用 <code>iat: 1</code>（也就是 1970 年 1 月 1 日）签了一个令牌，断言它能解锁文章。<code>npm run test:worker</code> 打印 <code>pass 76</code>。</p>
+<p>这条测试通过，是因为验证函数当时只检查签名，<code>iat</code> 写进去了却从来没读过。一个 1970 年签发的令牌能解锁，被测试当成了正确行为。fixture 里看着随手填的值，其实也是一条关于行为的断言：它说「这么老的令牌应该有效」。这句话不该成立。</p>
+<p>修复后，服务端按 <code>iat</code> 判断令牌年龄：太老、缺失、或签发时间远在未来的令牌一律拒绝，cookie 的 <code>Max-Age</code> 只作为给浏览器的提示。</p>
+<h3>五、Worker 代码写好了，生产里从来没跑过</h3>
+<p>2026-07-20 上线 URL 改名和下线处理：改名的路径回 301，下线的回 410，逻辑写在 Worker 里。构建通过，单元测试通过。部署后用 <code>curl</code> 打生产，下线路径返回的是 404，不是 410。</p>
+<p>原因在 Workers Static Assets 的路由顺序。Worker 只在 <code>run_worker_first</code> 里列出的路径上先于静态资产运行；没列出的路径找不到资产时，由 <code>not_found_handling = "404-page"</code> 直接回 404 页，Worker 根本不会被调用。当时的假设是「没有对应资产，就会落到 Worker」，这个假设是错的。同一天还发现，<code>/zh/rss.xml/</code> 去掉末尾斜杠的跳转也因为同样的原因，在生产里一直是死代码。</p>
+<p>单元测试直接调用 Worker 函数，跳过了路由这一层，所以它测不出来。现在 <code>check-links.mjs</code> 里的 <code>checkWorkerRoutingCoverage()</code> 在构建时比对两份配置：每一个重定向源、每一个下线路径（带斜杠和不带斜杠两种写法）都必须出现在 <code>run_worker_first</code> 里，漏一个构建就失败。付费文章的构建脚本也会检查 <code>run_worker_first</code> 是否包含 <code>/x402/*</code>。</p>
+<h3>六、定时任务绿了 11 天，什么都没写</h3>
+<p>快讯（WIRE）由一个每天运行的工作流选材入库。2026-09-12 发现首页最新一条停在 09-01，可当天的运行是绿的，12 秒跑完。</p>
+<p>排查走了两条弯路。先怀疑是「待审满 6 条停止入库」那道闸卡住了，查了待审队列，是空的。再怀疑脚本选不出候选，本地 dry-run 打出 <code>Candidates scored: 58</code>，选材正常。两个假设都被证据否掉之后，剩下的解释是：脚本每天都写了文件，工作流每天都没提交。</p>
+<p>工作流判断「有没有改动」用的是：</p>
+<pre><code>if git diff --quiet -- content.lock.json src/content/wire; then changed=false; else changed=true; fi
+</code></pre>
+<p><code>git diff</code> 看不见未跟踪文件。新快讯是新建文件，属于未跟踪；而当时入库只写草稿，草稿不进 <code>content.lock.json</code>，锁文件也不变。两个被检查的路径都没有 <code>git diff</code> 能看见的变化，<code>changed=false</code>，跳过提交，runner 销毁，当天的草稿一起消失。在本地的快讯目录里放一个探针文件验证：<code>git status --short</code> 显示 <code>?? zz-temp-probe.md</code>，<code>git diff --quiet</code> 的退出码是 0。</p>
+<p>09-03 之前没出事，是因为那时入库直接发布，会改动已跟踪的锁文件，diff 有东西可看。09-03 改成只写草稿本身是对的，但它移除了那个副作用，而这个副作用是另一处缺陷唯一的遮挡。</p>
+<p>修法是先暂存再查索引：<code>git add -A -- &lt;paths&gt;</code>，再 <code>git diff --cached --quiet -- &lt;paths&gt;</code>。另一个同步工作流用的也是旧写法，只是它监视的文件一直是已跟踪的，所以没出事，一并改了。新增的 <code>check-workflows.mjs</code> 进了 <code>npm run check</code>，两个方向都拦：<code>git diff --quiet</code> 没带 <code>--cached</code> 报错；带了 <code>--cached</code> 但前面没有 <code>git add</code> 也报错，因为空索引永远报告「没有改动」。</p>
+<p>写这个守卫时还出了一个小插曲。第一次跑，它正确报出了另一个工作流的问题，读到的退出码却是 0。重新验证后确认脚本的 <code>process.exit(1)</code> 一直是对的，0 来自上一条命令里 <code>$?</code> 取值的位置。<code>$?</code> 是 shell 上一条命令的属性，不是被测脚本的属性。验收动作本身也会产生假成功。</p>
+<h3>六个例子的共同形状</h3>
+<p>| 例子 | 命令给的成功信号 | 目标的真实状态 | 只有目标能产生的信号 |<br />
+| 错账号密钥 | Success! Uploaded secret | 密钥在另一个账号的空 Worker 里 | 生产 Worker 在正确账号下列出这个密钥 |<br />
+| 锁文件空转 | Updated … 64 published entries | 文件未变 | 文件的 diff 非空，或脚本逐条列出变化 |<br />
+| 缓存构建 | [build] Complete! | 产物是旧插件的输出 | 产物 HTML 里出现新插件才会生成的结构 |<br />
+| 1970 令牌 | pass 76 | 过期令牌能解锁 | 用过期令牌请求时被拒 |<br />
+| 未进路由的 Worker | 构建、单测通过 | 生产回 404 | 对生产 curl 得到 410 |<br />
+| WIRE 空转 | 工作流绿、12 秒 | 草稿随 runner 销毁 | 仓库里出现新提交和新文件 |</p>
+<p>每一行里，成功信号都由命令自己产生：命令判断的是「我这一步执行完了」，没有判断「目标变成了我要的样子」。两者在大多数时候一致，所以平时察觉不到它们是两件事。</p>
+<p>检验一个信号是否可靠，最实用的问法是：如果这条命令什么都没做，我看到的输出会不会一样？第二、三、六例的答案都是「一样」。</p>
+<p>还有一个细化的例子。为了确认某个路径的响应是否由 Worker 生成，起初看的是 <code>cf-cache-status</code> 头，结果产生过一次假警报。后来改看 <code>cache-control</code>：只有 Worker 会发 <code>private, no-store</code>，静态资产发的是 <code>public, max-age=0, must-revalidate</code>，两者能区分出是谁回的话。选验收信号之前，先问还有什么也能产生这个信号。</p>
+<h3>防护分两种</h3>
+<p>回头看这些修复，可以分成两类。</p>
+<p>一类让错误状态无法出现。写死 <code>account_id</code> 之后，错账号上的命令会失败，不会再报一次假成功；锁脚本逐条列出变化之后，空转在输出里就看得见。这类修复不需要谁记得去检查。</p>
+<p>另一类是检查：<code>checkWorkerRoutingCoverage()</code>、<code>check-workflows.mjs</code>。它们在构建或 <code>npm run check</code> 时运行，失败时写明是哪个文件、怎么改。能做成第一类的，优先做成第一类；做不到的，检查必须大声失败。</p>
+<p>下面是我对这种故障为什么在这类架构上反复出现的判断，没有和其他架构做过对照。从敲命令到目标真正变化，中间隔着好几层，每一层都可能替目标回答「好了」：本机登录的账号、当前所在的分支、构建缓存、测试对路由层的跳过、边缘节点先查静态资产的顺序、跑完就销毁的 CI runner。层越多，「命令成功」和「目标变化」分开的机会就越多。</p>
+<h3>边界</h3>
+<ul>
+<li>六个例子都来自同一个仓库，不能用来推断这类故障在别的项目里有多常见。</li>
+<li>表里「只有目标能产生的信号」一列，是事后为每个例子选的验收方式，不代表每一次都按它做过验收。</li>
+<li>发生过的事、当时的输出和后续修复，以仓库里的事故记录、提交历史和当前代码为准。第五例的路由机制另外对照了 Cloudflare 文档。</li>
+</ul>
+<p>相关的两篇：<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/eigentime-domain-migration/">域名迁移复盘</a>里也碰到过 <code>run_worker_first</code> 决定哪些路径进 Worker；<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/coding-agent-hooks/">给编码代理装 hook</a>讲的是另一种把软约束变成可验证闸门的做法。</p>
+<p>写作说明：Claude Opus 5.5 根据仓库里的事故记录起草，作者决定发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://eigentime.org/zh/blog/success-signal-from-the-target/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s11-eigentime-autopilot.html"><span>个人博客六天多了七次提交，谁在更新？</span><time>2026-12-27</time></a><a class="rel" href="s11-eigentime-feature-decisions.html"><span>AI 加功能很快，个人博客在哪里停手？</span><time>2026-12-27</time></a><a class="rel" href="s13-978.html.html"><span>AI 时代，版本号命名法已经不合理了！</span><time>2026-12-26</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s7-seo-community-takeaways-2026-12-part2.html"><span>出海站长社群讨论精华（下）：选题、变现与 SEO 误区</span><time>2026-12-23</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a></div>
+<div class="pager"><a href="s11-seo-in-plain-language.html">← 搜索引擎优化到底怎么做？</a><a href="s7-saas-first-sale-case-study.html" style="text-align:right">出海 SaaS 首单复盘：54 天 259 个注册，第一单是怎么来的 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

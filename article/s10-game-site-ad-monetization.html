@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>做小游戏站，我想先算清广告这笔账 · 网站出海知识库</title>
+<meta name="description" content="小游戏站的变现方式里，我最想先研究的是广告：让用户免费玩，通过广告获得收入。 AdSense、激励广告、游戏分发平台分成都有各自的用处，但真正动手前，我想先算清楚，流量怎样变成收入，增加广告又会让体验付出什么代价。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/ads.html">广告投放</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>做小游戏站，我想先算清广告这笔账</h1>
+
+<div class="meta"><time>2026-11-15</time><span>·</span><a href="../topic/ads.html">广告投放</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Otoo」 · 出海实操笔记</span></div>
+<div class="tags"><span class="tag">广告投放</span><span class="tag">Google Ads</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>小游戏站的变现方式里，我最想先研究的是广告：让用户免费玩，通过广告获得收入。 AdSense、激励广告、游戏分发平台分成都有各自的用处，但真正动手前，我想先算清楚，流量怎样变成收入，增加广告又会让体验付出什么代价。</p></div>
+<div class="box"><h2>要点</h2><ul><li>先留下一版基线。 记下当前广告设置、页面速度、收入和游戏开始率。</li><li>一次改一个主要因素。 比如先比较某个位置是否保留，暂时不动整套页面结构。</li><li>尽量让两组同时运行。 使用可用的实验功能或合理分流，并核对两边的国家、设备和样本量。</li><li>把收入和使用情况一起看。 除了总收入、Page RPM，也记录游戏开始率、每次访问收入和回访情况；数据太少就继续观察。</li><li>网页每千次展示收入</li><li>Eligibility requirements for AdSense</li><li>Make sure your site’s pages are ready for AdSense</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>小游戏站的变现方式里，我最想先研究的是广告：让用户免费玩，通过广告获得收入。AdSense、激励广告、游戏分发平台分成都有各自的用处，但真正动手前，我想先算清楚，流量怎样变成收入，增加广告又会让体验付出什么代价。</p>
+<p>看到一个游戏站的收入数字，很容易马上去想：它放了多少款游戏，用的什么模板，能不能照着做一个？</p>
+<p>我更想先往数字下面看。用户从哪里来，一次访问能不能顺利开始游戏，玩完以后还会不会回来，广告出现在什么地方，这些才是站长需要持续经营的部分。</p>
+<p>如果准备做一个面向海外用户的小游戏站，我会把下面几件事先理清楚。</p>
+<h3>一、AdSense 是起点，先分清收入怎么算</h3>
+<p>AdSense 让我觉得值得研究的地方，是可以把收费环节放在广告侧。用户进入网站后直接玩，站长经营内容、体验和流量，再通过符合规则的广告展示获得收入。</p>
+<p>不过，“一千次流量能赚多少钱”这句话还不够具体。这里的流量，可能指访问人数、访问次数、页面浏览量，也可能指广告展示次数，分母不同，算出来的结果就不能直接比较。</p>
+<p>Google 对 <strong>Page RPM，也就是网页每千次展示收入</strong>的定义，是估算收入除以页面浏览量，再乘以 1,000。用这个口径，可以写成：</p>
+<p>&gt; 估算广告收入 = 页面浏览量 ÷ 1,000 × Page RPM。</p>
+<p>假设一个站每月有 20 万次页面浏览，Page RPM 为 5 美元，对应的估算广告收入就是 1,000 美元。如果同样的页面浏览量，Page RPM 变成 13 美元，结果就是 2,600 美元。<strong>这只是解释计算方式的假设，不是收益预测。</strong></p>
+<p>这里不能把 20 万 UV 直接代进去。一个人可能访问多次，一次访问也可能打开多个页面；同一页还可能展示多个广告。广告展示的 RPM，也要和页面的 RPM 分开记录。</p>
+<p>对游戏站来说，这个区别尤其有用：用户在同一个页面玩了很久，页面浏览量未必明显增加。为了增加 PV 把流程切得很碎，或者自动刷新页面和普通广告，也不是我想采用的办法。游戏能否顺畅运行，应该先守住。</p>
+<p>后台显示的广告收入，后面还要扣掉域名、服务器、带宽、游戏授权、获客和维护成本，才能知道这门小生意实际留下多少。</p>
+<h3>二、流量来自哪里，值得单独拆开看</h3>
+<p>同样的页面浏览量，收入可能差很多。国家和地区是一个重要的观察维度，但设备、广告需求、季节、页面内容和广告可见情况，也会影响结果。</p>
+<p>我想先在同一个统计周期里，按国家和地区拆出三组数据：流量占比、收入占比、Page RPM。再结合设备和入口页面，看看差异集中在哪里。</p>
+<p>比如，一个地区贡献了很多访问，收入占比却很小，接下来要查的是：广告单价本来就低，还是手机端布局出了问题？用户进来后有没有开始玩？广告是否正常展示？</p>
+<p>美国、加拿大、英国这些市场可以列入观察，但只盯着“美国流量占比”还不足以决定方向。目标用户是否需要这个游戏，我能不能把语言、加载速度和操作体验做好，同样会影响后续表现。</p>
+<p>这也会反过来影响选题。选择一个游戏关键词时，除了搜索量，我还想知道是谁在搜、想玩什么、现有页面哪里不方便。先找到自己能服务好的人群，再看这部分流量能支撑怎样的收入。</p>
+<h3>三、自动广告和固定广告位，留给实验决定</h3>
+<p>自动广告省去了一部分手动安排位置的工作，适合拿来建立第一版基线；固定广告位则方便站长更细地控制游戏区域周围的布局。</p>
+<p>两种方式都有值得试的地方。我不想只凭别人某一天的收入，就认定哪一种一定更赚钱。</p>
+<p>“昨天用自动广告，今天改成固定广告，今天收入更高”，还不能说明原因。流量数量、国家构成、工作日和周末、广告竞价都可能同时变化。如果连页面布局和加载速度也一起改了，更难知道是哪一项起了作用。</p>
+<p>比较时，我想尽量做到：</p>
+<ul>
+<li><strong>先留下一版基线。</strong> 记下当前广告设置、页面速度、收入和游戏开始率。</li>
+<li><strong>一次改一个主要因素。</strong> 比如先比较某个位置是否保留，暂时不动整套页面结构。</li>
+<li><strong>尽量让两组同时运行。</strong> 使用可用的实验功能或合理分流，并核对两边的国家、设备和样本量。</li>
+<li><strong>把收入和使用情况一起看。</strong> 除了总收入、Page RPM，也记录游戏开始率、每次访问收入和回访情况；数据太少就继续观察。</li>
+</ul>
+<p>广告位数量也需要这样判断。“每页最多 3 个”可以是某个站长自己的布局习惯，不能拿来当作所有网站通用的 AdSense 规则。Google 的政策要求广告或其他付费推广不能多于发布者内容，也需要避免误点击，保证页面能够正常使用。</p>
+<p>小游戏站尤其要留意开始、重玩、下一关和全屏按钮附近的位置。广告贴着这些控件，即使点击率上升，也可能是用户误点。手机横屏、竖屏和游戏全屏切换后，都值得重新走一遍。</p>
+<p>对我来说，一个广告位是否值得保留，要看它带来的收入，也要看它有没有妨碍用户把游戏玩下去。</p>
+<h3>四、Offerwall 可以补充收入，先把交换条件说清楚</h3>
+<p>除了普通展示广告，还可以研究 AdSense 的 <strong>Offerwall</strong>。它常被叫作“积分墙”，不过这里更准确的理解，是让用户选择一种方式支持网站，再获得内容访问权限。</p>
+<p>Google 官方说明中的一种选择是观看激励广告，完成后获得站点内容的访问权限。站长可以设置适用页面、触发频次和访问权益，而不是把它当成又一个普通广告位。</p>
+<p>如果账号里可以使用，我想先选一小部分页面，写清楚用户需要做什么、完成后能获得什么、权限持续多久，让用户主动选择是否观看，再观察选择和完成情况。一次获得几次页面访问，和直接给游戏发放金币、复活机会，是不同的接入设计，不能混为一谈。</p>
+<p>这里还有一个明确区别：<strong>使用平台支持的激励广告形式，不等于可以奖励用户点击普通广告。</strong> 普通广告不能靠“点一下支持本站”或者发奖励来诱导点击。</p>
+<p>收益上，我更关心全站增加了多少，而不只看激励广告自己的单价。假设它多带来一部分收入，同时让更多人放弃开始游戏，或者降低了回访，单看新增收入就不完整。</p>
+<p>所以第一轮想记录的，是触发人数、选择人数、完成情况、全站每次访问收入，以及用户后续是否继续玩。频次和页面范围可以慢慢调整，先留下能比较的结果。</p>
+<h3>五、还没通过审核，先把网站本身做好</h3>
+<p>等 AdSense 审核时，很容易开始研究各种“快一点通过”的办法。我想先回到官方要求：网站是否有自己的、对用户有用的内容，导航是否清楚，页面是否可用，是否符合政策。</p>
+<p>小游戏站尤其需要把游戏来源和使用权限弄清楚。能拿到一个嵌入地址，不代表就有权复制、托管或商业化。只堆一批游戏链接，也很难说明自己给用户增加了什么价值。</p>
+<p>玩法说明、操作提示、分类和推荐，都可以从真实使用里补起来。哪些游戏在手机上不好操作，哪些加载慢，哪些已经失效，站长也需要持续整理。这些工作会直接影响用户能不能找到并玩到合适的游戏。</p>
+<p>Google 公布的 AdSense 资格要求里，没有给所有网站设一个统一的“日 UV 达到多少就必过”的门槛。反复删除、重新提交，也不能代替解决审核提示中的问题。我更愿意按实际反馈修改，再按后台流程申请复审。</p>
+<p>Monetag、Adsterra 这类其他广告平台，也可以放进评估清单。但选择时，我想先检查具体广告格式、素材控制、跳转行为、结算条件，以及和现有广告的兼容要求。尤其是弹窗、强制跳转和不适合受众的素材，很可能把短期收入变成后续的流失。</p>
+<p>收款同样需要提前看清楚。账号类型、付款地区、身份和税务信息、可用收款方式，都应以自己的实际条件为准。别人的到账经历，可以提示我要查什么，不能直接替我完成这一步判断。</p>
+<h3>六、平台分成与卖站，是另外两笔账</h3>
+<h4>游戏分发平台分成</h4>
+<p>GameDistribution、GameMonetize、GamePix 这类平台，可以作为研究游戏接入和发行合作的入口。具体游戏能否嵌入、支持什么接入方式、广告怎样展示、收入怎样分配，需要看对应平台和游戏的实际协议。</p>
+<p>这里我想分清两层收入：网站页面上的广告，和游戏内部由分发平台提供的广告。两者可能分别结算，不能看到游戏里出现广告，就以为收入都会进入自己的 AdSense。</p>
+<p>比较合作方案时，除了分成比例，还要看这个比例基于什么收入、有哪些扣除、哪些流量参与结算，以及什么时候能够提现。</p>
+<p>体验也得连起来看。游戏内已经有插屏广告，页面外再频繁出现全屏广告，玩家感受到的是一整段被打断的过程。是否有可配置的频次、能否协调两侧的广告，都值得在接入前确认。</p>
+<h4>出售网站或合作导流</h4>
+<p>一个网站有了持续流量，也可能出现出售网站或导流合作的机会。这条路吸引我的地方，是前面做好的内容、体验和自然流量，可能形成可以转让的资产。</p>
+<p>但谈到这里，需要拿得出持续经营的数据：流量来源是否稳定，收入能否核对，游戏和素材的授权能否继续使用，日常维护需要花多少时间，交接后哪些资源还能正常运行。</p>
+<p>广告账号能否转让、是否需要买方重新申请，也应单独确认，不能默认跟着域名一起交接。</p>
+<p>这些事情让我更愿意从一开始就把收入、成本和授权记录清楚。即使以后一直自己经营，这些记录也能帮助判断网站到底做得怎样。</p>
+<h3>七、如果开始做，我想按这个顺序来</h3>
+<p>先选一个自己愿意长期维护的小方向，做出能正常玩的页面，建立一份简单的经营记录。</p>
+<p>左右滑动查看完整表格。</p>
+<p>| 阶段 | 先完成什么 | 用什么判断下一步 |<br />
+| 游戏和内容 | 确认授权、完成玩法说明，检查手机与桌面操作 | 用户能否找到并顺利开始游戏 |<br />
+| 流量基线 | 记录国家、设备、来源和主要入口页 | 谁在使用，哪些需求带来持续访问 |<br />
+| 基础广告 | 按政策接入，检查游戏控件与广告的位置 | 页面收入、游戏开始率和使用体验 |<br />
+| 小范围优化 | 一次测试一个广告设置，再评估 Offerwall | 全站每次访问收入与回访是否一起改善 |<br />
+| 经营复盘 | 汇总收入、成本、维护时间和授权变化 | 能否持续经营，哪里最值得继续投入 |</p>
+<p>这和我之前整理的<a target="_blank" rel="noopener noreferrer" href="https://otoo.me/find-demand-before-building/">从搜索词找需求</a>是连着的。广告能怎样变现，最后还是要回到一个具体的游戏、一群具体的用户，以及他们为什么愿意再来。</p>
+<p>我想先跑通一个小站：有人找到它，能够顺畅地玩，广告带来可核对的收入，扣掉成本后还值得维护。到了这一步，再考虑增加游戏、拓展流量或者做更多站，判断会更有依据。</p>
+<h3>参考</h3>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/112030?hl=zh-Hans">网页每千次展示收入</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/9724?hl=en">Eligibility requirements for AdSense</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/7299563?hl=en">Make sure your site’s pages are ready for AdSense</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/1346295?hl=en">Ad placement policies</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/48182?hl=en">AdSense Program policies</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/9335564?hl=en">Google Publisher Policies</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/13865318?hl=en">About Offerwall messages</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/13866332?hl=en">Create an Offerwall message</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/12726063?hl=en">Set up a “Rewarded ad” user choice</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://support.google.com/adsense/answer/9121589?hl=en">Policies for ad units that offer rewards</a></li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://otoo.me/game-site-ad-monetization/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s13-977.html.html"><span>Web 出海之只搞 Adsense 也能出成就！</span><time>2026-12-25</time></a><a class="rel" href="s11-b2b-google-search-ads-practice.html"><span>Google 搜索广告：B2B 询盘模拟练习</span><time>2026-11-23</time></a><a class="rel" href="s7-adsense-privacy-consent-revenue.html"><span>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单</span><time>2026-08-22</time></a><a class="rel" href="s2-2247486766.html"><span>别让隐私设置吞了收益！Web 出海站长必看的谷歌 AdSense 广告优化指南</span><time>2026-08-22</time></a><a class="rel" href="2247486008.html"><span>记录一次Reddit 广告投放</span><time>2026-07-10</time></a><a class="rel" href="s7-adsense-rpm-vs-traffic.html"><span>为什么流量低的站 AdSense 收益反而更高：地区与 RPM 实测对比</span><time>2026-06-16</time></a></div>
+<div class="pager"><a href="s9-traxy.ai.html">← traxy.ai：LinkedIn 代运营老板自己做的线索工具，8 个月做到月收款 5.8 万美元</a><a href="s10-new-keyword-research-workflow.html" style="text-align:right">找新词，我想把发现、判断和上线连起来 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-27 16:04</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>
