@@ -1084,7 +1084,7 @@
   归档：`articles/592-第-41-期-2-到-5-人小团队做的-Immo1-2026-年-11-月真实收-1.io.md` · 原文：https://mszmj.com/s/immo1.io/
 - 2026-12-25 · [第 42 期，2 到 5 人小团队做的 LaDataViz，2026 年 11 月真实收款 5,964 美元，比 3 个月前涨了 371%](https://kingdom7594.github.io/overseas-site-kb/article/s9-ladataviz.com.html)（闷声赚美金） — 给 Tableau 提供增强工具，让做仪表盘和管理报表更顺手 最近完整月收款（2026-11）$5,964近 30 天实收 $5,891比 3 个月前▲ 371%$1,266 到 $5,964MRR$2,856123 个活跃订阅，平均…  
   归档：`articles/593-第-42-期-2-到-5-人小团队做的-LaDataViz-2026-年-11--.com.md` · 原文：https://mszmj.com/s/ladataviz.com/
-- 2026-12-25 · [独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-171.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Enjoy：拥挤赛道上线3个月达1万美元月经常性收入] - [2、BlitzReels：独立开发一年，月收入达2100欧元] - [3、Tempu.app：开源AI音…  
+- 2026-12-25 · [独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-171.html)（独立开发变现周刊） — 开发者已经订了 Claude 和 ChatGPT，为什么还要每月再花 14.99 美元买 Enjoy？  
   归档：`articles/594-独立开发变现周刊-第171期-一句提示生成落地页-月入5万美元--171.md` · 原文：https://www.ezindie.com/weekly/issue-171
 - 2026-12-24 · [第 40 期，一个人做的 Readlens，2026 年 11 月真实收款 3,461 美元，比 3 个月前涨了 363%](https://kingdom7594.github.io/overseas-site-kb/article/s9-readlens.live.html)（闷声赚美金） — 拍一张照片就用自然的声音读给你听，课本、菜单、路牌和 PDF 都行，读到哪个字就高亮哪个字  
   归档：`articles/586-第-40-期-一个人做的-Readlens-2026-年-11-月真实收款-3--live.md` · 原文：https://mszmj.com/s/readlens.live/
@@ -1110,7 +1110,7 @@
   归档：`articles/545-第-32-期-TollTracker-2026-年-11-月真实收款-4-0-万-cker.md` · 原文：https://mszmj.com/s/tolltracker/
 - 2026-12-15 · [第 31 期，一个人做的 Hooked，2026 年 11 月真实收款 7,374 美元，比 3 个月前涨了 222%](https://kingdom7594.github.io/overseas-site-kb/article/s9-hooked.so.html)（闷声赚美金） — 买断制的 UGC 短视频广告课程和 AI 制作工具，带发布功能，不收平台订阅费 最近完整月收款（2026-11）$7,374近 30 天实收 $10.5K比 3 个月前▲ 222%$2,291 到 $7,374MRR$1,41337…  
   归档：`articles/531-第-31-期-一个人做的-Hooked-2026-年-11-月真实收款-7-37-d.so.md` · 原文：https://mszmj.com/s/hooked.so/
-- 2026-12-15 · [独立开发变现周刊（第170期） : 邮件工具2个月收入7773美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-170.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Productsfarm 上线 40 天收入突破 $912] - [2、MailCheap：日发百万邮件，月成本仅100美元] - [3、AirPosture：用Ai…  
+- 2026-12-15 · [独立开发变现周刊（第170期） : 邮件工具2个月收入7773美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-170.html)（独立开发变现周刊） — 产品：ProductsFarm 是一个面向新产品和独立开发者的发布与推广平台。 用户粘贴网站后，平台会自动生成并编辑上线页，按周发布产品，收集点赞、评论和访问，同时提供产品分类、榜单、标签、技术栈与创始人等发现入口。  
   归档：`articles/532-独立开发变现周刊-第170期-邮件工具2个月收入7773美元--170.md` · 原文：https://www.ezindie.com/weekly/issue-170
 - 2026-12-14 · [第 30 期，2 到 5 人小团队做的 Zanfia，2026 年 11 月真实收款 2.6 万美元，比 3 个月前涨了 184%](https://kingdom7594.github.io/overseas-site-kb/article/s9-zanfia.com.html)（闷声赚美金） — 给创作者用的 AI 销售和社群平台，用自己的品牌卖课程、做社群 最近完整月收款（2026-11）$26.4K近 30 天实收 $27.4K比 3 个月前▲ 184%$9,299 到 $26.4KMRR$10.5K209 个活跃订阅，平…  
   归档：`articles/526-第-30-期-2-到-5-人小团队做的-Zanfia-2026-年-11-月真实-.com.md` · 原文：https://mszmj.com/s/zanfia.com/
@@ -1118,7 +1118,7 @@
   归档：`articles/520-第-29-期-2-到-5-人小团队做的-ChatSEO-2026-年-11-月真-.app.md` · 原文：https://mszmj.com/s/chatseo.app/
 - 2026-12-12 · [第 28 期，一个人做的 Studizy，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 331%](https://kingdom7594.github.io/overseas-site-kb/article/s9-studizy.html)（闷声赚美金） — 把课程资料自动转成结构化的互动学习笔记、测验题、音频总结和学习对战 最近完整月收款（2026-11）$20.2K近 30 天实收 $16.8K比 3 个月前▲ 331%$4,677 到 $20.2KMRR$11.1K2,083 个活跃…  
   归档：`articles/519-第-28-期-一个人做的-Studizy-2026-年-11-月真实收款-2-0-dizy.md` · 原文：https://mszmj.com/s/studizy/
-- 2026-12-10 · [独立开发变现周刊（第169期） : 付费插队做到3万美元每月](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-169.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、ApplyBot首次销售达到1000美元MRR] - [2、Era AI：AEO/SEO全自动优化工具，约$7k MRR] - [3、Uneed通过付费插队做到约3万…  
+- 2026-12-10 · [独立开发变现周刊（第169期） : 付费插队做到3万美元每月](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-169.html)（独立开发变现周刊） — 产品：ApplyBot 是一款 AI 求职申请代理。 用户上传简历后，它会从雇主官方招聘页抓取岗位，按简历匹配并排序；经用户确认后，代理可代填申请表、附加简历并提交，遇到无法确认的信息会先询问。  
   归档：`articles/514-独立开发变现周刊-第169期-付费插队做到3万美元每月--169.md` · 原文：https://www.ezindie.com/weekly/issue-169
 - 2026-12-08 · [AI Toolbox：给四大 AI 聊天框加文件夹的浏览器扩展，11 个月做到月收款近 3 万美元，95% 靠买断](https://kingdom7594.github.io/overseas-site-kb/article/s9-ai-toolbox.co.html)（闷声赚美金） — 一、先说结论：给四大 AI 聊天框补文件夹，95% 的钱靠一次性买断收上来 AI Toolbox 原名 ChatGPT Toolbox，是两位全栈开发者在 2024 年 9 月做的浏览器扩展，直接嵌进 ChatGPT、Claude、G…  
   归档：`articles/506-AI-Toolbox-给四大-AI-聊天框加文件夹的浏览器扩展-11-个月做到月-x.co.md` · 原文：https://mszmj.com/s/ai-toolbox.co/
@@ -1128,15 +1128,15 @@
   归档：`articles/496-做了十几个网站-为什么还是赚不到钱-oney.md` · 原文：https://otoo.me/make-websites-make-money/
 - 2026-12-03 · [Raphael AI 是怎么拿到流量的 | 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万](https://kingdom7594.github.io/overseas-site-kb/article/s5-2247483986.html)（技术刘出海记） — 增长拆解 Raphael AI 是怎么拿到流量的 一个独立开发者的免费 AI 生图站，如何在 22 个月里做到月访问约 200 万 综述报告｜数据截至 2026 年 11 月 26 日  
   归档：`articles/494-Raphael-AI-是怎么拿到流量的-一个独立开发者的免费-AI-生图站-如何-3986.md` · 原文：https://mp.weixin.qq.com/s/Li6-YRFFGUCSnsOPMg9i7A#rd
-- 2026-12-03 · [独立开发变现周刊（第168期） : 预算管理，月入2万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-168.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、首月作为独立开发者就实现约 2.65 万美元收入] - [2、预算App靠单页爆红：月入2万美元的女性向财务产品] - [3、突破2000美元MRR，Twitter贡…  
+- 2026-12-03 · [独立开发变现周刊（第168期） : 预算管理，月入2万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-168.html)（独立开发变现周刊） — 产品：ScaleReach.ai 是一款 AI 长视频转短视频工具，可从 YouTube、Twitch、Google Drive、Loom 等来源提取精彩片段，自动添加字幕并生成适合 TikTok、Reels、Shorts 发布的成片…  
   归档：`articles/493-独立开发变现周刊-第168期-预算管理-月入2万美元--168.md` · 原文：https://www.ezindie.com/weekly/issue-168
 - 2026-12-01 · [新站上线后每天做什么：12 周增长计划与每日执行清单](https://kingdom7594.github.io/overseas-site-kb/article/s7-new-site-growth-plan.html)（浅滩小虾米博客） — 新站上线后，缺的不是具体动作，而是一份提前定好的增长任务。 动作网上一搜一大把，但今天干哪件、干到多少停、连着几周没动静怎么调，没人替你决定。  
   归档：`articles/483-新站上线后每天做什么-12-周增长计划与每日执行清单-plan.md` · 原文：https://qianshuixia.org/blog/new-site-growth-plan/
-- 2026-11-26 · [独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-167.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、21岁学生SaaS突破3k MRR] - [2、Alarmy：单人开发的防赖床闹钟，世界排名第一，年收入3400万美元] - [3、再次上调SaaS定价至€19/月并…  
+- 2026-11-26 · [独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-167.html)（独立开发变现周刊） — 核心观点：指出传统 build in public、SEO、ads 难以日均10万浏览，而 Nevo David 通过撰写X上热门话题文章、标题放结果并付费推广，使 Postiz 从一年前约14k MRR 增长到现在459k，并在一个…  
   归档：`articles/476-独立开发变现周刊-第167期-世界排名第一的闹钟App-年入3400万美元--167.md` · 原文：https://www.ezindie.com/weekly/issue-167
 - 2026-11-21 · [出海 SaaS 首单复盘：54 天 259 个注册，第一单是怎么来的](https://kingdom7594.github.io/overseas-site-kb/article/s7-saas-first-sale-case-study.html)（浅滩小虾米博客） — 这是一个 AI 出海站的首单复盘：从第一次提交代码到首单用了 54 天，上线后不到 12 天出单，首月（截至 11 月 15 日）累计 259 个外部注册、3 个付费用户。  
   归档：`articles/465-出海-SaaS-首单复盘-54-天-259-个注册-第一单是怎么来的-tudy.md` · 原文：https://qianshuixia.org/blog/saas-first-sale-case-study/
-- 2026-11-19 · [独立开发变现周刊（第166期） : 开源AI创业系统，11周创收110万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-166.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、独立开发：月访客5.3万，目标被ChatGPT/Claude引用] - [2、漫疆字字动画插件：近零成本制作高质量 AI 漫剧] - [3、AI代理工具链项目年经常性…  
+- 2026-11-19 · [独立开发变现周刊（第166期） : 开源AI创业系统，11周创收110万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-166.html)（独立开发变现周刊） — 产品：Microlaunch 是一个面向独立开发者和初创团队的“产品发布与发现平台”，提供产品展示、推广、优惠、榜单及黑客松服务，并计划推出高级订阅。  
   归档：`articles/459-独立开发变现周刊-第166期-开源AI创业系统-11周创收110万美元--166.md` · 原文：https://www.ezindie.com/weekly/issue-166
 - 2026-11-15 · [Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结](https://kingdom7594.github.io/overseas-site-kb/article/s7-antigravity-cli-tips.html)（浅滩小虾米博客） — 先说结论：Gemini 4 放到命令行干工程，模型本身够用。 Carbon (Medium) 做规划和把关，响应时间中位数 13 秒；Hydrogen (Medium) 中位数只要 3 秒，配 Ultra 额度干活很干脆。  
   归档：`articles/441-Antigravity-CLI-使用经验-508-个会话后的缓存与踩坑总结-tips.md` · 原文：https://qianshuixia.org/blog/antigravity-cli-tips/
@@ -1150,19 +1150,19 @@
   归档：`articles/445-Rank-Prompt-四个营销代理老板合伙做的-AI-搜索监测工具-上线-16-.com.md` · 原文：https://mszmj.com/s/rankprompt.com/
 - 2026-11-15 · [traxy.ai：LinkedIn 代运营老板自己做的线索工具，8 个月做到月收款 5.8 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-traxy.ai.html)（闷声赚美金） — 一、先说结论：一家代运营公司把自己找客户的工具做成了产品 Ben Buaron 原本就在经营一家 LinkedIn 代运营公司 Windmill。  
   归档：`articles/446-traxy-ai-LinkedIn-代运营老板自己做的线索工具-8-个月做到月收-y.ai.md` · 原文：https://mszmj.com/s/traxy.ai/
-- 2026-11-12 · [独立开发变现周刊（第165期） : AI视频代运营：月入3.8万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-165.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Thumbwise上线10天营收464美元] - [2、Gamified Lives：从0广告到付费获客的 habit 工具转型] - [3、Glitter AI：独…  
+- 2026-11-12 · [独立开发变现周刊（第165期） : AI视频代运营：月入3.8万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-165.html)（独立开发变现周刊） — 产品：Thumbwise 是一款 Mac 端 iPhone 桌面整理工具。  
   归档：`articles/439-独立开发变现周刊-第165期-AI视频代运营-月入3-8万美元--165.md` · 原文：https://www.ezindie.com/weekly/issue-165
-- 2026-11-05 · [独立开发变现周刊（第164期） : Directify达5万美元年收入的独立SaaS](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-164.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Supply：AI建站时代的设计组件库，600注册→10付费目标] - [2、独立开发eSIM细分App：4个月27k美元退出，96%流量来自SEO] - [3、独立…  
+- 2026-11-05 · [独立开发变现周刊（第164期） : Directify达5万美元年收入的独立SaaS](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-164.html)（独立开发变现周刊） — 独立开发者Danteboiz420推出SaaS工具Supply，提供专为AI建站优化的可复用网站设计与交互模块库。  
   归档：`articles/428-独立开发变现周刊-第164期-Directify达5万美元年收入的独立SaaS--164.md` · 原文：https://www.ezindie.com/weekly/issue-164
-- 2026-10-29 · [独立开发变现周刊（第163期） : 单人公司被Anthropic收购 Pipeline-in-a-Person](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-163.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Calma Color：首款付费用户达成，20美元终身授权] - [2、Popcorn插件获100周活用户：5条冷启动实战经验] - [3、代理经济三类基建：卖代理…  
+- 2026-10-29 · [独立开发变现周刊（第163期） : 单人公司被Anthropic收购 Pipeline-in-a-Person](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-163.html)（独立开发变现周刊） — 独立开发者mrK0z01在Reddit宣布其放松向涂色App Calma Color迎来首位付费用户，成交额20.05美元（终身版本）。  
   归档：`articles/419-独立开发变现周刊-第163期-单人公司被Anthropic收购-Pipeline--163.md` · 原文：https://www.ezindie.com/weekly/issue-163
-- 2026-10-22 · [独立开发变现周刊（第162期） : 5招反常识策略狂揽90万美元MRR](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-162.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、TopTrack.lol：独立音乐人竞拍单曲首页的Outbid式平台] - [2、OpenTweet 达 4000 美元 MRR：侧边项目反超全职收入] - [3、独…  
+- 2026-10-22 · [独立开发变现周刊（第162期） : 5招反常识策略狂揽90万美元MRR](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-162.html)（独立开发变现周刊） — 开发者推出TopTrack.lol，一个模仿Outbid机制的极简音乐推广平台：仅一首歌实时占据全站首页，艺术家付费竞拍顶位，价格每24小时自动减半直至被超越。  
   归档：`articles/416-独立开发变现周刊-第162期-5招反常识策略狂揽90万美元MRR--162.md` · 原文：https://www.ezindie.com/weekly/issue-162
-- 2026-10-15 · [独立开发变现周刊（第161期） : X原创内容奖励首周入账92.18美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-161.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、X原创内容奖励首周入账92.18美元] - [2、独立开发一年：5款工具零收入，销售困局求解] - [3、SaaS联盟营销实战：$600月收入+200美元MRR] -…  
+- 2026-10-15 · [独立开发变现周刊（第161期） : X原创内容奖励首周入账92.18美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-161.html)（独立开发变现周刊） — 这个计划具体怎么赚钱？ 1、发布原创内容 可以是原创推文、技术分析、行业观察、图片、视频或长文章。  
   归档：`articles/409-独立开发变现周刊-第161期-X原创内容奖励首周入账92-18美元--161.md` · 原文：https://www.ezindie.com/weekly/issue-161
-- 2026-10-08 · [独立开发变现周刊（第160期） : ChatGPT插件单周新增50万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-160.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、Vidyst获首笔付费客户，达成20美元月经常性收入] - [2、滑动幻灯片App：单格式撬动10万美元月收入] - [3、FreeReader副项目首获6美元：免费…  
+- 2026-10-08 · [独立开发变现周刊（第160期） : ChatGPT插件单周新增50万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-160.html)（独立开发变现周刊） — 20美元MRR虽小，却是关键冷启动信号——尤其在竞争激烈的直播基础设施赛道，验证了细分需求（如低延迟、免托管、开发者友好API）的真实付费意愿。  
   归档：`articles/405-独立开发变现周刊-第160期-ChatGPT插件单周新增50万美元--160.md` · 原文：https://www.ezindie.com/weekly/issue-160
-- 2026-09-30 · [独立开发变现周刊（第159期） : 300万美元年收入面试神器](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-159.html)（独立开发变现周刊） — [分享独立开发、产品变现相关内容，每周五发布。 [目录] - [1、OpenTweet：独立开发1年达成3700美元月经常性收入] - [2、Traxy：SaaS已死] - [3、PumpGTM：AI原生多渠道GTM工具，4周获25家…  
+- 2026-09-30 · [独立开发变现周刊（第159期） : 300万美元年收入面试神器](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-159.html)（独立开发变现周刊） — 产品：OpenTweet 是一个面向 X 平台的社交媒体自动化发布工具，主打"AI Agent 发推"能力。  
   归档：`articles/402-独立开发变现周刊-第159期-300万美元年收入面试神器--159.md` · 原文：https://www.ezindie.com/weekly/issue-159
 - 2026-09-28 · [从流量平台挖掘异常流量，学习别人的流量渠道打法](https://kingdom7594.github.io/overseas-site-kb/article/2247486207.html) — 之前分享过taaft 获取流量，可以用同样的思路在其他平台去做类似的操作获取。 但是会有个问题，就是去哪里找这样的平台，应该怎么去做。  
   归档：`articles/400-从流量平台挖掘异常流量-学习别人的流量渠道打法-6207.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247486207&idx=1&sn=5b7bfc2d8d4476bc863943c83ce81418&chksm=c28d2ea4f5faa7b2c8d5b33993508c7f8486abd5ae3140c7ee8c0021dcca26a1e655b76d0a07#rd

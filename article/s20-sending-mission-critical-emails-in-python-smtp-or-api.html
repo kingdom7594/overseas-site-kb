@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Sending mission-critical emails in Python: SMTP or API? · 网站出海知识库</title>
 <meta name="description" content="用 Python 发送关键邮件：选 SMTP 还是 API？——从 Python 应用发邮件需权衡前期效率与长期灵活性。文章比较 SMTP 标准协议与 API 方案在关键邮件场景中的取舍。">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=202612271628">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -58,8 +58,8 @@ body = &quot;Hello world! This is an SMTP service test!&quot;
 
     # Create the email object
 test_message = MIMEText(body, &quot;plain&quot;)  # &quot;plain&quot; means text-only email
-test_message[&quot;Subject&quot;] = subject
-test_message[&quot;To&quot;] = to_addr
+test_message&quot;Subject&quot; = subject
+test_message&quot;To&quot; = to_addr
 </code></pre>
 <p><strong>4. Send the email message</strong></p>
 <p>Pull all the pieces together in your script:</p>
@@ -103,12 +103,12 @@ try:
 except ImportError:
    pass
 
-SENDER = os.environ[&quot;POSTMARK_SENDER_EMAIL&quot;]
+SENDER = os.environ&quot;POSTMARK_SENDER_EMAIL&quot;
 </code></pre>
 <p><strong>3. Create an email function</strong></p>
 <p>APIs offer many more sending options than SMTP alone, like <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/templates-api">templates</a>, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bounce-api">bounce tracking</a>, and <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bulk-email">bulk messaging</a>. If you take this route, explore what’s available. This is the most basic email sending function:</p>
 <pre><code>async def main():
-   async with postmark.ServerClient(os.environ[&quot;POSTMARK_SERVER_TOKEN&quot;]) as client:
+   async with postmark.ServerClient(os.environ&quot;POSTMARK_SERVER_TOKEN&quot;) as client:
 
 response = await client.outbound.send(
            postmark.Email(

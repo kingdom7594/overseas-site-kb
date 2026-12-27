@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>命令说成功，目标没变：六次假成功复盘 · 网站出海知识库</title>
 <meta name="description" content="这个博客是 Astro 生成的静态站，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，发布和定时任务跑在 GitHub Actions 里。">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=202612271628">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -30,7 +30,7 @@
 <p><code>content.lock.json</code> 记录每篇已发布文章的 URL 和身份字段，CI 会对照它。一次在 <code>main</code> 上执行 <code>npm run content:lock</code>，输出是 <code>Updated content.lock.json with 64 published entries.</code>，可要发布的文章在另一个分支上。64 条进，64 条出，文件没变，它本该消掉的 CI 报错还在。</p>
 <p>这条输出的问题在于：即使命令什么也没做，它打印的内容也一样。现在脚本逐条打印 <code>+</code>、<code>-</code>、<code>~</code>，没有变化时直接说没有变化。</p>
 <h3>三、构建打印 Complete!，插件没有跑</h3>
-<p>改了 <code>astro.config.mjs</code> 里的一个 rehype 插件（处理 Markdown 产出 HTML 的插件），<code>npm run build</code> 打印 <code>[build] Complete!</code>。Astro 的内容缓存提供了上一次的产物，新插件根本没执行。构建确实完成了，完成的是旧东西。</p>
+<p>改了 <code>astro.config.mjs</code> 里的一个 rehype 插件（处理 Markdown 产出 HTML 的插件），<code>npm run build</code> 打印 <code>build Complete!</code>。Astro 的内容缓存提供了上一次的产物，新插件根本没执行。构建确实完成了，完成的是旧东西。</p>
 <p>对策是改了 Markdown 或 rehype 插件之后用 <code>npm run build:clean</code>，先删缓存再构建。它解决不了「你以为改了，其实没生效」的一般问题，只是把这一条已知路径堵上。</p>
 <h3>四、测试把漏洞写成了预期</h3>
 <p>x402 付费文章的会话令牌里有签发时间 <code>iat</code>。测试 fixture 用 <code>iat: 1</code>（也就是 1970 年 1 月 1 日）签了一个令牌，断言它能解锁文章。<code>npm run test:worker</code> 打印 <code>pass 76</code>。</p>
@@ -54,7 +54,7 @@
 <p>| 例子 | 命令给的成功信号 | 目标的真实状态 | 只有目标能产生的信号 |<br />
 | 错账号密钥 | Success! Uploaded secret | 密钥在另一个账号的空 Worker 里 | 生产 Worker 在正确账号下列出这个密钥 |<br />
 | 锁文件空转 | Updated … 64 published entries | 文件未变 | 文件的 diff 非空，或脚本逐条列出变化 |<br />
-| 缓存构建 | [build] Complete! | 产物是旧插件的输出 | 产物 HTML 里出现新插件才会生成的结构 |<br />
+| 缓存构建 | build Complete! | 产物是旧插件的输出 | 产物 HTML 里出现新插件才会生成的结构 |<br />
 | 1970 令牌 | pass 76 | 过期令牌能解锁 | 用过期令牌请求时被拒 |<br />
 | 未进路由的 Worker | 构建、单测通过 | 生产回 404 | 对生产 curl 得到 410 |<br />
 | WIRE 空转 | 工作流绿、12 秒 | 草稿随 runner 销毁 | 仓库里出现新提交和新文件 |</p>

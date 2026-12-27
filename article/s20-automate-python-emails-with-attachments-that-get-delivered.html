@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Automate Python emails with attachments that get delivered · 网站出海知识库</title>
 <meta name="description" content="用 Python 自动化发送带附件的邮件并确保送达——关键邮件如收据、订单确认、合同和数字资产需要附件，但附件会提高退信率并影响送达。文章介绍确保自动可靠送达的要点。">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=202612271628">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -115,9 +115,9 @@ from email.message import EmailMessage
 
 # Create the email
 msg = EmailMessage()
-msg['Subject'] = 'Receipt Attachment'
-msg['From'] = 'your_email@example.com'
-msg['To'] = 'recipient@sample.com'
+msg'Subject' = 'Receipt Attachment'
+msg'From' = 'your_email@example.com'
+msg'To' = 'recipient@sample.com'
 msg.set_content('Hello,\n\nThis is a test email with an attached receipt.\n')
 
 # Attach a file
@@ -150,19 +150,19 @@ import os
 
 def generate_receipt(order):
     &quot;&quot;&quot;Create a simple text receipt file.&quot;&quot;&quot;
-    filename = f&quot;receipt_{order['order_id']}.txt&quot;
+    filename = f&quot;receipt_{order'order_id'}.txt&quot;
 
     with open(filename, 'w') as f:
-        f.write(f&quot;Order ID: {order['order_id']}\n&quot;)
-        f.write(f&quot;Customer: {order['customer_name']}\n&quot;)
-        f.write(f&quot;Email: {order['customer_email']}\n\n&quot;)
+        f.write(f&quot;Order ID: {order'order_id'}\n&quot;)
+        f.write(f&quot;Customer: {order'customer_name'}\n&quot;)
+        f.write(f&quot;Email: {order'customer_email'}\n\n&quot;)
         f.write(&quot;Items:\n&quot;)
 
         total = 0
-        for item in order['items']:
-            line_total = item['price'] * item['quantity']
+        for item in order'items':
+            line_total = item'price' * item'quantity'
             total += line_total
-            f.write(f&quot;- {item['name']} (x{item['quantity']}): ${line_total:.2f}\n&quot;)
+            f.write(f&quot;- {item'name'} (x{item'quantity'}): ${line_total:.2f}\n&quot;)
 
         f.write(f&quot;\nTotal: ${total:.2f}\n&quot;)
 
@@ -171,10 +171,10 @@ def generate_receipt(order):
 def send_email_with_attachment(to_email, subject, body, reply_to, attachment_path):
     &quot;&quot;&quot;Send email with attachment.&quot;&quot;&quot;
     msg = EmailMessage()
-    msg['Subject'] = subject
-    msg['From'] = 'your_email@example.com'
-    msg['Reply-To'] = reply_to 
-    msg['To'] = to_email
+    msg'Subject' = subject
+    msg'From' = 'your_email@example.com'
+    msg'Reply-To' = reply_to 
+    msg'To' = to_email
     msg.set_content(body)
 
     # Attach file
@@ -192,14 +192,14 @@ def send_email_with_attachment(to_email, subject, body, reply_to, attachment_pat
 
 def process_purchase(order):
     &quot;&quot;&quot;Simulates handling a completed purchase.&quot;&quot;&quot;
-    print(f&quot;Processing order {order['order_id']}...&quot;)
+    print(f&quot;Processing order {order'order_id'}...&quot;)
 
     # Step 1: Generate receipt
     receipt_file = generate_receipt(order)
 
     # Step 2: Send confirmation email
-    subject = f&quot;Your Order Confirmation #{order['order_id']}&quot;
-    body = f&quot;&quot;&quot;Hi {order['customer_name']},
+    subject = f&quot;Your Order Confirmation #{order'order_id'}&quot;
+    body = f&quot;&quot;&quot;Hi {order'customer_name'},
 
 Thank you for your purchase! Your order has been processed successfully.
 
@@ -209,7 +209,7 @@ Best regards,
 Your Store Team
 &quot;&quot;&quot;
     send_email_with_attachment(
-        order['customer_email'],
+        order'customer_email',
         subject,
         body,
        reply_to='orders@example.com',

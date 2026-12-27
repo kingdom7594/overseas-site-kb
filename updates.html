@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>更新日志 · 网站出海知识库</title>
 <meta name="description" content="知识库每日更新与质检日志">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=202612271628">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -69,6 +69,7 @@
 <li>英文：Google Search Central Blog s14（10）、Ahrefs Blog s15（10）、Growth Memo s16（6）、Growth Unhinged s17（15）、Lenny's Newsletter s18（9）、AppTweak ASO Blog s19（15）、Postmark Blog s20（8）</li>
 <li>跳过 12 篇付费墙/正文过短条目（Growth Memo 9、Lenny's Newsletter 3）；英文源 73 篇已生成中文标题+导读（AI 模型 <code>opencode-go/qwen3.8-flash</code>，全文保留英文原文）。</li>
 <li>新来源均按 <code>recent_days=60 / old_refresh_days=14</code> 分层抓取；<code>sources.json</code> 已登记 20 个来源；<code>translate_content.py</code> 负责英文源中文标题/导读增量更新。</li>
+<li>复核修复：清理 RSS 正文中的空括号/裸括号残留（41 篇）、简化周刊类摘要（s12 改为取首条正文）、静态资源加 <code>?v=</code> 构建版本避免浏览器缓存旧 <code>data.js</code> 导致来源筛选为空。</li>
 </ul></div></details><details class="raw"><summary>查看当日质检报告（APPROVE）</summary><div class="md"><h1>知识库质检报告 2026-12-27</h1>
 <p>结论：APPROVE</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>b0a6773</code>「daily: 知识库更新 2026-12-27」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更为：新增 2 篇（<code>s7-google-traffic-drop-diagnosis</code>、<code>s7-keyword-cannibalization-gsc</code>）、更新 1 篇（<code>s7-seo-community-takeaways-2026-12-part2</code>）、下架 0、失败 9；构建层改动：<code>build_kb.py</code> 全量 s8 中文导读摘要与标签规则修复、<code>polish_s8_terms.py</code> 35 篇 Google 译文术语替换、<code>pipeline.py</code> <code>--no-fetch</code> 保留上次抓取报告与 <code>WORKERS</code> 并发参数、<code>validate.py</code> 增加 <code>state.json</code> 卫生检查；精选层 <code>curated/best-practices.json</code> 补入 Show HN 渠道与「流量下跌与关键词蚕食排查（GSC）」一节。已在临时副本执行 <code>python3 pipeline.py --no-fetch</code> 重建并运行 <code>python3 validate.py</code>：<code>validate_rc=0</code>、<code>errors=0</code>、<code>warnings=6</code>，与 <code>QUALITY.md</code> 完全一致。未新建打回 issue（无 P0 / 非 BLOCK）。</p>
