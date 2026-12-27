@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped · 网站出海知识库</title>
-<meta name="description" content="It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapt…">
+<meta name="description" content="200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug——给 SaaS 接入远程 MCP server 的实现过程与踩坑。">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -17,7 +17,7 @@
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">SaaS/产品</span></div>
 <div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
 <div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>给 SaaS 接入远程 MCP server 的实现过程与踩坑。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>那是 2026 年 4 月的一个星期日晚上 11:47。我在昆山的公寓里，我的第二杯抹茶在笔记本电脑旁边变冷了，看着 <code>curl</code> 命令从 <code>https://www.anyrival.com/mcp</code>（我 90 秒前刚刚发送的端点）返回 <code>HTTP 405 Method Not Allowed</code>。</p>
-<p>MCP 集成应该能够让我们的 39 个用户深度的 SaaS 发挥出更大的作用。将 <code>https://www.anyrival.com/mcp</code> 添加到 Claude 桌面配置，并在代理上下文中获取结构化竞争对手报告 - 这种功能可以让您进入 Smithery、进入目录，并交到不想从编辑器中进行上下文切换的 AI 构建者手中。</p>
+<p>MCP 集成应该能够让我们的 39 个用户深度的 SaaS 发挥出更大的作用。将 <code>https://www.anyrival.com/mcp</code> 添加到 Claude Desktop配置，并在代理上下文中获取结构化竞争对手报告 - 这种功能可以让您进入 Smithery、进入目录，并交到不想从编辑器中进行上下文切换的 AI 构建者手中。</p>
 <p>但卷曲是 405-ing。在接下来的 47 分钟内，它的状态为 405。</p>
 <p>这篇文章是我实际发布的内容——架构、我们仅因为对每个更改进行独立代码审查而发现的 3 个无声故障，以及最终投入生产的 200 行代码。</p>
 <h3>关键统计数据</h3>
@@ -32,7 +32,7 @@
 <h3>我们试图做什么</h3>
 <p><a target="_blank" rel="noopener noreferrer" href="https://www.anyrival.com/">AnyRival</a>（以前称为 Analook）是竞争对手分析SaaS。您粘贴一个 URL，我们从 15 个以上的来源（DataForSEO、TwitterAPI.io、Product Hunt、GitHub、Wayback Machine 等）提取数据，然后您会得到一份包含人工智能结论的结构化报告 — <em>杀手级举措</em>、<em>增长模式</em>、<em>可复制性</em>。</p>
 <p>问题是：每次有人想要在代理循环内使用它时，他们都必须手动调用我们的 REST API。发布<code>/api/analyze</code>，轮询<code>/api/v1/status/{id}</code>，获取<code>/api/v1/report/{id}</code>。三个往返，手动 JSON 解析，代理不知道我们有什么工具，除非你说清楚。</p>
-<p>MCP解决了这个问题。一个配置块，代理内省，并且<code>analyze_competitor("lovable.dev")</code>只需在Claude桌面内工作。</p>
+<p>MCP解决了这个问题。一个配置块，代理内省，并且<code>analyze_competitor("lovable.dev")</code>只需在Claude Desktop内工作。</p>
 <p>于是我坐下来写它。</p>
 <h3>计划</h3>
 <ul>
@@ -116,18 +116,18 @@ while job_id in jobs:
 <h4>📚 阅读完整系列</h4>
 <p>本文是 <strong>Product Hunt 启动手册：30x #1 获胜者完整指南</strong> 系列的一部分。集群中的其他指南：</p>
 <ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt 2026 年启动清单</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/product-hunt-launch-playbook-the-definitive-guide-30x-1-winner/">Product Hunt 2026 年发布清单</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/">Product Hunt推出后：保持动力的7种方法</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/29/how-to-pick-a-product-hunt-hunter/">如何挑选Product Hunt猎人（7个标准）</a></li>
 </ul>
 <p><em>在 gingiris.tools 上查找所有 90 多本手册。</em></p>
 <h3>🛠️ 想要这背后的人工智能技能吗？</h3>
-<p>这些策略被打包为可安装的 AI 代理技能 - 可以在 Claude 代码、光标或任何支持 <a target="_blank" rel="noopener noreferrer" href="https://skills.sh">技能</a> 协议的代理中运行。</p>
+<p>这些策略被打包为可安装的 AI Agent Skill - 可以在 Claude Code、Cursor或任何支持 <a target="_blank" rel="noopener noreferrer" href="https://skills.sh">技能</a> 协议的代理中运行。</p>
 <pre><code>npx skills add Gingiris-1031/gingiris-skills
 </code></pre>
 <p>在 <strong>gingiris.tools/skills/</strong> 浏览所有 45+ 成长、SEO/GEO 和开源技能 — 免费、麻省理工学院许可，基于 AFFiNE 的 0→33K GitHub 星际旅程构建。 ````</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
 <div class="artpanel" data-panel="en" style="display:none">
-<div class="box"><h2>英文摘要</h2><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the lapt…</p></div>
+<div class="box"><h2>英文摘要</h2><p>200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug——给 SaaS 接入远程 MCP server 的实现过程与踩坑。</p></div>
 <div class="box"><h2>要点</h2><ul><li>Use FastMCP’s streamable_http_app() to mount an MCP HTTP transport</li><li>Wrap with a Starlette middleware that grabs Authorization: Bearer headers into a ContextVar</li><li>Mount it at /mcp on the existing FastAPI app</li><li>5 tools, each calling the same internal logic the HTTP API uses</li><li>Product Hunt Launch Checklist 2026</li><li>After Product Hunt Launch: 7 Ways to Keep Momentum</li><li>How to Pick a Product Hunt Hunter (7 Criteria)</li></ul></div>
 <div class="box"><h2>全文（English）</h2><div class="md"><p>It was 11:47 PM on a Sunday in April 2026. I was in my Kunshan apartment, my second matcha gone cold next to the laptop, watching a <code>curl</code> command return <code>HTTP 405 Method Not Allowed</code> from <code>https://www.anyrival.com/mcp</code> — the endpoint I’d just shipped 90 seconds ago.</p>
 <p>The MCP integration was supposed to be the thing that let our 39-user-deep SaaS punch above its weight. Adding <code>https://www.anyrival.com/mcp</code> to a Claude Desktop config and getting a structured competitor report inside the agent context — that’s the kind of feature that gets you onto Smithery, into directories, and into the hands of the AI builders who don’t want to context-switch out of their editor.</p>

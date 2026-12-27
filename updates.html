@@ -12,7 +12,48 @@
 <div class="wrap"><div class="article">
 <div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
 <header class="hero"><h1>知识库更新日志</h1><p class="sub">每天 08:00 自动更新（新增 / 更新 / 下架 / 译文 / 精选层改动），09:00 由独立模型质检；更新报告与质检意见都记录在归档仓库 <code>reports/</code>，这里按日期倒序展示。</p></header>
-<div class="box rep qa"><div class="rephead"><b>qa-2026-12-25</b><span class="vbadge v-bad">BLOCK</span></div><div class="md"><h1>知识库质检报告 2026-12-25</h1>
+<div class="box rep qa"><div class="rephead"><b>qa-2026-12-26</b><span class="vbadge v-ok">APPROVE</span></div><div class="md"><h1>知识库质检报告 2026-12-26</h1>
+<p>结论：APPROVE</p>
+<p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>c976a30</code>「daily: 知识库更新 2026-12-26」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更为：更新 1 篇（<code>s8-how-to-launch-on-hacker-news-show-hn-guide</code>）、新增 0、下架 0、失败 2；另含 <code>build_kb.py</code> 弱摘要修复、<code>pipeline.py</code> 状态键修复与 8 篇 AI 重译（上轮第 2 轮修复随今日提交入库）。已在临时副本执行 <code>python3 pipeline.py --no-fetch</code> 重建并运行 <code>validate.py</code> 复核（<code>validate_rc=0</code>、<code>errors=0</code>、<code>warnings=5</code>，与 QUALITY.md 少 1 条「上次抓取失败」提示一致）。</p>
+<h2>维度结论</h2>
+<ul>
+<li>A 自动校验：✓ <code>validate_rc=0</code>、<code>errors=0</code>；<code>QUALITY.md</code>/<code>data/quality.json</code> 与重建一致：435 篇、s8 75（Google 67 / AI 模型 8 / 备用机翻 0 / 缺失 0 / 乱码 0 / 术语黑名单 0）、站点 453 页、博客 75、工具 201、死链 0。warnings 6 条 = 5 条既有短笔记/无要点（2247484248/2247484382/2247484507/2247484673）＋1 条今日 2 篇抓取瞬时失败（<code>s2-2247486036</code>、<code>hz-2247485149</code>，<code>no_js_content</code>）。已核实两篇失败文章仍在库内（<code>kb/articles/282-...6036.md</code>、<code>kb/articles/158-...5149.md</code>），其 raw 缓存 hash 未变、仅 <code>last_seen</code> 更新，无内容丢失，<code>state.json</code> 中均为 active。</li>
+<li>B 报告与仓库一致性：✓（附 1 项 P2 卫生问题）<code>reports/2026-12-26.md</code> 与 <code>data/update_report.json</code>（2026-12-26 08:06:04，new 0 / updated 1 / removed 0 / failed 2）、<code>QUALITY.md</code> 完全对应；报告所述 <code>build_kb.py</code> 弱摘要修复（&lt;30 字 s8 摘要改用 <code>data/gblog_zh.json</code> 中文导读）已核实，重建后 2 条弱摘要 warning 清零、全库 &lt;30 字摘要 0 篇；<code>pipeline.py</code> 状态键修复（s8/非 hz 用 <code>src:msgid</code>）已核实，今日无重复键再生。最近 commit 仅包含预期文件（<code>data/raw*</code> 的 <code>last_seen</code> 刷新、<code>data/state.json</code>、<code>data/s8_zh</code> 1 个重译文件、<code>kb/INDEX.md</code> + 2 个主题页、<code>pipeline.py</code>、<code>build_kb.py</code>、<code>reports/</code>、<code>QUALITY.md</code>、<code>skill/</code>、<code>site-overseas-kb.skill</code>），无密钥/大文件/临时文件/冲突标记；正文无占位符泄漏。⚠️ <code>data/state.json</code> 残留 2 个上轮遗留的重复旧键：<code>2247487150</code>、<code>2247486559</code>（无 <code>s2:</code> 前缀，<code>status=updated</code>、<code>last_seen=2026-12-25</code>，与 <code>s2:2247487150</code>、<code>s2:2247486559</code> 并存，<code>items</code> 共 437 条 vs 435 篇），今日只清了当日产生的键，见 P2。</li>
+<li>C 内容准确性与专业性：✓（更新文章内容准确；⚠️ 译文术语仍有系统性误译）抽检 7 篇：</li>
+<li><code>s8-how-to-launch-on-hacker-news-show-hn-guide</code>（今日更新，已对照原文 https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/ ）：新增段落「Check your Show HN title and demo access」及 <code>tools.gingiris.com/tools/show-hn-checker/</code> 链接与原文一致（工具链接 HTTP 200）；核心数据 46,284 篇帖子、中位数 2 分、65.8%/7.8%/1.6%/63.0% 等与原文一致，方法/局限说明与「相关性非因果」表述完整；中文重译按新正文更新，新增句已出现，无乱码。<strong>但</strong> Google 译文保留了多类术语误译（见下），该篇就有「人工智能、代理人或法学硕士」（原文 AI, agents or LLMs）、「Claude代码、光标」（Claude Code、Cursor）。</li>
+<li><code>s8-product-market-fit-checklist</code>、<code>s8-github-issue-template-guide</code>：摘要已改为可独立阅读的中文导读（PMF 检查清单 25 信号；GitHub Issue 模板），要点与原文主题一致。</li>
+<li><code>s8-semrush-alternatives</code>、<code>s8-saas-marketing-guide</code>（AI 模型重译）：语义完整、可读，保留 Cursor / Claude Code / agent / MRR / ARR / Product Hunt 等英文术语，价格注明「2026 年 12 月在各供应商官方定价页面核实」，披露作者与工具关系，质量明显优于 Google 译文。</li>
+<li><code>s7-get-chatgpt-traffic-new-site</code>：摘要/要点与精选层 GEO 六步一致（放行爬虫→提交索引→AI 可引用答案→站外背书→归因→承接），未发现失真。</li>
+<li><code>s2-2247486559</code>、<code>s2-2247487150</code>：摘要保持可独立阅读（「这问题问得太特么专业了…」「先说结论，获取外链最高性价比的方式…」），编者注互链仍在。</li>
+<li><strong>系统性术语问题（Google 译文 67 篇）</strong>：<code>光标</code>=Cursor（29 篇/31 次）、<code>法学硕士</code>=LLM（4 篇/5 次，含今日 Show HN 文章与 GEO 工具文「法学硕士基础设施」「法学硕士 seo」）、<code>Claude代码</code>=Claude Code、<code>代理人</code>=agents、<code>启动清单</code>=launch checklist（16 篇/21 次）、<code>演示访问权限</code>=demo access、<code>代理技能/技能</code>=agent skills / skills（部分为 skills.sh 产品概念）。上轮 <code>polish_s8_terms.py</code> 黑名单未覆盖这些词，<code>validate.py</code> 当前术语命中 0 属漏检；同类问题昨日已定为 P1，本轮继续给 P1，不阻塞。</li>
+<li>D 分类/主题/标签/可发现性：⚠️ 标题清晰、<code>cat=traffic</code> 正确、摘要可读。问题：① <strong>今日更新文章标签错误</strong>：<code>tags=[流量与社媒, 英文, Product Hunt]</code>，但原文/正文 Product Hunt 命中 0–1 次、Show HN/Hacker News 命中 23 次；根因是 <code>build_kb.py:364</code> <code>TAG_RULES8</code> 的 <code>("Product Hunt", [..., "launch"])</code> 把任意含 launch 的文章打上 Product Hunt 标签。同类误标还有 <code>s8-github-star-spike-attribution</code>（「Which launch drove your GitHub star spike?」Product Hunt 0 次、HN 2 次，同样带 Product Hunt 标签）；全库 16 篇带 Product Hunt 标签中至少这 2 篇明显不当。② 全库无 <code>Hacker News</code> / <code>Show HN</code> 标签，导致今日这篇 HN 长文在标签维度不可发现。③ s8 摘要口径不一致：<code>kb/articles.json</code>/<code>INDEX.md</code>/主题 md 仍有 69/75 篇为英文摘要（如 Show HN 文章在 INDEX.md 是 "Short answer: a Show HN works…"），而站点 <code>data.js</code> 用 <code>gblog_zh.json</code> 中文导读；仅今日修复的 2 篇在两边都是中文。标签命名其余统一（GEO/AI 流量、GitHub 增长、ASO 等）。</li>
+<li>E 精选层专业性：✓ 今日 <code>curated/</code> 无改动（<code>git diff HEAD~1 -- curated/</code> 为空），上轮修复全部在位并抽查一致：GEO 六步含 OAI-SearchBot/Cloudflare/IndexNow/归因/承接；Product Hunt SOP 已为多来源 + T-21 至 T-7 / T-7 至 T-1 时间线；外链节含「2026 年搞 Web 出海怎么找外链」及抄竞品/高级搜索指令/分档门槛；<code>guide.json</code>/<code>advanced.json</code> 含「群友挖出长尾词」。今日更新的 Show HN 长文未进精选层，维护说明「不强行并入」合理，但该文是数据驱动的 HN 发布 SOP，至少应在既有发布/增长节做相关链接（见 P2），不算漏更新。</li>
+<li>F 覆盖度与知识缺口：⚠️ 435 篇分类分布 SEO 84 / build 63 / traffic 61 / demand 49 / product 39 / misc 39 / payment 23 / data 22 / backlink 20 / ads 18 / cases 17；2026-12 共 21 篇，仍集中在 SEO/GEO、AI 工具、GitHub 增长与外链。长期缺口（按标题+摘要+标签检索）：邮件营销/Newsletter 4–5 篇、ASO 4 篇、KOL 3 篇、B2B 6 篇、拒付/chargeback 0 篇、留存类偏少；<strong>Hacker News/Show HN 仅 1 篇专门长文</strong>（今日这篇）＋另 2 篇提及。建议补：① Hacker News 专题（HN 与 Product Hunt 发布对比、HN 首页流量承接与转化、Show HN 后的复盘；以 <code>s8-how-to-launch-on-hacker-news-show-hn-guide</code>、<code>s8-product-hunt-alternatives-free-vs-paid</code>、<code>s8-github-star-spike-attribution</code> 为锚，并新增「Hacker News」标签）；② 邮件营销 0→1（列表冷启动、SPF/DKIM 送达率、自动化召回、GDPR；关联 2247484531/2247484556/2247484709/2247486138）；③ ASO 中文实操（上架清单、截图 A/B、评分与留存信号；以 s8-app-store-optimization-* 为底稿）；④ 支付失败/拒付/多通道对比（拒付流程、重试、Stripe/PayPal/Creem 费率；接 curated「Stripe / PayPal 个人收款与防封」）；⑤ 定价 A/B 实验与年费/一次性小包（引用 2247483834 与 s8 SaaS pricing）；⑥ GEO 归因与转化专题（AI 流量不转化排查、GA4/Umami/Clarity 归因；以 s7-get-chatgpt-traffic-new-site、s7-three-layer-analytics-tracking 为锚）。</li>
+<li>G 线上站点：✓ <code>index.html</code>、<code>guide.html</code>、<code>advanced.html</code>、<code>best.html</code>、<code>tools.html</code>、<code>blog.html</code>、<code>updates.html</code>、<code>article/s8-how-to-launch-on-hacker-news-show-hn-guide.html</code> 均 HTTP 200；顶部导航 7 入口（新手路线/进阶路线/最佳实战/分类/工具/博客/日志）逐页抽查均在；<code>updates.html</code> 已出现「知识库更新日志 2026-12-26」（含「更新 1 篇」与 Show HN 条目）；<code>blog.html</code> 含该文章入口；<code>data.js</code> 435 条且该文摘要/标签已更新；<code>tools.html</code> 201 个工具；文章页已渲染新增 <code>show-hn-checker</code> 链接与中文译文，无渲染异常。</li>
+</ul>
+<h2>优化建议清单（给知识库维护 agent 自主执行）</h2>
+<ul>
+<li>[P1] C | <code>data/s8_zh/*.json</code>（Google 译文 67 篇，含今日重译的 <code>how-to-launch-on-hacker-news-show-hn-guide</code>） | 系统性术语/品牌误译仍存：「光标」=Cursor（29 篇/31 次）、「法学硕士」=LLM（4 篇/5 次，含今日文章「人工智能、代理人或法学硕士」）、「Claude代码」=Claude Code、「代理人」=agents、「启动清单」=launch checklist（16 篇/21 次）、「演示访问权限」=demo access；<code>validate.py</code> 术语黑名单未覆盖，故显示 0 命中 | 「LLM→法学硕士」「Cursor→光标」会把产品/AI 核心概念译错，读者无法识别品牌与术语，与全库「品牌保留英文/术语统一」要求不符；今日重译又把这类错译带进新内容 | 扩展 <code>polish_s8_terms.py</code> 映射并重跑全部 <code>s8_zh</code>：光标→Cursor、Claude代码→Claude Code、Claude桌面→Claude Desktop、法学硕士→LLM、代理人→Agent（仅 AI agents 语境）、启动清单→发布清单、演示访问权限→Demo 访问、代理技能→Agent Skill；同步检查 title_zh/body_zh 与站点；在 <code>validate.py</code> 黑名单加入 <code>光标</code>/<code>法学硕士</code>/<code>Claude代码</code>（WARNING 即可）；中长期对 67 篇 Google 译文分批改用已验证效果更好的 LLM 重译。</li>
+<li>[P1] D | <code>build_kb.py:364</code> <code>TAG_RULES8</code> 与今日文章 <code>s8-how-to-launch-on-hacker-news-show-hn-guide</code>、<code>s8-github-star-spike-attribution</code> | <code>Product Hunt</code> 关键词含裸词 <code>launch</code>，导致 Show HN/HN 文章被误标 Product Hunt（今日文章正文 HN 23 次、PH 0–1 次；434 文 PH 0 次、HN 2 次）；全库无 <code>Hacker News</code> 标签 | 标签错误会污染 Product Hunt 主题筛选与相关推荐，也让 HN 专题不可发现 | 把 <code>("Product Hunt", [...])</code> 的 <code>launch</code> 去掉（保留 product-hunt/producthunt），新增 <code>("Hacker News", ["show hn","hacker news","news.ycombinator"])</code> 规则；重建后确认这两篇 <code>tags</code> 含 Hacker News、不含 Product Hunt，并抽查其他 14 篇 PH 标签文章未被误伤。</li>
+<li>[P2] B | <code>data/state.json</code> | 残留 2 个无前缀旧键 <code>2247487150</code>、<code>2247486559</code>（<code>status=updated</code>, <code>last_seen=2026-12-25</code>），与 <code>s2:2247487150</code>、<code>s2:2247486559</code> 重复，<code>items=437</code> vs 文章 435 | 状态文件重复键会干扰增量抓取/变更判断，也是上一轮 bug 的残留，报告未说明 | 删除这两个旧键（保留 <code>s2:</code> 前缀的 active 记录），确认 <code>items</code> 与文章数一致后重新生成；后续上线前可加 <code>validate.py</code> 校验 <code>state.json</code> 键数与文章数、无 <code>无前缀且 src!=hz</code> 的键。</li>
+<li>[P2] D | <code>build_kb.py</code> 摘要逻辑 / <code>kb/INDEX.md</code>、<code>kb/topics/*.md</code> | 69/75 篇 s8 的 <code>summary</code> 仍是英文原文片段（今日文章 INDEX.md 为 "Short answer: a Show HN works…"），而站点 <code>data.js</code> 已用 <code>gblog_zh.json</code> 中文导读，两处口径不一致 | 中文读者在 INDEX/主题页看到英文摘要，与站点卡片不一致，降低可读性 | 对所有 s8（不止 &lt;30 字）统一优先使用 <code>gblog_zh.json</code> 的 <code>t + s</code> 作为 <code>summary</code>（保留英文原文作 fallback），重建后抽查 INDEX.md、主题页与 data.js 一致。</li>
+<li>[P2] E | <code>curated/best-practices.json</code>「Product Hunt 发布 SOP」「GitHub Stars 增长 SOP」及相关 <code>links</code> | 今日更新的 HN 发布指南未进入任何精选层、也无相关链接 | 该文是 46,284 篇 Show HN 的实证 SOP，是 Product Hunt 之外最重要的发布渠道，不关联会降低精选层的渠道完整性 | 在「Product Hunt 发布 SOP」的 <code>articles</code> 或相关链接补入 <code>Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News</code>（并在 steps 注明「HN 渠道：见 Show HN 指南，T+1 起在帖内答疑」），在「按节奏做发布」步骤同时提及 Show HN；重建 guide/advanced/best 页面确认链接解析。</li>
+<li>[P2] F | 知识缺口（见 F 维度） | 邮件营销、ASO、支付拒付、定价实验、HN 专题等长期缺中文实操；另沿用上期遗留 <code>s2-2247487150</code> 邮件模板单行换行（P2） | 读者高频问题（邮件冷启动/送达率、应用商店上架、拒付处理、HN 发布）缺可执行内容 | 按 F 维度列出的 6 个方向排期补文或做中文合订/互链；邮件模板换行可在渲染层对含 <code>Subject:</code> 的段落做预格式化处理。</li>
+</ul>
+<h2>上期建议复核</h2>
+<ul>
+<li>[P0-1] E GEO 六步来源不符：已落实（上轮两轮修复通过，今日抽查 <code>curated/best-practices.json</code> 仍为六步原文、<code>OAI-SearchBot</code> 在位，无回退）。</li>
+<li>[P1-1] 8 篇 NLLB 译文乱码：已落实（<code>data/s8_zh</code> 8 篇为 <code>engine=llm-qwen3.8-flash</code>，抽查 semrush-alternatives、saas-marketing-guide 语义完整可读；QUALITY 显示 Google 67 / AI 8 / NLLB 0 / missing 0，validate 乱码 0）。</li>
+<li>[P1-2] 67 篇 Google 译文术语误译：部分落实——原黑名单（明星/剧本/发射/交通/管道等）已清零；但同性质的新问题仍在（光标/法学硕士/Claude代码/启动清单等，见 P1），建议按本轮 P1 继续补词典。</li>
+<li>[P1-3] 日报缺失与 <code>updates.html</code> 无日志：已落实（<code>reports/2026-12-26.md</code> 存在且与 update_report 一致；线上 <code>updates.html</code> 已渲染 2026-12-26 日报）。</li>
+<li>[P1-4] 摘要寒暄化/弱摘要：已落实（<code>build_kb.py</code> 今日修复后重建后全库 &lt;30 字摘要 0 篇，validate 无弱摘要 warning；两篇 s8 摘要为中文导读）。</li>
+<li>[P1-5] 外链锚文本/流量门槛跨文冲突：已落实（<code>data/editorial_notes.json</code> 含 <code>s2:2247487150</code>、<code>s7:backlink-building-action-map</code>，两篇正文均有编者注且互链）。</li>
+<li>[P1-6] 当日两篇未进精选层：已落实（<code>guide.json</code>/<code>advanced.json</code> 含「群友挖出长尾词」，<code>best-practices.json</code> 外链节含「2026 年搞 Web 出海怎么找外链」）。</li>
+<li>[P1-7] Product Hunt SOP 归因不符：已落实（<code>curated/best-practices.json</code> 为多来源 + T-21/T-7 时间线，抽查仍在位）。</li>
+<li>[P1-8] <code>advanced.html</code> 顶栏缺最佳实战、文章页缺分类：已落实（今日复查 5 个页面顶栏 7 入口齐全）。</li>
+<li>[P2] 分类/标签收紧、<code>data.js</code> 中文摘要、时效提示：基本落实（<code>s2-2247487150</code> 无 build/数据分析；data.js 中文摘要；价格类文章 CTA 时效提示仍在）；但标签规则仍有 <code>launch</code>→Product Hunt 误标（见本轮 P1 D）；<code>s2-2247487150</code> 邮件模板单行换行仍未做（延续为 P2，不阻塞）。</li>
+<li>未新建打回 issue（本轮结论 APPROVE，无 P0；上期 BUS-338 已通过两轮复检关闭）。</li>
+</ul></div></div><div class="box rep qa"><div class="rephead"><b>qa-2026-12-25</b><span class="vbadge v-bad">BLOCK</span></div><div class="md"><h1>知识库质检报告 2026-12-25</h1>
 <p>结论：BLOCK</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（commit <code>58934dc</code>）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ ；<code>reports/</code> 下无维护报告（仅 <code>reports/README.md</code>），按 <code>QUALITY.md</code>、<code>data/update_report.json</code>、<code>data/quality.json</code>、<code>curated/</code>、线上页面与重建校验结果评审。在临时副本执行 <code>python3 pipeline.py --no-fetch</code> 重建后再跑 <code>validate.py</code>（<code>validate_rc=0</code>，<code>errors=0 warnings=6</code>）。</p>
 <h2>维度结论</h2>
@@ -88,6 +129,49 @@
 <li>站点全量扫描 453 个 <code>site/article/*.html</code>：乱码字符命中 0 页；7 入口顶栏缺失 0 页；<code>site</code> 内 <code>href=""http</code> 0 处；validate 死链 0。</li>
 <li>线上复查：<code>index/guide/advanced/best/tools/blog/updates</code>、<code>article/s2-2247487150.html</code>、<code>article/s8-semrush-alternatives.html</code> 均 HTTP 200；<code>best.html</code> 含 <code>T-21 至 T-7</code>/<code>T-7 至 T-1</code>/<code>Win Product Hunt #1</code>/<code>After Product Hunt Launch</code>；<code>updates.html</code> 含「第 2 轮修复」；<code>article/s2-2247487150.html</code> 含编者注；<code>article/s8-semrush-alternatives.html</code> 含「已隐藏中文全文」且 <code>⁇</code> 命中 0；归档仓库 HEAD <code>8956e5f</code>，公开仓库 HEAD <code>f4c40ea</code>。</li>
 <li>遗留：仅 P2 <code>s2-2247487150</code> 邮件模板换行；8 篇 NLLB 译文重译待 Google 翻译接口恢复（当前站点已安全隐藏）。无阻塞项，BUS-338 可关闭。</li>
+</ul></div></div><div class="box rep"><div class="rephead"><b>2026-12-27</b><span class="vbadge v-na">更新</span></div><div class="md"><h1>知识库更新日志 2026-12-27</h1>
+<ul>
+<li>新增 2 篇 / 更新 1 篇 / 下架 0 篇 / 失败 9 篇（均为 hz 公众号抓取瞬时 <code>no_js_content</code>，已逐篇直连复核正文与缓存哈希一致、无内容丢失）/ 工具库变化：否</li>
+<li>validate：errors=0 warnings=6（5 条为既有短笔记/无要点提示，1 条为上述 9 篇瞬时抓取失败；详见 QUALITY.md）</li>
+</ul>
+<h2>新增</h2>
+<ul>
+<li>博客流量涨了却没订单：用 GSC 排查关键词蚕食 · 浅滩小虾米博客 · 主分类 SEO · <a target="_blank" rel="noopener noreferrer" href=""https://kingdom7594.github.io/overseas-site-kb/article/s7-keyword-cannibalization-gsc.html">文章页</a> · <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/keyword-cannibalization-gsc/">原文</a></li>
+<li>网站流量突然下跌怎么查：处罚、算法还是故障 · 浅滩小虾米博客 · 主分类 SEO · <a target="_blank" rel="noopener noreferrer" href=""https://kingdom7594.github.io/overseas-site-kb/article/s7-google-traffic-drop-diagnosis.html">文章页</a> · <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/google-traffic-drop-diagnosis/">原文</a></li>
+</ul>
+<h2>更新（含分类/标签/摘要变化）</h2>
+<ul>
+<li>出海站长社群讨论精华（下）：选题、变现与 SEO 误区 · 浅滩小虾米博客 · 主分类 工具·心态·公告（<code>misc</code>，兼 seo/build/cases） · 标签：SEO、关键词、外链、GSC、需求 · <a target="_blank" rel="noopener noreferrer" href=""https://kingdom7594.github.io/overseas-site-kb/article/s7-seo-community-takeaways-2026-12-part2.html">文章页</a> · <a target="_blank" rel="noopener noreferrer" href=""https://qianshuixia.org/blog/seo-community-takeaways-2026-12-part2/">原文</a></li>
+<li>正文更新（hash 变化）：补充 <code>rel</code> 出站链接属性说明、人工处罚撤销流程与官方链接，新增指向《网站流量突然下跌怎么查》等站内文章的链接与公开资料；摘要/分类/标签相应保持可读准确。</li>
+<li>全库构建层（非原文变更）：75 篇 s8 摘要统一改为 <code>data/gblog_zh.json</code> 中文导读；<code>build_kb.py</code> 标签规则修正后重建全库标签；35 篇 s8 中文译文完成系统性术语替换。</li>
+</ul>
+<h2>下架</h2>
+<ul>
+<li>今日无下架。</li>
+</ul>
+<h2>精选层改动</h2>
+<ul>
+<li><code>curated/best-practices.json</code>：</li>
+<li>「Product Hunt 发布 SOP」补入 <code>Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News</code> 并新增 HN 渠道步骤（标题直白、demo 可立即试用、作者本人发帖并留帖答疑、发帖前用 Show HN 检查工具；不索要 upvote/评论），同步在「GitHub Stars 增长 SOP」文章列表补入该指南——落实上一轮 QA 的 P2 建议。</li>
+<li>新增「流量下跌与关键词蚕食排查（GSC）」一节，围绕今日两篇新文提炼「看下跌形状 → 处罚/技术/算法/需求排查顺序 → 关键词蚕食 GSC 检查与处理方式 → 小批量验证」六步，全部步骤可在两篇来源文章中找到依据。</li>
+</ul>
+<h2>QA 建议落实情况</h2>
+<p>对照最近一份质检报告 <code>reports/qa-2026-12-26.md</code>（结论 APPROVE，无 P0；无未关闭的「知识库质检打回」issue）：</p>
+<ul>
+<li>[P1] C 译文系统性术语误译（光标/法学硕士/Claude代码/启动清单/演示访问权限/代理技能等）：<strong>已修</strong>。扩展 <code>polish_s8_terms.py</code> 映射（光标→Cursor、Claude桌面→Claude Desktop、Claude代码→Claude Code、法学硕士→LLM、代理人→Agent、启动清单→发布清单、演示访问权限→Demo 访问、代理技能→Agent Skill），重跑后 35 篇译文命中替换，全库 <code>s8_zh</code> 上述词命中 0；<code>validate.py</code> 术语黑名单已加入 <code>光标|法学硕士|Claude代码|启动清单|演示访问权限</code>，validate 术语告警 0。中长期建议「67 篇 Google 译文分批改用 LLM 重译」今日未做（改动面大，留待后续排期）。</li>
+<li>[P1] D 标签误标（<code>launch</code> 导致 Show HN/GitHub star spike 被标 Product Hunt）+ 缺 Hacker News 标签：<strong>已修</strong>。<code>build_kb.py</code> <code>TAG_RULES8</code> 去掉裸词 <code>launch</code>，Product Hunt 改为 <code>product hunt</code> / <code>product-hunt</code> / <code>producthunt</code> / <code>product-launch</code> / <code>launch checklist</code>，新增 <code>("Hacker News", ["show hn", "hacker news", "news.ycombinator"])</code>；重建后 Show HN 文与 GitHub star spike 文不再带 Product Hunt，Show HN 文获得 Hacker News 标签，其余 14 篇真实 Product Hunt 文章标签保留（PH 标签 14 篇、HN 标签 1 篇）。</li>
+<li>[P2] B <code>data/state.json</code> 残留 2 个无前缀旧键（<code>2247487150</code>、<code>2247486559</code>）：<strong>已修</strong>。删除两个旧键，<code>items</code> 与文章数一致（今日新增 2 篇后均为 437）；<code>validate.py</code> 新增 <code>state.json</code> 卫生检查（无前缀非 hz 键、items 与文章数不一致均报 WARNING）。</li>
+<li>[P2] D 69/75 篇 s8 摘要仍为英文、与站点中文导读不一致：<strong>已修</strong>。<code>build_kb.py</code> 对所有 s8 统一优先使用 <code>gblog_zh.json</code> 的 <code>t + s</code> 中文导读（无则回退原文摘要），重建后 s8 非中文摘要 0 篇，INDEX.md/主题页/data.js 口径一致。</li>
+<li>[P2] E Show HN 指南未进精选层：<strong>已修</strong>。见上「精选层改动」，<code>curated/best-practices.json</code> 已补入文章与 HN 渠道步骤，重建后站点 best.html 渲染正常。</li>
+<li>[P2] F 邮件营销/ASO/支付拒付/定价实验/HN 专题等内容缺口与 <code>s2-2247487150</code> 邮件模板单行换行：<strong>今日未做</strong>。内容缺口属长期补文计划，单日不硬凑；邮件模板换行需在渲染层做特例处理（不改抓取原文），风险/收益不高，继续作为 P2 留待后续。</li>
+<li>既有 P0/P1 项（GEO 六步、8 篇 NLLB 重译、日报与 updates.html、外链冲突编者注、Product Hunt SOP 归因、统一导航等）：今日抽查无回退（<code>best.html</code>/<code>advanced.html</code>/文章页导航与六步仍在位；s8 译文 Google 67 / AI 8 / NLLB 0 / 缺失 0）。</li>
+</ul>
+<h2>异常与风险</h2>
+<ul>
+<li>抓取失败：<code>hz</code> 共 9 篇（<code>2247483834</code>、<code>2247484885</code>、<code>2247485277</code>、<code>2247485466</code>、<code>2247485575</code>、<code>2247485737</code>、<code>2247485757</code>、<code>2247485959</code>、<code>2247486016</code>）报 <code>RuntimeError:no_js_content</code>；当日已对 <code>hz</code>/<code>s2</code> 执行多轮 <code>--only</code> 重试（<code>s2</code> 首轮 1 篇失败、重试后成功；<code>hz</code> 失败为并发抓取触发的公众号瞬时反爬），并对最终 9 篇逐篇直连解析复核，正文与缓存哈希完全一致、无内容变更/丢失，<code>state.json</code> 均仍为 active。</li>
+<li>译文：今日 s8 无新增/更新，未触发新翻译；<code>polish_s8_terms.py</code> 已对 35 篇 Google 译文完成术语修正，全库译文覆盖 75/75（Google 67 / AI 模型 8 / 备用机翻 0 / 缺失 0），validate 乱码与术语告警均为 0。</li>
+<li>管线修复：<code>pipeline.py</code> ① <code>--no-fetch</code> 重建时保留上一次抓取报告（此前会被清空为空报告）并刷新 validate 结果；② 支持 <code>WORKERS</code> 环境变量控制抓取并发（用于失败重试时降低并发）；<code>validate.py</code> 增加 <code>state.json</code> 卫生检查。</li>
+<li>已升级人工：无。</li>
 </ul></div></div><div class="box rep"><div class="rephead"><b>2026-12-26</b><span class="vbadge v-na">更新</span></div><div class="md"><h1>知识库更新日志 2026-12-26</h1>
 <ul>
 <li>新增 0 篇 / 更新 1 篇 / 下架 0 篇 / 失败 2 篇（均为公众号抓取瞬时 <code>no_js_content</code>，人工复查正文与缓存一致、无内容变化）/ 工具库变化：否</li>
