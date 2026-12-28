@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元 · 网站出海知识库</title>
+<meta name="description" content="一、先说结论：43 万粉丝也没法让订阅工具一夜爆单，真正跑通靠的是直连账单和拆档提价 在免费有 Google Analytics、开源有 Plausible 和 Umami 的网站统计红海里，DataFast 硬切出了一个让小站长甘愿…">
+<link rel="stylesheet" href="../style.css?v=202612280811">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元</h1>
+
+<div class="meta"><time>2026-12-27</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/demand.html">需求与选品</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「闷声赚美金」 · 海外小产品案例</span></div>
+<div class="tags"><span class="tag">增长/案例</span><span class="tag">选品</span><span class="tag">定价</span><span class="tag">案例与复盘</span><span class="tag">关键词</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>一、先说结论：43 万粉丝也没法让订阅工具一夜爆单，真正跑通靠的是直连账单和拆档提价 在免费有 Google Analytics、开源有 Plausible 和 Umami 的网站统计红海里，DataFast 硬切出了一个让小站长甘愿…</p></div>
+<div class="box"><h2>要点</h2><ul><li>2021 年底到 2023 年，巴厘岛试错与模板攒粉法国计算机科班出身的 Marc Louvion 被裁员后揣着约 2 万美元搬去巴厘岛，连做二十多个小项目后靠一次性付费模板 ShipFast 赚到第一桶金，攒下数十万独立开发者受众与新加坡…</li><li>2024 年 7 月到 2025 年底，124 天慢爬坡与支付打通2024 年下半年上线 DataFast，最初 9 美元套餐承诺不限网站数，足足熬了约 4 个月才破 1000 美元 MRR自报。</li><li>2026 年 1 月到 10 月，密集迭代加拆档提价冲上 3.15 万峰值1 月底拿 Product Hunt 当日第一（830 票），2 月发手机 App，年中连推子域名反向代理、AI 爬虫统计与 MCP 服务，并把多网站与 X 链接归因…</li><li>2026 年 11 月到 12 月下旬，高位回撤与补齐录屏11 月实收回落至 2.67 万美元，12 月 18 日补上会话录屏功能留客。</li><li>先别做大而全的统计后台，挑一个具体收款平台（比如 Polar、Creem、Lemon Squeezy 或 Shopify）做极简归因小插件，只回答哪条外链和哪篇博客真正带来了付款这一个问题。</li><li>第一版就用列式数据库配边缘节点做好子域名反向代理，保证装了广告屏蔽器的程序员访客也能被准确记下，同时把单客存储成本锁死在地板价。</li><li>借鉴超额锁面板但不丢数据的免费试用策略，给足 14 天免绑卡体验，并在后台做出一张站长忍不住想截图发社交平台的蓝橙流量收入对比卡。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><h3>一、先说结论：43 万粉丝也没法让订阅工具一夜爆单，真正跑通靠的是直连账单和拆档提价</h3>
+<p>在免费有 Google Analytics、开源有 Plausible 和 Umami 的网站统计红海里，DataFast 硬切出了一个让小站长甘愿掏月费的窄口子，不堆复杂的跳出率和停留时长报表，直接把访客进站时的来源参数跟 Stripe、Lemon Squeezy、Polar、Shopify 的收款回调打通，一眼看清哪条帖子、哪个关键词真正收到了钱。截至 2026 年 12 月 20 日，这款单人维护的工具累计真实收款已达 37.00 万美元，当前活跃付费订阅 1184 个，MRR 为 2.54 万美元。</p>
+<p>很多人看到创始人是坐拥 43 万 X 粉丝的法国独立开发者 Marc Lou，第一反应会觉得这又是网红靠名气随便割一波的快钱。但我们把历史网页快照、数据处理协议、62 期更新日志和 Google 广告信息公开中心交叉翻了一遍，看到的却是另一幅更真实的图景，他卖一次性代码模板时确实来钱快，可转做每月 9 美元起步的订阅制 DataFast 时，头 124 天才勉强熬到 1000 美元 MRR自报，到 2026 年秋冲上单月 3.15 万美元峰值后，年末同样要面对独立开发者客群项目关停带来的退订回撤。顺手查广告库时我们还撞见一桩怪事，他官方一分钱 Google 广告没投，域名底下却蹲着 6 家香港和越南公司买搜索广告截胡他的 50% 高额分销佣金推测。</p>
+<p>最近完整月收款（2026-11）<strong>$26.7K</strong>近 30 天实收 $24.0K比 3 个月前<strong>▼ 3%</strong>$27.5K 到 $26.7KMRR<strong>$25.4K</strong>1,184 个活跃订阅，平均每月约 $21累计收款<strong>$370.0K</strong>历史累计真实收款</p>
+<p><strong>数据截至 2026年12月20日</strong>。上方收款、MRR 和活跃订阅数均为实际入账记录，不含流量推算。下方拆解写于 2026年12月27日，文中数字以撰写当日为准。</p>
+<p>每周一我会把新冒头和收款突增的 25 个海外小生意整理好发邮件，不发广告，随时可退订。</p>
+<h3>二、它卖什么：跳过虚荣浏览量直连收款账单，再靠拆档把客单价抬高一倍</h3>
+<p>看这张官方在线演示看板就很直观。上方蓝色曲线是每日访客，叠在底下的橙色柱子是当天实际到账的美元。再看左下角的来源表，Direct 直接访问有 1000 人、X 来了 648 人，却连半根橙色收入条都没有，反倒是排在后面的 Google 搜索（576 人）和个人主页导流（527 人）拖着长长的橙色实收条。站长不用切去支付后台对表格，一眼就知道该往哪使劲。</p>
+<p>做过海外独立站的人都清楚那种割裂感，Google Analytics 免费但配置繁琐，还得防着欧盟隐私投诉和浏览器插件屏蔽，换上 Plausible 或 Umami 这类清爽的开源统计后，每天看着几千浏览量挺开心，可打开 Stripe 后台一看只有三笔订单，到底是谁付的钱、从哪篇帖子点进来的，两边根本对不上号。DataFast 干的核心活只有一件，在访客落地时种下第一方标识，等用户点进 Stripe、Lemon Squeezy、Polar、Paddle 或 Shopify 结账时把这个标识写进交易元数据，付款成功的瞬间由回调接口把金额原路贴回最初的引荐渠道上。</p>
+<p>它的收费规则写得相当强硬，不设永久免费版，只给免绑卡 14 天免费试用，试用结束不掏钱立刻锁死面板，7 天后直接删空之前攒下的数据。更狠的一刀藏在服务条款第 4 条的超额锁面板机制里，页面浏览、自定义目标和收款事件全部合并计算月度额度，跑到 75% 发邮件提醒，跑到 100% 当场锁住看板不让查，但后台脚本绝不停工、所有新进来的访客和成交照常记账不丢数据。换句话说，哪天你的帖子突然爆了、订单哗哗进账导致流量超标，数据全在它肚子里存着，你想看清这波钱是从哪来的，唯一办法就是立刻点升级补齐高档位订阅。</p>
+<p>我们还从历史网页快照里扒出了一次非常关键的隐形提价。在 2024 年 7 月刚上线和 2025 年 9 月的存档页面里，每月 1 万事件档只有孤零零一个 9 美元套餐，大方送出不限网站数量、不限团队成员和完整接口权限。可到了 2026 年 12 月核查时，虽然入门标价看着还是每月 9 美元（年付 90 美元），但 Starter 档被砍成了只能绑 1 个网站、1 名成员，同时拿掉了会话录屏、社媒品牌提及与 X 链接归因三项卖点。手里同时养着三五个小站的独立开发者根本不够用，只能往上升到每月 19 美元（10 万事件档为每月 39 美元）的 Growth 档。账面结果立竿见影，1184 个活跃订阅撑起了 2.54 万美元 MRR，平均每户每月实付约 21.45 美元，比表面上的 9 美元门槛高出一倍多。</p>
+<h3>三、43 万粉丝也熬了 4 个月冷启动，冲上 3.1 万美元月峰值后同样面对退订拉锯</h3>
+<p>柱状图是 2026 年按实际账单统计的月度实收（12 月浅色柱仅统计至 12 月 20 日）。上半年一直稳在 1.8 万到 2.15 万美元之间，7 月受新功能与套餐升级拉动直接跳上 2.72 万美元，9 月和 10 月连续摸到 3.15 万与 3.12 万美元高点，随后 11 月回落至 2.67 万美元。</p>
+<p>外人聊起 Marc Lou，总爱提他在 X 上的 43.27 万粉丝和之前卖 Next.js 代码模板 ShipFast 赚过上百万美元的战绩，觉得大 V 发个新链接就能躺着收钱。可他自己在公开复盘里承认，DataFast 上线后足足磨了约 124 天才凑够第一个 1000 美元 MRR自报。原因很实在，卖代码模板是一锤子买卖，粉丝看一段热血演示视频就会冲动刷卡，就算买回去吃灰也不会退钱，而网站统计是按月续命的工具，用户必须真动手改代码埋点、真连上支付回调，还得每个月确实有访客和订单进出，这笔订阅费才留得住推测。</p>
+<p>拿官网首页写着的 29568 名用户自报跟支付后台实打实的 1184 个活跃付费订阅放在一块算，能给所有想做免绑卡试用的开发者提个醒。不绑信用卡确实能把注册门槛降到最低，攒出近三万个试用账号，但大浪淘沙留到现在还在按月扣款的活跃订户大约只占总注册数的 4%（二十五分之一左右）。</p>
+<p>再看 2026 年四季度那段小回撤，9 月单月实收冲到 3.15 万美元后，11 月降回 2.67 万美元，12 月 21 日快照里的 MRR（2.54 万美元）比 30 天前微降了 7.8%，活跃订阅数也从一周前的 1204 个退到 1184 个。只要主力买家还是刚起步的独立开发者，这层退订地心引力就躲不掉，因为大批个人小项目上线三个月没起色就会关站停卡，统计工具作为陪跑基建必然跟着流失推测。这也是为什么它从 2025 年底开始拼命补齐 Shopify 电商全集成、Meta 广告花费投产比（ROAS）归因和网页会话录屏，明显在往存活期更长的成熟商家身上挪推测。</p>
+<h4>真实收款、历史快照与自报数字对照</h4>
+<p>| 截至 12 月 20 日收款与活跃订阅 | 近 30 天真实收款 2.40 万美元，当前 MRR 2.54 万美元（1184 个活跃订阅，月均客单价约 21.45 美元），2026 年 9 月峰值实收 3.15 万美元，累计总实收 37.00 万美元 真实收款 |<br />
+| 官网自报用户数与真实付费比对 | 官网首页展示 29568 名用户（公开项目资料填约 28922 人），对比实际扣款的 1184 个活跃订阅，当前在缴付费户约占历史注册总数的 4% 自报 |<br />
+| 历史快照核实的拆档提价动作 | 2024 年 7 月与 2025 年 9 月网页存档中，每月 9 美元档均包含不限网站数与不限团队成员，2026 年已拆分为 9 美元限 1 个网站的 Starter 档与 19 美元起管 30 个网站的 Growth 档 公开数据 |<br />
+| Google 广告信息公开中心核验结果 | 新加坡运营主体 JustShipIt Pte. Ltd. 官方投放记录为 0 条，但域名 datafa.st 下存在 6 条由香港、越南等地第三方公司投放的搜索广告，疑似冲着 50% 循环佣金买品牌词套利 推测 公开数据 |<br />
+| 创始人自述的冷启动爬坡期 | 虽拥有超 43 万 X 粉丝且此前靠代码模板赚过百万美元，但 DataFast 上线后仍耗时约 124 天才磨到第一个 1000 美元 MRR 自报 |<br />
+| 全站公开规模、流量排名与极客社区反差 | 共 536 个纯英文公开页面（含 215 页文档、62 期更新日志与 11 篇竞品对比），DR 76，全球主流流量榜约第 9.79 万名，Product Hunt 曾获当日第一（830 票），但 Hacker News 至今 0 条主帖 公开数据 |</p>
+<p>把支付后台同步的 1184 个活跃订阅、官网自报的近 3 万注册用户、两年网页快照里的套餐变化以及 Google 广告库里的第三方买量记录摆在同一张桌上，既能拆穿网红做 SaaS 躺赚的滤镜，也能看清它把客单价抬到 21 美元以上的真动作。</p>
+<p>真实收款 实际到账的流水记录 年化估算 按当前 MRR 乘 12 算的，不是过去一年收到的钱 自报 创始人或官网自己说的，没核实</p>
+<h3>四、官方零投流，50% 高返佣却引来 6 家第三方公司买品牌词截胡</h3>
+<p>核查获客渠道时，我们先扫了官网源码，确认它没有装 Google Ads、Meta Pixel 或 TikTok 的买量追踪脚本。接着去 Google 广告信息公开中心搜它数据处理协议里露出的新加坡公司真名 JustShipIt Pte. Ltd.，全球范围内也是干干净净的 0 条投放记录。但当我们把搜索词换成域名 datafa.st 时，却弹出了一个教科书级的分销套利现场。</p>
+<p>Google 广告信息公开中心实查 datafa.st 的结果，官方新加坡主体零投放，域名下却挂着 6 条由香港、越南等地贸易与营销公司实名认证的英文搜索广告，右下角那条甚至直接把联盟分销计划写进了附加链接里。</p>
+<p>看上面这张核查图，6 条在投或曾投的 Google 搜索广告背后，站着 JINSILIN INTERNATIONAL TRADE、Xun Meng International、HYPERFAVOR 等香港和越南注册主体，文案清一色在抢 DataFast Analytics Tool 这类精准品牌词。谜底就在官网页脚那个显眼的 50% 联盟分销计划上，它通过自助分销平台给所有推广者开出了每单分账 50%、连拿 12 个月且追踪期长达 60 天的高额回报。当 DataFast 靠自然传播冲进全球主流网站流量榜前 9.8 万名（DR 高达 76）后，嗅觉灵敏的海外买量套利客算准了品牌词点击便宜、转化极高，直接花小钱买 Google 搜索广告守在官网前面，把本来就要搜名字找官网的自然客户洗成自己的分销下线，白白抽走头一年一半的订阅费推测。</p>
+<p>抛开这段被动蹭流量的插曲，它自己真正的获客飞轮由三块拼成。第一块是自家产品矩阵的互相托举与社交晒图设计，Marc 旗下代码模板 ShipFast 及十来个小工具的页脚常年挂着 Powered by DataFast，他还在统计后台里做了可嵌入的 3D 实时访客地球仪，外加 DataRot（刷短视频看访客路径）、DataCity（把网页流量变成 3D 城市高楼）、MACRODATA（把在线访客变成办公室走动的小人）等 5 个基于自家接口的视觉玩具，精准戳中独立开发者爱在 X 上晒实时在线人数和进账截图的心理。</p>
+<p>第二块是扎实面向开发者与 AI 搜索铺开的 536 个纯英文页面。拆开看它的公开目录，里面有 215 页开发文档（连每篇接口说明都额外生成了纯文本 md 版本方便大模型直接读取）、213 页接口参考、62 期更新日志、20 篇教站长怎么把收款归因到单条推文或赞助周报的实操教程，以及 11 篇逐项对比 Google Analytics、Plausible、Fathom、PostHog、Umami、Matomo 的截流长文。它在 Product Hunt 上拿过 2026 年 1 月 28 日的当日第一（830 票），但在口味挑剔的极客社区 Hacker News 上至今是 0 条主帖记录，基本盘完全扎在实战派小微创业者圈子里，压根没去讨好纯技术极客。</p>
+<h3>五、看似轻量统计面板，底下藏着列式数据库迁移和反广告拦截两道硬活</h3>
+<p>不少程序员看到网站统计工具容易轻敌，觉得无非是前端发个请求、后端往数据库里插一行记录。翻完它的公开数据处理协议（DPA）和 62 期更新日志就能看出来，想把统计工具卖到上千家活跃付费网站而不崩盘，底下至少填过两道大坑。</p>
+<ul>
+<li>2021 年底到 2023 年，巴厘岛试错与模板攒粉法国计算机科班出身的 Marc Louvion 被裁员后揣着约 2 万美元搬去巴厘岛，连做二十多个小项目后靠一次性付费模板 ShipFast 赚到第一桶金，攒下数十万独立开发者受众与新加坡主体 JustShipIt Pte. Ltd.自报。</li>
+<li>2024 年 7 月到 2025 年底，124 天慢爬坡与支付打通2024 年下半年上线 DataFast，最初 9 美元套餐承诺不限网站数，足足熬了约 4 个月才破 1000 美元 MRR自报。2025 年 9 月注册用户过 6055 人，年底接通 Shopify 全量订单归因。</li>
+<li>2026 年 1 月到 10 月，密集迭代加拆档提价冲上 3.15 万峰值1 月底拿 Product Hunt 当日第一（830 票），2 月发手机 App，年中连推子域名反向代理、AI 爬虫统计与 MCP 服务，并把多网站与 X 链接归因拆进 19 美元起的 Growth 档，9 月和 10 月实收连站 3.1 万美元以上。</li>
+<li>2026 年 11 月到 12 月下旬，高位回撤与补齐录屏11 月实收回落至 2.67 万美元，12 月 18 日补上会话录屏功能留客。截至 12 月 20 日近 30 天实收 2.40 万美元，MRR 2.54 万美元，累计实收破 37 万美元。</li>
+</ul>
+<p>第一道坑是高并发写入与聚合查询成本。在早期项目资料里它的技术栈只写了 Next.js 加 MongoDB，但翻开最新数据处理协议的分包商清单，底下赫然列着八家供应商，除了 AWS、Vercel、Mapbox、OpenAI、MongoDB 和 Upstash，核心分析引擎已经用上了 ClickHouse 和 TinyBird，更新日志里也专门留着一次分析数据库提速迁移的记录。设想一下，1000 多个付费客户每个月往里灌几亿条浏览与目标事件，还要实时联表算出按渠道、按国家、按推文拆分的转化率和单访客产值，死磕普通文档数据库迟早会被慢查询和账单拖死，切到 ClickHouse 这类列式存储是必经之路推测。即便如此，单人运维全栈系统也容不得大意，2026 年 10 月 24 日它就专门发过一次紧急更新，通报修补了服务器上的 Node.js 安全漏洞。</p>
+<p>第二道坑是广告拦截器误杀与 AI 时代的新入口。海外科技圈访客装 uBlock Origin 或用 Brave 浏览器的比例极高，一旦直接加载第三方统计域名，动辄漏掉两三成流量，后面的收款归因就会断链。为此它在 2026 年 6 月专门上线了托管式反向代理，让站长只配一条 DNS 解析就能把统计脚本伪装在自家子域名底下跑，4 月还补上了免弹窗的无 Cookie 脚本。到了 7 月，它又敏锐跟上了两点新变化，一是上线 AI 爬虫流量监测（统计 ChatGPT、Claude、Perplexity 和 Google 训练爬虫抓了哪些页面，每户每月送 10 万次配额），二是推出官方 CLI 与 MCP 服务，让习惯待在 Cursor 和 Claude Code 里的开发者不用开网页，直接在编辑器里用大白话问今天哪篇文章带来了新订阅。</p>
+<h3>六、国内没粉丝的开发者想做同类工具，要过哪四道实操关</h3>
+<p>DataFast 证明了一件事，哪怕在巨头免费、开源横行的老赛道里，只要往离钱最近的那一步再捅深半寸，照样能养活一家年入二三十万美元的一人公司。国内开发者手头没有 43 万海外粉丝，如果也想做面向出海站长或跨境卖家的经营归因小工具，写前端图表最简单，真正得挨个跨过去的是下面四道实操关。</p>
+<p>第一关是公司主体与商户接账单的信任门槛。Marc 本人拿法国护照，前些年住印尼巴厘岛、后来搬去塞浦路斯，但为了签欧美企业客户和稳开 Stripe，专门在新加坡注册了 JustShipIt Pte. Ltd.，甚至在官网做了一个填好客户公司名就能在线导出盖章版 PDF 的自助数据处理协议（DPA）页面。国内开发者出海通常可选新加坡公司、美国 LLC 或香港主体开收款号，但比开户更难的是信任，陌生站长凭什么敢把自家的支付回调和营收数字接给一个没听说过的新工具？起步千万别一上来就索要对方的支付后台高权限密钥，应该像它接入付款链接那样，先提供只传订单号、币种与金额的最小化回调接口或客户端参数方案，把安全顾虑降到最低。</p>
+<p>第二关是事件落库成本与防屏蔽基建。如果起步定价在每月 9 到 19 美元区间，千万别拿高价云托管关系型数据库去硬抗前端埋点日志。国内工程师完全可以用自建或轻量托管的 ClickHouse 配 Cloudflare Workers 做边缘收集与子域名反向代理，既把单客每月几十万事件的存储成本压在几美分以内，又能第一天就解决海外广告拦截插件屏蔽统计脚本的痛点。</p>
+<p>第三关是没网红光环时的产品内自传播设计。普通开发者发推没人看，就得让付费站长替你晒图。仔细看 DataFast 的界面，无论是把枯燥浏览量跟橙色美金柱同屏对比的归因图，还是能直接挂在客户网站角落的 3D 实时访客地球仪和公开透明看板，本质上都是在给站长提供社交货币。做跨境小工具时，不妨专门打磨一张带品牌角标的一键分享战报卡或免登录公开演示页，比自己硬写一百篇软文管用得多。</p>
+<p>第四关是联盟分销的防截胡条款与客群留存算账。高比例循环分销确实能发动海外博主帮你铺教程，但开出 30% 到 50% 佣金的同时，务必在分销后台条款里写死严禁竞价投放品牌词及拼写变体，并每月去 Google 广告信息公开中心搜一遍自家域名，发现买品牌词套利的账号直接取消佣金资格。另外，不要只盯着爱尝鲜却死得快的个人练手小站，尽早把 Shopify、WooCommerce 或独立站投放归因接顺，抓牢每月稳定出单的真实商户，才能跳出两三万美元 MRR 的退订拉锯区推测。</p>
+<h3>七、如果你想切入小微站长的经营工具赛道，先做什么</h3>
+<p>结合 DataFast 从慢启动到月入两三万美元的真实动作，没有粉丝基础的小团队可以按下面五步低成本试水：</p>
+<ul>
+<li>先别做大而全的统计后台，挑一个具体收款平台（比如 Polar、Creem、Lemon Squeezy 或 Shopify）做极简归因小插件，只回答哪条外链和哪篇博客真正带来了付款这一个问题。</li>
+<li>第一版就用列式数据库配边缘节点做好子域名反向代理，保证装了广告屏蔽器的程序员访客也能被准确记下，同时把单客存储成本锁死在地板价。</li>
+<li>借鉴超额锁面板但不丢数据的免费试用策略，给足 14 天免绑卡体验，并在后台做出一张站长忍不住想截图发社交平台的蓝橙流量收入对比卡。</li>
+<li>围绕对手的软肋铺二三十篇高质量实操指南与对比页（比如专门讲怎么追踪某社媒帖子带来的 Stripe 订单），并同步输出纯文本 md 接口文档与 MCP 服务，顺手吃下在 Cursor 和 Claude Code 里找工具的开发者流量。</li>
+<li>上线联盟分销时把佣金设在有吸引力的 30% 到 50% 区间去推独立评测博主，但第一天就在协议里明文封杀品牌词搜索竞价，定期巡查广告透明中心防套利客截胡。</li>
+</ul>
+<h3>八、后续记录：12 月下旬核查以后，还有这些待跟进</h3>
+<p>这篇正文基于 2026 年 12 月下旬对 DataFast 官网与在线演示看板、服务条款与新加坡主体数据处理协议、62 期更新日志、两年历史网页快照以及 Google 广告信息公开中心的交叉核查。文中引用的支付后台收款金额与订阅数统计至 2026 年 12 月 20 日。</p>
+<p>目前还有四项内部经营数字查不到公开实锤。第一，接入 TinyBird、ClickHouse 等八家基础设施服务商后，每月的真实服务器账单和净利率是多少。第二，免绑卡 14 天免费试用的当期转化率是多少，那 4% 的历史注册在缴比里有多少是从未付费的过客、又有多少是付过几个月后关站流失的老户。第三，50% 循环分销渠道到底贡献了多少比例的新增订阅。第四，创始人是否注意到了 Google 广告库里那 6 条买品牌词的第三方广告并准备清理。后续如果拿到创始人的公开复盘或新一季账单走势，我们会继续补在这一节。</p>
+<h3>下一篇</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/ai-toolbox.co/">AI Toolbox：给四大 AI 聊天框加文件夹的浏览器扩展，11 个月做到月收款近 3 万美元，95% 靠买断 为什么接着读：同样是服务重度数字工具用户的轻量小产品，DataFast 坚持不做买断、靠锁面板与拆档做每月 2.5 万美元的纯经常性订阅，AI Toolbox 则把 95% 的收入押在一次性终身买断上，两篇对照着看能算清订阅复利与退订阻力的取舍。</a></p>
+<h4>另外几篇深度拆解</h4>
+<p><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/safeonward.com/">Safeonward 常驻泰国的瑞士程序员，用千页六语种指南卖十美元离境机票凭证，半年做到月收 1.19 万美元 这篇重点看怎样先用 3 条搜索广告测通十美元急单，停投后靠千页六语种指南在零订阅下做到月收过万。</a><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/traxy.ai/">traxy.ai LinkedIn 代运营老板自己做的线索工具，8 个月做到月收款 5.8 万美元 这篇重点看已有业务怎样提供产品需求和第一批用户。</a><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/boothieapp.com/">Boothie 土耳其 Web 开发者的第一个 App，上线 4 个月做到月收款 5.6 万美元的 AI 复古自拍 这篇重点看产品效果怎样变成推广素材。</a><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/rankprompt.com/">Rank Prompt 四个营销代理老板合伙做的 AI 搜索监测工具，上线 16 个月做到月收款 5.5 万美元 这篇重点看免费工具、多语言页面和代理商分成怎样一起带来客户。</a><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/getfunneled.com/">Get Funneled 澳洲 Shopify 老兵的小团队，22 个月把广告落地页工具做到月收款 2 万美元 这篇重点看没有多少自然流量时，演示会和代理商怎样卖出高客单价的服务。</a><a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/anonstoryviewer.app/">Seenless 一个在职前端工程师做的匿名看快拍 App，7 个月做到月收款 5194 美元 这篇重点看一个小需求怎样变成功能和搜索入口。</a>你是 DataFast 的开发者吗？免费领取实收核验徽章 (Founder? Embed Verified Revenue Badge)HTML Badge (Zero external image load, works anywhere / 纯 HTML 徽章)&lt;a href="https://mszmj.com/s/datafa.st/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;border:1px solid #059669;border-radius:6px;overflow:hidden;text-decoration:none;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:12px;line-height:1"&gt;&lt;span style="background:#059669;color:#ffffff;padding:6px 9px;font-weight:700"&gt;$ mszmj.com&lt;/span&gt;&lt;span style="background:#ffffff;color:#0f172a;padding:6px 10px;font-weight:700"&gt;Verified Solo | $26.7K/mo&lt;/span&gt;&lt;/a&gt;Dynamic SVG Image Badge (适合官网页脚与落地页)&lt;a href="https://mszmj.com/s/datafa.st/" target="_blank" rel="noopener"&gt;&lt;img src="https://mszmj.com/badges/datafa.st.svg" alt="DataFast - Verified Solo | $26.7K/mo on mszmj.com" height="28"&gt;&lt;/a&gt;GitHub README Markdown<a target="_blank" rel="noopener noreferrer" href="https://mszmj.com/s/datafa.st/"><img alt="DataFast - Verified Solo | $26.7K/mo on mszmj.com" src="https://mszmj.com/badges/datafa.st.svg" /></a><a target="_blank" rel="noopener noreferrer" href="#lead">一、开头判断</a><a target="_blank" rel="noopener noreferrer" href="#ui">二、痛点与拆档提价</a><a target="_blank" rel="noopener noreferrer" href="#money">三、慢启动与退订引力</a><a target="_blank" rel="noopener noreferrer" href="#grow">四、零买量与分销套利</a><a target="_blank" rel="noopener noreferrer" href="#ops">五、底层架构与防屏蔽</a><a target="_blank" rel="noopener noreferrer" href="#china">六、国内开发者过哪四关</a><a target="_blank" rel="noopener noreferrer" href="#start">七、先做什么</a><a target="_blank" rel="noopener noreferrer" href="#log">八、后续记录</a><a target="_blank" rel="noopener noreferrer" href="#next">下一篇</a><strong>留个邮箱</strong></p>
+<p>每周一把涨得最快的小生意和刚写完的拆解发给你，不发广告，随时退订。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="#sub">去留邮箱</a></p>
+<p>每周一发一封</p>
+<h4>每周一封海外小产品收款周报</h4>
+<p>每周一把这周涨得最猛的几个小生意和刚写完的拆解发到你邮箱。不发垃圾广告，不卖邮箱，随时一键退订。平时碰到有意思的海外小网站，直接回信告诉我就行。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://mszmj.com/s/datafa.st/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s9-decorai.io.html"><span>第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%</span><time>2026-12-27</time></a><a class="rel" href="s9-harmar.ai.html"><span>第 49 期，一个人做的 Harmar AI，2026 年 11 月真实收款 3,145 美元，比 3 个月前涨了 92%</span><time>2026-12-27</time></a><a class="rel" href="s9-stagebuilderpro.com.html"><span>第 50 期，一个人做的 StageBuilder Pro，2026 年 11 月真实收款 2,348 美元，比 3 个月前涨了 194%</span><time>2026-12-27</time></a><a class="rel" href="s9-cardealertracker.app.html"><span>第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%</span><time>2026-12-26</time></a><a class="rel" href="s9-conductor.is.html"><span>第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%</span><time>2026-12-26</time></a><a class="rel" href="s9-storeradar.io.html"><span>第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%</span><time>2026-12-26</time></a></div>
+<div class="pager"><a href="s13-979.html.html">← Web出海之善用变体词和GPT</a><a href="s9-decorai.io.html" style="text-align:right">第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-28 08:10</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-27 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>
