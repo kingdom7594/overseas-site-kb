@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>How we improved unsubscribe links to boost your deliverability · 网站出海知识库</title>
 <meta name="description" content="Postmark 如何优化退订链接以提升邮件送达率——Postmark 改进退订链接生成方式，虽用户不易察觉，但可顺应收件箱规则变化，提升邮件送达表现。">
-<link rel="stylesheet" href="../style.css?v=202612290814">
+<link rel="stylesheet" href="../style.css?v=202612290913">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -19,15 +19,8 @@
 <div class="box"><h2>中文导读</h2><p>Postmark 改进退订链接生成方式，虽用户不易察觉，但可顺应收件箱规则变化，提升邮件送达表现。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
 <div class="artpanel" data-panel="en">
 <div class="box"><h2>英文摘要</h2><p>Postmark 如何优化退订链接以提升邮件送达率——Postmark 改进退订链接生成方式，虽用户不易察觉，但可顺应收件箱规则变化，提升邮件送达表现。</p></div>
-<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li></ul></div>
-<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/product-news">Product news</a> January 29th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/postmarkteam">Postmark team</a>Share</p>
-<ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Twitter</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Facebook</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability&amp;title=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability">LinkedIn</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Email</a></li>
-</ul>
-<p>If you've been sending emails for a while, you know that deliverability can feel like a moving target. Inbox providers are constantly tweaking their rules, and what worked yesterday might cause problems tomorrow. Recently, we made some behind-the-scenes improvements to how Postmark generates unsubscribe links. And while you might not have noticed anything different, these changes are helping your emails land in more inboxes.</p>
+<div class="box"><h2>要点</h2><ul><li>The problem: header length matters more than you&#x27;d think #</li><li>If you&#x27;ve been sending emails for a while, you know that deliverability can feel…</li><li>Email headers have character limits defined by RFC standards. Most of the time…</li><li>When unsubscribe URLs exceed certain lengths, some inbox providers (Microsoft in…</li><li>What we changed #</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>If you've been sending emails for a while, you know that deliverability can feel like a moving target. Inbox providers are constantly tweaking their rules, and what worked yesterday might cause problems tomorrow. Recently, we made some behind-the-scenes improvements to how Postmark generates unsubscribe links. And while you might not have noticed anything different, these changes are helping your emails land in more inboxes.</p>
 <h3>The problem: header length matters more than you'd think</h3>
 <p>Email headers have character limits defined by RFC standards. Most of the time, you don't need to think about this, headers are usually well within bounds. But the List-Unsubscribe header can get surprisingly long depending on what information gets encoded into it.</p>
 <p>When unsubscribe URLs exceed certain lengths, some inbox providers (Microsoft in particular) can reject the message entirely, even if everything else about the email is perfectly valid and RFC-compliant. The email passes DKIM checks on other platforms but fails on delivery to Microsoft recipients (not exactly the behavior you'd expect).</p>
@@ -48,16 +41,7 @@
 <p>If you're considering this route (or already doing it), our support article on <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/support/article/managing-your-own-unsubscribe-process">managing your own unsubscribe process</a> covers what you need to know, including how to properly include list-unsubscribe headers in your API or SMTP requests.</p>
 <h3>Looking ahead</h3>
 <p>We're exploring other options to further simplify the recipient experience while keeping header requirements minimal. If you're interested in updates on this feature, keep an eye on our <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog">blog</a> and <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/updates">product updates</a>.</p>
-<p>Got questions about deliverability or email headers? Our support team is always happy to dig into the details with you. <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/contact">Reach out anytime</a>.</p>
-<p>Share</p>
-<ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Twitter</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Facebook</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability&amp;title=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability">LinkedIn</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=How%20we%20improved%20unsubscribe%20links%20to%20boost%20your%20deliverability&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fhow-we-improved-unsubscribe-links-to-boost-your-deliverability">Email</a></li>
-</ul>
-<h4>Postmark team</h4>
-<p>Hi, we’re the humans behind Postmark! When you see this signature, you’ll know the piece was written collaboratively by our remote-first team distributed across the globe.</p></div></div>
+<p>Got questions about deliverability or email headers? Our support team is always happy to dig into the details with you. <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/contact">Reach out anytime</a>.</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/how-we-improved-unsubscribe-links-to-boost-your-deliverability" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s20-debug-email-with-webhooks-and-ai.html"><span>Debug email with webhooks and AI</span><time>2026-12-28</time></a><a class="rel" href="s16-6-examples-of-aeo-tactics-that-work.html"><span>6 examples of AEO tactics that work</span><time>2026-12-28</time></a><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a></div>

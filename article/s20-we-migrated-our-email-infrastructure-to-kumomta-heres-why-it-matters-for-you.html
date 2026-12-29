@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>We migrated our email infrastructure to KumoMTA. Here&#x27;s why it matters for you. · 网站出海知识库</title>
 <meta name="description" content="Postmark 将邮件基础设施迁移至 KumoMTA：为什么对你很重要——Postmark 已完成从 PowerMTA 到开源高性能邮件传输代理 KumoMTA 的迁移，所有邮件均由新引擎发送，用户几乎无感知，却是多年来的重大基础设施变更。">
-<link rel="stylesheet" href="../style.css?v=202612290814">
+<link rel="stylesheet" href="../style.css?v=202612290913">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -19,15 +19,8 @@
 <div class="box"><h2>中文导读</h2><p>Postmark 已完成从 PowerMTA 到开源高性能邮件传输代理 KumoMTA 的迁移，所有邮件均由新引擎发送，用户几乎无感知，却是多年来的重大基础设施变更。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
 <div class="artpanel" data-panel="en">
 <div class="box"><h2>英文摘要</h2><p>Postmark 将邮件基础设施迁移至 KumoMTA：为什么对你很重要——Postmark 已完成从 PowerMTA 到开源高性能邮件传输代理 KumoMTA 的迁移，所有邮件均由新引擎发送，用户几乎无感知，却是多年来的重大基础设施变更。</p></div>
-<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Gmail: ~1.2 seconds with KumoMTA, down from ~2 seconds</li><li>Yahoo: ~3.2 seconds with KumoMTA, down from ~4.6 seconds</li><li>Microsoft: ~2.8 seconds with KumoMTA, down from ~4.8 seconds</li><li>Apple: ~6.3 seconds with KumoMTA, down from ~8 seconds</li></ul></div>
-<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/engineering">Engineering</a> March 31st, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/alexb">Alex Burch</a>Share</p>
-<ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Twitter</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Facebook</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you&amp;title=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.">LinkedIn</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Email</a></li>
-</ul>
-<p>If you've been sending email through Postmark lately, your messages have been moving through an entirely new engine (and you probably didn't notice a thing). That's exactly how we wanted it.</p>
+<div class="box"><h2>要点</h2><ul><li>Gmail: ~1.2 seconds with KumoMTA, down from ~2 seconds</li><li>Yahoo: ~3.2 seconds with KumoMTA, down from ~4.6 seconds</li><li>Microsoft: ~2.8 seconds with KumoMTA, down from ~4.8 seconds</li><li>Apple: ~6.3 seconds with KumoMTA, down from ~8 seconds</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>If you've been sending email through Postmark lately, your messages have been moving through an entirely new engine (and you probably didn't notice a thing). That's exactly how we wanted it.</p>
 <p>We've completed our migration from PowerMTA to <a target="_blank" rel="noopener noreferrer" href="https://kumomta.com/">KumoMTA</a>, an open-source, high-performance mail transfer agent (MTA). Every email Postmark sends now runs through KumoMTA. It's the biggest infrastructure change we've made in years, and it sets the stage for everything we want to build next.</p>
 <h3>Wait, what's an MTA?</h3>
 <p>An MTA,or mail transfer agent,is the software responsible for delivering your email. When you send a message through Postmark's API, our application processes it, and the MTA takes it from there: queuing, connecting to the recipient's mail server, and handling the SMTP transaction that gets your message where it needs to go.</p>
@@ -70,15 +63,7 @@
 <p>Postmark has always been about one thing: making sure your emails reach real people, fast and reliably. This migration to KumoMTA is a significant investment in that mission.</p>
 <p>You shouldn't have to think about the infrastructure behind your transactional email, you've got your own product to build. But when you do look under the hood, we want you to see a team that's constantly investing in speed, deliverability, and reliability.</p>
 <p>Your emails are in good hands. Faster ones, now.</p>
-<p><em>Have questions about our infrastructure or how this affects your account?</em><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/contact">Contact our support team</a><em>— we're always happy to nerd out about email delivery.</em></p>
-<p>Share</p>
-<ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Twitter</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Facebook</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you&amp;title=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.">LinkedIn</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=We%20migrated%20our%20email%20infrastructure%20to%20KumoMTA.%20Here%27s%20why%20it%20matters%20for%20you.&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fwe-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you">Email</a></li>
-</ul>
-<h4>Alex Burch</h4></div></div>
+<p><em>Have questions about our infrastructure or how this affects your account?</em><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/contact">Contact our support team</a><em>— we're always happy to nerd out about email delivery.</em></p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/we-migrated-our-email-infrastructure-to-kumomta-heres-why-it-matters-for-you" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
 <div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s20-debug-email-with-webhooks-and-ai.html"><span>Debug email with webhooks and AI</span><time>2026-12-28</time></a><a class="rel" href="s16-6-examples-of-aeo-tactics-that-work.html"><span>6 examples of AEO tactics that work</span><time>2026-12-28</time></a><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a></div>
