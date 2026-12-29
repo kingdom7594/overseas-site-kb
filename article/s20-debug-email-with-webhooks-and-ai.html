@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Debug email with webhooks and AI · 网站出海知识库</title>
+<meta name="description" content="用 Webhook 和 AI 排查邮件投递问题——邮件 API 返回 200 只代表请求被接收，后续投递需靠 Webhook 回传；文章介绍用 Webhook 和 AI 调试邮件问题。">
+<link rel="stylesheet" href="../style.css?v=202612290814">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Debug email with webhooks and AI</h1>
+<p class="zh-title">用 Webhook 和 AI 排查邮件投递问题</p>
+<div class="meta"><time>2026-12-28</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Postmark Blog」 · 邮件与送达率</span></div>
+<div class="tags"><span class="tag">邮件营销</span><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">Newsletter</span></div>
+
+<div class="box"><h2>中文导读</h2><p>邮件 API 返回 200 只代表请求被接收，后续投递需靠 Webhook 回传；文章介绍用 Webhook 和 AI 调试邮件问题。</p><p style="margin-top:6px;font-size:12.5px;color:var(--muted)">本文为英文原文（Postmark Blog），中文标题与导读为翻译整理；下方为英文摘要、要点与全文。</p></div>
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>英文摘要</h2><p>用 Webhook 和 AI 排查邮件投递问题——邮件 API 返回 200 只代表请求被接收，后续投递需靠 Webhook 回传；文章介绍用 Webhook 和 AI 调试邮件问题。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Twitter</li><li>Facebook</li><li>LinkedIn</li><li>Delivery: your email was accepted by the recipient&#x27;s server</li><li>Open: the recipient opened the email for the first time</li><li>Click: the recipient clicked a link in the email</li><li>Bounce: the server rejected your email (with a reason)</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/topics/email-delivery">Email delivery</a> December 28th, 2026 <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/blog/author/postmarkteam">Postmark team</a>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Debug%20email%20with%20webhooks%20and%20AI%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai&amp;title=Debug%20email%20with%20webhooks%20and%20AI">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Debug%20email%20with%20webhooks%20and%20AI&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Email</a></li>
+</ul>
+<p>Your app likely relies on email for account notifications, reminders, receipts, marketing, and even authentication. Sometimes seconds matter. Yet email is often a background player, silently doing its job. Until it doesn't.</p>
+<p>Would you hear about it? A 200 OK from your email API only means it accepted the request. What happens next is out of sight unless your provider reports back. Webhooks do that, with real-time feedback on what your app sends. Without those reports, you're flying blind, and you may not hear about a problem until a customer complains.</p>
+<p>Debugging email mostly comes down to deciding ahead of time what evidence you'll want later. Here's what to save, what to watch, and where an AI can do the digging.</p>
+<h3>How would you know if email stopped working?</h3>
+<p>If your database goes down, you'll probably know within minutes. Email is different. Your app keeps running, your API calls keep succeeding, and nothing on your dashboard turns red.</p>
+<p>Email failures don't all look alike. An undelivered message isn't the same as one that bounces or one that arrives late. For password resets, a delay beyond 30 seconds may signal failure to a user. The cost can be significant. E-commerce research shows nearly one in five shoppers signing in to an existing account <a target="_blank" rel="noopener noreferrer" href="https://baymard.com/research-articles/password-requirements-and-password-reset">abandon checkout because of password reset</a> trouble.</p>
+<p>Now consider that most mature applications are sending thousands of emails every day. Each email needs to reach its recipient, and you can't count on people to report the ones that don't. Any robust application needs to wire up its email system to self-report issues, so you can respond quickly when something goes wrong.</p>
+<p>Webhooks can signal what's working and what's not with email in your app. Most email providers offer these background notifications for real-time access to data about your email sends. For example, <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/webhooks-overview">Postmark webhooks</a> report these six important events:</p>
+<ul>
+<li><strong>Delivery: your email was accepted by the recipient's server</strong></li>
+<li><strong>Open: the recipient opened the email for the first time</strong></li>
+<li><strong>Click: the recipient clicked a link in the email</strong></li>
+<li><strong>Bounce: the server rejected your email (with a reason)</strong></li>
+<li><strong>Subscription change: an address is added to or removed from the suppression list</strong></li>
+<li><strong>Spam: an email received a spam complaint</strong></li>
+</ul>
+<p>Note: Postmark also has an <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/inbound-webhook">inbound email webhook</a>, but it's a special case. It delivers email sent to your app, rather than reporting on email your app sends.</p>
+<p>These events include a message ID, except for some subscription changes, such as manual suppressions and reactivations. Your system can use the ID to link each event to the individual email that your application sent. When you store these events, you build an intelligence system that lets you know if email stops working. Your webhook handler can turn each event into a metric in your existing observability tools, such as Datadog or Grafana.</p>
+<p>Here's a quick checklist for building your email intelligence system:</p>
+<ul>
+<li>Store the message ID with every send</li>
+<li>Listen to every webhook event</li>
+<li>Store every event object, not just the latest status</li>
+<li>Send a 200 response after you store the object</li>
+<li>Use a unique key, so retried events don't create duplicates</li>
+</ul>
+<p>You should be able to hand that list (or even this entire post) to an agent to help you implement it with your email provider. Though these systems took a lot of effort to build in the past, they provide the visibility needed in the agentic era.</p>
+<p>Webhooks are the sensors for your email system, but they only help if your handler is listening. Many providers will keep sending data to a dead endpoint without a word. At Postmark, we <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/updates/our-webhooks-now-verify-themselves-and-tell-you-when-somethings-wrong">built testing and alerting into our webhooks</a>. We verify each webhook before it's enabled, provide an API endpoint for webhook meta-statistics, and automatically notify you of issues.</p>
+<p>Together, that's your early warning system: every webhook event stored, tied to the email you sent, through an endpoint that's being watched. But what about the problem that arrives as a support ticket from one customer? Your agent can use the same data to start the investigation.</p>
+<h3>Seven reasons that email might be missing</h3>
+<p>When customers count on your email delivery, everyone is concerned when one goes missing. During a password reset, for example, your customer is likely hovering in their inbox waiting for the message to appear. Seconds matter and they're bound to try again if there's a delay. If it never shows? At best, they open a support ticket. Email data gives you most of what you need to uncover the answer.</p>
+<p>There are seven potential answers to that support ticket:</p>
+<ul>
+<li><strong>Email never triggered</strong>: a bug in your code, a failed background job, or another hiccup that kept the email from ever being sent</li>
+<li><strong>API call failed</strong>: your app made the request, but it was refused by the server for reasons ranging from authentication to a bad request</li>
+<li><strong>Email is still queued</strong>: your provider or your own job queue is slow, so the message is waiting behind others</li>
+<li><strong>Template didn't render</strong>: your email was accepted, but the contents are broken or missing, which means there's nothing for the recipient to see or click</li>
+<li><strong>Invalid or suppressed address</strong>: the email address was previously unsubscribed, bounced, or maybe isn't even an email address at all</li>
+<li><strong>Temporarily rejected</strong>: for various reasons, the customer's email provider might temporarily soft bounce or give a "not now" error</li>
+<li><strong>Filtered to spam</strong>: your email was accepted, but it landed in the spam folder, the bane of every good sender</li>
+</ul>
+<p>On the surface, the signals are the same: a customer who claims they didn't receive an important email. If you've built an email intelligence system based on the last section's checklist, you have all the data you need to diagnose the true cause.</p>
+<p>First, check whether and when the email was delivered. A timely delivery to the right address rules out five of the seven reasons. That leaves template rendering and spam as your most likely culprits. You'd need the customer to thoroughly check their own mailbox, not just the inbox. It's worth giving an extra look at the time between the send (if you logged it) and the delivered event. That will rule out a customer who reported the error before the email could even arrive. Faster delivery means fewer of these tickets, so it's worth knowing <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/email-delivery">how quickly your provider delivers</a>.</p>
+<p>If the email was never delivered, you'll still have signals in your email data. For example, you can look by message ID or email address for other events. Look for bounces, hard (invalid) or soft (temporary), attached to this message. Expand to earlier messages and look for subscription changes or spam complaints. Any of these in the history could explain why the email is missing. Finally, a lack of data is also a signal: a message ID without later events suggests it's still queued.</p>
+<p>If your provider has no record of the email at all, look at your own send log. Webhooks will only see email that reached your provider. No log entry means it never triggered, and an error response means the API call failed.</p>
+<p>This is a good job for an AI agent. Give it access to your email intelligence system. With your send logs and event history, it can walk these checks and name the likely cause. Say a new customer reports that their verification email never arrived. Here's how your agent might reason through it:</p>
+<ul>
+<li>The send log shows a message ID and the email was accepted</li>
+<li>There's no delivery event for that message ID</li>
+<li>A hard bounce event came afterwards: the address doesn't exist</li>
+<li>A subscription change shows the address was then suppressed</li>
+<li><strong>Conclusion</strong>: the customer gave a bad email address</li>
+<li><strong>Solution</strong>: ask for the correct one and update their account</li>
+</ul>
+<p>Now support can answer "what happened to this email?" without pulling in an engineer.</p>
+<p>Your email provider may also make some of this data available. Many will have 30 days of logs and Postmark's <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/api/bounce-api">Bounce API includes at least 45 days</a> of history, which you can also use to backfill events from before your webhook handler existed. But a question about an older email may fall outside that window. Webhooks let you keep the full history for as long as you need it.</p>
+<h3>The failures hiding behind "delivered"</h3>
+<p>One frustrating thing about email is that you never really know whether you hit a recipient's inbox. Though email providers use the term "delivered," it has a technical meaning: the email server accepted the message. What happens after that is mostly not visible to your application. But the data can still guide us.</p>
+<p>Take a password reset, for example. We know the email was sent and accepted by the mail server, as shown by the "delivered" event from your webhook. Assuming you have click tracking enabled, a successful password change would likely also see a "click" event shortly after the message arrives. Your application has data too: whether the password actually changed.</p>
+<p>If the user did not complete the password change, there are some potential pitfalls even after the message is marked as delivered:</p>
+<ul>
+<li>The email was filtered to spam</li>
+<li>The link was missing or its template was malformed</li>
+<li>Your customer got distracted or changed their mind</li>
+</ul>
+<p>You can't tell from one message, but you can suspect spam when successful password changes decrease, especially in one receiving domain. For example, if Gmail users suddenly stop completing resets and Outlook users don't, Gmail may be filtering you.</p>
+<p>On the other hand, if resets drop across all domains, you might look at your email template. Here you can retrieve the full message body of a recent send to confirm the link is intact.</p>
+<p>Some people will always get distracted or change their mind. Collecting data over time will help you know your typical completion rate, so you can spot a real drop.</p>
+<p>Open and click events can offer more clues. Most email providers make you turn on tracking first, which routes links through their servers and adds an invisible pixel to each email. Just because you receive open or click events does not mean a human performed the action. Privacy features and security scanners may load links and images before anyone ever sees them.</p>
+<p>All of this is a lot to watch by hand. You can pipe the data to your observability platform and set alerts on the thresholds that matter. Better yet, have an AI agent watch the numbers, learn what's typical, and investigate unusual changes before it alerts your team.</p>
+<h3>Start collecting your email data today</h3>
+<p>So, how would you know if email stopped working? Only if you're collecting the data to tell you. Every webhook event you store becomes something you can query when a customer says an email never arrived, or aggregate to spot a trend before anyone notices. Add your send log and your app's success events, and you can also catch emails that never left and failures hiding behind "delivered."</p>
+<p>Whatever provider you use, start with the smallest piece: store the message ID with every send, and process every webhook event you receive. Your agent can build that handler for you today, using the checklist above. Once the data is flowing, it can investigate the next "where's my email?" ticket. If you use Postmark, the <a target="_blank" rel="noopener noreferrer" href="https://postmarkapp.com/developer/webhooks/webhooks-overview">webhooks documentation</a> walks through setting up a handler to get started, and we'll let you know if your endpoint ever stops listening.</p>
+<p>Share</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text=Debug%20email%20with%20webhooks%20and%20AI%20https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Twitter</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Facebook</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai&amp;title=Debug%20email%20with%20webhooks%20and%20AI">LinkedIn</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="mailto:?subject=Debug%20email%20with%20webhooks%20and%20AI&amp;body=https%3A%2F%2Fpostmarkapp.com%2Fblog%2Fdebug-email-with-webhooks-and-ai">Email</a></li>
+</ul>
+<h4>Postmark team</h4>
+<p>Hi, we’re the humans behind Postmark! When you see this signature, you’ll know the piece was written collaboratively by our remote-first team distributed across the globe.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s16-6-examples-of-aeo-tactics-that-work.html"><span>6 examples of AEO tactics that work</span><time>2026-12-28</time></a><a class="rel" href="s11-eigentime-ai-apprentice.html"><span>让 AI 教我维护博客，为什么又让它代做？</span><time>2026-12-27</time></a><a class="rel" href="s13-976.html.html"><span>Web 出海之多逛万兴的博客能发现新机会</span><time>2026-12-24</time></a><a class="rel" href="s8-github-star-spike-attribution.html"><span>Which launch drove your GitHub star spike? An AFFiNE case study</span><time>2026-12-23</time></a><a class="rel" href="s15-ai-shopping.html"><span>AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)</span><time>2026-12-22</time></a><a class="rel" href="s16-citation-churn.html"><span>Citation churn</span><time>2026-12-21</time></a></div>
+<div class="pager"><a href="s18-how-i-ai-inside-microsofts-bet-on.html">← 🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook</a><span></span></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-29 08:11</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-28 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

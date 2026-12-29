@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，75 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，31 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，11 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，10 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，6 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，9 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，8 篇英文：邮件送达率、API、开发者邮件营销与最佳实践），共 610 篇；文章发布日期 2024-09-23 ~ 2026-12-27；数据最近更新 2026-12-28 08:10（Asia/Shanghai）。
+来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，75 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，34 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，12 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，10 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践），共 618 篇；文章发布日期 2024-09-23 ~ 2026-12-28；数据最近更新 2026-12-29 08:11（Asia/Shanghai）。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -15,24 +15,22 @@
 
 ## 主题导航
 
-- **需求与选品**（56 篇）— 找需求、找词、找竞品、判断一个词或一个产品值不值得做。 → `topics/demand.md` · https://kingdom7594.github.io/overseas-site-kb/topic/demand.html
-- **SEO**（125 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
+- **需求与选品**（55 篇）— 找需求、找词、找竞品、判断一个词或一个产品值不值得做。 → `topics/demand.md` · https://kingdom7594.github.io/overseas-site-kb/topic/demand.html
+- **SEO**（126 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
 - **外链**（23 篇）— 外链获取、客座博客、DR/权威度、外链质量判断与检测工具。 → `topics/backlink.md` · https://kingdom7594.github.io/overseas-site-kb/topic/backlink.html
-- **流量与社媒**（91 篇）— Twitter/X、Reddit、YouTube、Discord、Newsletter、GEO 与 AI 流量。 → `topics/traffic.md` · https://kingdom7594.github.io/overseas-site-kb/topic/traffic.html
+- **流量与社媒**（92 篇）— Twitter/X、Reddit、YouTube、Discord、Newsletter、GEO 与 AI 流量。 → `topics/traffic.md` · https://kingdom7594.github.io/overseas-site-kb/topic/traffic.html
 - **广告投放**（20 篇）— Google Ads、Reddit 广告、投流基础、目标设置与投放实操。 → `topics/ads.md` · https://kingdom7594.github.io/overseas-site-kb/topic/ads.html
 - **支付与收款**（23 篇）— Stripe/PayPal/Creem 注册、收款提现、手续费、防封与争议处理。 → `topics/payment.md` · https://kingdom7594.github.io/overseas-site-kb/topic/payment.html
-- **产品与定价**（67 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
-- **建站与开发**（81 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
+- **产品与定价**（69 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
+- **建站与开发**（82 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（22 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
-- **案例与复盘**（63 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
-- **工具·心态·公告**（39 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
+- **案例与复盘**（66 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
+- **工具·心态·公告**（40 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
 
-## 需求与选品（56 篇）
+## 需求与选品（55 篇）
 
 - 2026-12-26 · [红海的是需求，蓝海的是说法](https://kingdom7594.github.io/overseas-site-kb/article/s10-red-ocean-is-demand-blue-ocean-is-phrasing.html)（Otoo） — 这是我按哥飞 2026 年 7 月那场线下分享整理的笔记。 原题是《AI SaaS 出海：如何从最赚钱的红海市场中找到蓝海突破口》，一共 28 页。  
   归档：`articles/600-红海的是需求-蓝海的是说法-sing.md` · 原文：https://otoo.me/red-ocean-is-demand-blue-ocean-is-phrasing/
-- 2026-12-23 · [分享个向 AI 精准描述需求的超强批注截屏神器！](https://kingdom7594.github.io/overseas-site-kb/article/s13-975.html.html)（独元殇） — 你需要一个优秀的批注工具。 真的，我一直到 2026 年的最后 10 天才使用上这个工具。  
-  归档：`articles/584-分享个向-AI-精准描述需求的超强批注截屏神器-html.md` · 原文：https://www.ccgxk.com/975.html
 - 2026-12-20 · [Web 出海之为何 AI 人物替换视频词玩法有效？](https://kingdom7594.github.io/overseas-site-kb/article/s13-972.html.html)（独元殇） — 研究做网站吧。 普通人做事业一定要聚焦，你的资源本来就有限，不可能面面俱到，不过只要你在任何细分领域做到前1% 就可以获得超额利润从而跨越阶层！  
   归档：`articles/569-Web-出海之为何-AI-人物替换视频词玩法有效-html.md` · 原文：https://www.ccgxk.com/codeother/972.html
 - 2026-12-17 · [出海看站清单：100+ 个站点的用途与提醒](https://kingdom7594.github.io/overseas-site-kb/article/s10-site-watchlist.html)（Otoo） — 这是哥飞社区成员票选、接龙整理的一份看站清单，原帖有近 200 条推荐。  
@@ -142,8 +140,10 @@
 - 2025-09-29 · [信息溯源，快速找到新词](https://kingdom7594.github.io/overseas-site-kb/article/2247483992.html) — 我们如果看Google 趋势，会发现在网站的早期，其实很难第一时间察觉到这个热词的出现，但是去看query.domains又会发现大家在信息出现的第一时间就注册了域名  
   归档：`articles/018-信息溯源-快速找到新词-3992.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483992&idx=1&sn=5fcdac627a4c4fe1404d656f7894c3ae&chksm=c28d2603f5faaf15235b50aac159e7f7e30e68aea092713b63cfaef79d45bd9bd6c560bd3f7c#rd
 
-## SEO（125 篇）
+## SEO（126 篇）
 
+- 2026-12-28 · [6 examples of AEO tactics that work](https://kingdom7594.github.io/overseas-site-kb/article/s16-6-examples-of-aeo-tactics-that-work.html)（Growth Memo） — 6 个奏效的 AEO 战术案例——本期 Growth Memo 分享 6 个奏效的 AEO 战术，聚焦比较页、文档和定价页等可落地做法，并提醒 Premium 年费将在 1 月 15 日后从 150 美元涨至 200 美元。  
+  归档：`articles/614-6-examples-of-AEO-tactics-that-work-work.md` · 原文：https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work
 - 2026-12-26 · [Web出海之善用变体词和GPT](https://kingdom7594.github.io/overseas-site-kb/article/s13-979.html.html)（独元殇） — 未来10年的风口，不是Web 3 ，是AI Web 出海。 因为在 AI 没有爆发之前，Web ，也就是做网站，在海外就是一个不错的生意。  
   归档：`articles/601-Web出海之善用变体词和GPT-html.md` · 原文：https://www.ccgxk.com/codeother/979.html
 - 2026-12-26 · [新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则](https://kingdom7594.github.io/overseas-site-kb/article/s10-new-site-rise-and-collapse.html)（Otoo） — 一个新站 12 月 16 日上线，48 小时内做到单日 12,693 次 Google 点击、12.99 万次曝光，随后在 6 天里跌到归零。  
@@ -444,8 +444,10 @@
 - 2025-10-15 · [如何获取外链](https://kingdom7594.github.io/overseas-site-kb/article/2247484155.html) — 来看看最近最火的sora2 ，我搜索sora 2 ai，发现有一个家sara2.ai 的站排名很靠前，已经到首页了，并且域名是10.5号才注册的，但是去看他的DR已经25了，我们就来通过这个站来看看怎么获取外链。  
   归档：`articles/035-如何获取外链-4155.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247484155&idx=1&sn=8f26350da358668aa9ffd723a2d9367c&chksm=c28d26a0f5faafb6fc11e699e2a80bd48254d060e67bd9e17b73bbbbf66c2308c56988503f2d#rd
 
-## 流量与社媒（91 篇）
+## 流量与社媒（92 篇）
 
+- 2026-12-28 · [Debug email with webhooks and AI](https://kingdom7594.github.io/overseas-site-kb/article/s20-debug-email-with-webhooks-and-ai.html)（Postmark Blog） — 用 Webhook 和 AI 排查邮件投递问题——邮件 API 返回 200 只代表请求被接收，后续投递需靠 Webhook 回传；文章介绍用 Webhook 和 AI 调试邮件问题。  
+  归档：`articles/618-Debug-email-with-webhooks-and-AI-d-ai.md` · 原文：https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
 - 2026-12-27 · [让 AI 教我维护博客，为什么又让它代做？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-ai-apprentice.html)（eigentime） — 第二步已经提交了。 那天是 9 月 12 日，有一篇文章要发，另外还整理了十几个文件，改了 AI 在这个仓库里干活要守的规矩。  
   归档：`articles/606-让-AI-教我维护博客-为什么又让它代做-tice.md` · 原文：https://eigentime.org/zh/blog/eigentime-ai-apprentice/
 - 2026-12-23 · [Which launch drove your GitHub star spike? An AFFiNE case study](https://kingdom7594.github.io/overseas-site-kb/article/s8-github-star-spike-attribution.html)（Gingiris Blog） — 哪一次发布带来了 GitHub star 暴涨？AFFiNE 案例——用归因方法判断 star 增长来自哪次发布。  
@@ -721,8 +723,12 @@
 - 2025-09-24 · [香港办理银行卡流程](https://kingdom7594.github.io/overseas-site-kb/article/2247483938.html) — 今天我分享一下我这2天香港办港卡的流程。 我是线上预约办理了天星、中银、众安、汇丰。 去之前准备事项  
   归档：`articles/013-香港办理银行卡流程-3938.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483938&idx=1&sn=1eb0511cca96a5a47c3b10335351c564&chksm=c28d2679f5faaf6f4519ce526cd598bee638adefe24b579b8a0c8c115214e3606bfd31d68406#rd
 
-## 产品与定价（67 篇）
+## 产品与定价（69 篇）
 
+- 2026-12-28 · [🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-i-ai-inside-microsofts-bet-on.html)（Lenny's Newsletter） — 🎙️ How I AI：微软押注 AI 同事 + Loom 的 AI 打法——微软 Copilot 负责人谈为何上下文比模型智能更关键，以及如何把 Office 接入 Copilot，并涉及 Loom 的 AI 实践。  
+  归档：`articles/617-How-I-AI-Inside-Microsoft-s-bet-on-AI-co-t-on.md` · 原文：https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on
+- 2026-12-28 · [Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://kingdom7594.github.io/overseas-site-kb/article/s18-inside-looms-ai-playbook-codex-cursor.html)（Lenny's Newsletter） — Loom 的 AI 打法：Codex、Cursor 与小型团队——Loom 用 AI 在六周内重做 Mac 应用，设计师和产品经理也能直接交付代码，并分享 Codex、Cursor 与小型团队实践。  
+  归档：`articles/615-Inside-Loom-s-AI-playbook-Codex-Cursor-a-rsor.md` · 原文：https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
 - 2026-12-23 · [How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-microsoft-fixed-copilot-and-why.html)（Lenny's Newsletter） — Microsoft 如何修复 Copilot：为什么上下文比更聪明模型更重要 | Jacob Andreou——Jacob Andreou 讲述 Copilot 改进路径，强调工作场景中上下文比模型智能更关键，并介绍 Copilot Code。  
   归档：`articles/583-How-Microsoft-fixed-Copilot-and-why-cont--why.md` · 原文：https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why
 - 2026-12-22 · [Why AI is creating a boom of new artists | Inside the next creator economy](https://kingdom7594.github.io/overseas-site-kb/article/s18-why-ai-is-creating-a-boom-of-new.html)（Lenny's Newsletter） — AI 为何催生新艺术家热潮｜下一代创作者经济内部观察——Suno CPO Jack Brody 谈 AI 如何催生新艺术家，并颠覆他在 Snap 十年积累的产品经验，揭示创作者经济的新机会。  
@@ -858,9 +864,11 @@
 - 2025-09-14 · [定价策略](https://kingdom7594.github.io/overseas-site-kb/article/2247483834.html) — 成本定价：确保每次调用都不亏，并覆盖支付/CDN/客服等隐性成本，然后确定一个毛利率去进行定价。  
   归档：`articles/002-定价策略-3834.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483834&idx=1&sn=22dac165080f5243dafe1751bdf04599&chksm=c28d25e1f5faacf755dcf36a58d50afda5f35fa8634c9db28416f7b555627a9d0a5371feec2a#rd
 
-## 建站与开发（81 篇）
+## 建站与开发（82 篇）
 
-- 2026-12-27 · [蓝牙7.0来了，终于迈入视频时代了](https://kingdom7594.github.io/overseas-site-kb/article/s13-980.html.html)（独元殇） — 只能说，发展的很慢。 都 AI 时代了，现在估计才勉强够用。 因为 蓝牙 7.0 前几天来了。  
+- 2026-12-28 · [Minecraft玩家看过来！超流畅rust重写版来了！](https://kingdom7594.github.io/overseas-site-kb/article/s13-981.html.html)（独元殇） — 作者分享用 Rust + AI 重写 Minecraft 的开源项目 horizon：兼容原版存档与服务器，启动速度提升 3.5 倍、内存占用更低，并自带模组生态与 Vulkan 渲染。  
+  归档：`articles/616-Minecraft玩家看过来-超流畅rust重写版来了-html.md` · 原文：https://www.ccgxk.com/981.html
+- 2026-12-27 · [蓝牙7.0来了，终于迈入视频时代了](https://kingdom7594.github.io/overseas-site-kb/article/s13-980.html.html)（独元殇） — 作者点评蓝牙 7.0 将 LE 比特率从 2M 提升到 7.5M，可实时传输 720p 视频，并比较其与 WiFi 在功耗、延时和成本上的差异，展望蓝牙摄像头等新场景  
   归档：`articles/610-蓝牙7-0来了-终于迈入视频时代了-html.md` · 原文：https://www.ccgxk.com/980.html
 - 2026-12-27 · [个人博客六天多了七次提交，谁在更新？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-autopilot.html)（eigentime） — 12 月 20 日，给两篇 Skydive 文章换了配音视频。 本地的 eigentime 就停在这里。  
   归档：`articles/607-个人博客六天多了七次提交-谁在更新-ilot.md` · 原文：https://eigentime.org/zh/blog/eigentime-autopilot/
@@ -1070,63 +1078,69 @@
 - 2025-09-19 · [我常用的流量分析与市场情报工具推荐](https://kingdom7594.github.io/overseas-site-kb/article/s3-2247488934.html)（stackzeng） — 在日常数据研究和市场分析中，我常用以下几个平台来获取网站流量、用户趋势及移动应用市场情报，涵盖了网站端与移动端两个维度。  
   归档：`articles/008-我常用的流量分析与市场情报工具推荐-8934.md` · 原文：https://mp.weixin.qq.com/s/UH7DKzoBZCgj75bao24Vug#rd
 
-## 案例与复盘（63 篇）
+## 案例与复盘（66 篇）
 
-- 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 一、先说结论：43 万粉丝也没法让订阅工具一夜爆单，真正跑通靠的是直连账单和拆档提价 在免费有 Google Analytics、开源有 Plausible 和 Umami 的网站统计红海里，DataFast 硬切出了一个让小站长甘愿…  
+- 2026-12-28 · [第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%](https://kingdom7594.github.io/overseas-site-kb/article/s9-apiframe.ai.html)（闷声赚美金） — 用一个 API 调用多种 AI 模型生成图片、视频和音乐的服务 Apiframe；2026-11 实收 3.92 万美元、较 3 个月前 +23%，MRR 2.76 万美元、626 个活跃订阅。  
+  归档：`articles/611-第-51-期-Apiframe-2026-年-11-月真实收款-3-9-万美元--e.ai.md` · 原文：https://mszmj.com/s/apiframe.ai/
+- 2026-12-28 · [第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%](https://kingdom7594.github.io/overseas-site-kb/article/s9-peptiq.io.html)（闷声赚美金） — 肽类知识、用药方案与健康指标管理应用 PeptIQ；2026-11 实收 2.21 万美元、较 3 个月前 +4%，MRR 1.56 万美元、1655 个活跃订阅。  
+  归档：`articles/612-第-52-期-一个人做的-PeptIQ-2026-年-11-月真实收款-2-2--q.io.md` · 原文：https://mszmj.com/s/peptiq.io/
+- 2026-12-28 · [第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%](https://kingdom7594.github.io/overseas-site-kb/article/s9-posteverywhere.ai.html)（闷声赚美金） — 让 AI 智能体通过命令行、MCP 或接口自动定时发布和管理社交媒体的工具 PostEverywhere；2026-11 实收 1.33 万美元、较 3 个月前 +56%，MRR 1.3 万美元、643 个活跃订阅。  
+  归档：`articles/613-第-53-期-PostEverywhere-2026-年-11-月真实收款-1--e.ai.md` · 原文：https://mszmj.com/s/posteverywhere.ai/
+- 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；累计实收 37 万美元、MRR 2.54 万美元、1184 个活跃订阅，2026-11 较 3 个月前下降 3%。  
   归档：`articles/602-DataFast-43-万粉丝独立开发者转做收入归因统计工具-熬过-4-个月冷启-a.st.md` · 原文：https://mszmj.com/s/datafa.st/
-- 2026-12-27 · [第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%](https://kingdom7594.github.io/overseas-site-kb/article/s9-decorai.io.html)（闷声赚美金） — 上传一张房间、外立面或者花园的照片，AI 几秒钟出一版重新设计的效果图 最近完整月收款（2026-11）$3,176近 30 天实收 $3,318比 3 个月前▲ 171%$1,172 到 $3,176MRR$3,045127 个活跃…  
+- 2026-12-27 · [第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%](https://kingdom7594.github.io/overseas-site-kb/article/s9-decorai.io.html)（闷声赚美金） — AI 房间/外立面/花园重设计工具 DecorAI：上传照片几秒出效果图；2026-11 实收 3,176 美元、较 3 个月前 +171%，MRR 3,045 美元、127 个活跃订阅。  
   归档：`articles/603-第-48-期-DecorAI-2026-年-11-月真实收款-3-176-美元--i.io.md` · 原文：https://mszmj.com/s/decorai.io/
-- 2026-12-27 · [第 49 期，一个人做的 Harmar AI，2026 年 11 月真实收款 3,145 美元，比 3 个月前涨了 92%](https://kingdom7594.github.io/overseas-site-kb/article/s9-harmar.ai.html)（闷声赚美金） — 上传视频，一分钟左右生成字幕，支持 55 种以上语言，一句话里换语言也能照原样识别 最近完整月收款（2026-11）$3,145近 30 天实收 $3,490比 3 个月前▲ 92%$1,638 到 $3,145MRR$3,17324…  
+- 2026-12-27 · [第 49 期，一个人做的 Harmar AI，2026 年 11 月真实收款 3,145 美元，比 3 个月前涨了 92%](https://kingdom7594.github.io/overseas-site-kb/article/s9-harmar.ai.html)（闷声赚美金） — AI 视频字幕工具 Harmar AI：上传视频约一分钟生成 55+ 语言字幕，句中换语言也能识别；2026-11 实收 3,145 美元、较 3 个月前 +92%，MRR 3,173 美元、240 个活跃订阅。  
   归档：`articles/604-第-49-期-一个人做的-Harmar-AI-2026-年-11-月真实收款-3-r.ai.md` · 原文：https://mszmj.com/s/harmar.ai/
-- 2026-12-27 · [第 50 期，一个人做的 StageBuilder Pro，2026 年 11 月真实收款 2,348 美元，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-stagebuilderpro.com.html)（闷声赚美金） — 画二维和三维舞台布局图并导出技术需求文档的工具 最近完整月收款（2026-11）$2,348近 30 天实收 $3,069比 3 个月前▲ 194%$800 到 $2,348MRR$1,908199 个活跃订阅，平均每月约 $10累计…  
+- 2026-12-27 · [第 50 期，一个人做的 StageBuilder Pro，2026 年 11 月真实收款 2,348 美元，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-stagebuilderpro.com.html)（闷声赚美金） — 二维/三维舞台布局与技术服务文档工具 StageBuilder Pro；2026-11 实收 2,348 美元、较 3 个月前 +194%，MRR 1,908 美元、199 个活跃订阅。  
   归档：`articles/605-第-50-期-一个人做的-StageBuilder-Pro-2026-年-11--.com.md` · 原文：https://mszmj.com/s/stagebuilderpro.com/
-- 2026-12-26 · [第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%](https://kingdom7594.github.io/overseas-site-kb/article/s9-cardealertracker.app.html)（闷声赚美金） — 面向手机和平板的车行管理应用，把车辆库存、开支、销售、客户跟进、团队权限、云同步、配件、报表和单车利润放在同一个工作台里  
+- 2026-12-26 · [第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%](https://kingdom7594.github.io/overseas-site-kb/article/s9-cardealertracker.app.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 面向手机和平板的车行管理应用，把车辆库存、开支、销售、客户跟进、团队权限、云同步、配件、报表和单车利润放在同一个工作台里 | | 卖给谁 | 独立二手车商、小型车行、车行老板和销售团队 | | 怎么…  
   归档：`articles/596-第-46-期-一个人做的-Car-Dealer-Tracker-2026-年-1-.app.md` · 原文：https://mszmj.com/s/cardealertracker.app/
-- 2026-12-26 · [第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%](https://kingdom7594.github.io/overseas-site-kb/article/s9-conductor.is.html)（闷声赚美金） — 对接 QuickBooks Desktop 和 Enterprise 版的开发接口 最近完整月收款（2026-11）$53.1K近 30 天实收 $61.5K比 3 个月前▲ 45%$36.6K 到 $53.1KMRR$59.1K42…  
+- 2026-12-26 · [第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%](https://kingdom7594.github.io/overseas-site-kb/article/s9-conductor.is.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 对接 QuickBooks Desktop 和 Enterprise 版的开发接口 | | 卖给谁 | 要接入 QuickBooks Desktop 和 Enterprise 的开发者 | | 怎么…  
   归档：`articles/597-第-45-期-一个人做的-Conductor-2026-年-11-月真实收款-5-r.is.md` · 原文：https://mszmj.com/s/conductor.is/
-- 2026-12-26 · [第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%](https://kingdom7594.github.io/overseas-site-kb/article/s9-storeradar.io.html)（闷声赚美金） — 把整个 Shopify 生态的店铺线索打成一份可立刻下载的 CSV，一次买断永久持有，也可随时升级拿已验证邮箱和更新导出  
+- 2026-12-26 · [第 47 期，一个人做的 StoreRadar，2026 年 11 月真实收款 4,672 美元，比 3 个月前涨了 203%](https://kingdom7594.github.io/overseas-site-kb/article/s9-storeradar.io.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 把整个 Shopify 生态的店铺线索打成一份可立刻下载的 CSV，一次买断永久持有，也可随时升级拿已验证邮箱和更新导出 | | 卖给谁 | 代理机构、Shopify 应用方和自由职业者 | | 怎…  
   归档：`articles/598-第-47-期-一个人做的-StoreRadar-2026-年-11-月真实收款--r.io.md` · 原文：https://mszmj.com/s/storeradar.io/
-- 2026-12-25 · [第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%](https://kingdom7594.github.io/overseas-site-kb/article/s9-agentaos.ai.html)（闷声赚美金） — 帮软件和数字产品代收全球货款的服务，代为处理结账、税务、发票和退款，免开海外公司直接结算到银行账户  
+- 2026-12-25 · [第 44 期，一个人做的 AgentaOS，2026 年 11 月真实收款 8,247 美元，比 3 个月前涨了 15%](https://kingdom7594.github.io/overseas-site-kb/article/s9-agentaos.ai.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 帮软件和数字产品代收全球货款的服务，代为处理结账、税务、发票和退款，免开海外公司直接结算到银行账户 | | 卖给谁 | 卖软件、SaaS 或数字产品的创业者和创作者 | | 怎么收费 | 无月费，每…  
   归档：`articles/590-第-44-期-一个人做的-AgentaOS-2026-年-11-月真实收款-8--s.ai.md` · 原文：https://mszmj.com/s/agentaos.ai/
-- 2026-12-25 · [第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%](https://kingdom7594.github.io/overseas-site-kb/article/s9-autoreels.co.html)（闷声赚美金） — 自动生成不露脸短视频并每天发布到 TikTok、Instagram Reels 和 YouTube Shorts 的工具  
+- 2026-12-25 · [第 43 期，2 到 5 人小团队做的 AutoReels，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 153%](https://kingdom7594.github.io/overseas-site-kb/article/s9-autoreels.co.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 自动生成不露脸短视频并每天发布到 TikTok、Instagram Reels 和 YouTube Shorts 的工具 | | 卖给谁 | 想做内容创作者的人、搞副业的人以及不露脸频道的运营者 |…  
   归档：`articles/591-第-43-期-2-到-5-人小团队做的-AutoReels-2026-年-11--s.co.md` · 原文：https://mszmj.com/s/autoreels.co/
-- 2026-12-25 · [第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%](https://kingdom7594.github.io/overseas-site-kb/article/s9-immo1.io.html)（闷声赚美金） — 帮地产经纪搭建专属媒体网站并提供AI助手和数字营销支持的工具 最近完整月收款（2026-11）$11.8K近 30 天实收 $12.1K比 3 个月前▲ 1416%$775 到 $11.8KMRR$1,28123 个活跃订阅，平均每月…  
+- 2026-12-25 · [第 41 期，2 到 5 人小团队做的 Immo1，2026 年 11 月真实收款 1.2 万美元，比 3 个月前涨了 1416%](https://kingdom7594.github.io/overseas-site-kb/article/s9-immo1.io.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 帮地产经纪搭建专属媒体网站并提供AI助手和数字营销支持的工具 | | 卖给谁 | 房地产经纪人和独立房产中介 | | 怎么收费 | 每月 79 欧元或每年 790 欧元，另加一次性 850 欧元设置…  
   归档：`articles/592-第-41-期-2-到-5-人小团队做的-Immo1-2026-年-11-月真实收-1.io.md` · 原文：https://mszmj.com/s/immo1.io/
-- 2026-12-25 · [第 42 期，2 到 5 人小团队做的 LaDataViz，2026 年 11 月真实收款 5,964 美元，比 3 个月前涨了 371%](https://kingdom7594.github.io/overseas-site-kb/article/s9-ladataviz.com.html)（闷声赚美金） — 给 Tableau 提供增强工具，让做仪表盘和管理报表更顺手 最近完整月收款（2026-11）$5,964近 30 天实收 $5,891比 3 个月前▲ 371%$1,266 到 $5,964MRR$2,856123 个活跃订阅，平均…  
+- 2026-12-25 · [第 42 期，2 到 5 人小团队做的 LaDataViz，2026 年 11 月真实收款 5,964 美元，比 3 个月前涨了 371%](https://kingdom7594.github.io/overseas-site-kb/article/s9-ladataviz.com.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 给 Tableau 提供增强工具，让做仪表盘和管理报表更顺手 | | 卖给谁 | 想把 Tableau 仪表盘做得更好、管得更省事的用户 | | 怎么收费 | Figma 转到 Tableau 每月…  
   归档：`articles/593-第-42-期-2-到-5-人小团队做的-LaDataViz-2026-年-11--.com.md` · 原文：https://mszmj.com/s/ladataviz.com/
 - 2026-12-25 · [独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-171.html)（独立开发变现周刊） — 开发者已经订了 Claude 和 ChatGPT，为什么还要每月再花 14.99 美元买 Enjoy？  
   归档：`articles/594-独立开发变现周刊-第171期-一句提示生成落地页-月入5万美元--171.md` · 原文：https://www.ezindie.com/weekly/issue-171
-- 2026-12-24 · [第 40 期，一个人做的 Readlens，2026 年 11 月真实收款 3,461 美元，比 3 个月前涨了 363%](https://kingdom7594.github.io/overseas-site-kb/article/s9-readlens.live.html)（闷声赚美金） — 拍一张照片就用自然的声音读给你听，课本、菜单、路牌和 PDF 都行，读到哪个字就高亮哪个字  
+- 2026-12-24 · [第 40 期，一个人做的 Readlens，2026 年 11 月真实收款 3,461 美元，比 3 个月前涨了 363%](https://kingdom7594.github.io/overseas-site-kb/article/s9-readlens.live.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 拍一张照片就用自然的声音读给你听，课本、菜单、路牌和 PDF 都行，读到哪个字就高亮哪个字 | | 卖给谁 | 爱读书的人、学生和家长 | | 怎么收费 | 每周 5.99 美元，每年 99.99…  
   归档：`articles/586-第-40-期-一个人做的-Readlens-2026-年-11-月真实收款-3--live.md` · 原文：https://mszmj.com/s/readlens.live/
-- 2026-12-23 · [第 39 期，Chessigma，2026 年 11 月真实收款 3.0 万美元，比 3 个月前涨了 93%](https://kingdom7594.github.io/overseas-site-kb/article/s9-chessigma.com.html)（闷声赚美金） — 在本地设备上分析国际象棋对局并提供完整引擎复盘 最近完整月收款（2026-11）$30.5K近 30 天实收 $36.7K比 3 个月前▲ 93%$15.8K 到 $30.5KMRR$15.3K1,217 个活跃订阅，平均每月约 $1…  
+- 2026-12-23 · [第 39 期，Chessigma，2026 年 11 月真实收款 3.0 万美元，比 3 个月前涨了 93%](https://kingdom7594.github.io/overseas-site-kb/article/s9-chessigma.com.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 在本地设备上分析国际象棋对局并提供完整引擎复盘 | | 卖给谁 | 玩 Chess.com 和 Lichess 的国际象棋棋手 | | 怎么收费 | 免费 |  
   归档：`articles/582-第-39-期-Chessigma-2026-年-11-月真实收款-3-0-万美元-.com.md` · 原文：https://mszmj.com/s/chessigma.com/
-- 2026-12-22 · [第 38 期，2 到 5 人小团队做的 Hirevire，2026 年 11 月真实收款 1.4 万美元，比 3 个月前涨了 1%](https://kingdom7594.github.io/overseas-site-kb/article/s9-hirevire.com.html)（闷声赚美金） — 用异步视频面试代替第一轮电话初筛，支持自动评分和淘汰 最近完整月收款（2026-11）$13.6K近 30 天实收 $14.7K比 3 个月前▲ 1%$13.5K 到 $13.6KMRR$15.2K160 个活跃订阅，平均每月约 $9…  
+- 2026-12-22 · [第 38 期，2 到 5 人小团队做的 Hirevire，2026 年 11 月真实收款 1.4 万美元，比 3 个月前涨了 1%](https://kingdom7594.github.io/overseas-site-kb/article/s9-hirevire.com.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 用异步视频面试代替第一轮电话初筛，支持自动评分和淘汰 | | 卖给谁 | 招聘人员和招聘经理 | | 怎么收费 | 按月订阅，月付 49、149 和 249 美元 |  
   归档：`articles/576-第-38-期-2-到-5-人小团队做的-Hirevire-2026-年-11-月-.com.md` · 原文：https://mszmj.com/s/hirevire.com/
 - 2026-12-21 · [Safeonward：常驻泰国的瑞士程序员，用千页六语种指南卖十美元离境机票凭证，半年做到月收 1.19 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-safeonward.com.html)（闷声赚美金） — 一、先说结论：3 条广告测完即停，靠千页六语种指南把十美元急单做成月收过万的生意 Safeonward 干的是一件不沾大模型的传统小事：单程飞东南亚或者办申根签证的人，常在值机柜台和领事馆被要求出示回程或离境机票，可很多人日期没定、签…  
   归档：`articles/570-Safeonward-常驻泰国的瑞士程序员-用千页六语种指南卖十美元离境机票凭证-.com.md` · 原文：https://mszmj.com/s/safeonward.com/
-- 2026-12-21 · [第 37 期，Telestars，2026 年 11 月真实收款 3.1 万美元，比 3 个月前涨了 133%](https://kingdom7594.github.io/overseas-site-kb/article/s9-telestars.io.html)（闷声赚美金） — 基于 Telegram 的自动化沟通平台，用 AI 机器人跟粉丝聊天、卖付费内容 最近完整月收款（2026-11）$30.7K近 30 天实收 $40.4K比 3 个月前▲ 133%$13.2K 到 $30.7KMRR$2,49448…  
+- 2026-12-21 · [第 37 期，Telestars，2026 年 11 月真实收款 3.1 万美元，比 3 个月前涨了 133%](https://kingdom7594.github.io/overseas-site-kb/article/s9-telestars.io.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 基于 Telegram 的自动化沟通平台，用 AI 机器人跟粉丝聊天、卖付费内容 | | 卖给谁 | 在 Telegram 上变现内容的创作者和代理公司 | | 怎么收费 | 免费版只在 AI 卖出…  
   归档：`articles/571-第-37-期-Telestars-2026-年-11-月真实收款-3-1-万美元-s.io.md` · 原文：https://mszmj.com/s/telestars.io/
-- 2026-12-20 · [第 36 期，2 到 5 人小团队做的 VocalLab AI，2026 年 11 月真实收款 3,758 美元，比 3 个月前涨了 272%](https://kingdom7594.github.io/overseas-site-kb/article/s9-vocallab.ai.html)（闷声赚美金） — 几秒钟就能生成听起来很真的 AI 人声，可用于 YouTube、TikTok、Reels、广告和播客  
+- 2026-12-20 · [第 36 期，2 到 5 人小团队做的 VocalLab AI，2026 年 11 月真实收款 3,758 美元，比 3 个月前涨了 272%](https://kingdom7594.github.io/overseas-site-kb/article/s9-vocallab.ai.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 几秒钟就能生成听起来很真的 AI 人声，可用于 YouTube、TikTok、Reels、广告和播客 | | 卖给谁 | 需要超逼真语音或定制音色的创作者、开发者和企业 | | 怎么收费 | 按月订…  
   归档：`articles/566-第-36-期-2-到-5-人小团队做的-VocalLab-AI-2026-年-1-b.ai.md` · 原文：https://mszmj.com/s/vocallab.ai/
-- 2026-12-19 · [第 35 期，一个人做的 Babelbot，2026 年 11 月真实收款 2,400 美元，比 3 个月前涨了 268%](https://kingdom7594.github.io/overseas-site-kb/article/s9-babelbot.app.html)（闷声赚美金） — 在 Discord 频道里用 AI 实时翻译聊天消息 最近完整月收款（2026-11）$2,400近 30 天实收 $3,305比 3 个月前▲ 268%$653 到 $2,400MRR$1,00184 个活跃订阅，平均每月约 $12…  
+- 2026-12-19 · [第 35 期，一个人做的 Babelbot，2026 年 11 月真实收款 2,400 美元，比 3 个月前涨了 268%](https://kingdom7594.github.io/overseas-site-kb/article/s9-babelbot.app.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 在 Discord 频道里用 AI 实时翻译聊天消息 | | 卖给谁 | Discord 社区管理员 | | 怎么收费 | 免费版 0 欧元每月，Pro 版每月 9.99 欧元，Ultra 版每月…  
   归档：`articles/564-第-35-期-一个人做的-Babelbot-2026-年-11-月真实收款-2--.app.md` · 原文：https://mszmj.com/s/babelbot.app/
-- 2026-12-18 · [第 34 期，一个人做的 Scenetra，2026 年 11 月真实收款 6,318 美元，比 3 个月前涨了 211%](https://kingdom7594.github.io/overseas-site-kb/article/s9-scenetra.com.html)（闷声赚美金） — 对比所有生成式 AI 服务商的价格并把请求路由到最便宜那一个的聚合接口 最近完整月收款（2026-11）$6,318近 30 天实收 $10.5K比 3 个月前▲ 211%$2,030 到 $6,318MRR$1,44045 个活跃订…  
+- 2026-12-18 · [第 34 期，一个人做的 Scenetra，2026 年 11 月真实收款 6,318 美元，比 3 个月前涨了 211%](https://kingdom7594.github.io/overseas-site-kb/article/s9-scenetra.com.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 对比所有生成式 AI 服务商的价格并把请求路由到最便宜那一个的聚合接口 | | 卖给谁 | 开发者、高频创作者和 Claude 与 Cursor 的智能体用户 | | 怎么收费 | 按月订阅额度分…  
   归档：`articles/560-第-34-期-一个人做的-Scenetra-2026-年-11-月真实收款-6--.com.md` · 原文：https://mszmj.com/s/scenetra.com/
-- 2026-12-17 · [第 33 期，Autoclip，2026 年 11 月真实收款 1.8 万美元，比 3 个月前涨了 136%](https://kingdom7594.github.io/overseas-site-kb/article/s9-autoclip.dev.html)（闷声赚美金） — 做视频剪辑的工具，原文只给了网址 autoclip.dev 最近完整月收款（2026-11）$18.0K近 30 天实收 $17.3K比 3 个月前▲ 136%$7,643 到 $18.0KMRR$30.7K881 个活跃订阅，平均每…  
+- 2026-12-17 · [第 33 期，Autoclip，2026 年 11 月真实收款 1.8 万美元，比 3 个月前涨了 136%](https://kingdom7594.github.io/overseas-site-kb/article/s9-autoclip.dev.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 做视频剪辑的工具，原文只给了网址 autoclip.dev | | 卖给谁 | 创作者、营销人员、代理商和内容团队 | | 怎么收费 | 可以免费开始用，付费版每月 19.99、39.99 和 79…  
   归档：`articles/553-第-33-期-Autoclip-2026-年-11-月真实收款-1-8-万美元--.dev.md` · 原文：https://mszmj.com/s/autoclip.dev/
 - 2026-12-17 · [复盘第一笔 20 刀大单：建了 API Key 的 7 个人，5 个付了费](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487983.html)（浅滩小虾米） — 昨天习惯性切到后台看了一眼数据，好家伙，我手头那个图文方向的出海站，凌晨五点多又悄悄多了一笔付费。  
   归档：`articles/551-复盘第一笔-20-刀大单-建了-API-Key-的-7-个人-5-个付了费-7983.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247487983&idx=1&sn=b2cce0aac301c7d23b0f9540c05d28c9&chksm=f0353769c742be7ff15fb83de234d7d0576379732396af67a81957cd9b77ea54d2f43eb94ca9#rd
-- 2026-12-16 · [第 32 期，TollTracker，2026 年 11 月真实收款 4.0 万美元，比 3 个月前涨了 777%](https://kingdom7594.github.io/overseas-site-kb/article/s9-tolltracker.html)（闷声赚美金） — 在保加利亚开车时实时监测区间测速路段的平均车速，超速就提醒 最近完整月收款（2026-11）$40.4K近 30 天实收 $35.5K比 3 个月前▲ 777%$4,608 到 $40.4KMRR$23.5K3,511 个活跃订阅，平…  
+- 2026-12-16 · [第 32 期，TollTracker，2026 年 11 月真实收款 4.0 万美元，比 3 个月前涨了 777%](https://kingdom7594.github.io/overseas-site-kb/article/s9-tolltracker.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 在保加利亚开车时实时监测区间测速路段的平均车速，超速就提醒 | | 卖给谁 | 在保加利亚开车的普通司机、通勤族、送货和职业司机，以及自驾游客 | | 怎么收费 | 免费下载，包月 3.99 美元…  
   归档：`articles/545-第-32-期-TollTracker-2026-年-11-月真实收款-4-0-万-cker.md` · 原文：https://mszmj.com/s/tolltracker/
-- 2026-12-15 · [第 31 期，一个人做的 Hooked，2026 年 11 月真实收款 7,374 美元，比 3 个月前涨了 222%](https://kingdom7594.github.io/overseas-site-kb/article/s9-hooked.so.html)（闷声赚美金） — 买断制的 UGC 短视频广告课程和 AI 制作工具，带发布功能，不收平台订阅费 最近完整月收款（2026-11）$7,374近 30 天实收 $10.5K比 3 个月前▲ 222%$2,291 到 $7,374MRR$1,41337…  
+- 2026-12-15 · [第 31 期，一个人做的 Hooked，2026 年 11 月真实收款 7,374 美元，比 3 个月前涨了 222%](https://kingdom7594.github.io/overseas-site-kb/article/s9-hooked.so.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 买断制的 UGC 短视频广告课程和 AI 制作工具，带发布功能，不收平台订阅费 | | 卖给谁 | 做 UGC 和社媒视频广告的电商卖家、营销人员、创作者和代理机构 | | 怎么收费 | 一次性终身…  
   归档：`articles/531-第-31-期-一个人做的-Hooked-2026-年-11-月真实收款-7-37-d.so.md` · 原文：https://mszmj.com/s/hooked.so/
 - 2026-12-15 · [独立开发变现周刊（第170期） : 邮件工具2个月收入7773美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-170.html)（独立开发变现周刊） — 产品：ProductsFarm 是一个面向新产品和独立开发者的发布与推广平台。 用户粘贴网站后，平台会自动生成并编辑上线页，按周发布产品，收集点赞、评论和访问，同时提供产品分类、榜单、标签、技术栈与创始人等发现入口。  
   归档：`articles/532-独立开发变现周刊-第170期-邮件工具2个月收入7773美元--170.md` · 原文：https://www.ezindie.com/weekly/issue-170
-- 2026-12-14 · [第 30 期，2 到 5 人小团队做的 Zanfia，2026 年 11 月真实收款 2.6 万美元，比 3 个月前涨了 184%](https://kingdom7594.github.io/overseas-site-kb/article/s9-zanfia.com.html)（闷声赚美金） — 给创作者用的 AI 销售和社群平台，用自己的品牌卖课程、做社群 最近完整月收款（2026-11）$26.4K近 30 天实收 $27.4K比 3 个月前▲ 184%$9,299 到 $26.4KMRR$10.5K209 个活跃订阅，平…  
+- 2026-12-14 · [第 30 期，2 到 5 人小团队做的 Zanfia，2026 年 11 月真实收款 2.6 万美元，比 3 个月前涨了 184%](https://kingdom7594.github.io/overseas-site-kb/article/s9-zanfia.com.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 给创作者用的 AI 销售和社群平台，用自己的品牌卖课程、做社群 | | 卖给谁 | 网课作者、通讯作者和社群运营者这类线上创作者 | | 怎么收费 | 每月 29 美元起 |  
   归档：`articles/526-第-30-期-2-到-5-人小团队做的-Zanfia-2026-年-11-月真实-.com.md` · 原文：https://mszmj.com/s/zanfia.com/
-- 2026-12-13 · [第 29 期，2 到 5 人小团队做的 ChatSEO，2026 年 11 月真实收款 6.4 万美元，比 3 个月前涨了 108%](https://kingdom7594.github.io/overseas-site-kb/article/s9-chatseo.app.html)（闷声赚美金） — 一个 AI SEO 助手，目标是让你的网站在谷歌和 ChatGPT 上排到前面 最近完整月收款（2026-11）$63.6K近 30 天实收 $64.6K比 3 个月前▲ 108%$30.6K 到 $63.6KMRR$39.9K821…  
+- 2026-12-13 · [第 29 期，2 到 5 人小团队做的 ChatSEO，2026 年 11 月真实收款 6.4 万美元，比 3 个月前涨了 108%](https://kingdom7594.github.io/overseas-site-kb/article/s9-chatseo.app.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 一个 AI SEO 助手，目标是让你的网站在谷歌和 ChatGPT 上排到前面 | | 卖给谁 | 网站站长、SEO 顾问和电商运营 | | 怎么收费 | 可以免费开始，不需要信用卡 |  
   归档：`articles/520-第-29-期-2-到-5-人小团队做的-ChatSEO-2026-年-11-月真-.app.md` · 原文：https://mszmj.com/s/chatseo.app/
-- 2026-12-12 · [第 28 期，一个人做的 Studizy，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 331%](https://kingdom7594.github.io/overseas-site-kb/article/s9-studizy.html)（闷声赚美金） — 把课程资料自动转成结构化的互动学习笔记、测验题、音频总结和学习对战 最近完整月收款（2026-11）$20.2K近 30 天实收 $16.8K比 3 个月前▲ 331%$4,677 到 $20.2KMRR$11.1K2,083 个活跃…  
+- 2026-12-12 · [第 28 期，一个人做的 Studizy，2026 年 11 月真实收款 2.0 万美元，比 3 个月前涨了 331%](https://kingdom7594.github.io/overseas-site-kb/article/s9-studizy.html)（闷声赚美金） — 一、卖什么，卖给谁 | 做什么 | 把课程资料自动转成结构化的互动学习笔记、测验题、音频总结和学习对战 | | 卖给谁 | 在校学生 | | 怎么收费 | 按月订阅每月 9.99 美元，按年订阅每年 34.99 美元 |  
   归档：`articles/519-第-28-期-一个人做的-Studizy-2026-年-11-月真实收款-2-0-dizy.md` · 原文：https://mszmj.com/s/studizy/
 - 2026-12-10 · [独立开发变现周刊（第169期） : 付费插队做到3万美元每月](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-169.html)（独立开发变现周刊） — 产品：ApplyBot 是一款 AI 求职申请代理。 用户上传简历后，它会从雇主官方招聘页抓取岗位，按简历匹配并排序；经用户确认后，代理可代填申请表、附加简历并提交，遇到无法确认的信息会先询问。  
   归档：`articles/514-独立开发变现周刊-第169期-付费插队做到3万美元每月--169.md` · 原文：https://www.ezindie.com/weekly/issue-169
@@ -1150,13 +1164,13 @@
   归档：`articles/459-独立开发变现周刊-第166期-开源AI创业系统-11周创收110万美元--166.md` · 原文：https://www.ezindie.com/weekly/issue-166
 - 2026-11-15 · [Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结](https://kingdom7594.github.io/overseas-site-kb/article/s7-antigravity-cli-tips.html)（浅滩小虾米博客） — 先说结论：Gemini 4 放到命令行干工程，模型本身够用。 Carbon (Medium) 做规划和把关，响应时间中位数 13 秒；Hydrogen (Medium) 中位数只要 3 秒，配 Ultra 额度干活很干脆。  
   归档：`articles/441-Antigravity-CLI-使用经验-508-个会话后的缓存与踩坑总结-tips.md` · 原文：https://qianshuixia.org/blog/antigravity-cli-tips/
-- 2026-11-15 · [Seenless：一个在职前端工程师做的匿名看快拍 App，7 个月做到月收款 5194 美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-anonstoryviewer.app.html)（闷声赚美金） — iOS 应用：匿名看 Instagram 快拍，不进“已读”名单，还能下载快拍和 Reels  
+- 2026-11-15 · [Seenless：一个在职前端工程师做的匿名看快拍 App，7 个月做到月收款 5194 美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-anonstoryviewer.app.html)（闷声赚美金） — 一、谁在为什么问题付钱 Instagram 的快拍会显示谁看过，有人想看前任、同事或者竞争对手的快拍又不想被发现，这就是 Seenless 的需求。  
   归档：`articles/442-Seenless-一个在职前端工程师做的匿名看快拍-App-7-个月做到月收款--.app.md` · 原文：https://mszmj.com/s/anonstoryviewer.app/
 - 2026-11-15 · [Boothie：土耳其 Web 开发者的第一个 App，上线 4 个月做到月收款 5.6 万美元的 AI 复古自拍](https://kingdom7594.github.io/overseas-site-kb/article/s9-boothieapp.com.html)（闷声赚美金） — 一、先说结论：照片效果本身就是推广素材 Boothie 是一个 AI 复古自拍 App，传一张照片，套上 Canon G7X、夜间闪光这类老相机的效果。  
   归档：`articles/443-Boothie-土耳其-Web-开发者的第一个-App-上线-4-个月做到月收款-.com.md` · 原文：https://mszmj.com/s/boothieapp.com/
-- 2026-11-15 · [Get Funneled：澳洲 Shopify 老兵的小团队，22 个月把广告落地页工具做到月收款 2 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-getfunneled.com.html)（闷声赚美金） — 给 D2C 品牌做广告点击后的落地页和漏斗，AI 干 97% 的活的产品化服务 一句话打法 Funneled 帮电商品牌给每条广告做一个对应的落地页和购买流程，再做对比测试。  
+- 2026-11-15 · [Get Funneled：澳洲 Shopify 老兵的小团队，22 个月把广告落地页工具做到月收款 2 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-getfunneled.com.html)（闷声赚美金） — 一、谁在为什么问题付钱 做电商投放的人都知道，广告点进来直接落到普通商品页，转化往往不好。  
   归档：`articles/444-Get-Funneled-澳洲-Shopify-老兵的小团队-22-个月把广告落-.com.md` · 原文：https://mszmj.com/s/getfunneled.com/
-- 2026-11-15 · [Rank Prompt：四个营销代理老板合伙做的 AI 搜索监测工具，上线 16 个月做到月收款 5.5 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-rankprompt.com.html)（闷声赚美金） — 看你的网站在 AI 搜索里怎么被提到，并告诉你怎么改（AEO） 一句话打法 Rank Prompt 帮品牌查 ChatGPT、Gemini、Perplexity 这些 AI 助手会不会推荐自己，再告诉你怎么改。  
+- 2026-11-15 · [Rank Prompt：四个营销代理老板合伙做的 AI 搜索监测工具，上线 16 个月做到月收款 5.5 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-rankprompt.com.html)（闷声赚美金） — 一、谁在为什么问题付钱 这个品类现在叫 AEO 或者 GEO，目标是让 AI 的答案里出现你的品牌。  
   归档：`articles/445-Rank-Prompt-四个营销代理老板合伙做的-AI-搜索监测工具-上线-16-.com.md` · 原文：https://mszmj.com/s/rankprompt.com/
 - 2026-11-15 · [traxy.ai：LinkedIn 代运营老板自己做的线索工具，8 个月做到月收款 5.8 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-traxy.ai.html)（闷声赚美金） — 一、先说结论：一家代运营公司把自己找客户的工具做成了产品 Ben Buaron 原本就在经营一家 LinkedIn 代运营公司 Windmill。  
   归档：`articles/446-traxy-ai-LinkedIn-代运营老板自己做的线索工具-8-个月做到月收-y.ai.md` · 原文：https://mszmj.com/s/traxy.ai/
@@ -1199,8 +1213,10 @@
 - 2025-09-18 · [如何查看成功网站的来时路](https://kingdom7594.github.io/overseas-site-kb/article/2247483892.html) — 使用到的工具是：https://web.archive.org 输入你要查看网站的网址，就能看到这个网站的快照信息  
   归档：`articles/006-如何查看成功网站的来时路-3892.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483892&idx=1&sn=8d3509dda8993c0d57781801dd86307a&chksm=c28d25aff5faacb9f06ec2a974cfe333d1c8e095e61e2843b0aec9dc28384ee4cbdddc3b0173#rd
 
-## 工具·心态·公告（39 篇）
+## 工具·心态·公告（40 篇）
 
+- 2026-12-23 · [分享个向 AI 精准描述需求的超强批注截屏神器！](https://kingdom7594.github.io/overseas-site-kb/article/s13-975.html.html)（独元殇） — 你需要一个优秀的批注工具。 真的，我一直到 2026 年的最后 10 天才使用上这个工具。  
+  归档：`articles/584-分享个向-AI-精准描述需求的超强批注截屏神器-html.md` · 原文：https://www.ccgxk.com/975.html
 - 2026-12-23 · [出海站长社群讨论精华（下）：选题、变现与 SEO 误区](https://kingdom7594.github.io/overseas-site-kb/article/s7-seo-community-takeaways-2026-12-part2.html)（浅滩小虾米博客） · 公告/推广 — 这是一个出海独立开发者和 SEO 站长社群 12 月讨论精华的下篇，覆盖 12 月 9 日到 22 日。  
   归档：`articles/581-出海站长社群讨论精华-下-选题-变现与-SEO-误区-art2.md` · 原文：https://qianshuixia.org/blog/seo-community-takeaways-2026-12-part2/
 - 2026-12-18 · [出海站长社群讨论精华：2026 年 12 月 SEO 与增长共识](https://kingdom7594.github.io/overseas-site-kb/article/s7-seo-community-takeaways-2026-12.html)（浅滩小虾米博客） · 公告/推广 — 这篇是一个出海独立开发者、SEO 和 AI 产品站长社群在 2026 年 12 月 9 日到 18 日的讨论精华，原始消息约 4600 条，去重后 3500 多条。  
