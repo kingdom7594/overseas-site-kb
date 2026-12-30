@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>独立开发者的生产级 AI 技术栈：构建/防御/运营三层 · 网站出海知识库</title>
+<meta name="description" content="增长案例库产品增长与裂变 一人公司像十人团队的关键：让模型无法撒谎的构建循环、七道防御门、跑在创始人睡觉时的运营层。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>独立开发者的生产级 AI 技术栈：构建/防御/运营三层</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库产品增长与裂变 一人公司像十人团队的关键：让模型无法撒谎的构建循环、七道防御门、跑在创始人睡觉时的运营层。</p></div>
+<div class="box"><h2>要点</h2><ul><li>产品独立开发者的生产级 AI 技术栈创始人Maxed.wiki 作者</li><li>What 是什么</li><li>构建、防御、运营三层，让 AI 写的代码能上线并活过陌生人的攻击。</li><li>Why 为什么有效</li><li>模型压缩了 idea 到 demo，却没压缩 demo 到生产，漏洞会要命。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/#cat-product">产品增长与裂变</a></p>
+<p>一人公司像十人团队的关键：让模型无法撒谎的构建循环、七道防御门、跑在创始人睡觉时的运营层。</p>
+<p><strong>产品</strong>独立开发者的生产级 AI 技术栈<strong>创始人</strong>Maxed.wiki 作者</p>
+<h5>What 是什么</h5>
+<p>构建、防御、运营三层，让 AI 写的代码能上线并活过陌生人的攻击。</p>
+<h5>Why 为什么有效</h5>
+<p>模型压缩了 idea 到 demo，却没压缩 demo 到生产，漏洞会要命。</p>
+<h5>Who 适合谁</h5>
+<p>用 AI 独立开发产品并要上线的 solo builder。</p>
+<h5>When 何时做</h5>
+<p>上线前先写宪法、关七道门；上线后建三层运营桌。</p>
+<h5>Where 在哪做</h5>
+<p>CLAUDE.md/hooks/CI + Zod/限流/RLS + Sentry/审阅 Agent/日报。</p>
+<h5>How 怎么做</h5>
+<p>写宪法+确定性 hooks 门禁→饿死上下文并交叉审→关七道门→建审阅/观察/前台三桌→月度红队。</p>
+<h5>How much 成本/收益</h5>
+<p>早期 $73-120/月，五位数后 $200-500/月。</p>
+<h3>Step-by-Step 执行 SOP</h3>
+<p>1</p>
+<h4>写宪法</h4>
+<p>写 CLAUDE.md/AGENTS.md 常量清单（输入必用 Zod、密钥只进服务端 env、钱用分、新表带 RLS），逐行自问删了会不会犯错，没用的删。</p>
+<p>2</p>
+<h4>用 hooks 门禁每个循环</h4>
+<p>PostToolUse 每次编辑后跑 typecheck/lint，Stop hook 跑测试、失败 exit 2 拒绝交差；写代码前先写会失败的成功测试。</p>
+<p>3</p>
+<h4>饿死上下文再交叉审</h4>
+<p>每任务新会话、最小上下文、子代理隔离，用新会话或跨模型（Codex 审 Claude 的 diff）交叉审，作者不能审自己的活。</p>
+<p>4</p>
+<h4>关七道门</h4>
+<p>限流+Zod 校验边界、密钥进服务端 env、依赖锁版本带冷却、全局错误处理不泄密、上传读 magic bytes 用 sharp 重编码、RLS 全开。</p>
+<p>5</p>
+<h4>建三层运营桌</h4>
+<p>审阅桌（扫描器→AI 审阅→你只读风险路径）、观察桌（Sentry/监控/周维护）、前台桌（邮件/反馈/营销都草稿不发），汇总成每日晨报。</p>
+<p>6</p>
+<h4>30 天安装排程</h4>
+<p>第一周宪法+hooks，第二周每天关一道门，第三周 CI+分支保护+审阅，第四周 ops+月度红队（curl 打自己、换 ID、传假文件、翻客户端 bundle）。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/the-production-ai-stack-for-solo-builders/">查看原文（Maxed.wiki）</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/cases/the-production-ai-stack-for-solo-builders/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-the-production-ai-stack-for-solo-builders-2.html">← 独立开发者可用的生产级 AI 技术栈</a><a href="s23-the-ps1-arbitrage-weaponizing-low-poly-for-conversions.html" style="text-align:right">PS1 套利：用低多边形风格武器化转化 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

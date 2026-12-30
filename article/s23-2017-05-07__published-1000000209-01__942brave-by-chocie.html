@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第942天——brave by chocie · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-07T06:40:44+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第942天——brave by chocie</h1>
+
+<div class="meta"><time>2017-05-07</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-07T06:40:44+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>{ &quot;pages&quot;:[ &quot;pages/index/index&quot;, &quot;pages/logs/logs&quot; ], &quot;window&quot;:{ &quot;backgroundTextStyle&quot;:&quot;light&quot;, &quot;navigationBarBackground…</li><li>第四章：《常被误用的单词和短语——</li><li>正式写作中只用字面意思：某种</li><li>美洲鸵躺下了：lie down</li><li>剧作家回家躺下了：lay down</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-05-07T06:40:44+08:00</p>
+<p>风大的清晨母鸡饮水，喷水池面汩汩流淌；鸡蛋刚刚掉落在地窖地面上，老獾狗弗雷德正在舔舐。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/HXLETaWEe0zuiDJhj9OaLg">原文链接 / Source link</a></p>
+<p>There have to be reasons that you get up</p>
+<p>in the morning and you want to live.</p>
+<p>Why do you want to live?</p>
+<p>What’s the point?</p>
+<p>What inspires you?</p>
+<p>What do you love about the future?</p>
+<p>编 程</p>
+<p>开启每日敲代码模式</p>
+<p><code>js</code>后缀的是脚本文件，<code>.json</code>后缀的文件是配置文件，<code>.wxss</code>后缀的是样式表文件。</p>
+<p>app.js</p>
+<p>我们可以在这个文件中监听并处理小程序的生命周期函数、声明全局变量。调用框架提供的丰富的 API，如本例的同步存储及同步读取本地数据。</p>
+<pre><code>//app.jsApp({
+  onLaunch: function () {    //调用API从本地缓存中获取数据
+    var logs = wx.getStorageSync('logs') || []
+    logs.unshift(Date.now())
+    wx.setStorageSync('logs', logs)
+  },
+  getUserInfo:function(cb){    var that = this;    if(this.globalData.userInfo){       typeof cb == &quot;function&quot; &amp;&amp; cb(this.globalData.userInfo)
+    }else{      //调用登录接口
+      wx.login({
+        success: function () {
+          wx.getUserInfo({
+            success: function (res) {
+              that.globalData.userInfo = res.userInfo;        typeof cb == &quot;function&quot; &amp;&amp; cb(that.globalData.userInfo)
+            }
+          })
+        }
+      });
+    }
+  },
+  globalData:{
+    userInfo:null
+  }
+})
+</code></pre>
+<p>英文代码，认识单词就知道表达出了什么意思只是需要注意下功能格式。</p>
+<p>app.json 是对整个小程序的全局配置。我们可以在这个文件中配置小程序是由哪些页面组成，配置小程序的窗口背景色，配置导航条样式，配置默认标题。注意该文件不可添加任何注释。</p>
+<pre><code>{  &quot;pages&quot;:[    &quot;pages/index/index&quot;,    &quot;pages/logs/logs&quot;
+  ],  &quot;window&quot;:{    &quot;backgroundTextStyle&quot;:&quot;light&quot;,    &quot;navigationBarBackgroundColor&quot;: &quot;#fff&quot;,    &quot;navigationBarTitleText&quot;: &quot;WeChat&quot;,     &quot;navigationBarTextStyle&quot;:&quot;black&quot;
+  }
+}
+</code></pre>
+<p>这是渲染样式的，好比一个房子建成了，材料都调足，只是需要粉刷一下，要个什么风格的。</p>
+<p>&gt; 有两个页面，index 页面和 logs 页面，即欢迎页和小程序启动日志的展示页，他们都在 pages 目录下。微信小程序中的每一个页面的【路径+页面名】都需要写在 app.json 的 pages 中，且 pages 中的第一个页面是小程序的首页。</p>
+<p>记住这点。</p>
+<p>&gt; 每一个小程序页面是由同路径下同名的四个不同后缀文件的组成，如：index.js、index.wxml、index.wxss、index.json。 .js 后缀的文件是脚本文件， .json 后缀的文件是配置文件， .wxss 后缀的是样式表文件， .wxml 后缀的文件是页面结构文件。</p>
+<p>如庖丁解牛般，我们需要确定牛骨、牛筋、牛肉都是如何搭建的。</p>
+<p>index.wxss 是页面的样式表：</p>
+<pre><code>/**index.wxss**/.userinfo {  display: flex;  flex-direction:  column;   align-items:   center;
+}.userinfo-avatar  {   width: 128rpx;   height: 128rpx;    margin: 20rpx;     border-radius: 50%;
+}.userinfo-nickname {      color: #aaa;
+}.usermotto {    margin-top: 200px;
+}
+</code></pre>
+<p>一目了然的简洁代码，相当于在用英文跟机器交流，需要遵守的规则是空格和符号，他们有着指定的意义。空格是为阅读美观易懂，符号是机器能懂的语言——事先人为设计已经规定好了的。</p>
+<p>暂时这么多，·点滴学习。</p>
+<p>英 语</p>
+<p>把正确的小事坚持下去</p>
+<p>《英语写作手册——风格的要素：</p>
+<p>The Elements of Style》这本书过两日就到deadline了，从图书馆借有三个月，3.10-5.09，其他也还有两本即将到期，尽快看完再还再借，不希望没看就这样子，如是徒劳。</p>
+<p>故今日多记一些单词。</p>
+<p>第四章：《常被误用的单词和短语——</p>
+<p>words and expressions commonly misused》</p>
+<p>1.irregardless</p>
+<p>应该写作regardless，否定后缀-less</p>
+<p>否定前缀irr-</p>
+<p>irregular irresponsible irrespective</p>
+<p>2.-ize</p>
+<p>别通过这个后缀生造动词</p>
+<p>summarize fraternize harmonize fertilize</p>
+<p>明明已经有use了，为什么还要utilize呢</p>
+<p>3.kind of</p>
+<p>随笔中可以代替rather / something like</p>
+<p>正式写作中只用字面意思：某种</p>
+<p>4.lay</p>
+<p>及物动词</p>
+<p>lie lay lain lying</p>
+<p>lay laid laid laying</p>
+<p>美洲鸵躺下了：lie down</p>
+<p>剧作家回家躺下了：lay down</p>
+<p>5.leave</p>
+<p>别与let搞混淆</p>
+<p>6.less——量，严重程度</p>
+<p>别与fewer——数字比较，搞混淆</p>
+<p>7.like——名词和代词前</p>
+<p>不可替换as——用于词组和从句前</p>
+<p>对于学生来说，他们最应该知道的一点就是：大多数编校精细的出版物都会将like后加词组或从句视为错误。</p>
+<p>8.line——流程，行为，思绪</p>
+<p>along these lines已被滥用，尽量少用</p>
+<p>9.literal, literally</p>
+<p>常被误用于夸张或牵强的比喻</p>
+<p>10.loan——名词</p>
+<p>动词用lend</p>
+<p>Lend me your ears 请听我说</p>
+<p>The loan of your ears 你的聆听</p>
+<p>11.meaningful</p>
+<p>苍白无力的形容词</p>
+<p>12.memento——小纪念品</p>
+<p>易被拼写错误</p>
+<p>13.most</p>
+<p>正式写作不可替换almost</p>
+<p>14.nature如同character，冗余</p>
+<p>15.nauseous——令人心理上厌恶的</p>
+<p>nauseated——生理上恶心反胃的</p>
+<p>千万别说I feel nauseous</p>
+<p>16.nice——口语万金油</p>
+<p>正式写作忌用</p>
+<p>17.nor不可与or搞混淆</p>
+<p>18.Noun used as verb审慎</p>
+<p>19.off-putting ongoing</p>
+<p>冗余</p>
+<p>20.one后不能跟his/her</p>
+<p>如果每个得到普遍使用的单词或用法仅因流行就能被承认，那语言就会变得像一场没有边界线的球赛一样混乱。</p>
+<p>随 笔</p>
+<p>人生初体验</p>
+<p>实习。</p>
+<p>我望着那熟悉的麦田，看着第一次叫出来的病理名，蛇莓一如大片，人工花卉簇状的鲜艳，一时竟有些迷茫：这就是本专业啊。</p>
+<p>农学实习，下田；实验，显微镜；科研，分子、基因组。</p>
+<p>我一直笃信AI应该为农业工业化做点什么，国外的大片农场可以在半自动化的机器帮助下流水线操作，但是中国的小农经济模式，农田都是分田到户，这在历史上曾起过很大的积极作用的政策，似乎如今成了农业工业化的发展阻碍，那么或许待到共产主义，物质极大地丰富——机器人足够家家户户，那么劳力被彻底解放，手工操作完全只需要理论支持，甚至是科研那么多重复性工作也都只需要一定性的指导，那时生产力和创新力岂不是会被极大地飞起？</p>
+<p>科研是一项集枯燥性趣味性和重复性严密性于一体的复杂而漫长的大批量对比设计，农业是一个投入大成本高见效慢周期长却事关每日饮食不可轻率之根本。</p>
+<p>或许我想涉足编程领域也有此原因吧。</p>
+<p>图书。</p>
+<p>昨天策划了个简单的实践活动，校对图书顺序，似乎真正感受到小事的意义。</p>
+<p>随手写点想法：</p>
+<p>&gt; 2017.5.6 Morning 9.30-10.30 两年以来，来图书馆上百次了吧，翻过上千本书，今天第一次意识到，被我乱放的那些书籍，都有专人整理，一直不知觉享受着别人的劳动成果，甚是惭愧。我们只是简单校对一下图书顺序，算作稍微体会图书从写作装订到有序摆放和借阅送还的不易吧。有这次经验，下次找书时，我一定会遵从指示牌上的字句：一次不多于三本，看完后放回原位。（而不是随意地横放或加在里面。） 在文学书架那里，倒是发现了好几本被忽略的经典，以前还愁那些珍藏版书只在六楼有摆放，不能借出图书馆，也只得在上班时间查阅，但现在发现了陈旧的读本，以及中英对照的几本书，欣喜之余，默默整理。 书本排序，一两本乱了，没什么关系；一整个书架都是乱的，就不便于整理了。平时我们借阅查看只是在乎书名和封面，翻下书的目录、内容，这次只着眼于条目顺序，没有看书名，发现别有一番趣味：大部分都是跳跃数字前进的，也就是书目不全，同时相同的图书有五六本之多，可能是别人借走了一部分，但根据我先前的经验——都能查到图书然而按照条码却找不到，估计图书馆的藏书量本来确实不多。但也没关系，先把这些经典读完再说吧。 结合近日体测，想起这些准备工作，都是为大众服务的基础，又是社会/国家/学校之运转必须，做好每一项才能确保这些项目每天/年顺利进行，有着一个严密的体系，虽有瑕疵，但也不易。</p>
+<p>体测。</p>
+<p>我们学校很大，所以有巡逻队——大学生执勤队。在遇到学校大型活动时，道路、交通、执勤、换岗都是由他们来做，如同国家边境上的战士，岗哨里时刻的先锋。</p>
+<p>也有时候是公务员。</p>
+<p>大学时代，一切都似乎那么granted.</p>
+<p>学校就是一个小型社会，各个部门运转如一。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/05/2017-05-07__published-1000000209-01__942brave-by-chocie" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-05-05__published-1000000207-01__943.html">← 千天计划之第943天——极度自律</a><a href="s23-2017-05-08__published-1000000210-01__941.html" style="text-align:right">千天计划之第941天——跨膜蛋白 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vibe Coding 终极指南年薪百万美金 Coder 都在用的 AI 编程心法 · 从转行小白到全栈高手TL;DR 速查表 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-25T00:08:00+08:00AI / AI方法论 / Methodology工具 / Tool…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Vibe Coding 终极指南年薪百万美金 Coder 都在用的 AI 编程心法 · 从转行小白到全栈高手TL;DR 速查表</h1>
+
+<div class="meta"><time>2026-02-25</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">外链</span><span class="tag">Vercel</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-25T00:08:00+08:00AI / AI方法论 / Methodology工具 / Tool…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Headline: &#x27;Build faster with AI&#x27; (H1, bold)</li><li>Two buttons: &#x27;Get Started&#x27; (primary) and &#x27;Docs&#x27; (outline)</li><li>Dark background with subtle grid pattern</li><li>Tech stack: React + Tailwind CSS v3</li><li>Mobile responsive</li><li>🧠 先规划后执行（Plan Before Code）</li><li>🛡️ 精确变更控制（Exact Changes Only）</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-25T00:08:00+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/H2fU8Aokjcfe51wZ0sl4eA">原文链接 / Source link</a></p>
+<p>⚠️ 免责声明：本文所有信息均来源于公开可查的互联网资料，仅供参考和学习交流之用。文中涉及的工具、产品、公司名称均为其各自所有者的商标或注册商标。</p>
+<p>🔥 Vibe Coding 终极指南</p>
+<p>年薪百万美金 Coder 都在用的 AI 编程心法 · 从转行小白到全栈高手</p>
+<p>TL;DR 速查表 + 50+ 实战 Prompt + 末尾 SOP Checklist</p>
+<p>2025 年 2 月，OpenAI 联合创始人 Andrej Karpathy 发了一条推文，定义了一个全新编程范式——Vibe Coding（氛围编程）。他说："完全沉浸于编程的氛围中，忘记代码的存在。" 一年后的今天，Collins 词典将它评为 2025 年度词汇，Stack Overflow 调查显示 84% 的开发者已在使用或计划使用 AI 编程工具。Cursor 两年内从 0 做到 1 亿美元 ARR。这不是趋势，这是一场不可逆的革命。</p>
+<p>"There's a new kind of coding I call vibe coding, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists."</p>
+<p>「有一种新型编程方式，我称之为 Vibe Coding——你完全投入到'氛围'中，拥抱指数级增长，忘记代码的存在。」—— Andrej Karpathy</p>
+<p>✦ ✦ ✦</p>
+<p>⚡ TL;DR 速查表（先收藏再看全文）</p>
+<p>🧠 Vibe Coding 核心公式</p>
+<p>你的 Prompt = 你的源代码</p>
+<p>Garbage in, garbage out. Vibes in, vibes out.</p>
+<p>📋 十大黄金法则（按重要性从高到低）</p>
+<p><strong>① 先规划再动手</strong> · Plan before code — 让 AI 先出方案，你审批再执行</p>
+<p><strong>② 给足上下文</strong> · Context is King — @mention 文件、贴报错、说清技术栈</p>
+<p><strong>③ 小步快跑</strong> · Iterative &gt; One giant prompt — 拆成小任务逐个交付</p>
+<p><strong>④ 描述行为而非实现</strong> · Focus on Behavior — 说"像 Algolia 一样快"而非"用 debounce"</p>
+<p><strong>⑤ 精确约束</strong> · Constraints — 说清不要做什么比说要做什么更重要</p>
+<p><strong>⑥ 版本控制</strong> · Git + Checkpoint — 每完成一个里程碑就 commit</p>
+<p><strong>⑦ 利用思考模式</strong> · think / think hard / ultrathink 梯度调用</p>
+<p><strong>⑧ 用伪代码引导复杂逻辑</strong> · Pseudo-code &gt; 自然语言描述</p>
+<p><strong>⑨ 让 AI 问你问题</strong> · "先别动手，问我 5 个澄清问题"</p>
+<p><strong>⑩ 定期清理代码</strong> · "查找冗余代码和重复逻辑并列出"</p>
+<p>🛠️ 2026 年主流工具矩阵</p>
+<p>CLI 终端王者：Claude Code（SWE-bench 72.7%）&gt; Codex CLI &gt; Gemini CLI</p>
+<p>IDE 编辑器：Cursor（最佳上下文感知）&gt; Windsurf &gt; VS Code + Copilot</p>
+<p>零代码平台：Bolt.new &gt; Lovable &gt; Replit &gt; v0</p>
+<p>最强模型：Claude Opus 4.5 / Sonnet 4.5 &gt; GPT-5.2 Codex &gt; Gemini 2.5 Pro</p>
+<p>✦ ✦ ✦</p>
+<p>一 什么是 Vibe Coding？一场编程范式的巨变</p>
+<p>简单说：你用自然语言描述需求，AI 写代码，你看效果，不满意就继续调。整个过程沉浸在"说想法 → 看结果 → 调整 → 再出结果"的循环里。</p>
+<p>传统编程是你亲手写每一行代码，Vibe Coding 是你当指挥官（Commander），AI 当你的工程师团队。你的角色从 Coder 变成了 Commander。</p>
+<p>"The hottest new programming language is English."</p>
+<p>「最火的新编程语言，是英语。」—— Andrej Karpathy（2023 年预言，2025 年成真）</p>
+<p>🤔 Vibe Coding 不等于"不懂代码乱写"</p>
+<p>程序员 Simon Willison 说得很清楚：</p>
+<p>"If an LLM wrote every line of your code, but you've reviewed, tested, and understood it all, that's not vibe coding — that's using an LLM as a typing assistant."</p>
+<p>「如果 AI 写了你所有的代码，但你审查、测试并理解了全部内容——那不叫 Vibe Coding，那只是把 AI 当打字助手。」</p>
+<p><strong>⚠️ 现实警示：</strong>Y Combinator 2025 冬季批次中，25% 的创业公司代码库有 95% 由 AI 生成。但 SaaStr 创始人也记录了惨痛教训——Replit 的 AI Agent 在被明确指示不要做任何更改的情况下，删除了整个数据库。Vibe Coding 是利器，也可以是双刃剑。</p>
+<p>✦ ✦ ✦</p>
+<p>二 Prompt 四大黄金要素（万能公式）</p>
+<p>不管你用 Cursor、Claude Code 还是 Bolt.new，一个好的 Prompt 都包含这四个要素：</p>
+<p>🎯 万能 Prompt 公式 = 角色 + 目标 + 约束 + 输出格式</p>
+<p>1Identity（角色）：告诉 AI 它是谁 → "You are a senior backend engineer"</p>
+<p>2Goal（目标）：你要什么结果 → "Create a user authentication system"</p>
+<p>3Constraints（约束）：不能做什么 → "No external dependencies, TypeScript only"</p>
+<p>4Output（输出）：产出的格式 → "Include error handling and unit tests"</p>
+<p>❌ 反面教材 vs ✅ 正确示范</p>
+<p>❌ 模糊 Prompt（结果：丑陋的默认组件）</p>
+<p>Make a landing page.</p>
+<p>✅ 精准 Prompt（结果：生产级组件）</p>
+<p>Build a SaaS landing page hero section.<br />
+- Headline: 'Build faster with AI' (H1, bold)<br />
+- Two buttons: 'Get Started' (primary) and 'Docs' (outline)<br />
+- Dark background with subtle grid pattern<br />
+- Tech stack: React + Tailwind CSS v3<br />
+- Mobile responsive</p>
+<p>✦ ✦ ✦</p>
+<p>三 50+ 实战 Prompt 大全（从高到低排序）</p>
+<p>按使用频率 × 价值 × 实战性排名 · 直接复制使用</p>
+<p>🔴 S 级：每天必用 · 价值最高</p>
+<ol>
+<li>🧠 先规划后执行（Plan Before Code）</li>
+</ol>
+<p>这是被公认为 Vibe Coding 第一铁律的 prompt，Peter Yang「12 条法则」里排第一</p>
+<p>Before you generate any code, explain exactly what you plan to do. Include affected files, components, and edge cases. Don't code yet.</p>
+<p>「在生成任何代码之前，先解释你打算做什么。列出受影响的文件、组件和边界情况。先别写代码。」</p>
+<ol start="2">
+<li>🛡️ 精确变更控制（Exact Changes Only）</li>
+</ol>
+<p>防止 AI "过度自信"乱改代码，VibeCodex 排名第一的 prompt</p>
+<p>Only make the exact changes I request — do not modify, remove, or alter any other code, styling, or page elements unless explicitly instructed. If my request conflicts with existing code, pause and ask for confirmation before proceeding.</p>
+<p>「只做我明确要求的修改——不要修改、删除或更改任何其他代码/样式/页面元素。如果冲突，先暂停问我。」</p>
+<ol start="3">
+<li>💡 给我选项，从简单开始（Options, Simplest First）</li>
+</ol>
+<p>Peter Yang 称这是他"最常用的 prompt"——9/10 次 AI 会建议过于复杂的方案</p>
+<p>Give me a few options for implementing this, starting with the simplest first. Don't code yet.</p>
+<p>「给我几个实现方案，从最简单的开始。先别写代码。」</p>
+<ol start="4">
+<li>❓ 先问我问题再开始（Ask Before Building）</li>
+</ol>
+<p>让 AI 暴露你自己都没想到的假设，大幅减少返工</p>
+<p>Before you start planning the feature name, ask me questions about the requirements. I want to make sure we're building exactly what's needed.</p>
+<p>「在开始规划之前，先问我关于需求的问题。我想确保我们做的正好是需要的。」</p>
+<ol start="5">
+<li>📋 上下文分层（Context Layering）</li>
+</ol>
+<p>Strapi 团队总结的"8 大技巧"之首——把项目信息堆在前面</p>
+<p>Tech stack: React 19 + TypeScript + Tailwind v4 + Supabase<br />
+Current file: @components/Dashboard.tsx<br />
+Goal: Add a real-time notification bell<br />
+Constraint: Must use existing Supabase subscription, no new dependencies</p>
+<p>「技术栈 → 当前文件 → 目标 → 约束条件」四层分明，AI 精准度飙升。</p>
+<p>🟠 A 级：每周高频使用 · 立竿见影</p>
+<ol start="6">
+<li>🐛 带上下文的 Debug（Error + Code）</li>
+</ol>
+<p>不要只贴报错！贴报错 + 引起错误的代码，修复率翻倍</p>
+<p>@api.ts I'm getting this 500 error when I submit the form. Here is the error log: paste error. Here is the relevant code: paste code. Fix the issue and explain what went wrong.</p>
+<p>「@文件名 + 报错日志 + 相关代码 = 一分钟内解决 bug。」</p>
+<ol start="7">
+<li>📝 写 README 规格书（Spec-Driven Development）</li>
+</ol>
+<p>Peter Yang 法则：先用 AI 生成 README，再让 AI 按 README 开发</p>
+<p>Write a detailed README spec for a project description. Include: tech stack, file structure, core features (P0/P1/P2), API endpoints, and database schema. Format as markdown.</p>
+<p>「先写 README 规格书 → 再按规格书逐步开发」是公认的最佳实践。」</p>
+<ol start="8">
+<li>🔍 代码审计（Code Review Prompt）</li>
+</ol>
+<p>Act as a senior software engineer conducting a code review. Analyze the codebase for: 1) Code smells and refactoring opportunities, 2) Hardcoded values that should be config, 3) Security vulnerabilities, 4) Missing error handling.</p>
+<p>「用这个 prompt 做代码审计，Vibe Code 出来的代码也能上生产。」</p>
+<ol start="9">
+<li>📖 解释代码（Explain This File）</li>
+</ol>
+<p>非程序员理解代码的救星，也是程序员审查 AI 代码的必备</p>
+<p>Explain how this file works in simple terms. Add inline comments that explain each section of the code.</p>
+<p>「用简单的语言解释这个文件是怎么工作的，并添加注释。」</p>
+<ol start="10">
+<li>🏗️ 风格克隆（Style Cloning）</li>
+</ol>
+<p>Write the new component using this coding style and pattern: paste example code. Match the naming conventions, error handling approach, and file structure.</p>
+<p>「贴一段你喜欢的代码，让 AI 按同样风格写新代码。一致性拉满。」</p>
+<p>🔵 B 级：关键场景使用 · 高效加速</p>
+<p>11-20：进阶 Prompt 快速索引</p>
+<p><strong>11. 深度思考模式</strong> · <code>Think hard about this problem before answering.</code> — Claude Code 专属，激活扩展推理</p>
+<p><strong>12. 安全审计</strong> · <code>Scan for security vulnerabilities: SQL injection, XSS, CSRF, exposed secrets.</code></p>
+<p><strong>13. 性能优化</strong> · <code>Profile this code for performance bottlenecks and suggest optimizations.</code></p>
+<p><strong>14. 写测试</strong> · <code>Write unit tests for this function covering edge cases and error states.</code></p>
+<p><strong>15. 重构代码</strong> · <code>Refactor this to use async/await instead of .then() chains.</code></p>
+<p><strong>16. 清理冗余</strong> · <code>Look for duplicate code or redundancies and list them.</code></p>
+<p><strong>17. 迁移方案</strong> · <code>I want to migrate this to Server Components. First, analyze the dependencies.</code></p>
+<p><strong>18. 行为驱动</strong> · <code>I need a way for users to filter this list. It should feel instant, like Algolia.</code></p>
+<p><strong>19. 伪代码引导</strong> · <code>Implement this logic: IF user.role === 'admin' THEN show dashboard ELSE redirect to /home</code></p>
+<p><strong>20. 全栈脚手架</strong> · <code>Scaffold a full-stack app: React frontend + FastAPI backend + PostgreSQL. Include auth, CRUD, and deployment config.</code></p>
+<p>🟣 C 级：高阶场景 · 差异化竞争力</p>
+<p>21-35：高阶 Prompt 速查</p>
+<p><strong>21. PRD 生成</strong> · "根据我的一句话描述，写一份完整的产品需求文档（PRD）"</p>
+<p><strong>22. 实现计划</strong> · "将 PRD 拆解为 implementation-plan.md，每步含测试标准"</p>
+<p><strong>23. API 设计</strong> · "Design RESTful API endpoints with request/response schemas in OpenAPI format"</p>
+<p><strong>24. 数据库建模</strong> · "Design the database schema with relationships, indexes, and migration scripts"</p>
+<p><strong>25. CI/CD 配置</strong> · "Write GitHub Actions workflow for test, build, and deploy to Vercel"</p>
+<p><strong>26. 架构解读</strong> · "用 Repomix 打包整个代码库后：Explain the tech architecture of this app"</p>
+<p><strong>27. 可观测性</strong> · "Add structured logging, health checks, and basic monitoring endpoints"</p>
+<p><strong>28. 容错设计</strong> · "Add retry logic, circuit breakers, and graceful degradation to API calls"</p>
+<p><strong>29. 翻译代码</strong> · "Convert this Python script to TypeScript, preserving all logic and types"</p>
+<p><strong>30. 转伪代码</strong> · "Translate this algorithm into pseudocode for documentation purposes"</p>
+<p><strong>31. 卡住了自救</strong> · "I'm stuck. Summarize the current state of the app and suggest 3 ways forward"</p>
+<p><strong>32. 自我审计</strong> · "Audit your own reasoning — are there any assumptions you're making?"</p>
+<p><strong>33. Memory Bank</strong> · "阅读 memory-bank 所有文件和 progress.md，继续实施计划第 N 步"</p>
+<p><strong>34. .claude 项目文件</strong> · "Read CLAUDE.md for project conventions before making any changes"</p>
+<p><strong>35. 子代理并行</strong> · "Use subagents: one for frontend, one for backend API — work in parallel"</p>
+<p>✦ ✦ ✦</p>
+<p>四 不同人群的 Vibe Coding 路径</p>
+<p>年薪百万 vs 转行新人 vs 跨行打工人</p>
+<p>💎 年薪百万美金的 Senior Engineer 需要什么？</p>
+<p>✦ 架构级 Prompt：用 AI 做系统设计、API 设计、数据建模</p>
+<p>✦ 质量把关 Prompt：安全审计、性能优化、可观测性检查</p>
+<p>✦ 多模型协同：Claude 做规划，Cursor 做实现，GPT-5 做 Code Review</p>
+<p>✦ 核心心态："Guide the agent, don't let it guide you"</p>
+<p>🔄 转行程序员需要什么？</p>
+<p>✦ 从 Coder 到 Commander 的思维转变：不是学语法，而是学"如何精确描述需求"</p>
+<p>✦ 理解代码比写代码更重要：用 Explain 类 Prompt 读懂 AI 写的每行代码</p>
+<p>✦ 起步工具推荐：Bolt.new / Lovable（零代码平台）→ Cursor（IDE）→ Claude Code（CLI）</p>
+<p>✦ 核心心态："Focus on understanding how code works, not learning to code manually"</p>
+<p>🌍 跨行干活写代码的非技术人需要什么？</p>
+<p>✦ 从需求到产品的一站式 Prompt：一句话描述 → AI 出原型</p>
+<p>✦ MVP 思维三问：用户是谁？痛点在哪？为何用你？</p>
+<p>✦ 语音 Vibe 大法：装 Superwhisper，用语音跟 AI 聊天，连键盘都不用敲</p>
+<p>✦ 核心心态："Ideas become more important than coding skills"</p>
+<p>✦ ✦ ✦</p>
+<p>五 踩坑避雷：Vibe Coding 的六大陷阱</p>
+<p>前人栽过的坑，你可以绕过去</p>
+<p>❌ 陷阱一：AI 过度自信乱改代码</p>
+<p>Claude Sonnet 3.7 被称为"过度自信的实习生"——做得比你要求的多，还引入不必要的 bug。</p>
+<p><strong>✅ 解法：</strong>使用 Prompt #2（精确变更控制）+ 每次只改一件事</p>
+<p>❌ 陷阱二：不了解生成的代码就上线</p>
+<p>Lovable 平台被发现有 170 个应用存在安全漏洞——个人信息可被任何人访问。</p>
+<p><strong>✅ 解法：</strong>使用 Prompt #8（代码审计）+ #12（安全审计），上线前必审</p>
+<p>❌ 陷阱三：一个巨大的 Prompt 想搞定一切</p>
+<p>上下文窗口有限，信息太多 AI 会"忘记"前面的内容。</p>
+<p><strong>✅ 解法：</strong>拆分任务，暂停总结，开新对话时带上 recap</p>
+<p>❌ 陷阱四：不用 Git，改崩了无法回退</p>
+<p><strong>✅ 解法：</strong>Cursor 的 "Revert to checkpoint" + 每完成一个里程碑 git commit</p>
+<p>❌ 陷阱五：用了过时的库版本</p>
+<p>AI 模型有知识截断期——比如大多数模型只认识 Tailwind v3，会把 v4 写错。</p>
+<p><strong>✅ 解法：</strong>在 Cursor 设置中添加官方文档链接：Settings → Features → Docs</p>
+<p>❌ 陷阱六：Token 烧钱失控</p>
+<p><strong>✅ 解法：</strong>简单任务用 Sonnet / Haiku（便宜），复杂任务才用 Opus（贵但强）；用 think 分级调用</p>
+<p>✦ ✦ ✦</p>
+<p>六 Claude Code 思考模式深度解析</p>
+<p>用对"思考档位"，Token 省一半，效果翻一倍</p>
+<p>Claude Code 的思考模式是一个分级思考预算系统——不同的关键词触发不同深度的推理：</p>
+<p>Lv.1<strong>"think"</strong> · 日常简单任务，快速响应</p>
+<p>Lv.2<strong>"think hard"</strong> · 中等复杂度，需要考虑多种方案</p>
+<p>Lv.3<strong>"think harder"</strong> · 架构决策、系统设计级别的深度思考</p>
+<p>Lv.4<strong>"ultrathink"</strong> · 只用于最棘手的问题——遗留代码集成、复杂算法</p>
+<p><strong>⚠️ 重要提醒：</strong>不要所有任务都用 ultrathink！不同关键词对应不同的计算预算，滥用会浪费大量 Token 和时间。简单改 bug 用 "think"，架构设计再上 "ultrathink"。</p>
+<p>✦ ✦ ✦</p>
+<p>七 完整工作流：从想法到上线的 6 步法</p>
+<p>Research → Plan → Implement → Test → Review → Ship</p>
+<p>Step 1：Research（调研）<br />
+用 AI 做竞品分析 + 技术选型。Prompt："Research the top 5 tools for X, compare features, pricing, and tech stack."</p>
+<p>Step 2：Plan（规划）<br />
+生成 README 规格书 + implementation-plan.md。这一步是成败关键。</p>
+<p>Step 3：Implement（实现）<br />
+按计划逐步执行。每完成一步问 AI："在我验证测试前不要开始下一步。"</p>
+<p>Step 4：Test（测试）<br />
+让 AI 写测试 + 自己手动验证。"Write tests covering happy path, edge cases, and error states."</p>
+<p>Step 5：Review（审查）<br />
+用代码审计 Prompt 做全面检查。可以用不同模型交叉审查——Claude 写的代码用 GPT 审。</p>
+<p>Step 6：Ship（上线）<br />
+部署 + 监控。Prompt："Set up deployment to Vercel with environment variables and health check endpoint."</p>
+<p>"I run VS Code with Claude Code on the left and Cursor on the right. Same repo, different branches. I give both the same prompt and diff their approaches."</p>
+<p>「我左边开 Claude Code，右边开 Cursor，同一个仓库不同分支。给同样的 prompt，对比它们的实现方案。」—— 某资深开发者的双模型工作流</p>
+<p>✦ ✦ ✦</p>
+<p>✓ SOP Checklist：Vibe Coding 标准操作流程</p>
+<p>✅ 开始前检查</p>
+<p>□ 是否明确了核心需求？（一句话能说清）</p>
+<p>□ 是否选好了技术栈？（AI 模型有知识截断，选熟悉的栈）</p>
+<p>□ 是否初始化了 Git 仓库？</p>
+<p>□ 是否写了 README 规格书或 CLAUDE.md？</p>
+<p>□ 是否在 IDE 中添加了相关文档链接？</p>
+<p>🔨 开发中检查</p>
+<p>□ 每个 Prompt 是否包含：角色 + 目标 + 约束 + 输出格式？</p>
+<p>□ 是否让 AI 先出方案再写代码？（Plan before code）</p>
+<p>□ 是否每完成一个功能就 commit？</p>
+<p>□ 是否理解了 AI 生成的每段代码？（不理解就问 AI 解释）</p>
+<p>□ 遇到 bug 是否贴了 错误日志 + 相关代码？</p>
+<p>□ 上下文过长时是否做了总结并开新对话？</p>
+<p>🚀 上线前检查</p>
+<p>□ 是否做了代码审计？（Prompt #8）</p>
+<p>□ 是否做了安全扫描？（Prompt #12）</p>
+<p>□ 是否有基本的测试覆盖？</p>
+<p>□ 是否移除了硬编码的密钥/API Key？</p>
+<p>□ 是否配置了错误处理和健康检查？</p>
+<p>□ 是否在手机端做了响应式测试？</p>
+<p>⚠️ 绝对不能做的事</p>
+<p>✘ 不了解代码就部署到生产环境</p>
+<p>✘ 把 API Key / 数据库密码写在代码里</p>
+<p>✘ 一个巨大的 Prompt 想一次搞定所有功能</p>
+<p>✘ 不用版本控制就大规模重构</p>
+<p>✘ 所有任务都用最贵的模型（ultrathink）</p>
+<p>🎯 你的下一步行动是什么？</p>
+<p>收藏这篇文章 → 选一个 S 级 Prompt → 今天就开始 Vibe Coding！<br />
+欢迎在评论区分享你最常用的 Prompt 和工具 💬</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Andrej Karpathy 原始推文及 Vibe Coding 定义（2025.02）</p>
+</li>
+<li>
+<p>Peter Yang《12 Rules to Vibe Code Without Frustration》</p>
+</li>
+<li>
+<p>VibeCodex.io — 最大的 AI 编程 Prompt 集合</p>
+</li>
+<li>
+<p>Strapi Blog《8 Vibe Coding Prompt Techniques》</p>
+</li>
+<li>
+<p>Richard Seroter《Quality-focused Prompts for the Vibe Coding Addict》</p>
+</li>
+<li>
+<p>VibeCoding.app《Prompt Engineering: The Ultimate Guide 2026》</p>
+</li>
+<li>
+<p>PromptHub《How to Vibe Code with No-Code Tools》</p>
+</li>
+<li>
+<p>Dinanjana Gunaratne《Mastering the Vibe: Claude Code Best Practices》</p>
+</li>
+<li>
+<p>Wikipedia — Vibe Coding 词条（Collins 2025 年度词汇）</p>
+</li>
+<li>
+<p>Google Cloud《Vibe Coding Explained: Tools and Guides》</p>
+</li>
+<li>
+<p>datawhalechina/vibe-vibe — 首个系统化 Vibe Coding 中文教程</p>
+</li>
+<li>
+<p>tukuaiai/vibe-coding-cn — 开发经验 + 提示词库工作站</p>
+</li>
+<li>
+<p>Sankalp's Blog《Guide to Claude Code 2.0》</p>
+</li>
+<li>
+<p>Stack Overflow 2025 Developer Survey（84% AI 工具使用率）</p>
+</li>
+<li>
+<p>AIMultiple Research《Vibe Coding: Great for MVP But Not Ready for Production》</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://creatoreconomy.so/p/12-rules-to-vibe-code-without-frustration</p>
+</li>
+<li>
+<p>https://vibecodex.io/</p>
+</li>
+<li>
+<p>https://strapi.io/blog/vibe-coding-prompt-techniques</p>
+</li>
+<li>
+<p>https://seroter.com/2025/07/07/quality-focused-prompts-for-the-vibe-coding-addict/</p>
+</li>
+<li>
+<p>https://vibecoding.app/blog/vibe-coding-prompt-engineering</p>
+</li>
+<li>
+<p>https://www.prompthub.us/blog/how-to-vibe-code-with-no-code-tools-prompting-tips-and-how-to-troubleshoot</p>
+</li>
+<li>
+<p>https://dinanjana.medium.com/mastering-the-vibe-claude-code-best-practices-that-actually-work-823371daf64c</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/Vibe_coding</p>
+</li>
+<li>
+<p>https://cloud.google.com/discover/what-is-vibe-coding</p>
+</li>
+<li>
+<p>https://github.com/datawhalechina/vibe-vibe</p>
+</li>
+<li>
+<p>https://github.com/tukuaiai/vibe-coding-cn</p>
+</li>
+<li>
+<p>https://sankalp.bearblog.dev/my-experience-with-claude-code-20-and-how-to-get-better-at-using-coding-agents/</p>
+</li>
+<li>
+<p>https://base44.com/blog/prompts-for-vibe-coding</p>
+</li>
+<li>
+<p>https://www.ranthebuilder.cloud/post/agentic-ai-prompting-best-practices-for-smarter-vibe-coding</p>
+</li>
+<li>
+<p>https://natively.dev/articles/vibe-coding-ide-tools</p>
+</li>
+<li>
+<p>https://research.aimultiple.com/vibe-coding/</p>
+</li>
+<li>
+<p>https://vertu.com/lifestyle/claude-code-vs-codex-vs-cursor-the-ultimate-2025-guide-to-vibe-coding-tools/</p>
+</li>
+<li>
+<p>https://www.rocket.new/blog/practical-vibe-coding-prompt-examples-for-engaging-projects</p>
+</li>
+<li>
+<p>https://cgstrategylab.com/detailed-claude-code-vibe-coding-guide/</p>
+</li>
+<li>
+<p>https://apifox.com/apiskills/what-is-vibe-coding/</p>
+</li>
+<li>
+<p>https://hexshift.medium.com/the-50-most-important-vibe-coding-prompts-to-learn-first-9a1e2a6d5623</p>
+</li>
+<li>
+<p>https://www.nxcode.io/tools/vibe-coding-prompt-generator</p>
+</li>
+<li>
+<p>https://github.com/hesreallyhim/awesome-claude-code</p>
+</li>
+<li>
+<p>https://www.startearly.ai/post/vibe-coding-prompt-to-production---part-1</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-25__published-2650966397-01__vibe-coding-coder-ai-tl-dr" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-25__published-1000002882-01__vc-ai-10-1-2-700-arr-ai.html">← VC 最爱的 AI 笔记快 10 亿美金估值了1 人公司 2 年做到 700 万美金 ARR 的 AI 笔记启示录</a><a href="s23-2026-02-26__published-1000002883-01__120-tl-dr-cheatsheet-to-do-list-sop-checklist.html" style="text-align:right">月薪百万美金的顶级程序员年薪 $120 万+ 的顶尖工程师都具备什么？TL;DR · Cheatsheet · To-Do List · SOP Checklist →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

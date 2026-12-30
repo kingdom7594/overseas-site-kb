@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>pgContext：内置于 Postgres 的完整 AI 搜索引擎（开源） · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI搜索优化综合 pgContext: Full AI search engine inside Postgres (Open Source)">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>pgContext：内置于 Postgres 的完整 AI 搜索引擎（开源）</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">服务器</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI搜索优化综合 pgContext: Full AI search engine inside Postgres (Open Source)</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/pgcontext-full-ai-search-engine-inside-postgres-open-source/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/pgcontext-full-ai-search-engine-inside-postgres-open-source/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 3k 字</li><li>介绍 Postgres 内嵌的 AI 搜索引擎 pgContext。</li><li>pgContext：Postgres 内置的完整 AI 搜索引擎（开源） July 21, 2026 · 3 min read · View source ↗…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI搜索优化综合</p>
+<p>pgContext: Full AI search engine inside Postgres (Open Source)</p>
+<p>中文译文 · 3k 字</p>
+<h5>一句话摘要</h5>
+<p>介绍 Postgres 内嵌的 AI 搜索引擎 pgContext。</p>
+<p>pgContext：Postgres 内置的完整 AI 搜索引擎（开源） July 21, 2026 · 3 min read · View source ↗ AI Claude 比 pgvector 快 5.3×，内置混合检索、支持过滤器的向量搜索，以及精确重打分。继续阅读，了解核心能力、基准测试，以及免费托管选项。 今天，我们发布 pgContext：一个开源的 Postgres 扩展，它把你已经在运行的数据库变成一台完整的 AI 搜索引擎。不需要额外的数据库。 这是仓库，去疯玩吧 → pgContext 核心能力： &gt; TLDR：现在你可以在向量旁边使用元数据过滤器，而不必去构建索引 pgContext 提供了你期望从专用向量引擎那里获得的检索功能，同时把你的应用数据、向量、权限、过滤器、备份和复制都留在 PostgreSQL 内部。 精确向量搜索，以及持久化的、页面原生的 HNSW 索引 L2、内积、余弦和 L1 距离度量 基于已注册列和 JSONB 路径的过滤器感知 ANN 在 PostgreSQL MVCC、ACL 和 RLS 下的精确分数重检 集合（Collections）、滚动（scrolling）、计数（counts）、分面（facets）和分组（grouping） 稠密与全文混合检索，带倒数排名融合（reciprocal-rank fusion） 全都在那个你已经爱上的数据库里。有时可能爱得有点过头了。没关系。Postgres 值得它所能得到的所有爱。 基准测试 在标准的 GloVe-100-angular 基准测试上（1,183,514 个向量，使用余弦距离），pgContext 在达到与 pgvector 相同召回率的同时，中位查询延迟降低了 3.8× 到 5.3×。 — "Standard GloVe-100-angular benchmark." 两个扩展都在同一个 PostgreSQL 17 容器中、以同样的八路并行构建预算、在一台 Apple M4 Pro 上测试（那就是 @daltonmeon 在用的设备）。 随着你提高召回率目标，优势还会增大。在大约 0.91 recall@10 时，pgContext 在 2.44 ms 内完成查询，而 pgvector 需要 12.97 ms。 这份性能也可以花在质量上：在同样的延迟预算内，pgContext 能搜索图里更多的部分，并返回更高召回率的结果。 无需应用胶水代码的混合检索 语义相似度并不适用于每一个查询。产品名、标识符、精确短语、错误码和生僻词，往往从词汇搜索（lexical search）中获益更多。 pgContext 把稠密向量检索与 PostgreSQL 全文搜索结合起来，并用倒数排名融合把两种排名融合在一起。 不需要单独的搜索服务。不需要手工合并结果层。不需要重复的授权模型。 只有一个检索系统，运行在你的数据本来就在的地方。 pgContext 基于 Apache 2.0 开源。 我们是一个三人团队，所以每一个 GitHub star 既是度量指标，也是一只小小的情感支持动物。 克隆它。跑基准测试它。把 Claude Code 扔上去。用我们还没想到的方式把它弄坏。开 issue。告诉我们缺了什么。 如果它看起来有用，请给仓库点个 star。如果它现在看起来还没用，也乐观地点个 star，然后告诉我们为什么。⭐ GitHub → Click Here Host on Polygres → Click Here (Free for limited time) More Links Below! Tags: # X # AI # Claude Related articles 10 SEO backlink Claude automations for 61k AI mentions in 3 months Link building is trial and error. SEO AI Claude Automation </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/pgcontext-full-ai-search-engine-inside-postgres-open-source/">https://maxed.wiki/posts/pgcontext-full-ai-search-engine-inside-postgres-open-source/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/pgcontext-full-ai-search-engine-inside-postgres-open-source/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-our-fake-company-went-viral-on-x-here-s-how.html">← 我们的假公司在 X 上走红了，方法如下</a><a href="s23-pointerpro.html" style="text-align:right">Pointerpro（指向式互动评估工具）增长拆解 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex">
 <title>Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结 · 网站出海知识库</title>
 <meta name="description" content="先说结论：Gemini 4 放到命令行干工程，模型本身够用。 Carbon (Medium) 做规划和把关，响应时间中位数 13 秒；Hydrogen (Medium) 中位数只要 3 秒，配 Ultra 额度干活很干脆。">
-<link rel="stylesheet" href="../style.css?v=202612300816">
+<link rel="stylesheet" href="../style.css?v=202612300937">
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
 <h1>Antigravity CLI 使用经验：508 个会话后的缓存与踩坑总结</h1>
 
 <div class="meta"><time>2026-11-15</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「浅滩小虾米博客」 · 博客文章</span></div>
@@ -80,10 +80,10 @@
 <p>模型决定能力上限，而省钱、顺手、不翻车的下限要靠真实日志去抠。我这次盘点出的做法是：规划与执行分工、让长任务定期汇报进度、给 Windows 配上只读快搜工具、不用脚本批量调用登录态，以及用日志验证每一个“优化”。缓存命中率也值得定期看一眼，它直接反映了会话是否被反复冷启动或压缩。</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://qianshuixia.org/blog/antigravity-cli-tips/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s18-how-i-ai-inside-microsofts-bet-on.html"><span>🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook</span><time>2026-12-28</time></a><a class="rel" href="s18-inside-looms-ai-playbook-codex-cursor.html"><span>Inside Loom’s AI playbook: Codex, Cursor, and tiny teams</span><time>2026-12-28</time></a><a class="rel" href="s9-apiframe.ai.html"><span>第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%</span><time>2026-12-28</time></a><a class="rel" href="s9-peptiq.io.html"><span>第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%</span><time>2026-12-28</time></a><a class="rel" href="s9-posteverywhere.ai.html"><span>第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%</span><time>2026-12-28</time></a><a class="rel" href="s9-datafa.st.html"><span>DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元</span><time>2026-12-27</time></a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s10-hosted-subdomains-demand-research.html">← 从 vercel.app 找需求：我会怎样筛选有流量的小网站</a><a href="s9-anonstoryviewer.app.html" style="text-align:right">Seenless：一个在职前端工程师做的匿名看快拍 App，7 个月做到月收款 5194 美元 →</a></div>
 </div></div>
-<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-29 · <a href="../updates.html">查看更新日志</a></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
 
 </body>
 </html>

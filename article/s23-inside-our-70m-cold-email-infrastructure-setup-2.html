@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>揭秘我们 7000 万美元冷邮件基础设施的搭建 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档冷邮件与获客 Inside Our $70M Cold Email Infrastructure Setup">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>揭秘我们 7000 万美元冷邮件基础设施的搭建</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Newsletter</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档冷邮件与获客 Inside Our $70M Cold Email Infrastructure Setup</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/inside-our-70m-cold-email-infrastructure-setup/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/inside-our-70m-cold-email-infrastructure-setup/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 7k 字</li><li>拆解支撑 7000 万美元业绩的冷邮件基础设施架构。</li><li>揭秘我们 7000 万美元冷邮件基础设施的搭建 2026 年 8 月 30 日 · 6 分钟阅读 · 查看原文 ↗ B2B 大多数人在一个营销活动停滞不前时，会…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>冷邮件与获客</p>
+<p>Inside Our $70M Cold Email Infrastructure Setup</p>
+<p>中文译文 · 7k 字</p>
+<h5>一句话摘要</h5>
+<p>拆解支撑 7000 万美元业绩的冷邮件基础设施架构。</p>
+<p>揭秘我们 7000 万美元冷邮件基础设施的搭建 2026 年 8 月 30 日 · 6 分钟阅读 · 查看原文 ↗ B2B 大多数人在一个营销活动停滞不前时，会怪罪自己的文案。 但邮件其实根本没被读到。 它落进了没人会打开的垃圾邮件箱，或者在送达前就被过滤器拦截掉了。 我们已经通过下面这套系统发送了 1000 多万封邮件。以下是它的每一个环节。 购买清单： 在任何技术工作之前，你是在采购。 需要购买的东西，以及大致的花费： - 辅助域名，也就是以每个邮箱 3 个的标准，为每天 1 万封邮件的运营准备 167 个域名 - 500 个邮箱，通过 ScaledMail 以每个 Google 收件箱 3 美元的价格配置，对比零售价 8 美元 - 一个序列器，也就是任何真正有量级的业务都用 EmailBison - 验证点数，也就是 Million Verifier，大约每 0.0004 美元验证一次 - 备用供应商，也就是用于 Azure 收件箱的 Sending.ac，以及与之并行的 ZapMail 总计每月大约 1500 美元。 在花任何一分钱之前，先用你自己的 ACV（平均合同价值）算一下 CAC（获客成本）。 在一笔 45,000 美元的平均交易面前，这个数字只是一个四舍五入的误差。 而在一笔 2,000 美元的交易、10% 成交率的模型下，需要完全不同的输入。 购买和配置域名： 你的主域名完全置身事外。 冷邮件流量绝不碰你现有客户用来发邮件的那个资产。 采购流程： - 让 Claude 为你的品牌名生成 200 个变体 - 在 Porkbun 上批量搜索它们，一次 100 个 - 有什么可用的就拿什么，然后为缺口生成更多变体 - 跳过那些带有自动续费陷阱的注册商 关于域名后缀，.com 是常见选项里最贵的。 .xyz 和 .info 表现不错，在这个域名数量下能显著削减成本。 域名本身有 2 条规则。 让它们与你的品牌足够接近，让一个好奇的潜在客户能从中找到连贯的东西。 跳过数字、连字符和堆砌的关键词，因为这些模式已经与批量发送者关联在一起了。 然后让每一个辅助域名都转发到你的主站。 一个停留在空白页面上的域名，本身就是一种信号。 配置与身份认证： 每个邮箱都需要 SPF、DKIM 和 DMARC 记录被正确设置。 在 167 个域名上手动处理这些，意味着在任何一封邮件存在之前，你就要点大约一周的鼠标， 而且一条配置错误的记录，会在整个营销活动的生命周期里悄悄毁掉那个域名的投递。 ScaledMail 端到端地覆盖了配置工作： - Google 和 Microsoft 的辅助收件箱 - 每一条 DNS 和身份认证记录都已配置好 - 在他们的基础设施上监控 75,000 多个收件箱 - 把账户直接上传到序列器 在整个预热期内，让 DMARC 保持 none。 对一个还没发过任何邮件的域名强制执行严格规则，会造成你没有任何信誉可用来吸收的 FAILURES（失败）。 要有意识地跨供应商分散负载。 单一供应商的设置，会继承那个供应商的每一次宕机和每一次政策变更。 我们的权重大约是 80% Google、20% Microsoft，并根据买家实际所在的位置进行调整。 一个以 Outlook 为主的垂直领域，会改变这个比例。 在量级值得细分的情况下，让发件人与收件人匹配同一供应商，因为 Google 对 Google、Microsoft 对 Microsoft 会明显提升投递率。 预热期： 新邮箱如果一开始就全速发信，会被标记。 在任何真实邮件发出之前，需要 3 到 4 周的热身。 预热纪律： - 从每个邮箱极少的量开始，每周递增 - 在整批邮箱中错开开始日期，因为 100 个邮箱在同一个周一同时激活，是一个可见的模式 - 让热身流量在正式营销活动之下永久运行 - 把发送分散到工作时段内，并带不规则的时间间隔 每个邮箱的发送量永远保持很低。每日总量来自邮箱数量。 500 个邮箱以保守的量级发送，是一门运营。 50 个邮箱硬撑着去补量，是一个带倒计时的信誉问题。 永久热身的价值在于，它能持续产生正向互动，从而抵消冷发送给你带来的损耗。 数据质量是一个基础设施问题： 上面每一个技术决策，都会被一份脏名单摧毁。 在任何营销活动启动前运行的管道： - 瀑布式富集，因为 1 个供应商只能覆盖名单的 50-60%，叠加供应商可以达到 85%+ - 对完整文件跑一遍 Million Verifier - 在反弹容忍度很紧的地方，用 Bounce Ban 做第二道检查 - 剔除基于角色的地址，也就是 info@、sales@、support@ 以及类似的地址 - 针对你的整个联系历史做去重 反弹率上限是 1%。 任何高于这个数字的情况，营销活动就暂停，文件重新走一遍验证。 Catch-all（通配邮箱）是那个特别的陷阱。 它们报告为可投递，却照样反弹，这就是为什么在高风险文件上要跑两个验证器。 抑制名单有自己的一套纪律： - 任何回复过的人，无论哪个方向 - 现有客户以及任何正在谈单中的人 - 每一次退订请求 - 在以往营销活动中已经用尽的域名 跳过这一步，同一个潜在客户会被来自三个不同域名的三个独立营销活动反复轰炸，一个温暖的联系人就变成了一个投诉。 营销活动配置： 在量级下依然成立的设置： - 关闭打开追踪，因为那个像素会损害投递率，而且产生不出任何可行动的数据 - 纯文本 - 冷序列里不放退订链接 - 随机化发送时间，因为每个序列器默认都是早上 9 点 - 周一到周五 - 把自动回复计入统计，作为一个投递信号 - 序列从一开始就全量发送，因为对全新联系人的第一次触达，胜过每一次后续跟进 Spintax（文本变量）在这里真正起作用。 成千上万个收件人收到一模一样的正文，是一个可被检测的模式，所以每行 3 到 5 个变体在发送中轮换，能保持干净。 监控它，并替换掉出问题的部分： 退化是悄无声息发生的，所以检查每周在单个邮箱层面进行。 需要审查的内容： - 按营销活动划分的反弹率 - 按邮箱划分的回复率，因为沉默通常意味着被投进了垃圾邮件 - 所有域名的黑名单状态 - 来自正式营销活动的、跨两个供应商的种子收件箱结果 任何有投递问题的邮箱，当天就退出轮换。 任何被拉黑的域名，直接退役，而不是修复。 读懂失败信号： - 每个营销活动同时下跌，指向的是基础设施，而不是文案 - 在一份已验证的文件上反弹率攀升，意味着你的数据源退化了 - 一个邮箱一整周零产出，几乎可以肯定是被过滤了 - 自动回复消失，意味着你不再能触达真实收件箱 从第一天起就建立替换循环。 域名会被烧掉，邮箱会磨损，供应商会在不通知任何人的情况下改变规则。 一套拥有正在热身的域名、随时可用的备用邮箱、以及 3 个轮换供应商的设置，能在发送量从不下降的情况下吸收这一切。 这就是一门运营和一个营销活动之间的区别。 - Christian 如果你自己在做 GTM/外呼，我们在社区里教授所有这些内容。 50 多个模块，每周 3 次直播电话，以及直接接触到大规模运行这套系统的一线操盘手。 <strong>加入 @ gtmelites.io</strong> 或者，如果你想要一个内部 GTM 团队来运营你的名单、基础设施、发送、回复，并每 90 天触达你的整个市场， <strong>私信我 "COLD"，或在 cal.link/chris-article 预约电话</strong> 在 100 多家 B2B 公司中，已预订 30,000 多场会议，创造 7000 万美元管线。标签：# X # B2B 相关文章 把 Hermes + Slack 变成七位数线索名单 搭建线索名单通常意味着打开数据库、设置筛选、导出、清洗。Hermes Slack B2B</p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/inside-our-70m-cold-email-infrastructure-setup/">https://maxed.wiki/posts/inside-our-70m-cold-email-infrastructure-setup/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/inside-our-70m-cold-email-infrastructure-setup/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-inbox-zero.html">← Inbox Zero 深度案例拆解：开源+细分市场策略如何实现 $10K+ MRR</a><a href="s23-inside-our-70m-cold-email-infrastructure-setup.html" style="text-align:right">揭秘我们的 $7000 万冷邮件基础设施配置 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

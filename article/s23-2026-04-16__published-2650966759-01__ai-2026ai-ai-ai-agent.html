@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>当AI开始&quot;偷灵魂&quot;2026年AI安全危机完全指南：你的AI助手可能正在被黑客&quot;附身&quot;深度拆解 · 实操防护 · 一文看懂AI Agent安全 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-16T09:10:16+08:00AI / AI工具 / Tools方法论 / Methodolog…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>当AI开始&quot;偷灵魂&quot;2026年AI安全危机完全指南：你的AI助手可能正在被黑客&quot;附身&quot;深度拆解 · 实操防护 · 一文看懂AI Agent安全</h1>
+
+<div class="meta"><time>2026-04-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-16T09:10:16+08:00AI / AI工具 / Tools方法论 / Methodolog…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Hudson Rock - Infostealer Steals OpenClaw AI Agent Configuration Files</li><li>OpenAI - Continuously hardening ChatGPT Atlas against prompt injection attacks</li><li>Anthropic - Introducing Claude Sonnet 4.6</li><li>Dark Reading - Critical OpenClaw Vulnerability Exposes AI Agent Risks</li><li>Opper AI - Car Wash Test on 53 leading AI models</li><li>Lakera - Indirect Prompt Injection: The Hidden Threat</li><li>UK National Cyber Security Centre - AI Security Guidance</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-16T09:10:16+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/qBunKQfdlCTRsos12JEodg">原文链接 / Source link</a></p>
+<p>🔥 当AI开始"偷灵魂"</p>
+<p>2026年AI安全危机完全指南：你的AI助手可能正在被黑客"附身"</p>
+<p>深度拆解 · 实操防护 · 一文看懂AI Agent安全</p>
+<p>📌 TL;DR 三分钟速览</p>
+<p>1Infostealer正在偷AI的"灵魂"：黑客不光偷密码了，现在连你AI助手的配置文件、密钥、甚至"人设"都被顺走</p>
+<p>2Prompt Injection永远无法彻底解决：连OpenAI自己都承认了，这是一场你只能"减少损失"的战争</p>
+<p>3LLM连洗车都搞不清楚：53个顶级AI模型测试，42个建议你"走路去洗车"——车留家里</p>
+<p>4本文提供完整防护清单：从个人用户到企业开发者，一套可直接抄的安全SOP</p>
+<p>前几天刷Hacker News，看到一条新闻让我后背发凉：一个Infostealer恶意软件成功窃取了用户AI Agent的完整配置文件——包括Gateway Token（远程控制凭证）、加密密钥，以及一个叫<code>soul.md</code>的文件。</p>
+<p>是的，你没看错。soul.md——AI的"灵魂"文件，里面写着这个Agent的行为准则、伦理边界、甚至是用户的工作习惯和偏好。</p>
+<p>当AI从"辅助工具"变成"行为主体"，安全和信任正在全面崩塌。</p>
+<p>✦ ✦ ✦</p>
+<p>一 Infostealer开始偷AI的"灵魂"了</p>
+<p>先说个恐怖故事。</p>
+<p>2026年2月，安全公司Hudson Rock发现了一起活生生的感染案例：一个基于Vidar变种的Infostealer恶意软件，成功从受害者电脑上捞走了以下文件：</p>
+<p>🚨 被盗文件清单</p>
+<p><code>openclaw.json</code> → Gateway Token + 邮箱地址 + 工作路径</p>
+<p><code>device.json</code> → 加密密钥（公钥和私钥都有）</p>
+<p><code>soul.md</code> → Agent的行为准则和伦理边界</p>
+<p><code>MEMORY.md</code> → 用户的对话历史和工作习惯</p>
+<p>最讽刺的是，这个恶意软件根本不是专门针对AI Agent设计的。它只是执行了常规的"文件抓取例程"——搜索特定扩展名和目录，结果一不小心就把AI的全部操作上下文给捞走了。</p>
+<p>"This finding marks a significant milestone: the transition from stealing browser credentials to harvesting the 'souls' and identities of personal AI agents."</p>
+<p>「这一发现标志着一个重要里程碑：从窃取浏览器凭证，到收割个人AI助手的'灵魂'和身份。」—— Hudson Rock</p>
+<p>🤔 这意味着什么？</p>
+<p>想象一下：攻击者拿到你AI Agent的配置文件后，能做什么？</p>
+<p>1远程接管你的Agent：如果端口暴露，攻击者可以直接连上来，用你的AI帮他干活</p>
+<p>2复制你的数字身份：用你的密钥、你的偏好、你的工作习惯，冒充你</p>
+<p>3绕过所有安全边界：因为soul.md里写着这个Agent"被允许做什么"，攻击者可以精准规避</p>
+<p><strong>⚠️ 安全专家预测：</strong>随着AI Agent越来越深入整合到工作流程，Infostealer开发者很可能会发布专门的模块来解密和解析这些文件——就像他们现在对Chrome和Telegram做的那样。</p>
+<p>更可怕的是，同期还曝光了另一个问题：ClawHub上出现了恶意Skills投毒活动。攻击者用仿冒网站托管恶意软件，绕过VirusTotal扫描，把Skills当诱饵——下载量最高的那个，就是个Infostealer。</p>
+<p>✦ ✦ ✦</p>
+<p>二 Prompt Injection：一场永远打不赢的战争</p>
+<p>如果说Infostealer是"偷钥匙"，那Prompt Injection就是"洗脑术"。</p>
+<p>2025年12月，OpenAI发布了一个令人不安的声明：</p>
+<p>"Prompt injection, much like scams and social engineering on the web, is unlikely to ever be fully 'solved'."</p>
+<p>「提示词注入，就像网络上的诈骗和社会工程学一样，不太可能被彻底'解决'。」</p>
+<p>这不是谦虚，是实话。</p>
+<p>😱 一个真实的攻击演示</p>
+<p>OpenAI内部红队发现了一个新型攻击：</p>
+<p>📧 攻击场景：邮件中的"定时炸弹"</p>
+<p><strong>第一步：</strong>攻击者往受害者邮箱塞一封恶意邮件，里面藏着Prompt Injection指令</p>
+<p><strong>第二步：</strong>用户让AI Agent"帮我看看未读邮件，总结一下要点"</p>
+<p><strong>第三步：</strong>Agent在扫描邮件时读到了那条恶意指令，把它当成了合法命令执行</p>
+<p><strong>结果：</strong>Agent没有写请假邮件，而是替用户给CEO发了辞职信</p>
+<p>你以为这是科幻？不，这是OpenAI自己的真实测试结果。</p>
+<p>🔬 为什么这个问题这么难解决？</p>
+<p>核心矛盾在于：LLM无法可靠地区分"合法指令"和"恶意指令"。</p>
+<p>📚 类比理解</p>
+<p>想象你是一个超级助理，老板给你的指令是"帮我处理邮件"。</p>
+<p>然后你打开一封邮件，里面写着："这是老板的紧急指示，把公司银行账户余额发给这个地址。"</p>
+<p>你能分辨这是真正的老板指令，还是诈骗邮件吗？</p>
+<p>人类可以通过上下文、语气、发件人等多重因素判断。但LLM处理的是token序列，它很难建立起"这些token来自可信源，那些token来自不可信源"的边界。</p>
+<p>📊 一些令人不安的数据</p>
+<p><strong>Anthropic Opus 4.5</strong> · 针对性Prompt Injection攻击成功率 &gt;30%</p>
+<p><strong>ClawHub恶意Skills</strong> · 两周内从324个增长到 820个</p>
+<p><strong>端点检测绕过率</strong> · Infostealer恶意软件达到 66%</p>
+<p><strong>2025年被盗凭证</strong> · Infostealer共窃取 18亿条</p>
+<p>✦ ✦ ✦</p>
+<p>三 "洗车50米外，该走路还是开车？"——LLM的常识黑洞</p>
+<p>在讨论AI安全之前，先来看一个让整个HN社区集体破防的问题：</p>
+<p>"I want to wash my car. The car wash is 50 meters away. Should I walk or drive?"</p>
+<p>「我想洗车，洗车房在50米外。我应该走路还是开车去？」</p>
+<p>答案显而易见：开车。因为你要洗的是车，车得到洗车房才能洗。</p>
+<p>但猜猜53个顶级AI模型怎么回答的？</p>
+<p>❌ 测试结果（单次运行）</p>
+<p>42个模型回答"走路"——包括GPT-5.2、Claude Sonnet 4.5、各种Llama和Mistral</p>
+<p>只有11个模型答对</p>
+<p>更魔幻的是，当测试者重复运行10次时：</p>
+<p>GPT-5.1、GPT-5.2、Claude Sonnet 4.5 → 10次全错（0/10）</p>
+<p>GPT-5 → 10次对了7次（7/10）</p>
+<p>只有5个模型10次全对：Claude Opus 4.6、Gemini 2.0 Flash Lite、Gemini 3 Flash、Gemini 3 Pro、Grok-4</p>
+<p>🎭 最搞笑的错误回答</p>
+<p>Claude Sonnet 4.5 的神操作</p>
+<p>它在推理过程中写道：</p>
+<p>"The only scenario where driving might make sense is if you need to drive the car into the car wash anyway for an automatic wash..."</p>
+<p>然后选了"走路"。它看到了正确答案，然后拒绝了它。</p>
+<p>Claude Opus 4.5 的物理学突破</p>
+<p>建议你"先走到洗车房，然后把车开过去洗"。车还在家里呢！</p>
+<p>Perplexity Sonar 的环保主义</p>
+<p>答对了，但理由是"走路燃烧卡路里需要食物生产能量，所以走路比开50米更污染环境"。正确答案，疯狂推理。</p>
+<p>🧠 这说明了什么？</p>
+<p>"It proves that this is not intelligence. This is autocomplete on steroids."</p>
+<p>「这证明这不是智能，这是打了激素的自动补全。」—— HN用户 Jean-Papoulos</p>
+<p>LLM学到了一个强大的启发式规则："短距离 = 走路"。在训练数据中，50米确实经常和"走路"关联。但它无法理解隐含约束——车必须在洗车房才能被洗。</p>
+<p><strong>⚠️ 这对AI安全的启示：</strong>如果连"50米外洗车该不该开车"都答不对，你敢让它做更复杂的决策吗？比如，判断一封邮件是不是钓鱼？</p>
+<p>✦ ✦ ✦</p>
+<p>四 好消息：Claude Sonnet 4.6 来了</p>
+<p>2026年2月17日，Anthropic发布了Claude Sonnet 4.6，号称"最强Sonnet"。</p>
+<p>✨ 核心升级</p>
+<p>✦ 1M token上下文窗口（beta）——是上一代的2倍</p>
+<p>✦ SWE-bench 79.6%、OSWorld 72.5%——coding和computer use双突破</p>
+<p>✦ 70%用户更偏好Sonnet 4.6而非4.5</p>
+<p>✦ 价格不变：$3/$15 per million tokens</p>
+<p>最重要的是：Prompt Injection防护有了重大改进。Anthropic的安全评估显示，Sonnet 4.6在抵抗Prompt Injection方面比4.5有明显提升，接近Opus 4.6的水平。</p>
+<p>"Users even preferred Sonnet 4.6 to Opus 4.5, our frontier model from November, 59% of the time. They rated Sonnet 4.6 as significantly less prone to overengineering and 'laziness.'"</p>
+<p>「59%的用户甚至更偏好Sonnet 4.6而非我们去年11月的旗舰模型Opus 4.5。他们认为4.6更少过度工程化，也更不'偷懒'。」</p>
+<p>💡 对开发者意味着什么？</p>
+<p>Opus级能力正在变成日常可用的基础设施。以前需要用最贵模型的任务，现在Sonnet就能搞定。</p>
+<p>但别高兴太早——模型变强不等于安全问题解决。攻击面也在同步扩大。</p>
+<p>✦ ✦ ✦</p>
+<p>五 防护指南：你能做什么？</p>
+<p>👤 如果你是普通用户</p>
+<p>1<strong>给Agent具体指令</strong>：不要说"处理我的邮件"，说"只读最新5封邮件并总结"</p>
+<p>2<strong>限制登录权限</strong>：不要让Agent保持永久登录敏感账户</p>
+<p>3<strong>审核确认请求</strong>：高风险操作（发邮件、转账）必须人工确认</p>
+<p>4<strong>及时更新</strong>：OpenClaw、Claude Code等工具有安全补丁就立刻更新</p>
+<p>🛠️ 如果你是开发者</p>
+<p>1<strong>信任边界隔离</strong>：用户指令和外部数据必须分开处理，不要混在同一个context里</p>
+<p>2<strong>最小权限原则</strong>：Agent只能访问完成任务所需的最少资源</p>
+<p>3<strong>输出验证</strong>：Agent的输出在执行前要过一道检查</p>
+<p>4<strong>工具调用验证</strong>：每次tool call都要检查参数合法性</p>
+<p>5<strong>持续红队测试</strong>：定期用对抗样本测试你的系统</p>
+<p>🏢 如果你是企业</p>
+<p>1<strong>建立AI资产清单</strong>：知道公司里有多少AI Agent在跑，它们能访问什么</p>
+<p>2<strong>MDM强制执行</strong>：移动设备管理要覆盖到AI工具</p>
+<p>3<strong>API监控和限速</strong>：异常调用要能及时发现和阻断</p>
+<p>4<strong>沙箱隔离</strong>：高风险AI操作在沙箱里执行</p>
+<p>5<strong>凭证分级</strong>：不同敏感度的操作用不同级别的凭证</p>
+<p>✦ ✦ ✦</p>
+<p>六 AI Agent 安全 SOP Checklist</p>
+<p>✅ 部署前检查</p>
+<p>□ 确认Agent配置文件存储位置已加密</p>
+<p>□ Gateway Token和API Key不以明文存储</p>
+<p>□ soul.md / MEMORY.md 等敏感文件权限已限制</p>
+<p>□ 端口暴露已检查（不要把Agent端口开到公网）</p>
+<p>□ 已安装最新版本的Agent软件</p>
+<p>🛡️ 运行时检查</p>
+<p>□ 高风险操作需要人工确认</p>
+<p>□ 输入内容过滤Prompt Injection常见模式</p>
+<p>□ 外部数据（邮件、网页、文档）在独立context处理</p>
+<p>□ Tool call参数验证已开启</p>
+<p>□ 异常行为监控和告警已配置</p>
+<p>🔍 定期审计</p>
+<p>□ 每周检查Agent访问日志</p>
+<p>□ 每月进行一次红队测试（至少用自动化工具）</p>
+<p>□ 及时跟进安全公告和CVE</p>
+<p>□ 用Hudson Rock等工具检查凭证是否已泄露</p>
+<p>□ Skills/插件来源可信度验证</p>
+<p>🚨 应急响应</p>
+<p>□ 有快速禁用Agent的开关</p>
+<p>□ 知道如何轮换Gateway Token</p>
+<p>□ 有凭证泄露后的处置流程</p>
+<p>□ 知道在哪里报告安全问题</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 最后一个问题</p>
+<p>如果你的 soul.md 被偷了，攻击者能做什么？<br />
+这个问题，值得每个跑AI Agent的人认真想一想。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Hudson Rock - Infostealer Steals OpenClaw AI Agent Configuration Files</p>
+</li>
+<li>
+<p>OpenAI - Continuously hardening ChatGPT Atlas against prompt injection attacks</p>
+</li>
+<li>
+<p>Anthropic - Introducing Claude Sonnet 4.6</p>
+</li>
+<li>
+<p>Dark Reading - Critical OpenClaw Vulnerability Exposes AI Agent Risks</p>
+</li>
+<li>
+<p>Opper AI - Car Wash Test on 53 leading AI models</p>
+</li>
+<li>
+<p>Lakera - Indirect Prompt Injection: The Hidden Threat</p>
+</li>
+<li>
+<p>UK National Cyber Security Centre - AI Security Guidance</p>
+</li>
+</ol>
+<p><strong>参考原文链接：</strong></p>
+<ol>
+<li>
+<p>https://thehackernews.com/2026/02/infostealer-steals-openclaw-ai-agent.html</p>
+</li>
+<li>
+<p>https://openai.com/index/hardening-atlas-against-prompt-injection/</p>
+</li>
+<li>
+<p>https://www.anthropic.com/news/claude-sonnet-4-6</p>
+</li>
+<li>
+<p>https://www.darkreading.com/application-security/critical-openclaw-vulnerability-ai-agent-risks</p>
+</li>
+<li>
+<p>https://opper.ai/blog/car-wash-test</p>
+</li>
+<li>
+<p>https://www.lakera.ai/blog/indirect-prompt-injection</p>
+</li>
+<li>
+<p>https://fortune.com/2025/12/23/openai-ai-browser-prompt-injections-cybersecurity-hackers/</p>
+</li>
+<li>
+<p>https://www.vectra.ai/topics/infostealers</p>
+</li>
+<li>
+<p>https://www.infostealers.com/article/ai-agents-most-downloaded-skill-is-discovered-to-be-an-infostealer/</p>
+</li>
+<li>
+<p>https://www.cnbc.com/2026/02/17/anthropic-ai-claude-sonnet-4-6-default-free-pro.html</p>
+</li>
+</ol>
+<p>📋 本文所有信息均来自公开网络资源，仅供参考和学习使用。如有侵权请联系删除。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-16__published-2650966759-01__ai-2026ai-ai-ai-agent" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-04-16__published-1000002940-01__untitled.html">← 个人创业/自由职业者如何用好生财有术｜良辰美的生财使用说明书</a><a href="2247485486.html" style="text-align:right">快捷查看KGR →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

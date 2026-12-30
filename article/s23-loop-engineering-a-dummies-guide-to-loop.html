@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>循环工程：/loop 命令的傻瓜指南 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI自动化 Loop Engineering: A Dummies&#x27; Guide to /loop">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>循环工程：/loop 命令的傻瓜指南</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI自动化 Loop Engineering: A Dummies&#x27; Guide to /loop</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/loop-engineering-a-dummies-guide-to-loop/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/loop-engineering-a-dummies-guide-to-loop/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 7k 字</li><li>通俗讲解 /loop 循环工程概念与用法。</li><li>循环工程（Loop Engineering）：/loop 傻瓜指南 2026年7月24日 · 7 分钟阅读 · 查看原文 ↗ Claude AI Loops 金…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI自动化</p>
+<p>Loop Engineering: A Dummies' Guide to /loop</p>
+<p>中文译文 · 7k 字</p>
+<h5>一句话摘要</h5>
+<p>通俗讲解 /loop 循环工程概念与用法。</p>
+<p>循环工程（Loop Engineering）：/loop 傻瓜指南 2026年7月24日 · 7 分钟阅读 · 查看原文 ↗ Claude AI Loops 金融 TL;DR：任何人如何用循环（loops）把自己的 Claude 生产力提升 10 倍——哪怕你完全不懂技术。 如果你听人们聊过 Claude 的“循环”，却完全不知道他们在说什么，这篇文章就是给你的。 不需要编程背景，也没有技术行话。这是用大白话讲清楚一个循环到底是什么、如何跑你的第一个循环，以及几乎每个人刚上手时都会犯的错误。 在这份指南的最末尾，我还整理了一份 15 页以上的 PDF 指南，覆盖循环工程——一份 100% 免费的资源，你可以下载，确保自己永远不会忘记循环工程的基础。 话不多说，我们直接开始。 什么是循环工程？（ELI5） 我们从最简单的解释开始。 过去几年，用 AI 是这样运作的： 你发一个提示词 → AI 回复 → 你读 → 你再发提示词 这是经典的提示词工程——你是跑每一步、拿到好 AI 回复的那个人。 循环工程把整个过程自动化了。 你不再一条接一条地发消息，而是设定一次目标，AI 就会自己持续做下去。 最简单的理解方式 旧方式：你提示，AI 回答，你再提示（永远循环）。 新方式：你描述一次目标，它自己干活并自我检查，只在完成（或卡住）时才回来找你。 — “wtf 是 /loop？ELI5” 真实的循环用例 /loop 研究我的竞争对手，返回一份完整简报，列出他们在做而我没做的事 '/loop 我的网站有一些问题。做点研究，消除所有存在的 bug 幸运的是，像 Claude Code 这样的 AI 驾驶舱让设置和使用循环变得极其容易（后面细说）。 一个 Claude 循环的解剖结构 每一个 Claude 循环，无论简单还是复杂，都由相同的基本部分组成。一旦你理解了这些，你就能构建有效的循环。 — “来自我的 Fable 5 循环工程指南的图片 <em>” 1. 触发器（Trigger） 这是在你什么都不点的情况下启动循环的东西。它可以是一个定时器（“每天早上 8 点”），也可以在你输入命令时立即启动。 无论如何，重点是触发器启动了一个循环工作流。 2. 执行者（Doer） 这是 Claude 实际干活的部分。 想想：阅读、写作、研究、写代码——或者任何任务。 3. 检查者（Checker） 这是决定工作是否足够好、以及/或者是否完成的部分。 没有它，Claude 无法知道自己做得好不好；它只会默认自己完成了然后停下。 一个好的检查者可能是：这通过测试了吗？这符合我的要求吗？这个数字对吗？ 4. 停止规则（Stop Rules） 每个循环都需要知道什么时候停，无论是成功还是失败。 成功停止可能是“所有任务都完成了”，失败停止可能是“如果连续失败 5 次，就停下并告诉我”。 没有停止规则，循环要么永远跑下去，要么一遍遍以同样的方式失败，却从不告诉你。 5. 记忆（Memory） 这是一个简单的文件，循环在里面写下它做了什么、学到了什么。下次循环运行时，它会先读这个文件，这样就不会重复同样的错误，也不会忘掉它已经搞明白的东西。 把它想成循环的日记。 6. 指令（Instructions） 这是你告诉循环它应该永远遵守的规则、你的偏好、你的约束、你希望事情怎么做的地方。 循环每次运行时都会读它，所以循环总能“记住”你是谁、你喜欢怎样。 一个循环其实就是这么简单的结构： 某个东西启动了它（触发器） → Claude 干活（执行者） → 某个东西检查它是否真的对了（检查者） → 它要么停止（成功）要么再试一次（失败） → 它写下发生了什么（记忆） → 它永远遵循你的基本规则（指令） 如何跑你的第一个循环 跑第一个循环你有两个选择： 标准提示（最容易上手的方式） 打开 Claude Code（或桌面版），输入： /loop 如果你在桌面版，你应该能看到 loop 命令弹出来： 从这里开始，直接输入你的目标就行。 示例：/loop 研究一下机器人赛道——我在找一些潜在的投资机会和基础敞口。 </em><em>定时循环（Scheduled Loops）</em>* 标准提示会一直跑到目标达成，然后停止。但有时你想要一个循环持续重复运行，一遍遍地检查，而不是只跑一次。 定时循环就是干这个的——你给 /loop 命令加一个时间间隔，它就不再是跑一次就停，而是按那个时间表持续重复，直到你叫它停。 这是设置周期性工作流的好办法。 提示词结构 / loop 时间间隔 示例：/loop 每天早上 9 点做 x /loop 斜杠命令速查表 一份快速参考，列出你开始经常跑循环后真正会用到的核心命令。 启动一个循环 = /loop 你的目标 启动一个定时循环 = /loop 每 时间间隔，你的目标 停止一个特定循环 = /loop stop 循环名 列出所有活跃循环 = /loop list 查看循环状态 = /loop status 循环名 暂停一个循环 = /loop pause 循环名 恢复一个已暂停的循环 = /loop resume 循环名 要避免的常见错误 几个新手要避免的坑（基于经验）： 1. 没有明确的终点线 你需要能说清楚，你理想的最终状态到底长什么样。 2. 没有停止规则 不给一个循环能尝试多少次、或允许花多少钱设上限，循环就可能跑得比你预想的长得多（也贵得多）。 离开它之前，永远设一个上限、一个最大尝试次数，或一个预算。 3. 验证 提示：设置子智能体，确保验证和整体质量控制是真的到位。 4. 范围蔓延（scope creep） 一个没有边界的循环会飘进你不想让它去的地方，改它不该改的文件，碰原始任务之外的东西。 永远明确说清楚这个循环可以碰什么、不可以碰什么（尤其是你在跑 Fable 5 和 GPT-5.6 Sol 的时候，因为它们是极其自主的模型）。 结语 希望这份循环工程基础的拆解对你有价值。 作为你读到这里的小小感谢，如我所承诺的，我整理了一份免费的 15 页以上循环工程终极指南，你现在就可以下载。 它覆盖了本文讨论的原则 + 更多内容。 要领取这份免费指南，只需点击下面的链接，我会 100% 免费发给你（通过订阅邮件简报领取）： https://www.aiedgehq.co/ythti5 最后，如果你喜欢这样的 AI 文章，一定要在这里关注我 @aiedge_——每周我都会发各种深度文章，覆盖 AI 领域最热的话题。 谢谢你读到这里。💙 标签：# X # Claude # AI # Loops # 金融 # 指南 # Chatgpt # Fable 相关文章 Claude 图工程：从循环到图架构师的 11 步路线图 关注我的 Substack 获取新鲜的 AI alpha：<a target="_blank" rel="noopener noreferrer" href="https://movez.substack.com/">movez.substack.com</a> Claude AI Loops 金融</p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/loop-engineering-a-dummies-guide-to-loop/">https://maxed.wiki/posts/loop-engineering-a-dummies-guide-to-loop/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/loop-engineering-a-dummies-guide-to-loop/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-how-to-build-an-ai-system-that-outlasts-every-new-model.html">← 如何构建比每个新模型都持久的 AI 系统</a><a href="s23-loop-graph-harness-build-the-whole-pipeline-in-one-sitting.html" style="text-align:right">LOOP → GRAPH → HARNESS：一次搞定整条流水线 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

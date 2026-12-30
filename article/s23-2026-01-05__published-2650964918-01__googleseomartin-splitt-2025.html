@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Google官方技术SEO审计完全指南Martin Splitt 权威解读 · 2025年最新实战指南 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-05T11:42:53+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Google官方技术SEO审计完全指南Martin Splitt 权威解读 · 2025年最新实战指南</h1>
+
+<div class="meta"><time>2026-01-05</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">服务器</span><span class="tag">转化/留存</span><span class="tag">YouTube</span><span class="tag">GEO/AI 流量</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-05T11:42:53+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>Google Search Central - How to perform a technical SEO audit (Martin Splitt)</li><li>Google SEO Office Hours Shorts - 多期问答合集 (John Mueller)</li><li>Search Engine Journal - Google Warns Against Relying On SEO Audit Tool Scores</li><li>Google Developers Documentation - Canonical URLs &amp; Site Migrations</li><li><a href="https://www.youtube.com/watch?v=aLWQqlpwHK8" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=aLWQqlpwHK8</a> (How to perform a technical SEO audit)</li><li><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener noreferrer">https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-05T11:42:53+08:00</p>
+<p>⚠️ 免责声明：本文所有信息均来自互联网公开资料整理，仅供参考和学习使用。如有侵权请联系删除。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/seo/">SEO / SEO</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/site-building/">建站 / Site Building</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/M6pg_z0Qlg3h8vFCM1STQg">原文链接 / Source link</a></p>
+<p>⚠️ 免责声明：本文所有信息均来自互联网公开资料整理，仅供参考和学习使用。如有侵权请联系删除。</p>
+<p>🔍 Google官方技术SEO审计完全指南</p>
+<p>Martin Splitt 权威解读 · 2025年最新实战指南</p>
+<p>英文原句+中文解释 · 15个核心问题深度拆解</p>
+<p>2025年11月，Google Search Central 发布了一个里程碑式的技术SEO审计指南。Google Search Relations 团队的 Martin Splitt 在视频中直接警告：「请不要盲目相信工具分数！」</p>
+<p>这篇文章将为你深度解读 Google 官方的技术SEO审计方法论，并整合 John Mueller 在 SEO Office Hours 中回答的15+个实战问题，帮你建立真正有效的SEO审计思维框架。</p>
+<p>✦ ✦ ✦</p>
+<p>一 核心颠覆：Google说别再迷信工具分数了</p>
+<p>Martin Splitt 在视频开头就抛出了一个让很多SEO从业者感到不安的真相：</p>
+<p>"Please, please, please, do not follow your tools blindly. Make sure your findings are meaningful for the website in question."</p>
+<p>「求求你们了，千万不要盲目相信工具。确保你的发现对你审计的网站真正有意义。」</p>
+<p>🎯 为什么工具分数不靠谱？</p>
+<p>你是不是经常看到这样的报告：「SEO健康度：82/100」或者「技术评分：A-」？</p>
+<p>Martin Splitt 直接指出这类分数的三大致命问题：</p>
+<p>❌ 问题一：缺乏网站特定语境</p>
+<p>一个国际电商网站和一个本地餐厅网站的SEO优先级完全不同。工具分数却把它们放在同一个标准下打分。</p>
+<p>❌ 问题二：把正常行为标记为问题</p>
+<p>新闻网站删除旧内容后出现大量404？这是正常的！但工具会把它标红并扣分。</p>
+<p>❌ 问题三：优先级完全错位</p>
+<p>工具可能把「缺少alt标签」标为「严重」，却把真正影响抓取的JS渲染问题标为「轻微」。</p>
+<p>✅ Google官方推荐的三步审计框架</p>
+<p>Martin Splitt 给出了一个清晰可执行的三步框架：</p>
+<p>📋 Step 1：先理解网站，再用工具</p>
+<p>在运行任何扫描之前，先和网站负责人聊聊：</p>
+<p>✦ 网站的内容策略是什么？</p>
+<p>✦ 发布频率如何？</p>
+<p>✦ 使用什么技术栈？</p>
+<p>这些上下文对于正确解读审计结果至关重要。</p>
+<p>🔍 Step 2：创建定制化报告</p>
+<p>深入理解语境后：</p>
+<p>✦ 多语言网站需要检查 hreflang</p>
+<p>✦ 单一语言网站可以跳过这项</p>
+<p>✦ 优先关注那些真正与业务目标相关的问题</p>
+<p>🎯 Step 3：按影响力和工作量排序</p>
+<p>"Group your findings according to the amount of effort and the amount of impact a fix will have."</p>
+<p>「按照修复所需的工作量和可能产生的影响来对发现的问题进行分组。」</p>
+<p>高影响 + 低工作量 = 优先处理 ✓</p>
+<p>低影响 + 高工作量 = 可以暂缓 ○</p>
+<p>"A technical audit should make sure no technical issues prevent or interfere with crawling or indexing."</p>
+<p>「技术审计的目标是确保没有技术问题阻止或干扰抓取和索引。」</p>
+<p><strong>⚠️ 核心观点：</strong>技术审计的真正目的是确保Google能正常抓取和索引你的网站，而不是追求工具给出的「完美分数」。</p>
+<p>✦ ✦ ✦</p>
+<p>二 404错误：别急着全部重定向到首页</p>
+<p>在 SEO Office Hours 中，有人问 John Mueller：</p>
+<p>"Should I redirect all 404 pages with a 301 redirect to the homepage?"</p>
+<p>「我应该把所有404页面用301重定向到首页吗？」</p>
+<p>John Mueller 的回答非常明确：</p>
+<p>"Don't redirect many old URLs to one irrelevant destination, such as the home page. This can confuse users and might be treated as a soft 404 error."</p>
+<p>「不要把很多旧URL重定向到一个不相关的目的地，比如首页。这会让用户困惑，而且可能被当作软404错误处理。」</p>
+<p>🔄 什么时候404是正常的？</p>
+<p>Martin Splitt 特别澄清了这个问题：</p>
+<p><strong>✅ 正常情况：</strong>你最近删除了大量旧内容后出现404激增</p>
+<p><strong>❌ 需要调查：</strong>404数量无法解释地突然激增</p>
+<p>正确的处理方式：</p>
+<p>1用 Search Console 的 Crawl Stats 报告检查404模式</p>
+<p>2判断是否属于正常网站维护还是技术问题</p>
+<p>3只对有对应新内容的URL进行301重定向</p>
+<p>4没有对应内容的URL？让它保持404</p>
+<p>"A high number of 404s is expected if you removed a lot of content recently."</p>
+<p>「如果你最近删除了大量内容，出现大量404是正常的。」</p>
+<p>✦ ✦ ✦</p>
+<p>三 Canonical URL：自定义URL会影响SEO吗？</p>
+<p>有人在 SEO Office Hours 问：</p>
+<p>"Could a custom URL negatively affect my site's SEO ranking?"</p>
+<p>「自定义URL会对我的网站SEO排名产生负面影响吗？」</p>
+<p>John Mueller 的答案：不会造成任何问题。</p>
+<p>📌 Canonical URL 核心要点</p>
+<p>🔗 Google如何选择Canonical URL？</p>
+<p>Google会综合考虑以下信号：</p>
+<p>✦ rel="canonical" 标签（强信号）</p>
+<p>✦ 301重定向（最强信号）</p>
+<p>✦ 内部链接模式</p>
+<p>✦ Sitemap 中的URL</p>
+<p>✦ hreflang 注释</p>
+<p>✦ HTTPS vs HTTP</p>
+<p>"Canonical tags are hints, not rules — Google considers internal links, redirects, sitemaps, hreflang as the strongest site preference signals."</p>
+<p>「Canonical标签是提示，不是规则——Google把内部链接、重定向、sitemap、hreflang视为最强的网站偏好信号。」</p>
+<p>🚫 常见错误：混用noindex和canonical</p>
+<p>John Mueller 明确表示：不要在同一个页面同时使用 noindex 和 rel=canonical，这会给Google发送矛盾的信号。</p>
+<p>"This is where the guide that you shouldn't mix noindex &amp; rel=canonical comes from: they're very contradictory pieces of information for us."</p>
+<p>「这就是为什么指南说不要混用noindex和rel=canonical：对我们来说，这是非常矛盾的信息。」</p>
+<p>✦ ✦ ✦</p>
+<p>四 Hreflang：多语言网站的正确姿势</p>
+<p>有人问 John Mueller：</p>
+<p>"How does Google use the hreflang attribute? Why, despite this, is my website able to be accessed in other countries?"</p>
+<p>「Google如何使用hreflang属性？为什么设置了hreflang，我的网站仍然可以从其他国家访问？」</p>
+<p>John Mueller 解释了一个很多人都误解的概念：</p>
+<p><strong>⚠️ 重要澄清：</strong>hreflang 不会阻止其他国家的用户访问你的网站！</p>
+<p>hreflang 的真正作用是：告诉搜索引擎为不同语言/地区的用户显示哪个版本。</p>
+<p>✅ Hreflang 最佳实践</p>
+<p>1每个语言版本都应该自引用（self-referential）</p>
+<p>2确保所有语言版本之间双向引用</p>
+<p>3使用正确的语言/国家代码（UK是GB不是UK）</p>
+<p>4hreflang中只使用canonical URL</p>
+<p>5设置x-default作为默认版本</p>
+<p>"For canonicalization purposes, Google prefers URLs that are part of hreflang clusters."</p>
+<p>「在规范化处理时，Google倾向于选择属于hreflang集群中的URL。」</p>
+<p>🚫 常见错误清单</p>
+<p>❌ 链接指向非canonical或已失效的URL</p>
+<p>❌ 页面内容语言与hreflang代码不匹配</p>
+<p>❌ 缺少返回链接（单向引用）</p>
+<p>❌ 跨语言设置canonical（不要这样做！）</p>
+<p>✦ ✦ ✦</p>
+<p>五 网站迁移：从旧域名到新域名</p>
+<p>有人问：如何将 Google Search 从旧域名切换到新域名？</p>
+<p>John Mueller 的回答：这是一次网站迁移（Site Migration）。</p>
+<p>📋 网站迁移核心步骤</p>
+<p>Step 1：创建URL映射<br />
+旧URL → 新URL 的一对一映射</p>
+<p>Step 2：设置301重定向<br />
+使用服务器端永久重定向（301/308）</p>
+<p>Step 3：更新内部链接<br />
+所有内部链接指向新URL</p>
+<p>Step 4：更新Sitemap<br />
+提交只包含新URL的sitemap</p>
+<p>Step 5：提交地址变更<br />
+在Search Console中提交Change of Address</p>
+<p><strong>✅ 关键提醒：</strong>保持重定向至少12个月，让Google和外部链接有足够时间更新。</p>
+<p>"Don't worry about link credit. 301, 302, and other server side redirects don't cause a loss in PageRank."</p>
+<p>「不用担心链接价值。301、302和其他服务器端重定向不会导致PageRank损失。」</p>
+<p>✦ ✦ ✦</p>
+<p>六 追踪参数：如何防止出现在搜索结果中</p>
+<p>有人问：如何防止带追踪参数的URL出现在Google搜索结果中？</p>
+<p>比如：<code>example.com/page?utm_source=facebook</code></p>
+<p>🔧 解决方案</p>
+<p>✅ 推荐方案：使用Canonical URL</p>
+<p>确保带参数的页面指向不带参数的canonical URL：</p>
+<p>&lt;link rel="canonical" href="https://example.com/page" /&gt;</p>
+<p>📝 其他选项：noindex meta标签</p>
+<p>可以考虑给带参数的URL添加noindex，但有利有弊：</p>
+<p>✓ 明确告诉Google不要索引</p>
+<p>✗ 长期后Google会停止跟踪这些页面上的链接</p>
+<p><strong>⚠️ 注意：</strong>不要用robots.txt来阻止追踪参数URL。因为Google可能通过其他链接发现这些URL，如果无法抓取，就看不到noindex指令。</p>
+<p>✦ ✦ ✦</p>
+<p>七 Noindex深度解析：常见误区</p>
+<p>关于noindex，John Mueller 在多期节目中澄清了很多误解：</p>
+<p>❓ 问题1：如何从源代码中消除noindex？</p>
+<p>Mueller建议检查以下地方：</p>
+<p>✦ JavaScript动态添加的meta标签</p>
+<p>✦ 第三方服务注入的代码</p>
+<p>✦ CMS插件或主题设置</p>
+<p>✦ HTTP响应头中的X-Robots-Tag</p>
+<p>❓ 问题2：nofollow能替代noindex吗？</p>
+<p>❌ 答案：不能！</p>
+<p>Mueller明确表示：给内部链接添加nofollow不会阻止页面被索引。Google仍然可以通过其他途径发现这些页面。</p>
+<p>"Noindex is an indexing directive, it doesn't control crawling."</p>
+<p>「Noindex是索引指令，它不控制抓取。」</p>
+<p>❓ 问题3：被robots.txt阻止但仍被索引？</p>
+<p>Mueller解释了这个看似矛盾的现象：</p>
+<p>即使页面被robots.txt阻止抓取，Google仍可能通过其他网站的链接发现该URL，并将其加入索引（只有URL，没有内容）。</p>
+<p>正确做法：如果你不想让页面出现在索引中，要允许Google抓取该页面，然后在页面上设置noindex。</p>
+<p>✦ ✦ ✦</p>
+<p>八 更多实战问题快速解答</p>
+<p>❓ Google建议用别的名字搜索我的网站？</p>
+<p>John Mueller 解释：Google只是认为另一个搜索词更常见、更受欢迎。</p>
+<p>解决方案：需要时间让Google系统识别并将这个词与你的网站关联起来。</p>
+<p>❓ 产品名称在搜索结果中被截断，算违规吗？</p>
+<p>John Mueller 认为这不构成违规。搜索结果的展示长度是有限的，一定程度的截断是正常现象。</p>
+<p>❓ 不同美国州显示不同价格，会影响SEO吗？</p>
+<p>John Mueller 表示：需要考虑的是用户体验和结构化数据。确保价格信息准确，使用合适的结构化数据标记。</p>
+<p>❓ 两个相似的网站会互相影响SEO吗？</p>
+<p>如果两个网站内容完全相同，Google通常只会选择一个来排名。</p>
+<p>建议：如果针对不同受众有定制化内容，保留两个网站是有意义的。否则，考虑合并。</p>
+<p>❓ 如何阻止子页面作为链接出现在搜索结果中？</p>
+<p>John Mueller 表示：Sitelinks是Google自动生成的，无法直接控制。但可以通过优化网站结构和内部链接来影响。</p>
+<p>❓ 添加文章音频版本会影响排名吗？</p>
+<p>不会产生负面影响。这可能会提升用户体验，从而间接帮助SEO。</p>
+<p>❓ 页面已索引但不出现在搜索结果中？</p>
+<p>这是正常现象。被索引不代表一定会排名。</p>
+<p>原因可能包括：内容质量不够好、竞争太激烈、没有搜索需求等。</p>
+<p>❓ 为什么展示量远高于点击量？</p>
+<p>这通常意味着你的标题和描述不够吸引人，或者排名位置较低。优化Meta标题和描述可以帮助提高点击率。</p>
+<p>✦ ✦ ✦</p>
+<p>九 AI搜索时代：你的网站准备好了吗？</p>
+<p>在2025年Q2的 Search News 视频中，Google 详细介绍了AI搜索功能以及如何让你的网站有资格被展示。</p>
+<p>🤖 AI Overview 对SEO的影响</p>
+<p><strong>⚠️ 数据警示：</strong>根据研究，带有AI Overview的信息查询的点击率下降了61%！</p>
+<p>但不要恐慌，这主要影响信息类查询，而交易类和商业类搜索影响较小。</p>
+<p>✅ AI搜索优化建议</p>
+<p>1结构化数据变得更加重要</p>
+<p>2内容被分块处理而非整页评估</p>
+<p>3E-E-A-T（专业性、权威性、可信度）更加关键</p>
+<p>4提供独特的见解和原创内容</p>
+<p>✦ ✦ ✦</p>
+<p>十 技术SEO审计清单（可直接使用）</p>
+<p>基于Google官方指南，这是你可以直接使用的审计清单：</p>
+<p>🔍 抓取与索引</p>
+<p>□ robots.txt 是否正确配置</p>
+<p>□ 重要页面是否可被抓取</p>
+<p>□ XML Sitemap 是否提交并更新</p>
+<p>□ 是否存在重定向链（A→B→C）</p>
+<p>□ 404错误是否在合理范围内</p>
+<p>📌 规范化</p>
+<p>□ 每个页面是否有自引用 canonical</p>
+<p>□ canonical 是否与 Google 选择的一致</p>
+<p>□ 是否存在 noindex + canonical 冲突</p>
+<p>□ 内部链接是否指向 canonical URL</p>
+<p>🌍 国际化（如适用）</p>
+<p>□ hreflang 标签是否正确实现</p>
+<p>□ 是否设置了 x-default</p>
+<p>□ 是否存在缺失的返回链接</p>
+<p>□ 语言/国家代码是否正确</p>
+<p>⚡ 性能与体验</p>
+<p>□ Core Web Vitals 是否达标</p>
+<p>□ 移动端是否友好</p>
+<p>□ HTTPS 是否正确实现</p>
+<p>□ JavaScript 渲染是否正常</p>
+<p>🎯 核心要点总结</p>
+<p>1️⃣ 不要盲目相信工具分数，理解语境最重要</p>
+<p>2️⃣ 技术审计的目标是确保正常抓取和索引</p>
+<p>3️⃣ 按影响力×工作量矩阵优先处理问题</p>
+<p>4️⃣ 404不全是坏事，301也不是万能的</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Google Search Central - How to perform a technical SEO audit (Martin Splitt)</p>
+</li>
+<li>
+<p>Google SEO Office Hours Shorts - 多期问答合集 (John Mueller)</p>
+</li>
+<li>
+<p>Google Search Central - AI features in Search &amp; your site (Q2 '25)</p>
+</li>
+<li>
+<p>Search Engine Journal - Google Warns Against Relying On SEO Audit Tool Scores</p>
+</li>
+<li>
+<p>Google Developers Documentation - Canonical URLs &amp; Site Migrations</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://www.youtube.com/watch?v=aLWQqlpwHK8 (How to perform a technical SEO audit)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=-9OhO5pRTBk (Google suggesting different name)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=PWmoyk_egVI (Custom URL SEO ranking)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=pHgdHCMbOic (Tracking parameters in Search)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=YF1DFmO16cc (Product name truncated)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Different prices for US states)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Old domain to new domain)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Hreflang attribute)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Prevent subpage in results)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Eliminate noindex from source)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Two similar websites SEO)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (AI features in Search Q2 '25)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Audio version impact ranking)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Redirect 404s to homepage)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Pages indexed but not in results)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Impressions higher than clicks)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Looker Studio monitoring)</p>
+</li>
+<li>
+<p>https://www.youtube.com/watch?v=... (Public Alerts on Google Search)</p>
+</li>
+<li>
+<p>https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls</p>
+</li>
+<li>
+<p>https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-05__published-2650964918-01__googleseomartin-splitt-2025" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-01-05__published-1000002758-01__hugging-faceclement-delangu-17ebay-aigithub-5.html">← Hugging Face创始人Clément Delangu：17岁eBay顶级卖家 · AI界的GitHub【百位人物（5）】</a><a href="2247484833.html" style="text-align:right">ads 的一些基础知识 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

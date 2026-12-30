@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>你的 LLM 在疯狂烧 token，Karpathy 找到了省 90% 的方法 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI搜索优化AI自动化 Your LLM Is Burning Through Tokens - Karpathy Found a Way to Save 90%">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>你的 LLM 在疯狂烧 token，Karpathy 找到了省 90% 的方法</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/backlink.html">外链</a> / <a href="../topic/data.html">数据分析</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI搜索优化AI自动化 Your LLM Is Burning Through Tokens - Karpathy Found a Way to Save 90%</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 5k 字</li><li>介绍 Karpathy 发现的能节省 90% token 消耗的方法。</li><li>你的 LLM 正在疯狂烧 Token——Karpathy 找到了一个省下 90% 的方法 May 26, 2026 · 4 min read · View so…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI搜索优化AI自动化</p>
+<p>Your LLM Is Burning Through Tokens - Karpathy Found a Way to Save 90%</p>
+<p>中文译文 · 5k 字</p>
+<h5>一句话摘要</h5>
+<p>介绍 Karpathy 发现的能节省 90% token 消耗的方法。</p>
+<p>你的 LLM 正在疯狂烧 Token——Karpathy 找到了一个省下 90% 的方法 May 26, 2026 · 4 min read · View source ↗ AI Obsidian Claude Advertising 更具体地说，我们要讨论的是如何构建一个受 Andrej Karpathy 启发的知识库系统。 大型语言模型最大的问题之一，就是你必须一遍又一遍地重复上传和重新处理相同的原始文件。 LLM 在反复阅读文档上浪费了海量的 token，在不同文件之间丢失上下文，有时会错过重要的关联，并且往往因此产出准确度更低的答案。 Karpathy 的解决方案就是 Wiki 层（LLM Wiki）。 别忘了收藏这篇文章，这样你以后可以再回来读，或者随时查阅。 这个想法很简单，但威力惊人： LLM 把你的所有数据清理、结构化并建立链接一次，然后彻底停止处理原始文件，转而在一个干净、有组织的知识库上进行操作。 由此，你会得到： 巨大的 token 节省（在重复查询上最高可省 70-90%） 显著更好的答案质量和相关性 文档之间的自动链接 一个可视化的知识图谱 一个会随时间不断增长、自我更新的系统 Wiki 层的结构 整个系统围绕三个核心文件夹构建： raw/ —— 不可变的源文件 所有原始材料都存放在这里：HTML 页面、PDF、文字笔记、截图、电子表格，以及任何其他原始数据。 这个文件夹永远不会被手动编辑，它始终是唯一的事实来源。 wiki/ —— 主知识库 由 LLM 自己生成和维护的干净、结构良好的 Markdown 文件。 这将成为模型今后交互的主要工作区。 指令与模板 独立的文件定义了所有规则： 数据应该如何清理、使用哪些模板、链接如何创建、应该添加哪些元数据，以及知识库应该如何随时间更新。 构建 Wiki 层的分步指南 第一步：搭建项目 创建一个根项目文件夹，并把你现有的所有材料放进一个 raw/ 子文件夹里。 第二步：启动结构化 Agent 在 Claude（或任何支持文件和代码的强大 LLM）中，提供一个专门的系统提示词。 这个 Agent 会自动： 从技术垃圾、广告和不必要的格式中清理文件 把一切转换成干净、易读的 Markdown 应用预定义的模板 创建内部 wiki 链接（[Page_Name]） 添加元数据并在文档之间建立关联 第三步：在 Obsidian 中打开知识库 只需在 Obsidian 中打开这个项目文件夹。 你会立刻得到： 一个带有自动链接的可视化知识图谱 强大的全文搜索 在几秒钟内在相互关联的笔记之间跳转的能力 第四步：使用这个已经完成的知识库 现在，你不必每次上传几十个文件，只需告诉模型： “在我的 wiki/ 文件夹里的 Wiki 数据库上工作” 然后 LLM 就能即时从一个干净、结构化、相互关联的知识系统中检索信息。 为什么 Wiki 层比传统方法更好 token 效率——每当你问一个问题，模型不再需要反复重读原始文件 更高的准确度——所有信息都已经过清理、结构化并相互关联 可扩展性——知识库可以轻松增长到数百甚至数千份文档 更好的工作流——Obsidian 把整个系统变成了一个可视化的“第二大脑” 隐私——一切都留在你的本地机器上，无需上传到云端 你应该什么时候开始使用 Wiki 层 你在同一主题上已经有超过 10-20 份文档 你的数据在不断更新或扩充 你经常生成内容、报告、研究或想法 你处理的是个人、商业或机密信息 根据你自己的需求调整这个系统 Agent 的提示词是完全可以自定义的。 在指令文件里，你可以定义： 不同类型文档应该使用哪些模板 需要哪些元数据字段（日期、作者、标签、摘要等） 在笔记之间创建链接的规则 Agent 应该如何处理更新和冲突 这让 Wiki 层几乎适用于任何领域： 营销、软件开发、学习、健康、商业分析，还有更多。 最后的话 Karpathy 的 Wiki 层把一个混乱的文件集合变成真正的 AI 知识库。 一旦你花时间把它搭建起来，你就会得到一个强大、不断进化的系统，它能极大地提升你与任何 LLM 协作的质量和速度。 如果你喜欢这篇文章，或者觉得它有用： 我非常感谢你的转发 也别忘了关注 @bonsaixbt 我每天分享与 AI 相关的内容和发现，别让我在你的信息流里走丢了 👀 Tags: # X # AI # Obsidian # Claude # Advertising # Guide Related articles from $0 to $38K in 30 days with a product I could not code a few people asked me to write the whole story. not the tweet version. the real one, with the boring parts. Advertising Marketing AI Claude </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/">https://maxed.wiki/posts/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-your-clients-have-a-key-person-problem-claude-obsidian-fixes-it-2-400-setup-9-600-month.html">← 客户的关键人物风险，Claude + Obsidian 解决它：2400 美元搭建，月入 9600</a><a href="s23-your-original-app-idea-is-why-you-re-broke.html" style="text-align:right">你的「原创」应用点子正是你贫穷的原因 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

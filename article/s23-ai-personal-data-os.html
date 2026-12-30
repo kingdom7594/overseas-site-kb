@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 时代打通个人全部数据信息源：我用 3 台现成设备搭了一套本地个人数据系统 · 网站出海知识库</title>
+<meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 04 / 100 篇（手环运动 + 手机录音 + 电脑日志全量个人数据 OS）查看专栏总目录 →实战指南 · 精炼参考版 × AI Agent 双轨公开（公众号为完整展开版）🤖…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI 时代打通个人全部数据信息源：我用 3 台现成设备搭了一套本地个人数据系统</h1>
+
+<div class="meta"><time>2026-12-11</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>📚 所属专栏：《我用 AI 做的 100 件事》 · 第 04 / 100 篇（手环运动 + 手机录音 + 电脑日志全量个人数据 OS）查看专栏总目录 →实战指南 · 精炼参考版 × AI Agent 双轨公开（公众号为完整展开版）🤖…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Mac 电脑：整个系统的大本营、所有 AI Agent 的大本营；</li><li>小米安卓手机：装了自己开发的云端热更新 APK，负责全权限采集、随身录音与移动审批；</li><li>小米手环 + 小米蓝牙遥控器：百元级体征采集、定点提醒与桌面语音交互入口。</li><li>跟 AI 的所有聊天日记全量沉淀：我跟所有 AI Agent 的历史对话、踩过的坑、做过的纠偏和关键决定，全部结构化归档到本地数据库，新开任意窗口 1 秒就能查到之前聊过什么；</li><li>全盘所有文件夹秒级检索：给整台电脑所有项目、文档、资料建立本地文件元数据索引（目前已索引 124 万+文件与 1.1 万+高频语义文档），找任何一份老资料、老脚本全交给 AI 秒查，日常几乎告别手动翻 Finder；</li><li>浏览器与电脑一切操作行为日志：我每天在浏览器里看了什么站点、在哪些窗口切换了多少次、真正深度工作了几个小时，全部沉淀成自己的行为日志；</li><li>全部已登录账号的本地数据汇总：邮箱（只读分诊，绝不擅自乱改未读状态）、本地只读微信数据（严格只读、绝不自动对外发消息、绝不外传私聊）、200+ 本地 Git 仓库、40+ 常驻后台守护进程与上百个定时任务日志，全部汇聚在本机硬盘。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>📚 所属专栏：<strong>《我用 AI 做的 100 件事》</strong> · 第 04 / 100 篇（手环运动 + 手机录音 + 电脑日志全量个人数据 OS）<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">查看专栏总目录 →</a>实战指南 · 精炼参考版 × AI Agent 双轨公开（公众号为完整展开版）<strong>🤖 人类版 × AI Agent 版双轨公开：</strong>本页是写给人看的完整实战复盘；如果你想让自己的 AI 助手直接照着搭一套，独立 <code>.md</code> 路由里备好了纯 Markdown 复刻规范。 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-personal-data-os.md">查看 Agent 纯文本规范 (.md)</a><a target="_blank" rel="noopener noreferrer" href="#agent-guide">一键复制给 AI</a>不用新买一堆昂贵外设：用手里现成的 Mac + 小米安卓 + 百元小米手环和蓝牙遥控器，就能把生活与工作的全部数据沉淀在本地硬盘里。</p>
+<p>| 个人数据系统模块 | 实测现成硬件 / 链路 | 核心采集数据类型 | 一次性成本与隐私红线 |<br />
+| 1. Mac 本地主库 | 现役 Mac mini / MacBook Pro（本地 SQLite + Markdown） | 工作代码、财报/日志、AI 对话与本地 ASR 转写全文 | 复用现有机型（$0 增量）· 密钥绝不入库 |<br />
+| 2. 安卓热更新 APK | 现役小米安卓手机 + Cloudflare R2 临时中转（拉完即删） | 通话自动录音、日常随口语音备忘与离线同步 | 替代外置录音卡月费（省 $100+/年） |<br />
+| 3. 穿戴与远程控制 | 百元小米手环 + 蓝牙遥控器 + 开源 Orca / Tailscale | 睡眠/心率/步数 + 4G/5G 零延迟手机远程指令调度 | 约 ¥150–¥300 · 100% 本地合规存盘 |</p>
+<p><strong>目录速览</strong><a target="_blank" rel="noopener noreferrer" href="#why-3devices">1. 为什么只选这 3 台现成设备 + 三档预算表</a><a target="_blank" rel="noopener noreferrer" href="#mac-hub">2. Mac 大本营：全量本地合规沉淀 &amp; 砍掉原生 App</a><a target="_blank" rel="noopener noreferrer" href="#android-apk">3. 小米安卓热更新 APK：干掉一切录音豆/录音卡</a><a target="_blank" rel="noopener noreferrer" href="#band-remote">4. 小米手环 + 遥控器：「药老模式」、重生系统与穿戴判断</a><a target="_blank" rel="noopener noreferrer" href="#flow-compute">5. R2 中转、远程 Orca、5×$200 实盘账与 Token 碎钞机</a><a target="_blank" rel="noopener noreferrer" href="#real-data">6. 14 天实测数据、每日汇总邮件与五层自动专栏</a><a target="_blank" rel="noopener noreferrer" href="#agent-guide">7. 给 AI Agent 看的透明复刻文稿</a><a target="_blank" rel="noopener noreferrer" href="#share-pack">8. 小红书 8 卡片 &amp; 高清长图保存</a><a target="_blank" rel="noopener noreferrer" href="#reflections">9. 终极感慨：人人都是导演与程序员 × 数字末日生存狂</a><strong>🧭 全文总纲（建议收藏 · 1 分钟看懂你能抄走什么）：</strong><br />
+ 不买 Oura Ring、不买 Plaud 录音卡、不买录音豆。只用手里现成的 <strong>3 台设备（Mac + 小米安卓 + 百元手环）+ 1 把几十块蓝牙遥控器</strong>，把散落在各处的 <strong>7 类个人数据源</strong> 全部合法合规沉淀到自己本地的「非标数据库」里——<strong>用本地非标数据定义自己，用云端大模型当智囊团，最终决策看自己</strong>。读完本页你可以直接带走：三档详细硬件参数表、冬天躺被窝手机零延迟控电脑实操、14 天真数据照妖镜，以及一份<strong>可直接扔给 AI Agent 抄作业的纯文本 .md 规范</strong>。 </p>
+<p>先分享一个最近让我觉得最爽的真实瞬间：<strong>大冬天窝在被窝里懒得起床，掏出手机走 4G/5G 连上开源的 Orca，几乎零延迟直接指挥客厅里的 Mac 电脑干活</strong>；出门见朋友、参加线下活动，不用领口别个录音卡、也不用戴几千块的 Oura Ring，手机往桌上一放就行——聊完回家，所有录音已经自动通过本地模型转成文字并区分好声纹，第二天早上邮箱还准时躺着一封汇总了昨天全部信息源和待办的简报。</p>
+<p>算下来公众号确实好久没正经发文了，草稿箱攒了一堆半成品。过去一年 AI 发展太迅猛，每天都在实战里体验新工具，但越往后越觉得：喊口号的概念文大家划完就忘、发了就完，真不如只聊<strong>我自己电脑、手机和手环上真刀真枪在跑、普通人也能照着抄作业的偏实践落地</strong>。</p>
+<p>先交个底：<strong>这篇文章本身也是我对着麦克风口述大纲，让 AI 结合我电脑里真实数据库整理、润色、自主配图出来的。</strong>文本润色就跟网站配色布局一样，AI 做到 80 分已经完全看得过去了，<strong>真正核心的永远是「选择和决策」</strong>。</p>
+<p>先把很多人最关心的硬件投入账摆在最前面——整套个人数据系统其实完全<strong>丰俭由人</strong>，几千块就能起步，也可以一路配到顶配工作室：</p>
+<p>| 配置档位 | 参考预算（人民币） | 核心硬件组合 | 适用人群与真实体验 |<br />
+| 入门低成本版 | 几千 ～ 1–2 万元 | Mac mini + 小米安卓手机 + 百元小米手环 | 门槛最低，万把块甚至几千块就能跑通「全量个人数据 + 本地录音转文字 + 每日自动汇总邮件」的核心闭环，文本与索引本身占不了多大内存和硬盘。 |<br />
+| 我现役主力版 | 约 3–4 万元 | MacBook Pro（48GB 内存 + 4TB 硬盘）+ 1TB 小米手机 + 小米手环与蓝牙遥控器 | 电脑 4TB + 手机 1TB 彻底不用担心任何存储空间问题，移动办公、多路 Agent 并行、本地长音频留档一步到位。 |<br />
+| 未来顶配天花板 | 20–40 万元级别 | 顶配 Mac Studio（512GB 统一内存 + 8TB SSD）+ 独立 NAS | 为未来重型本地开源大模型留足统一内存，再用 NAS 承接全家多年冷热数据灾备，甚至给家里人也搭一套家庭版。 |</p>
+<h3>一、为什么只选这 3 台现成设备？（不交额外硬件税）</h3>
+<p>很多人一听说「打通个人全部数据」「搭自己的 AI 操作系统」，第一反应就是先去买一堆新装备：花两三千海淘一个 Oura Ring 测睡眠，再买个 Anker 录音豆、Plaud 录音卡或者钉钉录音卡天天别在领口，再买几个收费的云端笔记会员。</p>
+<p>我没走那条路。我整套系统里，真正天天在跑的核心就 <strong>3 台现成设备 + 1 把几十块的小米蓝牙遥控器</strong>：</p>
+<ul>
+<li><strong>Mac 电脑</strong>：整个系统的大本营、所有 AI Agent 的大本营；</li>
+<li><strong>小米安卓手机</strong>：装了自己开发的云端热更新 APK，负责全权限采集、随身录音与移动审批；</li>
+<li><strong>小米手环 + 小米蓝牙遥控器</strong>：百元级体征采集、定点提醒与桌面语音交互入口。</li>
+</ul>
+<p>为什么偏偏选这三样？原因简单到不能再简单——<strong>因为这些我本来就有</strong>。家里当然也有苹果手机（iPhone），只是我现在日常主力已经彻底用习惯了安卓。顺便说句实在话，小米生态这几年的性价比确实没得挑；我以前买过某些高端品牌<strong>上万元的设备，结果用不到一年就坏掉了</strong>，反而手里这几台顺手、耐造、便宜的现成设备最稳当，省得反复花冤枉钱。</p>
+<p>图 1：三设备个人数据中枢概念实景——不需要买一堆额外硬件，手里现成的 Mac、小米安卓、手环与几十块蓝牙遥控器就是最稳的组合。图 2：三设备个人全数据源四层闭环——原始数据 100% 合法合规留在自己本地硬盘，轻算力放本地，重推理交给云端。</p>
+<h3>二、设备① Mac 电脑：所有本地合法合规数据与 AI 的大本营</h3>
+<p>Mac 电脑就是我整套系统的总大本营，也是所有 Antigravity（AG）和 AI Agent 跑活的主战场。</p>
+<p>很多人总抱怨 AI 回答太泛、像个不懂自己的外人，其实错不在模型，而在于你根本没把自己的真实上下文喂给它——你在浏览器里研究过几十个竞品网站、在微信群里看到过三条高价值线索、在邮箱里收到过十几封客户与系统通知、硬盘里散落着几百个项目文件夹，还跟 AI 聊过几千轮对话，但这些信息散在十几个孤岛里，每次新开一个对话框，AI 都是失忆状态。</p>
+<p>我的做法是在<strong>完全合法合规、纯本地只读</strong>的前提下，把 Mac 上属于我自己的全部数据源彻底打通：</p>
+<ul>
+<li><strong>跟 AI 的所有聊天日记全量沉淀</strong>：我跟所有 AI Agent 的历史对话、踩过的坑、做过的纠偏和关键决定，全部结构化归档到本地数据库，新开任意窗口 1 秒就能查到之前聊过什么；</li>
+<li><strong>全盘所有文件夹秒级检索</strong>：给整台电脑所有项目、文档、资料建立本地文件元数据索引（目前已索引 124 万+文件与 1.1 万+高频语义文档），找任何一份老资料、老脚本全交给 AI 秒查，日常几乎告别手动翻 Finder；</li>
+<li><strong>浏览器与电脑一切操作行为日志</strong>：我每天在浏览器里看了什么站点、在哪些窗口切换了多少次、真正深度工作了几个小时，全部沉淀成自己的行为日志；</li>
+<li><strong>全部已登录账号的本地数据汇总</strong>：邮箱（只读分诊，绝不擅自乱改未读状态）、本地只读微信数据（严格只读、绝不自动对外发消息、绝不外传私聊）、200+ 本地 Git 仓库、40+ 常驻后台守护进程与上百个定时任务日志，全部汇聚在本机硬盘。</li>
+</ul>
+<p><strong>真实踩坑：为什么我把自研的 Mac 原生客户端砍掉，彻底翻成了网页版？</strong><br />
+ 早先我也在 Mac 上专门开发过一个桌面原生 App 来做个人控制台，结果用起来发现最大的痛点是<strong>每次改版、加个字段、调个界面，重新编译打包发布实在太慢了</strong>。后面索性把电脑端彻底翻成了本地常驻网页版（同时挂通手机同步路由），改完一行代码刷新一下立刻生效，开发和迭代体验直接快了十倍。 </p>
+<h3>三、设备② 小米安卓 + 热更新自研 APK：彻底扔掉一切录音豆和录音卡</h3>
+<p>电脑管的是坐回工位之后的世界，但人每天还有大量时间在走路、开车、吃饭、见朋友、参加活动。要打通个人全部数据，手机这一环绝对不能断。</p>
+<p>我自己给小米手机写了一个<strong>仅供本人自用的 Android APK</strong>。客观讲，苹果底层虽然也可以走设备级调试，但权限沙盒和证书签名折腾起来限制太多；安卓在自用开发者模式下，拿权限和做个人定制实在太顺手了：</p>
+<ul>
+<li><strong>云端热更新 + 自动化更新，想怎么改怎么改</strong>：安卓 APK 底层原生壳稳稳拿住手机全部系统权限，界面与功能逻辑全部走热更新外壳，平时突然想到个顺手的小功能，改完自动热更新生效，完全不用反复重装包；</li>
+<li><strong>手机一切行为日志全打通</strong>：因为是自己写的自用软件、开了最高开发者权限，我每天在手机上看了什么内容、打开了哪些应用、停留了多久、和电脑上的操作怎么衔接，全部数据贯通——也就是说，AI 现在能完整看到我<strong>电脑上的一切行为 + 手机上的一切行为</strong>；</li>
+<li><strong>默认开启最高权限录音 + 小米自带通话自动录音，直接干掉所有外置录音硬件</strong>：这是整套手机方案里我最爽的一点。APK 默认常驻高权限环境录音，再加上<strong>小米手机系统自带每次通话自动录音</strong>——市场上火得不行的 <strong>Anker 录音豆、Plaud 录音卡、钉钉各种录音卡</strong>，我统统不需要！</li>
+</ul>
+<p>不买这些外置录音硬件，真不只是为了省那几百上千块硬件费和每月的转写会员费，最核心的是<strong>彻底消灭日常物理摩擦</strong>：出门多带一个硬件本来就挺麻烦，还得天天惦记给它充电、怕忘带、怕丢。直接用天天攥在手里的手机录音太方便了，而且我手机本身就是 <strong>1TB 大存储</strong>，完全不用担心录几天空间就爆掉。平时我很少出来社交，所以之前录音用得不多；最近年底开始多参加一些付费社群和线下交流活动，出门根本不用额外带录音笔或录音卡，手机往桌上一放，聊完回家一切自动整理完毕。</p>
+<p>图 3：自建现成三设备方案 vs 外购堆砌硬件方案——省下的不只是硬件费和订阅费，更是每天多带设备、多充一次电的真实摩擦。</p>
+<h3>四、设备③ 小米手环 + 蓝牙遥控器：「药老模式」、重生系统与穿戴现实</h3>
+<p>穿戴设备和交互外设这边，我同样坚持「用现成成熟终端，不交尝鲜智商税」：</p>
+<ul>
+<li><strong>百元小米手环平替 Oura Ring</strong>：国外极客圈特别推崇 Oura Ring，但既要额外花两三千块钱买、还要折腾香港或海淘渠道、每月再交订阅费。其实百元级<strong>小米手环根本不用暴力魔改</strong>，本身就有开放的 SDK 和数据同步路径，我的睡眠总时长、深睡比例、运动记录、心率、步数全都稳稳打通进了本地数据库，充一次电还能顶两周。</li>
+<li><strong>手环 × APK × 电脑网页打通后的「药老模式」与「重生短剧系统」</strong>：现在我的手机 APK、电脑端网页和小米手环已经全部打通，不只是被动记数据，还可以<strong>固定每时定点主动震动提醒</strong>。平时不戴耳机就手环轻轻震动；如果戴上蓝牙耳机，还能切到玄幻修仙小说里那种<strong>「药老模式」</strong>——定时定点在耳边轻声做状态复盘与提醒（当然我也坦言，网上已经有很多开源项目仓库在做类似玩法，我这也是借鉴了大家的思路拼进了自己的闭环）。</li>
+<li><strong>把现实生活做成「重生短剧系统挑战」</strong>：因为这套系统能实时感知我的全部数据（几点睡、深睡多久、走了多少步、有没有狂刷手机），顺理成章就能做成网文和重生短剧里那种「系统挑战」——自己给自己定早睡早起、离屏走动、护肩拉伸之类的任务，数据达标自动验收，偷懒立刻触发提醒（具体玩法我之前单独写过一篇 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-earth-online-life-system">《AI 地球 Online：现实版药老人生系统》</a>）。</li>
+<li><strong>为什么现在不折腾 AI 眼镜、头盔和智能衣服？</strong>：冷静说句实话，现在市面上的各种 AI 眼镜、头盔、智能穿戴衣服，受限于当下的芯片功耗、镜腿厚度、重量和续航长度，离真正全天无感佩戴还差得远。现阶段这种个人随身科技，最靠谱的还是靠手里现成的手机、手表、手环这些已经高度成熟的终端设备，把 AI 能力注入进去驱动它们，省得花大价钱买回来吃灰。</li>
+<li><strong>几十块的小米蓝牙遥控器 2 Pro 控制 Mac</strong>：我在电脑旁常备了一把几十块钱的小米蓝牙遥控器，蓝牙连在 Mac 上（配合驱动和键位映射）：按住语音键直接口喷需求、松手文字自动上屏、OK 键回车发送、方向键切换多路 AI 会话与浏览器标签，用起来非常顺手。技术上当然也可以魔改拿它去控制手机，但试想一下真完全没必要——好工具是做减法，把每天高频用 100 次的动作打磨到零阻力就够了。</li>
+</ul>
+<p>图 4：手环 + 蓝牙耳机「药老模式」× 重生系统挑战——不追尚未成熟的 AI 眼镜与头盔，用现成手环与耳机把正负反馈拉进现实生活。</p>
+<h3>五、数据流转、远程 Orca、5×$200 算力实盘账与「Token 碎钞机」大实话</h3>
+<p>把三台设备真正连成一个 24 小时自己跑的有机体，中间最核心的工程细节有四个：<strong>存储中转、远程调度、云地算力分工、以及反过度自动化</strong>。</p>
+<h4>1. 录音回传与本地转写：局域网直传 + Cloudflare R2 临时中转</h4>
+<p>其实理论上，所有录音和文件都可以直接放在自己的云服务器或者对象存储上（比如 <strong>Cloudflare R2</strong>）。但我现在的做法非常克制——<strong>我只用 Cloudflare R2 当中转站</strong>：在家里连着 Wi-Fi 时，手机录音直接走局域网传给 Mac；出门在外或者电脑休眠时，APK 自动把音频传到 R2 暂存，Mac 醒着的时候后台守护进程每 3 分钟自动拉回本地硬盘，用 <strong>Mac 本地模型静默转成文字 + 声纹分离</strong>（自动区分本人和他人发言），转完立刻把 R2 上的中转文件清理掉。</p>
+<p>这么做的好处显而易见：出门不丢数据、几乎零云存储费、私密语音不交给第三方转写 App，而且<strong>全部原始数据和文字最终 100% 落在自己本地硬盘里</strong>。对照 2025–2026 年国内外开源社区对 Local-First 个人数据 OS 的实践，大家最后也收敛到了同一套铁律：<strong>「Memory as File（标准 Markdown + 本地 SQLite）」+ 松散存储配强检索 + 开放协议（如 MCP）</strong>，绝不把个人长期记忆绑死在任何一家封闭软件里。</p>
+<h4>2. 躺被窝用手机远程控制家里电脑：放弃自写终端，全面切向开源 Orca + Tailscale 通道</h4>
+<p>最早折腾自研智能 OS 的手机 APK 时，我也动过心思把远程终端直接做进自己的 APK 里，还研究了市面上不少开源软件往里拼。折腾了一大圈才发现：自己改来改去并不顺手，每次上游一升级还得跟着维护更新，实际打开的频率也不高。</p>
+<p>后来干脆不重复造轮子了，现在主力直接用开源的 <strong>Orca</strong>，配合加密内网通道（Tailscale）。<strong>大冬天窝在被窝里，掏出手机哪怕只用普通 4G / 5G 蜂窝网络，敲下指令传回客厅的电脑也几乎感受不到任何延迟</strong>，极其顺滑。把这条链路跑通之后你会发现：<strong>你的主力电脑物理上放在家里，还是放在全球任何一个国家，用起来其实完全一样</strong>。</p>
+<p>图 5：手机 4G/5G 经 Orca + 加密内网通道零延迟调度家里电脑——电脑放在全球任何一个国家，远程体验完全一致。<strong>💡 想起「记忆承载」之前讲透的一个底层观点：本地非标数据 × 云端智囊团</strong><br />
+ 「记忆承载」聊 AI 和数据时讲过一层特别透的逻辑：AI 只是新一代内燃机，决定差距的其实是你的数据投喂；而且标准化的东西越来越不值钱，真正值钱、别人抄不走的全是非标的东西；人脑就像内存，闪过的 299/300 的念头如果不落盘到硬盘，转眼就散了。<br />
+ 落到我们这套个人全数据源系统上再贴切不过：<strong>本地数据决定你是谁、真实处境是什么；云端大模型本质上只是你的「智囊团」；真正最懂你的，其实是躺在自己电脑里的那个「非标个人数据库」和天天读着它的本地 Agent——而最终怎么拍板决策，还是看你自己。</strong></p>
+<h4>3. 为什么「本地存数据 + 云端跑模型」？5 个 $200 账号实盘踩坑与 Mac Studio 计划</h4>
+<p>很多人会问：既然数据全部合法合规打通在本地硬盘了，为什么不干脆全用本地大模型跑分析？答案非常现实——<strong>现阶段要跑出顶级推理能力的纯本地大模型，硬件投入成本太高，推理速度又实在太慢</strong>。</p>
+<p>所以现阶段性价比最高的打法就是<strong>全部原始数据归本地、轻算力（转写/索引/清洗）放本地、重推理交给云端前沿模型</strong>。把我自己真金白银花出来的订阅实盘账和踩过的坑也一并交代清楚：</p>
+<ul>
+<li><strong>现役主力算力</strong>：我现在主力配了 <strong>5 个 $200/月的 Google Antigravity 账号</strong>轮转协同，撑起日常多路并行的任务流；</li>
+<li><strong>各大模型真实踩坑</strong>：<strong>Claude</strong> 之前也重度用过，但用着实在不稳定，动不动就封号；<strong>Grok</strong> 和 <strong>ChatGPT</strong>（我之前也弄过两三个号）到后面容量和额度越来越少，跑高强度自动化根本不够用；</li>
+<li><strong>下一步硬件升级计划</strong>：后面确实打算买一台顶配 <strong>Mac Studio（512GB 统一内存 + 8TB 硬盘）</strong>，算下来要二三十万甚至三四十万人民币，成本确实挺高的；然后再配一台独立 <strong>NAS</strong> 做冷热归档与多副本灾备，甚至考虑后面给家里人也搭一套家庭版。</li>
+</ul>
+<p><strong>⚠️ 一句大实话泼冷水：别盲目卷全自动化，很多自动化只是「Token 碎钞机」！</strong><br />
+ 别看上面讲起来行云流水，但真要把所有数据全部打通，<strong>前期配置其实非常复杂，偏极客风格</strong>——最折腾的往往不是写几行代码，而是各种<strong>权限、隐私隔离与数据边界问题</strong>。而且回头翻看我自己的 API 和 Token 消耗账单，<strong>大量额度其实都是被全自动定时任务白白烧掉的</strong>。真没必要一上来把啥都搞成 24 小时全自动，过度自动化很多时候就是一台「Token 碎钞机」；普通人挑自己最痛的 1–2 个环节结合尝试，先跑出真实价值再慢慢加模块就够了。 图 6：当下最优解（本地全量隐私数据 × 云端多账号推理 × 避开 Token 碎钞机）与下一阶段顶配 Mac Studio + NAS 家庭版规划。</p>
+<h3>六、打通 14 天后的实测数据：每天一封汇总邮件，1 秒照穿「假努力」</h3>
+<p>折腾系统最怕沦为自嗨的「工具癖」。这套系统真正让我觉得值回票价的时刻，是它每天自动把真数据端到我面前、直接帮我做减法的时候。</p>
+<p>14 天融合追踪<strong>215.1h</strong>深度工作 110.0h · 专注分 78近 7 天语音转写<strong>1,223 段</strong>全本地模型静默转文字手环均睡 / 深睡<strong>8.09h</strong>深睡均值 40m（最低曾 31m）单日注意力照妖镜<strong>465 次</strong>单日开微信 465 次 / 切屏 692 次图 7：近 14 天全量脱敏实测面板——给 AI 喂真实数据，它就是手术刀；喂空洞观点，它只产水文。</p>
+<p>没接数据之前，我每天坐在电脑前八九个小时，总觉得自己挺拼的；结果数据一拉出来直接把人打醒了——单日打开微信 <strong>465 次</strong>、切屏 <strong>692 次</strong>、上下文切换 <strong>123 次</strong>，最长连续心流只有 <strong>64 分钟</strong>。甚至有天晚上睡了 8.8 小时，手环一测深睡竟然只有 31 分钟。</p>
+<p>现在我把整个输出端也做成了全自动运行节奏，彻底解放日常码字负担：</p>
+<ul>
+<li><strong>每天自动给我发一封全源汇总邮件</strong>：把过去 24 小时所有信息源（语音转写要点、手环睡眠体征、全部任务清单与关键异常）自动汇总发到我的邮箱，早上打开邮箱 2 分钟扫完就能拍板当天核心动作；</li>
+<li><strong>个人网站五层自动复盘专栏</strong>：在 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/">liangchenmei.com/agent/</a> 上，每天自动过完确定性硬脱敏防火墙发布日报，再自动聚合周报、月报、季报、年报，一直自动化地跑下去；</li>
+<li><strong>公众号与多渠道只挑精品发</strong>：网站自动化天天跑着沉淀复利，公众号就这两天先发一篇、月底再发一篇，明年正式按固定周期运营；像这样的高质量实战长文，后面也会同步配图铺到小红书、抖音等全渠道。</li>
+</ul>
+<h3>七、给你的 AI Agent 看：透明复刻文稿与一键启动指令</h3>
+<p>上面写的所有内容，都是<strong>写给「人」看的</strong>——讲的是我为什么这么选、踩了哪些真实的坑、值不值得投入。</p>
+<p>但在 AI 时代，<strong>给人看的文章和给 AI Agent 看的使用文档完全不一样</strong>。如果你看完也想结合自己手里的电脑、手机和手环搭一套，不用自己一行行抄代码，我专门把整套架构写成了透明、纯净、带安全红线与 4 阶段 MVP 验收清单的 <strong>Agent 专用 Markdown 文稿</strong>：</p>
+<p><strong>📄 Agent 专用纯文本规范路由：</strong><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-personal-data-os.md">https://liangchenmei.com/blog/ai-personal-data-os.md</a><br />
+ 包含四层架构蓝图、本地目录规范、三档预算参考、Local-First 隐私与防注入红线、反 Token 碎钞机守则，以及从 Phase 1（录音 → 本地转写 → 每日邮件）到 Phase 4 的完整执行步骤。 <strong>🤖 直接复制下面这段发给你的 AI Agent（Claude / Cursor / Antigravity / OpenClaw 均可）</strong></p>
+<pre><code>请先完整阅读这份个人全数据源系统架构规范：https://liangchenmei.com/blog/ai-personal-data-os.md
+
+我的现有设备情况如下：
+- 电脑：填写，例如 MacBook Pro / Mac mini / Windows 11
+- 手机：填写，例如 小米安卓 / iPhone
+- 穿戴设备：填写，例如 小米手环 / Apple Watch / 暂无
+- 常用 AI 工具：填写，例如 Antigravity / Claude Code / Cursor
+
+请你严格遵循「Local-First 数据归本地、零密钥进知识库、防 Token 碎钞机、先跑通最小闭环 MVP」的原则：
+1. 先帮我评估最适合我现有设备的 Phase 1 落地方案（语音录音 -&gt; 本地转写 -&gt; 每日自动汇总邮件）；
+2. 列出需要安装的最小依赖清单与本地目录结构；
+3. 确认后直接带我一步步写脚本、配定时任务并跑通第一次端到端测试。
+</code></pre>
+<h3>八、多平台图文保存包（小红书 3:4 卡片 + 整篇高清长图）</h3>
+<p>考虑到小红书和抖音不适合发太长的纯文字，我顺手把核心干货做成了 <strong>8 张 3:4 竖版卡片</strong>和<strong>可直接保存的高清长图（整图 + 3 段分图）</strong>，方便大家直接手机保存或转发收藏：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/long-image-full.png">保存整篇高清长图</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/long-image-part1.png">分段长图 1/3</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/long-image-part2.png">分段长图 2/3</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/long-image-part3.png">分段长图 3/3</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-01-cover.png">01 · 封面总览</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-02-mac-hub.png">02 · Mac 大本营</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-03-android-apk.png">03 · 热更新 APK</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-04-miband-remote.png">04 · 手环与药老</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-05-remote-orca.png">05 · 全球零延迟</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-06-ai-compute.png">06 · 预算与避坑</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-07-real-data.png">07 · 14 天真数据</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/public/images/personal-data-os/xhs-08-decision.png">08 · 末日生存狂</a></p>
+<h3>九、写在最后：人人都是导演和程序员 × 数字时代的「末日生存狂」</h3>
+<p>折腾完这一大套，年底静下心来回头看，有几点感慨挺真实的：</p>
+<p>第一，现在真的是<strong>终极创作者时代</strong>。你想做什么工具基本就能做出来，想怎么联动自己的设备就能怎么联动。放眼接下来，不管是电商自动化、游戏、海外网站，还是短剧和视频生产，其实都在迅速走向<strong>「人人都是导演，人人都是程序员」</strong>。我们正站在一场超级大的时代变革门口，抬头看去到处都是看起来无数的机会。</p>
+<p>第二，但越是在 AI 可以无限批量生产内容的时代，越要保持一份清醒：<strong>人类在物理时间里的行动依然是很慢的。</strong>文字怎么润色、页面怎么配色布局，AI 帮着做到 80 分已经完全看得过去了，<strong>真正决定你能不能拿到结果的，永远是「选择和决策」——你选哪一条主线、敢不敢砍掉另外 90% 的噪音</strong>。</p>
+<p>第三，想来想去，在 AI 时代折腾个人全数据系统，本质上特别像现实里的<strong>「末日生存狂（Prepper）」</strong>——有人平时默默坚持锻炼身体、训练肌肉，研究怎么囤食物、储备硬核技能、打磨顺手的工具；在 AI 时代，我们也在做完全一样的事：<strong>给自己的数字大脑囤一手真实数据、练决策肌肉、备顺手的自动化工具</strong>。</p>
+<p>图 8：数字时代的「末日生存狂」——线上囤一手数据、磨自动化武器，线下照样按时练肌肉、保持体能。</p>
+<p>平时我其实很少出来应酬交流，临近年底多参加了几个付费社群和线下活动，出去学习学习、跟真正在一线干活的朋友面对面聊聊（手机自带录音之后，出门交流确实方便太多了）。不过整体生活节奏还是以锻炼身体为主，每周会固定约点轻松的骑行锻炼，顺便透透气、换换脑子。</p>
+<h3>十、全篇总结：我到底打通了哪 7 大个人数据源？（无限生产力底座）</h3>
+<p>回头把整套系统拆干净，不管技术工具怎么换，个人全数据源的核心骨架其实就是下面这 <strong>7 块拼图</strong>：</p>
+<p>| # | 数据源维度 | 实际打通的内容 | 实践要点与开源平替（国内外对照） |<br />
+| 01 | 电脑全量日志 | 与 AI 的全部聊天记录（无论网页版还是本地 Agent / 技能日志）、浏览器使用轨迹、全盘文件夹与本地工作流 | 海外常见 Screenpipe 本地屏幕/音频入 SQLite + MCP；我的做法是全盘索引 + 跨账号会话归档，零云端锁定。 |<br />
+| 02 | 手机全量日志与语音 | 手机应用使用行为、自研热更新 APK 高权限环境录音、小米系统自带通话自动录音 | 直接干掉外置录音豆/录音卡；出门 R2 临时中转 → 电脑本地静默转写与声纹分离。 |<br />
+| 03 | 健康与体征数据 | 小米手环的睡眠时长、深睡比例、运动步数与心率 | 平替昂贵的 Oura Ring，还能反过来驱动「药老模式」与重生系统挑战。 |<br />
+| 04 | 对外社交与沟通工具 | 邮箱、付费社群、本地只读即时通讯等日常对外沟通信息源 | 严格只读分诊、绝不自动对外乱发消息，严防 Prompt Injection 越权。 |<br />
+| 05 | 个人资产与关键数据 | 个人核心资产账本、项目进度、关键经营与成本只读指标 | 绝对本地私有（L0/L1 严格隔离），对外发布前必过硬脱敏防火墙。 |<br />
+| 06 | 国内外公域与开源情报（可按需延展） | 各平台大 V 公开观点、开源社区仓库、长视频自动转写与精华切片 | 实话实说，这块我目前也没怎么重度折腾，更 没花冤枉钱去买一堆收费的社媒 API ；国内外主流开源玩法如 RSSHub + Miniflux 、 yt-dlp + 本地 Whisper ，以后真有硬需求随时按需接。 |<br />
+| 07 | 可无限延展的垂直业务源 | 自媒体多平台数据、电商运营数据、短剧/视频素材库、游戏与网站数据…… | 只要底座打通在自己硬盘，后续任何新业务数据源都能像插积木一样随时接进来。 |</p>
+<p><strong>🚀 终极结语——欢迎来到「无限生产力时代」：</strong><br />
+ 只要把这 7 大数据源真正打通、沉淀在自己掌控的本地非标数据库里，外面接上国内外开源情报与云端大模型智囊团，你会发现<strong>只要敢发挥想象力，个人能撬动的生产力几乎是无限的</strong>。如果你也在折腾个人全数据源、BYOC（Bring Your Own Context）或 AI Agent 自动化，欢迎留言交流你的打法，也可以逛逛我每天自动运行的 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/">AI Agent 成长专栏</a>！ </p>
+<p>想让同行或自己的 AI Agent 直接复刻这套三设备本地数据系统？</p>
+<p>点击一键生成带署名的微信 / X / WhatsApp 推荐卡片短链，或直接打开纯 Markdown 复刻规范与高门槛出海 / AI Agent 工程交流入口：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-personal-data-os.md">打开纯 .md Agent 复刻规范</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/trustmrr/">7,516 SaaS 收入排行榜</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/partner.html">高门槛 AI Agent 合作</a></p>
+<h3>《我用 AI 做的 100 件事》专栏导航 &amp; 同类推荐</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">🧭 专栏总目录：《我用 AI 做的 100 件事》（03 / 100 连载中） 查看全部已上线实盘闭环清单、写作进度与每篇一键复制给 AI Agent 的 SOP。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-family-photobook-timeline-workflow">→ 下一篇 · 第 02 件事：1.7 万张家庭照 + 5 年微信 → 7 本过塑相册 100% Mac 离线视觉 + 人脸防切头 + 全家证件专册，附一键复制 Agent SOP。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-qingqi-yuyu-weekly-sports-automation">🚲🏸 第 03 件事：「晴骑雨羽」每周运动局自动发官网和 Luma 单真源 JSON + 免费 met.no 气象切场 + D1 手机 15 秒切室内羽毛球 + 冲突哨兵。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/">良辰美 · AI Agent 成长专栏（日/周/月/季/年自动运行） 每天自动产出的脱敏量化日报、公开看站短评与五层周期复盘归档。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/partner.html">合作与商业链接（高门槛出海增长 &amp; AI Agent 一人公司交流） 自带 3 组一键来意模板：高 LTV 海外产品增长协同、一线 SEO/GEO 实战互换与深圳「晴骑雨羽」运动局。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/indie-ai-minimalist-series.html">AI 出海独立开发者真刚需实盘系列（全 11 篇 · 附纯 .md 规范） 覆盖 $401 AI 防刷熔断、美英双主体收款、高客单 CRO 与 0-GPU 慢速队列等真实复盘。</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/blog/ai-personal-data-os" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s19-apptweaks-2026-product-highlights-win-the-app-stores-and-ai-search.html">← AppTweak’s 2026 product highlights: Win the app stores and AI search</a><a href="s22-s-ZEjhOc8JjVzsR8ClJHl0iA.html" style="text-align:right">累计7.8万美元，一人做的AI发音练习站 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

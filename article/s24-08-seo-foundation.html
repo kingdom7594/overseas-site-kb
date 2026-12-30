@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>第 8 章 SEO 基建：从第一天搭好地基 · 网站出海知识库</title>
+<meta name="description" content="Post Container 前面几章，我们已经把网站的大纲、目录和页面规划清楚了。 接下来要做的，是把这本书真正装订好，让 Google 找得到、翻得开、看得懂，用户也能顺畅使用。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>第 8 章 SEO 基建：从第一天搭好地基</h1>
+
+<div class="meta"><time>2026-10-28</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GSC</span><span class="tag">建站</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 前面几章，我们已经把网站的大纲、目录和页面规划清楚了。 接下来要做的，是把这本书真正装订好，让 Google 找得到、翻得开、看得懂，用户也能顺畅使用。</p></div>
+<div class="box"><h2>要点</h2><ul><li>What：SEO 基建到底是什么</li><li>Why：为什么要从第一天开始做</li><li>When：应该在哪个阶段介入</li><li>How：第一版网站至少要搭好哪些东西</li><li>Technical SEO</li><li>URL 与信息架构</li><li>robots.txt</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>&gt; 📖 本文是《AI 工具站 SEO 小册子：图解入门》的一部分，完整目录与源文件见 GitHub： JeffLi1993/saas-seo-playbook</p>
+<p>&gt; ❤️ 这一章节内容，感谢阿彪师傅 @ Pollo.ai 的交流。</p>
+<p>前面几章，我们已经把网站的大纲、目录和页面规划清楚了。</p>
+<p>接下来要做的，是把这本书真正装订好，让 Google 找得到、翻得开、看得懂，用户也能顺畅使用。</p>
+<p>这就是 SEO 基建。</p>
+<p>很多人把 SEO 基建理解成上线以后再做一次技术检查。</p>
+<p>但我认为，只要确定网站中期会做 SEO，就应该从第一天开始搭。</p>
+<p><strong>SEO 基建不是网站上线后的补丁，而是产品开发的一部分。</strong></p>
+<p>这一章主要回答四个问题：</p>
+<ul>
+<li>What：SEO 基建到底是什么</li>
+<li>Why：为什么要从第一天开始做</li>
+<li>When：应该在哪个阶段介入</li>
+<li>How：第一版网站至少要搭好哪些东西</li>
+</ul>
+<h3>一、什么是网站的 SEO 基建</h3>
+<p>如果把网站当成一本书，SEO 基建就是这本书使用的纸张、油墨、印刷和装订。</p>
+<p>内容写得再好，如果纸张破损、文字模糊、章节缺页，读者很难正常阅读，搜索引擎也很难整理。</p>
+<p>也可以把网站理解成一栋房子。</p>
+<p>SEO 基建就是房子的地基与水电，包括：</p>
+<ul>
+<li>Technical SEO</li>
+<li>URL 与信息架构</li>
+<li><code>robots.txt</code></li>
+<li><code>sitemap.xml</code></li>
+<li>canonical</li>
+<li>状态码与重定向</li>
+<li>多语言与 <code>hreflang</code></li>
+<li>Schema 结构化数据</li>
+<li>页面性能与移动端体验</li>
+<li>GSC、GA4 与日志监控</li>
+</ul>
+<p>这些工作最后要让网站达到四个状态：</p>
+<ul>
+<li>可抓取：Googlebot 能进入并获取页面</li>
+<li>可索引：页面具备 Google 进入索引的条件</li>
+<li>可理解：Google 能判断页面讲什么、哪个 URL 才是规范版本</li>
+<li>可使用：用户能正常打开、阅读和使用页面功能</li>
+</ul>
+<p>这里要注意，具备收录条件不等于一定会被收录。</p>
+<p>页面即使返回 <code>200</code>，也没有屏蔽 Googlebot，还需要有真正可以索引的内容。Sitemap 和 GSC 提交也只是帮助 Google 发现页面，不是收录保证。</p>
+<p>所以 SEO 基建解决的是参与搜索竞争的资格，不是直接保证排名。</p>
+<h3>二、为什么要从第一天开始做</h3>
+<p>新站一开始页面少，很多技术问题看起来不严重。</p>
+<p>一个 canonical 配错、一个目录结构不合理，似乎也不影响产品上线。</p>
+<p>但等网站有几百、几千个页面，再去修改路由、模板、数据结构和多语言规则，就会牵一发而动全身。</p>
+<p>这就是技术债。</p>
+<p>比如：</p>
+<ul>
+<li>上线后才发现同一个页面有多个 URL</li>
+<li>批量做多语言以后，才发现默认英文和 <code>/en/</code> 重复</li>
+<li>发布几千个页面以后，才发现 sitemap 漏页</li>
+<li>准备做 pSEO 时，才发现模板没有 canonical 和 Schema</li>
+<li>已经获得排名以后，才开始大规模调整 URL</li>
+</ul>
+<p>这些问题不是不能修。</p>
+<p>只是越晚修，涉及的页面越多，重定向、收录和流量风险也越大。</p>
+<p>所以只要 SEO 是网站确定要做的增长渠道，就应该在产品立项、路由设计和页面模板阶段介入。</p>
+<p><strong>能在模板层一次解决的问题，不要等上线后逐页打补丁。</strong></p>
+<h3>三、SEO 基建不是只给 Google 做的</h3>
+<p>SEO 基建一方面要让 Google 的搜索系统看懂，另一方面也要让用户用得顺。</p>
+<p>举个比较极端的例子。</p>
+<p>如果一个网站视觉和动效做到 100 分，但 Google 的可见性和可理解性只有 60 分，页面很炫，却抓不到核心内容，也很难获得搜索流量。</p>
+<p>与其这样，不如先做到：</p>
+<p><strong>用户体验 80 分 × 搜索引擎可见性 80 分。</strong></p>
+<p>整体 ROI 可能更高。</p>
+<p>当然，这不是让大家为了 SEO 做一个难看的网站。</p>
+<p>而是在产品体验、视觉效果和机器可读性之间做平衡。</p>
+<p>比如：</p>
+<ul>
+<li>重要文字不能只放在图片里</li>
+<li>核心内容不能必须登录后才能看到</li>
+<li>页面动效不能让首屏一直加载不出来</li>
+<li>JavaScript 不能让 Google 抓到一张空壳</li>
+<li>语言切换不能只有前端状态，却没有独立 URL</li>
+</ul>
+<p>SEO Friendly 的网站，应该是用户能用，机器也能读。</p>
+<h3>四、什么时候开始做 SEO 基建</h3>
+<p>答案很简单：越早越好。</p>
+<p>但越早，不是让 SEO 一开始就写几十页技术需求。</p>
+<p>不同阶段做不同粒度的事情就行。</p>
+<h4>1. 产品立项阶段</h4>
+<p>先确定：</p>
+<ul>
+<li>主域名与默认语言</li>
+<li>网站主要目录</li>
+<li>哪些页面需要被索引</li>
+<li>哪些页面不应该公开或进入搜索结果</li>
+<li>产品未来是否会做多语言、pSEO 或大量工具页</li>
+</ul>
+<p>这个阶段重点是不要把后面的路堵死。</p>
+<h4>2. 设计与开发阶段</h4>
+<p>把 SEO 要求放进页面模板和组件：</p>
+<ul>
+<li>Title、Description、H1 的字段</li>
+<li>canonical 与 <code>hreflang</code></li>
+<li>面包屑和内链模块</li>
+<li>Schema 的生成规则</li>
+<li>图片 Alt 的填写入口</li>
+<li>状态码与重定向规则</li>
+<li>页面性能与移动端适配</li>
+</ul>
+<h4>3. 上线前</h4>
+<p>对生产环境做一次完整验收。</p>
+<p>重点确认测试环境没有被收录，生产环境也没有误带 <code>noindex</code> 或错误的 robots 规则。</p>
+<h4>4. 上线后</h4>
+<p>通过 GSC、GA4 和服务端日志持续观察：</p>
+<ul>
+<li>Google 有没有发现和抓取页面</li>
+<li>页面有没有进入索引</li>
+<li>Google 选择的 canonical 是否正确</li>
+<li>用户进入页面后有没有正常使用和转化</li>
+<li>404、5xx 和重定向是否异常增加</li>
+</ul>
+<p>SEO 基建不是上线前检查一次就结束。</p>
+<p>第一次把规则搭好以后，后面主要做监控、巡检和模板级修复。</p>
+<h3>五、第一版网站要搭好的四层基建</h3>
+<p>不用一开始就把 Technical SEO 做得特别复杂。</p>
+<p>第一版先守住四层。</p>
+<h4>1. 抓取与索引层</h4>
+<p>先保证 Google 能找到应该出现的页面，也不会把不该出现的页面当成核心内容。</p>
+<p>需要检查：</p>
+<ul>
+<li><code>robots.txt</code> 是否误拦截正式页面</li>
+<li>测试环境、后台和私有页面是否正确限制访问</li>
+<li><code>sitemap.xml</code> 是否只包含希望收录的规范 URL</li>
+<li>sitemap 是否自动更新，并使用真实的 <code>lastmod</code></li>
+<li>核心页面是否有正常的站内链接</li>
+<li>页面是否返回正确的 <code>200</code>、<code>301</code>、<code>404</code> 或 <code>410</code></li>
+<li>页面是否意外存在 <code>noindex</code></li>
+</ul>
+<p>这里最容易混淆的是 <code>robots.txt</code> 和 <code>noindex</code>。</p>
+<p><code>robots.txt</code> 主要管理抓取，不适合拿来保证某个网页不出现在搜索结果里。如果页面包含隐私内容，应该使用登录权限或密码保护；如果公开页面不希望被索引，可以使用 <code>noindex</code>，同时允许 Google 抓取并读取这条规则。</p>
+<h4>2. URL 与规范化层</h4>
+<p>同一份内容最好只有一个主要 URL。</p>
+<p>需要检查：</p>
+<ul>
+<li>HTTP 是否统一跳转到 HTTPS</li>
+<li><code>www</code> 与非 <code>www</code> 是否统一</li>
+<li>带参数和不带参数的页面如何处理</li>
+<li>尾斜杠规则是否一致</li>
+<li>每页 canonical 是否指向正确的规范 URL</li>
+<li>页面合并或迁移后是否配置 301</li>
+<li>多语言页面是否使用正确的 <code>lang</code> 与 <code>hreflang</code></li>
+</ul>
+<p>canonical、重定向和 sitemap 不是三套互相独立的规则。</p>
+<p>如果某个 URL 是规范版本，站内链接、canonical 和 sitemap 最好都指向它，不要一边提交 A，一边 canonical 到 B。</p>
+<h4>3. 页面理解与体验层</h4>
+<p>Google 抓到页面以后，还要能看懂页面，用户也要能正常使用。</p>
+<p>需要检查：</p>
+<ul>
+<li>页面是否有清楚的 Title、Description 和唯一 H1</li>
+<li>H2、H3 是否能表达内容层级</li>
+<li>图片是否有合适的 Alt</li>
+<li>重要内容是否能在渲染后的 HTML 中看到</li>
+<li>是否根据页面类型配置合适的 Schema</li>
+<li>移动端是否能正常阅读和操作</li>
+<li>核心功能是否稳定</li>
+<li>页面加载、交互响应和视觉稳定性是否合格</li>
+</ul>
+<p>Schema 不是有就一定能获得富媒体结果。</p>
+<p>它的作用是帮助搜索引擎理解页面内容，而且标记必须与用户实际看到的内容一致。</p>
+<p>Core Web Vitals 的具体优化会在第 11 章展开。这一章先把性能检查放进上线门槛，不要等用户和 Google 都遇到问题后再处理。</p>
+<h4>4. 数据与监控层</h4>
+<p>没有监控，就不知道基建到底有没有生效。</p>
+<p>第一版至少应该接入：</p>
+<ul>
+<li>Google Search Console：看抓取、索引、搜索词、曝光和点击</li>
+<li>Google Analytics 4：看落地页、用户行为和转化事件</li>
+<li>服务端或 CDN 日志：看 Googlebot 是否真实访问、状态码和抓取频率</li>
+<li>错误监控：及时发现 404、5xx、接口失败和页面不可用</li>
+</ul>
+<p>GSC 看到的是 Google 处理后的搜索数据，GA4 看到的是进入网站后的用户行为，日志看到的是服务器真实收到的请求。</p>
+<p>三者解决的问题不同，不能互相替代。</p>
+<h3>六、新站怎么把 SEO 基建落到工程里</h3>
+<p>现在很多新站就是一个全栈开发者，甚至一个独立开发者完成。</p>
+<p>不用硬拆 SEO、产品、设计和开发分别负责什么。</p>
+<p>更实际的问题是：<strong>什么应该写在代码工程里，什么应该放进 CMS，内容与真实功能怎么组合。</strong></p>
+<p>我建议新站先按三类页面处理。</p>
+<p>| 页面类型 | 主要放在哪里 | 原因 |<br />
+| Homepage、核心 Feature / Solution | 代码工程 | 页面少、结构稳定、交互与产品强相关 |<br />
+| /blog | Headless CMS | 文章会持续增加，需要方便编辑、发布和更新 |<br />
+| /tools | CMS 内容 + 工程功能 | 内容需要规模化管理，功能区需要真实代码运行 |</p>
+<h4>1. 首页和核心产品页放在代码工程</h4>
+<p>首页通常不会规模化增长。</p>
+<p>它承担产品定位、核心品类词和主要转化，页面结构、视觉和交互也比较特殊，直接放在代码工程里更合适。</p>
+<p>核心 Feature、Solution、Pricing 等 SEO 必做型页面，也可以先使用工程里的固定模板和组件。</p>
+<p>至少把这些能力做进页面框架：</p>
+<ul>
+<li>Title、Description、H1 和 canonical</li>
+<li>OG Image 与社交分享字段</li>
+<li>Breadcrumb 与基础 Schema</li>
+<li>清楚的导航和内链入口</li>
+<li>Sitemap 自动收录规则</li>
+</ul>
+<p>这些页面数量不多，不需要为了看起来灵活，一开始就全部 CMS 化。</p>
+<h4>2. /blog 用 Headless CMS 管理</h4>
+<p>Blog 会随着关键词和内容规划持续增长，也会频繁修改、更新和多人编辑。</p>
+<p>这类内容不适合每发一篇文章都改代码、重新手写页面。</p>
+<p>我会推荐使用 Payload 这类 Headless CMS。它可以直接加入现有 Next.js 工程，通过 Collection 管理文章，通过 Blocks 组合正文、图片、表格、FAQ 和 CTA 等内容模块。</p>
+<p>一篇 Blog 至少可以有这些字段：</p>
+<ul>
+<li><code>title</code></li>
+<li><code>slug</code></li>
+<li><code>metaTitle</code></li>
+<li><code>metaDescription</code></li>
+<li><code>content</code></li>
+<li><code>author</code></li>
+<li><code>publishedAt</code> 与 <code>updatedAt</code></li>
+<li><code>language</code></li>
+<li><code>canonical</code></li>
+<li><code>featuredImage</code> 与图片 Alt</li>
+</ul>
+<p>发布文章以后，系统应该自动生成对应 URL，同时更新 sitemap、Article Schema、面包屑和相关文章内链。</p>
+<p>这样 Blog 的日常增长主要发生在 CMS，不需要反复改页面代码。</p>
+<h4>3. /tools 使用内容与功能分离的模块化结构</h4>
+<p><code>/tools</code> 要不要做、做多少，还是看前面的 Topic Map、Keyword-to-Page 和产品规划。</p>
+<p>但只要准备把 Tools 当成 SEO 增长频道，最好从第一天就做模块化设计。</p>
+<p>一个复杂工具页，可以拆成两部分：</p>
+<ul>
+<li>内容段放在 Payload：Title、Description、介绍、使用步骤、案例、FAQ、相关工具和 SEO 字段</li>
+<li>功能区放在代码工程：上传、输入、生成、API 调用、结果展示、下载和错误处理</li>
+</ul>
+<p>然后通过 URL Slug 对应一个确定的功能模块。</p>
+<p>比如 Payload 里有一条 Tool 数据：</p>
+<p>| slug: background-remover toolKey: background-remover |</p>
+<p>代码工程里维护一个明确的功能映射：</p>
+<p>| background-remover → BackgroundRemoverTool video-script-generator → VideoScriptGeneratorTool |</p>
+<p>用户访问 <code>/tools/background-remover</code> 时，页面先根据 Slug 读取 Payload 里的内容，再通过 <code>toolKey</code> 加载工程里的 <code>BackgroundRemoverTool</code> 功能区。</p>
+<p>这里不要让 CMS 直接执行任意组件名称。</p>
+<p>工程里应该维护一份允许使用的功能映射，CMS 只能选择已经存在的 <code>toolKey</code>。这样结构更稳定，也更安全。</p>
+<p>如果几个简单工具共用同一套能力，可以复用一个通用组件，通过配置改变输入和输出。</p>
+<p>如果是功能差异很大的复杂工具，就让 AI Coding 或开发者在工程里实现独立功能组件，再把它接到对应的 Slug。</p>
+<p><strong>CMS 负责内容增长，代码工程负责真实功能，Slug 负责把两边接起来。</strong></p>
+<p>以后新增 Tool，不需要复制整个页面。先判断是复用已有功能模块，还是开发新的功能组件，再补齐 Payload 里的内容和 SEO 字段。</p>
+<h3>七、上线前 SEO 基建 Checklist</h3>
+<p>下面这份清单可以直接放进新站或重大改版的上线流程。</p>
+<h4>信息架构与 URL</h4>
+<ul>
+<li>Homepage、Feature、Solution、Tool、Blog 等目录是否符合规划？</li>
+<li>URL 是否使用统一的小写、连字符和尾斜杠规则？</li>
+<li>每个 Keyword Cluster 是否有唯一的 Page Owner？</li>
+<li>核心页面是否能从导航、频道页或内链进入？</li>
+</ul>
+<h4>内容与工程</h4>
+<ul>
+<li>首页和核心产品页是否在工程里具备完整 SEO 字段？</li>
+<li>Blog 是否通过 CMS 管理 Slug、正文、作者、时间和 SEO 字段？</li>
+<li>Tool 内容与功能代码是否分开管理？</li>
+<li>Tool 的 Slug / <code>toolKey</code> 是否只能映射到工程里允许使用的功能组件？</li>
+<li>新页面发布后是否会自动更新 sitemap、Schema 和内链入口？</li>
+</ul>
+<h4>抓取与索引</h4>
+<ul>
+<li>正式页面是否没有被 <code>robots.txt</code> 误拦截？</li>
+<li>测试环境和私有页面是否限制访问？</li>
+<li>页面是否误带 <code>noindex</code>？</li>
+<li>sitemap 是否包含全部规范页面，并排除无效 URL？</li>
+<li><code>lastmod</code> 是否随页面真实更新，而不是每次构建全部改写？</li>
+<li>canonical 是否与实际 URL、内链和 sitemap 保持一致？</li>
+</ul>
+<h4>状态码与重定向</h4>
+<ul>
+<li>正常页面是否返回 <code>200</code>？</li>
+<li>永久迁移是否使用 <code>301</code>？</li>
+<li>不存在的页面是否返回真实 <code>404</code> 或 <code>410</code>？</li>
+<li>是否存在重定向链、循环或错误跳转？</li>
+<li>HTTP、HTTPS、<code>www</code> 与非 <code>www</code> 是否已统一？</li>
+</ul>
+<h4>页面理解与多语言</h4>
+<ul>
+<li>每页是否有独立的 Title、Description 和 H1？</li>
+<li>页面内容是否能被正常渲染和读取？</li>
+<li>Schema 是否与页面类型和可见内容一致？</li>
+<li>是否使用 Rich Results Test 验证结构化数据？</li>
+<li>多语言页面是否有独立 URL？</li>
+<li><code>lang</code>、<code>hreflang</code> 和 canonical 是否配置正确？</li>
+</ul>
+<h4>性能与体验</h4>
+<ul>
+<li>页面是否能在移动端正常查看和操作？</li>
+<li>图片、字体和 JavaScript 是否经过基础优化？</li>
+<li>核心功能是否能正常使用？</li>
+<li>是否使用 PageSpeed Insights 检查页面性能？</li>
+</ul>
+<h4>数据与监控</h4>
+<ul>
+<li>是否验证 Google Search Console？</li>
+<li>是否提交 sitemap？</li>
+<li>是否接入 GA4，并配置核心转化事件？</li>
+<li>是否能查看服务端或 CDN 日志？</li>
+<li>是否有 404、5xx 和服务异常监控？</li>
+<li>是否用 URL Inspection 检查核心页面？</li>
+</ul>
+<h3>八、让 Agent 做第一轮检查</h3>
+<p>现在也可以让 AI Coding Agent 帮忙做第一轮检查。</p>
+<p>如果使用的 Agent 支持 Skills，我推荐直接安装开源的 <code>seo-audit-skill</code>：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/seo-audit-skill">https://github.com/JeffLi1993/seo-audit-skill</a></p>
+<p>| npx skills add JeffLi1993/seo-audit-skill |</p>
+<p>安装以后，直接把页面地址交给 Agent：</p>
+<p>| audit this page: https://example.com |</p>
+<p>它会检查 <code>robots.txt</code>、sitemap、canonical、Schema、Title、H1、内链等项目，并生成一份可以继续交给 Agent 修改的 HTML 报告。</p>
+<p>日常单页检查先用 <code>seo-audit</code>。需要进一步检查 PageSpeed、Sitemap URL 清单、测试环境和 GSC 数据时，再使用 <code>seo-audit-full</code>。</p>
+<p>如果暂时不安装 Skill，也可以直接使用下面这段 Prompt。</p>
+<p>但不要只说帮我优化 SEO。</p>
+<p>最好给它明确的页面、目标关键词和检查范围，比如：</p>
+<p>| 请检查 {{PAGE_URL}} 的 SEO 基建，并以 {{PRIMARY_KEYWORD}} 作为页面的 Top Keyword。 检查以下内容： 1. robots、sitemap、canonical、hreflang、状态码与重定向 2. 移动端、页面性能与核心功能可用性 3. Title、Description、H1、页面结构与内链 4. 与页面类型匹配的 Schema 5. GSC、GA4 与错误监控是否具备验证条件 输出： - 当前问题 - 修改建议或代码差异 - 验证方法 - 仍需人工确认的内容 不要修改品牌、价格和核心产品设计。 |</p>
+<p>Agent 可以帮大家发现问题、改模板和补测试。</p>
+<p>但最终还是要在真实生产环境里验证状态码、渲染结果、结构化数据、抓取情况和转化事件。</p>
+<h3>九、这一章先做到什么程度</h3>
+<p>第 8 章不是让大家一次学完所有 Technical SEO。</p>
+<p>这一阶段的目标是建立一套最低可用的 SEO 基建，让网站上线时不会出现明显的系统性问题。</p>
+<p>后面几章会继续拆开：</p>
+<ul>
+<li>第 9 章讲单个页面如何做好 On-Page SEO</li>
+<li>第 10 章讲 Technical SEO 的真实踩坑与修复</li>
+<li>第 11 章讲页面体验与 Core Web Vitals</li>
+</ul>
+<p>遇到问题时，优先回到模板、组件和发布流程解决。</p>
+<p>不要上线 1000 个页面以后，再让运营逐页修改同一个错误。</p>
+<h3>十、小结</h3>
+<p>只要确定中期会做 SEO，就从第一天把基建搭好。</p>
+<p>它不是为了讨好搜索引擎，也不只是开发团队的一次性任务。</p>
+<p>它要让网站同时做到：</p>
+<ul>
+<li>机器能发现、抓取、理解和索引</li>
+<li>用户能打开、阅读、使用和转化</li>
+<li>团队能监控、定位和修复问题</li>
+</ul>
+<p>如果压缩成一句话：</p>
+<p><strong>SEO 基建，是机器可理解 × 人类可转化的交集，也是后续 pSEO、国际化、内容和外链能够生效的前置条件。</strong></p>
+<p>&gt; 本章节完毕，谢谢大家，欢迎随时讨论。</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://saas-seo-playbook/10-technical-seo-troubleshooting/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://chatgpt-fanout-queries/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E4%BB%80%E4%B9%88%E6%98%AF%E7%BD%91%E7%AB%99%E7%9A%84-SEO-%E5%9F%BA%E5%BB%BA">一、什么是网站的 SEO 基建</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E4%BB%8E%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%BC%80%E5%A7%8B%E5%81%9A">二、为什么要从第一天开始做</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81SEO-%E5%9F%BA%E5%BB%BA%E4%B8%8D%E6%98%AF%E5%8F%AA%E7%BB%99-Google-%E5%81%9A%E7%9A%84">三、SEO 基建不是只给 Google 做的</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E5%BC%80%E5%A7%8B%E5%81%9A-SEO-%E5%9F%BA%E5%BB%BA">四、什么时候开始做 SEO 基建</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E4%BA%A7%E5%93%81%E7%AB%8B%E9%A1%B9%E9%98%B6%E6%AE%B5">1. 产品立项阶段</a> - <a target="_blank" rel="noopener noreferrer" href="#2-%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E9%98%B6%E6%AE%B5">2. 设计与开发阶段</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E4%B8%8A%E7%BA%BF%E5%89%8D">3. 上线前</a> - <a target="_blank" rel="noopener noreferrer" href="#4-%E4%B8%8A%E7%BA%BF%E5%90%8E">4. 上线后</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81%E7%AC%AC%E4%B8%80%E7%89%88%E7%BD%91%E7%AB%99%E8%A6%81%E6%90%AD%E5%A5%BD%E7%9A%84%E5%9B%9B%E5%B1%82%E5%9F%BA%E5%BB%BA">五、第一版网站要搭好的四层基建</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E6%8A%93%E5%8F%96%E4%B8%8E%E7%B4%A2%E5%BC%95%E5%B1%82">1. 抓取与索引层</a> - <a target="_blank" rel="noopener noreferrer" href="#2-URL-%E4%B8%8E%E8%A7%84%E8%8C%83%E5%8C%96%E5%B1%82">2. URL 与规范化层</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E9%A1%B5%E9%9D%A2%E7%90%86%E8%A7%A3%E4%B8%8E%E4%BD%93%E9%AA%8C%E5%B1%82">3. 页面理解与体验层</a> - <a target="_blank" rel="noopener noreferrer" href="#4-%E6%95%B0%E6%8D%AE%E4%B8%8E%E7%9B%91%E6%8E%A7%E5%B1%82">4. 数据与监控层</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AD%E3%80%81%E6%96%B0%E7%AB%99%E6%80%8E%E4%B9%88%E6%8A%8A-SEO-%E5%9F%BA%E5%BB%BA%E8%90%BD%E5%88%B0%E5%B7%A5%E7%A8%8B%E9%87%8C">六、新站怎么把 SEO 基建落到工程里</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E9%A6%96%E9%A1%B5%E5%92%8C%E6%A0%B8%E5%BF%83%E4%BA%A7%E5%93%81%E9%A1%B5%E6%94%BE%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B7%A5%E7%A8%8B">1. 首页和核心产品页放在代码工程</a> - <a target="_blank" rel="noopener noreferrer" href="#2-blog-%E7%94%A8-Headless-CMS-%E7%AE%A1%E7%90%86">2. /blog 用 Headless CMS 管理</a> - <a target="_blank" rel="noopener noreferrer" href="#3-tools-%E4%BD%BF%E7%94%A8%E5%86%85%E5%AE%B9%E4%B8%8E%E5%8A%9F%E8%83%BD%E5%88%86%E7%A6%BB%E7%9A%84%E6%A8%A1%E5%9D%97%E5%8C%96%E7%BB%93%E6%9E%84">3. /tools 使用内容与功能分离的模块化结构</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%83%E3%80%81%E4%B8%8A%E7%BA%BF%E5%89%8D-SEO-%E5%9F%BA%E5%BB%BA-Checklist">七、上线前 SEO 基建 Checklist</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E4%BF%A1%E6%81%AF%E6%9E%B6%E6%9E%84%E4%B8%8E-URL">信息架构与 URL</a> - <a target="_blank" rel="noopener noreferrer" href="#%E5%86%85%E5%AE%B9%E4%B8%8E%E5%B7%A5%E7%A8%8B">内容与工程</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%8A%93%E5%8F%96%E4%B8%8E%E7%B4%A2%E5%BC%95">抓取与索引</a> - <a target="_blank" rel="noopener noreferrer" href="#%E7%8A%B6%E6%80%81%E7%A0%81%E4%B8%8E%E9%87%8D%E5%AE%9A%E5%90%91">状态码与重定向</a> - <a target="_blank" rel="noopener noreferrer" href="#%E9%A1%B5%E9%9D%A2%E7%90%86%E8%A7%A3%E4%B8%8E%E5%A4%9A%E8%AF%AD%E8%A8%80">页面理解与多语言</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%80%A7%E8%83%BD%E4%B8%8E%E4%BD%93%E9%AA%8C">性能与体验</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%95%B0%E6%8D%AE%E4%B8%8E%E7%9B%91%E6%8E%A7">数据与监控</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AB%E3%80%81%E8%AE%A9-Agent-%E5%81%9A%E7%AC%AC%E4%B8%80%E8%BD%AE%E6%A3%80%E6%9F%A5">八、让 Agent 做第一轮检查</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B9%9D%E3%80%81%E8%BF%99%E4%B8%80%E7%AB%A0%E5%85%88%E5%81%9A%E5%88%B0%E4%BB%80%E4%B9%88%E7%A8%8B%E5%BA%A6">九、这一章先做到什么程度</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E3%80%81%E5%B0%8F%E7%BB%93">十、小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/saas-seo-playbook/08-seo-foundation/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247486227.html">← 梳理下最近新词出单的几个复盘</a><a href="s17-riding-the-b2b-creator-wave.html" style="text-align:right">Riding the B2B creator wave →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

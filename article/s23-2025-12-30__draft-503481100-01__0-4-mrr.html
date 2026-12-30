@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>独立开发者赚钱方法论：从 0 到 4 万美金 MRR 的实战指南 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-12-30T19:30:27+08:00变现 / Monetization方法论 / Methodolog…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>独立开发者赚钱方法论：从 0 到 4 万美金 MRR 的实战指南</h1>
+
+<div class="meta"><time>2025-12-30</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">SEO</span><span class="tag">外链</span><span class="tag">Stripe</span><span class="tag">Reddit</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-12-30T19:30:27+08:00变现 / Monetization方法论 / Methodolog…</p></div>
+<div class="box"><h2>要点</h2><ul><li>日志结构化、客服回复、SEO 标题生成</li><li>代码重构、数据清洗、文档格式转换</li><li>一个问题输入框（支持粘贴/上传简单文本）</li><li>一个结果区域（高亮关键结果，方便复制）</li><li>一个很简单的登录/邮箱收集</li><li>调用 OpenAI / Anthropic API，把自然语言转成结果</li><li>记录请求日志（问题 + 结果 + 时间 + 用户 ID）</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2025-12-30T19:30:27+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a></p>
+<p>📢 本文信息均通过公开互联网渠道收集整理，仅供参考学习使用</p>
+<p>🚀 独立开发者赚钱方法论</p>
+<p>从 0 到 4 万美金 MRR 的实战指南</p>
+<p>TL;DR 方法论 + SOP 流程 + 真实案例深度拆解</p>
+<p>按 5W2H 框架 · 英文原句 + 中文解释</p>
+<p>独立开发者（Indie Hacker）的时代已经到来。根据 Stripe 2024 年报告，44% 的盈利 SaaS 产品由单人创始人运营——这个数字比 2018 年翻了一倍。借助 AI 工具，开发周期缩短了 60%。本文将用一个完整案例 + 可复制的 SOP，手把手教你如何从 0 做到月入几万美金。</p>
+<p>⚡ TL;DR 核心方法论（3 分钟速览）</p>
+<p>第一步：从你最熟悉的「痛点场景」入手，不要追求完美</p>
+<p>第二步：30 天内做出 MVP，用垂直社区验证需求</p>
+<p>第三步：用「免费工具」换流量，让网红帮你传播</p>
+<p>第四步：账单压力倒逼收费，验证付费意愿</p>
+<p>第五步：SEO + 内容营销，构建长期增长飞轮</p>
+<p>✦ ✦ ✦</p>
+<p>一 案例速览：ExcelFormulaBot 的 5W2H 拆解</p>
+<p>📊 关键数据一览</p>
+<p>💰 峰值 MRR：约 $40,000/月</p>
+<p>👥 用户规模：65 万+ 免费用户，1 万+ 付费用户</p>
+<p>📈 利润率：87.5%（月利润 $21,000）</p>
+<p>⏱️ 从 0 到首个付费用户：约 2 个月</p>
+<p>🛠️ 技术栈：Bubble（No-Code）+ OpenAI API</p>
+<p>👤 Who：他是谁？</p>
+<p>主角 David Bressler，是一名做数据分析的上班族，本身不是工程师，只是长期重度使用 Excel，对办公场景痛点非常熟悉。</p>
+<p>🎯 David 的真实处境</p>
+<p>✦ 已婚，有两个孩子，有全职高级职位工作</p>
+<p>✦ 每天只有 2.5 小时的业余时间做项目</p>
+<p>✦ 完全使用 No-Code 工具（Bubble）开发</p>
+<p>✦ 边看 YouTube 教程边学，边失败边学习</p>
+<p>他常说的一句话：</p>
+<p>"A lot of people talk about how they risked everything to go all-in on their startup. That's easier when you're 20 with no kids. Think about your situation."</p>
+<p>「很多人说他们孤注一掷全押创业。这在你 20 岁没孩子时确实容易。但你要考虑自己的实际情况。」</p>
+<p><strong>💡 关键洞察：</strong>一天 24 小时，睡觉占 1/3，工作占 1/3，还剩 1/3。每天小小的进步，累积起来可以产生巨大影响。</p>
+<p>🎯 What：做了什么产品？</p>
+<p>他用 Bubble 这类 no-code 工具 + OpenAI API，做了一个把「自然语言 → Excel 公式」的 AI 工具 ExcelFormulaBot（后更名为 FormulaBot），并逐步扩展到更多表格自动化功能。</p>
+<p>"Transform your text instructions into an Excel formula within seconds."</p>
+<p>「在几秒钟内把你的文字描述转换成 Excel 公式。」</p>
+<p>产品定价非常亲民：</p>
+<p>免费层<strong>$0</strong> · 每月 5 次公式生成 + 10 条数据分析</p>
+<p>Pro<strong>$6.99/月</strong> 或 <strong>$75/年</strong> · 无限次使用</p>
+<p>💡 Why：为什么做这个？</p>
+<p>David 自己每天都被复杂公式折磨，帮同事写公式时发现这是一个高频刚需，又在网上没找到好用的替代品。</p>
+<p>"The app's front end was simple, with just an input text box and an output box. I wanted to test the idea and get feedback from initial users."</p>
+<p>「应用前端非常简单，只有一个输入框和一个输出框。我只想测试想法并获取初始用户的反馈。」</p>
+<p>⏱️ When：关键时间线</p>
+<p>2022 年 7 月<br />
+开始研究 ChatGPT 等 AI，学习 Bubble no-code 工具</p>
+<p>2022 年 8 月<br />
+MVP 上线，在 Reddit Excel 子版块发帖，获得 10,000+ 赞，引发病毒传播</p>
+<p>病毒时刻<br />
+一位 450 万粉丝的 TikTok 网红自发推广，视频获得 28.5 万赞！David 第二天才从同事那里得知</p>
+<p>2022 年 11 月<br />
+上线 3 个月：$30K 总收入，$4K MRR，110 万访客</p>
+<p>2023 年 5 月<br />
+月收入 $24,000，月利润 $21,000，利润率 87.5%</p>
+<p>峰值阶段<br />
+MRR 达到约 $40,000，累计收入超过 $192,000</p>
+<p>🌍 Where：在哪里获客？</p>
+<p>核心场景是「公司/个人在用 Excel/Google Sheets 时，不想背公式、不想查文档，直接用自然语言描述需求」。目标市场：全球 7.5 亿 Excel 用户！</p>
+<p>📣 获客渠道分布</p>
+<p><strong>SEO 自然流量（50%）</strong> · 关键词排名第一："Excel formula generator"、"Excel AI"</p>
+<p><strong>社媒传播</strong> · TikTok 网红自发推广 + Twitter 病毒传播</p>
+<p><strong>媒体引用</strong> · Influencer Marketing Hub + 哥伦比亚最大新闻网 Caracol（月访问 1500 万）</p>
+<p><strong>Reddit 首发</strong> · Excel 子版块获得 10,000+ upvotes，带来 81,000 访客</p>
+<p>🔧 How：怎么做起来的？</p>
+<p>策略 1：用 No-Code 快速验证</p>
+<p>用 Bubble 搭前端 + 逻辑，接 OpenAI API 完成公式生成。完全不需要写代码，边看 YouTube 教程边学。</p>
+<p>策略 2：免费换传播</p>
+<p>"Social influencers LOVE promoting free tools to their audience. TikTok and Twitter are full of 'productivity hackers' who freely promote websites that can help people be more productive."</p>
+<p>「社媒网红超喜欢向粉丝推荐免费工具。TikTok 和 Twitter 上到处都是'效率达人'，他们会免费推广能帮人提高效率的网站。」</p>
+<p>他的工具经常被收录进类似「这些网站竟然免费真是太疯狂了」「It should be illegal to know about these websites」这样的帖子。</p>
+<p>策略 3：社交监听 + 主动互动</p>
+<p>1在 Twitter 搜索 "excel formula"，出现对话就去互动</p>
+<p>2任何提到 "excelformulabot" 的帖子都必回</p>
+<p>3关注大 V 账号，第一时间评论（甚至被一个 Excel 表情包账号拉黑了 😂）</p>
+<p>策略 4：账单压力倒逼收费</p>
+<p>💸 转折时刻</p>
+<p>Reddit 爆火导致 API 账单高达 $4,999，被迫立刻上线订阅收费——结果这反而验证了用户愿意付费！</p>
+<p>💰 How Much：赚了多少钱？</p>
+<p>📈 财务数据</p>
+<p>✦ 累计收入：约 $192,000+</p>
+<p>✦ 累计利润：约 $164,000+</p>
+<p>✦ 峰值 MRR：约 $40,000</p>
+<p>✦ 利润率：87.5%（因为公式生成需要的 token 很少）</p>
+<p>✦ 2023 年上架 Acquire.com，标价 $800,000</p>
+<p>✦ ✦ ✦</p>
+<p>二 核心方法论：赚钱的本质</p>
+<p>💎 一句话总结 ExcelFormulaBot 的赚钱本质</p>
+<p>找到一个「自己极度熟悉的刚需高频场景」，用最小技术栈快速包一层 AI 能力，先在垂直社区打爆，然后再用订阅模式把"单点痛苦"变成"持续付费的习惯"。</p>
+<p>🎯 你今天/本周可以做的 3 个动作</p>
+<p>✅ 动作 1：列出你的「ExcelFormulaBot 场景清单」</p>
+<p>列出 10 个你在工作或项目中遇到的重复、麻烦但可自动化的小任务：</p>
+<p>• 日志结构化、客服回复、SEO 标题生成</p>
+<p>• 代码重构、数据清洗、文档格式转换</p>
+<p>要求：每一条都是你自己深度踩过坑、能说出 10 个真实细节的场景。</p>
+<p>🚀 动作 2：选 1 个场景，用 3 天做出 MVP</p>
+<p>只用你最熟的栈（Next.js / Laravel / Rails / Bubble 都行），功能限定为：</p>
+<p>✦ 一个输入框 + 一个结果输出</p>
+<p>✦ 登录 + 简单使用限制</p>
+<p>定义一个「单一承诺」作为登陆页主文案，比如：</p>
+<p>"Turn plain English into complex SQL queries in seconds."</p>
+<p>「把自然语言秒变复杂 SQL。」</p>
+<p>📣 动作 3：找一个垂直社区做「Reddit 式首发」</p>
+<p>对标 David 在 Excel subreddit 的做法：</p>
+<p>✦ 找一个你目标用户高度集中的社区</p>
+<p>✦ 发一篇「真诚分享 + 免费工具」帖</p>
+<p>✦ 讲你自己遇到的痛点，附上工具链接，邀请反馈</p>
+<p>不要一上来就推销！</p>
+<p>✦ ✦ ✦</p>
+<p>三 可落地 SOP：照抄就能干</p>
+<p>8 个步骤，手把手教你从 0 到 1</p>
+<p>步骤 1：选细分市场</p>
+<p><strong>目标：</strong>从你最熟悉的"表格一样刚需"的场景入手</p>
+<p>📋 行动清单</p>
+<p>✦ 用 30 分钟写下近一年工作中重复最多的 10 个任务</p>
+<p>✦ 标注：频率 / 痛苦程度 / 是否能用 AI 自动化</p>
+<p>✦ 优先级排序：1）你自己非常懂 2）周围人也有同样的痛 3）可以通过文字输入 + AI 输出解决</p>
+<p><strong>⚠️ 注意：</strong>不要一开始就想着做"通用 AI 助手"，要像 ExcelFormulaBot 一样，先把一个很具体的动作做极致。</p>
+<p>步骤 2：市场验证</p>
+<p><strong>目标：</strong>先查有没有「差一点就对味」的工具</p>
+<p>🔍 调研清单</p>
+<p>✦ 在 Google / Reddit / X / Product Hunt 搜索「{场景} + AI + tool」</p>
+<p>✦ 记录 3 个维度：定位（主标题）、功能（输入输出）、商业模式</p>
+<p>✦ 如果已有 3-5 个类似产品但都"做得一般"——说明有空间！</p>
+<p>✦ 如果一个都找不到——小心是伪需求</p>
+<p>步骤 3：3 天做出 MVP</p>
+<p><strong>目标：</strong>用最熟悉的栈做一个「3 天内能上线」的最小产品</p>
+<p>🛠️ 前端只保留 3 个模块</p>
+<ol>
+<li>
+<p>一个问题输入框（支持粘贴/上传简单文本）</p>
+</li>
+<li>
+<p>一个结果区域（高亮关键结果，方便复制）</p>
+</li>
+<li>
+<p>一个很简单的登录/邮箱收集</p>
+</li>
+</ol>
+<p>⚙️ 后端只做 2 件事</p>
+<ol>
+<li>
+<p>调用 OpenAI / Anthropic API，把自然语言转成结果</p>
+</li>
+<li>
+<p>记录请求日志（问题 + 结果 + 时间 + 用户 ID）</p>
+</li>
+</ol>
+<p>"Don't be clever with tech, be clever with shipping."</p>
+<p>「不要在技术上耍聪明，要在'发版速度'上耍聪明。」</p>
+<p>步骤 4：设计登陆页</p>
+<p><strong>目标：</strong>写一个「外行人也能听懂」的主标题</p>
+<p>📝 万能模板</p>
+<p>"Stop doing X manually. Let AI handle it for you in Y seconds."</p>
+<p>「停止手动做 X，让 AI 在 Y 秒帮你搞定。」</p>
+<p>写 3 个要点：</p>
+<ol>
+<li>
+<p>适用人群</p>
+</li>
+<li>
+<p>节省的时间/金钱</p>
+</li>
+<li>
+<p>一个具体场景示例</p>
+</li>
+</ol>
+<p>步骤 5：社区首发换反馈</p>
+<p><strong>目标：</strong>用「免费使用」换取第一批真实反馈</p>
+<p>📣 帖子结构（仿照 David）</p>
+<p><strong>开头：</strong>讲一个你自己曾经被折磨的真实故事</p>
+<p><strong>中段：</strong>说你用周末做了一个小工具来解决这个问题</p>
+<p><strong>结尾：</strong>邀请大家免费试用 + 给建议（可以说服务器/成本有限，会持续优化）</p>
+<p>推荐发布渠道：</p>
+<p>✦ <strong>海外：</strong>Reddit / X / Indie Hackers / Product Hunt</p>
+<p>✦ <strong>中文：</strong>少数派 / 即刻 / V2EX / 小红书</p>
+<p>步骤 6：账单压力倒逼收费</p>
+<p><strong>目标：</strong>用「账单压力」倒逼你设计订阅</p>
+<p>💰 建议定价</p>
+<p><strong>免费版：</strong>限制调用次数/功能</p>
+<p><strong>付费版：</strong>月付 $9-19，给足额度 + 关键高级功能</p>
+<p><strong>⚠️ 关键：</strong>不要为了"多留些免费用户"无限拖延收费，早收费才能早拿到真实信号！David 因为 $4,999 账单被迫收费，反而验证了付费意愿。</p>
+<p>步骤 7：Product Hunt 发布</p>
+<p><strong>目标：</strong>找到第二个流量池</p>
+<p>📦 准备发布物料</p>
+<p>✦ 1 段 1 分钟 DEMO 视频</p>
+<p>✦ 3-5 张功能截图</p>
+<p>✦ 一段「为什么我一个人做这个东西」的小故事</p>
+<p>工具：Loom 录屏，Figma 做简单封面</p>
+<p>步骤 8：挖掘更多用例</p>
+<p><strong>目标：</strong>在已有用户中挖掘「更多用例」和「可升级功能」</p>
+<p>📧 行动</p>
+<p>✦ 发一封「你是怎么用它的？」的邮件给现有用户</p>
+<p>✦ 从场景中挖：能带来更大价值 / 能形成更高级套餐 / 能对接更多团队用户</p>
+<p>✦ 迭代出 Pro/Team 等高价位订阅，拉高 ARPU</p>
+<p>✦ ✦ ✦</p>
+<p>四 5W2H 执行模板：可以直接抄</p>
+<p>把 ExcelFormulaBot 的经验变成你的模板</p>
+<p>👤 1）Who：你最好具备的条件</p>
+<p>✦ 能完整做出一个 Web / App（不必很美，但功能要完整）</p>
+<p>✦ 能看懂英文文档，能在英语社区简单发帖</p>
+<p>✦ 接受至少 12 个月的"低收入甚至无收入期"</p>
+<p>🎯 2）What：怎么选题目</p>
+<p>优先选你所在行业/圈子里真正在抱怨的痛点：</p>
+<p>"我们现在都用 Excel + 微信来记需求/任务/客户……"</p>
+<p>搜索关键字 + 看 3-5 个竞品，问自己三个问题：</p>
+<p>✦ 我能不能做得更简单？</p>
+<p>✦ 我能不能针对一个更细分的人群？</p>
+<p>✦ 我能不能更便宜、或更贴合他们的实际工作流？</p>
+<p>"Niche down until it hurts."</p>
+<p>「往细分市场里缩小，直到你觉得'有点小到不舒服'。」</p>
+<p>💪 3）Why：你凭什么有优势</p>
+<p>✦ 你在这个痛点上有亲身经历</p>
+<p>✦ 你能比大公司走得更快、更贴近用户，因为你不用开会，不用走流程</p>
+<p>⏰ 4）When：建议的时间规划</p>
+<p><strong>第 1 个月</strong> · Landing Page + 等候名单 50-100 人</p>
+<p><strong>第 2 个月</strong> · 能用的 MVP + 5-10 个真实团队试用</p>
+<p><strong>第 3-4 个月</strong> · 第一个付费用户 + 找到愿意持续用的早期团队</p>
+<p><strong>第 6-12 个月</strong> · MRR ≥ $1,000-3,000，看是否接近「个人维持成本」区间</p>
+<p>🌍 5）Where：去哪里找用户和反馈</p>
+<p><strong>英文世界：</strong>Reddit /r/SaaS, /r/startups, Indie Hackers, Twitter/X</p>
+<p><strong>中文世界：</strong>垂直行业微信群、飞书群、公众号评论区、知乎</p>
+<p><strong>邮件与 DM：</strong>针对目标用户常用的工具或网站</p>
+<p>模板句：</p>
+<p>"I saw you're doing X in a very manual way. I built a small tool that automates this. Want to try it?"</p>
+<p>「我看到你们现在是在用很手工的方式做 X，我做了一个能帮你自动化的小工具，要不要试用一下？」</p>
+<p>📋 6）How：具体执行步骤</p>
+<p>1选择一个你"真切理解"的痛点场景</p>
+<p>2写一页 Landing Page，测试是否有人愿意留邮箱</p>
+<p>3在 30-45 天内做出最小可用产品</p>
+<p>4找到 5-10 个真实用户，承诺「我会亲自帮你解决问题」</p>
+<p>5将反馈集中记录，优先解决「阻止继续使用」的障碍</p>
+<p>6设计简单订阅方案，不要免费太久</p>
+<p>7每周在社区分享一次：数字 + 经验 + 踩坑</p>
+<p>💰 7）How much：现实可期的收入目标</p>
+<p>参考多个真实案例，假设你执行力不错、方向不离谱：</p>
+<p><strong>3-6 个月</strong> · 从 0 到第一个付费客户（几十到几百美元 MRR）</p>
+<p><strong>6-12 个月</strong> · MRR $1,000-3,000，足以成为非常有意义的副业收入</p>
+<p><strong>12 个月以后</strong> · 做到每月几千到一两万美元，是现实中不少独立开发者达到过的区间</p>
+<p>✦ ✦ ✦</p>
+<p>五 更多成功案例速览</p>
+<p>📸 Photo AI by Pieter Levels</p>
+<p>💰 MRR：$132,000+</p>
+<p>⏱️ 时间：18 个月从 0 到 $100K+ MRR</p>
+<p>🛠️ 技术栈：PHP + HTML + CSS（他最熟悉的技术）</p>
+<p>💡 关键：Twitter 10 万粉丝作为发布基础，产品质量最初很差但用户照付</p>
+<p>💬 Senja.io - 客户评价收集工具</p>
+<p>💰 MRR：$83,000+（突破 $1M ARR）</p>
+<p>👥 团队：只有 2 个人，100% 自举</p>
+<p>⏱️ 时间：3 年 9 个月</p>
+<p>💡 关键：Build in public，透明分享每一步，用户嵌入的 widget 成为自动营销</p>
+<p>📱 30 App Portfolio by Max</p>
+<p>💰 MRR：$22,000</p>
+<p>⏱️ 时间：不到 1 年</p>
+<p>💡 关键：从「追求完美的工程师心态」转变为「快速发版的独立开发者心态」</p>
+<p>"Build fast, ship fast, and focus only on what's essential for the core feature."</p>
+<p>「快速构建，快速发布，只专注于核心功能的本质。」</p>
+<p>📊 Leadmore AI by Richard Wang</p>
+<p>💰 MRR：$30,000+，还在快速增长</p>
+<p>💡 关键：在自己专业领域（AI 营销）深耕，先做 50-100 次客户访谈再写代码</p>
+<p>🎯 下一步行动</p>
+<p>你准备做什么小工具？欢迎在评论区分享你的想法！</p>
+<p>记住：不要追求完美，先把东西做出来！</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Indie Hackers: David Bressler ExcelFormulaBot 访谈</p>
+</li>
+<li>
+<p>Indie Hackers: ExcelFormulaBot 案例研究</p>
+</li>
+<li>
+<p>Stripe 2024 Indie Founder Report</p>
+</li>
+<li>
+<p>Reddit /r/indiehackers 社区讨论</p>
+</li>
+<li>
+<p>Photo AI by Pieter Levels 案例分析</p>
+</li>
+<li>
+<p>Senja.io 创始人访谈</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://www.indiehackers.com/post/leveraging-no-code-and-influencers-to-hit-3k-mrr-in-2-months-david-bressler-of-excelformulabot-9ffd4bc22b</p>
+</li>
+<li>
+<p>https://www.indiehackers.com/post/case-study-excel-ai-bot-makes-projected-164-850-profit-in-12-months-402bf5338c</p>
+</li>
+<li>
+<p>https://www.indiehackers.com/post/0-20k-in-2-months-heres-tactics-that-worked-b4d49794f6</p>
+</li>
+<li>
+<p>https://hustlers.beehiiv.com/p/david-ai-excel-formula-bot</p>
+</li>
+<li>
+<p>https://www.reddit.com/r/indiehackers/comments/1bnr1a3/indie_hacker_making_40k_mrr_with_an_ai_wrapper_no/</p>
+</li>
+<li>
+<p>https://www.indiehackers.com/post/photo-ai-by-pieter-levels-complete-deep-dive-case-study-0-to-132k-mrr-in-18-months-3a9a2b1579</p>
+</li>
+<li>
+<p>https://www.thesuccessfulprojects.com/how-two-indie-hackers-built-a-successful-micro-saas-senja-io-1m-arr/</p>
+</li>
+<li>
+<p>https://www.indiehackers.com/post/tech/from-failed-app-to-30-app-portfolio-making-22k-mo-in-less-than-a-year-myy3U7K9evxGOVOHti8s</p>
+</li>
+<li>
+<p>https://www.indiehackers.com/post/tech/hitting-30k-mrr-with-an-ai-marketing-product-n59ORJCYjnZC61Q096UL</p>
+</li>
+<li>
+<p>https://appkodes.com/blog/one-person-indie-saas-projects-built-using-ai/</p>
+</li>
+<li>
+<p>https://www.chaodit.com/how-35-indie-hackers-unearthed-lucrative-niches-a-field-guide-to-turning-real-world-pain-points-into-profitable-products</p>
+</li>
+<li>
+<p>https://medium.com/@yumaueno/famous-list-of-indie-hackers-8e6da1620af0</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2025/12/2025-12-30__draft-503481100-01__0-4-mrr" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a><a class="rel" href="s23-1b-retro-arbitrage-liquidating-low-poly-cac.html"><span>10 亿美元复古套利：清算低多边形风格的获客成本</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2025-12-30__draft-503481089-01__zapier-seo-130-50.html">← Zapier 程序化 SEO：用 130 万美元撬动 50 亿估值的增长引擎</a><a href="s23-2025-12-30__draft-503481106-01__saas-0-10k-mrr-sop.html" style="text-align:right">独立开发者 SaaS 赚钱实战指南：从 0 到 $10K MRR 的完整方法论 + SOP + 真实案例 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>⏰别再当AI的「人肉闹钟」了让 AI 自己定时干活的完整指南从此你睡觉，它打工｜附 Cheatsheet + 踩坑清单 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-22T00:34:33+08:00AI / AI原文链接 / Source link">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>⏰别再当AI的「人肉闹钟」了让 AI 自己定时干活的完整指南从此你睡觉，它打工｜附 Cheatsheet + 踩坑清单</h1>
+
+<div class="meta"><time>2026-03-22</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-22T00:34:33+08:00AI / AI原文链接 / Source link</p></div>
+<div class="box"><h2>要点</h2><ul><li>AI Agent自动化调度最佳实践</li><li>Cron表达式国际标准规范</li><li>时区配置踩坑经验总结</li><li>多平台定时任务兼容性测试报告</li><li><a href="https://crontab.guru/" target="_blank" rel="noopener noreferrer">https://crontab.guru/</a> - Cron表达式在线验证工具</li><li><a href="https://tool.lu/crontab/" target="_blank" rel="noopener noreferrer">https://tool.lu/crontab/</a> - 中文Cron计算器</li><li><a href="https://www.bejson.com/othertools/cron/" target="_blank" rel="noopener noreferrer">https://www.bejson.com/othertools/cron/</a> - Quartz Cron生成器</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-03-22T00:34:33+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/e5X6W2G7K5bec3Qtm5L8YQ">原文链接 / Source link</a></p>
+<p>⏰ 别再当AI的「人肉闹钟」了</p>
+<p>让 AI 自己定时干活的完整指南</p>
+<p>从此你睡觉，它打工｜附 Cheatsheet + 踩坑清单</p>
+<p>📌 TL;DR（太长不看版）</p>
+<p>✦ 定时任务就是给AI装个闹钟，到点自动干活</p>
+<p>✦ 三种模式：at（一次性）、every（固定间隔）、cron（复杂规则）</p>
+<p>✦ 时区是最大的坑——永远显式指定时区，否则凌晨4点被AI吵醒</p>
+<p>✦ 隔离运行 vs 主会话：90%情况用隔离，干净又省心</p>
+<p>✦ 文末有 Cron表达式速查表 + 配置检查清单，直接抄作业</p>
+<p>想象一下这个场景：每天早上你还在被窝里挣扎，AI已经把昨晚的行业新闻整理好了，今日待办排好了，竞品动态扒完了——然后乖乖躺在你的消息列表里等你翻牌子。</p>
+<p>这不是科幻，这是定时任务能给你的生活。</p>
+<p>"The best automation is the one you set up once and forget forever."</p>
+<p>「最好的自动化，是配置一次，永远忘记。」</p>
+<p>✦ ✦ ✦</p>
+<p>一 你还在当AI的「人肉闹钟」吗？</p>
+<p>先来做个灵魂拷问：</p>
+<p>你用AI的方式是不是这样的——</p>
+<p>😴 想起来了，打开App问一句</p>
+<p>🤔 等它回完，看一眼</p>
+<p>📱 关掉，继续该干嘛干嘛</p>
+<p>这没毛病，但这只发挥了AI不到10%的功力。</p>
+<p>真正的效率革命是什么？是你压根不用开口，AI自己就把活干了：</p>
+<p>🌅 你睡觉时 → 它在扒行业新闻</p>
+<p>🍜 你吃早饭时 → 它把日报发到你群里了</p>
+<p>☕ 你摸鱼时 → 它把数据备份完了</p>
+<p>🎮 你开会划水时 → 它把竞品分析写好了</p>
+<p>这就是定时任务的核心价值：</p>
+<p><strong>把你从「触发者」变成「收件人」</strong></p>
+<p>说人话就是：你不用叫AI干活，时间到了它自己就干了。</p>
+<p>✦ ✦ ✦</p>
+<p>二 定时任务到底是个啥？</p>
+<p>用大白话说，定时任务的工作原理就三步：</p>
+<p>1 你告诉它「什么时候」干活</p>
+<p>2 你告诉它「干什么活」</p>
+<p>3 时间到了，它自动开工，完事儿给你发结果</p>
+<p>核心特性一览：</p>
+<p><strong>持久化存储</strong> · 配置好的任务不会因为重启丢失</p>
+<p><strong>隔离运行</strong> · 每个任务独立跑，不会污染你的主对话</p>
+<p><strong>三种调度</strong> · 一次性、固定间隔、复杂规则任你选</p>
+<p><strong>灵活投递</strong> · 结果可以发到微信/Telegram/Discord/邮箱</p>
+<p><strong>模型可选</strong> · 简单任务用便宜模型，复杂任务用强模型</p>
+<p><strong>💡 划重点：</strong>定时任务运行在调度引擎内部，不在AI聊天界面里。这意味着——即使你没打开任何App，任务照样准时执行。</p>
+<p>✦ ✦ ✦</p>
+<p>三 三种调度模式：选哪个？</p>
+<p>定时任务一般支持三种调度方式，各有各的适用场景。记住这个口诀：</p>
+<p>"at 一念即至，every 以息为律，cron 以法成网"</p>
+<p>「at只执行一次，every按间隔循环，cron按规则精确控制」</p>
+<p>模式 ① · at — 一次性任务</p>
+<p>就像设个闹钟，响一次就没了。</p>
+<p>📋 典型场景</p>
+<p>✦「1小时后提醒我回复那封邮件」</p>
+<p>✦「周一开会前半小时提醒我准备材料」</p>
+<p>✦「明天下午3点帮我发个消息」</p>
+<p>--at "20m" # 20分钟后执行<br />
+--at "2h" # 2小时后执行<br />
+--at "2026-03-10T09:00:00+08:00" # 指定具体时间</p>
+<p>模式 ② · every — 固定间隔</p>
+<p>像心跳一样，每隔一段时间执行一次。语法比Cron简单得多。</p>
+<p>📋 典型场景</p>
+<p>✦「每30分钟检查一次邮件有没有新消息」</p>
+<p>✦「每4小时看一眼服务器状态」</p>
+<p>✦「每天同步一次数据」</p>
+<p>--every "30m" # 每30分钟<br />
+--every "4h" # 每4小时<br />
+--every "1d" # 每天</p>
+<p>模式 ③ · cron — 标准表达式</p>
+<p>最灵活但也最容易写错的方式。适合复杂的时间规则。</p>
+<p>📋 典型场景</p>
+<p>✦「工作日早上9点整发日报」</p>
+<p>✦「每周一三五下午2点开会提醒」</p>
+<p>✦「每月1号零点做月度总结」</p>
+<p>--cron "0 9 * * 1-5" # 工作日9点<br />
+--cron "0 14 * * 1,3,5" # 周一三五下午2点<br />
+--cron "0 0 1 * *" # 每月1号零点</p>
+<p>🎯 选择指南：一句话搞定</p>
+<p>「就这一次」→ 用 at</p>
+<p>「每隔XX时间」→ 用 every</p>
+<p>「具体几点几分」→ 用 cron</p>
+<p>✦ ✦ ✦</p>
+<p>四 Cron表达式速查表 📋</p>
+<p>Cron表达式格式：<code>分 时 日 月 周</code>（五位版）</p>
+<p>记住这个顺序口诀：「分时日月周，从小到大走」</p>
+<p>🕐 常用表达式直接抄</p>
+<p><code>0 6 * * *</code> · <strong>每天早上6点</strong></p>
+<p><code>30 8 * * 1-5</code> · <strong>工作日8:30</strong></p>
+<p><code>0 */2 * * *</code> · <strong>每2小时整点</strong></p>
+<p><code>0 9 * * 1</code> · <strong>每周一9点</strong></p>
+<p><code>0 0 1 * *</code> · <strong>每月1号零点</strong></p>
+<p><code>*/15 * * * *</code> · <strong>每15分钟</strong>（慎用）</p>
+<p>⚡ 特殊符号速记</p>
+<p><code>*</code> · 任意值（每分钟/每小时/每天...）</p>
+<p><code>,</code> · 列表（<code>0 9,12 * * *</code> = 9点和12点）</p>
+<p><code>-</code> · 范围（<code>1-5</code> = 周一到周五）</p>
+<p><code>/</code> · 步长（<code>*/15</code> = 每15分钟）</p>
+<p>⚠️ 周几的坑（血泪教训）</p>
+<p>国外标准：0=周日，1=周一，6=周六</p>
+<p>有些系统：1=周日，7=周六</p>
+<p>保险起见：用英文缩写 MON/TUE/WED/THU/FRI/SAT/SUN</p>
+<p>✦ ✦ ✦</p>
+<p>五 时区这个天坑，我替你踩过了</p>
+<p>定时任务最大的坑是什么？不是表达式写错，是时区！</p>
+<p>❌ 真实翻车现场</p>
+<p>设置：每天早上8点发日报</p>
+<p>结果：凌晨4点被AI叫醒 💀</p>
+<p>原因：服务器在海外用UTC时区，比北京早8小时</p>
+<p>🔧 解决方案：永远显式指定时区</p>
+<p>--tz "Asia/Shanghai" # 北京时间<br />
+--tz "Asia/Tokyo" # 东京时间<br />
+--tz "America/New_York" # 纽约时间<br />
+--tz "UTC" # 世界标准时</p>
+<p><strong>✅ 黄金法则：</strong>不管服务器在哪，只要你人在中国，永远加上 --tz "Asia/Shanghai"</p>
+<p>🤔 还有一个隐藏的坑：整点漂移</p>
+<p>有些系统为了分散服务器负载，会给整点任务加0-5分钟的随机延迟。</p>
+<p>比如你设置的「每天早上9点整」，实际可能是9:00-9:05之间的某个随机时刻执行。</p>
+<p><strong>💡 应对方案：</strong>如果你的任务对时间精度要求高（比如整点抢购），可以把执行时间设早几分钟，或者关闭随机延迟配置。</p>
+<p>✦ ✦ ✦</p>
+<p>六 隔离运行 vs 主会话：选错会很惨</p>
+<p>这是一个很多人会忽略但非常重要的设计决策。</p>
+<p>推荐 · 隔离运行</p>
+<p>每个定时任务在独立的小房间里跑，不会影响你的主对话。</p>
+<p>✅ 优点</p>
+<p>✦ 主对话保持干净，不会被大量自动化日志淹没</p>
+<p>✦ 任务有独立上下文，不受你之前聊天的影响</p>
+<p>✦ 可以单独指定便宜模型，省💰</p>
+<p>--session isolated # 隔离运行（推荐）</p>
+<p>谨慎 · 主会话</p>
+<p>任务在你的主对话里跑，可以访问你之前聊过的内容。</p>
+<p>⚠️ 适用场景</p>
+<p>✦「提醒我继续昨天没做完的任务」</p>
+<p>✦「基于我们之前讨论的方案，帮我...」</p>
+<p>✦ 任何需要"记住上次聊了什么"的场景</p>
+<p>--session main # 主会话（需要上下文时用）</p>
+<p>💡 经验法则</p>
+<p>90%的情况用隔离运行就够了。只有当任务需要「记住之前聊了什么」时，才考虑主会话。</p>
+<p>✦ ✦ ✦</p>
+<p>七 实战案例：5个场景直接抄</p>
+<p>📰 案例①：每日晨报自动化</p>
+<p>每天早上7点，自动采集科技新闻，生成摘要发到微信群</p>
+<p>--cron "0 7 * * *" --tz "Asia/Shanghai"<br />
+--message "采集今日科技热点并生成早报"</p>
+<p>📊 案例②：竞品监控</p>
+<p>每4小时检查一次竞品网站有没有更新</p>
+<p>--every "4h"<br />
+--message "检查 xxx.com 有无重大更新"</p>
+<p>📅 案例③：工作日站会提醒</p>
+<p>周一到周五早上9:50，提醒准备站会</p>
+<p>--cron "50 9 * * 1-5" --tz "Asia/Shanghai"<br />
+--session main # 用主会话，可以看到昨天的工作进展</p>
+<p>💾 案例④：月度数据备份</p>
+<p>每月1号凌晨2点，自动备份重要数据</p>
+<p>--cron "0 2 1 * *" --tz "Asia/Shanghai"<br />
+--message "执行月度数据备份"</p>
+<p>⏰ 案例⑤：临时提醒</p>
+<p>1小时后提醒我回复老板邮件</p>
+<p>--at "1h"<br />
+--message "提醒：回复老板邮件！"</p>
+<p>✦ ✦ ✦</p>
+<p>八 SOP 配置检查清单 ✅</p>
+<p>每次配置定时任务前，对着这个清单过一遍，避免低级错误：</p>
+<p>📋 配置前检查</p>
+<p>□ 明确了「一次性/固定间隔/复杂规则」选哪个</p>
+<p>□ 时区已显式指定（<code>--tz "Asia/Shanghai"</code>）</p>
+<p>□ 选择了合适的运行方式（隔离 or 主会话）</p>
+<p>□ 任务描述清晰，AI能理解要干啥</p>
+<p>⚙️ Cron表达式检查（用这个模式时）</p>
+<p>□ 格式是「分 时 日 月 周」五位</p>
+<p>□ 周几用英文缩写更保险（MON/TUE/...）</p>
+<p>□ 用在线工具验证过表达式</p>
+<p>□ 没有写成每分钟执行（省钱！）</p>
+<p>🚀 配置后验证</p>
+<p>□ 用命令查看任务是否创建成功</p>
+<p>□ 手动触发一次测试效果</p>
+<p>□ 确认结果能正确发送到指定渠道</p>
+<p>□ 等第一次自动执行后检查日志</p>
+<p>🚨 常见翻车原因排查</p>
+<p>□ 任务没执行？→ 检查时区配置</p>
+<p>□ 执行时间不对？→ 检查Cron表达式顺序</p>
+<p>□ 结果没收到？→ 检查投递渠道配置</p>
+<p>□ 账单爆了？→ 检查是不是写成每分钟执行</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 你准备让AI帮你自动干什么活？</p>
+<p>评论区告诉我，我来帮你想想怎么配置～</p>
+<p>"Don't trigger AI, let time trigger AI."</p>
+<p>「别再唤AI了，让时间唤AI。」</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>AI Agent自动化调度最佳实践</p>
+</li>
+<li>
+<p>Cron表达式国际标准规范</p>
+</li>
+<li>
+<p>时区配置踩坑经验总结</p>
+</li>
+<li>
+<p>多平台定时任务兼容性测试报告</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://crontab.guru/ - Cron表达式在线验证工具</p>
+</li>
+<li>
+<p>https://tool.lu/crontab/ - 中文Cron计算器</p>
+</li>
+<li>
+<p>https://www.bejson.com/othertools/cron/ - Quartz Cron生成器</p>
+</li>
+<li>
+<p>https://trigger.dev/ - 现代化任务调度平台</p>
+</li>
+<li>
+<p>https://help.aliyun.com/zh/ecs/user-guide/cron-expressions - 阿里云Cron表达式文档</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/03/2026-03-22__published-1000002908-01__ai-ai-cheatsheet" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485264.html">← 怎么提升AI的审美 - 所见即所得</a><a href="2247485270.html" style="text-align:right">用 Clarity 看网站 BUG →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

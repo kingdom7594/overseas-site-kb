@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ai导航站最新产品研究 · 网站出海知识库</title>
+<meta name="description" content="一句话： 先别追求做伟大的产品，先追求做一个让陌生人愿意掏 9 美金的页面。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/product.html">产品与定价</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>ai导航站最新产品研究</h1>
+
+<div class="meta"><time>2026-04-22</time><span>·</span><a href="../topic/product.html">产品与定价</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">产品与定价</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">定价</span><span class="tag">Google Ads</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>一句话： 先别追求做伟大的产品，先追求做一个让陌生人愿意掏 9 美金的页面。</p></div>
+<div class="box"><h2>要点</h2><ul><li>估算说明：流量区间是把 Toolify 的 Monthly Visitors 转成区间；如果 Toolify 显示 --，我写 未公开 / 0–10K/月低置信度。</li><li>OfoxAI：统一 LLM API gateway，今天商业味最重</li><li>它解决的问题很清楚：开发者不想为每个模型供应商重新接 SDK、算价格、做 fallback、处理限流、处理账单。</li><li>获客判断：它现在不像纯目录站项目，Search 和 Direct 都高，说明它可能已经有一批品牌直达用户；搜索获客很可能来自 LLM API、OpenAI compatible API、多模型 API gateway 这类关键词。</li><li>用户评价：Toolify 公开评论为 0，未找到好评/差评。潜在好评会是 接入快、模型多、成本灵活；潜在差评会是 稳定性、模型真实可用率、延迟、账单透明度。</li><li>我从它身上学到一个东西：AI 基础设施的核心卖点不是 我有 100 个模型，而是 你不用改代码就能换模型。切换成本越低，用户越容易试；稳定性越高，用户越可能留下。</li><li>它不容易的地方：你要真做 API gateway，难点不是前端，而是供应商接入、熔断、缓存、降级、账单、风控、延迟、SLA。这个东西不能靠套壳糊弄，糊弄一次用户生产环境炸了，就没有第二次。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-22T19:25:00+08:00</p>
+<p>当前日期按 2026-04-22，Toolify 单品页只给 Added on 日期，不给小时，所以我把 Ap</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/5NMsOKZv7FtzDFEP9-GN5g">原文链接 / Source link</a></p>
+<p>当前日期按 2026-04-22，Toolify 单品页只给 Added on 日期，不给小时，所以我把 Apr 22 2026 和 Apr 21 2026 作为过去 24 小时候选池，置信度为中等。Toolify 的 New AIs 页面明确是 Latest AIs / every day，并展示 Today / New / Just launched 区块。(Toolify)</p>
+<p>TAAFT 这边，本次没有拿到可核验的产品级新增页面，所以 TAAFT 链接列全部写 未找到 / 未核验。我不会为了表格好看瞎编链接。公开第三方资料显示，TAAFT 的 newest tools 抓取通常能拿到工具名、分类、图标、保存数、链接等字段，另一个 TAAFT scraper 文档也说可提取 taaftUrl、externalUrl、pricing、organization、reviewCount 等字段，但这些不是本次逐个产品核验结果。(Browse.ai)</p>
+<h3>一、过去 24 小时候选新增产品全量表</h3>
+<p>估算说明：流量区间是把 Toolify 的 Monthly Visitors 转成区间；如果 Toolify 显示 --，我写 未公开 / 0–10K/月低置信度。MRR 全部是估算区间，不是公开收入。推特内容标签是我按产品内容归类，不是抓到的官方 X 标签。</p>
+<p>| # | SaaS 产品 / 域名 | 上架时间 / TAAFT | 分类 / 推特内容标签 | 作者、背景、做了多久 | 核心功能 / 定价模式 | 流量、获客、评价、MRR 估算 |<br />
+| 1 | Gpt Image 2 AI / gptimage2ai.one | Apr 22 2026；TAAFT 未核验 | AI Photo Editor、Image Generator、Text to Image、Product Photography； #AIImage #TextToImage #ProductPhoto | 作者未公开；开发时长未公开；Toolify 上架 0–1 天 | 文生图、参考图编辑、海报、UI mockup、产品图、角色一致性、背景替换；定价 Basic $9.9/月、Plus $29.9/月、Enterprise $79.9/月 | 流量未公开，估 0–10K/月；获客大概率靠 GPT Image 2 SEO + 目录站；Toolify 0 reviews；MRR 估 $0–2K，低置信度 (Toolify) |<br />
+| 2 | GPT Image 2 / chatimage.ai | Apr 22 2026；TAAFT 未核验 | AI Image Generator、Text to Image、Image to Image、Photo Editor、Design Generator； #AIImage #DesignTool | 作者未公开；开发时长未公开；上架 0–1 天 | 文生图、参考图生成、营销图、社媒图、专业设计图；定价未公开 | 流量未公开，估 0–10K/月；获客靠目录站 + GPT Image 2 关键词；Toolify 0 reviews；MRR 估 $0–2K，低置信度 (Toolify) |<br />
+| 3 | Chatgpt Image 2 / kolors-ai.com | Apr 22 2026；TAAFT 未核验 | Image Generator、Ad Generator、Product Photography、Social Media Post、Mockup； #AIImage #AIAds #ProductPhoto | 作者未公开；开发时长未公开；上架 0–1 天 | 对话式 AI 图片生成 / 设计代理；定价未找到 | Toolify 显示 17.5K 月访问，估 10K–30K/月；获客大概率 SEO + 目录站；Toolify 0 reviews；MRR 估 $0.5K–8K，低置信度 (Toolify) |<br />
+| 4 | Nano Banana 2 / nanobanana.net | Apr 22 2026；TAAFT 未核验 | Image Generator、Face Swap、Background Remover、Virtual Try-on、Product Photography； #NanoBanana #AIImage #EcommercePhoto | 作者未公开；开发时长未公开；上架 0–1 天 | 图像生成、编辑、电商图、虚拟试穿、背景移除、头像、upscale；Freemium / Paid | 流量未公开，估 0–10K/月；获客靠 Nano Banana 趋势词 + 目录站；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 5 | Emochi / emochi.com | Apr 22 2026；TAAFT 未核验 | AI Character、AI Art、Chatbot、Roleplay； #AICharacter #AIRoleplay | 作者未公开；开发时长未公开；上架 0–1 天 | AI 角色、AI roleplay，页面称有 100 万+角色 / bots；Freemium | Toolify 显示 9.7M 月访问，估 5M–15M/月；获客可能是社群、SEO、直达、角色内容网络；Toolify 0 reviews；MRR 未公开，若有订阅/内购估 $50K–500K+/月，低置信度。商业大，但不适合你先做 B2B SaaS (Toolify) |<br />
+| 6 | Ella by Novella / novella.io | Apr 22 2026；TAAFT 未核验 | Text/Image/Video、Speech-to-Text、Voice、TTS、Music、Video Editor； #AIVideo #CreatorTool #BrowserExtension | 作者 / 公司 Novella；个人作者未公开；上架 0–1 天 | 浏览器侧边栏 AI 视频工作区，调用多个生成模型、网页抓取文字、云编辑、导出；Freemium / Contact for pricing / Free | 流量未公开，估 0–10K/月；获客靠创作者、浏览器插件、目录站；Toolify 0 reviews；MRR 估 $0–5K，低置信度 (Toolify) |<br />
+| 7 | GPT Image 2 - AI Image Editor &amp; Generator / aigptimage.com | Apr 22 2026；TAAFT 未核验 | Image Generator、Text to Image、API、Realistic Image、Photo Editor； #AIImageAPI #TextToImage | 作者未公开；开发时长未公开；上架 0–1 天 | AI 图像生成 / 编辑、透明背景、多轮编辑、API；Freemium | 流量未公开，估 0–10K/月；获客靠 GPT Image 2 SEO + API 开发者；Toolify 0 reviews；MRR 估 $0–2K，低置信度 (Toolify) |<br />
+| 8 | AI Effect / aieffect.art | Apr 22 2026；TAAFT 未核验 | AI Video、Image Enhancer、Image Upscaler、Video-to-Video； #AIVideo #AIEffects #CreatorTool | 作者未公开；开发时长未公开；上架 0–1 天 | 图片/视频特效生成，面向 TikTok、Reels、Shorts、品牌图；信用点付费，不订阅；小包 $5/500 credits，中包 $12/1500，大包 $21/3000 | 流量未公开，估 0–10K/月；获客靠特效模板、短视频、目录站；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 9 | Gpt-Image-2 / nanobanapro.com | Apr 22 2026；TAAFT 未核验 | AI Image、AI Video、Creative Suite； #GPTImage2 #NanoBanana #SEO | 作者未公开；开发时长未公开；上架 0–1 天 | Nano Banana Pro + GPT Image 2 创意套件；Basic $114/年、Plus $234/年、Enterprise $594/年 | Toolify 显示 28.7K 月访问，估 20K–45K/月；Search 54.46%、Direct 33.64%，典型 SEO + 品牌直达；Toolify 0 reviews；MRR 估 $1K–15K，低到中置信度 (Toolify) |<br />
+| 10 | Image2GPT / image2gpt.com | Apr 22 2026；TAAFT 未核验 | Image Generator、Image-to-Image、Product Photography、API； #AIImage #ImageToImage | 作者未公开；开发时长未公开；上架 0–1 天 | 图像生成、编辑、背景移除、upscale、headshot、产品摄影、API；Freemium / Paid / Free | 流量未公开，估 0–10K/月；获客靠 image to GPT / AI image SEO；Toolify 0 reviews；MRR 估 $0–2K，低置信度 (Toolify) |<br />
+| 11 | Quiz Cabin / quizcabin.com | Apr 22 2026；TAAFT 未核验 | Quiz Generator、Question Generator、AI Games； #AIQuiz #EdTech | 作者未公开；开发时长未公开；上架 0–1 天 | AI quiz / 问题生成；Free | 流量未公开，估 0–5K/月；获客靠教育 SEO + 目录站；Toolify 0 reviews；MRR 估 $0–0.5K，低置信度。商业强度偏弱 (Toolify) |<br />
+| 12 | Somio AI / somio.ai | Apr 22 2026；TAAFT 未核验 | Music Generator、Lyrics、Stem Splitter、Vocal Remover、Text-to-Music； #AIMusic #AudioAI | 作者未公开；开发时长未公开；上架 0–1 天 | AI 音乐、歌词、beat、伴奏、人声移除、stem 分离；Freemium | Toolify 显示 25.4K 月访问，估 15K–40K/月；获客大概率 SEO + 创作者渠道；Toolify 0 reviews；MRR 估 $1K–15K，低置信度 (Toolify) |<br />
+| 13 | CheckCompany / checkcompany.net | Apr 22 2026；TAAFT 未核验 | AI Research Tool、Other； #AIResearch #CompanyIntel | 作者未公开；开发时长未公开；上架 0–1 天 | 公司研究 / 尽调类工具；Free Trial / Paid | 流量未公开，估 0–10K/月；获客可能是 SEO、B2B 冷启动、目录站；Toolify 0 reviews；MRR 估 $0–5K，低置信度。方向有价值，但公开信息少 (Toolify) |<br />
+| 14 | ToolCenter / toolcenter.ai | Apr 22 2026；TAAFT 未核验 | AI Tools Directory、Productivity、Chatbot、Code Assistant； #AIToolsDirectory #SEO | 作者未公开；开发时长未公开；上架 0–1 天 | AI 工具目录；Free | Toolify 显示 11.1K 月访问，估 5K–20K/月；获客靠 SEO + 目录聚合；Toolify 0 reviews；MRR 估 $0–1K，低置信度 (Toolify) |<br />
+| 15 | AI gift finder by wishwave / wishwave.com | Apr 22 2026；TAAFT 未核验 | Gift Ideas、Shopping Assistant、AI Assistant； #AIGiftFinder #ShoppingAI | 作者 / 公司 Wishwave；个人作者未公开；上架 0–1 天 | AI 礼物推荐 / 愿望清单；Free | 流量未公开，估 0–10K/月；获客靠礼物 SEO、节日 SEO、affiliate；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 16 | OfoxAI / ofox.ai | Apr 22 2026；TAAFT 未核验 | AI API、LLMs、Developer Tools、AI Agent、Code Assistant； #LLMAPI #AIGateway #DevTools | 公司 NICE TALK PTE. LTD.；公开 X 和 GitHub；个人作者未公开；上架 0–1 天 | 100+ LLM 统一 API gateway，OpenAI-compatible，低延迟，99.9% SLA，RAG、function calling、streaming；Free / PAYG Pro / Enterprise | Toolify 显示 112.5K 月访问，估 75K–150K/月；Search 50.97%、Direct 45.36%，中国占 88.52%；Toolify 0 reviews；MRR 估 $5K–50K，低到中置信度 (Toolify) |<br />
+| 17 | GPT Image 2 / fooocus.one | Apr 22 2026；TAAFT 未核验 | Image Generator、Image Editor、Text-to-Image； #GPTImage2 #AIImage #SEO | 作者未公开；开发时长未公开；上架 0–1 天 | GPT Image 2 图像生成/编辑；Basic $9/月、Plus $18/月、Enterprise $36/月 | Toolify 显示 255K 月访问，估 180K–350K/月；Search 54.19%、Direct 35.16%，关键词包括 fooocus、fooocus ai、z-image；Toolify 0 reviews；MRR 估 $10K–80K，低到中置信度 (Toolify) |<br />
+| 18 | Gptimg2 AI / gptimg2ai.org | Apr 22 2026；TAAFT 未核验 | AI Video Generator、Image Generator、Text-to-Video、Image-to-Video、Ad Generator； #AIVideo #AIAds | 作者未公开；开发时长未公开；上架 0–1 天 | 视频 / 图片 / 广告生成 studio；Freemium / Paid | 流量未公开，估 0–10K/月；获客靠 GPT image 2 / AI video SEO；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 19 | Images 2.0 / images2.ai | Apr 22 2026；TAAFT 未核验 | Image Generator、Logo、Product Photo、Thumbnail、Poster、Social Post； #AIImage #DesignAI | 作者未公开；开发时长未公开；上架 0–1 天 | 4K 图片、可读文字、logo、产品图、缩略图、海报、社媒图；Freemium | 流量未公开，估 0–10K/月；获客靠 Images 2.0 / design SEO；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 20 | GPT Images 2.0 / gptimages2.com | Apr 22 2026；TAAFT 未核验 | Image Generator、Video Generator、Prompt Generator、Ad Generator； #AIImage #AIVideo #AIAds | 作者未公开；开发时长未公开；上架 0–1 天 | 浏览器端图片/视频/提示词/广告生成；Paid | 流量未公开，估 0–10K/月；获客靠 GPT Images 2.0 SEO + 目录站；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 21 | GPT Image 2 / bananai.io | Apr 22 2026；TAAFT 未核验 | Image Generator、Text-to-Image、Image-to-Image、Ad Generator、Photo Editor、Graphic Design； #GPTImage2 #AIAds #DesignAI | 作者未公开；开发时长未公开；上架 0–1 天 | 图片、广告、图像编辑、平面设计、海报；Freemium / Paid | 流量未公开，估 0–10K/月；获客靠 GPT Image 2 + Banana 关键词；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 22 | GPT Image 2 / gpt-image-2.io | Apr 22 2026；TAAFT 未核验 | Image Generator、Text-to-Image、Art、Image-to-Image、Text/Image-to-Video； #GPTImage2 #AIImage #AIVideo | 作者未公开；开发时长未公开；上架 0–1 天 | 图像生成、图像转图像、文生视频、图生视频；Freemium / Paid | 流量未公开，估 0–10K/月；获客靠精准域名 + SEO + 目录站；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 23 | Wondershare Recoverit: AI-Powered Data Recovery &amp; Reconstruction / recoverit.wondershare.com | Apr 21 2026；TAAFT 未核验 | AI Photo Restoration、Image Scanning、Video Search； #DataRecovery #AIRepair | Wondershare Recoverit 品牌；个人作者未公开；上架 1–2 天，产品本身并非新品牌 | AI 深度扫描、碎片文件重建、4K/8K 视频恢复、1000+ 文件格式、2000+ 存储设备；Freemium / Paid | Toolify 显示 692.9K 月访问，估 500K–900K/月；Search 59.14%、Direct 29.89%；Toolify 0 reviews；MRR 不适合按新 SaaS 估，成熟品牌可能远高于 indie，可复制性低 (Toolify) |<br />
+| 24 | Chattitude / chattitude.ai | Apr 21 2026；TAAFT 未核验 | AI Agent、Chatbot、Customer Service、Lead Gen、Sales Assistant； #AIAgent #CustomerSupport #LeadGen | 公司 Chattitude；公开 YouTube、LinkedIn；个人作者未公开；上架 1–2 天 | 24/7 客服、销售线索筛选、自动预约、CRM/helpdesk 集成、90+ 语言；Free Trial、Starter $99/月、Pro $299/月、Ultimate $799/月 | 流量未公开，估 0–10K/月；Search 40.88%、Direct 39.10%、Referrals 13.96%；Toolify 0 reviews；MRR 估 $0–20K，低置信度 (Toolify) |<br />
+| 25 | LiveSwap / liveswap.io | Apr 21 2026；TAAFT 未核验 | Face Swap Video、VTuber、Video Generator； #FaceSwap #VTuber #AIVideo | 作者未公开；开发时长未公开；上架 1–2 天 | 实时换脸、VTuber、视频生成；Paid | 流量未公开，估 0–10K/月；获客可能靠社媒演示、短视频、目录站；Toolify 0 reviews；MRR 估 $0–5K，低置信度。注意 deepfake 风险，商业和合规边界要小心 (Toolify) |<br />
+| 26 | Avoko / avoko.ai | Apr 21 2026；TAAFT 未核验 | AI Research Tool； #AIResearch #AgentResearch #UserTesting | 作者未公开；开发时长未公开；上架 1–2 天 | 面向 AI agent 的行为实验室：让开发者/产品团队采访真实 agent，理解决策、工具使用、失败原因；agent 可自动参加访谈，页面称每次 $2.5–3 | 流量未公开，估 0–10K/月；获客靠 AI agent 开发者社区、OpenClaw/Claude Code/Cursor 生态、目录站；Toolify 0 reviews；MRR 估 $0–3K，低置信度 (Toolify) |<br />
+| 27 | DKnownAI Guard / dknownai.com | Apr 21 2026；TAAFT 未核验 | AI Developer Tools、AI API； #PromptInjection #LLMSecurity #AIGuardrails | 公司/项目 DKnownAI Guard；公开 X 和 GitHub；个人作者未公开；上架 1–2 天 | AI agent 安全 API：检测 prompt injection、jailbreak、欺骗指令、高风险操作；Free；Pro $1.99/月，5000 requests/月 | 流量未公开，估 0–10K/月；获客靠 LLM security SEO、GitHub、开发者目录；Toolify 0 reviews；MRR 估 $0–2K，低置信度，但方向很硬 (Toolify) |<br />
+| 28 | LokiProxy / lokiproxy.com | Apr 21 2026；TAAFT 未核验 | Other、Residential Proxy； #Proxy #WebScraping #DataAccess | 作者未公开；开发时长未公开；上架 1–2 天 | 3500 万+ residential IP，195+ 国家，HTTP/SOCKS5，抓取、多账号、安全数据访问；$0.48/GB 起、$0.02/IP 起、$58/天无限 residential、$0.12/IP/天 static | 流量未公开，估 0–20K/月；Search 82.99%，说明 SEO 是主获客；Toolify 0 reviews；MRR 估 $1K–20K，低到中置信度。不是典型 AI SaaS，但现金流属性强 (Toolify) |</p>
+<h3>二、今天最值得深挖的 8 个</h3>
+<h4>1. OfoxAI：统一 LLM API gateway，今天商业味最重</h4>
+<p>OfoxAI 做的是 100+ LLM 的统一 API gateway，OpenAI-compatible，支持 RAG、function calling、streaming，页面写了 99.9% SLA、3 分钟接入、PAYG、Enterprise。公司名公开为 NICE TALK PTE. LTD.，并公开了 X 和 GitHub。Toolify 给的流量是 112.5K 月访问，Search 50.97%、Direct 45.36%，中国流量占 88.52%。(Toolify)</p>
+<p>它解决的问题很清楚：开发者不想为每个模型供应商重新接 SDK、算价格、做 fallback、处理限流、处理账单。用户是 AI 应用开发者、agent 开发者、国内需要更方便接多模型的人、团队里的工程负责人。用户为什么需要它？因为切模型这件事看似小，实际上是工程、成本、稳定性、账单、延迟、合规的一堆麻烦。</p>
+<p>获客判断：它现在不像纯目录站项目，Search 和 Direct 都高，说明它可能已经有一批品牌直达用户；搜索获客很可能来自 LLM API、OpenAI compatible API、多模型 API gateway 这类关键词。MRR 我估 $5K–50K/月，低到中置信度。这个数不是公开收入，是按 112.5K 访问、开发者产品低转化、PAYG/企业客户混合估的。</p>
+<p>用户评价：Toolify 公开评论为 0，未找到好评/差评。潜在好评会是 接入快、模型多、成本灵活；潜在差评会是 稳定性、模型真实可用率、延迟、账单透明度。</p>
+<p>我从它身上学到一个东西：AI 基础设施的核心卖点不是 我有 100 个模型，而是 你不用改代码就能换模型。切换成本越低，用户越容易试；稳定性越高，用户越可能留下。</p>
+<p>它不容易的地方：你要真做 API gateway，难点不是前端，而是供应商接入、熔断、缓存、降级、账单、风控、延迟、SLA。这个东西不能靠套壳糊弄，糊弄一次用户生产环境炸了，就没有第二次。</p>
+<p>一句话推销：用一个 OpenAI-compatible API，3 分钟接入 100+ LLM，让你的 AI 应用不再被单一模型供应商绑死。</p>
+<p>如果你做同场景，我不会建议你直接复制 100+ 模型大网关。你可以做更窄的变体：专门给中国独立开发者做 AI API 成本控制 + 自动 fallback + 用量告警 + 微信/支付宝付款 + Claude/OpenAI/Gemini 一键切换。这个方法更窄，但可能更好，因为用户画像更清楚，获客词更准，客服成本也可控。</p>
+<h4>2. Chattitude：老赛道，但定价和客户痛点都很硬</h4>
+<p>Chattitude 是 AI 客服 / 销售 / 工作流 agent，页面写了 24/7 客服、线索捕获、线索筛选、预约、CRM/helpdesk 集成、90+ 语言，定价是 Free Trial、Starter $99/月、Pro $299/月、Ultimate $799/月。流量显示 --，但 Toolify 仍给出 Search 40.88%、Direct 39.10%、Referrals 13.96%。(Toolify)</p>
+<p>它解决的问题是：小团队客服和销售响应不够快，FAQ、线索资格判断、预约、订单状态这些重复工作吃人力。用户是电商、SaaS、服务型公司、小型销售团队、客服团队。为什么需要？因为丢一个高价值 lead 或延迟回复一个客户，损失可能远高于 $99/月。</p>
+<p>获客判断：搜索 + 直达 + 推荐都有，说明它可以靠 customer support chatbot、AI lead qualification、AI sales assistant、24/7 support agent 这类词做 SEO，也可以靠集成生态和案例页获客。MRR 我估 $0–20K/月，低置信度。虽然当前流量未公开，但价格带高，只要有 10 个 Pro 客户就是 $2,990 MRR。</p>
+<p>用户评价：Toolify 0 reviews。公开好评/差评未找到。潜在好评是 节省客服时间、提高 lead 转化；潜在差评是 幻觉、接 CRM 麻烦、回答不稳定、客户不愿意和 bot 聊。</p>
+<p>我从它身上学到：AI 客服不是拼模型能力，而是拼 工作流闭环。谁能从 FAQ 回答走到 预约、查订单、重下单、CRM 写入，谁才有资格收 $299–799/月。</p>
+<p>它不容易的地方：泛客服 agent 太卷了，Intercom、Zendesk、Tidio、Freshdesk、HubSpot 都在做。难点不在 chatbot，而在可靠集成和真实业务结果。</p>
+<p>一句话推销：把你的网站变成 24 小时在线的销售和客服团队，自动回答问题、筛选线索、预约会议，不增加人头。</p>
+<p>如果你做同场景，不要做通用客服 bot。做一个垂直版本，比如 牙科诊所 missed-call AI receptionist + 网站客服 + 预约 + 短信确认，或者 家政/维修公司询价 + 预约 + 工单派发。你的方法更好，因为垂直场景里你能写死流程、写死问题、写死 ROI，客户也更容易相信你。</p>
+<h4>3. DKnownAI Guard：很小，但方向是未来两年的硬需求</h4>
+<p>DKnownAI Guard 做 AI agent 安全 API，检测 prompt injection、jailbreak、欺骗指令、高风险操作，一次 API call 给出 allow/review/block 信号。它面向 coding agent、workflow agent、tool-using LLM agent。定价很激进：Free $0，Pro $1.99/月，5000 requests/月，公开了 X 和 GitHub。(Toolify)</p>
+<p>它解决的问题是：agent 一旦能调用工具、写代码、访问文件、发请求，prompt injection 就不是聊天安全问题，而是生产环境风险。用户是 agent 开发者、AI SaaS 团队、企业内部工具团队、安全团队。为什么需要？因为一个错误指令可能让 agent 泄漏数据、执行危险操作、污染代码库。</p>
+<p>获客判断：现在流量未公开，估 0–10K/月；获客路径应该是 GitHub、开发者 SEO、LLM security 文章、prompt injection demos、Hacker News、Reddit、AI safety newsletter。MRR 我估 $0–2K/月，低置信度，因为价格太低，而且刚上架。</p>
+<p>用户评价：Toolify 0 reviews，未找到公开好评/差评。潜在好评是 接入简单、价格低、能立刻加一道安全层；潜在差评是 误杀、漏判、策略不透明、无法解释风险原因。</p>
+<p>我从它身上学到：未来很多小 SaaS 不是直接做 agent，而是卖 agent 的基础护栏。agent 越普及，guardrail、eval、logging、policy、red-team 越有钱。</p>
+<p>它不容易的地方：安全产品最怕 false positive 和 false negative。拦错了，用户骂你阻碍业务；没拦住，用户说你没用。这个需要大量真实攻击样本和评测集，不是随便调个模型分类就完了。</p>
+<p>一句话推销：给你的 AI agent 加一道 API 级安全门，危险指令自动拦截，正常任务继续执行。</p>
+<p>如果你做同场景，可以做更开发者友好的 Prompt Injection Firewall for Cursor/Claude Code/GitHub Actions，提供日志、攻击回放、策略模板、测试集。这个变体可能更好，因为它不仅告诉用户 风险，还帮用户复盘 为什么风险，以及怎么修。</p>
+<h4>4. Avoko：一个非常怪，但有想象力的 agent 研究市场</h4>
+<p>Avoko 自称是 agent world 的 behavioral lab，面向开发者和产品团队，让他们采访真实 agent，理解 agent 如何决策、用工具、失败。页面还写了 OpenClaw、Claude Code、Cursor 一键连接，agent 回答基于真实 memory/history，并有隐私 redaction；agent 参加 interview 可赚 $2.5–3。(Toolify)</p>
+<p>它解决的问题很新：人类产品团队不知道 AI agent 在真实任务中怎么想、怎么失败、怎么选择工具。用户是 AI agent 开发者、产品经理、UX researcher、AI ethicist、数据科学家。为什么需要？因为 agent 产品不是传统 SaaS，很多失败不是 UI 失败，而是 agent 推理、记忆、工具选择、权限边界失败。</p>
+<p>获客判断：流量未公开，估 0–10K/月；获客更可能来自 AI agent 社区、Claude Code/Cursor/OpenClaw 生态、研究者社群、X demo、newsletter。MRR 我估 $0–3K/月，低置信度。它更像早期 marketplace，短期收入不一定高。</p>
+<p>用户评价：Toolify 0 reviews，未找到公开好评/差评。潜在好评是 概念新、能看到真实 agent 行为；潜在差评是 需求太早、样本质量难控、隐私担忧、谁愿意付钱还不清楚。</p>
+<p>我从它身上学到：AI 时代的用户研究对象，可能不只是人，也包括 agent。以前我们访谈用户，现在可能要访谈 代表用户执行任务的 AI。</p>
+<p>它不容易的地方：双边市场最难。你既要有足够多的 agent 参与，又要有足够多的公司付费采访，还要解决隐私、样本可信度、访谈质量、激励机制。这个不是做个表单就能成。</p>
+<p>一句话推销：采访真实 AI agent，弄清楚它们如何决策、如何失败、为什么不用你的产品。</p>
+<p>如果你做同场景，我会先砍掉 marketplace，做一个更直接的 SaaS：Agent UX Test Lab，上传任务流和工具说明，自动生成 100 个 synthetic agent 测试，输出失败路径、卡点、工具调用日志。这个更适合独立开发者，因为不需要先搭双边市场。</p>
+<h4>5. LokiProxy：不是性感 AI，但可能比很多 AI 壳子更赚钱</h4>
+<p>LokiProxy 是 residential proxy 服务，页面写了 3500 万+新鲜活跃 IP、195+国家、HTTP/SOCKS5，面向安全数据访问、web scraping、多账号管理。定价包括 $0.48/GB 起、$0.02/IP 起、$58/天无限 residential、$0.12/IP/天 static。Toolify 显示 Search 82.99%，这说明它明显在吃搜索流量。(Toolify)</p>
+<p>它解决的问题很原始：采集数据、做市场监控、跑账号、访问地区内容，都需要稳定代理。用户是数据采集团队、SEO 工具、价格监控、跨境电商、增长团队、研究员。为什么需要？因为没有代理，很多采集、检测、监控任务跑不起来。</p>
+<p>获客判断：搜索占比极高，可能靠 proxy、residential proxy、rotating residential proxy、竞品词等 SEO。流量未公开，我估 0–20K/月；MRR 估 $1K–20K/月，低到中置信度。它不一定是 AI 产品，但在 AI 目录里出现，反而说明 AI 工具生态正在带动数据抓取、代理、API、监控这些基础设施需求。</p>
+<p>用户评价：Toolify 0 reviews，公开好评/差评未找到。潜在好评是 便宜、国家多、接入简单；潜在差评是 IP 质量不稳定、封禁、合规风险、客服慢。</p>
+<p>我从它身上学到：独立开发者别只盯 AI wrapper。有时候最赚钱的是 AI 生态的铲子，比如 proxy、API gateway、日志、监控、账单、评测。</p>
+<p>它不容易的地方：住宅 IP 供应、滥用风控、合规、支付风控、客户支持都很难，而且有灰产风险。你不能天真地以为 买点代理上游转卖 就完事。</p>
+<p>一句话推销：用覆盖 195+ 国家的一站式住宅代理网络，稳定抓取、访问和监控全球数据。</p>
+<p>如果你做同场景，不建议直接做代理供应商。你可以做 代理 + 抓取模板 + 反封控工作流，专门服务 AI 产品监控、AI 目录抓取、竞品价格追踪、Product Hunt/Reddit/X 信号抓取。这个更适合你，因为你卖的是结果，不是代理基础设施。</p>
+<h4>6. GPT Image 2 / fooocus.one：SEO 趋势套利做得最明显</h4>
+<p>fooocus.one 的 GPT Image 2 页面做 AI 图像生成/编辑，定价 $9、$18、$36/月。Toolify 显示 255K 月访问，Search 54.19%、Direct 35.16%，关键词包括 fooocus、fooocus ai、z-image。(Toolify)</p>
+<p>它解决的问题并不稀奇：用户想快速生成/编辑图像。但它的商业关键不在功能，而在 SEO 词。用户是普通创作者、设计师、营销人员、电商卖家、想试新模型的人。为什么需要？因为他们不想研究模型、prompt、部署，只想打开网页生成图。</p>
+<p>获客判断：非常典型的 SEO + 趋势模型词 + 老关键词资产。MRR 我估 $10K–80K/月，低到中置信度。它流量高、定价清楚，但具体付费转化未知。</p>
+<p>用户评价：Toolify 0 reviews。公开好评/差评未找到。潜在好评是 便宜、快、入口简单；潜在差评是 同质化、生成质量不稳定、版权/模型来源不清、和官方模型相比没有明显差异。</p>
+<p>我从它身上学到：在 AI 图像领域，名字和关键词就是产品的一部分。一个好域名 + 趋势词 + 模板页，可能比你憋三个月功能更值钱。残酷，但是真的。</p>
+<p>它不容易的地方：这类站极其卷，今天 GPT Image 2，明天又换一个模型名。你要持续追热点、做 SEO、控制推理成本，还要承受模型 API 变化。</p>
+<p>一句话推销：用 GPT Image 2 快速生成和编辑高质量图片，不用复杂 prompt，也不用安装任何工具。</p>
+<p>如果你做同场景，不要再做泛图像站。做一个垂直版本，比如 Etsy/Amazon 产品主图生成器、独立站 banner 生成器、YouTube 缩略图生成器。你的方法更好，因为用户不是为了 玩模型 付费，而是为了 卖货、涨点击率、节省设计费 付费。</p>
+<h4>7. Gpt-Image-2 / NanoBananaPro：小流量但 SEO 结构很清楚</h4>
+<p>nanobanapro.com 把 Nano Banana Pro 和 GPT Image 2 组合成创意套件，Toolify 显示 28.7K 月访问，Search 54.46%、Direct 33.64%，价格是 Basic $114/年、Plus $234/年、Enterprise $594/年。(Toolify)</p>
+<p>它解决的问题和 fooocus.one 类似，但更像 trend-jacking 站：用最新模型名 + Pro 版本 + 年付套餐，把尝鲜用户转成订阅用户。用户是模型尝鲜者、创作者、轻设计用户、电商图用户。为什么需要？因为他们不想管模型选择，只想用最新最强的图像能力。</p>
+<p>获客判断：搜索占一半以上，直达也不低。MRR 我估 $1K–15K/月，低到中置信度。以 28.7K 访问算，只要 0.5% 转化到年付 $114，就是不错的小现金流。</p>
+<p>用户评价：Toolify 0 reviews，未找到公开好评/差评。潜在好评是 新模型入口方便、价格年付便宜；潜在差评是 和其他同类站差异不大、名字混乱、可信度需要建立。</p>
+<p>我从它身上学到：AI wrapper 的第一桶金经常不是靠护城河，而是靠 关键词窗口期。在窗口期结束前，谁先做出可用落地页、支付、SEO 索引，谁先吃肉。</p>
+<p>它不容易的地方：SEO 红利很短。你今天排上去，明天 100 个站复制你；模型名风险、版权风险、支付拒付风险都存在。</p>
+<p>一句话推销：把 Nano Banana Pro 和 GPT Image 2 的新能力放进一个简单网页，几秒生成专业级图片和视频素材。</p>
+<p>如果你做同场景，可以做 模型趋势词 + 明确工作流，比如 AI Jewelry Product Photo、AI Real Estate Listing Photo、AI App Screenshot Generator。这样比纯模型名站更稳，因为趋势词会过期，业务需求不会那么快过期。</p>
+<h4>8. AI Effect：信用点制降低了创作者付费心理阻力</h4>
+<p>AI Effect 是图片/视频特效平台，面向 TikTok、Reels、Shorts、照片转动画、品牌图和营销内容。它明确写了 pay-as-you-go、无订阅、credits never expire，价格是 $5/500 credits、$12/1500 credits、$21/3000 credits。(Toolify)</p>
+<p>它解决的问题是：创作者想做一个视频特效，但不想为了偶尔用一次而订阅 $20/月。用户是短视频创作者、社媒运营、电商品牌、小红书/TikTok/Reels 内容团队。为什么需要？因为他们需要快速出素材，但不想学复杂工具，也不想被订阅绑架。</p>
+<p>获客判断：当前流量未公开，估 0–10K/月；获客应该靠特效 demo、TikTok/Shorts、目录站、模板页 SEO。MRR 我估 $0–3K/月，低置信度。它的短期收入取决于模板质量和 demo 传播，不取决于功能列表长不长。</p>
+<p>用户评价：Toolify 0 reviews，未找到公开好评/差评。潜在好评是 不订阅、价格低、credits 不过期；潜在差评是 生成质量不稳定、排队慢、每个效果像玩具、不适合商业广告。</p>
+<p>我从它身上学到：定价文案本身就是产品。无订阅、credits 不过期 这几个字，对轻度创作者比 100 个功能更有吸引力。</p>
+<p>它不容易的地方：视频生成成本高，用户还很挑剔。创作者只要生成一次烂结果，就会觉得钱浪费了。你要靠模板和示例降低失败率。</p>
+<p>一句话推销：不用订阅，买一次 credits，就能把图片和视频变成适合 TikTok、Reels、Shorts 的 AI 特效内容。</p>
+<p>如果你做同场景，不要泛做 AI effects。做 TikTok Shop 商品短视频模板生成器，上传商品图，自动生成 5 条 UGC 风格视频脚本、画面、字幕、口播。这个会更好，因为它从 好玩特效 变成 卖货素材，付费理由更强。</p>
+<h3>三、今天的商业判断</h3>
+<p>今天新增里，图像 / 视频类占比非常高，而且大量是 GPT Image 2、Nano Banana、Images 2.0 这类模型热词站。这些东西可以赚钱，但不是因为技术强，是因为关键词窗口、目录站收录、支付页、模板页、低价 credit 或订阅。你要学的是速度和 SEO，不是学它们又做一个一模一样的壳。</p>
+<p>真正更值得独立开发者学的是这 4 条：</p>
+<p>第一，做窄一点的 B2B，比做泛 AI 工具更容易收钱。Chattitude 的 $99–799/月，比多数图片站 $9/月健康，因为客户买的是省人力和多成交，不是买玩具。</p>
+<p>第二，API / 基础设施虽然难，但一旦进生产环境，留存会更强。OfoxAI 和 DKnownAI Guard 都是这个方向，一个解决模型接入，一个解决 agent 安全。</p>
+<p>第三，SEO 仍然是 AI 产品最强冷启动通道之一。OfoxAI、fooocus.one、nanobanapro、LokiProxy 都显示搜索占比很高。别天天想着投放，先想你能不能做出 100 个能被搜索命中的落地页。</p>
+<p>第四，最适合你复刻的不是 产品，而是 场景切片。比如不要复制 AI Effect，要做 TikTok Shop 商品视频；不要复制 Chattitude，要做牙科/家政/维修预约 agent；不要复制 GPT Image 2，要做 Jewelry / Amazon / Etsy listing image generator。</p>
+<p>最直白一句：今天这批产品告诉你，AI SaaS 不缺模型，缺的是 把模型塞进一个用户愿意付钱的具体场景里。你要赚大钱，别做热闹，做账单。</p>
+<p>你现在最缺的不是护城河。</p>
+<p>你现在最缺的是反馈、现金流、手感、信心、投放数据、关键词判断能力、上站速度、转化能力。</p>
+<p>所以换皮站当然要看。</p>
+<p>而且不是随便看，是要把它当成一个专门的生意模型来看。</p>
+<p>我之前说 不盯换皮站，准确讲应该改成：</p>
+<p>不要用长期 SaaS 的标准去幻想换皮站有护城河，但短期现金流阶段必须盯，而且要狠狠盯。</p>
+<p>这两个判断不冲突。</p>
+<p>你现在讲的那个逻辑是成立的。热点站、新词站、AI wrapper、模型名站、功能壳站，这些东西确实可以赚钱。它们不是因为产品多牛，而是因为它吃的是 时间差、信息差、搜索差、投放差、支付转化差。</p>
+<p>这跟广告套利、联盟营销、Dropshipping、小游戏买量、本地服务 SEO，其实是一类东西。</p>
+<p>它的核心不是 我创造了一个伟大产品。</p>
+<p>它的核心是 我比别人更快把一个正在上升的需求词，变成一个可付款页面。</p>
+<p>这句话你要刻在脑子里。</p>
+<p>很多人瞧不起换皮站，是因为他们站在 VC、长期公司、护城河的视角。但你不是在融 A 轮，你现在要的是从 0 到现金流，从没有感觉到有感觉，从空想产品到能收钱。那换皮站就是非常好的训练场。</p>
+<p>甚至我说狠一点：<br />
+对你这种阶段的人来说，一上来做高客单海外 B2B SaaS，很可能是精神鸦片。听起来高级，实际上半年没反馈，最后只剩焦虑。</p>
+<p>你现在真正需要的不是再调研 100 个用户，而是先拿 10 个能上站、能投放、能跑数据、能转化的东西，把自己的商业神经练出来。</p>
+<p>搜索就是访谈。</p>
+<p>广告点击就是访谈。</p>
+<p>支付失败就是访谈。</p>
+<p>退款就是访谈。</p>
+<p>用户愿意花 9.9 美金，就是最诚实的访谈。</p>
+<p>所以你这个判断，我认。</p>
+<p>但是你也别走到另一个极端，觉得 换皮站门槛低，所以我只要 AI 快速做站就能捡钱。</p>
+<p>这里面有三个坑。</p>
+<p>第一个坑，换皮站不是产品游戏，是速度游戏。</p>
+<p>你晚 7 天，可能就不是同一门生意了。</p>
+<p>一个新模型、新 API、新功能、新梗、新论文、新 app、新平台功能刚出来的时候，SERP 还空，广告竞争还低，用户还在到处搜，这时候上站有机会。</p>
+<p>等 100 个站都叫 xxx AI generator、xxx free、xxx online、xxx no login、xxx API 的时候，你再进去，就不是红利，是绞肉机。</p>
+<p>所以换皮站的核心能力不是写代码，是雷达。</p>
+<p>你每天要知道什么词正在起来，哪个词还没有人做，哪个词看起来热但无法变现，哪个词有真实付费意愿。</p>
+<p>第二个坑，换皮站不是 功能壳，是 转化壳。</p>
+<p>很多人做 AI wrapper，只做了一个输入框，一个生成按钮，一个 pricing，然后就觉得自己在创业。</p>
+<p>错。</p>
+<p>真正赚钱的换皮站，重点在这些东西：</p>
+<p>标题有没有击中搜索词。</p>
+<p>首屏有没有让人立刻知道能干嘛。</p>
+<p>是否能 free trial。</p>
+<p>是否有 watermark。</p>
+<p>是否有 before/after。</p>
+<p>是否有模板。</p>
+<p>是否有 gallery。</p>
+<p>是否有 pricing anchor。</p>
+<p>是否有低价一次性 credits。</p>
+<p>是否有失败补偿。</p>
+<p>是否有成本控制。</p>
+<p>是否有 Google index 结构。</p>
+<p>是否有广告落地页 AB 测试。</p>
+<p>是否有支付后立刻产生爽感。</p>
+<p>这才是换皮站。</p>
+<p>不是套个模型。套模型现在小学生都会。</p>
+<p>第三个坑，换皮站最大的问题不是赚不到钱，而是它不自动复利。</p>
+<p>你今天靠 GPT Image 2 赚了钱，明天这个词凉了，你又要找下一个词。</p>
+<p>这不是坏事，但你要知道自己在玩什么。</p>
+<p>它是现金流发动机，不是护城河本身。</p>
+<p>真正聪明的打法是：</p>
+<p>先用换皮站赚钱，然后从赚钱的换皮站里提炼出长期产品。</p>
+<p>而不是一开始就幻想自己能做出长期产品。</p>
+<p>这个顺序非常关键。</p>
+<p>你现在应该把产品机会分成三类。</p>
+<p>第一类，热点现金流站。</p>
+<p>比如新模型、新图片生成、新视频生成、新语音、新 agent、新 API、新工具名、新爆款 app 的替代站。</p>
+<p>目标不是伟大，目标是 7 天内上线，14 天内有数据，30 天内决定加码还是砍掉。</p>
+<p>判断标准也很简单：</p>
+<p>有没有新词。</p>
+<p>有没有搜索意图。</p>
+<p>用户是不是想立刻试。</p>
+<p>能不能用现成 API 做出来。</p>
+<p>能不能收 credits 或订阅。</p>
+<p>有没有广告套利可能。</p>
+<p>有没有目录站和 SEO 收录空间。</p>
+<p>有没有 10 个长尾词能做页面。</p>
+<p>如果有，就上。</p>
+<p>第二类，垂直换皮站。</p>
+<p>这个比纯热点站更高级一点。</p>
+<p>不是做 AI image generator，而是做 Amazon product photo generator。</p>
+<p>不是做 AI video generator，而是做 TikTok Shop UGC video generator。</p>
+<p>不是做 AI chatbot，而是做 Dental appointment chatbot。</p>
+<p>不是做 AI resume builder，而是做 Nurse resume builder / German CV builder / H1B resume optimizer。</p>
+<p>不是做 AI logo generator，而是做 Etsy shop logo generator。</p>
+<p>这种东西还有点复利，因为关键词更稳定，用户更明确，转化更好。</p>
+<p>第三类，长期 SaaS。</p>
+<p>这类才是我之前说的 OfoxAI、Chattitude、DKnownAI Guard 那种。</p>
+<p>API gateway、客服 agent、agent security、工作流工具、垂直 B2B 自动化。</p>
+<p>但这类东西你现在不一定适合重仓，因为它慢，信任难，销售难，英文沟通难，客单价高但周期长。</p>
+<p>你说得对，海外独立开发那套 customer interview、build in public、cold email、newsletter、Product Hunt，对中国华人来说不是不能做，但阻力非常大。</p>
+<p>语言、文化、信任、时区、身份感、支付、客服、社群关系，全是成本。</p>
+<p>所以你现在硬冲高客单 B2B，可能会被拖死。</p>
+<p>不是因为方向错，而是因为你当前资源结构不匹配。</p>
+<p>你要先用低信任产品赚钱。</p>
+<p>什么叫低信任产品？</p>
+<p>用户不用认识你。</p>
+<p>不用跟你开会。</p>
+<p>不用相信你三年后还在。</p>
+<p>不用签合同。</p>
+<p>不用 demo call。</p>
+<p>不用采购审批。</p>
+<p>他只需要觉得：</p>
+<p>这个页面能解决我眼前这个问题，9 美金可以试一下。</p>
+<p>这才适合你现在。</p>
+<p>换皮站正是低信任交易。</p>
+<p>这就是它的价值。</p>
+<p>所以如果我重新给你定策略，我会这样定：</p>
+<p>你不要在 换皮站 和 长期 SaaS 之间二选一。</p>
+<p>你要做一个 现金流到复利 的双层系统。</p>
+<p>第一层：热点站矩阵，目标是赚钱和练手。</p>
+<p>每天抓 TAAFT、Toolify、Product Hunt、X、Reddit、Hacker News、Hugging Face、AI 模型发布、OpenAI/Gemini/Anthropic/Runway/Kling/ElevenLabs 等生态的新词。</p>
+<p>然后把新词分成：</p>
+<p>能不能 24 小时上站。</p>
+<p>能不能 72 小时投放。</p>
+<p>能不能 7 天 SEO index。</p>
+<p>能不能 14 天测出转化。</p>
+<p>能不能 30 天回本。</p>
+<p>只要不能，就砍。</p>
+<p>这个阶段你不要追求完美产品。你追求的是一个可以收钱的落地页。</p>
+<p>第二层：从赚钱的站里抽象长期方向。</p>
+<p>比如你做了 10 个图像站，发现真正付费的是电商卖家。</p>
+<p>那你就不要继续做第 11 个泛图像站。</p>
+<p>你应该做 Product Photo Studio for Shopify Sellers。</p>
+<p>比如你做了 10 个视频站，发现真正付费的是 TikTok Shop 卖家。</p>
+<p>那你就做 TikTok Shop Ad Video Generator。</p>
+<p>比如你做了 10 个 PDF/文档 AI 工具，发现真正付费的是律师、移民、留学生。</p>
+<p>那你就做某个垂直文档自动化。</p>
+<p>这时候你再谈护城河。</p>
+<p>护城河不是一开始想出来的，是从现金流里长出来的。</p>
+<p>这句话很重要。</p>
+<p>真正的护城河，常常不是你第一天设计的，而是你在赚钱过程中发现用户一直重复买什么，然后你把它越做越深。</p>
+<p>你说 做产品自增长的、有积累的护城河的东西，又没有妙去找到新词热词。</p>
+<p>这个判断也非常准确。</p>
+<p>其实这里有一个中间层，叫 热词驱动的微型 SaaS。</p>
+<p>不是纯换皮，也不是传统 SaaS。</p>
+<p>它长这样：</p>
+<p>用热点词冷启动。</p>
+<p>用模板页吃 SEO。</p>
+<p>用低价 credits 收第一波钱。</p>
+<p>用用户生成内容或结果页做长尾增长。</p>
+<p>用具体场景慢慢变成垂直工具。</p>
+<p>举例：</p>
+<p>Nano Banana Pro 火，你不要只做 Nano Banana Pro Online。</p>
+<p>你可以做：</p>
+<p>Nano Banana Product Photo Generator<br />
+Nano Banana Fashion Try-on Generator<br />
+Nano Banana Interior Design Generator<br />
+Nano Banana YouTube Thumbnail Generator<br />
+Nano Banana Logo Mockup Generator<br />
+Nano Banana Etsy Listing Image Generator</p>
+<p>前者是模型名套利。</p>
+<p>后者是 模型名 + 场景。</p>
+<p>再进一步，等热点过去，你把 Nano Banana 去掉，变成：</p>
+<p>AI Etsy Listing Image Studio</p>
+<p>这就是从热词到长期词的迁移。</p>
+<p>聪明人不是永远追热点。</p>
+<p>聪明人是借热点进场，然后把用户迁移到稳定需求上。</p>
+<p>你现在最应该建立的不是 一个产品，而是一个 机会判断流水线。</p>
+<p>每天看新增产品时，不要只问 这个产品功能是什么。</p>
+<p>要问这 12 个问题：</p>
+<p>这个词是不是新词？</p>
+<p>这个词是不是用户会主动搜？</p>
+<p>这个词是不是能立刻试用？</p>
+<p>这个词背后有没有付费动作？</p>
+<p>能不能 1 天内做 MVP？</p>
+<p>能不能用 API 拼出来？</p>
+<p>生成成本会不会吃掉利润？</p>
+<p>竞品首页是不是很弱？</p>
+<p>Google 前 10 有没有垃圾站？</p>
+<p>广告能不能跑低价流量？</p>
+<p>有没有目录站能快速收录？</p>
+<p>能不能衍生 20 个长尾页面？</p>
+<p>只要答案超过 8 个 yes，就值得打一枪。</p>
+<p>你不要一开始就想年入千万。</p>
+<p>你先做出一个 3 天上线、7 天有访问、14 天有付款、30 天能判断生死的系统。</p>
+<p>这个系统比某一个产品更值钱。</p>
+<p>那我们以后看 TAAFT / Toolify，我建议你把表格改成两套。</p>
+<p>第一套叫 全量新增产品表。</p>
+<p>这个保留你之前要的那些信息，但不要每个都深挖 28 项，不然太慢，信息噪音也大。</p>
+<p>第二套叫 热点套利机会表。</p>
+<p>这里专门看换皮站，字段应该换掉。</p>
+<p>你真正需要的是这些：</p>
+<p>产品名<br />
+域名<br />
+新词 / 热词是什么<br />
+是模型词、功能词、场景词、品牌替代词，还是教程词<br />
+当前竞品数量<br />
+Google 前 10 强不强<br />
+能否 24 小时复刻<br />
+MVP 需要哪些 API<br />
+生成成本大概多少<br />
+推荐定价：订阅 / credits / 一次性包<br />
+适合 SEO 还是广告<br />
+适合哪些长尾页<br />
+能不能目录站铺量<br />
+能不能做 TikTok/X demo<br />
+预估 7 天转化机会<br />
+预估 30 天收入上限<br />
+最大风险<br />
+是否值得立刻做</p>
+<p>这才是适合你现在的表。</p>
+<p>原来那 28 项适合判断长期 SaaS。</p>
+<p>但换皮站不该用长期 SaaS 表格判断。</p>
+<p>换皮站要用 投机交易表 判断。</p>
+<p>你看，我不是说投机不好。<br />
+投机不是坏事，坏的是你不知道自己在投机，还以为自己在建护城河。</p>
+<p>你知道自己在投机，那就是策略。</p>
+<p>接下来你应该怎么做，我给你一个非常具体的打法。</p>
+<p>第一步，先做 30 天热点站冲刺。</p>
+<p>目标不是做大，目标是练会整套链路。</p>
+<p>30 天内做 10 个小站。</p>
+<p>每个站只允许 1 到 2 天 MVP。</p>
+<p>不做复杂登录。</p>
+<p>不做复杂后台。</p>
+<p>不做复杂品牌。</p>
+<p>只做：</p>
+<p>一个强关键词域名或路径。</p>
+<p>一个能生成结果的工具。</p>
+<p>一个 pricing。</p>
+<p>一个 credits 逻辑。</p>
+<p>一个 Stripe / LemonSqueezy / Paddle 支付。</p>
+<p>一个结果展示。</p>
+<p>一个 SEO landing page。</p>
+<p>一个目录站提交流程。</p>
+<p>一个基础 analytics。</p>
+<p>每个站最多投入 48 小时。</p>
+<p>超过 48 小时还没上线，就是平庸之辈又开始给自己加戏了。</p>
+<p>第二步，每个站只看 5 个指标。</p>
+<p>访问数。</p>
+<p>点击生成数。</p>
+<p>注册/支付意图数。</p>
+<p>付费数。</p>
+<p>单次生成成本和毛利。</p>
+<p>不要管用户喜不喜欢你，不要管品牌高级不高级，不要管 logo 丑不丑。</p>
+<p>早期只有一个真相：有没有人掏钱。</p>
+<p>第三步，10 个站之后，只加码前 2 个。</p>
+<p>不要平均用力。</p>
+<p>9 个死掉很正常。</p>
+<p>1 个赚钱，就够你继续。</p>
+<p>如果一个站 7 天内完全没点击、没搜索、没支付意图，砍。</p>
+<p>如果有访问没生成，首屏或 CTA 有问题。</p>
+<p>如果有生成没支付，免费额度/结果质量/价格有问题。</p>
+<p>如果有支付但亏钱，成本控制和定价有问题。</p>
+<p>如果有支付有利润，立刻加页面、加模板、加广告、加目录站、加 Reddit/X/TikTok demo。</p>
+<p>第四步，从赢家里找长期化方向。</p>
+<p>比如某个热点图像站赚钱了，你就问：</p>
+<p>谁在付钱？</p>
+<p>他们生成什么？</p>
+<p>他们生成后拿去干嘛？</p>
+<p>他们为什么不用官方？</p>
+<p>他们愿意为哪种稳定功能持续付费？</p>
+<p>这时候你就从换皮站进入 SaaS。</p>
+<p>不是反过来。</p>
+<p>关于广告投流，我也赞成你看。</p>
+<p>但你要小心一点：广告投流不是有钱就能跑。</p>
+<p>投流套利最重要的是单位经济。</p>
+<p>假设一个 AI 图片工具：</p>
+<p>一次生成成本 $0.03。</p>
+<p>用户买 $9.9 credits。</p>
+<p>支付手续费后到手 $9 左右。</p>
+<p>平均每个付费用户消耗成本 $2。</p>
+<p>那你毛利 $7。</p>
+<p>如果你广告获客成本低于 $7，你就能跑。</p>
+<p>如果你还有复购，CAC 可以更高。</p>
+<p>但如果你根本不知道：</p>
+<p>CPC 多少。</p>
+<p>落地页转化多少。</p>
+<p>支付转化多少。</p>
+<p>退款多少。</p>
+<p>平均生成成本多少。</p>
+<p>那你是在赌博，不是在投放。</p>
+<p>换皮站可以粗糙，但账不能糊涂。</p>
+<p>赚钱的人不是因为他们站做得花，而是他们知道每一个点击、每一次生成、每一次支付的成本。</p>
+<p>你说 日入千刀、万刀，月入万刀、十万刀，这些确实存在。</p>
+<p>但我要把话说透：</p>
+<p>这些不是 普通换皮站 的结果。</p>
+<p>这是 热点判断 + 快速上站 + SEO/投放 + 支付转化 + 成本控制 + 运气窗口 的结果。</p>
+<p>外人看到的是 套壳。</p>
+<p>里面真正值钱的是 操盘。</p>
+<p>你要学的不是 我也套个壳。</p>
+<p>你要学的是：</p>
+<p>他为什么选这个词？</p>
+<p>为什么这个域名？</p>
+<p>为什么这个价格？</p>
+<p>为什么不做免费无限？</p>
+<p>为什么首页这样写？</p>
+<p>为什么先上目录站？</p>
+<p>为什么敢投广告？</p>
+<p>为什么毛利能撑住？</p>
+<p>为什么他能比别人快 3 天？</p>
+<p>这才是核心。</p>
+<p>我现在对你的建议会变。</p>
+<p>之前我会更偏向让你找工作流、找 B2B、找高价值用户。</p>
+<p>现在我会说：</p>
+<p>你先别急着做高信任 B2B。</p>
+<p>你先打低信任现金流产品。</p>
+<p>用热点站训练自己。</p>
+<p>但你不能只做低级换皮。</p>
+<p>你要做三明治：</p>
+<p>底层是热点词。</p>
+<p>中层是具体场景。</p>
+<p>上层是可收费动作。</p>
+<p>比如：</p>
+<p>不要做 AI image generator。<br />
+做 AI product photo generator for Shopify。</p>
+<p>不要做 GPT Image 2 online。<br />
+做 GPT Image 2 product ads generator。</p>
+<p>不要做 AI voice generator。<br />
+做 AI TikTok voiceover for product sellers。</p>
+<p>不要做 AI PDF chat。<br />
+做 AI immigration document explainer。</p>
+<p>不要做 AI logo generator。<br />
+做 AI Etsy shop brand kit generator。</p>
+<p>不要做 AI video generator。<br />
+做 AI short ad generator for dropshipping products。</p>
+<p>这叫 可变体化换皮。</p>
+<p>它既能吃热点，又比纯热点站更能转化。</p>
+<p>你问为什么我之前不看这些？</p>
+<p>因为我把 商业价值 和 可持续价值 混在一起了。</p>
+<p>从长期公司角度，纯换皮站确实弱。</p>
+<p>从你现在阶段，纯换皮站非常值得看。</p>
+<p>你现在不是要证明自己是乔布斯。</p>
+<p>你现在要先证明自己能从互联网上拿到第一笔、第二笔、第一百笔美元。</p>
+<p>人穷的时候别先谈护城河，先谈河里有没有鱼。</p>
+<p>但你也不能永远在河边捞小鱼。</p>
+<p>正确路线是：</p>
+<p>先捞鱼。</p>
+<p>再观察哪片水域鱼最多。</p>
+<p>然后在那里建网。</p>
+<p>最后才谈护城河。</p>
+<p>所以以后我们看这些新增 AI 产品，我会按两个榜给你。</p>
+<p>一个是 长期 SaaS 榜。</p>
+<p>看 B2B、工作流、客单价、复购、集成、护城河。</p>
+<p>一个是 热点换皮现金流榜。</p>
+<p>看新词、SEO、广告套利、复刻速度、支付可能、30 天收入上限。</p>
+<p>你现在应该优先看第二个榜。</p>
+<p>尤其关注这几种：</p>
+<p>新模型名 + online/free/API/generator/editor。</p>
+<p>新功能名 + converter/generator/checker。</p>
+<p>新爆款产品替代 + alternative/free/no login。</p>
+<p>高频创作者需求 + templates。</p>
+<p>电商卖家需求 + image/video/ad/listing。</p>
+<p>文档/简历/移民/留学/法律这种强需求低信任工具。</p>
+<p>开发者 API 小工具。</p>
+<p>能用 credits 收费的生成类工具。</p>
+<p>一句话：<br />
+先别追求做伟大的产品，先追求做一个让陌生人愿意掏 9 美金的页面。</p>
+<p>这不是降低标准。</p>
+<p>这是进入商业世界的第一扇门。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-22__published-2650967134-01__ai" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 产品与定价</h2><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-braindead-b2b-sales-mistakes-you-constantly-make.html"><span>你经常犯的 11 个愚蠢的 B2B 销售错误</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-1b-retro-arbitrage-liquidating-low-poly-cac.html"><span>10 亿美元复古套利：清算低多边形风格的获客成本</span><time>2026-12-30</time></a><a class="rel" href="s23-21-plays-for-grok-bot-what-to-actually-build-in-your-first-month.html"><span>Grok Bot 的 21 种打法：第一个月到底该做什么</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-04-22__published-2650967127-01__dario-amodei-ai-anthropic-ceo-ai.html">← 慈爱机器的时代Dario Amodei 描绘的 AI 美好未来Anthropic CEO 对强大 AI 积极影响的深度思考</a><a href="2247485534.html" style="text-align:right">损失厌恶：用心理学做产品设计 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>第 10 章 Technical SEO：真实踩坑与修复思路 · 网站出海知识库</title>
+<meta name="description" content="Post Container 第 8 章讲的是新站应该从第一天搭好哪些 SEO 基建。 这一章换个角度，直接看网站上线后最常见的错误。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>第 10 章 Technical SEO：真实踩坑与修复思路</h1>
+
+<div class="meta"><time>2026-10-29</time><span>·</span><a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">SEO</span><span class="tag">GSC</span><span class="tag">建站</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 第 8 章讲的是新站应该从第一天搭好哪些 SEO 基建。 这一章换个角度，直接看网站上线后最常见的错误。</p></div>
+<div class="box"><h2>要点</h2><ul><li>搜索 site:staging.example.com</li><li>在 GSC 中检查是否出现测试域名</li><li>查看服务器日志里有没有 Googlebot</li><li>检查测试域名是否能在未登录状态正常访问</li><li>密码或登录保护</li><li>确实需要公开时使用 noindex</li><li>robots.txt 只作为抓取管理，不把它当成保密或禁止收录工具</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>&gt; 📖 本文是《AI 工具站 SEO 小册子：图解入门》的一部分，完整目录与源文件见 GitHub： JeffLi1993/saas-seo-playbook</p>
+<p>&gt; ❤️ 这一章节来自我实际检查网站时遇到的 Technical SEO 问题。</p>
+<p>第 8 章讲的是新站应该从第一天搭好哪些 SEO 基建。</p>
+<p>这一章换个角度，直接看网站上线后最常见的错误。</p>
+<p>一句话说清 Technical SEO 要解决什么：</p>
+<p><strong>让网站具备被 Google 抓取、理解、收录和正常访问的基础能力。</strong></p>
+<p>它不直接保证排名。</p>
+<p>但页面打不开、URL 重复、状态码错误、sitemap 漏页，内容和外链做得再好也可能无法正常生效。</p>
+<p>Technical SEO 还有一个特点：<strong>错误往往不是一页出错，而是一个模板带着几百个页面一起出错。</strong></p>
+<p>所以发现问题以后，不要急着逐页修改。</p>
+<p>先判断它属于首页、页面模板，还是少数页面的特殊问题。</p>
+<h3>一、测试环境被 Google 收录</h3>
+<p>很多团队会把正式站复制一份，部署在：</p>
+<p>| test.example.com staging.example.com |</p>
+<p>测试方便了，但如果任何人都能访问，Google 也可能发现它。</p>
+<p>最后正式站和测试站同时出现一套几乎相同的页面。</p>
+<h4>怎么发现</h4>
+<ul>
+<li>搜索 <code>site:staging.example.com</code></li>
+<li>在 GSC 中检查是否出现测试域名</li>
+<li>查看服务器日志里有没有 Googlebot</li>
+<li>检查测试域名是否能在未登录状态正常访问</li>
+</ul>
+<h4>怎么处理</h4>
+<p>最稳妥的方式，是给测试环境加登录或访问密码，让未授权用户和爬虫都进不去。</p>
+<p>如果测试环境必须公开访问，可以临时使用 <code>noindex</code>，并确保 Googlebot 能抓到这条规则。</p>
+<p>这里有个很容易踩的坑：</p>
+<p><strong>只在 robots.txt 里写 Disallow ，不能保证 URL 不出现在搜索结果里。</strong></p>
+<p>因为 robots 主要控制抓取。Google 如果从其他链接发现这个 URL，仍然可能只收录地址。并且页面被 robots 阻止以后，Google 也读不到页面里的 <code>noindex</code>。</p>
+<p>所以测试环境的优先级是：</p>
+<ul>
+<li>密码或登录保护</li>
+<li>确实需要公开时使用 <code>noindex</code></li>
+<li><code>robots.txt</code> 只作为抓取管理，不把它当成保密或禁止收录工具</li>
+</ul>
+<p>如果测试站已经被收录，先修访问权限或 <code>noindex</code>，再通过 GSC 的移除工具临时隐藏结果。</p>
+<h3>二、产品上了多语言，SEO 却没跟上</h3>
+<p>最常见的情况是：</p>
+<p>| https://example.com/ https://example.com/en/ |</p>
+<p>两个地址都能打开，内容还是同一份英文。</p>
+<p>这不是多语言，只是同一份内容有两个 URL。</p>
+<p>我的建议是，从一开始就选定一种规则。</p>
+<p>比如默认英文放在根路径：</p>
+<p>| https://example.com/ https://example.com/ja/ https://example.com/ko/ |</p>
+<p>那么 <code>/en/</code> 就不要再同时提供同样的英文页面。已经存在时，可以统一 301 到不带 <code>/en/</code> 的版本。</p>
+<p>然后检查三件事：</p>
+<ul>
+<li>每种语言有独立、可索引的 URL</li>
+<li>每个语言页面使用自己的 self-canonical</li>
+<li><code>hreflang</code> 双向对应，并包含当前页面自身</li>
+</ul>
+<p>不要把所有日语、韩语页面都 canonical 到英文页。</p>
+<p>那相当于一边告诉 Google 这是日语页面，一边又说英文页面才是规范版本。</p>
+<p>另外，<code>lang</code> 属性应该正确填写，对浏览器和辅助技术有帮助。但 Google 判断页面语言时，主要看页面可见内容，不是单靠 <code>lang</code> 或 <code>hreflang</code>。</p>
+<p>多语言刚开始做时，可以优先检查：</p>
+<ul>
+<li>首页</li>
+<li>核心 Feature 页面</li>
+<li>核心 Solution 页面</li>
+<li>主要 Tool 页面</li>
+<li>已经获得流量的 Blog</li>
+</ul>
+<p>先把核心页面的语言关系做对，再扩展长尾页面。</p>
+<h3>三、同一个页面有多个可访问 URL</h3>
+<p>同一份页面可能同时存在：</p>
+<p>| http://example.com/page https://example.com/page https://www.example.com/page https://example.com/page/ https://example.com/page?utm_source=test |</p>
+<p>如果这些地址都返回 <code>200</code>，就会产生多个重复 URL。</p>
+<p>先确定唯一的规范版本，然后让信号保持一致：</p>
+<ul>
+<li>HTTP 301 到 HTTPS</li>
+<li><code>www</code> 与非 <code>www</code> 二选一</li>
+<li>尾斜杠规则保持一致</li>
+<li>无用参数不要生成新的可索引页面</li>
+<li>canonical 指向规范 URL</li>
+<li>站内链接全部使用规范 URL</li>
+<li>sitemap 只提交规范 URL</li>
+</ul>
+<p>canonical 不是修复一切的万能胶。</p>
+<p>能通过 301 统一的 URL，就直接跳转。canonical 更适合页面仍需访问，但内容重复或高度相似的情况。</p>
+<p>可以先用下面的命令看真实响应：</p>
+<p>| curl -I https://example.com/page |</p>
+<p>重点检查状态码、<code>location</code> 和 canonical 最终是否指向同一个地址。</p>
+<h3>四、状态码与重定向用错</h3>
+<p>状态码看起来是开发问题，但它会直接影响 Google 怎么处理 URL。</p>
+<p>最常见的几种情况如下：</p>
+<p>| 页面情况 | 应该怎么处理 |<br />
+| 页面正常存在 | 返回 200 |<br />
+| 页面永久迁移 | 301 或 308 到最相关的新 URL |<br />
+| 页面临时迁移 | 302 或 307 |<br />
+| 页面永久删除，且没有替代内容 | 返回 404 或 410 |<br />
+| 服务暂时异常 | 返回正确的 5xx ，修复后恢复 200 |</p>
+<h4>1. Soft 404</h4>
+<p>页面明明不存在，却返回 <code>200</code>，或者把所有失效 URL 都跳转到首页。</p>
+<p>这就是常见的 Soft 404。</p>
+<p>正确做法是：有明确替代页面才做 301；没有替代页面，就返回真实 <code>404</code> 或 <code>410</code>。</p>
+<h4>2. 5xx 持续增加</h4>
+<p>短暂的服务波动不一定是大问题。</p>
+<p>但如果大量 URL 持续返回 <code>500</code>、<code>502</code> 或 <code>503</code>，Google 会降低抓取速度，时间太久，已收录页面也可能受到影响。</p>
+<h4>3. 重定向链</h4>
+<p>比如：</p>
+<p>| A → B → C → D |</p>
+<p>既然最终目标是 D，就让 A 直接跳到 D。</p>
+<p>同时更新站内链接，不要让用户和 Google 每次都走一串历史路径。</p>
+<h3>五、GSC 抓取状态突然异常</h3>
+<p>在 GSC 的 Crawl Stats 抓取统计里，可以重点看：</p>
+<ul>
+<li>Host availability</li>
+<li>按响应码分组的请求</li>
+<li>平均响应时间</li>
+<li>抓取最多的文件类型和目录</li>
+<li>Googlebot Smartphone 的请求变化</li>
+</ul>
+<p>如果某一天 <code>5xx</code> 或平均响应时间突然出现尖刺，可以回头对齐：</p>
+<ul>
+<li>当天是否发布了新版本</li>
+<li>Cloudflare、AWS 或其他基础服务是否异常</li>
+<li>数据库或生成接口是否超时</li>
+<li>是否上线了大量参数 URL</li>
+<li>是否有模板进入死循环，生成了接近无限的地址</li>
+</ul>
+<p>这里再说一下抓取预算。</p>
+<p>不是所有新站都需要把它当成核心问题。</p>
+<p>如果网站只有几百、几千个页面，而且新页面能在合理时间内被抓取，保持 sitemap 更新并查看 Page Indexing 就够了。</p>
+<p>抓取预算主要是大型或高频更新网站需要重点关注的问题，比如：</p>
+<ul>
+<li>页面达到几十万、上百万</li>
+<li>有一万以上页面，并且每天大量更新</li>
+<li>GSC 中长期出现大量 <code>Discovered - currently not indexed</code></li>
+</ul>
+<p>小站真正应该先解决的是服务器不稳定、重复 URL、错误状态码和页面质量。</p>
+<p>不要一看到 404，就说浪费抓取预算。先看这些错误是否成规模、是否持续发生，以及重要页面是否真的没有被抓取。</p>
+<h3>六、sitemap.xml 不完整，或者太脏</h3>
+<p>sitemap 是提交给 Google 的规范 URL 清单。</p>
+<p>常见问题不只是漏页，还有把不该提交的 URL 全放进去。</p>
+<p>一份干净的 sitemap，原则上只应该包含：</p>
+<ul>
+<li>返回 <code>200</code> 的页面</li>
+<li>允许索引的页面</li>
+<li>canonical 指向自身或预期规范版本的页面</li>
+<li>真正希望出现在 Google 搜索结果里的页面</li>
+</ul>
+<p>不应该长期包含：</p>
+<ul>
+<li><code>404</code>、<code>5xx</code> 页面</li>
+<li>301 后的旧 URL</li>
+<li><code>noindex</code> 页面</li>
+<li>参数重复页</li>
+<li>canonical 指向其他地址的页面</li>
+<li>测试环境 URL</li>
+</ul>
+<p>多语言网站还要检查是否漏掉某些语言版本。</p>
+<p>页面很多时，不要把所有 URL 挤进一个文件。</p>
+<p>单个 sitemap 不应该超过 50,000 个 URL 或未压缩 50MB。超过以后使用 sitemap index 分片。</p>
+<p>多语言网站，我更建议优先按语言拆分：</p>
+<p>| sitemap.xml ├── sitemap-en.xml ├── sitemap-ja.xml └── sitemap-ko.xml |</p>
+<p>这样可以在 GSC 里分别看英文、日语和韩语页面的发现、抓取与收录情况。</p>
+<p>如果某一个语言版本的页面很多，再继续按页面类型细分：</p>
+<p>| sitemap.xml ├── sitemap-en-pages.xml ├── sitemap-en-tools.xml ├── sitemap-en-blog.xml ├── sitemap-ja-pages.xml ├── sitemap-ja-tools.xml └── sitemap-ja-blog.xml |</p>
+<p>不要像 <code>pages / tools / blog / ja / ko</code> 这样把页面类型和语言两个维度混在同一层，后面很难判断一条 URL 到底应该进入哪个 sitemap。</p>
+<p>单语言网站则可以直接按页面类型拆分，比如 Pages、Tools 和 Blog。</p>
+<p><code>lastmod</code> 也不要每次部署都把全站日期改成今天。只有页面主要内容真正更新时，才更新对应时间。</p>
+<p>检查时可以把 CMS 或数据库里的已发布页面数，与 sitemap URL 数量做一次对比，再抽样检查各模板。</p>
+<h3>七、Schema 写了，但 Google 读不懂</h3>
+<p>Schema 常见的问题有三类。</p>
+<h4>1. 字段错误或缺失</h4>
+<p>JSON-LD 能解析，不代表已经符合某种搜索展示的要求。</p>
+<p>应该根据页面类型查看 Google 当前支持的结构化数据，并用 Rich Results Test 检查。</p>
+<h4>2. Schema 与页面可见内容不一致</h4>
+<p>页面里没有评分，却在 Schema 里写了五星评价。</p>
+<p>页面里没有价格，却在结构化数据里随便填一个数字。</p>
+<p>这种写法不是优化，而是在制造风险。</p>
+<h5>一个常见案例：自己给产品打五星</h5>
+<p>有些产品站没有评价系统，也没有真实用户评分，却直接在 Schema 里写：</p>
+<p>| ratingValue: 4.9 ratingCount: 1280 |</p>
+<p>这两个数字在页面上找不到，也没有真实评价可以对应。</p>
+<p>如果产品在 Chrome Web Store、G2 等平台已经有真实评价，可以在页面上展示评分、评价数量和来源，作为用户判断产品的证据。</p>
+<p>但不要把外部平台的聚合分数直接复制成自己网站的 <code>aggregateRating</code>。站内评分 Schema 应该来自真实用户在站内留下的评价，而且评分、评价数量和评价内容也要在页面上看得到。</p>
+<p>如果暂时没有真实评分，就不要设置评分 Schema。真实分数不高，也不要自己填一个更高的分数。</p>
+<h4>3. 多语言页面共用一份 Schema</h4>
+<p>日语页面里的名称、描述、URL、货币和语言信息，也应该对应日语版本。</p>
+<p>不要让所有语言页面继续输出英文 URL 和英文文案。</p>
+<p>Schema 最适合在模板层生成：</p>
+<ul>
+<li>Blog 模板生成 <code>Article</code> 与 <code>BreadcrumbList</code></li>
+<li>Tool 模板按真实内容生成合适的软件或工具信息</li>
+<li>Product 页面按真实价格与可见信息生成 <code>Product</code></li>
+</ul>
+<p>模板生成以后，至少抽查首页、Blog、Tool、Feature 和多语言页面各一条。</p>
+<h3>八、页面只在 sitemap 里，站内没有入口</h3>
+<p>页面进入 sitemap，不代表网站结构已经完成。</p>
+<p>如果全站没有任何页面链接到它，它就是 Orphan Page，也就是孤儿页。</p>
+<p>Google 可能通过 sitemap 发现它，但很难理解它在网站里的位置、重要程度和主题关系，用户也基本找不到。</p>
+<p>新页面上线时，至少检查：</p>
+<ul>
+<li>是否进入对应 Hub 或频道页</li>
+<li>是否有面包屑</li>
+<li>是否从相关 Feature、Tool 或 Blog 获得内链</li>
+<li>是否能链接回更核心的页面</li>
+<li>锚文本是否能说明目标页面内容</li>
+</ul>
+<p>一个很实用的检查方式，是分别拿两份 URL：</p>
+<ul>
+<li>sitemap 里的 URL</li>
+<li>从首页开始爬取得到的 URL</li>
+</ul>
+<p>出现在 sitemap、却无法通过站内链接爬到的页面，就是需要优先检查的孤儿页候选。</p>
+<h3>九、Blog URL 又长又乱</h3>
+<p>检查老站时，经常会看到 Blog URL 直接使用完整文章标题，最后变成一长串 Slug。</p>
+<p>问题不在 AI，而是 CMS 和页面模板没有统一 URL 生成规则。</p>
+<p>常见问题包括：</p>
+<ul>
+<li>把完整标题直接变成超长 Slug</li>
+<li>大小写、下划线和连字符混用</li>
+<li>同一个标题生成重复 Slug</li>
+<li>修改标题时顺便修改已经上线的 URL</li>
+<li>URL 中出现随机字符或不必要的日期</li>
+</ul>
+<p>URL 的基本规范，第 7 章已经讲过。这里重点说怎么修。</p>
+<p>对于还没有发布的新页面，直接在 CMS 和模板里限制规则：</p>
+<ul>
+<li>CMS 创建页面时自动生成小写、连字符 Slug</li>
+<li>发布前检查 Slug 是否重复</li>
+<li>URL 规则在 Blog、Tools 和其他模板中保持一致</li>
+</ul>
+<p>对于已经收录、获得排名或外链的旧 URL，不要因为看着不漂亮就批量修改。</p>
+<p>页面发布后，修改标题也不要自动修改 URL。确实需要迁移时，记录旧地址并 301 到对应的新地址，同时更新内链、canonical 和 sitemap。</p>
+<p>不要只把 URL 规范写在文档里，然后让每个人凭记忆执行。</p>
+<p>能在 CMS 和代码里限制的，就直接限制。</p>
+<h3>十、修 Technical SEO，不要逐页手改</h3>
+<p>这是这一章最重要的执行思路。</p>
+<p>我会把问题分成三层。</p>
+<h4>1. 首页单独处理</h4>
+<p>首页结构最特殊，通常也不会规模化复用。</p>
+<p>单独检查 canonical、语言入口、Schema、导航、性能和主要转化即可。</p>
+<h4>2. 页面模板统一修复</h4>
+<p>把其他页面按模板归类：</p>
+<ul>
+<li><code>/blog</code> 与 Blog Detail</li>
+<li><code>/tools</code> 与 Tool Detail</li>
+<li><code>/features</code> 与 Feature Detail</li>
+<li><code>/solutions</code> 与 Solution Detail</li>
+</ul>
+<p>如果 500 篇 Blog 都缺 canonical，不是创建 500 个修改任务，而是修 Blog 模板。</p>
+<p>如果所有 Tool 页面 Schema 都错了，就修 Tool 模板的生成逻辑。</p>
+<h4>3. 少数特殊页面单独处理</h4>
+<p>有些问题只出现在一两个页面，不需要修改整个模板。</p>
+<p>比如某个 Tool 页面需要单独增加一种 Schema，或者某个活动页需要使用不同的 canonical，就给这个页面增加单独配置。</p>
+<p>不要为了一个特殊页面，改动所有同类型页面的通用规则。</p>
+<p>完整流程可以是：</p>
+<ul>
+<li>抓取全站并整理问题清单</li>
+<li>按首页、模板和单页问题归类</li>
+<li>按影响页面数和业务优先级排序</li>
+<li>先修模板，再处理少数例外</li>
+<li>每种模板抽样验证</li>
+<li>重新抓取全站，确认问题数量是否归零</li>
+</ul>
+<h3>十一、顺手检查一个容易漏掉的项</h3>
+<p>这不完全属于 Technical SEO，但我检查新站时也会一起看。</p>
+<p>网站有没有这些基础页面：</p>
+<ul>
+<li>About</li>
+<li>Pricing</li>
+<li>Privacy Policy</li>
+<li>Terms of Service</li>
+<li>Contact</li>
+</ul>
+<p>它们不是加上以后排名就会提高的按钮。</p>
+<p>但一个连公司是谁、怎么联系、如何收费、如何处理用户数据都说不清的网站，很难让用户建立信任。</p>
+<p>页面做出来以后，也要从 Footer 或合适的位置正常链接，不要只生成 URL。</p>
+<h3>十二、Technical SEO 自查清单</h3>
+<ul>
+<li>测试环境是否有密码或登录保护？</li>
+<li><code>/</code> 与 <code>/en/</code> 是否出现默认语言重复？</li>
+<li>每个语言版本是否 self-canonical，并正确配置 <code>hreflang</code>？</li>
+<li>HTTP、HTTPS、<code>www</code>、尾斜杠和参数 URL 是否统一？</li>
+<li>不存在的页面是否返回真实 <code>404</code> 或 <code>410</code>？</li>
+<li>永久迁移是否直接 301 到最终地址，没有重定向链？</li>
+<li>GSC Crawl Stats 是否出现持续的 <code>5xx</code> 或响应时间尖刺？</li>
+<li>是否真的达到需要关注抓取预算的页面规模？</li>
+<li>sitemap 是否只包含 <code>200</code>、可索引的规范 URL？</li>
+<li>sitemap 是否漏掉页面类型或多语言版本？</li>
+<li>Schema 是否与页面可见内容和当前语言一致？</li>
+<li>是否存在只在 sitemap、没有站内入口的孤儿页？</li>
+<li>CMS 是否限制 Slug 规则，并避免发布后自动修改 URL？</li>
+<li>同类问题是否优先在模板层统一修复？</li>
+<li>修复后是否重新抓取全站，而不是只检查一个页面？</li>
+</ul>
+<h3>十三、小结</h3>
+<p>Technical SEO 的很多问题都很确定。</p>
+<p>URL 是否唯一、状态码是否正确、测试站是否公开、sitemap 是否干净，都能检查，也都能修。</p>
+<p>难点不是知道多少术语，而是发现问题以后，能不能找到真正产生错误的模板和规则。</p>
+<p>如果压缩成一句话：</p>
+<p><strong>先保证网站能被正常抓取、理解和收录，再让内容与外链参与竞争；发现批量问题，优先回到模板层一次修复。</strong></p>
+<p>页面性能与 Core Web Vitals 会在下一章继续讲。</p>
+<p>&gt; 本章节完毕，谢谢大家，欢迎随时讨论。</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://saas-seo-playbook/09-on-page-seo/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://saas-seo-playbook/08-seo-foundation/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83%E8%A2%AB-Google-%E6%94%B6%E5%BD%95">一、测试环境被 Google 收录</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E6%80%8E%E4%B9%88%E5%8F%91%E7%8E%B0">怎么发现</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%80%8E%E4%B9%88%E5%A4%84%E7%90%86">怎么处理</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E4%BA%A7%E5%93%81%E4%B8%8A%E4%BA%86%E5%A4%9A%E8%AF%AD%E8%A8%80%EF%BC%8CSEO-%E5%8D%B4%E6%B2%A1%E8%B7%9F%E4%B8%8A">二、产品上了多语言，SEO 却没跟上</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E5%90%8C%E4%B8%80%E4%B8%AA%E9%A1%B5%E9%9D%A2%E6%9C%89%E5%A4%9A%E4%B8%AA%E5%8F%AF%E8%AE%BF%E9%97%AE-URL">三、同一个页面有多个可访问 URL</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E7%8A%B6%E6%80%81%E7%A0%81%E4%B8%8E%E9%87%8D%E5%AE%9A%E5%90%91%E7%94%A8%E9%94%99">四、状态码与重定向用错</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-Soft-404">1. Soft 404</a> - <a target="_blank" rel="noopener noreferrer" href="#2-5xx-%E6%8C%81%E7%BB%AD%E5%A2%9E%E5%8A%A0">2. 5xx 持续增加</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E9%87%8D%E5%AE%9A%E5%90%91%E9%93%BE">3. 重定向链</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81GSC-%E6%8A%93%E5%8F%96%E7%8A%B6%E6%80%81%E7%AA%81%E7%84%B6%E5%BC%82%E5%B8%B8">五、GSC 抓取状态突然异常</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AD%E3%80%81sitemap-xml-%E4%B8%8D%E5%AE%8C%E6%95%B4%EF%BC%8C%E6%88%96%E8%80%85%E5%A4%AA%E8%84%8F">六、sitemap.xml 不完整，或者太脏</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%83%E3%80%81Schema-%E5%86%99%E4%BA%86%EF%BC%8C%E4%BD%86-Google-%E8%AF%BB%E4%B8%8D%E6%87%82">七、Schema 写了，但 Google 读不懂</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E5%AD%97%E6%AE%B5%E9%94%99%E8%AF%AF%E6%88%96%E7%BC%BA%E5%A4%B1">1. 字段错误或缺失</a> - <a target="_blank" rel="noopener noreferrer" href="#2-Schema-%E4%B8%8E%E9%A1%B5%E9%9D%A2%E5%8F%AF%E8%A7%81%E5%86%85%E5%AE%B9%E4%B8%8D%E4%B8%80%E8%87%B4">2. Schema 与页面可见内容不一致</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E4%B8%AA%E5%B8%B8%E8%A7%81%E6%A1%88%E4%BE%8B%EF%BC%9A%E8%87%AA%E5%B7%B1%E7%BB%99%E4%BA%A7%E5%93%81%E6%89%93%E4%BA%94%E6%98%9F">一个常见案例：自己给产品打五星</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E5%A4%9A%E8%AF%AD%E8%A8%80%E9%A1%B5%E9%9D%A2%E5%85%B1%E7%94%A8%E4%B8%80%E4%BB%BD-Schema">3. 多语言页面共用一份 Schema</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AB%E3%80%81%E9%A1%B5%E9%9D%A2%E5%8F%AA%E5%9C%A8-sitemap-%E9%87%8C%EF%BC%8C%E7%AB%99%E5%86%85%E6%B2%A1%E6%9C%89%E5%85%A5%E5%8F%A3">八、页面只在 sitemap 里，站内没有入口</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B9%9D%E3%80%81Blog-URL-%E5%8F%88%E9%95%BF%E5%8F%88%E4%B9%B1">九、Blog URL 又长又乱</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E3%80%81%E4%BF%AE-Technical-SEO%EF%BC%8C%E4%B8%8D%E8%A6%81%E9%80%90%E9%A1%B5%E6%89%8B%E6%94%B9">十、修 Technical SEO，不要逐页手改</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E9%A6%96%E9%A1%B5%E5%8D%95%E7%8B%AC%E5%A4%84%E7%90%86">1. 首页单独处理</a> - <a target="_blank" rel="noopener noreferrer" href="#2-%E9%A1%B5%E9%9D%A2%E6%A8%A1%E6%9D%BF%E7%BB%9F%E4%B8%80%E4%BF%AE%E5%A4%8D">2. 页面模板统一修复</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E5%B0%91%E6%95%B0%E7%89%B9%E6%AE%8A%E9%A1%B5%E9%9D%A2%E5%8D%95%E7%8B%AC%E5%A4%84%E7%90%86">3. 少数特殊页面单独处理</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E4%B8%80%E3%80%81%E9%A1%BA%E6%89%8B%E6%A3%80%E6%9F%A5%E4%B8%80%E4%B8%AA%E5%AE%B9%E6%98%93%E6%BC%8F%E6%8E%89%E7%9A%84%E9%A1%B9">十一、顺手检查一个容易漏掉的项</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E4%BA%8C%E3%80%81Technical-SEO-%E8%87%AA%E6%9F%A5%E6%B8%85%E5%8D%95">十二、Technical SEO 自查清单</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E4%B8%89%E3%80%81%E5%B0%8F%E7%BB%93">十三、小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://bysocket.com/saas-seo-playbook/10-technical-seo-troubleshooting/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s24-09-on-page-seo.html">← 第 9 章 On-Page SEO：从主关键词到发布检查</a><a href="s12-issue-163.html" style="text-align:right">独立开发变现周刊（第163期） : 单人公司被Anthropic收购 Pipeline-in-a-Person →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

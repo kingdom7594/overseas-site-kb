@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SaaS产品AI学习笔记（1） · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-14T00:56:38+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>SaaS产品AI学习笔记（1）</h1>
+
+<div class="meta"><time>2026-04-14</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">服务器</span><span class="tag">AI 工具</span><span class="tag">心态/复盘</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-14T00:56:38+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>把整张图先记成一句话：</li><li>前端 / 客户端：就是顾客能直接看到、能直接点的部分。好比餐馆的大堂、菜单、点餐屏。用户点按钮、填表单，都是在前端发生的。</li><li>后端 / 服务端：就是后厨和店里的管理系统。顾客看不到，但真正“做事”的地方在这，比如查库存、算价格、存订单、登录校验。</li><li>全栈：就是一个人既会前厅接待，也会后厨炒菜。前端后端都能做，叫全栈。</li><li>API / API Key：API 像“传菜口/点单窗口”，前端把请求递过去，后端把结果回回来。</li><li>源代码管理：就是管理“菜谱和做法文档”。代码不是瞎写完就完了，要能保存、比较、 回滚、协作，这整套就叫源代码管理。</li><li>Diff：就是“对比两版菜谱到底改了哪几行”。比如昨天写的是红烧肉，今天改成少放糖，这个改动清单就叫 Diff。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-14T00:56:38+08:00</p>
+<p>接下来开始写系列学习笔记。大部分仍旧是ai写的，也没洗稿什么的，纯粹随意问我主要是提出来问题，不懂的都问ai，顺便复制粘贴放这里。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/-rLlZn4wZ_kwjIZpQbkYow">原文链接 / Source link</a></p>
+<p>接下来开始写系列学习笔记。</p>
+<p>大部分仍旧是ai写的，也没洗稿什么的，纯粹随意问</p>
+<p>我主要是提出来问题，不懂的都问ai，顺便复制粘贴放这里。</p>
+<p>学习计划很庞大，初步包括生财有术所有精华帖和深海圈所有内容，哥飞的全部公众号和社群存档干货，ahrefs所有seo播客，谷歌所有指南，youtube相关视频速记，榜单网站流量分析。</p>
+<p>预计写个上千篇吧，之前也积累了很多草稿也会挨个继续发完，包括一百篇创始人笔记和各种产品增长案例。</p>
+<p>ai时代，文字不值钱了，泛滥的是情绪垃圾热点</p>
+<p>珍贵的是系统化的学习记录，就权当记录日志</p>
+<p>中文大白话打比方挨个给我讲述清楚哈</p>
+<p>用一套统一比方给你讲。为了好懂，我把“做网站”都比作“开一家餐馆”。</p>
+<p>• 把整张图先记成一句话：</p>
+<p>做网站，像开一家餐馆。</p>
+<p>前端是门店给顾客看的，后端是后厨干活的，数据库是账本，API 是传菜口，Next.js/ Node.js/npm 这些是你开店用的工具链。</p>
+<p>下面我按图里一个个讲。</p>
+<ul>
+<li>
+<p>前端 / 客户端：就是顾客能直接看到、能直接点的部分。好比餐馆的大堂、菜单、点餐屏。用户点按钮、填表单，都是在前端发生的。</p>
+</li>
+<li>
+<p>后端 / 服务端：就是后厨和店里的管理系统。顾客看不到，但真正“做事”的地方在这，比如查库存、算价格、存订单、登录校验。</p>
+</li>
+<li>
+<p>全栈：就是一个人既会前厅接待，也会后厨炒菜。前端后端都能做，叫全栈。</p>
+</li>
+<li>
+<p>API / API Key：API 像“传菜口/点单窗口”，前端把请求递过去，后端把结果回回来。</p>
+</li>
+</ul>
+<p>API Key 像“员工通行证”或者“合作商家的暗号”，用来证明“你有权限来调这个接口”。</p>
+<ul>
+<li>
+<p>源代码管理：就是管理“菜谱和做法文档”。代码不是瞎写完就完了，要能保存、比较、 回滚、协作，这整套就叫源代码管理。</p>
+</li>
+<li>
+<p>Diff：就是“对比两版菜谱到底改了哪几行”。比如昨天写的是红烧肉，今天改成少放糖，这个改动清单就叫 Diff。</p>
+</li>
+<li>
+<p>版本控制：就是“菜谱每改一次都留档”。你能知道哪个版本是谁改的，改坏了还能退回去。Git 就是最常见的版本控制工具。</p>
+</li>
+<li>
+<p>变量 / 环境变量：变量像“可变的盒子”，盒子里装一个值，比如用户名、价格、地址。环境变量像“店铺运行时的隐藏设置”，比如数据库地址、密钥、端口号。</p>
+</li>
+<li>
+<p>IDE：就是程序员的“智能工作台”。好比厨师的专业操作台，切菜、开火、计时器都集成好了。写代码、找错误、跳转文件，都在里面干。</p>
+</li>
+<li>
+<p>.env / .env.local：这是专门放环境变量的文件。.env 像“店里通用设置 本”，.env.local 像“你自己电脑上的私人便签”，一般更私密，也常常不提交到仓库里。</p>
+</li>
+<li>
+<p>数据库 / 关系数据库：数据库像“总账本+仓库”。关系数据库就是“很多张表，彼此还能关联”，比如“用户表”“订单表”“商品表”之间靠 ID 对上关系。</p>
+</li>
+<li>
+<p>SQL：就是你跟关系数据库“说话的语言”。好比你对账房先生说：“把昨天所有订单给我查出来。” 这类查询、增加、修改、删除，通常都用 SQL。</p>
+</li>
+<li>
+<p>Hash：像“把原文打成一个固定长度的指纹”。原文稍微改一点，指纹就会变很多；但一般不能从指纹反推回原文。常用来存密码、校验文件有没有被改。</p>
+</li>
+<li>
+<p>Cookie / Session：Cookie 像“顾客口袋里带着的小票”，浏览器会保存一点信息。</p>
+</li>
+</ul>
+<p>Session 像“店里后台保存的顾客档案”，服务器记着这个人是谁、登没登录。通常是Cookie 里带一个编号，去服务器上对 Session。</p>
+<ul>
+<li>
+<p>NodeJS：本来 JavaScript 主要在浏览器里跑，Node.js 相当于“让 JavaScript 也能去后厨上班”。有了它，JS 不光能做前端，也能写后端、跑脚本、做工具。</p>
+</li>
+<li>
+<p>Next.js：它是基于 React 的一套“开店脚手架”。很多常见能力它帮你搭好了，比如路由、服务端渲染、接口、构建优化。你不用每次都从砖头开始垒。</p>
+</li>
+<li>
+<p>Route / API Route：Route 是“页面地址”，像 /menu、/about，用户访问不同地址就 去不同页面。API Route 是“接口地址”，像 /api/order，前端拿它来请求后端数据。</p>
+</li>
+<li>
+<p>Layout：就是页面的“统一骨架”。好比餐馆所有房间都共用同一种门头、天花板、导航栏、侧边栏，这种不变的大框架就是 Layout。</p>
+</li>
+<li>
+<p>npm / pnpm：都是“装工具和原料”的包管理器。你项目里要用别人的库，就像餐馆进货；npm、pnpm 负责下载、安装、管理这些东西。pnpm 通常更省空间、更快一些。</p>
+</li>
+<li>
+<p>项目依赖：就是“这个店开起来依赖哪些外部东西”。比如你用了 React、Next.js、axios、lodash，这些都叫依赖。没有它们，项目有些功能就跑不起来。</p>
+</li>
+<li>
+<p>组件 / Component：就是“可复用的小零件”。好比餐馆里统一的桌子、椅子、招牌、收银台。网页里一个按钮、一个卡片、一个导航栏，都可以做成组件，到处复用。</p>
+</li>
+<li>
+<p>SSR / CSR / ISR：这是三种“上菜方式”。</p>
+</li>
+</ul>
+<p>SSR：服务端先把菜做好，顾客一来就能吃，首屏快。</p>
+<p>CSR：先给顾客一个空盘和菜单，菜到桌边现做，浏览器干更多活。</p>
+<p>ISR：先把热门菜提前做好放那儿，但隔一阵会自动重做更新，兼顾速度和新鲜度。</p>
+<p>› 每个都给我可视化讲一下</p>
+<p>• 我换成“脑内画面”的讲法：每个词都给你一个能想出来的场景，再补一句它在开发里到底干嘛。</p>
+<p>• 还是用“开一家餐馆”这个世界观。你别硬背词，直接在脑子里看画面。</p>
+<p>整体图像</p>
+<p>你面前有一家餐馆：</p>
+<ul>
+<li>
+<p>门口、大厅、菜单、点餐屏，是前端</p>
+</li>
+<li>
+<p>后厨、账房、仓库、老板办公室，是后端</p>
+</li>
+<li>
+<p>顾客下单到上菜，中间走的通道，是 API</p>
+</li>
+<li>
+<p>店里的总账本，是数据库</p>
+</li>
+<li>
+<p>厨师们共用的菜谱仓库，是 Git / 版本控制</p>
+</li>
+<li>
+<p>整家店的装修骨架和运营工具，是 Next.js / Node.js / npm 这些</p>
+</li>
+</ul>
+<p>下面一个个“看图说话”。</p>
+<ol>
+<li>前端 / 客户端</li>
+</ol>
+<p>你脑补一个顾客站在点餐机前，能看到按钮、图片、价格、输入框。</p>
+<p>这就是前端：凡是用户直接看到和操作的东西。</p>
+<ol start="2">
+<li>后端 / 服务端</li>
+</ol>
+<p>你脑补一扇门后面是后厨，厨师收单、做菜、安排出餐。</p>
+<p>这就是后端：用户看不见，但真正处理业务的地方。</p>
+<ol start="3">
+<li>全栈</li>
+</ol>
+<p>你脑补一个人既能在前台接客，也能进后厨炒菜。</p>
+<p>这就是全栈：前端和后端都会做的人或能力。</p>
+<ol start="4">
+<li>API / API Key</li>
+</ol>
+<p>你脑补前台和后厨之间有个“传菜口”。前台把单子塞进去，后厨把菜从这里递出来。</p>
+<p>这个口就是 API：前后端沟通的接口。</p>
+<p>API Key 就像“合作商家的通行证”或“暗号”：没证别乱进。</p>
+<ol start="5">
+<li>源代码管理</li>
+</ol>
+<p>你脑补店里有个“菜谱档案室”，每次改菜谱都要存档。</p>
+<p>这就是源代码管理：管理代码历史、修改记录、协作。</p>
+<ol start="6">
+<li>Diff</li>
+</ol>
+<p>你脑补把“昨天菜谱”和“今天菜谱”摊开对比，红笔标出改了哪几行。</p>
+<p>这就是 Diff：两版内容的差异。</p>
+<ol start="7">
+<li>版本控制</li>
+</ol>
+<p>你脑补菜谱不是只有最新版，而是“v1、v2、v3”都留着。</p>
+<p>这就是版本控制：每次修改都能追踪，改错了还能回退。</p>
+<ol start="8">
+<li>变量 / 环境变量</li>
+</ol>
+<p>你脑补一个贴了标签的小盒子，盒子里装着“价格=28”“用户名=Tom”这种值。</p>
+<p>这就是变量：装数据的盒子。</p>
+<p>环境变量像“店长私下写的运营参数纸条”：数据库地址、密钥、端口这些配置。</p>
+<ol start="9">
+<li>IDE</li>
+</ol>
+<p>你脑补程序员面前不是普通桌子，而是“带自动纠错、快速查找、跳转、调试”的超级</p>
+<p>工作台。</p>
+<p>这就是 IDE：写代码的智能编辑器/开发环境。</p>
+<ol start="10">
+<li>.env / .env.local</li>
+</ol>
+<p>你脑补店里有一本“配置小本子”。</p>
+<p>.env 是大家通用的设置；.env.local 是你自己电脑这台机器专用的小本子。</p>
+<p>它们的作用：存环境变量。</p>
+<ol start="11">
+<li>数据库 / 关系数据库</li>
+</ol>
+<p>你脑补账房先生面前摆着很多账本：用户账本、订单账本、商品账本。</p>
+<p>“张三下了哪单”“这单买了什么菜”能互相对上。</p>
+<p>这就是关系数据库：多张表之间能关联。</p>
+<ol start="12">
+<li>SQL</li>
+</ol>
+<p>你脑补你对账房先生说：</p>
+<p>“把今天所有订单找出来。”</p>
+<p>“把这位顾客的信息改一下。”</p>
+<p>这门“说话的语言”就是 SQL：操作关系数据库的语言。</p>
+<ol start="13">
+<li>Hash</li>
+</ol>
+<p>你脑补把一份文件丢进机器，吐出来一个“独一无二的指纹串”。</p>
+<p>原文稍微改一点，指纹就完全变样。</p>
+<p>这就是 Hash：把内容变成固定指纹，用来校验或保护数据。</p>
+<ol start="14">
+<li>Cookie / Session</li>
+</ol>
+<p>你脑补顾客进店后，前台给他一张小票，上面写着编号 A1024。</p>
+<p>这张小票顾客自己带着，这就是 Cookie。</p>
+<p>店里后台有个档案柜，编号 A1024 对应“这是老会员，已登录”，这就是 Session。</p>
+<p>一句话：</p>
+<p>Cookie 是顾客手里带着的小票；</p>
+<p>Session 是店里后台保存的档案。</p>
+<ol start="15">
+<li>NodeJS</li>
+</ol>
+<p>你脑补本来 JavaScript 只能在“顾客的大堂”里干活，现在给它发了后厨工牌，它也能进后厨工作了。</p>
+<p>这就是 Node.js：让 JavaScript 能在服务器上跑。</p>
+<ol start="16">
+<li>Next.js</li>
+</ol>
+<p>你脑补有人直接送你一套“开店模板”：门头、菜单架、收银台、仓库动线都帮你搭好。</p>
+<p>这就是 Next.js：基于 React 的完整应用框架，很多常见能力自带。</p>
+<ol start="17">
+<li>Route / API Route</li>
+</ol>
+<p>你脑补餐馆里有很多门牌：</p>
+<p>/menu 去菜单页，/about 去介绍页。</p>
+<p>这就是 Route：页面地址。</p>
+<p>后厨还有专门收请求的小窗口 /api/order，这就是 API Route：接口地址。</p>
+<ol start="18">
+<li>Layout</li>
+</ol>
+<p>你脑补这家店无论进哪个房间，顶部招牌、左边导航、底部版权都差不多。</p>
+<p>这个固定骨架就是 Layout：页面公共框架。</p>
+<ol start="19">
+<li>npm / pnpm</li>
+</ol>
+<p>你脑补店长下单采购：“给我进 React、Next.js、Tailwind 这些原料和工具。”</p>
+<p>npm / pnpm 就是采购员：安装和管理项目依赖的工具。</p>
+<ol start="20">
+<li>项目依赖</li>
+</ol>
+<p>你脑补餐馆不是赤手空拳开的，还依赖烤箱、冰箱、收银系统、外卖系统。</p>
+<p>在项目里，React、Next.js、各种库就是这些外部工具。</p>
+<p>这就是项目依赖：项目运行要靠的外部包。</p>
+<ol start="21">
+<li>组件 / Component</li>
+</ol>
+<p>你脑补店里的桌子、椅子、灯牌、菜单卡都不是现场重新造，而是标准件，拿来就能</p>
+<p>摆。</p>
+<p>组件也是这样：按钮、卡片、导航栏这些可复用模块。</p>
+<ol start="22">
+<li>SSR</li>
+</ol>
+<p>你脑补顾客一进门，服务员已经把一部分菜提前做好端上来了。</p>
+<p>这就是 SSR：服务器先把页面内容准备好，再给用户看。</p>
+<p>特点：首屏快、搜索引擎也更容易看懂。</p>
+<ol start="23">
+<li>CSR</li>
+</ol>
+<p>你脑补顾客先进店，只看到空桌和菜单，菜是到了之后现场一边做一边上。</p>
+<p>这就是 CSR：浏览器拿到基础壳子后，再自己请求数据、拼页面。</p>
+<p>特点：交互灵活，但一开始可能更空。</p>
+<ol start="24">
+<li>ISR</li>
+</ol>
+<p>你脑补热门菜提前做好放保温柜里，但隔一段时间又会自动重新做一批新的。</p>
+<p>这就是 ISR：页面先缓存好，过一阵自动更新。</p>
+<p>特点：又快，又不至于一直是旧内容。</p>
+<p>你可以这样把它们串起来背</p>
+<p>一个用户打开网页：</p>
+<ol>
+<li>
+<p>先看到的是前端</p>
+</li>
+<li>
+<p>前端通过 Route 进入某个页面</p>
+</li>
+<li>
+<p>页面骨架由 Layout 撑起来</p>
+</li>
+<li>
+<p>页面里有很多 组件</p>
+</li>
+<li>
+<p>前端去调用 API / API Route</p>
+</li>
+<li>
+<p>后端在 Node.js / Next.js 环境里处理请求</p>
+</li>
+<li>
+<p>后端去查 数据库</p>
+</li>
+<li>
+<p>用 SQL 拿数据</p>
+</li>
+<li>
+<p>登录状态靠 Cookie / Session</p>
+</li>
+<li>
+<p>配置写在 环境变量 / .env</p>
+</li>
+<li>
+<p>项目靠 npm / pnpm 装 依赖</p>
+</li>
+<li>
+<p>代码改动通过 源代码管理 / Diff / 版本控制 管起来</p>
+</li>
+</ol>
+<p>› 这张图整理成一个<strong>“7天速记版”</strong>，每个词只用一句最容易背住的人话。直接给你画一张：</p>
+<p>“用户点一下按钮之后，数据从前端到后端再回来的整条流程图”，也是大白话版</p>
+<p>7天速记版</p>
+<p>Day 1：先分清谁在台前谁在幕后</p>
+<ul>
+<li>
+<p>前端/客户端：就是顾客眼前的点餐屏，负责“给人看、让人点”。</p>
+</li>
+<li>
+<p>后端/服务端：就是后厨和账房，负责“真正处理事情”。</p>
+</li>
+<li>
+<p>全栈：就是前台后厨都会干的人。</p>
+</li>
+<li>
+<p>API/API Key：API 是前台和后厨传话的窗口，API Key 是进窗口前要出示的通行证。</p>
+</li>
+</ul>
+<p>Day 2：先学会“代码怎么管”</p>
+<ul>
+<li>
+<p>源代码管理：就是把代码当菜谱一样好好存档、分类、协作管理。</p>
+</li>
+<li>
+<p>Diff：就是两版代码摊开看，哪一行改了都能看见。</p>
+</li>
+<li>
+<p>版本控制：就是代码每改一次都留历史，写坏了还能倒回去。</p>
+</li>
+</ul>
+<p>Day 3：再搞懂“配置放哪儿”</p>
+<ul>
+<li>变量/环境变量：变量是装数据的小盒子，环境变量是程序启动时偷偷带上的配置纸</li>
+</ul>
+<p>条。</p>
+<ul>
+<li>
+<p>IDE：就是程序员写代码用的智能工作台。</p>
+</li>
+<li>
+<p>.env / .env.local：就是专门放环境变量的小本子，local 那份通常更像你自己机器</p>
+</li>
+</ul>
+<p>的私房设置。</p>
+<p>Day 4：再搞懂“数据和身份怎么管”</p>
+<ul>
+<li>
+<p>数据库/关系数据库：数据库像总账本，关系数据库是好多账本之间还能互相对上号。</p>
+</li>
+<li>
+<p>SQL：就是你跟数据库说“查一下、改一下、删一下”的专用语言。</p>
+</li>
+<li>
+<p>Hash：就是把原文打成一个固定长度的“数字指纹”，一般只能验证，不能倒着还原。</p>
+</li>
+<li>
+<p>Cookie/Session：Cookie 是浏览器手里带着的小票，Session 是服务器后台存着的档</p>
+</li>
+</ul>
+<p>案。</p>
+<ul>
+<li>NodeJS：就是让 JavaScript 不只在浏览器里干活，也能去服务器上班。</li>
+</ul>
+<p>Day 5：再看“页面框架怎么搭”</p>
+<ul>
+<li>
+<p>Next.js：就是帮你把路由、渲染、接口这些常用活先搭好的脚手架。</p>
+</li>
+<li>
+<p>Route/API Route：Route 是页面地址，API Route 是接口地址。</p>
+</li>
+<li>
+<p>Layout：就是页面里反复共用的固定大骨架，比如头部、侧边栏、底部。</p>
+</li>
+</ul>
+<p>Day 6：最后补“工具和零件”</p>
+<ul>
+<li>
+<p>npm/pnpm：就是帮项目安装和管理外部包的采购员。</p>
+</li>
+<li>
+<p>项目依赖：就是这个项目运行要靠的那些外部工具和库。</p>
+</li>
+<li>
+<p>组件/Component：就是页面里能反复拿来拼装的标准零件，比如按钮、卡片、导航栏。</p>
+</li>
+</ul>
+<p>Day 7：补上“页面怎么出来”</p>
+<ul>
+<li>SSR/CSR/ISR：就是页面出现在用户眼前的三种上菜方式，分别是服务器先做好、浏览</li>
+</ul>
+<p>器现做、先备一份再定时翻新。</p>
+<p>一句总口诀</p>
+<p>看得见的是 前端，真干活的是 后端，中间靠 API 传话，数据进 数据库，程序跑在</p>
+<p>Node.js/Next.js 上，代码靠 Git/版本控制 管，包靠 npm/pnpm 装，页面由 Layout +</p>
+<p>组件 拼出来。</p>
+<p>“用户点一下按钮之后”的大白话流程图</p>
+<p>用户看到页面</p>
+<p>↓</p>
+<p>前端/客户端页面</p>
+<p>这页是由 Layout + 组件 组成的</p>
+<p>↓</p>
+<p>用户点一下按钮</p>
+<p>↓</p>
+<p>前端代码接住这次点击</p>
+<p>↓</p>
+<p>前端准备请求数据</p>
+<p>可能会带上 Cookie / Session / API Key</p>
+<p>↓</p>
+<p>请求发到 Route / API Route</p>
+<p>这一步通常由 Next.js 接住</p>
+<p>↓</p>
+<p>Node.js 里开始跑后端逻辑</p>
+<p>↓</p>
+<p>读取环境变量</p>
+<p>例如 .env / .env.local 里的配置</p>
+<p>↓</p>
+<p>校验身份、处理业务</p>
+<p>需要时会做 Hash 等处理</p>
+<p>↓</p>
+<p>用 SQL 去查关系数据库</p>
+<p>↓</p>
+<p>数据库把结果返回给后端</p>
+<p>↓</p>
+<p>后端整理结果后返回给前端</p>
+<p>↓</p>
+<p>前端收到结果，更新组件状态</p>
+<p>↓</p>
+<p>页面重新显示</p>
+<p>↓</p>
+<p>用户看到“成功了 / 失败了 / 数据更新了”</p>
+<p>补一嘴：哪些词不在“点击链路”里，但天天都在背后撑着这条链</p>
+<ul>
+<li>
+<p>IDE：你写这套代码时用的工作台。</p>
+</li>
+<li>
+<p>源代码管理 / Diff / 版本控制：你和别人一起改代码时用的历史系统。</p>
+</li>
+<li>
+<p>npm/pnpm / 项目依赖：这套项目能跑起来所需的外部包来源。</p>
+</li>
+<li>
+<p>SSR/CSR/ISR：更像“页面怎么被端上来”的策略，不是每次按钮点击都单独提一次。</p>
+</li>
+</ul></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-14__published-1000002931-01__saasai-1" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485466.html">← 域名选择优先级</a><a href="s23-2026-04-14__published-2650966735-01__ai.html" style="text-align:right">别当信息的「提线木偶」一个问题，帮你在转发前多活三秒钟附：AI 时代防被割韭菜生存指南 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

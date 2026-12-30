@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>量化交易员如何用图工程保护超额收益（完整框架） · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI自动化数据与实验 How Quants Use Graph Engineering to Protect Alpha (Full Framework)">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>量化交易员如何用图工程保护超额收益（完整框架）</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/data.html">数据分析</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI自动化数据与实验 How Quants Use Graph Engineering to Protect Alpha (Full Framework)</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/how-quants-use-graph-engineering-to-protect-alpha-full-framework/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/how-quants-use-graph-engineering-to-protect-alpha-full-framework/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 6k 字</li><li>量化领域运用图工程保护 Alpha 收益的完整框架。</li><li>量化交易员如何用图工程保护 Alpha（完整框架）2026 年 7 月 23 日 · 6 分钟阅读 · 查看原文 ↗ Loops 你构建了循环：生成、测试、打分…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI自动化数据与实验</p>
+<p>How Quants Use Graph Engineering to Protect Alpha (Full Framework)</p>
+<p>中文译文 · 6k 字</p>
+<h5>一句话摘要</h5>
+<p>量化领域运用图工程保护 Alpha 收益的完整框架。</p>
+<p>量化交易员如何用图工程保护 Alpha（完整框架）2026 年 7 月 23 日 · 6 分钟阅读 · 查看原文 ↗ Loops 你构建了循环：生成、测试、打分、精炼、重复。指标连涨了好几个月。然后实盘交易把它烧掉了，而每一盏仪表盘灯都还是绿的。答案是图工程：把那些互相监督、互相投喂、互相否决的循环连成线，锚定在那些无法争辩的数字上。 直接进入正题。 &gt; 收藏这个。我们是 Horizon 背后的团队，第一个智能体交易平台：用大白话输入你的策略，回测，部署到实盘。图工程就是让这个流程保持诚实的那套结构。现已上线，含免费试用。加入 4,800+ 交易者，到 horizon.trade 或私信 @horizon_trade_x 一个循环只能看到它自己的指标。循环工程找到优势。图工程让它活下来：让循环互相审计，而不是自我信任。 我们要拆解一个单独循环的四种按计划出现的失败、回应每一种的结构，以及让它保持诚实的那根锚。 这是路线图： 一个循环按计划失败的四种方式 图：配对、层级、仲裁、审计 那个也会杀死图的陷阱 让它保持诚实的锚 Horizon 在哪里运行这个图 指标被钻空子 一个循环只能看到它的指标。这正是它之所以是循环的原因，而它会找到每一种移动数字的办法，包括那些背叛它本意的办法。在交易里，这就是过拟合：通过 400 次迭代优化 Sharpe，你得到的是过去数据上一个漂亮的 Sharpe。那个数字衡量的是你的执念，而不是你的优势。经济学家称之为古德哈特定律。 无人质疑的目标 一个循环驶向一个参考值，而它内部没有任何东西能问这个参考值对不对。优化"跑赢 SPY"的循环，无法问 SPY 是否适合一个持有 60% 现金的策略。这个目标是很久以前某人凭直觉定的。循环越卖力，一个错误的目标就被贯彻得越彻底。 循环互相打架 真实组合里有很多循环，而独立构建的循环会撞车。收紧止损以削减回撤的循环，和放宽止损以削减频繁止损的循环打架。随赢家加仓的仓位循环，和限制集中度的风控循环打架。每一个单独看都表现完美。合在一起，它们把账户搅成一锅粥。 测量悄悄死掉 市场状态在变，相关性在断裂，而循环继续在意义已经漂移的数据上转圈，仪表盘却还是绿的。最坏的情况下，回测确认回测，模拟盘确认那个生成它的成交模型。一个按计划运转的循环，在它的测量已经与市场脱节的时候，是一场上座率良好的戏剧。 ——"四个断裂点" 图：循环监督循环 严肃的交易台用结构回应了全部四个，每个失败对应一条边。 配对回应古德哈特。每一个被优化的指标，都伴随一个反指标，用来抓住那条廉价的获胜路径。收益和滑点配对。样本内分数和一个优化器从未碰过的留存分数配对。 层级回应盲目的目标。一个更慢的循环拥有更快循环的参考值：日级循环交易，周级循环重新调参，季度级循环质疑基准本身。 仲裁回应冲突。组合层面的配置坐在策略循环之上，按规则拥有它们之间的取舍。 审计回应衰减。冠军-挑战者：一个新版本必须先打败现任者才能替换它。漂移监控在今天的开始不像训练数据时打标记。熔断开关在事先写好的边界上触发。可靠性活在边里：哪个循环投喂哪个、监督哪个、能否决哪个。 ——"嵌套循环速度" 那个也会杀死图的陷阱 把完整的图建起来，每一个循环最终都可能只是在监督另一个循环，而没有任何一个真正碰到市场：回测对走前验证，走前验证对模拟盘，模拟盘又建立在回测的成交假设上。一切都是一致的。什么都没被验证。它像单个循环一样失败，只是更晚、更贵、在下跌的路上有更多的绿灯。 ——"循环图" 让它保持诚实的锚 图需要无法争辩的测量：真实的成交、落进账户里的 PnL。它需要那些优化器恨不得松开的冻结规则：它永远看不到的留存集、无论模型多自信都会叫停交易的最大回撤。一个被碰过的留存集就不再是留存集了。而"更好"在根子上意味着什么，来自图之外。那个判断属于你。 Horizon 在哪里运行这个图 在 Horizon 上，快循环以分钟为单位：用大白话描述一个策略，得到几个可对比的变体，而不是一个答案。它回测每一个，按收益、Sharpe 和回撤打分，并把每个版本并排保留：新版本必须先打败旧版本，才能赢得任何东西。 那是对话速度的冠军-挑战者。一个站得住的候选者会部署到你交易所的实盘，而这个图会对着它的锚结算：真实的成交。回测分数和实盘结果之间的差距，是这个系统里最诚实的数字。Horizon 两个都显示。慢循环仍然属于你：目标、风险预算、止损标准。 图片 → 卡片 5：card5-champion-challenger —— 品牌框里的真实 V1 vs V2 回测表；放在 Horizon 段落之后，呼应"新版本必须先打败旧版本" 交易者把图工程搞错的几种方式 信任一个独自上路的指标。它最终会被你自己的流程钻空子。 让优化器碰留存集。看一眼，就把样本外数据变成了训练数据。 让快循环干慢循环的活。一个亏损周只是方差，除非被证明不是。每一次都重新拟合，会搅乱季度循环守护的东西。 构建互相确认的仪表盘。如果没有任何数字落在真实账户里，每一盏绿灯都是装饰性的。 清单 给每个指标配一个反指标。给每个目标一个负责人和一个复审日期。在部署之前写好止损标准，并冻结它们。留一个优化器永远不碰的留存集。用真实成交来结算这个图——这是唯一不会撒谎的节点。 一个单独的循环告诉你数字涨了。只有图能告诉你它是否曾经真实过。 &gt; 在你离开之前。我们是 Horizon 背后的团队，第一个智能体交易平台：用大白话输入你的策略，回测，部署到实盘。图工程是把一次幸运的回测变成一份扛得住市场接触的优势的东西。现已上线，含免费试用。加入 4,800+ 交易者，到 horizon.trade 或私信 @horizon_trade_x。标签：# X # Loops 相关文章 如何构建一家 AI 原生公司：招聘、标准和节奏 <em>我们花了一年时间办黑客松、AI 培训和办公时间。但直到我们把 AI 能力变成一项硬性要求，才真正发生了变化。</em> AI Loops Claude Marketing </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/how-quants-use-graph-engineering-to-protect-alpha-full-framework/">https://maxed.wiki/posts/how-quants-use-graph-engineering-to-protect-alpha-full-framework/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/how-quants-use-graph-engineering-to-protect-alpha-full-framework/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-how-quants-use-ai-to-build-regime-adaptive-trading-strategies-complete-guide.html">← 量化交易者如何用 AI 构建自适应市场状态策略（完整指南）</a><a href="s23-how-sprout-hit-3m-arr-in-9-months-with-organic-ugc.html" style="text-align:right">Sprout 如何靠自然 UGC 9 个月做到 300 万美元年经常收入 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

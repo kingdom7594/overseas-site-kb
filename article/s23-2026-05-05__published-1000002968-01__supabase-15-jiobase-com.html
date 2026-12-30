@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>一个给 Supabase 解封的应急站，新站做到 15 万访问：jiobase.com 为什么会爆？ · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-05T00:06:21+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>一个给 Supabase 解封的应急站，新站做到 15 万访问：jiobase.com 为什么会爆？</h1>
+
+<div class="meta"><time>2026-05-05</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">Cloudflare</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-05T00:06:21+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>找一个真实且正在发生的基础设施痛点，而不是凭空想象需求。</li><li>第一时间给出可执行方案，不要只写观察。</li><li>把首页、文档、工具和自托管路径一起准备好。</li><li>公开身份、风险边界和状态说明，降低用户不敢用的问题。</li><li>趁事件热度还在，把方案沉淀成长期可搜索页面。</li><li>JioBase 官方首页</li><li>robots.txt</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-05-05T00:06:21+08:00</p>
+<p>它不是传统数据库产品，而是一层事故应急解决方案。JioBase 之所以突然被看到，是因为它刚好卡在一个全国性开发者痛点上：印度 ISP 挡住了 Supabase，很多应用直接受影响，而它给出了一个能立刻部署的绕行办法。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/traffic/">流量 / Traffic</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/An7Oi7aGiWcWb2A18ExdXg">原文链接 / Source link</a></p>
+<p>有些流量不是靠耐心长出来的，而是被事故砸出来的。JioBase 就属于这种。当 <code>*.supabase.co</code> 在印度出现访问问题时，开发者不是想看长文分析，而是想知道：我现在怎么救。只要你能把这个问题压成一个真的可执行的方案，传播就会非常快。</p>
+<p>✦ ✦ ✦</p>
+<p>一先说结论</p>
+<p>它能爆，不是因为做了多复杂的产品，而是因为它在一场真实事故里给出了一个开发者能立刻照着做的答案。</p>
+<p><strong>✅ 关键点：</strong>这一篇重点不是讲它表面功能，而是讲它为什么能起量、流量更像从哪里来，以及哪些结构值得学。</p>
+<p>📋 先锁住的公开信息</p>
+<p>站点：JioBase</p>
+<p>研究日期：2026 年 4 月 21 日</p>
+<p>域名注册：2026 年 2 月 27 日</p>
+<p>榜单快照流量：当前月约 150.1K；上月约 13.3K</p>
+<p>公开站点结构：sitemap 约 41 个 URL，含 fix / guides / docs / self-host</p>
+<p>公开 founder：Sunith VS</p>
+<p>定位：为印度 Supabase 访问问题提供 Cloudflare 代理与自托管解决方案的应急工具站</p>
+<p>二用 5W2H 把它拆开</p>
+<p><strong>What</strong> · 一个通过 Cloudflare edge 代理 Supabase API 流量、帮助用户绕过印度地区阻断问题的应急解决方案。</p>
+<p><strong>Who</strong> · 公开页面、about、terms 和 privacy 都明确指向独立开发者 <code>Sunith VS</code>。</p>
+<p><strong>When</strong> · 域名注册于 <code>2026 年 2 月 27 日</code>，几乎和事件窗口处于同一时间带。</p>
+<p><strong>Where</strong> · 核心问题场景发生在印度开发者生态，但影响和讨论迅速扩散到全球开发者圈。</p>
+<p><strong>Why</strong> · 当底层服务突然不可用时，用户最关心的不是理论，而是‘我现在怎么让线上恢复’。</p>
+<p><strong>How</strong> · 用主页解释、fix 页、guides、worker generator、docs 和 self-host 路径，把应急方案做成可复制动作。</p>
+<p><strong>How much</strong> · 榜单快照从约 <code>13.3K</code> 拉到 <code>150.1K</code>；创始人还公开自报过更高规模的 UV / request 数据。</p>
+<p>三站点结构拆解</p>
+<p>这个站的结构不像普通 SaaS 首页，而更像事故响应中心。首页先告诉你发生了什么，再告诉你怎么处理。</p>
+<p>第二层是大量 <code>fix/*</code>、<code>guides/*</code> 和 docs 页面。这些页面不是为了凑内容，而是服务不同阶段的用户：解释、部署、排查和自托管。</p>
+<p>第三层是 <code>worker generator</code> 与 self-host 路径。也就是说，它不是只给一个托管答案，还给了动手能力强的用户另一条路。</p>
+<p>第四层是 founder 公开身份足够强。对这种带网络代理与数据中转性质的工具来说，公开身份会直接影响信任。</p>
+<p>四它为什么能起量</p>
+<p>第一个增长原因，是问题足够急。线上服务挂了的时候，用户会立刻转发任何看起来能救火的方案。</p>
+<p>第二个增长原因，是答案够具体。JioBase 不是只写分析，而是把解决路径拆成文档、工具和自托管入口。</p>
+<p>第三个增长原因，是 founder 愿意公开站出来解释和更新，这在基础设施事故里非常重要。</p>
+<p>第四个增长原因，是它把一次事故性的需求，顺手沉淀成了可搜索的长期页面资产。</p>
+<p><strong>✅ 关键点：</strong>增长分析里，优先看“为什么用户会重复来、为什么页面会不断长出来、为什么别人愿意顺手帮它传播”。</p>
+<p>五流量结构更像什么</p>
+<p>它的流量结构更像 <code>社媒 / 社区事件点火 + 搜索承接 + GitHub 信号</code>。</p>
+<p>第一次放大明显来自事故窗口里的社媒与开发者传播，之后 <code>fix</code>、<code>guide</code>、<code>what happened</code> 这类页面开始承接搜索。</p>
+<p>因此它不是套利站。页面虽然在长，但每一页都紧扣同一个事故和解决方案。</p>
+<p>研究这类站时，重点不是‘它为什么有这么多页’，而是‘它有没有把紧急问题沉淀成长期可检索资产’。</p>
+<p><strong>⚠️ 重要提醒：</strong>下面这部分仍然要区分事实、推断和结论。流量快照、主体身份、渠道结构、广告角色都要写清楚证据边界。</p>
+<p>六产品领域模块</p>
+<p>🧭 产品领域定位</p>
+<p>它到底属于哪类产品</p>
+<p>它属于 <code>developer emergency utility / connectivity workaround</code>。</p>
+<p>本质是基础设施事故中的应急桥接层，而不是一个长期通用数据库产品。</p>
+<p>👤 作者背景信息</p>
+<p>公开身份与背景</p>
+<p>公开 founder 是 Sunith VS，而且站点法律页也强调这是个人项目。</p>
+<p>这让它的速度很快，但也意味着运维和责任压力会更直接地压到个人。</p>
+<p>💡 这个产品解决的是什么问题</p>
+<p>核心痛点</p>
+<p>Supabase 在印度访问异常时，我现在怎么让线上服务恢复？</p>
+<p>如果我不信任托管代理，有没有更可控的自托管方案？</p>
+<p>🗣️ 用户是如何评价它的</p>
+<p>好评 / 正向体验</p>
+<p>好评集中在‘真的救火了’、‘终于有个能照着做的方案’和‘开源、自托管友好’。</p>
+<p>这说明开发者事故场景里，最有价值的不是概念，而是可执行性。</p>
+<p>差评 / 风险反馈</p>
+<p>负向声音集中在 MITM 信任风险，以及把生产流量路由到第三方代理的顾虑。</p>
+<p>这提醒我们：应急方案越有用，越要把边界讲清楚。</p>
+<p>🔍 它是如何找到用户的</p>
+<p>公开可见的获客方式</p>
+<p>事故窗口里的社媒传播是第一点火层。</p>
+<p>GitHub 和 docs 负责承接技术型用户。</p>
+<p>后续 <code>fix</code> 与 <code>guide</code> 页面开始承接搜索。</p>
+<p>🏷️ 推特 / 社媒内容标签分类</p>
+<p>内容标签</p>
+<p>核心标签是：<code>Supabase blocked in India</code>、<code>Cloudflare proxy</code>、<code>fix</code>、<code>self-host</code>、<code>JioBase</code>。</p>
+<p>它最适合传播的不是品牌广告，而是一条‘现在怎么救’的实操链接。</p>
+<p>💰 它赚钱吗</p>
+<p>公开可见的商业层</p>
+<p>当前官方首页已经写明 managed service 停止，注册也暂停。</p>
+<p>早期更像免费救火与后续自托管导向，而不是标准付费 SaaS。</p>
+<p>它的商业价值更多体现在品牌势能、开发者信任和后续可延展服务，而不只是眼前订阅。</p>
+<p>🧠 我从它身上学到了什么</p>
+<p>这站给我的新认知</p>
+<p>我从它身上学到的一点是：真实事故窗口里的产品机会，往往比长期想象出来的需求更强。</p>
+<p>第二点是，文档和工具如果一起出现，会比单篇文章更容易被转发。</p>
+<p>🤔 哪些做法并不容易</p>
+<p>真正难抄的部分</p>
+<p>最难抄的不是代理层技术，而是在事故窗口里足够快地站出来并承担信任责任。</p>
+<p>第二个难点是把一次救火沉淀成长期资产，而不是热度过去就归零。</p>
+<p>🗣️ 一句话怎么卖</p>
+<p><strong>✅ 关键点：</strong>Supabase 在印度被挡住了？先别重构，用这层 Cloudflare 代理把服务救回来。</p>
+<p>🧪 如果我重做，我会怎么做</p>
+<p>替代打法</p>
+<p>如果是我做，我会更早把托管版和自托管版的风险边界对比写清楚，减少用户误解。</p>
+<p>同时我会在事故缓和后，尽快把产品定位从‘临时救火’过渡到更稳的开发者基础工具。</p>
+<p>七站长最关心什么</p>
+<p>👤 谁在做</p>
+<p>公开操盘痕迹</p>
+<p>公开 founder 是 Sunith VS，身份链路较清晰。</p>
+<p>站点、GitHub 和 LinkedIn 的公开痕迹能相互验证。</p>
+<p>经营上最重要的不是做大公司感，而是让用户敢把流量从你这层过一下。</p>
+<p>🧭 经营层最该盯的事</p>
+<p>站长视角</p>
+<p>最大的风险是信任与安全。代理层产品天然会被问：我的数据是不是经过了不该经过的地方？</p>
+<p>第二个风险是运维与攻击。创始人公开提过大规模请求和 DDoS，这对个人项目是非常高压的负担。</p>
+<p>第三个风险是事故窗口过去后，产品如何从应急工具转成长期定位。</p>
+<p>八普通开发者能学什么</p>
+<p>能迁移的方法</p>
+<p>事故型机会不是不能做，关键是你给出的必须是可执行方案，而不是评论。</p>
+<p>应急产品真正值钱的，是把热度沉淀成文档、工具和长期页面资产。</p>
+<p>如果你的产品涉及代理或中间层，公开身份和边界说明就会比普通站点更重要。</p>
+<p>这类站增长很快，但也要更早想清楚事故结束后你还剩什么。</p>
+<p>九复刻学以致用 SOP Checklist</p>
+<p>按这个顺序做，风险最低</p>
+<ol>
+<li>
+<p>找一个真实且正在发生的基础设施痛点，而不是凭空想象需求。</p>
+</li>
+<li>
+<p>第一时间给出可执行方案，不要只写观察。</p>
+</li>
+<li>
+<p>把首页、文档、工具和自托管路径一起准备好。</p>
+</li>
+<li>
+<p>公开身份、风险边界和状态说明，降低用户不敢用的问题。</p>
+</li>
+<li>
+<p>趁事件热度还在，把方案沉淀成长期可搜索页面。</p>
+</li>
+</ol>
+<p>十坑和风险</p>
+<p><strong>⚠️ 重要提醒：</strong>真正危险的不是增长太慢，而是抄到了表面动作，却没抄到它真正成立的结构。</p>
+<p>最容易踩的坑</p>
+<p>最大的坑，是解决方案看起来能用，实际并不稳定，最后伤害比问题本身还大。</p>
+<p>第二个坑，是事故热度过去后站点失去定位，继续硬撑成半死不活的壳。</p>
+<p>第三个坑，是忽略代理层的信任和法务边界。</p>
+<p>十一最后一句</p>
+<p><strong>JioBase 最值得学的，不是它做了一个代理，而是它把一场事故压成了一个人人能照着执行的产品动作。</strong></p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>JioBase 官方首页</p>
+</li>
+<li>
+<p>robots.txt</p>
+</li>
+<li>
+<p>sitemap.xml</p>
+</li>
+<li>
+<p>about</p>
+</li>
+<li>
+<p>GitHub 仓库</p>
+</li>
+<li>
+<p>Sunith VS LinkedIn 帖子</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<p>https://jiobase.com/</p>
+<p>https://jiobase.com/robots.txt</p>
+<p>https://jiobase.com/sitemap.xml</p>
+<p>https://jiobase.com/about</p>
+<p>https://github.com/sunithvs/jiobase</p>
+<p>https://www.linkedin.com/posts/sunithvs_update-the-supabase-block-in-india-has-been-activity-7434692679281627136-DhFB</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/05/2026-05-05__published-1000002968-01__supabase-15-jiobase-com" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485627.html">← 一场高质量直播：哥飞、彪哥、壹树聊出海创业</a><a href="s23-2026-05-05__published-2650967216-01__ppt.html" style="text-align:right">五一假期以卷ppt分享结束 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

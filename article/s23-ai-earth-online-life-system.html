@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 地球 Online：我用一台电脑、一只小米手环和 AI，搭了一套现实版「药老玄幻人生系统」 · 网站出海知识库</title>
+<meta name="description" content="AI 地球 Online · 现实系统流架构实录（全量脱敏公开版）目录速览1. 为什么 90% 的“地球 Online”玩 7 天就弃坑？">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI 地球 Online：我用一台电脑、一只小米手环和 AI，搭了一套现实版「药老玄幻人生系统」</h1>
+
+<div class="meta"><time>2026-12-06</time><span>·</span><a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>AI 地球 Online · 现实系统流架构实录（全量脱敏公开版）目录速览1. 为什么 90% 的“地球 Online”玩 7 天就弃坑？</p></div>
+<div class="box"><h2>要点</h2><ul><li>手动打卡反成第二份苦差事：每次喝水、看书、运动都要自己打开 App 点加分，新鲜感撑不过 5 天，一旦忘记点两次就直接卸载。</li><li>能自己骗自己，多巴胺瞬间失效：全靠手动勾选“已完成”，大脑潜意识知道这只是自欺欺人的备忘录，没有任何真实成就感。</li><li>纯虚拟数字与现实脱钩：数值涨到 999 既换不来更好的精力状态，也换不来更高的现实产出，玩一周就索然无味。</li><li>手腕物理触达（HUD）：不掏手机，手环轻轻两下短震，抬腕一眼看到“叮！破障任务”和奖惩数字，阻力降到最低。</li><li>蓝牙耳机「药老」整点耳语：把全天环境语音复盘、手环体征和护肩动作库接给本地 AI 导师。戴上蓝牙耳机且非通话状态时，整点会有低打扰的轻声复盘与护肩带练——就像玄幻小说里随身指导的师尊。</li><li>随身语音总控（Jarvis · 多女声音色 + 随时暂停）：散步、开车或手头没空打字时，按一下说话就能查询工作进度、审批非高危事项或下发自动化任务；回传的语音回复支持 8 种风格各异的自然女声音色自由切换，播报中随时一键暂停或继续。</li><li>本地无感归档（相册 + 笔记自动同步）：回到家连上 Wi-Fi，手机照片、灵感截图自动静默归档到个人电脑并做本地 OCR 检索，让生活与思考的全部素材真正沉淀成自己的数字资产。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>AI 地球 Online · 现实系统流架构实录（全量脱敏公开版）<strong>目录速览</strong><a target="_blank" rel="noopener noreferrer" href="#why-fail">1. 为什么 90% 的“地球 Online”玩 7 天就弃坑？</a><a target="_blank" rel="noopener noreferrer" href="#arch">2. 4 层极简架构（无需买昂贵新硬件）</a><a target="_blank" rel="noopener noreferrer" href="#triggers">3. 6 大自动触发规则与「防骗自己」核销</a><a target="_blank" rel="noopener noreferrer" href="#yaolao">4. 玄幻照进现实：手环震动 + 蓝牙耳机「药老」+ 女声总控</a><a target="_blank" rel="noopener noreferrer" href="#advanced">5. 还能怎么玩出花？4 个高阶玩法模块</a><a target="_blank" rel="noopener noreferrer" href="#log">6. Day 1 → Day 30 实测预告</a></p>
+<p>很多人看过网文里的「系统流」或者玄幻小说里的「戒指老爷爷（药老）」都会心生向往：早上偷懒时脑海里突然“叮”一声弹出限时任务，刷短视频太久时系统警报响起，做完一组锻炼或读完一章书，头顶立刻跳出 <strong>体质 +2、悟性 +1</strong>。</p>
+<p>道理人人都懂——<strong>人不是不想自律，而是现实世界缺乏即时反馈</strong>。看书一天看不出智商变化，锻炼三天摸不出腹肌，熬夜一次明天好像也死不了。而游戏之所以让人上瘾，靠的是每一刀跳出来的伤害数字、金币音效和经验条。</p>
+<p>但说归说，我把这套想法真刀真枪做进自己日常用的个人 AI 手机客户端里之后，才真正摸清了里面最致命的坑，也跑通了一套<strong>不需要买任何新硬件、用现成手机 + 百元小米手环 + 个人电脑就能 24 小时运行的现实版「AI 地球 Online」</strong>。</p>
+<p><strong>写在前面（脱敏说明）：</strong>本文完整公开这套个人人生系统的架构设计、触发机制、自动验收逻辑与进阶玩法；所有真实账号、本地路径、密钥及私人健康/经营数据均已彻底脱敏。系统刚部署上线进入连续实测期，跑满 7 天 / 30 天后会把真实踩坑与数据复盘更新为公众号实操篇。 </p>
+<h3>一、先排雷：为什么市面上 90% 的“地球 Online”玩一周就弃坑？</h3>
+<p>在自己动手之前，我复盘了大量习惯打卡 App 和网友用大模型提示词手搓的“地球 OL”，发现几乎全死在同一个三连坑里：</p>
+<ul>
+<li><strong>手动打卡反成第二份苦差事</strong>：每次喝水、看书、运动都要自己打开 App 点加分，新鲜感撑不过 5 天，一旦忘记点两次就直接卸载。</li>
+<li><strong>能自己骗自己，多巴胺瞬间失效</strong>：全靠手动勾选“已完成”，大脑潜意识知道这只是自欺欺人的备忘录，没有任何真实成就感。</li>
+<li><strong>纯虚拟数字与现实脱钩</strong>：数值涨到 999 既换不来更好的精力状态，也换不来更高的现实产出，玩一周就索然无味。</li>
+</ul>
+<p>所以，我给自己立了四条死规矩：<strong>零手工打卡、全自动感知、客观数据自动验收、把物理精力与现实产出挂钩</strong>。</p>
+<h3>二、4 层极简架构：用现成百元小米手环，零破解直连</h3>
+<p>很多人以为做手环联动必须买昂贵开发板或者去逆向破解蓝牙协议，其实完全不需要。任何现成的百元小米手环 + Android 手机 + 一台个人电脑，就能拼出极稳的四层闭环：</p>
+<p><strong>① 感知层（0 人工录入）</strong>小米手环双通路（云端定时同步 + 手机 Health Connect）持续采集步数、活动分钟、站立、深睡/浅睡/REM、静息心率、血氧与压力；Android 原生 UsageStats 精确统计各 App 前台连续使用时长。<strong>② 规则与状态引擎（24/7 后台保活）</strong>运行在手机前台保活服务中，每 90 秒巡检一次行为与生理快照，本地持久化 5 维属性、XP 经验、境界等级、连胜天数与奖惩流水，外出断网照样秒级触发。<strong>③ 双通道触达（手环震动 + 耳机耳语）</strong>在官方「小米运动健康」里勾选开启个人客户端的消息通知转发。客户端一旦发出高优先级任务通知，1 秒内手环直接震动并在表盘弹窗；戴蓝牙耳机时，同步触发 AI 语音耳边提醒。<strong>④ 客观自动验收层（防自己骗自己）</strong>任务下发时记录基准快照（如当前步数或娱乐 App 累计秒数）；限时内持续比对增量，达标自动震动发奖，超时自动扣分并记录战斗日志。</p>
+<h4>人物面板：只保留 5 个挂钩真实行为的核心属性</h4>
+<p>属性不在多，而在每一项都必须有<strong>不可伪造的数据源</strong>支撑：</p>
+<p>体质 STA<strong>60</strong><em>手环步数/深睡/锻炼</em>专注 INT<strong>65</strong><em>戒娱乐/深度工作</em>悟性 WIS<strong>65</strong><em>复盘/阅读/沉淀</em>魅力 CHA<strong>55</strong><em>体态/引体/早起</em>机缘 LUCK<strong>50</strong><em>连胜/压力/突破</em></p>
+<p>随着任务完成积累经验值（XP），角色会按修仙境界逐步晋升：<code>凡躯初启 → 筑基觉醒 → 凝神自律 → 破境行者 → 宗师境 → 逆天改命</code>。所有日常体能训练（如单杠悬垂、护肩动作、每周 100 次引体副本）一经完成，属性条立刻实时跳动。</p>
+<h3>三、6 大实时触发规则：从“定闹钟”升级为“状态异常立刻震动”</h3>
+<p>传统待办是死板的“上午 10 点提醒我喝水”，往往弹出来时正好在忙，直接划掉。而「系统流」最爽的时刻，是<strong>在你刚好犯懒、久坐、刷手机上头或熬夜的那一分钟，手腕突然震动</strong>：</p>
+<p>| 触发场景 | 监测信号 | 手环震动任务（叮！） | 客观自动验收与奖惩 |<br />
+| 破障打断 | 短视频/娱乐 App 连续前台 ≥ 15 分钟 | 立刻放下手机，拉 10 个引体或吊单杠 60 秒 | 20 分钟内不回刷自动通过（体质+2 专注+2）；回刷超时扣 专注-2 机缘-1 |<br />
+| 久坐护肩 | 白天连续 120 分钟手环步数增量 &lt; 150 步 | 起身走 500 步 + 做 1 组护肩伸展动作 | 40 分钟内手环步数较基线 +500 自动通过（体质+2 魅力+1）；超时 体质-1 |<br />
+| 黄昏副本 | 16:30–20:30 今日手环步数低于目标 | 出门快走 20 分钟冲刺今日步数目标 | 手环同步总步数达标自动核销（体质+3 机缘+1）；失败 体质-2 |<br />
+| 子时休眠 | 23:30 后屏幕仍亮着刷手机 | 10 分钟内熄屏入睡，保明日满血精力 | 按时熄屏并入睡（体质+2 专注+2）；熬夜失败 体质-2 专注-2 |<br />
+| 高压调息 | 手环监测日均压力偏高（≥ 65） | 离屏散步或深呼吸 15 分钟 | 走动 400 步自动通过（悟性+2 体质+1）；失败无惩罚 |<br />
+| 晨启主线 | 早间读取昨晚手环睡眠与深睡质量 | 睡好直接冲 45 分钟核心深度工作；睡浅先晒 15 分钟晨光快走恢复 | 依据状态动态分发当日第一枪，避免低精力硬扛 |</p>
+<h3>四、把玄幻搬进现实：手环震动 + 蓝牙耳机「药老」+ 多女声随身总控</h3>
+<p>只有冰冷的文字通知，玩久了还是像工单系统。要让“人生系统”真正有血有肉，我把三个体验拼在了一起：</p>
+<ul>
+<li><strong>手腕物理触达（HUD）</strong>：不掏手机，手环轻轻两下短震，抬腕一眼看到“叮！破障任务”和奖惩数字，阻力降到最低。</li>
+<li><strong>蓝牙耳机「药老」整点耳语</strong>：把全天环境语音复盘、手环体征和护肩动作库接给本地 AI 导师。戴上蓝牙耳机且非通话状态时，整点会有低打扰的轻声复盘与护肩带练——就像玄幻小说里随身指导的师尊。</li>
+<li><strong>随身语音总控（Jarvis · 多女声音色 + 随时暂停）</strong>：散步、开车或手头没空打字时，按一下说话就能查询工作进度、审批非高危事项或下发自动化任务；回传的语音回复支持 8 种风格各异的自然女声音色自由切换，播报中随时一键暂停或继续。</li>
+<li><strong>本地无感归档（相册 + 笔记自动同步）</strong>：回到家连上 Wi-Fi，手机照片、灵感截图自动静默归档到个人电脑并做本地 OCR 检索，让生活与思考的全部素材真正沉淀成自己的数字资产。</li>
+</ul>
+<h3>五、这套系统还能怎么玩出花？（4 个高阶进阶玩法）</h3>
+<p>结合国内外真实生活 RPG 与智能穿戴自动化的最新实践，跑通基础版之后，最值得叠加上去的还有这 4 个玩法：</p>
+<ul>
+<li><strong>AI 动态「奇遇卡 / 支线任务」</strong>：不只是固定阈值，每周让 AI 结合你的睡眠、步数、专注波动生成 1–2 个反惯性微挑战（比如“换一条没走过的路散步 20 分钟”“今晚 21:00 后手机放客厅充电”），保持系统的新鲜感。</li>
+<li><strong>心愿商城（自律金币兑换真实战利品）</strong>：给每次通关发「自律金币」，但绝不是虚空画饼——提前写好自己的实体愿望清单（比如攒够 500 金币允许自己买一件心仪装备、看一场电影或彻底放空半天），把延迟满足彻底游戏化。</li>
+<li><strong>「连胜护盾 / 休整日代币」（防破窗效应）</strong>：很多人断签一天就彻底摆烂。加入“每周满 5 天达标奖励 1 枚休整护盾”，生病或出差时自动抵消断签惩罚，让系统能陪你跑一年而不是跑一周。</li>
+<li><strong>终极闭环：物理属性 × 现实产出归因</strong>：跑满 30 天后，让 AI 把「深睡时长 / 步数 / 零分心时长」和「关键工作产出 / 情绪稳定度」做相关性对照。当你亲眼从自己的数据里看到“深睡达标 + 步数过 6000 的日子，高价值产出高出 2 倍”，自律就不再靠意志力硬撑，而会变成一种停不下来的复利上瘾。</li>
+</ul>
+<h3>六、写在最后：Day 1 → Day 30 实测连载预告</h3>
+<p>今天是这套「AI 地球 Online · 手环系统流」完整落地的第 1 天。接下来我会先自己真刀真枪连续跑 7 天和 30 天，重点观察三个真实问题：</p>
+<ul>
+<li>手环实时打断刷手机的触发频率，会不会太吵或太宽松？</li>
+<li>自动步数验收与「药老」语音复盘，对实际深度工作时长和体能到底提升了多少？</li>
+<li>跑满一个月后，哪些规则真的管用、哪些设计纯属自我感动需要砍掉？</li>
+</ul>
+<p>等第一批真实跑数结果出来，我会继续在这里和公众号里更新<strong>《实操复盘篇》</strong>，把真正经得起现实检验的规则保留下来。如果你也在折腾自己的个人 AI 操作系统或现实生活 RPG，欢迎留言交流你的玩法。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/blog/ai-earth-online-life-system" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s10-unmanipulable-thinking.html">← 给自己 20 分钟，练一种不被操控的思考</a><a href="s17-b2b-meta-ad-playbook.html" style="text-align:right">Why B2B is betting on Meta →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

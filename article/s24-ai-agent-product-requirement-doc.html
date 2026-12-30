@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI Agent 应用对应的 PRD 模板（含示例） · 网站出海知识库</title>
+<meta name="description" content="Post Container 这篇 PRD 模板专为想做 AI Agent 产品的团队准备。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI Agent 应用对应的 PRD 模板（含示例）</h1>
+
+<div class="meta"><time>2025-09-11</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/data.html">数据分析</a> / <a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">GEO/AI 流量</span><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">建站</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 这篇 PRD 模板专为想做 AI Agent 产品的团队准备。</p></div>
+<div class="box"><h2>要点</h2><ul><li>保留传统软件 PRD 的条理性（背景、范围、功能、埋点、规划）</li><li>重点补充 AI Agent 特有部分：记忆机制、工具调用、流程编排（基于 LangGraph 框架思维，让你的 Agent 真正”智能”）</li><li>你的竞品是人</li><li>你的痛点是人对应的特定场景解决方案没做好能增强或可以平替的</li><li>从而替代“人工 + 多工具拼凑”的低效流程</li><li>不能简单写死流程</li><li>总有例外和判断需要脑子</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>这篇 PRD 模板专为想做 AI Agent 产品的团队准备。别再用传统软件 PRD 套 AI Agent 产品了，那样只会踩坑！</p>
+<p>但我还是个这块的小白，多交流多交流 ～</p>
+<p>这篇 PRD 模板专为想做 AI Agent 产品的团队准备。别再用传统软件 PRD 套 AI Agent 产品了，那样只会踩坑！</p>
+<p>但我还是个这块的小白，多交流多交流 ～</p>
+<h3>一、开搞前先想清楚：你到底要做啥？</h3>
+<h4>AI Agent ≠ 传统功能模块</h4>
+<p>很多团队上来就说：”我们要做个 AI 功能！那还是带了 AI 能力的传统功能”</p>
+<p><strong>错了！</strong></p>
+<p>AI Agent 本质上是个 <strong>拟人化角色</strong>，比如”设计师实习生”、”客服小助手”、”数据分析师”。</p>
+<p>✅ <strong>目标明确</strong>：用 Agent 替代/增强人工在特定场景的能力（如自动生成 Logo、智能客服回复）</p>
+<p>✅ <strong>定位清晰</strong>：不是做功能，是在”雇佣”一个数字员工</p>
+<h4>这份 PRD 和传统有啥不同？</h4>
+<ul>
+<li>保留传统软件 PRD 的条理性（背景、范围、功能、埋点、规划）</li>
+<li><strong>重点补充</strong> AI Agent 特有部分：记忆机制、工具调用、流程编排（基于 LangGraph 框架思维，让你的 Agent 真正”智能”）</li>
+</ul>
+<p><strong>记住：别用做 App 的思路做 AI Agent 应用，那样只会做出个”智障助手”！</strong></p>
+<h3>二、市场调研：为啥要做这个 AI Agent？</h3>
+<h4>用户痛点分析（必须搞清楚）</h4>
+<ul>
+<li>你的竞品是人</li>
+<li>你的痛点是人对应的特定场景解决方案没做好能增强或可以平替的</li>
+<li>从而替代“人工 + 多工具拼凑”的低效流程</li>
+</ul>
+<p>你遇到的特定场景，具备下面特征之一，就可以考虑了：</p>
+<p>• 不能简单写死流程<br />
+• 总有例外和判断需要脑子<br />
+• 数据又乱又多让人头大</p>
+<h3>三、产品范围：Agent 到底能干啥？</h3>
+<h4>输入输出要明确</h4>
+<p><strong>触发方式（When）</strong>：</p>
+<ul>
+<li>文本输入：”帮我设计个 Logo”</li>
+<li>文件上传：品牌介绍 PDF</li>
+<li>语音指令：语音转文字后处理</li>
+<li>API 调用：其他系统集成</li>
+</ul>
+<p><strong>最终产出（What）</strong>：</p>
+<ul>
+<li>Brand Logo 设计图 + 设计说明</li>
+<li>可编辑的设计文件</li>
+</ul>
+<p><strong>中间能力</strong>：</p>
+<ul>
+<li>品牌分析：提取品牌关键词、行业特征</li>
+<li>创意生成：基于品牌 DNA 生成设计概念</li>
+<li>图像生成：调用 AI 绘图 API 生成 Logo</li>
+</ul>
+<p><strong>记住：Agent 的价值在于基于你的指令，智能端到端拿到结果，不是单点功能！</strong></p>
+<h3>四、能力拆解：Agent 的”技能树”</h3>
+<h4>原子能力清单（Tools/Abilities）</h4>
+<p>把 Agent 想象成一个实习生，他需要掌握哪些技能？</p>
+<p>| 能力名称 | 功能描述 | 拟人化理解 |<br />
+| brand_analyzer | 分析品牌信息，提取关键特征 | 像设计师看 Brief，理解客户需求 |<br />
+| design_generator | 基于品牌特征生成设计概念 | 像设计师脑暴，想创意方向 |<br />
+| image_creator | 调用 AI 绘图 API 生成图像 | 像设计师用 PS，把想法变成图 |<br />
+| feedback_processor | 处理用户反馈，优化设计 | 像设计师听客户意见，调整方案 |<br />
+| file_exporter | 导出各种格式的设计文件 | 像设计师交付，准备各种格式 |</p>
+<p><strong>每个能力都要拟人化定义，这样开发和测试时更容易理解！</strong></p>
+<h3>五、Node 流程编排：Agent 怎么”干活”？</h3>
+<h4>Node 编排思维</h4>
+<p><strong>Node = 一步具体工作</strong>，由多个能力组合完成。</p>
+<h5>示例：LogoDesignNode</h5>
+<p><strong>场景</strong>：用户上传品牌介绍，要求生成 Logo</p>
+<p><strong>进入条件</strong>：</p>
+<ul>
+<li>用户输入包含”Logo”、”设计”等关键词</li>
+<li>已获取品牌基础信息（名称、行业、理念）- 备注：可 HITL（人工介入）</li>
+</ul>
+<p><strong>执行流程</strong>：</p>
+<p>| 1. brand_analyzer(brand_info) → 提取：行业=科技、风格=现代简约、色彩=蓝色系 2. design_generator(brand_features) → 生成：3个设计概念方向 3. image_creator(concept_1, concept_2, concept_3) → 并行生成：3张 Logo 图片 4. 输出结构化结果 |</p>
+<p><strong>输出产物</strong>：</p>
+<p>| { "concepts" : [ { "id" : 1 , "name" : "科技几何风" , "description" : "简洁的几何图形，体现科技感" , "image_url" : "https://..." , "color_palette" :  "#1A73E8" , "#34A853"  } ] , "brand_analysis" : "现代科技公司，追求创新与可靠性..." , "usage_guide" :  "适用于网站 Header" , "社交媒体头像" , "名片设计"  } |</p>
+<p><strong>失败策略</strong>：</p>
+<ul>
+<li><code>brand_analyzer</code> 失败 → 要求用户补充品牌信息</li>
+<li><code>image_creator</code> 超时 → 返回文字描述，提示稍后重试</li>
+<li>所有概念生成失败 → 提供通用模板，建议人工设计</li>
+</ul>
+<p><strong>HITL（人工介入）</strong>：</p>
+<ul>
+<li>用户可以点击”重新生成”</li>
+<li>用户可以调整色彩偏好：”我想要红色系”</li>
+<li>用户可以选择风格：”我更喜欢第2个概念”</li>
+</ul>
+<p><strong>核心思路：把复杂任务拆解成可控的小步骤，每步都有兜底方案！</strong></p>
+<h3>六、Prompt 工程：让 Agent “聪明”起来</h3>
+<h4>System Prompt 设计</h4>
+<p>| 你是一个专业的品牌 Logo 设计助手，具备以下能力： <strong>角色定位</strong>： - 像一个有3年经验的品牌设计师 - 理解商业需求，不只是做"艺术品" - 专注简洁实用，避免过度设计 <strong>工作流程</strong>： 1. 深度理解品牌：行业、价值观、目标用户 2. 生成设计概念：至少3个不同方向 3. 输出标准格式：必须是可解析的 JSON 4. 提供使用建议：什么场景用什么版本 <strong>输出要求</strong>： - 严格 JSON 格式，包含所有必需字段 - 设计说明要具体，不能用"现代感"等空泛词汇 - 色彩搭配要给出具体 HEX 值 - 字体推荐要考虑版权和可获得性 <strong>边界条件</strong>： - 拒绝政治、宗教、暴力相关设计需求 - 不抄袭知名品牌 Logo - 避免过于复杂的设计元素 |</p>
+<h4>Guardrails（护栏机制）</h4>
+<p><strong>输出规范</strong>：</p>
+<ul>
+<li>✅ 必须返回有效 JSON</li>
+<li>✅ 每个字段都要有内容，不能为空</li>
+<li>✅ 图片 URL 必须可访问</li>
+</ul>
+<p><strong>内容安全</strong>：</p>
+<ul>
+<li>🚫 不生成涉及敏感话题的设计</li>
+<li>🚫 不使用有版权争议的元素</li>
+<li>🚫 不输出低俗、暴力内容</li>
+</ul>
+<p><strong>质量控制</strong>：</p>
+<ul>
+<li>设计概念要有明确差异化</li>
+<li>色彩搭配要符合品牌调性</li>
+<li>字体选择要考虑可读性</li>
+</ul>
+<p><strong>记住：好的 Prompt 是 Agent 智能的基础，别偷懒！</strong></p>
+<h3>七、记忆系统：让 Agent “记住”用户</h3>
+<h4>短期记忆（会话级别）</h4>
+<p><strong>存储内容</strong>：</p>
+<ul>
+<li>用户本次输入的品牌信息</li>
+<li>已生成的设计概念</li>
+<li>用户的反馈和偏好调整</li>
+<li>当前任务的执行状态</li>
+</ul>
+<p><strong>存储方式</strong>：Redis / 内存数据库</p>
+<p><strong>生命周期</strong>：会话结束后清理（通常24小时）</p>
+<h4>长期记忆（用户级别）</h4>
+<p><strong>存储内容</strong>：</p>
+<ul>
+<li>用户的设计偏好（喜欢的色彩、风格）</li>
+<li>历史设计作品</li>
+<li>品牌资产库（Logo、色彩规范、字体）</li>
+<li>使用习惯和反馈模式</li>
+</ul>
+<p><strong>存储方式</strong>：Vector Database（如 Pinecone、Weaviate）</p>
+<p><strong>应用场景</strong>：</p>
+<ul>
+<li>新设计时参考历史偏好</li>
+<li>保持品牌一致性</li>
+<li>个性化推荐</li>
+</ul>
+<p><strong>核心思路：短期记忆保证对话连贯，长期记忆实现个性化体验（即理解为 DNA）！</strong></p>
+<h3>八、HITL 设计：人机协作的艺术</h3>
+<h4>什么时候需要人工介入？</h4>
+<p><strong>必须介入</strong>：</p>
+<ul>
+<li>生成内容涉及敏感话题</li>
+<li>技术故障导致无法正常输出</li>
+<li>用户明确要求人工客服</li>
+</ul>
+<p><strong>建议介入</strong>：</p>
+<ul>
+<li>用户连续3次不满意结果</li>
+<li>复杂定制需求超出 Agent 能力</li>
+<li>高价值客户的重要项目</li>
+</ul>
+<h4>交互方式设计</h4>
+<p><strong>聊天框内按钮</strong>：</p>
+<ul>
+<li>“重新生成” - 触发新一轮设计</li>
+<li>“调整色彩” - 打开色彩选择器</li>
+<li>“联系设计师” - 转人工服务</li>
+</ul>
+<p><strong>实时编辑器</strong>：</p>
+<ul>
+<li>用户可以直接修改设计元素</li>
+<li>修改会实时同步到 Agent 记忆</li>
+<li>支持撤销/重做操作</li>
+</ul>
+<p><strong>记住：HITL 不是 Agent 的失败，而是提供更好用户体验的手段！</strong></p>
+<h3>九、性能指标：怎么知道 Agent 做得好不好？</h3>
+<h4>核心 KPI</h4>
+<p><strong>响应性能</strong>：</p>
+<ul>
+<li>Logo 生成时间 ≤ 30s</li>
+<li>系统响应时间 ≤ 3s</li>
+<li>并发用户支持 ≥ 100</li>
+</ul>
+<p><strong>质量指标</strong>：</p>
+<ul>
+<li>生成成功率 ≥ 95%</li>
+<li>用户满意度 ≥ 4.0/5.0</li>
+<li>重新生成率 ≤ 30%</li>
+</ul>
+<p><strong>商业指标</strong>：</p>
+<ul>
+<li>付费转化率 ≥ 5%</li>
+<li>用户留存率（7天）≥ 60%</li>
+<li>平均会话时长 ≥ 10分钟</li>
+</ul>
+<h4>埋点设计</h4>
+<p><strong>用户行为埋点</strong>：</p>
+<p>| // 用户开始设计 track ( 'logo_design_start' , { user_id : 'xxx' , brand_info : {...}, timestamp : Date . now () }); // 生成完成 track ( 'logo_generated' , { user_id : 'xxx' , generation_time : 25.6 , concepts_count : 3 , success : true }); // 用户反馈 track ( 'user_feedback' , { user_id : 'xxx' , rating : 4 , selected_concept : 2 , regenerate_count : 1 }); |</p>
+<p><strong>系统性能埋点</strong>：</p>
+<ul>
+<li>API 调用耗时</li>
+<li>模型推理时间</li>
+<li>错误率统计</li>
+<li>资源使用情况</li>
+</ul>
+<p><strong>记住：没有数据就没有优化方向，埋点要从第一版就开始做！</strong></p>
+<h3>十、降级策略：Agent “罢工”了怎么办？</h3>
+<h4>常见故障场景</h4>
+<p><strong>AI 模型故障</strong>：</p>
+<ul>
+<li>主模型不可用 → 切换备用模型</li>
+<li>生成质量异常 → 降级到模板方案</li>
+<li>响应超时 → 返回缓存结果</li>
+</ul>
+<p><strong>外部服务故障</strong>：</p>
+<ul>
+<li>图片生成 API 挂了 → 提供文字描述 + 手绘草图</li>
+<li>存储服务异常 → 本地临时存储</li>
+<li>网络问题 → 离线模式（基础功能）</li>
+</ul>
+<h4>用户体验降级</h4>
+<p><strong>优雅降级原则</strong>：</p>
+<ul>
+<li>🎯 核心功能优先保证</li>
+<li>💬 及时告知用户当前状态</li>
+<li>🔄 提供替代解决方案</li>
+<li>⏰ 给出预期恢复时间</li>
+</ul>
+<p><strong>降级方案示例</strong>：</p>
+<p>| "抱歉，AI 设计师正在忙碌中 😅 为您提供以下替代方案： 1. 📝 先保存您的需求，稍后为您生成 2. 🎨 查看热门设计模板库 3. 👨💻 联系人工设计师（预计等待5分钟） 我们预计10分钟内恢复正常服务" |</p>
+<p><strong>记住：故障不可怕，可怕的是用户不知道发生了什么！</strong></p>
+<h3>小结：AI Agent PRD 的核心要点</h3>
+<p>✅ <strong>定位清晰</strong>：Agent 是数字员工，不是功能模块</p>
+<p>✅ <strong>能力拆解</strong>：用拟人化思维设计原子能力</p>
+<p>✅ <strong>流程编排</strong>：Node 思维，每步可控可兜底</p>
+<p>✅ <strong>Prompt 工程</strong>：好的 Prompt 是智能的基础</p>
+<p>✅ <strong>记忆设计</strong>：短期保证连贯，长期实现个性化</p>
+<p>✅ <strong>HITL 机制</strong>：人机协作，而非完全自动化</p>
+<p>✅ <strong>性能监控</strong>：数据驱动优化，持续迭代</p>
+<p>✅ <strong>降级策略</strong>：优雅处理故障，保证用户体验</p>
+<p><strong>最后的最后</strong>：做 AI Agent 产品，技术只是基础，真正的挑战在于理解用户需求、设计交互体验、优化商业模式。</p>
+<p>别只盯着模型参数，多关注用户是否愿意为你的 Agent 付费！</p>
+<p><strong>原创不易，转载请注明出处！</strong> 如果这份 PRD 模板对你有帮助，欢迎分享给更多做 AI 产品的朋友 ～</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E5%BC%80%E6%90%9E%E5%89%8D%E5%85%88%E6%83%B3%E6%B8%85%E6%A5%9A%EF%BC%9A%E4%BD%A0%E5%88%B0%E5%BA%95%E8%A6%81%E5%81%9A%E5%95%A5%EF%BC%9F">一、开搞前先想清楚：你到底要做啥？</a>  - <a target="_blank" rel="noopener noreferrer" href="#AI-Agent-%E2%89%A0-%E4%BC%A0%E7%BB%9F%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97">AI Agent ≠ 传统功能模块</a> - <a target="_blank" rel="noopener noreferrer" href="#%E8%BF%99%E4%BB%BD-PRD-%E5%92%8C%E4%BC%A0%E7%BB%9F%E6%9C%89%E5%95%A5%E4%B8%8D%E5%90%8C%EF%BC%9F">这份 PRD 和传统有啥不同？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E5%B8%82%E5%9C%BA%E8%B0%83%E7%A0%94%EF%BC%9A%E4%B8%BA%E5%95%A5%E8%A6%81%E5%81%9A%E8%BF%99%E4%B8%AA-AI-Agent%EF%BC%9F">二、市场调研：为啥要做这个 AI Agent？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%94%A8%E6%88%B7%E7%97%9B%E7%82%B9%E5%88%86%E6%9E%90%EF%BC%88%E5%BF%85%E9%A1%BB%E6%90%9E%E6%B8%85%E6%A5%9A%EF%BC%89">用户痛点分析（必须搞清楚）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E4%BA%A7%E5%93%81%E8%8C%83%E5%9B%B4%EF%BC%9AAgent-%E5%88%B0%E5%BA%95%E8%83%BD%E5%B9%B2%E5%95%A5%EF%BC%9F">三、产品范围：Agent 到底能干啥？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E8%A6%81%E6%98%8E%E7%A1%AE">输入输出要明确</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E8%83%BD%E5%8A%9B%E6%8B%86%E8%A7%A3%EF%BC%9AAgent-%E7%9A%84%E2%80%9D%E6%8A%80%E8%83%BD%E6%A0%91%E2%80%9D">四、能力拆解：Agent 的”技能树”</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E5%8E%9F%E5%AD%90%E8%83%BD%E5%8A%9B%E6%B8%85%E5%8D%95%EF%BC%88Tools-Abilities%EF%BC%89">原子能力清单（Tools/Abilities）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81Node-%E6%B5%81%E7%A8%8B%E7%BC%96%E6%8E%92%EF%BC%9AAgent-%E6%80%8E%E4%B9%88%E2%80%9D%E5%B9%B2%E6%B4%BB%E2%80%9D%EF%BC%9F">五、Node 流程编排：Agent 怎么”干活”？</a>  - <a target="_blank" rel="noopener noreferrer" href="#Node-%E7%BC%96%E6%8E%92%E6%80%9D%E7%BB%B4">Node 编排思维</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%A4%BA%E4%BE%8B%EF%BC%9ALogoDesignNode">示例：LogoDesignNode</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AD%E3%80%81Prompt-%E5%B7%A5%E7%A8%8B%EF%BC%9A%E8%AE%A9-Agent-%E2%80%9C%E8%81%AA%E6%98%8E%E2%80%9D%E8%B5%B7%E6%9D%A5">六、Prompt 工程：让 Agent “聪明”起来</a>  - <a target="_blank" rel="noopener noreferrer" href="#System-Prompt-%E8%AE%BE%E8%AE%A1">System Prompt 设计</a> - <a target="_blank" rel="noopener noreferrer" href="#Guardrails%EF%BC%88%E6%8A%A4%E6%A0%8F%E6%9C%BA%E5%88%B6%EF%BC%89">Guardrails（护栏机制）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%83%E3%80%81%E8%AE%B0%E5%BF%86%E7%B3%BB%E7%BB%9F%EF%BC%9A%E8%AE%A9-Agent-%E2%80%9C%E8%AE%B0%E4%BD%8F%E2%80%9D%E7%94%A8%E6%88%B7">七、记忆系统：让 Agent “记住”用户</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%9F%AD%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%88%E4%BC%9A%E8%AF%9D%E7%BA%A7%E5%88%AB%EF%BC%89">短期记忆（会话级别）</a> - <a target="_blank" rel="noopener noreferrer" href="#%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%88%E7%94%A8%E6%88%B7%E7%BA%A7%E5%88%AB%EF%BC%89">长期记忆（用户级别）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AB%E3%80%81HITL-%E8%AE%BE%E8%AE%A1%EF%BC%9A%E4%BA%BA%E6%9C%BA%E5%8D%8F%E4%BD%9C%E7%9A%84%E8%89%BA%E6%9C%AF">八、HITL 设计：人机协作的艺术</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E4%BA%BA%E5%B7%A5%E4%BB%8B%E5%85%A5%EF%BC%9F">什么时候需要人工介入？</a> - <a target="_blank" rel="noopener noreferrer" href="#%E4%BA%A4%E4%BA%92%E6%96%B9%E5%BC%8F%E8%AE%BE%E8%AE%A1">交互方式设计</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B9%9D%E3%80%81%E6%80%A7%E8%83%BD%E6%8C%87%E6%A0%87%EF%BC%9A%E6%80%8E%E4%B9%88%E7%9F%A5%E9%81%93-Agent-%E5%81%9A%E5%BE%97%E5%A5%BD%E4%B8%8D%E5%A5%BD%EF%BC%9F">九、性能指标：怎么知道 Agent 做得好不好？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E6%A0%B8%E5%BF%83-KPI">核心 KPI</a> - <a target="_blank" rel="noopener noreferrer" href="#%E5%9F%8B%E7%82%B9%E8%AE%BE%E8%AE%A1">埋点设计</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%8D%81%E3%80%81%E9%99%8D%E7%BA%A7%E7%AD%96%E7%95%A5%EF%BC%9AAgent-%E2%80%9C%E7%BD%A2%E5%B7%A5%E2%80%9D%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F">十、降级策略：Agent “罢工”了怎么办？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E5%B8%B8%E8%A7%81%E6%95%85%E9%9A%9C%E5%9C%BA%E6%99%AF">常见故障场景</a> - <a target="_blank" rel="noopener noreferrer" href="#%E7%94%A8%E6%88%B7%E4%BD%93%E9%AA%8C%E9%99%8D%E7%BA%A7">用户体验降级</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%B0%8F%E7%BB%93%EF%BC%9AAI-Agent-PRD-%E7%9A%84%E6%A0%B8%E5%BF%83%E8%A6%81%E7%82%B9">小结：AI Agent PRD 的核心要点</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/ai-agent-product-requirement-doc/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2025-09-11__published-1000002641-01__20-saas.html">← 20天，两百万访客，而且是saas</a><a href="s23-2025-09-12__published-1000002637-01__untitled.html" style="text-align:right">搞流量的感觉 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

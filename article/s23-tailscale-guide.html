@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tailscale 极简入门指南：AI 时代，用 5 分钟把你的所有电脑、手机和云服务器连成一台机器 · 网站出海知识库</title>
+<meta name="description" content="极简入门指南 · 人类 3 分钟读懂 × AI Agent 自动装机 × 多平台一键复制 📋 多平台版式一键复制（自动适配各平台编辑器规则）X 长文用纯净富文本 · 公众号用内联 CSS · 小红书用呼吸感纯文本 · Agent 用纯…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Tailscale 极简入门指南：AI 时代，用 5 分钟把你的所有电脑、手机和云服务器连成一台机器</h1>
+
+<div class="meta"><time>2026-12-14</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>极简入门指南 · 人类 3 分钟读懂 × AI Agent 自动装机 × 多平台一键复制 📋 多平台版式一键复制（自动适配各平台编辑器规则）X 长文用纯净富文本 · 公众号用内联 CSS · 小红书用呼吸感纯文本 · Agent 用纯…</p></div>
+<div class="box"><h2>要点</h2><ul><li>在外调家里算力：家里放着大内存 Mac 或独显台式机，跑着本地语音模型、本地转写、ComfyUI 或 Blender 渲染。</li><li>把重构建甩给云主机：像我平时做网站和容器打包，绝不让主力 Mac 发烫卡死，而是把重编译直接通过 Tailscale 内网 SSH 丢给远端 Linux 构建机跑。</li><li>- &quot;*.ts.net&quot;</li><li>- &quot;*.tailscale.com&quot;</li><li>- &quot;tailscale.com&quot;</li><li>- &quot;tailscale.io&quot;</li><li>- 100.64.0.0/10</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>极简入门指南 · 人类 3 分钟读懂 × AI Agent 自动装机 × 多平台一键复制</p>
+<p>📋 多平台版式一键复制（自动适配各平台编辑器规则）X 长文用纯净富文本 · 公众号用内联 CSS · 小红书用呼吸感纯文本 · Agent 用纯 .md<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/tailscale-guide.md">查看纯 .md 规范</a>提示：点击任意平台按钮，会自动把对应版式写入剪贴板，并在下方展开实时预览与字数核对。预览</p>
+<p>不用折腾路由器端口映射、不用买昂贵公网 IP：5 分钟给你的电脑、手机和云主机拉通一根端到端加密的虚拟局域网线。<strong>目录速览</strong><a target="_blank" rel="noopener noreferrer" href="#how-to-read">0. 本文使用方法（人看原理，AI 装机）</a><a target="_blank" rel="noopener noreferrer" href="#principle">1. 一句话懂原理 + 免费版真相</a><a target="_blank" rel="noopener noreferrer" href="#scenarios">2. AI 玩家最香的 4 个场景</a><a target="_blank" rel="noopener noreferrer" href="#six-gems">3. 免费版自带的 6 个宝藏功能</a><a target="_blank" rel="noopener noreferrer" href="#pitfalls">4. 国内必踩的 4 个坑（含 Clash 共存解）</a><a target="_blank" rel="noopener noreferrer" href="#security">5. 4 条不可妥协的安全铁律</a><a target="_blank" rel="noopener noreferrer" href="#agent-checklist">6. 3 步极简上手 + AI 自动装机清单</a><strong>🧭 本文使用方法（先读懂，再交给 AI 干活）：</strong><br />
+ 先花 3 分钟自己把这篇文章从头读完，搞明白<strong>「虚拟网线怎么通」「和代理软件怎么共存」「哪 4 条安全边界绝对不能破」</strong>。<br />
+ 读完之后，别自己对着英文文档一点点折腾——直接点上面<strong>「复制给 AI Agent (.md)」</strong>，把全文贴给你的 Codex、Claude Code、Antigravity 或 OpenClaw，让它当装机工，照着文末清单一步步帮你把全套环境配好并跑通自检。 </p>
+<p>先泼一盆最诚实的冷水，帮你省时间：<strong>如果你平时只有一台电脑加一部手机，既不打算远程控电脑、也不跑本地 AI 或云主机，那你根本没必要多装 Tailscale。</strong></p>
+<p>以前大家一台电脑打天下，传个文件丢微信文件传输助手，存点资料扔网盘，设备各过各的日子，完全够用。只有极少数折腾 NAS 的极客，才会去啃公网 IP、DDNS 和端口映射那些硬骨头。</p>
+<p>但到了 AI 时代，情况一下变了。</p>
+<p>越来越多人的设备开始<strong>真正分工替你干活</strong>：家里高配 Mac 或显卡主机跑本地模型和个人知识库，出门带着轻薄本写方案，口袋里的手机随时要看 Agent 进度、下发指令，云端还挂着一台 24 小时待命的 Linux 主机负责编译、构建和跑定时任务。</p>
+<p>设备一散开，痛点马上就来了：它们隔着不同的路由器和运营商，谁也看不见谁。你每天被迫当<strong>人肉传话筒和移动硬盘</strong>，来回倒文件、复制报错、在手机小屏上捏着放大镜划远程桌面。</p>
+<p>而 <strong>Tailscale</strong>，就是把这一堆散落的机器重新拧成「一台超级电脑」的最短路径。</p>
+<h3>一、一句话懂原理 + 2026 个人免费版实测真相</h3>
+<p>别被「Mesh VPN」「WireGuard」「NAT 穿透」这些名词吓住，普通人只记一句话就够了：</p>
+<p><strong>💡 一句话原理：</strong>Tailscale 在你名下所有设备之间，拉了一根<strong>看不见的端到端加密虚拟网线</strong>。不管机器放在家里、公司、咖啡馆还是海外机房，只要装上客户端并登录同一个账号，每台设备都会领到一个 <code>100.x.x.x</code> 开头的专属内网门牌号——在系统眼里，它们就像插在客厅同一个路由器下面。 </p>
+<p>底层连接非常聪明：两台设备刚见面时，先通过官方中转站（DERP）打个招呼；只要网络条件允许，立刻自动升级为<strong>点对点加密直连（P2P）</strong>，延迟低至几毫秒；实在穿不过去时，自动退回加密中转兜底。全程不用改家里路由器一行配置，也不用花钱买公网 IP。</p>
+<p>很多人关心免费版是不是阉割版。我对照 2026 年最新官方 Personal 个人免费版政策核了一遍，坦白说大方得离谱：</p>
+<p>Personal 个人版<strong>$0 / 月</strong>非商业个人自用永久免费成员人数上限<strong>6 位用户</strong>自己或拉家人协作都够用普通设备数量<strong>不限台数</strong>带 Tag 托管服务器限 50 台高阶功能开放度<strong>全量开放</strong>DNS / 传文件 / 路由 / Funnel</p>
+<p>也就是说，下面聊到的全部实战场景和 6 个宝藏功能，<strong>个人免费版一分钱不花全都能用</strong>。</p>
+<h3>二、为什么 AI 玩家都在装？4 个立刻真香的实战场景</h3>
+<p>装完 Tailscale，别把它当成冷冰冰的网络工具。结合我自己每天跑多台 Mac、安卓手机和云端构建机的真实体验，这 4 个场景最容易让你产生「早知道早点装」的瞬间：</p>
+<p>图 1：出门在外一台手机，就能顺着 100.x.x.x 私有网线直连家里主机、个人知识库与云端服务器。</p>
+<h4>场景 1：手机全球零延迟遥控家里电脑干活</h4>
+<p>现在用 Orca 或自建网页控制台带十几个 AI Agent 干活，最爽的体验不是天天守在书桌前，而是出门吃饭、坐地铁甚至冬天躺在被窝里，掏出手机看一眼进度、点一下审批、发一条新任务。</p>
+<p>只要家里常驻的 Mac 和口袋里的手机都在同一张 Tailscale 网里，4G/5G 下直接通过内网地址直连电脑上的 Orca 或本地控制台，告别在几寸手机屏上捏放大镜划传统远程桌面的折磨。你人在国内还是飞去海外出差，手感几乎一模一样。</p>
+<h4>场景 2：白嫖家里高配机算力，把重活甩给异地机器或云主机</h4>
+<p>这一招对 AI 玩家极其实用，正反两个方向都能打：</p>
+<ul>
+<li><strong>在外调家里算力</strong>：家里放着大内存 Mac 或独显台式机，跑着本地语音模型、本地转写、ComfyUI 或 Blender 渲染。在办公室或咖啡馆用轻薄本打开浏览器，直接走 Tailscale 内网访问家里本机网页端口，外表是在笔记本上点按钮，后台出算力的是家里机器，隐私文件还不离开自己硬盘。</li>
+<li><strong>把重构建甩给云主机</strong>：像我平时做网站和容器打包，绝不让主力 Mac 发烫卡死，而是把重编译直接通过 Tailscale 内网 SSH 丢给远端 Linux 构建机跑。服务器连公网 SSH 端口都不用裸露，只认 <code>100.x.x.x</code> 暗门进出，既快又安心。</li>
+</ul>
+<h4>场景 3：家里电脑 / NAS 变本地盘，给多台电脑的 AI 共享同一份资料</h4>
+<p>家里有群晖 NAS，哪怕没有 NAS 只有一台常开机的旧电脑，只要打开系统自带的文件共享，你在外面电脑上直接顺着 Tailscale 映射成一块本地磁盘。</p>
+<p>双击就能读写原文件，不用微信压画质、不用等网盘限速。更重要的是，<strong>不同电脑里的 AI Agent 可以直接挂载读取同一份素材库和文档目录</strong>，省掉无数次手动上传搬运。</p>
+<h4>场景 4：电脑隔空操控手机 + 全平台无损隔空投送</h4>
+<p>如果你用安卓手机，开启开发者选项里的「无线调试」并与电脑完成一次配对后，只要两头连着 Tailscale，哪怕手机和电脑相隔几百公里（各自连着不同 Wi-Fi），电脑里的 AI Agent 依然能顺着手机的 <code>100.x.x.x</code> 地址和调试端口接管手机自动跑真机测试或录屏。</p>
+<p>哪怕你不折腾 ADB，平时混用 Mac、Windows、iPhone 和安卓，用自带的 <strong>Taildrop</strong> 传原图和几百兆大视频，一样是跨系统、跨距离的无损「隔空投送」。</p>
+<h3>三、免费版自带的 6 个宝藏功能（新手按需开启）</h3>
+<p>和用任何高上限工具一样，<strong>起步阶段千万别贪全</strong>。下面这 6 个功能个人免费版全都开了，但我的建议非常明确：<strong>新手第一天只开前 2 个就够了，后面 4 个什么时候真碰到需求再回来翻表。</strong></p>
+<p>| 功能 | 大白话干嘛用 | 推荐阶段 | 一句话怎么开 |<br />
+| 1. MagicDNS 起小名 | 给每台机器起英文短名（如 home-mac ），彻底告别死记 100.x.x.x 数字串 | 必开（Day 1） | 网页后台 DNS 页点开 MagicDNS，改好设备名即可 |<br />
+| 2. Taildrop 隔空传 | 全平台版 AirDrop：Mac / Windows / 安卓 / iOS 不限距离无损传大文件 | 必开（Day 1） | 后台 General 开启 Send Files，右键文件或命令行秒发 |<br />
+| 3. 子网路由 Subnet Router | 让家里一台常开机当「门卫」，你在外面直接管家里路由器、打印机等装不了客户端的老设备 | 进阶按需 | 主机发布 192.168.x.0/24 网段，网页后台点一下批准 |<br />
+| 4. 出口节点 Exit Node | 出差连酒店公共 Wi-Fi 时，一键把上网流量加密钻回家里或公司宽带再出门 | 进阶按需 | 目标机设为 Exit Node 并在后台批准，托盘菜单一键切换 |<br />
+| 5. 单台设备分享 Share | 临时让同事或朋友连你某一台机器看工具/拿素材，碰不到你网里其他设备 | 进阶按需 | 后台设备右侧点三个点 → Share 生成链接，用完一键收回 |<br />
+| 6. 临时公网网址 Funnel | AI 在本机写了个小网页想发给没装 Tailscale 的朋友看一眼，免买服务器和域名 | 谨慎按需 | 终端跑 tailscale funnel 3000 出 HTTPS 链接，看完立刻关 |</p>
+<h3>四、国内 AI 玩家 90% 会踩的 4 个硬核大坑（含 Clash 共存终极解）</h3>
+<p>教程看起来总是风平浪静，真装上去第一天把人劝退的，90% 都卡在下面这 4 个真实坑里——尤其是第一个。</p>
+<p>图 2：把私有网段与 UDP 打洞放行直连，Tailscale 和代理软件就能各自跑在独立车道上，互不抢路。</p>
+<h4>大坑 1（最致命）：同时开 Clash Verge / Mihomo 代理，Tailscale 直接变卡或断连</h4>
+<p>几乎所有国内 AI 玩家电脑上都常年挂着代理分流工具。一旦两套虚拟网卡撞在一起，典型症状就是：Tailscale 图标一直转圈、访问设备小名 <code>*.ts.net</code> 被 Fake-IP 劫持成 <code>198.18.x.x</code> 直接打不开，或者 <code>UDP 41641</code> 打洞包被拐去绕代理，延迟从 5ms 飙升到 300ms。</p>
+<p>不用到处拼凑过时教程，直接把下面这段黄金共存规则合并进你的 <strong>Clash Verge Rev / Mihomo</strong> 配置（修改前记得先备份原文件）：</p>
+<p>Clash Verge Rev / Mihomo × Tailscale 共存黄金配置</p>
+<pre><code>dns:
+  fake-ip-filter:
+    - &quot;*.ts.net&quot;
+    - &quot;*.tailscale.com&quot;
+    - &quot;tailscale.com&quot;
+    - &quot;tailscale.io&quot;
+  nameserver-policy:
+    &quot;*.ts.net&quot;: &quot;100.100.100.100&quot;
+
+tun:
+  route-exclude-address:
+    - 100.64.0.0/10
+    - fd7a:115c:a1e0::/48
+
+rules:
+  # 置顶：Tailscale 内网网段强制直连，加 no-resolve 防止触发 DNS 污染
+  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  - IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,ts.net,DIRECT
+  # 关键：放行 Tailscale UDP 打洞直连，保住低延迟 P2P
+  - AND,((DOMAIN-SUFFIX,tailscale.com),(NETWORK,UDP)),DIRECT
+</code></pre>
+<p>配完怎么确认真的没打架？终端直接敲两行自检命令：</p>
+<p>两行命令 10 秒验真（看到 UDP: true + direct 才算真通）</p>
+<pre><code>tailscale netcheck          # 确认 UDP: true，且能拿到最近的中继节点
+tailscale ping &lt;设备小名&gt;   # 看到 via x.x.x.x:41641 (direct) 即点对点直连成功
+</code></pre>
+<h4>大坑 2：出门连不上家里的 Mac？多半不是网断了，是电脑睡着了</h4>
+<p>Tailscale 装在你自己的机器上，不是云端托管服务器。笔记本盖子一合进入休眠断网，神仙也连不上。如果你打算把家里 Mac 当 AI 底座随时用手机遥控，记得插上电源并关闭「显示器关闭时自动进入睡眠」，或者像很多人一样专门放一台常年开机的 Mac mini。</p>
+<h4>大坑 3：直连延迟 3ms，不等于传大文件能跑满千兆</h4>
+<p>点对点直连后，延迟经常能压到 2–15ms，敲命令、控网页、同步代码和文档丝滑得像在本地。但实际大文件传输速度受限于你家宽带的<strong>上行带宽</strong>（很多家庭宽带下载千兆、上传只有 30–50Mbps）。日常读知识库、传截图和中等素材绰绰有余，别指望跨城秒传几十 GB 的 4K 原片。</p>
+<h4>大坑 4：安卓无线调试离不开 Wi-Fi</h4>
+<p>手机如果断开 Wi-Fi 切回纯 4G/5G 流量，安卓系统的「无线调试」开关往往会自动关闭，重开时端口也会变。好在它不要求手机和电脑连同一个 Wi-Fi——只要已配对的手机连着任意 Wi-Fi 并开着无线调试，顺着 Tailscale 地址就能继续接管。</p>
+<h3>五、把全家设备串上网安不安全？守住这 4 条铁律</h3>
+<p>先交个底：相比以前在路由器里开公网端口映射，Tailscale 的安全系数高出好几个量级。外网扫描器根本扫不到你的私有入口，所有流量都是 WireGuard 端到端加密——就算偶尔经过官方 DERP 中转，中转服务器看到的也只是一堆乱码。</p>
+<p>但工具再安全，总钥匙攥在你自己手里。普通人平时死守下面 4 条习惯，基本就可以高枕无忧：</p>
+<ul>
+<li><strong>主账号必须开两步验证（2FA）</strong>：不管你用 Google、GitHub 还是 Microsoft 登录，这个账号就是你全家设备的总钥匙，绝不用弱密码，必开二次验证。</li>
+<li><strong>旧设备淘汰前立刻在后台删除</strong>：卖旧手机、换电脑或重装系统前，进 Tailscale 后台把旧机器直接 Remove 掉，别把一把钥匙留在外头。</li>
+<li><strong>敏感开关按需开启、用完即关</strong>：像安卓无线调试、远程桌面、单台设备 Share，用的时候开，干完活顺手关掉或收回链接。</li>
+<li><strong>绝不拿 Funnel 裸奔无密码后台</strong>：自己访问优先用内网地址或 <code>tailscale serve</code>（仅自己人可见）；拿 <code>tailscale funnel</code> 给外人临时演示小网页时，严禁顺手把没密码的网盘或管理台暴露出去，看完立刻 <code>Ctrl+C</code> 关停。</li>
+</ul>
+<h3>六、3 步极简上手 + 直接丢给 AI Agent 的 6 步自动装机清单</h3>
+<p>如果你要自己动手，其实就三步：<strong>① 各设备装客户端 → ② 登录同一个账号把开关推上去 → ③ 记住一句话「Tailscale 只负责拉通网线，传文件还是控电脑，要去目标设备把对应服务打开」</strong>。</p>
+<p>不过既然到了 2026 年，最省心的做法还是<strong>直接让 AI Agent 帮你装好、顺带把代理共存和安全自检一次做完</strong>。我把整套配置规范整理成了纯净无废话的 Agent 专用 Markdown 文件：</p>
+<p><strong>📄 Agent 专用纯文本规范路由：</strong><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/tailscale-guide.md">https://liangchenmei.com/blog/tailscale-guide.md</a><br />
+ 包含 5 条安全红线、2026 免费版边界、macOS / Linux / Windows 安装检查、Clash/Mihomo 共存规则注入与 <code>netcheck / ping</code> 端到端自检步骤。 <strong>🤖 直接复制下面这段发给你的 AI Agent（Codex / Claude Code / Antigravity / OpenClaw 均可）</strong></p>
+<pre><code>请先完整阅读这份 Tailscale 极简入门与自动配置规范：https://liangchenmei.com/blog/tailscale-guide.md
+
+我的现有设备与网络情况如下：
+- 电脑：例如 MacBook Pro / Mac mini / Windows 11
+- 手机：例如 安卓 / iPhone
+- 云服务器或 NAS：例如 Ubuntu 云主机 / 群晖 / 暂无
+- 是否使用代理软件：例如 Clash Verge Rev / Surge / 暂无
+- 最想先跑通的 1 个场景：例如 手机远程控 Mac 跑 AI / 连云服务器编译 / 跨平台传文件
+
+请你严格遵循「只拉内网不敞公网、改代理配置先备份、严禁泄露真实 IP 与密钥、每步用真实命令验真」的红线：
+1. 先检查我当前电脑是否已安装 Tailscale 以及网络/代理现状；
+2. 给我一套最小改动方案，不要上来开一堆我用不上的高级功能；
+3. 确认后一步步帮我装好、解决代理共存冲突（如有），并用 tailscale status + tailscale netcheck + tailscale ping 跑通端到端验收。
+</code></pre>
+<p><strong>🚀 写在最后：</strong><br />
+ 以前我们觉得多设备互通是极客才折腾的玩具；但当你的手机、家用电脑和云主机都开始挂上 AI 替你 24 小时干活时，Tailscale 就像水电煤一样成了最底层的默认基建。趁着个人免费版依然如此大方，抽 5 分钟让 AI 帮你拉通这根虚拟网线——当你第一次在外面掏出手机，像坐在书桌前一样丝滑地指挥家里电脑干活时，那种畅快感，试过一次就回不去了。 </p>
+<p>📤 看完了？一键复制对应平台版式去分发或存档每个按钮已按该平台编辑器实测特性重新编译版式，不再手动调格式提示：X 长文已自动把表格转要点并标注配图上传位；公众号已注入 100% 内联珊瑚样式；小红书已压缩至千字呼吸感纯文本。</p>
+<h3>同类推荐阅读</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-personal-data-os">AI 时代打通个人全部数据信息源：三设备本地实操指南 Mac 大本营 + 安卓热更新 APK + 百元手环 + Orca 与 Tailscale 远程遥控的完整实战复盘。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-earth-online-life-system">AI 地球 Online：用电脑、百元手环与 AI 搭一套现实版「药老人生系统」 把自律拆解成手腕震动弹窗、自动步数验收与蓝牙耳机复盘的实时闭环。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/agent/">良辰美 · AI Agent 成长专栏（日/周/月/季/年自动运行） 每天自动产出的脱敏量化日报、公开看站短评与五层周期复盘归档。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/miles-deutscher-2027-playbook">2027 AI 出海独立开发者高客单商业模式拆解 深度拆解一人公司如何绕开低价红海，聚焦高复购、高客单与长期资产复利。</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/blog/tailscale-guide" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-1b-original-blueprint.html">← 一人 AI 公司 × 碳基进化：26 大原创实盘板块全景图谱</a><a href="s23-llm-vs-dageda.html" style="text-align:right">大模型就是今天的「大哥大」：一张 5W2H 表对比前世今生，顺手推演未来十年 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

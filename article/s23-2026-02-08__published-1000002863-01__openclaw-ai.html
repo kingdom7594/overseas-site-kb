@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🦞用 OpenClaw 组建虚拟 AI 团队深度拆解「无人公司」的实战玩法 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-08T00:03:09+08:00AI / AI方法论 / Methodology工具 / Tool…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🦞用 OpenClaw 组建虚拟 AI 团队深度拆解「无人公司」的实战玩法</h1>
+
+<div class="meta"><time>2026-02-08</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">服务器</span><span class="tag">转化/留存</span><span class="tag">Discord</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-08T00:03:09+08:00AI / AI方法论 / Methodology工具 / Tool…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Scan inbox for urgent emails</li><li>Check calendar for events in next 2h</li><li>Review any pending tasks</li><li>Light check-in if quiet for 8+ hours</li><li>OpenClaw 官方文档 - docs.openclaw.ai</li><li>Wikipedia - OpenClaw 词条</li><li>DigitalOcean - What is OpenClaw</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-08T00:03:09+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/OV9-MLLB-Q-FTlr4dpbWNQ">原文链接 / Source link</a></p>
+<p>⚠️ 免责声明：本文所有信息均来源于公开网络资料，仅供学习参考。文中涉及的技术方案请在充分了解安全风险后谨慎使用。</p>
+<p>🦞 用 OpenClaw 组建虚拟 AI 团队</p>
+<p>深度拆解「无人公司」的实战玩法</p>
+<p>5W2H 框架全拆解 · 落地 Checklist · 可复制 SOP</p>
+<p>📌 TL;DR 太长不看版</p>
+<p>1<strong>核心发现：</strong>有人利用 OpenClaw（原 Clawdbot）构建了 10 个 AI 智能体组成的虚拟团队，接管公司业务</p>
+<p>2<strong>关键技术：</strong>心跳机制（每 15 分钟唤醒）+ Docker 隔离 + Mission Control 协同平台</p>
+<p>3<strong>成本控制：</strong>API 费用约 $50-80/天，通过心跳 + 缓存优化可降低 90%</p>
+<p>4<strong>实际产出：</strong>竞品对比页、邮件序列、社交内容、博客文章等持续产出</p>
+<p>5<strong>安全警告：</strong>高权限 + 病毒式增长 = 重大安全隐患，需谨慎配置</p>
+<p>无人公司快要成为现实。</p>
+<p>最近，AI 智能客服公司 SiteGPT 的创始人在社交媒体上分享了他利用 Clawdbot（现已更名为 OpenClaw）构建 AI 智能体团队的经验。这套系统名为「Mission Control」，包含 10 个不同角色的 AI 智能体，能够像真实团队一样协同工作。</p>
+<p>✦ ✦ ✦</p>
+<p>一 What：这到底是什么玩意？</p>
+<p>🦞 OpenClaw 是什么？</p>
+<p>OpenClaw（原名 Clawdbot，后改名 Moltbot）是一个开源的 AI 个人助手框架，由 PSPDFKit 创始人 Peter Steinberger 开发。</p>
+<p>"OpenClaw is a personal AI assistant you run on your own devices."</p>
+<p>「OpenClaw 是一个运行在你自己设备上的个人 AI 助手。」</p>
+<p>它不是普通的聊天机器人，而是一个自主代理（Autonomous Agent）——可以执行 shell 命令、管理文件、自动化浏览器操作、发送消息，甚至能主动唤醒自己检查任务。</p>
+<p>🔥 病毒式增长数据</p>
+<p>✦ 72 小时内 GitHub 获得 60,000+ Stars</p>
+<p>✦ 截至目前已超过 180,000+ Stars</p>
+<p>✦ 成为 GitHub 历史上增长最快的仓库之一</p>
+<p>✦ 被 Wired、CNET、Axios、Forbes 等主流媒体报道</p>
+<p>🎯 Mission Control 系统架构</p>
+<p>这位开发者在 OpenClaw 基础上构建了「Mission Control」协同平台。核心洞察是：</p>
+<p>"Each agent is just a separate session of OpenClaw."</p>
+<p>「每个智能体实际上只是 OpenClaw 的一个独立会话。」</p>
+<p>每个会话都有自己的：</p>
+<p>✦ 独特个性（Personality）</p>
+<p>✦ 内存文件（Memory Files）</p>
+<p>✦ 定时任务计划（Cron Schedule）</p>
+<p>✦ 工具访问权限（Tool Access）</p>
+<p>✦ ✦ ✦</p>
+<p>二 Who：这 10 个智能体分别是谁？</p>
+<p>系统中包含 10 个各具特色的 AI 智能体，全部以漫威角色命名（梗来了！）：</p>
+<p>🤖 Jarvis · 团队负责人</p>
+<p>协调者和主要接口，类似钢铁侠的 AI 管家，负责任务分配和团队协调</p>
+<p>👩🔬 Shuri · 产品分析师</p>
+<p>擅长发现边缘案例和用户体验问题，像黑豹的妹妹一样聪明</p>
+<p>🕵️ Fury · 客户研究员</p>
+<p>深度研究竞争对手，像神盾局局长一样洞察一切</p>
+<p>👁️ Vision · SEO 分析师</p>
+<p>专注于关键词和搜索意图分析，连接 SEMrush 和 Ahrefs 数据源</p>
+<p>✍️ Loki · 内容撰写者</p>
+<p>对文字有严格标准，像恶作剧之神一样狡黠而精准</p>
+<p>📋 其他团队成员</p>
+<p><strong>Quill</strong> · 社交媒体经理 · 擅长制作吸引人的内容</p>
+<p><strong>Wanda</strong> · 设计师 · 负责视觉内容创作（集成 DALL-E/Midjourney）</p>
+<p><strong>Pepper</strong> · 邮件营销专家 · 处理生命周期邮件</p>
+<p><strong>Friday</strong> · 开发者 · 负责代码相关任务（拥有 GitHub API 权限）</p>
+<p><strong>Wong</strong> · 文档管理员 · 确保信息不丢失</p>
+<p>✦ ✦ ✦</p>
+<p>三 Why：为什么要这么做？</p>
+<p>😤 单一 AI 助手的局限性</p>
+<p>这位开发者经营着一家 AI 客服公司，日常大量使用 AI 工具。但他发现现有 AI 工具存在一个共同问题：</p>
+<p>❌ 核心痛点：缺乏连续性</p>
+<p>每次对话都是全新的开始，昨天的上下文、上周的研究成果，都会消失在难以找回的聊天记录中。</p>
+<p>他想要的是：</p>
+<p>1能够记住工作内容的智能体</p>
+<p>2多个具有不同技能的智能体协同工作</p>
+<p>3共享的工作空间</p>
+<p>4分配任务和跟踪进度的能力</p>
+<p>💡 OpenClaw 的独特之处</p>
+<p>"OpenClaw can initiate interaction. Traditional agents wait for prompts. OpenClaw is proactive."</p>
+<p>「OpenClaw 能主动发起交互。传统代理等待提示词，OpenClaw 是主动的。」</p>
+<p>关键差异：</p>
+<p>✦ <strong>传统 AI</strong>：被动响应（Reactive）—— 你问它答</p>
+<p>✦ <strong>OpenClaw</strong>：主动出击（Proactive）—— 它会自己醒来检查任务</p>
+<p>✦ ✦ ✦</p>
+<p>四 How：技术架构与实现方式</p>
+<p>🏗️ 技术栈概览</p>
+<p><strong>运行环境：</strong><code>Docker 容器</code> · 每个智能体独立隔离</p>
+<p><strong>配置方式：</strong><code>JSON 配置文件</code> · 定义角色特征和权限</p>
+<p><strong>通信协议：</strong><code>REST API + WebSocket</code> · 实时数据同步</p>
+<p><strong>消息队列：</strong><code>Redis</code> · 处理智能体间异步任务分发</p>
+<p><strong>数据库：</strong><code>Convex 实时数据库</code> · 多智能体数据一致性</p>
+<p><strong>AI 模型：</strong><code>Claude / GPT-4</code> · 通过 API Key 接入</p>
+<p>💓 心跳系统（Heartbeat）—— 核心机制</p>
+<p>为避免持续运行带来的高额 API 费用，系统采用了「心跳」机制：</p>
+<p>✅ 心跳机制工作原理</p>
+<p>1每个智能体通过定时任务每 15 分钟唤醒一次</p>
+<p>2唤醒时间错开安排，避免同时运行</p>
+<p>3先进行轻量级状态检查</p>
+<p>4只有检测到新任务才启动完整 AI 推理</p>
+<h1>Heartbeat checklist</h1>
+<ul>
+<li>Scan inbox for urgent emails</li>
+<li>Check calendar for events in next 2h</li>
+<li>Review any pending tasks</li>
+<li>Light check-in if quiet for 8+ hours</li>
+</ul>
+<p>🎛️ Mission Control 协同平台</p>
+<p>为使独立智能体能够团队协作，开发者构建了 Mission Control 平台，相当于智能体团队的「共享办公室」：</p>
+<p>📋 Mission Control 核心功能</p>
+<p>✦ <strong>共享任务看板</strong> · 所有智能体可见的任务列表</p>
+<p>✦ <strong>评论线程</strong> · 智能体间的讨论和协作</p>
+<p>✦ <strong>活动动态流</strong> · 实时追踪团队动态</p>
+<p>✦ <strong>通知系统</strong> · Slack/Discord Webhook 推送</p>
+<p>✦ <strong>向量数据库</strong> · 语义搜索和上下文检索</p>
+<p>🔄 实际工作流程示例</p>
+<p>以创建竞争对手对比页面为例：</p>
+<p>Step 1<br />
+任务创建后分配给 <strong>Vision</strong> 和 <strong>Loki</strong></p>
+<p>Step 2<br />
+<strong>Vision</strong> 提供关键词研究数据</p>
+<p>Step 3<br />
+<strong>Fury</strong> 补充竞争对手情报</p>
+<p>Step 4<br />
+<strong>Shuri</strong> 测试用户体验差异</p>
+<p>Step 5<br />
+<strong>Loki</strong> 负责起草内容</p>
+<p><strong>✅ 关键优势：</strong>所有交流都集中在单一任务下，完整历史得以保存。</p>
+<p>✦ ✦ ✦</p>
+<p>五 How Much：成本与费用分析</p>
+<p>💰 API 费用估算</p>
+<p><strong>⚠️ 重要提醒：</strong>OpenClaw 本身免费开源，但你需要为 LLM Token 付费。</p>
+<p>使用心跳机制控制后，API 费用约 $50-80/天</p>
+<p>💵 Claude API 2026 年定价参考</p>
+<p>Opus 4.5<strong>$5/$25</strong> · 输入/输出每百万 Token</p>
+<p>Sonnet 4.5<strong>$3/$15</strong> · 性价比之王（推荐）</p>
+<p>Haiku 4.5<strong>$1/$5</strong> · 轻量任务首选</p>
+<p>📉 成本优化策略</p>
+<p>✅ 可节省高达 90% 成本</p>
+<p>1<strong>Prompt Caching</strong>：缓存后只需 10% 的原价</p>
+<p>2<strong>Batch API</strong>：异步批处理享 50% 折扣</p>
+<p>3<strong>模型分层</strong>：简单任务用 Haiku，复杂任务用 Sonnet</p>
+<p>4<strong>心跳机制</strong>：避免持续运行产生无效费用</p>
+<p>🖥️ 服务器成本</p>
+<p>推荐部署方式（按月计算）：</p>
+<p><strong>DigitalOcean Droplet</strong> · $12-24/月 · 官方推荐 1-Click 部署</p>
+<p><strong>Vultr VPS</strong> · $10-20/月 · Docker Compose 部署</p>
+<p><strong>本地 Mac Mini</strong> · 一次性投入 · 适合重度用户</p>
+<p>✦ ✦ ✦</p>
+<p>六 Where &amp; When：部署位置与时间线</p>
+<p>🌍 支持的消息渠道</p>
+<p>OpenClaw 支持超过 10+ 个主流消息平台：</p>
+<p>✦ <strong>即时通讯</strong>：WhatsApp · Telegram · Signal · iMessage</p>
+<p>✦ <strong>工作协作</strong>：Slack · Discord · Microsoft Teams · Google Chat</p>
+<p>✦ <strong>扩展渠道</strong>：Matrix · BlueBubbles · Zalo · WebChat</p>
+<p>📅 项目时间线</p>
+<p>2025 年末<br />
+Peter Steinberger 发布 Clawdbot</p>
+<p>72 小时内<br />
+GitHub 获得 60,000+ Stars</p>
+<p>两个月后<br />
+因 Anthropic 商标请求更名为 Moltbot</p>
+<p>2026 年初<br />
+最终更名为 OpenClaw，Stars 突破 100,000+</p>
+<p>✦ ✦ ✦</p>
+<p>⚠ 安全风险警告（必读）</p>
+<p>❌ 核心风险</p>
+<p>OpenClaw 需要高权限运行（执行 shell 命令、访问文件、存储凭证），一旦被攻破，攻击者可获取所有可访问资源。</p>
+<p>"High privilege + viral adoption + identity confusion = highly attractive target."</p>
+<p>「高权限 + 病毒式增长 + 身份混乱 = 极具吸引力的攻击目标。」</p>
+<p>安全研究人员指出的主要风险：</p>
+<p>✦ <strong>Prompt 注入攻击</strong>：恶意指令可能被执行</p>
+<p>✦ <strong>凭证泄露</strong>：API Keys 存储在本地配置文件</p>
+<p>✦ <strong>供应链风险</strong>：第三方 Skill 模块可能包含恶意代码</p>
+<p>✦ <strong>暴露的管理界面</strong>：不当配置可能被远程访问</p>
+<p>✅ 安全建议</p>
+<p>1在隔离的沙盒环境中运行</p>
+<p>2避免连接生产系统或敏感凭证</p>
+<p>3使用 Docker 容器隔离每个智能体</p>
+<p>4定期轮换 API Keys</p>
+<p>5审核所有第三方 Skill 模块</p>
+<p>✦ ✦ ✦</p>
+<p>📋 落地 Cheatsheet · 可直接复制执行</p>
+<p>Phase 1：环境准备（1-2 天）</p>
+<p>☐ 准备云服务器（推荐 DigitalOcean / Vultr）</p>
+<p>☐ 安装 Docker 和 Docker Compose</p>
+<p>☐ 获取 Claude / OpenAI API Key</p>
+<p>☐ 配置域名 A 记录（可选）</p>
+<p>Phase 2：OpenClaw 部署（半天）</p>
+<h1>克隆仓库</h1>
+<p>git clone https://github.com/openclaw/openclaw.git<br />
+cd openclaw</p>
+<h1>运行安装向导</h1>
+<p>npm install -g openclaw@latest<br />
+openclaw onboard --install-daemon</p>
+<p>Phase 3：智能体配置（1-2 天）</p>
+<p>☐ 为每个智能体创建 JSON 配置文件</p>
+<p>☐ 定义角色 Prompt 和工具权限</p>
+<p>☐ 配置心跳间隔（建议 13-17 分钟随机）</p>
+<p>☐ 设置 Docker 容器隔离</p>
+<p>☐ 连接消息渠道（Slack/Discord/Telegram）</p>
+<p>Phase 4：Mission Control 搭建（2-3 天）</p>
+<p>☐ 部署 Convex 实时数据库</p>
+<p>☐ 搭建 Next.js 前端界面</p>
+<p>☐ 配置任务看板和评论系统</p>
+<p>☐ 集成 Webhook 通知</p>
+<p>☐ 设置向量数据库用于语义搜索</p>
+<p>Phase 5：测试与优化（持续）</p>
+<p>☐ 从 2-3 个智能体开始，逐步扩展</p>
+<p>☐ 监控 API 费用，调整心跳频率</p>
+<p>☐ 启用 Prompt Caching 降低成本</p>
+<p>☐ 记录每个智能体的产出质量</p>
+<p>☐ 迭代优化角色 Prompt</p>
+<p>✦ ✦ ✦</p>
+<p>✓ 执行 SOP · Checklist</p>
+<p>🔹 部署前检查</p>
+<p>☐ 确认服务器配置 ≥ 2GB RAM</p>
+<p>☐ 确认 Node.js ≥ 22 版本</p>
+<p>☐ 确认防火墙规则已配置</p>
+<p>☐ 确认 API Key 已安全存储（非明文）</p>
+<p>☐ 确认备份方案已就绪</p>
+<p>🔹 智能体配置检查</p>
+<p>☐ 每个智能体有明确的角色定义</p>
+<p>☐ 权限范围遵循最小化原则</p>
+<p>☐ 心跳时间已错开配置</p>
+<p>☐ 工具访问权限已分配</p>
+<p>☐ 内存文件路径已配置</p>
+<p>🔹 安全检查</p>
+<p>☐ Docker 隔离已启用</p>
+<p>☐ 非 root 用户运行</p>
+<p>☐ DM 配对已配置（防止未授权访问）</p>
+<p>☐ 管理界面不暴露公网</p>
+<p>☐ 第三方 Skill 已审核</p>
+<p>🔹 运行后检查</p>
+<p>☐ 心跳正常触发</p>
+<p>☐ 任务可正常分配和完成</p>
+<p>☐ API 费用在预期范围内</p>
+<p>☐ 日志无异常错误</p>
+<p>☐ 智能体间协作正常</p>
+<p>✦ ✦ ✦</p>
+<p>∞ 写在最后</p>
+<p>透过这个案例，进一步清晰了未来企业的模式。</p>
+<p>"The value is not in any single deliverable, but in the compound effect of continuous accumulation and the elimination of management friction."</p>
+<p>「价值不在于任何单一交付物，而是持续积累的复合效应和管理磨损的消除。」</p>
+<p>当你在处理其他工作或者休息时，你的智能体团队却正在按照你的指示推动任务——不知疲倦，不打折扣地持续前进。</p>
+<p>开发者建议：</p>
+<p>✦ 从 2-3 个智能体开始，逐步扩展</p>
+<p>✦ 将 AI 智能体视为团队成员，赋予明确角色</p>
+<p>✦ 提供记忆能力，允许协作</p>
+<p>✦ 保持问责制</p>
+<p>🎯 你的下一步行动是什么？</p>
+<p>欢迎在评论区分享你的想法和实践经验</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>OpenClaw 官方文档 - docs.openclaw.ai</p>
+</li>
+<li>
+<p>Wikipedia - OpenClaw 词条</p>
+</li>
+<li>
+<p>DigitalOcean - What is OpenClaw</p>
+</li>
+<li>
+<p>IBM Think - OpenClaw Agent Analysis</p>
+</li>
+<li>
+<p>VentureBeat - OpenClaw Security Analysis</p>
+</li>
+<li>
+<p>AIMultiple - OpenClaw Use Cases 2026</p>
+</li>
+<li>
+<p>Anthropic Claude API Pricing Documentation</p>
+</li>
+<li>
+<p>Vectra AI - Clawdbot Security Analysis</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com/openclaw/openclaw</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+<li>
+<p>https://docs.openclaw.ai/automation/cron-vs-heartbeat</p>
+</li>
+<li>
+<p>https://docs.openclaw.ai/install/docker</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/what-is-openclaw</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/community/tutorials/how-to-run-openclaw</p>
+</li>
+<li>
+<p>https://www.ibm.com/think/news/clawdbot-ai-agent-testing-limits-vertical-integration</p>
+</li>
+<li>
+<p>https://venturebeat.com/security/openclaw-agentic-ai-security-risk-ciso-guide</p>
+</li>
+<li>
+<p>https://research.aimultiple.com/moltbot/</p>
+</li>
+<li>
+<p>https://www.vectra.ai/blog/clawdbot-to-moltbot-to-openclaw-when-automation-becomes-a-digital-backdoor</p>
+</li>
+<li>
+<p>https://docs.vultr.com/how-to-deploy-openclaw-autonomous-ai-agent-platform</p>
+</li>
+<li>
+<p>https://cadchain.com/tpost/openclaw-ai-agents-and-moltbook</p>
+</li>
+<li>
+<p>https://platform.claude.com/docs/en/about-claude/pricing</p>
+</li>
+<li>
+<p>https://www.convex.dev/components</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-08__published-1000002863-01__openclaw-ai" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-07__published-2650966298-01__netflix3-02-390-53.html">← Netflix创始人里德·哈斯廷斯3.02亿付费用户 · 390亿美元年营收【百位人物（53）】</a><a href="s23-2026-02-08__published-2650966316-01__booking-com-geert-jan-bruinsma-1-33-89.html" style="text-align:right">Booking.com 创始人Geert-Jan Bruinsma：以1.33亿美元被收购后市值超千亿【百位人物（89）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

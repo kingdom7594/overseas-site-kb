@@ -1,6 +1,6 @@
 # 网站出海知识库
 
-全库共 619 篇（文章发布日期 2024-09-23 ~ 2026-12-29；数据最近更新 2026-12-30 08:07，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
+全库共 5120 篇（文章发布日期 2015-12-06 ~ 2026-12-30；数据最近更新 2026-12-30 08:07，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
 
 - 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记）
 - 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
@@ -22,6 +22,11 @@
 - 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS）
 - 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析）
 - 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践）
+- 「哥飞·养网站防老」（公众号合集，254 篇：SEO、建站、找词、案例与出海复盘）
+- 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇）
+- 「良辰美知识库」（liangchenmei.com，4064 篇：独立开发出海公众号归档、原创深文与增长案例）
+- 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操）
+- 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章）
 
 - 在线访问：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html

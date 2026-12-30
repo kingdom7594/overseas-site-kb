@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>十分钟上线一个带登录支付全套文生图生视频ai saaas的web小产品 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-09-18T10:28:15+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>十分钟上线一个带登录支付全套文生图生视频ai saaas的web小产品</h1>
+
+<div class="meta"><time>2025-09-18</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Vercel</span><span class="tag">服务器</span><span class="tag">Stripe</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-09-18T10:28:15+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-09-18T10:28:15+0…</li><li>这是我差不多花了几个月想明白和开始实践的。</li><li>AI / AI原文链接 / Source link</li><li>nanobanana.ai二十天三百万，靠的就是这种不断打磨积累优化的saas模版。</li><li>带有登录支付，文生图生视频的api，多语言功能。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2025-09-18T10:28:15+08:00</p>
+<p>这是我差不多花了几个月想明白和开始实践的。nanobanana.ai二十天三百万，靠的就是这种不断打磨积累优化的saas模版。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/Jq4yg1hV3LwOTKo8WgZGcw">原文链接 / Source link</a></p>
+<p>这是我差不多花了几个月想明白和开始实践的。</p>
+<p>nanobanana.ai二十天三百万，靠的就是这种不断打磨积累优化的saas模版。</p>
+<p>带有登录支付，文生图生视频的api，多语言功能。</p>
+<p>本文只是个提纲挈领抛砖引玉，具体要让ai搞很久的代码。</p>
+<p>先说技术栈：</p>
+<p>vercel+next.js+neon+stripe+kie+better auth</p>
+<p>vercel是托管平台，可以很方便看日志</p>
+<p>next.js现在大家都流行用这个写saas</p>
+<p>neon是纯数据库，具体是啥也没深入研究</p>
+<p>stripe收款很方便，上线产品不需要审核</p>
+<p>kie我暂时用这个平台，后期会接入多个</p>
+<p>better auth感觉比next auth和supabase优雅方便</p>
+<p>再说环境变量：</p>
+<p>大概有几类，域名类的</p>
+<p>NEXT_PUBLIC_BASE_URL=</p>
+<p>PRODUCTION_DOMAIN=</p>
+<p>WWW_DOMAIN=</p>
+<p>数据库类的</p>
+<p>DATABASE_URL=</p>
+<p>认证类的</p>
+<p>BETTER_AUTH_SECRET=</p>
+<p>GOOGLE_CLIENT_ID=</p>
+<p>GOOGLE_CLIENT_SECRET=</p>
+<p>NEXT_PUBLIC_GOOGLE_CLIENT_ID=</p>
+<p>支付类的</p>
+<p>STRIPE_SECRET_KEY=</p>
+<p>STRIPE_WEBHOOK_SECRET=</p>
+<p>NEXT_PUBLIC_STRIPE_PRICE_TRY_MONTHLY=</p>
+<p>NEXT_PUBLIC_STRIPE_PRICE_TRY_YEARLY=</p>
+<p>NEXT_PUBLIC_STRIPE_PRICE_CREDITS_STARTER=</p>
+<p>邮件类的</p>
+<p>RESEND_API_KEY=</p>
+<p>RESEND_AUDIENCE_ID=</p>
+<p>API 平台类的</p>
+<p>OPENROUTER_API_KEY=</p>
+<p>KIE_API_KEY=</p>
+<p>追踪类的</p>
+<p>NEXT_PUBLIC_PLAUSIBLE_DOMAIN</p>
+<p>NEXT_PUBLIC_GOOGLE_ANALYTICS_ID=</p>
+<p>这里面你还可以加很多，但是目前我觉得这些够了</p>
+<p>当然还有很多小细节，而且还需要一些提效脚本</p>
+<p>这里面目前最费时间的是stripe加十几条雷达规则，只能手动挨个添加，后面考虑做个小插件方便自用提效</p>
+<p>最后是上线步骤：</p>
+<p>第一步买域名，绑定cloudflare和vercel，我就不说了基础操作，这个要提前做，因为域名验证还挺花时间的</p>
+<p>第二步，找关键词和调研需求，基本上两个文档做好后发给ai就不用管了直接自动传github</p>
+<p>第三步，vercel直接部署，同时修改这一系列环境变量，stripe加好雷达</p>
+<p>好了，三步骤，产品就上线完成，登录支付认证api接口全都没啥问题</p>
+<p>模版不卖，我还在更新迭代，人家靠这个日入万刀了都，我再不计捡破烂出海捡垃圾月入万刀，也比卖给你万把块强吧，何况很多人还很心疼钱呢。</p>
+<p>欢迎沟通，讨论，转发。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2025/09/2025-09-18__published-2650962985-01__ai-saaasweb" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2025-09-18__published-1000002644-01__untitled.html">← 偷偷赚钱默默吃饭，大喊大叫强行硬灌</a><a href="s23-2025-09-18__published-2650963000-01__untitled.html" style="text-align:right">上站基本功，流量第一名 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

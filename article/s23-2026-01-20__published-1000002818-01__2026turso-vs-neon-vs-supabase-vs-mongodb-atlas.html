@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>2026年四大云数据库深度对比Turso vs Neon vs Supabase vs MongoDB Atlas · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-20T00:55:23+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>2026年四大云数据库深度对比Turso vs Neon vs Supabase vs MongoDB Atlas</h1>
+
+<div class="meta"><time>2026-01-20</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-20T00:55:23+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>Turso 官网定价页</li><li>Neon 官网定价页</li><li>Supabase 官网定价页</li><li>MongoDB Atlas 官网定价页</li><li><a href="https://turso.tech/pricing" target="_blank" rel="noopener noreferrer">https://turso.tech/pricing</a></li><li><a href="https://neon.tech/pricing" target="_blank" rel="noopener noreferrer">https://neon.tech/pricing</a></li><li><a href="https://supabase.com/pricing" target="_blank" rel="noopener noreferrer">https://supabase.com/pricing</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-20T00:55:23+08:00</p>
+<p>📌 本文所有信息均来源于各数据库官网公开定价页面，仅供学习参考，实际价格以官网为准。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/qDjvvCftUwh6Mmx7KZIPZw">原文链接 / Source link</a></p>
+<p>📌 本文所有信息均来源于各数据库官网公开定价页面，仅供学习参考，实际价格以官网为准。</p>
+<p>💰 2026年四大云数据库定价深度对比</p>
+<p>Turso vs Neon vs Supabase vs MongoDB Atlas</p>
+<p>独立开发者/AI工具站选型终极指南</p>
+<p>选数据库这事儿，很多人只看「免费层够不够用」，结果项目跑起来才发现账单爆掉。本文从定价模式、免费层、入门付费、实际成本、功能差异、隐藏收费六个维度，帮你彻底搞清楚这四家到底怎么选。</p>
+<p>🎯 先说结论（太长不看版）</p>
+<p>性价比王<strong>Turso $5.99</strong> — 读写密集型应用首选</p>
+<p>全栈首选<strong>Supabase $25</strong> — Auth+Storage+DB一站式</p>
+<p>文档模型<strong>MongoDB Flex $8-30</strong> — 非结构化数据场景</p>
+<p>慎选<strong>Neon</strong> — 持续运行场景太贵</p>
+<p>✦ ✦ ✦</p>
+<p>一 定价模式对比：谁的账单更可控？</p>
+<p>四家的计费逻辑完全不同，这是选型的关键：</p>
+<p><strong>Turso</strong> · 固定月费 + 超额按量 · 可预测性 ⭐⭐⭐⭐⭐</p>
+<p><strong>Neon</strong> · 纯按用量（CU-hour） · 可预测性 ⭐⭐</p>
+<p><strong>Supabase</strong> · 月费 + 超额按量 · 可预测性 ⭐⭐⭐</p>
+<p><strong>MongoDB</strong> · 按小时/月费（Flex有上限） · 可预测性 ⭐⭐⭐⭐</p>
+<p>"The best pricing model is the one you can predict."</p>
+<p>「最好的定价模式是你能预测的那种。」</p>
+<p>✦ ✦ ✦</p>
+<p>二 免费层对比：白嫖哪家最香？</p>
+<p>对于Side Project和MVP验证阶段，免费层够不够用至关重要：</p>
+<p>📊 免费层规格一览</p>
+<p>Turso<strong>5 GB</strong> 存储 · <strong>100个</strong>数据库 · 500M读/10M写 · 不暂停</p>
+<p>Neon<strong>0.5 GB</strong>/项目 · <strong>100</strong>项目 · 100 CU-hours · 5分钟后休眠</p>
+<p>Supabase<strong>500 MB</strong> · 50K MAU · <strong>2个</strong>活跃项目 · 1周不活跃暂停</p>
+<p>MongoDB<strong>512 MB</strong> · 共享资源 · 100 ops/s · 永久免费</p>
+<p><strong>🏆 免费层赢家：</strong>Turso（5GB存储 + 不暂停 + 读写量大）</p>
+<p>✦ ✦ ✦</p>
+<p>三 入门付费层对比：刚开始赚钱怎么选？</p>
+<p>当你的项目开始有收入，需要更多资源时：</p>
+<p>💵 入门付费层详细规格</p>
+<p>Turso Developer · $5.99/月 固定</p>
+<p>✦ 存储：<strong>9 GB</strong></p>
+<p>✦ 读写：2.5B 读 / 25M 写</p>
+<p>✦ 备份：10天 PITR</p>
+<p>✦ 数据库数：<strong>500个</strong></p>
+<p>Neon Launch · 按用量（无月费）</p>
+<p>✦ 计算：<strong>$0.106/CU-hour</strong>（1CU跑满一月≈$77）</p>
+<p>✦ 存储：$0.35/GB-month</p>
+<p>✦ 备份：7天 PITR（$0.20/GB-month）</p>
+<p>✦ 最大规格：16 CU (64GB RAM)</p>
+<p>Supabase Pro · $25/月 起</p>
+<p>✦ 存储：<strong>8 GB</strong>（超出 $0.125/GB）</p>
+<p>✦ MAU：10万（超出 $0.00325/MAU）</p>
+<p>✦ Egress：250GB（超出 $0.09/GB）</p>
+<p>✦ 计算：$10额度（Micro实例）</p>
+<p>✦ 含 Auth + Storage + Functions + Realtime</p>
+<p>MongoDB Flex · $8-30/月（有上限！）</p>
+<p>✦ 存储：最高 <strong>5 GB</strong></p>
+<p>✦ 计算：共享（最高 500 ops/s）</p>
+<p>✦ 月费上限：$30 封顶</p>
+<p>✦ 备份：无（需升级 Dedicated）</p>
+<p>✦ ✦ ✦</p>
+<p>四 实际成本模拟：真实场景算账</p>
+<p>理论看着美，实际跑起来多少钱才是关键：</p>
+<p>场景1：轻量应用（日活1k，偶尔使用）</p>
+<p><strong>Turso</strong> · $5.99</p>
+<p><strong>Neon</strong> · $3-5（休眠多时）</p>
+<p><strong>Supabase</strong> · $25</p>
+<p><strong>MongoDB Flex</strong> · $8-15</p>
+<p>场景2：中等负载（日活1万，持续运行）</p>
+<p><strong>Turso</strong> · $5.99（还是固定价！）</p>
+<p><strong>Neon</strong> · $77+（1CU持续运行）</p>
+<p><strong>Supabase</strong> · $25-50</p>
+<p><strong>MongoDB Flex</strong> · $30（封顶）</p>
+<p>场景3：高负载（日活10万+，AI工具站）</p>
+<p><strong>Turso Scaler</strong> · $29</p>
+<p><strong>Neon Scale</strong> · $150-300+</p>
+<p><strong>Supabase Pro</strong> · $50-150</p>
+<p><strong>MongoDB M10</strong> · $57+</p>
+<p><strong>⚠️ 关键发现：</strong>Neon 在持续运行场景下成本飙升，因为它按 CU-hour 计费。1CU 跑满一个月 = 730h × $0.106 = $77！</p>
+<p>✦ ✦ ✦</p>
+<p>五 功能维度对比：不只是数据库</p>
+<p>四家定位不同，附加功能差异巨大：</p>
+<p>🔧 功能矩阵</p>
+<p>数据库类型</p>
+<p>✦ <strong>Turso</strong>：SQLite（边缘分发）</p>
+<p>✦ <strong>Neon / Supabase</strong>：PostgreSQL</p>
+<p>✦ <strong>MongoDB</strong>：NoSQL 文档数据库</p>
+<p>Auth 认证</p>
+<p>❌ Turso · ❌ Neon · ✅ Supabase（10万MAU） · ❌ MongoDB</p>
+<p>文件存储（Object Storage）</p>
+<p>❌ Turso · ❌ Neon · ✅ Supabase（100GB） · ❌ MongoDB</p>
+<p>Edge Functions / Serverless</p>
+<p>❌ Turso · ❌ Neon · ✅ Supabase（2M调用） · ✅ MongoDB App Services</p>
+<p>Realtime 实时订阅</p>
+<p>❌ Turso · ❌ Neon · ✅ Supabase（5M消息） · ✅ MongoDB Change Streams</p>
+<p>向量搜索（AI场景）</p>
+<p>❌ Turso · ✅ Neon（pgvector） · ✅ Supabase（pgvector） · ✅ MongoDB（专用节点）</p>
+<p>全文搜索</p>
+<p>⚠️ Turso（FTS5基础） · ✅ Neon（内置） · ✅ Supabase（内置） · ✅⭐ MongoDB Atlas Search（专业级）</p>
+<p>边缘同步（嵌入式）</p>
+<p>✅⭐ Turso（SQLite天然优势） · ❌ Neon · ❌ Supabase · ❌ MongoDB</p>
+<p>Database Branching（开发测试）</p>
+<p>❌ Turso · ✅ Neon · ✅ Supabase（$0.01/hr） · ❌ MongoDB</p>
+<p>💡 PostgreSQL vs SQLite 特性差异</p>
+<p><strong>PostgreSQL</strong>：复杂JOIN高效、多连接并发写、存储过程/触发器、严格外键、强大JSON操作、丰富扩展生态（PostGIS、pgvector）</p>
+<p><strong>SQLite</strong>：轻量级、单写锁、边缘分发友好、嵌入式同步</p>
+<p>大部分 AI 工具站场景，SQLite 完全够用。</p>
+<p>📦 文件存储 vs 数据库存储</p>
+<p><strong>数据库存储</strong>：结构化数据（用户表、订单表）— <code>{id: 1, name: "张三"}</code></p>
+<p><strong>文件存储</strong>：非结构化文件（图片、视频、PDF）— 类似 AWS S3</p>
+<p>如果你需要存用户上传的图或AI生成的图，就需要文件存储。</p>
+<p>✦ ✦ ✦</p>
+<p>六 隐藏成本警告：账单爆掉的坑</p>
+<p>每家都有容易踩坑的地方：</p>
+<p>⚠️ Supabase 容易踩坑的点</p>
+<p>✦ MAU 超 10万：$0.00325/MAU（10万用户额外 $325）</p>
+<p>✦ Egress 超 250GB：$0.09/GB</p>
+<p>✦ 文件存储超 100GB：$0.021/GB</p>
+<p>✦ 计算实例：$10 只够 Micro，稍大就要加钱</p>
+<p>⚠️ Neon 容易踩坑的点</p>
+<p>✦ 持续运行贵：1CU 跑满一月 = $77</p>
+<p>✦ 存储按月计：$0.35/GB-month</p>
+<p>✦ PITR 备份：$0.20/GB-month（按数据变化量）</p>
+<p>✦ 只适合数据库大部分时间空闲的场景</p>
+<p>⚠️ MongoDB 容易踩坑的点</p>
+<p>✦ Flex 有 $30 上限，但功能受限（无备份）</p>
+<p>✦ Dedicated M10 起步 $57/月</p>
+<p>✦ 数据传输额外收费</p>
+<p>✅ Turso 相对透明</p>
+<p>✦ 超额按量但费率清晰：$0.75/GB 存储，$1/billion 行读</p>
+<p>✦ 固定月费包含的量非常大，一般用不完</p>
+<p>✦ ✦ ✦</p>
+<p>七 选型建议：不同场景怎么选？</p>
+<p>🥇 选 Turso ($5.99-$29) 如果：</p>
+<p>✦ 纯数据库需求，不需要 Auth/Storage</p>
+<p>✦ 读写密集型应用</p>
+<p>✦ 想要固定可预测账单</p>
+<p>✦ 需要边缘分发（全球低延迟）</p>
+<p>🥈 选 Supabase ($25) 如果：</p>
+<p>✦ 需要一站式后端（Auth + Storage + DB + Functions）</p>
+<p>✦ 快速开发 MVP</p>
+<p>✦ 用户数 &lt; 10万 MAU</p>
+<p>✦ 想省开发时间</p>
+<p>🥉 选 MongoDB Flex ($8-30) 如果：</p>
+<p>✦ 数据结构灵活/非结构化</p>
+<p>✦ 需要文档模型</p>
+<p>✦ 有月费上限安全感</p>
+<p>✦ 不需要关系型特性</p>
+<p>❌ 不推荐 Neon 除非：</p>
+<p>✦ 数据库大部分时间空闲（scale-to-zero 省钱）</p>
+<p>✦ 需要 PostgreSQL 特性但预算充足</p>
+<p>✦ 需要 Branching 做开发测试</p>
+<p>✦ ✦ ✦</p>
+<p>八 AI 工具站场景最优解</p>
+<p>假设你的场景是：日活数万、持续流量、读写频繁</p>
+<p>🏆 推荐排序</p>
+<p>🥇 首选<strong>Turso $29 Scaler</strong><br />
+100B读/100M写，固定价格，不用担心账单</p>
+<p>🥈 备选<strong>Supabase $25 Pro</strong><br />
+如果需要 Auth/Storage 一站式</p>
+<p>🥉 特定场景<strong>MongoDB Flex $30</strong><br />
+如果数据结构非常灵活</p>
+<p>❌ 不推荐<strong>Neon</strong><br />
+你的流量持续，按 CU-hour 计费会很贵</p>
+<p>"Don't optimize for the cheapest plan. Optimize for predictable costs."</p>
+<p>「不要优化最便宜的方案，要优化可预测的成本。」</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 你在用哪家数据库？</p>
+<p>评论区聊聊你的选择和踩坑经历 👇</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Turso 官网定价页</p>
+</li>
+<li>
+<p>Neon 官网定价页</p>
+</li>
+<li>
+<p>Supabase 官网定价页</p>
+</li>
+<li>
+<p>MongoDB Atlas 官网定价页</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://turso.tech/pricing</p>
+</li>
+<li>
+<p>https://neon.tech/pricing</p>
+</li>
+<li>
+<p>https://supabase.com/pricing</p>
+</li>
+<li>
+<p>https://www.mongodb.com/pricing</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-20__published-1000002818-01__2026turso-vs-neon-vs-supabase-vs-mongodb-atlas" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247484919.html">← 分享裂变，让你的网站可持续</a><a href="s23-2026-01-20__published-2650966115-01__ai-saas-100-1200.html" style="text-align:right">高客单价AI SaaS市场深度研究报告揭秘$100-1200/月定价背后的商业逻辑 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

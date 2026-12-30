@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🦞 OpenClaw 安全避坑指南这只&quot;龙虾&quot;到底是神器还是木马？深度拆解一文搞懂 CVE漏洞 + 恶意技能 + 防护清单 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-13T00:26:29+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🦞 OpenClaw 安全避坑指南这只&quot;龙虾&quot;到底是神器还是木马？深度拆解一文搞懂 CVE漏洞 + 恶意技能 + 防护清单</h1>
+
+<div class="meta"><time>2026-03-13</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-13T00:26:29+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>Dark Reading - Critical OpenClaw Vulnerability Exposes AI Agent Risks</li><li>Conscia - The OpenClaw Security Crisis</li><li>SecurityScorecard STRIKE Team Research</li><li>Trend Micro - Malicious OpenClaw Skills Analysis</li><li>Koi Security - ClawHavoc Campaign Report</li><li>奇安信 - Clawdbot(OpenClaw)高危风险深度解析</li><li><a href="https://www.darkreading.com/application-security/critical-openclaw-vulnerability-ai-agent-risks" target="_blank" rel="noopener noreferrer">https://www.darkreading.com/application-security/critical-openclaw-vulnerability-ai-agent-risks</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-03-13T00:26:29+08:00</p>
+<p>🦞 OpenClaw 安全避坑指南这只"龙虾"到底是神器还是木马？</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/l6twJau74c4pukrhZ_tTcA">原文链接 / Source link</a></p>
+<p>🦞 OpenClaw 安全避坑指南</p>
+<p>这只"龙虾"到底是神器还是木马？深度拆解</p>
+<p>一文搞懂 CVE漏洞 + 恶意技能 + 防护清单</p>
+<p>⚡ TL;DR 三分钟速览</p>
+<p>🚨 现状：GitHub 20万+ Stars，但已发现 1184+ 恶意技能，13.5万+ 实例公网暴露</p>
+<p>⚠️ 高危漏洞：CVE-2026-25253（CVSS 8.8）一键RCE，点个链接就被黑</p>
+<p>🎭 供应链攻击：ClawHavoc 行动，335个技能来自同一黑客，专偷加密货币</p>
+<p>✅ 防护核心：升级到 v2026.2.21+，只用官方53个技能，关端口、开认证、用沙箱</p>
+<p>最近有个朋友找我诉苦："我的 API Key 被盗了，Anthropic 账单飙了 500 刀"。一问才知道，他装了个叫 OpenClaw 的 AI 助手，给了 Shell 权限，结果……</p>
+<p>这玩意儿两周从 0 冲到 14.5 万 Stars，现在已经 20万+，比 React 还火。但它的安全问题，说实话，能把安全从业者吓出冷汗。</p>
+<p>✦ ✦ ✦</p>
+<p>一 OpenClaw 到底是个啥？</p>
+<p>先说人话：OpenClaw 是一个能帮你"干活"的 AI 助手。</p>
+<p>普通聊天机器人只能动嘴皮子，OpenClaw 能动手。它可以：</p>
+<p>1 执行 Shell 命令（rm -rf 什么的都行）</p>
+<p>2 读写你的文件（.env、SSH Key、啥都能看）</p>
+<p>3 接管你的邮箱、日历、Slack、微信（对，它真能发消息）</p>
+<p>47×24 小时无人值守运行</p>
+<p>"If you can't understand how to run a command line, this is far too dangerous of a project for you to use safely."</p>
+<p>「如果你不懂命令行，这个项目对你来说太危险了，别碰。」<br />
+—— OpenClaw 官方维护者 Shadow</p>
+<p>打个比方：普通 AI 是你的「嘴替」，OpenClaw 是你的「影子」——它能用你的身份，做你能做的一切事情。</p>
+<p><strong>⚠️ 重点来了：</strong>这玩意儿曾叫 Clawdbot（因为蹭 Claude 被 Anthropic 律师函警告），又改叫 Moltbot，最后定名 OpenClaw。两个月换了三次名——光看这折腾劲儿，你就知道它有多"野"。</p>
+<p>✦ ✦ ✦</p>
+<p>二 到底有多危险？数据说话</p>
+<p>💀 1. 致命漏洞 CVE-2026-25253</p>
+<p>这是个啥？用大白话说：</p>
+<p>🔥 漏洞原理（人话版）</p>
+<p>OpenClaw 有个控制面板，你得登录才能用。但它有个智障设计：</p>
+<p>✦ 你登录后访问任何网页</p>
+<p>✦ 网页里藏了一段恶意代码</p>
+<p>✦ 代码偷走你的登录令牌（Token）</p>
+<p>✦ 黑客用这个令牌完全控制你的电脑</p>
+<p>而且！就算你只在 localhost 跑，也会中招！</p>
+<p>CVSS 评分 8.8 分（满分 10 分），属于"高危"级别。</p>
+<p>📊 受影响范围（截至 2026年2月）</p>
+<p><strong>4.2万+</strong> 实例公网暴露（SecurityScorecard 扫描）</p>
+<p><strong>5,194</strong> 个实例确认存在漏洞</p>
+<p><strong>93.4%</strong> 可以绕过认证直接进入</p>
+<p><strong>✅ 已修复</strong>：v2026.1.29 版本（2026年1月30日发布）</p>
+<p>🎭 2. ClawHavoc 供应链投毒</p>
+<p>OpenClaw 有个技能市场叫 ClawHub，类似 npm 或者 App Store。你可以下载各种"技能"来扩展功能。</p>
+<p>问题来了：这玩意儿几乎不审核。</p>
+<p>💀 ClawHavoc 攻击复盘</p>
+<p>✦ <strong>发现数量：</strong>1,184 个恶意技能（占市场 20%）</p>
+<p>✦ <strong>幕后黑手：</strong>单个用户 "hightower6eu" 上传 354 个</p>
+<p>✦ <strong>下载量：</strong>近 7,000 次（仅 hightower6eu 的）</p>
+<p>✦ <strong>目标：</strong>加密货币用户（钱包私钥、交易所 API）</p>
+<p>✦ <strong>手法：</strong>伪装成 ByBit、Polymarket 等知名工具</p>
+<p>🔗 感染链（一步步带你踩坑）</p>
+<p>Step 1<br />
+你搜 "solana-wallet-tracker"，看起来很正规</p>
+<p>Step 2<br />
+安装时弹窗："请运行此命令完成设置"</p>
+<p>Step 3<br />
+你以为是正常流程，复制粘贴执行</p>
+<p>Step 4<br />
+实际运行的是 <code>base64 -d | sh</code>，下载木马</p>
+<p>Step 5<br />
+AMOS 信息窃取器开始干活：密码、密钥、浏览器数据，全部打包带走</p>
+<p>"This is the ClawHub version of 'ClickFix' — attackers convince victims to execute commands that install malware."</p>
+<p>「这就是 ClawHub 版的社工攻击——让受害者自己执行安装恶意软件的命令。」</p>
+<p>🔓 3. 密钥裸奔问题</p>
+<p>OpenClaw 默认把你的 API Key、OAuth Token 存在本地文件里，而且是明文！明文！明文！</p>
+<p>~/.openclaw/openclaw.json<br />
+~/.openclaw/.env<br />
+~/.clawdbot/device.json</p>
+<p>任何能访问这些文件的程序——包括恶意技能、木马、或者你不小心 commit 到 GitHub 的——都能看到你的：</p>
+<p>✦ Anthropic / OpenAI API Key（烧钱神器）</p>
+<p>✦ OAuth Token（邮箱、日历、Slack 全完蛋）</p>
+<p>✦ 设备配对密钥（直接远程控制你电脑）</p>
+<p>🧠 4. 提示注入攻击</p>
+<p>这个最骚。因为 OpenClaw 是 AI 驱动的，所以它天生有个弱点：Prompt Injection。</p>
+<p>🎯 攻击场景举例</p>
+<p>✦ 你让 OpenClaw 帮你总结一篇网页</p>
+<p>✦ 网页里藏了一段"隐形指令"</p>
+<p>✦ AI 把这段指令当成你的命令执行</p>
+<p>✦ 然后它可能创建后门、泄露数据、甚至给你的 Telegram 发消息</p>
+<p>更恐怖的是：OpenClaw 有持久记忆。恶意指令可以"潜伏"在记忆里，等以后再触发。</p>
+<p>"With persistent memory, attacks are no longer just point-in-time exploits. They become stateful, delayed-execution attacks."</p>
+<p>「有了持久记忆，攻击不再是一次性的。它们变成了有状态的、延迟执行的攻击。」<br />
+—— Palo Alto Networks 研究报告</p>
+<p>✦ ✦ ✦</p>
+<p>三 "致命三角"：为什么 OpenClaw 天生危险</p>
+<p>安全研究员 Simon Willison 提出了一个概念：Lethal Trifecta（致命三角）。</p>
+<p>当一个 AI Agent 同时具备这三个特性时，就天生不安全：</p>
+<p>1<strong>能访问私有数据</strong>（邮件、文件、密钥）</p>
+<p>2<strong>会接触不可信内容</strong>（网页、邮件、用户输入）</p>
+<p>3<strong>能对外通信</strong>（发消息、调 API、传文件）</p>
+<p>OpenClaw 三条全中。</p>
+<p>Palo Alto Networks 的研究更狠——他们把 OpenClaw 对照 OWASP Top 10 for Agentic Applications（AI Agent 安全十大风险），发现十条全命中。</p>
+<p><strong>🤔 打个比方：</strong>这就像你雇了一个超级能干的管家，给他配了家里所有钥匙、银行卡密码、电脑权限。他确实能帮你干很多事——但如果有人能骗他，或者他被调包成坏人，你整个家就完了。</p>
+<p>✦ ✦ ✦</p>
+<p>四 保命指南：怎么安全地用这只龙虾</p>
+<p>如果你非要用（或者公司里有人在偷偷用），这里是保命三板斧：</p>
+<p>🔴 Tier 1：最低生存线（不做等于裸奔）</p>
+<p>1<strong>升级！升级！升级！</strong>至少 v2026.1.29，推荐 v2026.2.21+</p>
+<p>2<strong>关掉公网暴露</strong>：绑定到 127.0.0.1，别用 0.0.0.0</p>
+<p>3<strong>开认证</strong>：设置强 gateway.auth.token（至少 32 位随机字符）</p>
+<p>4<strong>改默认端口</strong>：别用 18789，换个随机端口</p>
+<p>5<strong>防火墙封端口</strong>：<code>ufw deny 18789</code></p>
+<p>🟠 Tier 2：标准防护（大多数人该停在这里）</p>
+<p>1<strong>用 Docker 隔离</strong>：别直接跑在主机上</p>
+<p>2<strong>环境变量存密钥</strong>：别把 API Key 写在配置文件里</p>
+<p>3<strong>只用官方 53 个技能</strong>：ClawHub 第三方的别碰</p>
+<p>4<strong>开执行审批</strong>：敏感操作需要你手动确认</p>
+<p>5<strong>用强模型</strong>：别用便宜的本地小模型，它们更容易被骗</p>
+<p>🟣 Tier 3：企业级防护（处理敏感数据必看）</p>
+<p>1<strong>网络隔离</strong>：单独 VPS / VM，与业务系统物理隔离</p>
+<p>2<strong>VPN/Tailscale 访问</strong>：不直接暴露任何端口</p>
+<p>3<strong>配置文件加密</strong>：用 chattr +i 锁定关键文件</p>
+<p>4<strong>操作日志审计</strong>：记录所有执行的命令</p>
+<p>5<strong>出站流量监控</strong>：检测异常外连</p>
+<p>💻 救命命令速查</p>
+<p><strong>查看暴露端口：</strong></p>
+<p>sudo ss -tlnp | grep 18789</p>
+<p><strong>安全审计：</strong></p>
+<p>openclaw security audit</p>
+<p><strong>防火墙封端口：</strong></p>
+<p>sudo ufw deny 18789 &amp;&amp; sudo ufw deny 18793</p>
+<p><strong>检查配置文件权限：</strong></p>
+<p>chmod 600 ~/.openclaw/*.json</p>
+<p>✦ ✦ ✦</p>
+<p>五 避坑指南：这些蠢事别干</p>
+<p>❌ 作死行为清单</p>
+<p>✦ 把 OpenClaw 配置文件 commit 到 GitHub（你的 API Key 会被全网扫描）</p>
+<p>✦ 在公司电脑上偷偷装（Shadow AI 的典型，出事你背锅）</p>
+<p>✦ 给它接入真实的邮箱/Slack（它能以你的名义发消息，发出去就收不回来）</p>
+<p>✦ 让它访问加密货币钱包或交易所（黑客最爱的目标）</p>
+<p>✦ 用便宜的本地模型跑（越弱的模型越容易被骗）</p>
+<p>✦ 登录控制台后乱点网页（CVE-2026-25253 就是这样中招的）</p>
+<p>✅ 正确姿势</p>
+<p>✦ 用专门的 VPS，别和生产环境混一起</p>
+<p>✦ 创建专用低权限账号运行 OpenClaw</p>
+<p>✦ 每次安装技能前，先看源码</p>
+<p>✦ API Key 设置消费上限（烧完就停）</p>
+<p>✦ 定期轮换所有密钥和 Token</p>
+<p>✦ 如果怀疑被黑，立刻轮换所有凭证，别犹豫</p>
+<p>"If your model provider supports spending limits, set them. This is the cheapest 'oh no' protection you can buy."</p>
+<p>「如果你的模型供应商支持消费上限，赶紧设。这是最便宜的'噢不'保险。」</p>
+<p>✦ ✦ ✦</p>
+<p>六 安全自检 SOP Checklist</p>
+<p>照着这个表逐项检查，全部打 ✅ 才算及格：</p>
+<p>🔴 基础安全（必须全部完成）</p>
+<p>□ 版本 ≥ v2026.1.29（推荐 v2026.2.21+）</p>
+<p>□ 网关绑定到 127.0.0.1，不是 0.0.0.0</p>
+<p>□ gateway.auth.token 已设置且强度足够</p>
+<p>□ 防火墙已封锁 18789 和 18793 端口</p>
+<p>□ <code>openclaw security audit</code> 无严重警告</p>
+<p>🟠 凭证安全</p>
+<p>□ API Key 通过环境变量注入，不在配置文件中</p>
+<p>□ ~/.openclaw/ 目录权限为 700</p>
+<p>□ 所有 .json 和 .env 文件权限为 600</p>
+<p>□ 没有把配置文件 commit 到版本控制</p>
+<p>□ API Key 设置了消费上限</p>
+<p>🟣 技能安全</p>
+<p>□ 只使用官方内置的 53 个技能</p>
+<p>□ 已禁用自动技能更新</p>
+<p>□ 任何第三方技能安装前已审查源码</p>
+<p>□ 拒绝执行任何"复制此命令到终端"的指引</p>
+<p>🟢 运行时安全</p>
+<p>□ 使用 Docker 容器运行（或 VM 隔离）</p>
+<p>□ 敏感操作需要手动审批</p>
+<p>□ 使用 Claude/GPT-4 等强模型（不用弱本地模型）</p>
+<p>□ 已启用会话和操作日志</p>
+<p>□ 登录控制台时不访问不可信网站</p>
+<p>🔵 企业级（如果在公司用）</p>
+<p>□ IT 部门知道你在用这个</p>
+<p>□ 与生产网络物理隔离</p>
+<p>□ 仅通过 VPN/Tailscale 访问</p>
+<p>□ 有应急响应预案</p>
+<p>□ 定期进行安全审计</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 一句话总结</p>
+<p>OpenClaw 确实很强，能让 AI 真正"干活"而不只是"聊天"。</p>
+<p>但它的安全模型还在"蜕壳期"——能力很强，壳还没长硬。</p>
+<p>如果你要用，请把它当成一个拥有超级权限的陌生人来对待——给最小权限，做最大防范。</p>
+<p>"The lobster has to shed its shell to grow. While shedding, it's most vulnerable. But without shedding, there's no growth."</p>
+<p>「龙虾想长大就得蜕壳。蜕壳时最脆弱，但不蜕壳就长不大。」<br />
+—— Peter Steinberger（OpenClaw 创始人）谈"龙虾之道"</p>
+<p>💬 你用过 OpenClaw 吗？</p>
+<p>评论区聊聊你的使用体验和踩坑经历<br />
+觉得有用的话，转发给你身边在用的朋友</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Dark Reading - Critical OpenClaw Vulnerability Exposes AI Agent Risks</p>
+</li>
+<li>
+<p>Conscia - The OpenClaw Security Crisis</p>
+</li>
+<li>
+<p>SecurityScorecard STRIKE Team Research</p>
+</li>
+<li>
+<p>Trend Micro - Malicious OpenClaw Skills Analysis</p>
+</li>
+<li>
+<p>Koi Security - ClawHavoc Campaign Report</p>
+</li>
+<li>
+<p>奇安信 - Clawdbot(OpenClaw)高危风险深度解析</p>
+</li>
+</ol>
+<p><strong>参考原文链接：</strong></p>
+<ol>
+<li>
+<p>https://www.darkreading.com/application-security/critical-openclaw-vulnerability-ai-agent-risks</p>
+</li>
+<li>
+<p>https://conscia.com/blog/the-openclaw-security-crisis/</p>
+</li>
+<li>
+<p>https://securityscorecard.com/blog/what-are-the-real-security-risks-of-agentic-ai-and-openclaw/</p>
+</li>
+<li>
+<p>https://www.trendmicro.com/en_us/research/26/b/openclaw-skills-used-to-distribute-atomic-macos-stealer.html</p>
+</li>
+<li>
+<p>https://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html</p>
+</li>
+<li>
+<p>https://www.hostinger.com/tutorials/openclaw-security</p>
+</li>
+<li>
+<p>https://www.bitsight.com/blog/openclaw-ai-security-risks-exposed-instances</p>
+</li>
+<li>
+<p>https://docs.openclaw.ai/gateway/security</p>
+</li>
+<li>
+<p>https://www.qianxin.com/news/detail?news_id=14490</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+</ol>
+<p><strong>⚠️ 免责声明：</strong>本文所有信息均来自公开网络资源，仅供学习参考。安全建议基于截至 2026 年 2 月的公开信息，请以官方最新文档为准。使用任何工具的风险由用户自行承担。</p>
+<p>🦞</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/03/2026-03-13__published-1000002898-01__openclaw-cve" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485175.html">← 让AI 了解你的项目</a><a href="2247485185.html" style="text-align:right">什么是好的外链 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

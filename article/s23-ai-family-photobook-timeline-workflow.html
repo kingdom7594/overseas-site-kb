@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>我把电脑里 1.7 万张家庭照片和 5 年微信交给本地 AI，一下午做出了 7 本可打印过塑的相册和证件专册 · 网站出海知识库</title>
+<meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 02 / 100 篇（1.7 万张家庭照与 5 年微信离线做相册）查看专栏总目录 →本地 AI 生活实录 · 100% 离线零隐私外泄 · 文末附一键复制 Agent SOP">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>我把电脑里 1.7 万张家庭照片和 5 年微信交给本地 AI，一下午做出了 7 本可打印过塑的相册和证件专册</h1>
+
+<div class="meta"><time>2026-12-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>📚 所属专栏：《我用 AI 做的 100 件事》 · 第 02 / 100 篇（1.7 万张家庭照与 5 年微信离线做相册）查看专栏总目录 →本地 AI 生活实录 · 100% 离线零隐私外泄 · 文末附一键复制 Agent SOP</p></div>
+<div class="box"><h2>要点</h2><ul><li>512 维 ArcFace + 出生时间线双锚点，精准分清四位家人：本机离线跑 InsightFace buffalo_l 提取全库 4,244 张人脸照的 8,165 张人脸向量，用平均连接聚类（避免普通密度聚类把长相相似的亲姐弟连成一团…</li><li>全库 4,244 张人脸照逐张跑本地 OCR + 拍摄时段联动防漏网：不但抓出了手持护照自拍、多张身份证与小红书保存图，还通过“距离证件拍摄 ±20 分钟内的独照联动排查”，把一张因距离远、OCR 读不清小字的手持身份证自拍也揪了出来；更惊…</li><li>100% 零裁剪完整原图（ object-fit: contain + 自适应装裱画框）：全面废除裁切盒，按每张原图的真实横竖比动态匹配画槽，四周留足 13mm 过塑安全边，每一张照片的四条边 100% 完整呈现，绝不再把人裁掉一半；</li><li>严格按最早真实拍摄时间线正序 + 3 分钟连拍去重：把同一时刻连拍压成最清晰 1 帧，补齐爸爸时光专辑、妈妈时光专辑、大娃编年史、小娃编年史、父母爱情与微信时间线、一家四口全景上下卷共 7 本 V2 新册（462 页），本机留高清母版、手机…</li><li>局域网 Wi-Fi 零配置直传（也支持私有中转）：手机装上 APK 连上家里 Wi-Fi，自动通过 UDP 发现家里 Mac，后台静默增量去重同步回本机硬盘，几千张照片放着充会儿电就默默传完了；如果你想远程传，也可以按需扩展走自己的私有服务…</li><li>手机上直接触发 AI 生成多风格相册：传完之后不用坐到电脑前，在手机 App 里就能直接挑风格生成打印 PDF、九宫格拼图、回忆短视频或离线网页相册，几乎零月费；</li><li>过年回家的实战计划：今年过年回家，我打算直接把这套无线同步装到家里长辈的手机上——连上老家路由器 Wi-Fi，不用插线就能把爸妈手机里攒了好几年的几千张照片批量同步到自己电脑，当场离线挑图做成精装过塑相册送给他们，后面亲戚朋友想要也能 10…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>📚 所属专栏：<strong>《我用 AI 做的 100 件事》</strong> · 第 02 / 100 篇（1.7 万张家庭照与 5 年微信离线做相册）<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">查看专栏总目录 →</a>本地 AI 生活实录 · 100% 离线零隐私外泄 · 文末附一键复制 Agent SOP</p>
+<p>📋 多平台与 AI Agent 一键复制直接丢给 Claude Code / Antigravity / Cursor / Codex 复刻同款，或复制至公众号 / X / 小红书<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-family-photobook-timeline-workflow.md">查看 .md 原文</a>预览</p>
+<p>全脱敏架构封面：100% 本地 Mac 离线跑完视觉筛选、人脸防切头与 6 套不同风格的实体印刷级 PDF 排版。</p>
+<p>先分享一个今天下午让我觉得特别值回票价的真实瞬间。</p>
+<p>手机飞书连续叮叮咚咚弹了 7 个 PDF 文件进来。我点开第一本，是家里全家从大人到两个娃的所有身份证、出生医学证明、护照、户口登记卡，自动扶正排版得像档案馆标准件；点开第二本，是按我和伴侣这五年多 7,400 多条微信记录串起来的时间线纪念册——2021 年初夏刚搬到一起时的日常、2022 年谈婚论嫁和试穿婚纱、大宝降生、二宝出生那天凌晨产房外的一句句对话，全配着对应日期的高清照片安静躺在米白纸页上；再往后翻，还有 210×210mm 方形拍立得风的大宝成长绘本、极简画廊风的双宝合集、黑金美术馆风的婚纱重制册、以及瑞士网格和日式胶片风的全家上下卷。</p>
+<p>其实这事我心里惦记了好几年。家里旧移动硬盘、小米手机、iPhone、微信自动归档加起来，电脑里早就攒了 <strong>17,000 多张</strong>照片。平时总想着“抽个周末整理一下，挑几百张出来打印过塑，给家里人翻着看”，结果一想到要一张张翻、去重、删截图、找排版软件，一拖就是几年。</p>
+<p>前阵子我也试过直接丢给 AI 帮我做相册，结果打开一看直接劝退：它根本没区分图片里拍的是啥，工作截图、糊片、快递单、同一秒连拍十几张的重复照全一股脑往里塞；固定格子硬裁，直接把小孩脑门和大人的半张脸切没了；横图硬塞进竖框，每一页都是死板四宫格，别说打印过塑了，在手机上我都懒得翻完第三页。</p>
+<p>所以今天下午，我干脆把需求掰开揉碎重新跑了一遍——核心就两条死规矩：<strong>第一，100% 本机离线，家里人的照片、聊天记录和证件半个字节都不许上传公网；第二，先真正看懂每张图拍了什么、人脸在哪儿，再去网上找真正高水准的开源排版方案，做出能直接拿去打印过塑的实体画册。</strong></p>
+<p>顺便坦白一句，你现在看到的这篇复盘，也是我口述思路和真实体感、让 AI 基于今天跑通的脱敏流程整理润色出来的。<strong>文章末尾我留了一套任何人都能一键复制丢给 AI Agent 直接照做的完整 SOP 清单</strong>，不管懂不懂代码，把指令或文章链接丢给你的 Agent 就能在本地复刻同款。</p>
+<p>本地去重影像<strong>6,455 张</strong>从 17,000+ 张合并去重Apple Vision 耗时<strong>96 秒</strong>0 报错 · 0 云端上传自动过滤废片<strong>1,100+ 张</strong>模糊/收据/截图/历史网图实出印刷级成品<strong>7 本 / 328 页</strong>1 证件专册 + 6 风格画册</p>
+<h3>一、先理清时间线和证件：没想到电脑里藏着这么多「彩蛋」</h3>
+<p>我这次给 Agent 派了两大任务。第一件是先别急着瞎拼图，先把我和伴侣的微信聊天时间线理出来，把结婚、两个孩子出生、双方生日这些人生大坐标钉死，顺便把电脑里散落各处的家庭证件全部翻出来，单独做成一本《家庭核心证件专册》。</p>
+<p>说实话，我本来以为微信聊天记录没留多少，结果 Agent 沿着我本机的本地只读微信历史归档一查（只读解析、严禁自动发消息），竟然从 2021 年夏天一路挖到了 2026 年底，整整 <strong>7,400 多条</strong>对话。</p>
+<p>翻着 AI 按年份抽出来的温暖节点，人一下就被拉回去了：2021 年生日夜回家前那碗提前煮好的红枣银耳茶；2022 年春节深夜商量着带户口本领证；2024 年二宝出生那个凌晨三点多，在产房外一句句问“要喝水跟我说”“我回去拿小奶瓶”“给你热点苹果”“推个轮椅过来”“顺手带点樱桃”。平时过日子琐碎得一眨眼就忘了，可把这些对话锚点和当时拍的照片并排摆在同一页纸上时，那种真实的时间重量，是任何影楼模板都给不了的。</p>
+<p>更让我意外的是<strong>整理家庭证件</strong>这一步。平时办幼儿园入学、办护照、开户，每次临时满硬盘找身份证、户口纸、出生证明都要翻半天。这次我让本地 OCR 不光扫了专门的证件文件夹，还顺手把那几千张日常相册里带文字和纸张特征的图也全过了一遍。</p>
+<p>结果它真从几千张旧照片的角落里，把二宝的出生医学证明高清原图、两个娃最新的深圳集体户常住人口登记卡、房屋租赁备案凭证，甚至连大宝的幼儿园录取通知书全捞了出来！全部自动旋转扶正、按类别做色标目录页，1:1 排进 19 页 A4 竖版 PDF 里。它甚至还顺手给我写了一条极实用的备注：告诉我哪两位长辈的身份证 2027 年初就到期了要提前换领，以及全盘唯独缺了红本《结婚证》内页扫描件、让我哪天随手拍一张放进去就能一键补齐。</p>
+<h3>二、怎么彻底治好 AI 做相册「不挑图 + 疯狂切头」的毛病？</h3>
+<p>4 步全离线流水线：本地去重与微信只读时间线 → 160KB 原生 Apple Vision → 开源打印排版 → 本地母版 + 飞书手机版双轨交付。</p>
+<p>上一版相册之所以难看，根源就是没过视觉识别关。但家庭相册动辄上万张，既不可能传去调公网视觉大模型（隐私绝不允许，费用也扛不住），又不能全靠人眼一张张筛。</p>
+<p>这次我们换了个极其硬核又零成本的思路：<strong>直接在 Mac 上编译了一个 160KB 的原生 Swift 小工具，白嫖苹果芯片自带的 Apple Vision 神经引擎。</strong></p>
+<p>先把散落在电脑、旧移动硬盘、手机归档里的 17,000 多张图按头尾字节签名去重，合并成 <strong>6,455 张</strong>唯一影像，然后直接丢给这个原生工具并发跑了一遍。猜猜跑完 6,455 张花了多久？<strong>仅仅 96 秒，0 报错，0 流量外泄。</strong></p>
+<p>这 96 秒里，本机神经引擎一口气给每张照片打齐了五层标签：第一层，调 macOS 15 内置的 <code>CalculateImageAestheticsScoresRequest</code> 美学评分，一刀自动剔除 <strong>1,100 多张</strong>模糊废片、聊天截图、收据和误拍黑屏；第二层，用 <code>VNDetectFaceRectanglesRequest</code> 算出每张图里所有人脸的位置框和质心，映射成 CSS 的 <code>object-position</code> 并刻意往上多留 15% 额头余量——最后做出来的 <strong>328 页画册里，一张切头的都没有</strong>；第三层，做语义分类，把婴儿期、大宝成长、双宝同框、婚纱礼服、户外风景和文档证件彻底分流；第四层，用 64 位 <code>dHash</code> 感知哈希给同一天的连拍去重，一秒咔嚓十张只留最清晰好看的那 1 张；第五层，校验 EXIF 相机字段，把早年做业务存在旧文件夹里、没有真实相机信息的网图素材全筛干净。</p>
+<h3>三、联网扒了一圈开源相册方案和 Skill，最终怎么选的？</h3>
+<p>图片选干净了，接下来就是最决定颜值的排版。之前排版丑，是因为瞎塞格子、没有版式设计哲学。这次我专门让 Agent 联网把 GitHub 上口碑最好的开源相册排版项目和设计类 Skill 全扒了一遍对比：</p>
+<p>| 开源项目 / Skill | 技术栈 | 实测特点与选型建议 |<br />
+| EddyXorb/fotobuch | Rust + Typst + MIP | 很惊艳的开源相册引擎，内置混合整数规划解算每页放几张图，编译毫秒级、直出 300 DPI 商用印刷 PDF；偏欧式摄影集，中文多字体手账定制稍重。 |<br />
+| Kubimeter/Photo-Book-Binder | JS / WASM + Typst | 支持浏览器端排页与骑马钉拼版（Imposition），适合自己折页装订小册子。 |<br />
+| wsnoble/google-photo-book | Python + WeasyPrint | 专为相册导出自动分页，代码轻；但对现代 CSS Grid、拍立得倾斜阴影与人脸局部定位不如 Chromium。 |<br />
+| Paged.js &amp; Paper CSS | CSS Paged Media | W3C 印刷分页规范与实体纸张容器标准，是网页转物理毫米印刷 PDF 的基石。 |<br />
+| flynx/photobook / phototex | LaTeX / Rust | 极客向经典方案，按 EXIF 自动按时间编排成册，但中文混排和杂志视觉迭代门槛偏高。 |<br />
+| billerbook &amp; recto-studio | macOS / Rust+TS | 开源桌面出版与画册工具，适合偏好 GUI 鼠标拖拽微调的用户。 |<br />
+| anthropics/skills + 350-layout-compositions | Agent 设计规范 Skill | 决定成片“土不土”的灵魂——把瑞士网格、留白比例与字号层级写进约束。 |<br />
+| 我的最终主力方案 | Swift Vision + Playwright @page | 原生调用 macOS 宋体/圆体/手札体/苹方字体，100% 支持人脸防切头与 6 套杂志视觉，6 本 300+ 页画册 1 分钟出完。 |</p>
+<p>编排逻辑上我加了一条硬规矩：<strong>横图只进横框、竖图只进竖框</strong>，每页在「全出血大片 / 黄金分割 3 图 / 双人画廊 / 4 图网格 / 6 图胶片连拍 / 拍立得手账」之间自动交替节奏，四周统一预留 <strong>11mm 过塑封边安全留白</strong>。最后一口气做出 <strong>7 本完全不同视觉语言的 PDF</strong>：瑞士档案风《家庭核心证件专册》（19 页）、Kinfolk 复古纪实风《伴侣 5 年时光纪念册》（51 页）、210×210mm 方形拍立得手账风《大宝成长绘本》（54 页，含幼儿园六大主题）、极简画廊风《小宝与双宝萌趣集》（48 页）、黑金美术馆风《婚纱与浪漫典藏》（47 页）、以及瑞士 12 栏网格配日式《BRUTUS》胶片风的《全家时光大画册上/下卷》（109 页）。</p>
+<p>这里一定要提一个<strong>救了大命的小动作——让 AI 自己「亲眼验图」</strong>。第一版渲染完后，我没急着发飞书，而是让 AI 用 <code>pdftoppm</code> 把每本 PDF 抽页转成图片直接打开找茬。就这一步，它当场揪出了 4 个肉眼瑕疵：拍立得三图页右下角轻微裁边、两本封面撞了同一张图、2020 年旧文件夹里混进一张无 EXIF 的早期网图、还有一张靠镜头太近的误拍自拍。四行规则一改，一分钟重跑第二版，手机飞书点开翻的那一刻，真的像捧着书店买回来的精装画册。</p>
+<p>输出上我也做了<strong>双轨分流</strong>：电脑本地永久留存 <strong>280+ DPI 打印过塑母版</strong>（发打印店印铜版纸，或相纸打印后用 80–100 mic 哑光膜过塑）；同时自动压出一份 <strong>10–21MB 的清晰手机版</strong>，走个人飞书 CLI 直接推到手机里随时翻看。</p>
+<h3>四、第二轮真实翻完后的硬核升级：连大人都分不清的俩娃，AI 居然按时间线全分出来了</h3>
+<p>实话实说，第一版做完发到飞书、我自己从头到尾一页页翻下来，还是挑出了几个必须返工的硬伤：第一，仅靠日期和语义标签去分两个娃，<strong>大娃相册里还是混进了一些小娃的照片</strong>；第二，幼儿园群体活动照里<strong>混进了陌生小朋友</strong>，有的翻半天找不着自家娃在哪儿；第三，固定比例裁切（<code>object-fit: cover</code>）就算把重心偏上保住了头顶，依然会把站在一起的大人<strong>左右裁掉半个身子</strong>——其实家庭相册的核心是真实，哪怕留一点白边，也绝对不能把人裁一半；第四，全家相册里居然漏网了一张<strong>我举着护照做开户验证的自拍</strong>（因为第一轮只扫了证件目录，没对所有日常人脸照逐张跑 OCR）；第五，既然大娃小娃都有专属专辑了，爸爸和妈妈也应该各有各的时间线专辑。</p>
+<p>于是我保留旧版文件夹，新建了一个独立的 V2 精修文件夹，在 Mac 本地离线重跑了一轮彻底升级：</p>
+<ul>
+<li><strong>512 维 ArcFace + 出生时间线双锚点，精准分清四位家人：</strong>本机离线跑 InsightFace <code>buffalo_l</code> 提取全库 4,244 张人脸照的 8,165 张人脸向量，用平均连接聚类（避免普通密度聚类把长相相似的亲姐弟连成一团）+ 联系人缩略图肉眼核验，再叠加两个孩子的出生时间线，精准锁定爸爸、妈妈、大娃（双成长阶段）、小娃的基准向量，硬拦截掉 <strong>1,400+ 张无家人匹配的陌生人及幼儿园大群拍</strong>；</li>
+<li><strong>全库 4,244 张人脸照逐张跑本地 OCR + 拍摄时段联动防漏网：</strong>不但抓出了手持护照自拍、多张身份证与小红书保存图，还通过“距离证件拍摄 ±20 分钟内的独照联动排查”，把一张因距离远、OCR 读不清小字的手持身份证自拍也揪了出来；更惊喜的是，全库 OCR 顺带从旧照片角落里捞出了被遗忘的《结婚证》内页，把精确领证纪念日直接补进了 V2 纪念册；</li>
+<li><strong>100% 零裁剪完整原图（ object-fit: contain + 自适应装裱画框）：</strong>全面废除裁切盒，按每张原图的真实横竖比动态匹配画槽，四周留足 13mm 过塑安全边，每一张照片的四条边 100% 完整呈现，绝不再把人裁掉一半；</li>
+<li><strong>严格按最早真实拍摄时间线正序 + 3 分钟连拍去重：</strong>把同一时刻连拍压成最清晰 1 帧，补齐<strong>爸爸时光专辑、妈妈时光专辑、大娃编年史、小娃编年史、父母爱情与微信时间线、一家四口全景上下卷</strong>共 7 本 V2 新册（462 页），本机留高清母版、手机版同步直发飞书。</li>
+</ul>
+<p>打开 V2 第二版那一刻，真的被惊艳到了——<strong>每个人的独立专辑画面都特别干净漂亮，彻底没有截图和杂图混进来，而且全部严格按时间顺序展开</strong>。最戳中我的一个细节是：家里两个娃在几个月大的时候，其实看着都差不多，<strong>连我们当父母的大人单独翻出一张婴儿照都经常分不清哪个是大娃、哪个是小娃</strong>；可 AI 结合拍摄时间线和人脸特征，居然稳稳当当把俩娃全分开了。沿着时间线一页页翻看孩子从几个月大一点点长到几岁、面貌发生那么大的变化，那种画面真的非常非常珍贵。</p>
+<p>换个角度想：平时手机随手拍了上万张照片，靠人工去筛、分人、按时间排版几乎是不可能完成的任务；而交给本机离线 AI，不仅<strong>在自己电脑上跑几乎完全免费</strong>，更爽的是<strong>哪里不满意就能随时提要求让它重改</strong>，想要拍立得风、画廊风还是极简零裁剪风，几十分钟就能整套重做出来。</p>
+<h3>五、再往前走一步：自研 Android 无线自动同步 APK + 过年帮长辈同步手机（已脱敏开源）</h3>
+<p>跑通本地 AI 制片后，很多人都会马上遇到一个非常现实的拦路虎：<strong>“照片全躺在手机里，动辄几千上万张，插数据线连电脑、用各种传图软件又慢又麻烦；传到商业云盘又有隐私顾虑，怎么办？”</strong></p>
+<p>其实我自己早就在手机上调试了很久、一直在用一套<strong>自研的 Android 无线自动同步 APK（AgentOS 相册）</strong>。它专门用来彻底消灭“插数据线慢、来回倒腾烦、上公网云盘不放心”这三个痛点：</p>
+<ul>
+<li><strong>局域网 Wi-Fi 零配置直传（也支持私有中转）：</strong>手机装上 APK 连上家里 Wi-Fi，自动通过 UDP 发现家里 Mac，后台静默增量去重同步回本机硬盘，几千张照片放着充会儿电就默默传完了；如果你想远程传，也可以按需扩展走自己的私有服务器、Tailscale 或自有 Cloudflare R2 中转，全程不碰第三方商业相册云；</li>
+<li><strong>手机上直接触发 AI 生成多风格相册：</strong>传完之后不用坐到电脑前，在手机 App 里就能直接挑风格生成打印 PDF、九宫格拼图、回忆短视频或离线网页相册，几乎零月费；</li>
+<li><strong>过年回家的实战计划：</strong>今年过年回家，我打算直接把这套无线同步装到家里长辈的手机上——连上老家路由器 Wi-Fi，不用插线就能把爸妈手机里攒了好几年的几千张照片批量同步到自己电脑，当场离线挑图做成精装过塑相册送给他们，后面亲戚朋友想要也能 10 分钟复刻一本。</li>
+</ul>
+<p>顺手我已经把这套自己长期调试的工程彻底脱敏（去掉了个人路径、配对码和本地密钥，并跑通了服务端单测），直接<strong>开源放在了我的 GitHub 主账号下</strong>，任何人都可以免费拿去自己用，或者直接丢给你的 AI Agent 帮你按需魔改：</p>
+<ul>
+<li><strong>开源仓库地址（MIT 协议）：</strong><a target="_blank" rel="noopener noreferrer" href="https://github.com/CharlieLZ/agentos-album">github.com/CharlieLZ/agentos-album</a></li>
+<li><strong>当前包含内容：</strong>我在自己手机上长期调优的 <code>android/</code> 无线同步 APK 源码 + <code>server/</code> Mac 本地接收与 Apple Vision 制片服务 + iPhone 浏览器免签即用版（<code>/ios</code>）+ <code>ios/</code> 原生 SwiftUI + PhotoKit 工程骨架。</li>
+<li><strong>坦诚说明（欢迎用 AI 一起共建）：</strong>目前 <code>android/</code> 端和 Mac 服务端我自己每天都在实测打磨，但 <strong>ios/ 原生 SwiftUI 工程我还没在真机上完整测过</strong>（iPhone 家人目前先用免签 Safari 网页版 <code>/ios</code>）。大家拉下来直接让你的 AI Agent 帮你配置或编译就行，遇到任何问题、或者想加新的中转模块/新排版风格，非常欢迎直接让 AI 帮你来提 Issue 或 PR！</li>
+</ul>
+<h3>六、一键复制给你的 AI Agent 直接照做（附完整 SOP List）</h3>
+<p>如果你手里有 Claude Code、Antigravity、Cursor、Codex 或其他本地 AI Agent，<strong>不需要懂代码</strong>，直接点击下面按钮复制整段指令（或者把本文 <code>.md</code> 网址丢给它），它就会按步骤在你电脑上 100% 离线帮你跑完。</p>
+<h4>🤖 一键复制给你的 AI Agent 的执行指令</h4>
+<pre><code>请严格按以下规范，在我的电脑上 100% 本地离线帮我整理家庭相册、微信时间线与家庭核心证件专册（严禁将任何家庭照片、聊天记录或证件上传至任何公网 API 或第三方网站）：
+
+1. 【数据源盘点与去重】
+   - 先询问或扫描我指定的本地照片目录（如 ~/Pictures、移动硬盘备份等），按文件大小+头尾字节签名去重，跳过手机截图与缩略图。
+   - 如我有本地只读微信备份库，仅做只读解析（绝不自动发消息），提取指定亲友/伴侣的多年聊天时间线、纪念日与温暖对话锚点。
+
+2. 【本地视觉识别 + 512 维人脸聚类 + 全库 OCR 杂图拦截（0 云端上传）】
+   - 在 macOS 上用原生 Swift Apple Vision + 本机离线 InsightFace（ArcFace 512 维人脸向量）并发处理：提取 EXIF 拍摄时间、美学评分、精确人脸特征向量，并用平均连接聚类 + 缩略图联系人表让我核验区分每一位家人（爸爸 / 妈妈 / 大娃 / 小娃），严禁把姐弟混在同一专辑，彻底剔除无家人匹配的陌生人及幼儿园大群拍。
+   - 对全库所有人脸照逐张跑本地 OCR + 拍摄时段联动排查（±20 分钟），彻底拦截手持护照/手持身份证 KYC 自拍、证件页、网图截图与书页；用 dHash + 3 分钟连拍去重只留最清晰 1 帧。
+
+3. 【家庭核心证件专册 PDF（瑞士档案风 · A4 竖版）】
+   - 结合证件目录 + 全库 OCR 捞出的遗漏证件（身份证、出生医学证明、护照、户口簿/常住人口登记卡、结婚证、房屋租赁凭证、驾驶证），自动旋转扶正，生成带目录索引、临期换证与缺件提示的 A4 1:1 可打印 PDF。
+
+4. 【多风格 100% 零裁剪时间线相册 PDF（爸爸 / 妈妈 / 大娃 / 小娃 / 夫妻 / 全家上下卷）】
+   - 严守「100% 零裁剪完整原图」铁律：所有照片一律使用 object-fit: contain 放进按原图横竖比自适应的博物馆装裱画框，绝不裁掉任何人的半边身子或脑袋！
+   - 100% 严格按拍摄时间线正序排列，每张图下方标注精确日期与出镜家人；使用 Playwright Chromium + CSS @page 物理毫米尺寸渲染，四周预留 ≥13mm 过塑安全留白、每本锁定唯一不撞图封面。
+
+5. 【亲眼验图 QA + 双轨交付】
+   - 用 pdftoppm 将每本 PDF 抽页转 PNG 并用视觉能力逐册自查，确认 0 破图、0 切头、0 边框裁边、0 撞封面、0 历史网图混入。
+   - 本地永久保存 280+ DPI 打印过塑母版，同时为 &gt;25MB 的文件自动生成 10–22MB 清晰手机版发到我的个人飞书或指定目录。
+</code></pre>
+<h4>✅ 6 阶段可逐项验收 SOP List</h4>
+<ul>
+<li>**  阶段 1 · 隐私与目录确认：**锁定本机照片来源与证件目录；输出路径放在私有本地文件夹（绝不进公开 Git 仓）；全程 0 公网视觉 API 上传。</li>
+<li>**  阶段 2 · 全盘去重与只读时间线：**头尾字节签名去重统计唯一照片数；只读提取亲友/伴侣多年微信里程碑与温暖对话，剔除密码/卡号等敏感信息。</li>
+<li>**  阶段 3 · 本地视觉分析与证件捞取：**跑完美学评分、人脸坐标、语义标签、dHash 连拍去重与相机 EXIF 过滤；对 <code>document/text</code> 候选图跑本地 OCR 补全遗漏证件。</li>
+<li>**  阶段 4 · 家庭证件专册成书：**生成 A4 竖版《家庭核心证件专册 PDF》，核查所有证件正向可读、目录页码准确、临期换证与缺件提示清晰。</li>
+<li>**  阶段 5 · 多风格渲染 + AI 亲眼验图：**HEIC/EXIF 统一转正向 sRGB JPEG，按主题输出 4–6 套不同风格 PDF；用 <code>pdftoppm</code> 抽页实眼核查封面、边界与人脸构图，有瑕疵立刻重跑。</li>
+<li>**  阶段 6 · 打印过塑与手机双轨交付：**本地留 280+ DPI 母版（打印选 100% 实际大小，推荐 200g 相纸 + 80–100 mic 哑光膜过塑）；≤25MB 手机轻快版发到个人飞书随时翻看。</li>
+</ul>
+<h3>《我用 AI 做的 100 件事》专栏导航（02 / 100）</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/xiaomi-remote-2pro-voice-setup-guide">← 上一篇 · 第 01 件事：小米蓝牙语音遥控器 2 Pro（99 元）当 AI 语音手柄 SayAll + 豆包输入法 + 12 键短长按与 60 秒断流避坑，一只手躺着指挥多窗口 AI。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">🧭 专栏总目录：《我用 AI 做的 100 件事》（04 / 100 连载中） 全部已上线实战闭环清单、后续预告与每篇附带的一键复制 Agent SOP。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-qingqi-yuyu-weekly-sports-automation">→ 下一篇 · 第 03 件事：「晴骑雨羽」每周运动局自动发官网和 Luma 单真源 JSON + 免费 met.no 气象熔断 + 冲突哨兵 + D1 手机 15 秒切场。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-personal-data-os">第 04 件事：手环运动 + 手机录音 + 电脑日志全量个人数据 OS 不买 Oura Ring 和录音卡，3 台现成设备把人生数据沉淀在本地硬盘。</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/blog/ai-family-photobook-timeline-workflow" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s19-how-to-increase-your-conversion-rate-with-apple-search-ads.html">← How to improve your Apple Ads conversion rate</a><a href="s23-ai-qingqi-yuyu-weekly-sports-automation.html" style="text-align:right">每周三/周五「晴骑雨羽」运动局：我怎么让 AI 自动排期、盯天气切场、同步官网与 Luma →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

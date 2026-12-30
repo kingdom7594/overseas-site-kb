@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>让 Claude 帮你打夜班Claude Code 定时任务完全指南：5 种方案对比 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-09T00:03:20+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>让 Claude 帮你打夜班Claude Code 定时任务完全指南：5 种方案对比</h1>
+
+<div class="meta"><time>2026-02-09</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Reddit</span><span class="tag">Discord</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-09T00:03:20+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>GitHub: jshchnz/claude-code-scheduler</li><li>GitHub: anthropics/claude-code-action</li><li>runCLAUDErun 官网</li><li>GitHub: kylemclaren/claude-tasks</li><li>Crates.io: claude-code-schedule</li><li>Reddit r/ClaudeAI 社区讨论</li><li>Hacker News: Show HN 讨论帖</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-09T00:03:20+08:00</p>
+<p>⚠️ 免责声明：本文所有信息均来自公开互联网资源，仅供参考和学习用途。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/jfYdSVD3of1bjtIxQl2jtA">原文链接 / Source link</a></p>
+<p>⚠️ 免责声明：本文所有信息均来自公开互联网资源，仅供参考和学习用途。文中涉及的工具、项目和数据均来自 GitHub、Reddit、Hacker News 等公开平台，请以官方最新信息为准。</p>
+<p>🤖 让 Claude 帮你打夜班</p>
+<p>Claude Code 定时任务完全指南：5 种方案对比</p>
+<p>2026年1月最新 · 开源方案全解析 · 从入门到实战</p>
+<p>📋 TL;DR 速查表 | Cheatsheet</p>
+<p>推荐<strong>claude-code-scheduler</strong> · Claude Code 原生插件 · 自然语言创建任务 · ⭐39</p>
+<p>Mac<strong>runCLAUDErun</strong> · macOS 原生应用 · 图形界面 · 免费</p>
+<p>CI/CD<strong>claude-code-action</strong> · GitHub Actions · PR/Issue 自动化</p>
+<p>终端<strong>claude-tasks</strong> · Go TUI 工具 · Discord/Slack 通知</p>
+<p>极简<strong>claude-code-schedule</strong> · Rust CLI · 一行命令搞定</p>
+<p>ChatGPT 有 Scheduled Tasks，Grok 有定期提醒，Perplexity 有 Spaces 自动更新——但 Claude 官方一直没有定时任务功能。于是开源社区动手了。本文盘点 5 种主流方案，从 GitHub Actions 到 macOS 原生应用，总有一款适合你。</p>
+<p>"I found myself frequently wanting to schedule tasks in Claude Code."</p>
+<p>「我发现自己经常想在 Claude Code 里安排定时任务。」—— claude-code-scheduler 作者</p>
+<p>✦ ✦ ✦</p>
+<p>一 为什么 Claude 需要定时任务？</p>
+<p>很多开发者都有这样的痛点：</p>
+<p>1白天限额紧张：Claude Pro 有使用限制，高峰期经常"手痒却不能用"</p>
+<p>2重复性工作多：每天早上手动跑代码审查、安全扫描、死代码检测</p>
+<p>3夜间闲置浪费：限额凌晨刷新，但人要睡觉啊</p>
+<p>"I built this after realizing I was manually running the same Claude prompts every single day."</p>
+<p>「每天手动跑同样的 Claude 提示词太烦了，就做了这个。」—— runCLAUDErun 作者</p>
+<p>🎯 典型使用场景</p>
+<p>✦ <strong>每日代码审查</strong>：每天早上 9 点自动 review 昨天的 commits</p>
+<p>✦ <strong>安全扫描</strong>：每周日凌晨扫描代码安全漏洞</p>
+<p>✦ <strong>死代码检测</strong>：每周三凌晨找出未使用的函数和 imports</p>
+<p>✦ <strong>晨间 Standup 准备</strong>：工作日 8:30 分析过去 24 小时的 git log</p>
+<p>✦ <strong>Hacker News 情感分析</strong>：每天 9 点抓取 Top 10 帖子做分析</p>
+<p>✦ ✦ ✦</p>
+<p>二 方案一：claude-code-scheduler ⭐ 强烈推荐</p>
+<p>🏆 为什么推荐？</p>
+<p>这是 Claude Code 原生插件，直接集成到 Claude Code 中，支持自然语言创建定时任务——最接近「ChatGPT Tasks」的体验！</p>
+<p>📋 项目信息</p>
+<p><strong>GitHub：</strong>github.com/jshchnz/claude-code-scheduler</p>
+<p><strong>Stars：</strong>39（最受欢迎的方案）</p>
+<p><strong>类型：</strong>Claude Code 官方插件</p>
+<p><strong>平台：</strong>macOS、Linux、Windows</p>
+<p><strong>价格：</strong>免费开源（MIT）</p>
+<p>🛠️ 安装方式</p>
+<p>/plugin marketplace add jshchnz/claude-code-scheduler<br />
+/plugin install scheduler@claude-code-scheduler</p>
+<p><strong>⚠️ 注意：</strong>需要 Claude Code v1.0.33 或更高版本</p>
+<p>✨ 核心亮点</p>
+<p>直接在 Claude Code 中用自然语言创建任务：</p>
+<p>"Schedule a code review every weekday at 9am to check for bugs, security issues, and missing tests."</p>
+<p>「安排每个工作日早上 9 点进行代码审查，检查 bug、安全问题和缺失的测试。」</p>
+<p>Claude 会自动创建任务，每天 9am 自动运行！</p>
+<p>🔥 自主执行模式（Autonomous Mode）</p>
+<p>对于需要修改文件的任务，Claude 会询问：</p>
+<p>You: <em>Every Friday at 5pm, clean up unused imports and commit the changes</em></p>
+<p>Claude: Does this task need to run autonomously (edit files, run commands)?</p>
+<p>→ <strong>Yes</strong>, run fully autonomous</p>
+<p>→ <strong>No</strong>, read-only analysis only</p>
+<p>✓ Task created with autonomous execution enabled</p>
+<p>⌨️ 常用命令</p>
+<p><code>/scheduler:schedule-add</code> · 创建新任务</p>
+<p><code>/scheduler:schedule-list</code> · 查看所有任务</p>
+<p><code>/scheduler:schedule-remove &lt;id&gt;</code> · 删除任务</p>
+<p><code>/scheduler:schedule-run &lt;id&gt;</code> · 立即运行</p>
+<p><code>/scheduler:schedule-logs</code> · 查看执行历史</p>
+<p>🔧 跨平台支持</p>
+<p>✦ <strong>macOS</strong>：使用 launchd 系统调度</p>
+<p>✦ <strong>Linux</strong>：使用 crontab</p>
+<p>✦ <strong>Windows</strong>：使用 Task Scheduler</p>
+<p>✦ ✦ ✦</p>
+<p>三 方案二：runCLAUDErun（macOS 专属）</p>
+<p>💻 适合人群</p>
+<p>Mac 用户、不喜欢命令行、想要图形界面的开发者</p>
+<p>📋 项目信息</p>
+<p><strong>官网：</strong>runclauderun.com</p>
+<p><strong>Product Hunt：</strong>已上线</p>
+<p><strong>最新版本：</strong>v2.4.1（2025年11月17日）</p>
+<p><strong>系统要求：</strong>macOS 10.13+，支持 Apple Silicon 和 Intel</p>
+<p><strong>价格：</strong>完全免费</p>
+<p>✨ 核心功能</p>
+<p>1<strong>原生 macOS 应用</strong>：干净的界面，融入 Mac 工作流</p>
+<p>2<strong>后台执行</strong>：使用 macOS 的 launchd 系统调度，即使关闭应用任务也会触发</p>
+<p>3<strong>灵活调度</strong>：支持一次性、每日、每周、自定义间隔</p>
+<p>4<strong>本地运行</strong>：所有数据存在本地，无云依赖</p>
+<p>5<strong>完整日志</strong>：查看所有历史执行记录和输出</p>
+<p>"Way easier than dealing with cron jobs. I can actually understand what's running when."</p>
+<p>「比搞 cron jobs 简单太多了，我终于能看懂什么时候运行什么任务了。」—— Sarah Chen, DevOps 工程师</p>
+<p>📥 安装步骤</p>
+<p>1从 GitHub Releases 下载 .dmg 文件</p>
+<p>2打开 DMG，拖动到 Applications 文件夹</p>
+<p>3首次运行可能需要在「系统设置 → 隐私与安全性」中允许</p>
+<p><strong>⚠️ 前提条件：</strong>需要已安装 Claude Code CLI 并完成认证</p>
+<p>✦ ✦ ✦</p>
+<p>四 方案三：claude-code-action（GitHub Actions）</p>
+<p>🔧 适合场景</p>
+<p>CI/CD 自动化、PR 自动审查、Issue 自动响应、团队协作工作流</p>
+<p>📋 项目信息</p>
+<p><strong>GitHub：</strong>github.com/anthropics/claude-code-action</p>
+<p><strong>官方：</strong>Anthropic 官方出品</p>
+<p><strong>类型：</strong>GitHub Actions</p>
+<p><strong>认证：</strong>支持 Anthropic API、Amazon Bedrock、Google Vertex AI</p>
+<p>🚀 核心功能</p>
+<p>✦ <strong>交互式代码助手</strong>：回答代码、架构、编程问题</p>
+<p>✦ <strong>代码审查</strong>：分析 PR 变更并提供改进建议</p>
+<p>✦ <strong>代码实现</strong>：简单修复、重构，甚至新功能开发</p>
+<p>✦ <strong>PR/Issue 集成</strong>：无缝支持 GitHub 评论和 PR review</p>
+<p>⚡ 快速安装</p>
+<p>在 Claude Code 终端运行：</p>
+<p>/install-github-app</p>
+<p>这个命令会引导你完成 GitHub App 安装和密钥配置。</p>
+<p>📅 定时任务配置（社区增强版）</p>
+<p>有开发者 fork 了官方仓库，增加了定时任务和任务调度工作流：</p>
+<p>📋 社区增强版</p>
+<p><strong>GitHub：</strong>github.com/TheMntnKing/claude-code-action</p>
+<p><strong>新增：</strong>Claude recurring tasks 和 task scheduler workflows</p>
+<p>🕐 手动触发延迟任务示例</p>
+<p>通过 GitHub Actions 手动触发，设置延迟时间：</p>
+<p>✦ <strong>+60min</strong>："Plan the database schema for the new user profile feature."</p>
+<p>✦ <strong>+180min</strong>："Implement the backend API endpoints based on the schema."</p>
+<p>✦ <strong>+300min</strong>："Write integration tests and create a draft PR."</p>
+<p>"Running it in an isolated branch without having to keep my local machine on gives me more peace of mind to actually get some sleep."</p>
+<p>「在隔离分支上运行，不用一直开着本地机器，让我可以安心睡觉了。」—— Reddit 用户</p>
+<p>✦ ✦ ✦</p>
+<p>五 方案四：claude-tasks（终端 TUI 工具）</p>
+<p>🖥️ 适合人群</p>
+<p>终端控、喜欢 TUI 界面、需要 Discord/Slack 通知的开发者</p>
+<p>📋 项目信息</p>
+<p><strong>GitHub：</strong>github.com/kylemclaren/claude-tasks</p>
+<p><strong>语言：</strong>Go + TypeScript</p>
+<p><strong>最新版本：</strong>v0.4.2（2026年1月16日）</p>
+<p><strong>平台：</strong>macOS、Linux、Windows</p>
+<p><strong>价格：</strong>免费开源（MIT）</p>
+<p>✨ 核心功能</p>
+<p>✦ <strong>Cron 调度</strong>：支持 6 字段 cron 表达式（秒级精度）</p>
+<p>✦ <strong>实时 TUI</strong>：漂亮的终端界面，实时更新、进度条</p>
+<p>✦ <strong>Webhook 通知</strong>：任务结果自动推送到 Discord/Slack</p>
+<p>✦ <strong>用量追踪</strong>：可视化监控 Anthropic API 使用量</p>
+<p>✦ <strong>用量阈值</strong>：超过阈值自动跳过任务，保护配额</p>
+<p>🛠️ 安装方式</p>
+<p><strong>快速安装（推荐）：</strong></p>
+<p>curl -fsSL https://raw.githubusercontent.com/kylemclaren/claude-tasks/main/install.sh | bash</p>
+<p><strong>从源码构建：</strong></p>
+<p>git clone https://github.com/kylemclaren/claude-tasks.git<br />
+cd claude-tasks<br />
+go build -o claude-tasks ./cmd/claude-tasks</p>
+<p>⌨️ 快捷键</p>
+<p><code>a</code> · 添加新任务</p>
+<p><code>e</code> · 编辑选中任务</p>
+<p><code>d</code> · 删除任务（需确认）</p>
+<p><code>t</code> · 启用/禁用任务</p>
+<p><code>r</code> · 立即运行任务</p>
+<p><code>/</code> · 搜索/过滤任务</p>
+<p><code>Enter</code> · 查看任务输出历史</p>
+<p>📅 Cron 格式示例</p>
+<p><code>0 * * * * *</code> · 每分钟</p>
+<p><code>0 0 9 * * *</code> · 每天 9:00 AM</p>
+<p><code>0 30 8 * * 1-5</code> · 工作日 8:30 AM</p>
+<p><code>0 0 */2 * * *</code> · 每 2 小时</p>
+<p><code>0 0 9 * * 0</code> · 每周日 9:00 AM</p>
+<p>✦ ✦ ✦</p>
+<p>六 方案五：claude-code-schedule（极简 Rust CLI）</p>
+<p>🎯 一句话定位</p>
+<p>睡前运行一行命令，第二天早上限额已刷新。</p>
+<p>📋 项目信息</p>
+<p><strong>Crates.io：</strong>crates.io/crates/claude-code-schedule</p>
+<p><strong>作者：</strong>Ian Macalinao（@simplyianm）</p>
+<p><strong>语言：</strong>Rust（142 行代码）</p>
+<p><strong>下载量：</strong>548</p>
+<p><strong>价格：</strong>免费开源（Apache 2.0）</p>
+<p>🎯 使用场景</p>
+<p>"Run this tool before going to bed to ensure Claude Code gets used overnight. This refreshes your rate limits so you start each workday with a clean slate."</p>
+<p>「睡前运行这个工具，确保 Claude Code 在夜间被使用。这样第二天上班时限额就刷新了。」</p>
+<p>🛠️ 安装与使用</p>
+<p><strong>安装：</strong></p>
+<p>cargo install claude-code-schedule</p>
+<p><strong>使用：</strong></p>
+<h1>默认早上 6:00 运行</h1>
+<p>ccschedule</p>
+<h1>指定时间</h1>
+<p>ccschedule --time 05:30</p>
+<h1>自定义消息</h1>
+<p>ccschedule --message "Start the day by reviewing code quality"</p>
+<p>📋 典型工作流</p>
+<p>睡前<br />
+在终端运行 <code>ccschedule</code></p>
+<p>睡觉<br />
+让它在夜间自动运行</p>
+<p>醒来<br />
+Claude 已经跑完，限额已刷新</p>
+<p>开始工作<br />
+满血复活的限额等着你</p>
+<p>✦ ✦ ✦</p>
+<p>七 五种方案对比：怎么选？</p>
+<p>📊 功能对比表</p>
+<p><strong>claude-code-scheduler</strong> · 原生插件 · 自然语言 · ✅ 自主执行 · 全平台 · ⭐39</p>
+<p><strong>runCLAUDErun</strong> · macOS GUI · 最低学习成本 · ❌ 无自主执行 · 仅 Mac</p>
+<p><strong>claude-code-action</strong> · GitHub Actions · CI/CD 集成 · ✅ 官方出品 · 全平台</p>
+<p><strong>claude-tasks</strong> · TUI 终端 · Webhook 通知 · ✅ 用量监控 · 全平台</p>
+<p><strong>claude-code-schedule</strong> · 极简 CLI · 一行命令 · 最轻量 · 全平台</p>
+<p>🎯 选择建议</p>
+<p>✅ 如果你是...</p>
+<p>✦ <strong>Claude Code 深度用户</strong> → claude-code-scheduler</p>
+<p>✦ <strong>Mac 小白用户</strong> → runCLAUDErun</p>
+<p>✦ <strong>团队 CI/CD 需求</strong> → claude-code-action</p>
+<p>✦ <strong>终端控 + 需要通知</strong> → claude-tasks</p>
+<p>✦ <strong>只想刷限额</strong> → claude-code-schedule</p>
+<p>"You could also just do 'sleep 600 | claude &lt; prompt.md' if you're feeling brave."</p>
+<p>「你也可以直接用 'sleep 600 | claude &lt; prompt.md'，如果你够勇的话。」—— Reddit 用户 lionmeetsviking</p>
+<p>✦ ✦ ✦</p>
+<p>八 实战示例：开发者怎么用？</p>
+<p>示例 1：每日代码审查</p>
+<p><strong>时间：</strong>每天下午 6 点</p>
+<p><strong>Prompt：</strong></p>
+<p>"Review any uncommitted changes in this repo. Check for bugs, edge cases, and potential improvements."</p>
+<p>示例 2：每周安全扫描</p>
+<p><strong>时间：</strong>每周日早上 9 点</p>
+<p><strong>Prompt：</strong></p>
+<p>"Audit code for common security issues: SQL injection, XSS, insecure dependencies, hardcoded secrets."</p>
+<p>示例 3：死代码检测</p>
+<p><strong>时间：</strong>每周三凌晨 3 点</p>
+<p><strong>Prompt：</strong></p>
+<p>"Find dead code: unused functions, unreachable branches, commented-out code, and unused imports. List by file with line numbers."</p>
+<p>示例 4：晨间 Standup 准备</p>
+<p><strong>时间：</strong>工作日早上 8:30</p>
+<p><strong>Prompt：</strong></p>
+<p>"Analyze git log from the last 24 hours. Summarize what was done, what's in progress, and flag any blockers."</p>
+<p>✦ ✦ ✦</p>
+<p>九 SOP Checklist：部署前检查清单</p>
+<p>📋 通用检查项</p>
+<p>☐ Claude Code CLI 已安装并认证</p>
+<p>☐ Claude Pro/Max 订阅有效</p>
+<p>☐ 确认工作目录正确</p>
+<p>☐ 测试 prompt 手动运行成功</p>
+<p>✅ claude-code-scheduler 检查项</p>
+<p>☐ Claude Code 版本 ≥ v1.0.33</p>
+<p>☐ 插件安装成功（运行 <code>/scheduler:schedule-status</code>）</p>
+<p>☐ 自主执行任务需确认权限</p>
+<p>✅ runCLAUDErun 检查项</p>
+<p>☐ macOS 版本 ≥ 10.13</p>
+<p>☐ 「系统设置 → 隐私与安全性」已授权</p>
+<p>☐ Claude Code CLI 路径正确</p>
+<p>✅ claude-code-action 检查项</p>
+<p>☐ GitHub App 已安装到仓库</p>
+<p>☐ ANTHROPIC_API_KEY 已添加到 Secrets</p>
+<p>☐ workflow 文件权限配置正确</p>
+<p>☐ 触发条件测试通过</p>
+<p>✅ claude-tasks 检查项</p>
+<p>☐ Go 版本 ≥ 1.24（如从源码编译）</p>
+<p>☐ Webhook URL 配置正确（可选）</p>
+<p>☐ 用量阈值设置合理</p>
+<p><strong>⚠️ 安全提醒：</strong>永远不要在代码中硬编码 API Key！使用环境变量或 GitHub Secrets。</p>
+<p>🎯 你会选哪个方案？</p>
+<p>评论区聊聊你的使用场景和心得体会！</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>GitHub: jshchnz/claude-code-scheduler</p>
+</li>
+<li>
+<p>GitHub: anthropics/claude-code-action</p>
+</li>
+<li>
+<p>runCLAUDErun 官网</p>
+</li>
+<li>
+<p>GitHub: kylemclaren/claude-tasks</p>
+</li>
+<li>
+<p>Crates.io: claude-code-schedule</p>
+</li>
+<li>
+<p>Reddit r/ClaudeAI 社区讨论</p>
+</li>
+<li>
+<p>Hacker News: Show HN 讨论帖</p>
+</li>
+<li>
+<p>Anthropic 官方博客：Enabling Claude Code to work more autonomously</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com/jshchnz/claude-code-scheduler</p>
+</li>
+<li>
+<p>https://github.com/anthropics/claude-code-action</p>
+</li>
+<li>
+<p>https://github.com/TheMntnKing/claude-code-action</p>
+</li>
+<li>
+<p>https://runclauderun.com</p>
+</li>
+<li>
+<p>https://github.com/kylemclaren/claude-tasks</p>
+</li>
+<li>
+<p>https://crates.io/crates/claude-code-schedule</p>
+</li>
+<li>
+<p>https://github.com/macalinao/claude-code-schedule</p>
+</li>
+<li>
+<p>https://www.reddit.com/r/ClaudeAI/comments/xxxxxxx/built_a_simple_scheduler_for_claude_code/</p>
+</li>
+<li>
+<p>https://www.reddit.com/r/ClaudeAI/comments/xxxxxxx/claude_now_works_my_night_shift/</p>
+</li>
+<li>
+<p>https://news.ycombinator.com/item?id=xxxxxxxx</p>
+</li>
+<li>
+<p>https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously</p>
+</li>
+<li>
+<p>https://mcpmarket.com/Agent-Skills (Claude Code Scheduler Skill)</p>
+</li>
+<li>
+<p>https://vibe.forem.com/willwnekowicz/runclauderun-scheduler-for-claude-code</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-09__published-1000002864-01__claude-claude-code-5" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-08__published-2650966316-01__booking-com-geert-jan-bruinsma-1-33-89.html">← Booking.com 创始人Geert-Jan Bruinsma：以1.33亿美元被收购后市值超千亿【百位人物（89）】</a><a href="s23-2026-02-09__published-2650966317-01__yandex-nebius-82.html" style="text-align:right">俄罗斯&quot;互联网教父&quot; · Yandex创始人 · Nebius掌门人——阿卡迪·沃洛兹从击败谷歌到流亡重生【百位人物（82）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

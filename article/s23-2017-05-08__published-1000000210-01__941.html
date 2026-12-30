@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第941天——跨膜蛋白 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-08T06:20:21+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第941天——跨膜蛋白</h1>
+
+<div class="meta"><time>2017-05-08</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/demand.html">需求与选品</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-08T06:20:21+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>开发者通过框架将逻辑层数据中的 name 与视图层的 name 进行了绑定，所以在页面一打开的时候会显示 Hello WeChat!</li><li>当点击按钮的时候，视图层会发送 changeName 的事件给逻辑层，逻辑层找到对应的事件处理函数</li><li>逻辑层执行了 setData 的操作，将 name 从 WeChat 变为 MINA，因为该数据和视图层已经绑定了，从而视图层会自动改变为 Hello MINA! 。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-05-08T06:20:21+08:00</p>
+<p>If the world is a computer, then the world can be coded.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/B_A1hiQ0oq39dxNjlpyKrw">原文链接 / Source link</a></p>
+<p>你以为很有用的事情，</p>
+<p>后来发现屁用也没有。</p>
+<p>反而那些没用的东西</p>
+<p>却陪了你一生。</p>
+<p>人生的真相，</p>
+<p>说出来都是无比残忍。</p>
+<p>那就要都生活在铁屋子、</p>
+<p>闷死在美梦里么？</p>
+<p>&gt; “假如一间铁屋子，是绝无窗户而万难破毁的，里面有许多熟睡的人们，不久都要闷死了，然而是从昏睡入死灭，并不感到就死的悲哀。现在你大嚷起来，惊起了较为清醒的几个人，使这不幸的少数者来受无可挽救的临终的苦楚，你倒以为对得起他们么？” “然而几个人既然起来，你不能说决没有毁坏这铁屋的希望。” 是的，我虽然自有我的确信，然而说到希望，却是不能抹杀的，因为希望是在于将来，决不能以我之必无的证明，来折服了他之所谓可有，于是我终于答应他也做文章了，这便是最初的一篇《狂人日记》。</p>
+<p>编 程</p>
+<p>要按照你想的去生活</p>
+<p>小程序框架框架提供了自己的视图层描述语言 WXML 和 WXSS，以及基于 JavaScript 的逻辑层框架，并在视图层与逻辑层间提供了数据传输和事件系统。</p>
+<p>框架的核心是一个响应的数据绑定系统。</p>
+<p>整个系统分为两块视图层（View）和逻辑层（App Service）</p>
+<p>框架可以让数据与视图非常简单地保持同步。当做数据修改的时候，只需要在逻辑层修改数据，视图层就会做相应的更新。</p>
+<p><strong>简单说来，就是可以像公式一样地套用。</strong></p>
+<p><strong>当然，也不能完全照搬，现在模仿中练习，然后再在改动中创造吧。</strong></p>
+<ul>
+<li>
+<p>开发者通过框架将逻辑层数据中的 <code>name</code> 与视图层的 <code>name</code> 进行了绑定，所以在页面一打开的时候会显示 <code>Hello WeChat!</code></p>
+</li>
+<li>
+<p>当点击按钮的时候，视图层会发送 <code>changeName</code> 的事件给逻辑层，逻辑层找到对应的事件处理函数</p>
+</li>
+<li>
+<p>逻辑层执行了 <code>setData</code> 的操作，将 name 从 <code>WeChat</code> 变为 <code>MINA</code>，因为该数据和视图层已经绑定了，从而视图层会自动改变为 <code>Hello MINA!</code> 。</p>
+</li>
+</ul>
+<p><strong>这段似乎是微信在夸自己，所有的流程都已经设定好，而且还有丰富的大量原生态API。</strong></p>
+<p>&gt; &lt;!-- This is our View --&gt; &lt; view &gt; Hello {{name}}! &lt;/ view &gt; &lt; button bindtap = "changeName" &gt; Click me! &lt;/ button &gt; // This is our App Service. // This is our data. var hello Data = {<br />
+  name: 'WeChat' } // Register a Page. Page({<br />
+  data: helloData,<br />
+  changeName: function ( e ) { // sent data change to view this .setData ( {<br />
+      name: 'MINA' })<br />
+  }<br />
+})</p>
+<p><strong>很婴儿式的语言，直白，浅显。</strong></p>
+<p>英 语</p>
+<p>把正确的小事坚持下去</p>
+<p>《英语写作手册——风格的要素：</p>
+<p>The Elements of Style》</p>
+<p>第四章：《常被误用的单词和短语——</p>
+<p>words and expressions commonly misused》</p>
+<p>1.-oriented</p>
+<p>笨拙浮夸造词法</p>
+<p>但我怎么记得经济学人都用过？</p>
+<p>2.partially</p>
+<p>用于形容情势或状态到达一定程度</p>
+<p>3.participle for verbal noun</p>
+<p>名词+‘s+动名词短语</p>
+<p>4.people</p>
+<p>the people 政治用语</p>
+<p>the public 艺术上的赞赏或商业赞助</p>
+<p>5.personalize</p>
+<p>造作之词，常出现在拙劣的建议中</p>
+<p>6.personally</p>
+<p>多余之词</p>
+<p>每次见别人的留言加这些类似的词也是感觉很想抓狂</p>
+<p>7.possess</p>
+<p>比have/own更令人印象深刻，但应保持谨慎</p>
+<p>8.presently</p>
+<p>马上in a short while</p>
+<p>正在currently</p>
+<p>9.prestigious</p>
+<p>少用</p>
+<p>10.regretful</p>
+<p>懊悔的</p>
+<p>不等于regrettable 令人遗憾的</p>
+<p>11.relate</p>
+<p>不要当做不及物动词表示关系和睦</p>
+<p>12.respective、respectively</p>
+<p>赘余</p>
+<p>13.secondly</p>
+<p>以firstly开头时用，现代英语更习惯不用ly美化</p>
+<p>14.shall will</p>
+<p>溺水者：</p>
+<p>I shall drown; no one will save me!</p>
+<p>自杀者：<br />
+I will dwon; no one shall save me!</p>
+<p>事关生死，不可大意</p>
+<p>15.so</p>
+<p>写作中避免强调形容词</p>
+<p>16.切断不定式</p>
+<p>to inquire diligently</p>
+<p>副词别放中间</p>
+<p>17.state</p>
+<p>充分或清晰地表达</p>
+<p>不是say/remark替代品</p>
+<p>18.student body</p>
+<p>别扭多余</p>
+<p>19.than</p>
+<p>不能漏掉比较级</p>
+<p>20.thanking you in advance</p>
+<p>这种表达好像在说你不值得我费神在另外写信道谢......</p>
+<p>煮 茶</p>
+<p>诗意地栖居于大地之上</p>
+<p>.</p>
+<p>琴棋书画诗酒花，</p>
+<p>当年件件不离它。</p>
+<p>而今七件都改变，</p>
+<p>油盐柴米酱醋茶。</p>
+<p>茶比酒幸运。</p>
+<p><strong>出歌</strong></p>
+<p>孙楚</p>
+<p>茱萸出芳树颠，鲤鱼出洛水泉。</p>
+<p>白盐出河东，美豉出鲁源。</p>
+<p>姜桂茶荈出巴蜀，椒橘木兰出高山。</p>
+<p>蓼苏出沟渠，精稗出中田。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/05/2017-05-08__published-1000000210-01__941" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-05-07__published-1000000209-01__942brave-by-chocie.html">← 千天计划之第942天——brave by chocie</a><a href="s23-2017-05-10__published-1000000213-01__940.html" style="text-align:right">千天计划之第940天——甘油三酯 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

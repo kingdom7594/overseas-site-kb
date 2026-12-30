@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>开源：把自己&quot;博客转推文&quot;蒸馏成一个 Agent Skill · 网站出海知识库</title>
+<meta name="description" content="Post Container 写完一篇博客，最累的往往不是写，是后面那一遍遍的”再分发” 同一篇文章，要拆成 Twitter/X 上一条短而锐的帖子，还要改一版更职业化的 LinkedIn。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>开源：把自己&quot;博客转推文&quot;蒸馏成一个 Agent Skill</h1>
+
+<div class="meta"><time>2026-06-08</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">Twitter/X</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 写完一篇博客，最累的往往不是写，是后面那一遍遍的”再分发” 同一篇文章，要拆成 Twitter/X 上一条短而锐的帖子，还要改一版更职业化的 LinkedIn。</p></div>
+<div class="box"><h2>要点</h2><ul><li>一篇长文，要先想清楚哪个观点最值得单独拎出来传播</li><li>Twitter/X 和 LinkedIn 的语气、长度、结构完全不一样，不能一稿两投</li><li>平台字数、媒体规格、热点时效，每个都得现查</li><li>还得配一张值得收藏或转发的图</li><li>提炼主线：主题、受众痛点、核心洞察、证据、最佳传播角度</li><li>灵魂金句：从 5-8 个候选里选出最有传播力、又忠于原文的一句</li><li>平台规则：输出前现查最新字符规则与媒体规范</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>写完一篇博客，最累的往往不是写，是后面那一遍遍的”再分发”</p>
+<p>同一篇文章，要拆成 Twitter/X 上一条短而锐的帖子，还要改一版更职业化的 LinkedIn。每次都得重新找那个最值得传播的观点、抠平台字数、判断要不要蹭热点、再配张图。这套动作我做了无数遍，逻辑基本固定</p>
+<p>所以我把它蒸馏成了一组 Skill：<strong>content-repurposing-skills</strong>。给它一篇真实文章，它直接产出平台原生文案、基于原文的传播角度、可验证的热点适配，以及一套主视觉配图</p>
+<p><strong>开源 + 免费，欢迎用起来、提 PR、多交流 ～</strong></p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>先看个案例：</p>
+<h3>一、为什么做这个？</h3>
+<p>做内容的都知道，再分发是个”看起来简单、做起来磨人”的活：</p>
+<ul>
+<li>一篇长文，要先想清楚哪个观点最值得单独拎出来传播</li>
+<li>Twitter/X 和 LinkedIn 的语气、长度、结构完全不一样，不能一稿两投</li>
+<li>平台字数、媒体规格、热点时效，每个都得现查</li>
+<li>还得配一张值得收藏或转发的图</li>
+</ul>
+<p><strong>这里面 80% 是有固定章法的判断，20% 才是真正需要现场拿捏的创意。</strong></p>
+<p>而且最容易出问题的地方很一致：要么机械总结成流水账，要么为了蹭热点硬扯一个不相关的话题，要么干脆编一句根本不在原文里的”金句”。</p>
+<p>所以这组 Skill 刻意做了三件事来兜底：</p>
+<p><strong>原文锚定</strong>保证不胡编</p>
+<p><strong>编辑策略</strong>避免把博客压成摘要</p>
+<p><strong>运行时适配</strong>保证平台规则和热点信息不过期、也不为追热点牺牲相关性</p>
+<h3>二、里面有什么</h3>
+<p>v1.0 目前包含两个 Skill，按平台分工：</p>
+<p>| Skill | 平台 | 适合什么时候用 |<br />
+| blog-to-twitter-post | Twitter/X | 需要一条短、锐利、适合信息流传播的帖子，配一张能收藏或转发的视觉 |<br />
+| blog-to-linkedin-post | LinkedIn | 需要更职业化的观点型内容，输出多个版本并推荐最适合发布的一版 |</p>
+<p>ps：自然还有很多平台，不同平台热点不同、规则不同，还在陆续新增 ing。比如 LinkedIn 轮播图、Twitter Threads、小红书、即刻等等</p>
+<p><strong>开源 + 免费，欢迎用起来、提 PR、多交流 ～</strong></p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>目前两个 Skill 都要求输入真实的博客正文，至少 500 字以上。因为按正文信息量等价判断，才有内容派生的价值。</p>
+<p><strong>其核心工作流是比较固定带 AI 脑子的流水线，而不是一句 prompt 碰运气：</strong></p>
+<ul>
+<li><strong>提炼主线</strong>：主题、受众痛点、核心洞察、证据、最佳传播角度</li>
+<li><strong>灵魂金句</strong>：从 5-8 个候选里选出最有传播力、又忠于原文的一句</li>
+<li><strong>平台规则</strong>：输出前现查最新字符规则与媒体规范</li>
+<li><strong>热点扫描</strong>：只用和文章确实有关、近 30 天内可验证的趋势，不强行蹭</li>
+<li><strong>角度选择</strong>：X 平台 &amp; LinkedIn 平台的角度</li>
+<li><strong>配图方案</strong>：视觉目标、信息结构、图片规格、图片文案</li>
+</ul>
+<p>每次跑完，你拿到的是一套结构化的发布包：推荐文案（含 CTA、hashtag、字符与规则检查） + 配图视觉方案。还会告诉你热点适配 + 趋势来源。</p>
+<p>强调下<strong>没验证到相关热点，就老实走常青版本，不硬蹭。</strong></p>
+<h3>三、怎么用？</h3>
+<p>支持任何 Agent 安装，命令很简单：</p>
+<p>| npx skills add JeffLi1993/content-repurposing-skills --skill blog-to-twitter-post |</p>
+<p>然后把文章正文丢给它就行。跑的时候，你还可以补充这些上下文：</p>
+<p>目标语言（中文 / 英文）、目标受众、文案风格、品牌或产品背景、原文 URL、语气约束。但其实我一般不给。</p>
+<p>也可以用 Youmind，打开下面地址就可以使用了</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://youmind.com/skills/g2tYvZbnZnQDfR">https://youmind.com/skills/g2tYvZbnZnQDfR</a></p>
+<h3>四、这组 Skill 刻意保持严格</h3>
+<p>它会在这些地方主动卡你，而不是讨好你：</p>
+<ul>
+<li>输入太短、是选题而非成文，会被退回，不会硬凑</li>
+<li>不编造无来源的结论，不伪造金句，不夸大原文事实</li>
+<li>不把热门话题硬安到不相关的文章上</li>
+<li>默认走标准公开帖，不擅自上长文或线程</li>
+</ul>
+<p><strong>约束本身就是质量的一部分。</strong> 一个什么都肯帮你说的工具，往往什么都说不准。</p>
+<h3>最后说两句</h3>
+<p>这组 Skill 能跑通，不是因为我写了多聪明的 prompt，是因为这套再分发的判断，我自己先做顺了很多遍：哪个观点值得拎出来、哪句能当金句、什么热点值得蹭、什么图才有人存。</p>
+<p><strong>先把自己的经验蒸馏出来，再交给 Agent，它才知道什么是好、什么是坏。</strong> 反过来，拿一个烂大街的 prompt 去硬套，出来的也只能是平庸的流水账 ～</p>
+<p>把重复流程变成可复用能力，这就是 Skill 的意义。希望它能帮你把省下的时间，花在更值得的内容上 🚀</p>
+<p>GitHub:</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>觉得有用给个 Star ⭐，有想法提 Issue，想交流随时找我 ～</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/seo-last-click-mistakes/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/overseas-growth-right-approach/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%9A%E8%BF%99%E4%B8%AA%EF%BC%9F">一、为什么做这个？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E9%87%8C%E9%9D%A2%E6%9C%89%E4%BB%80%E4%B9%88">二、里面有什么</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F">三、怎么用？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E8%BF%99%E7%BB%84-Skill-%E5%88%BB%E6%84%8F%E4%BF%9D%E6%8C%81%E4%B8%A5%E6%A0%BC">四、这组 Skill 刻意保持严格</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E6%9C%80%E5%90%8E%E8%AF%B4%E4%B8%A4%E5%8F%A5">最后说两句</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://bysocket.com/content-repurposing-agent-skill/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485876.html">← 全栈框架TanStack使用体验</a><a href="s21-2650088050.html" style="text-align:right">2026 年 5 月新词新站比赛结果出炉，这次前几名都是新人 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

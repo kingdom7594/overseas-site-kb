@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第934天——抗击病毒 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-16T06:54:11+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第934天——抗击病毒</h1>
+
+<div class="meta"><time>2017-05-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-05-16T06:54:11+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li><a href="http://mp.weixin.qq.com/s/zZYhoyh1mpBhGJlJzS7vbg" target="_blank" rel="noopener noreferrer">http://mp.weixin.qq.com/s/zZYhoyh1mpBhGJlJzS7vbg</a></li><li>博客网址：<a href="https://www.malwaretech.com/2017/05/how-to-accidentally-stop-a-global-cyber-attacks.html" target="_blank" rel="noopener noreferrer">https://www.malwaretech.com/2017/05/how-to-accidentally-stop-a-global-cyber-attacks.html</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-05-16T06:54:11+08:00</p>
+<p>偶尔跟一次热点</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/agWx55uuvuES2tIvuRI_dg">原文链接 / Source link</a></p>
+<p>这两天沸沸扬扬的“永恒之蓝”事件一下子表明了虚拟网络的脆弱。</p>
+<p>我向来是不在意热点事件的，这次到恰巧是IT类，而且立这个千天编程计划旗帜再不关心好像就说不过去了。</p>
+<p>所有的外界事件几乎都是自动跳到我眼前的，目前为止读了两篇相关文章，其他的就都直接忽略了，一个是新印相（云打印系统微信公众号）的推文，这是第一波攻击，给出了些事件起始和防范措施；一个是单词机器人服务号的推文，最新提醒第二波攻击，还与关闭第一波的幸运儿互了个动。</p>
+<h3>1.多所院校出现病毒感染遭勒索</h3>
+<p><em>2017-05-13</em><em>新印相</em>新印相</p>
+<p>http://mp.weixin.qq.com/s/zZYhoyh1mpBhGJlJzS7vbg</p>
+<h3>2.第二波勒索攻击启动和 'Accidental hero' 意外关闭了第一波勒索病毒</h3>
+<p>Original<em>2017-05-15</em><em>frank</em> 单词机器人服务号</p>
+<p>http://mp.weixin.qq.com/s/fuCs3uH1tt2N5eN_gZ5pCg</p>
+<p>这又是一个完全陌生的领域，我们一般人还是看看好了，知道些防范措施，看个大概。</p>
+<p>这就好比人生病了一场，然后等休息好该干嘛干嘛，以后要加强锻炼，注意饮食，但估计没多少人会在意吧，只有火烧眉毛时才要解燃眉之急。</p>
+<p>不过早上看完第二篇文章，我有一处不懂，为什么只注册下域名，那个蠕虫病毒就自动被关闭了？</p>
+<p>然后进谷歌搜下这个大隐隐于市的天才民间研究员，看了些他的推特，找到一篇博客文章，综述下这件事情。</p>
+<p>博客网址：https://www.malwaretech.com/2017/05/how-to-accidentally-stop-a-global-cyber-attacks.html</p>
+<p>其实第二篇文章也是有些翻译这篇原作者写的博客的，但是没有提到原因。</p>
+<p>还好Malware Tech最后说明了：</p>
+<p>原理是这个病毒被设计时，将一个并不存在的网址（未被注册的域名）封装在系统里了，然后这个病毒被启动后，入侵的同时会一直寻找这个域名，如果不存在，就继续侵染；如果能够进入，就自动关闭。（被注册的域名是可以进入的，否则就是不存在。）</p>
+<p>为什么要这样自己给自己设计一个阿留斯之踵（bug）?</p>
+<p>可能是为了设置个关闭按钮，也可能是为了防止被他人分析（anti-analysis）。</p>
+<p>这是个老套路了，Necurs trojan就曾用过，而且是同时寻求五个未被注册的域名，如果还是同时返回，那么就证明安全。（上了五道保险）</p>
+<p>看来这次的黑客设计不够严谨，Malware Tech也是好运，一开始都不知道是自己无意间按了病毒关闭按钮。</p>
+<p>反正都是大神，一念之间，虚实正邪。</p>
+<p>还是要多了解，好好学习编程吧，至少不那么懵逼，给自己一份保险。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/05/2017-05-16__published-1000000219-01__934" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-05-15__published-1000000218-01__935.html">← 千天计划之第935天——愿赌服输</a><a href="s23-2017-05-17__published-1000000220-01__933-ai.html" style="text-align:right">千天计划之第933天——农业+AI →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

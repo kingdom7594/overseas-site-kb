@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第954天——speculation · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-22T08:44:35+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第954天——speculation</h1>
+
+<div class="meta"><time>2017-04-22</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-22T08:44:35+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>有了个实践项目：随机时间刷新网页，或者是点击网页上某个按钮，时间限定在十五分钟之内。</li><li><a href="http://jingyan.baidu.com/article/0bc808fc65b2cc1bd585b972.html" target="_blank" rel="noopener noreferrer">http://jingyan.baidu.com/article/0bc808fc65b2cc1bd585b972.html</a></li><li>第四章：《常被误用的单词和短语——</li><li>误用原因：文体不合。</li><li>illusion：幻觉，假象</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-04-22T08:44:35+08:00</p>
+<p>经历了那么多 尴尬和快乐 现今仍期待着</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/n5GqiF_FJfBrTtMQPmSXPQ">原文链接 / Source link</a></p>
+<p>下一刻会是什么<br />
+漫无边际的绝望<br />
+还是一如既往的向往</p>
+<p>编 程</p>
+<p>有了个实践项目：随机时间刷新网页，或者是点击网页上某个按钮，时间限定在十五分钟之内。</p>
+<p>昨天下午去听力教室刷听力时长，我年少不知事，前三个学期都是只听到及格线——16个小时，满分是32个小时，所以这学期要刷满。但是我之前听听力时，心情不好，所以就都是只一遍过，十个单元不到十个小时就听完了。这学期总共去了三次，每次三五个小时——也就是一上午/下午。</p>
+<p>然后我就用机房的电脑插着耳机听歌复习课本——因为必须在五楼机房刷卡才能算有效时长，而且系统还会每隔十五分钟检查一次登录情况，如果没有与服务器建立过连接，就自动断开。我没必要再听听力了，也无题可做，但是要不时刷新下网页，或者点击听力播放按钮。</p>
+<p>现在练手的项目有了，不要求用什么语言，只要能达到这个目的就行，然后再进行优化和重构。</p>
+<p>听说易语言最简单，稍微查了下，是通过写中文然后转换成简单的语言代码来操作；</p>
+<p>百度直接搜素也有网页刷新器，但这样就不好玩了，毕竟我玩的不是软件，是代码；</p>
+<p>其实用C语言就可以简单写一个固定时间周期刷新网页，只是我还有个要求就是随机时间且在十五分钟内，因为人的鼠标不可能那么精准地在相同时间之后点击刷新；</p>
+<p>待着一步实现后，再加个功能——点击网页里某个按钮，而不是在单纯的刷新了，但是要再限定小区域内的随机地点，毕竟人点击鼠标不可能每次都在相同位置。</p>
+<p>这是我暂时想到的，就通过这个可实践的方法来接触代码吧，不再是枯燥的做题看文档了，而是通过解决问题。</p>
+<p>http://jingyan.baidu.com/article/0bc808fc65b2cc1bd585b972.html</p>
+<p>里面有段代码：</p>
+<p>&gt; 打开该文档，在文档中输入 &lt;html&gt; &lt;head&gt;&lt;meta http-equiv="refresh" content="60"&gt;&lt;/head&gt; &lt;frameset&gt; &lt;frame src="http://www.baidu.com" name="iframe"&gt; &lt;/frameset&gt;&lt;/frameset&gt;</p>
+<p>&gt; &lt;/html&gt;</p>
+<p>我试了下，把链接换成了微信公众号后台，但是这属于本地文件啊——离线网页，我不清楚为什么可以定时刷新，但尝试了下是可以定时刷新的。</p>
+<p>猜测可以是基于这个&lt;frameset&gt;功能代码，设定时间是60秒。</p>
+<p>不过倒是发现这样子可以直接在桌面进行点击登录，不用再先打开浏览器点击快捷书签在登陆了，省了一步操作。但可能还是需要再返回首页再重新登录，明天试试看吧。</p>
+<p>之前也玩过类似的，比如代码设定几十秒后定时关机，打开某个软件等等。百度上一搜就有很多教程，蛮好玩的，也很简单。</p>
+<p>其他的明天再试。</p>
+<p>英 语</p>
+<p>《英语写作手册——风格的要素：</p>
+<p>The Elements of Style》</p>
+<p>第四章：《常被误用的单词和短语——</p>
+<p>words and expressions commonly misused》</p>
+<p>误用原因：文体不合。</p>
+<p><strong>aggravate</strong></p>
+<p>加剧， to add to, 已经凌然感到麻烦、恼火的事情或局面</p>
+<p><strong>irritate</strong></p>
+<p>使恼火，to vex，使不满， to annoy，使焦躁， to chafe</p>
+<p><strong>all right</strong></p>
+<p>亲昵回答惯用法，同意，继续，好的，严格写作两个单词</p>
+<p><strong>allude</strong></p>
+<p>allude（提到一本书）</p>
+<p>elude （躲避一个追赶者）</p>
+<p>refer是具体提及，</p>
+<p>allude是间接提及</p>
+<p><strong>allusion</strong></p>
+<p>间接提及（an indirect reference）</p>
+<p>illusion：幻觉，假象</p>
+<p>今天暂记这个五个单词。</p>
+<p>文 摘</p>
+<p>人死了，就像水消失在水中。——博尔赫斯</p>
+<p>人死三次才算真正的死了。</p>
+<p>1，生体机能停止工作。</p>
+<p>2，追悼会结束</p>
+<p>3，世界上最后一个记得他的人死去。</p>
+<p>果树长满了果实，没人摘，蚁过、猫过、风过、云过，熟透的果实脱落，砸在地上，皮球一样，人头一样，所有躲不开的事情一样。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/04/2017-04-22__published-1000000194-01__954speculation" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-04-21__published-1000000193-01__955find.html">← 千天计划之第955天——find</a><a href="s23-2017-04-22__published-1000000194-02__untitled.html" style="text-align:right">快递小哥陪你学英语——五篇英文杂志解读 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

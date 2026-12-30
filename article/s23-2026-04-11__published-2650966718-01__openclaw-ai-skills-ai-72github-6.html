@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OpenClaw：让 AI 从「动嘴」变成「动手」工具调用 + Skills 系统全解析一句话说完活，AI 直接帮你干 · 72小时GitHub 6万星的秘密 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-11T08:48:39+08:00AI / AI工具 / Tools方法论 / Methodolog…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>OpenClaw：让 AI 从「动嘴」变成「动手」工具调用 + Skills 系统全解析一句话说完活，AI 直接帮你干 · 72小时GitHub 6万星的秘密</h1>
+
+<div class="meta"><time>2026-04-11</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">Google Ads</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-11T08:48:39+08:00AI / AI工具 / Tools方法论 / Methodolog…</p></div>
+<div class="box"><h2>要点</h2><ul><li>先扫描 Downloads 目录</li><li>按文件类型分类</li><li>创建子文件夹并移动文件</li><li>报告处理结果</li><li>OpenClaw 官方文档</li><li>ClawHub 技能注册表</li><li>GitHub OpenClaw Repository</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-11T08:48:39+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/4dFa919wRh9dEC47VeJJ_A">原文链接 / Source link</a></p>
+<p>🦞 OpenClaw：让 AI 从「动嘴」变成「动手」</p>
+<p>工具调用 + Skills 系统全解析</p>
+<p>一句话说完活，AI 直接帮你干 · 72小时GitHub 6万星的秘密</p>
+<p>📌 TL;DR 一分钟速览</p>
+<p>✦ 工具调用：AI 能读写文件、跑命令、搜网页、控制浏览器、发消息</p>
+<p>✦ Skills：可安装的「心法」，告诉 AI 怎么用工具组合完成任务</p>
+<p>✦ ClawHub：技能市场，5700+ 技能随装随用</p>
+<p>✦ 核心理念：少说多做，闭环成事，AI 以手行意</p>
+<p>🗂️ 速查表 Cheatsheet</p>
+<p><strong>read/write/edit</strong> · 读写编辑文件</p>
+<p><strong>exec</strong> · 执行任意 shell 命令（慎用！）</p>
+<p><strong>web_search</strong> · 搜索引擎查资料</p>
+<p><strong>web_fetch</strong> · 抓取网页内容</p>
+<p><strong>browser</strong> · 控制浏览器（点击、填表、截图）</p>
+<p><strong>memory_search</strong> · 检索记忆库</p>
+<p><strong>clawhub install &lt;skill&gt;</strong> · 安装技能</p>
+<p>你有没有这样的经历：问 ChatGPT「怎么整理下载文件夹」，它洋洋洒洒给你写了一堆命令，然后你复制粘贴到终端，出错了，又回去问，来来回回折腾半天……</p>
+<p>今天咱聊聊 OpenClaw 是怎么把 AI 从「动嘴的」变成「动手的」——你说一句，它干完事，直接告诉你结果。</p>
+<p>✦ ✦ ✦</p>
+<p>一 先搞明白：聊天 AI vs 行动 AI</p>
+<p>咱们先做个对比，感受一下差距有多大。</p>
+<p>🗣️ 传统聊天 AI（比如裸的 ChatGPT）</p>
+<p>你：「帮我把 Downloads 里的 PDF 按年份分类」</p>
+<p>😤 实际操作流程</p>
+<p>1ChatGPT 给你一堆命令示例</p>
+<p>2你复制粘贴到终端</p>
+<p>3出错了，回去问 ChatGPT</p>
+<p>4改了再试，又出错……</p>
+<p>5反复 N 次，你想砸电脑了</p>
+<p>🦞 OpenClaw 的玩法</p>
+<p>你：「帮我把 Downloads 里的 PDF 按年份分类」</p>
+<p>✅ 实际操作流程</p>
+<p>1OpenClaw 直接执行分类操作</p>
+<p>2告诉你：「搞定了，按2023/2024/2025分了三个文件夹」</p>
+<p>3完事儿</p>
+<p>"Don't ask for instructions, ask for results."</p>
+<p>「别要说明书，要结果。」</p>
+<p>这就是工具调用（Tool Calling）的核心思想：AI 不再只是给建议，而是直接动手干活。</p>
+<p>✦ ✦ ✦</p>
+<p>二 工具箱大揭秘：AI 能干啥？</p>
+<p>OpenClaw 给 AI 配了一套「瑞士军刀」级别的工具箱。咱们来逐个拆解：</p>
+<p>📂 文件操作三件套：read / write / edit</p>
+<p>这三个是基础中的基础：</p>
+<p><strong>read</strong> → 读取文件（代码、配置、文档，啥都能看）</p>
+<p><strong>write</strong> → 写入文件（生成代码、报告、配置）</p>
+<p><strong>edit</strong> → 编辑已有文件（改代码、更新配置）</p>
+<p>举个例子，你说：「帮我把这个 Python 脚本里所有的 print 改成 logging」</p>
+<p>AI 会先 read 你的脚本，分析一遍，然后用 edit 精准地把 print 替换成 logging。全程你不用动一根手指。</p>
+<p>⚡ 终端大杀器：exec</p>
+<p><strong>⚠️ 谨慎使用：</strong>exec 能让 AI 执行任何 shell 命令</p>
+<p>这玩意儿威力巨大：安装依赖、跑脚本、git 操作、系统管理……只要你想得到的命令行操作，它都能干。</p>
+<p>但也意味着，它能<code>rm -rf</code>你的整个硬盘（理论上）。</p>
+<p>"With great power comes great responsibility."</p>
+<p>「能力越大，责任越大。」——你蜘蛛侠叔叔说的</p>
+<p>所以 OpenClaw 提供了审批机制：敏感命令需要你手动确认才能执行。</p>
+<p>🌐 网上冲浪组合拳：web_search + web_fetch</p>
+<p><strong>web_search</strong> → 搜索引擎（支持 Brave、Gemini、Perplexity）</p>
+<p><strong>web_fetch</strong> → 抓取网页内容，转成 Markdown</p>
+<p>你问：「最近 OpenAI 发布了什么新东西？」</p>
+<p>AI 先 web_search 查一圈，找到相关链接，再用 web_fetch 把文章内容抓下来读一遍，然后给你总结。</p>
+<p><strong>💡 小技巧：</strong>想爬 JS 渲染的页面？配置 Firecrawl 就行，它用真实浏览器渲染，啥都能抓。</p>
+<p>🖥️ 浏览器傀儡师：browser</p>
+<p>这个厉害了——AI 能直接控制浏览器：</p>
+<p>✦ 打开网页、切换标签页</p>
+<p>✦ 点击按钮、填写表单</p>
+<p>✦ 截图、生成 PDF</p>
+<p>✦ 执行登录、下单等复杂操作</p>
+<p>想象一下：你跟 Telegram 说「帮我查一下 Amazon 上这个产品的价格历史」，AI 打开浏览器，搜索产品，截图价格走势图，发给你。</p>
+<p>"Someone's agent negotiated $4,200 off a car purchase over email while he slept."</p>
+<p>「有人的 AI Agent 在他睡觉时通过邮件砍价，省了 4200 美元买车钱。」</p>
+<p>没错，这是真事儿。</p>
+<p>💬 跨平台信使：message</p>
+<p>OpenClaw 支持 20+ 渠道：WhatsApp、Telegram、Discord、Slack、微信企业版、iMessage……</p>
+<p>你在 Telegram 跟 AI 说：「把这条消息同步到 Slack #general 频道」</p>
+<p>AI：「好的，已发送。」</p>
+<p>就这么简单。</p>
+<p>🧠 记忆搜索：memory_search</p>
+<p>AI 能记住你们之前的对话，关键信息存在本地 Markdown 文件里。当你问「上次咱聊的那个项目叫什么来着」，它会检索记忆库给你答案。</p>
+<p>✦ ✦ ✦</p>
+<p>三 工具 vs 技能：器官和心法的关系</p>
+<p>这里要敲黑板了，很多人搞混这俩概念。</p>
+<p>🔧 工具（Tools）= 器官</p>
+<p>决定 AI 能不能做某件事。没有 read 工具，就读不了文件；没有 exec 工具，就跑不了命令。</p>
+<p>📖 技能（Skills）= 心法</p>
+<p>教 AI 怎么把工具组合起来完成任务。就像武功秘籍，告诉你出招的顺序和时机。</p>
+<p>打个比方：</p>
+<p>你装了<code>obsidian</code>技能，AI 就知道「怎么组织笔记」。但如果你没开启<code>write</code>工具，它连写文件都做不到——知道怎么做，但没有手。</p>
+<p>"Tools are organs. Skills are textbooks."</p>
+<p>「工具是器官，技能是教科书。」</p>
+<p>✦ ✦ ✦</p>
+<p>四 Skills 深度解析：AI 的武功秘籍</p>
+<p>📁 技能长啥样？</p>
+<p>每个 Skill 就是一个文件夹，核心是一个<code>SKILL.md</code>文件：</p>
+<hr />
+<p>name: my-cool-skill<br />
+description: "帮用户自动整理下载文件夹"</p>
+<hr />
+<h1>使用指南</h1>
+<p>当用户说「整理下载文件夹」时：<br />
+1. 先扫描 Downloads 目录<br />
+2. 按文件类型分类<br />
+3. 创建子文件夹并移动文件<br />
+4. 报告处理结果</p>
+<p>前面是 YAML 格式的元数据（名字、描述、依赖），后面是纯文本的「操作说明书」，告诉 AI 遇到什么情况该怎么干。</p>
+<p>📍 技能从哪里加载？</p>
+<p>OpenClaw 有三级技能仓库，优先级从高到低：</p>
+<p>🥇 工作区技能<br />
+<code>&lt;workspace&gt;/skills/</code> — 项目专属，最高优先级</p>
+<p>🥈 本地技能<br />
+<code>~/.openclaw/skills/</code> — 用户级，跨项目共享</p>
+<p>🥉 内置技能<br />
+随 OpenClaw 安装包附带，53 个开箱即用</p>
+<p>同名技能，优先级高的覆盖低的。你想定制某个内置技能？直接在工作区放一个同名的就行。</p>
+<p>🛒 ClawHub：技能超市</p>
+<p>ClawHub 是 OpenClaw 的官方技能注册表，截至 2026 年 2 月已有 13,700+ 个社区技能。</p>
+<p>安装技能超简单：</p>
+<p>clawhub install spotify-player</p>
+<p>或者更酷的玩法——直接跟 AI 说：</p>
+<p>「帮我从 ClawHub 找一个天气预报的技能装上」</p>
+<p>AI 自己搜索、安装、配置，你啥也不用管。</p>
+<p>🔥 热门技能推荐</p>
+<p>✦ <strong>gog</strong> — Google Workspace 全家桶（Gmail、Calendar、Drive）</p>
+<p>✦ <strong>github</strong> — GitHub 操作（issue、PR、代码审查）</p>
+<p>✦ <strong>obsidian</strong> — Obsidian 笔记管理</p>
+<p>✦ <strong>slack</strong> — Slack 消息和频道</p>
+<p>✦ <strong>sonos</strong> — 智能音箱控制</p>
+<p>✦ <strong>coding-agent</strong> — 后台跑 Claude Code 写代码</p>
+<p>✦ ✦ ✦</p>
+<p>五 安全第一：别让 AI 删了你的硬盘</p>
+<p>说实话，给 AI 这么大的能力，安全问题必须重视。OpenClaw 设计了几道防线：</p>
+<p>🛡️ 1. 工具开关：你说了算</p>
+<p>每个工具都可以单独启用/禁用。不想让 AI 执行命令？把 exec 关掉就行。</p>
+<p>🔐 2. 审批机制：敏感操作需确认</p>
+<p>配置 exec 的审批模式后，每条命令会先展示给你看，确认后才执行。</p>
+<p>📦 3. 沙箱隔离：Docker 容器里跑</p>
+<p>把 Agent 关进 Docker 里，就算它想搞破坏也只能在容器内折腾。</p>
+<p>🔍 4. 技能审查：ClawHub 有 VirusTotal 扫描</p>
+<p>第三方技能上传后会被病毒扫描，可疑的会被标记或拦截。</p>
+<p><strong>⚠️ 黄金法则：</strong>第三方技能当代码看，装之前先打开 SKILL.md 读一遍，搜搜有没有可疑的下载或命令。</p>
+<p>✦ ✦ ✦</p>
+<p>六 实战场景：这些事儿你可以交给 AI</p>
+<p>说了这么多理论，来点实际的。以下场景，OpenClaw 都能搞定：</p>
+<p>💻 开发场景</p>
+<p>✦ 「帮我 clone 这个 repo，研究一下架构，写个 demo」</p>
+<p>✦ 「把这个 PR 的改动审一下，有问题直接评论」</p>
+<p>✦ 「本地跑个测试，失败的话自动修复」</p>
+<p>📧 日常办公</p>
+<p>✦ 「帮我看看今天的邮件，重要的总结一下」</p>
+<p>✦ 「把下周的会议安排到日历里」</p>
+<p>✦ 「这篇文档翻译成英文，保存到 Google Drive」</p>
+<p>🏠 智能家居</p>
+<p>✦ 「天气好的时候给我拍张天空的照片」</p>
+<p>✦ 「睡觉前把客厅的灯关掉」</p>
+<p>✦ 「空气质量差的话开空气净化器」</p>
+<p>"I asked it to take a picture of the sky whenever it's pretty. It designed a skill and took a pic!"</p>
+<p>「我让它在天空好看的时候拍照。它自己设计了个技能，还真拍了！」</p>
+<p>✦ ✦ ✦</p>
+<p>✓ SOP 检查清单：上手前必看</p>
+<p>📋 工具配置清单</p>
+<p>☐ 确认需要哪些工具（read/write/edit/exec/web_search...）</p>
+<p>☐ 在<code>openclaw.json</code>里配置 tools.allow / tools.deny</p>
+<p>☐ 敏感工具（exec）开启审批模式</p>
+<p>☐ 配置搜索 API Key（Brave / Gemini / Perplexity）</p>
+<p>☐ 需要浏览器控制的，确认 Playwright 已安装</p>
+<p>📚 技能安装清单</p>
+<p>☐ 安装 clawhub CLI：<code>npm i -g clawhub</code></p>
+<p>☐ 搜索需要的技能：<code>clawhub search "关键词"</code></p>
+<p>☐ 安装前检查技能的 SKILL.md 内容</p>
+<p>☐ 安装技能：<code>clawhub install &lt;slug&gt;</code></p>
+<p>☐ 配置技能需要的 API Key / 环境变量</p>
+<p>☐ 安装技能依赖的命令行工具（如 Homebrew）</p>
+<p>☐ 重启 OpenClaw 或执行 /reload 加载技能</p>
+<p>🛡️ 安全检查清单</p>
+<p>☐ 第三方技能：先读 SKILL.md 再装</p>
+<p>☐ 敏感操作启用审批确认</p>
+<p>☐ 考虑使用 Docker 沙箱隔离</p>
+<p>☐ 定期用<code>clawhub list</code>检查已安装技能</p>
+<p>☐ 不用的技能及时卸载</p>
+<p>✅ 验证清单</p>
+<p>☐ 发送简单指令测试工具是否正常</p>
+<p>☐ 确认审批流程按预期工作</p>
+<p>☐ 测试新安装的技能功能</p>
+<p>☐ 检查日志排查问题</p>
+<p>✦ ✦ ✦</p>
+<p>🦞 下一步行动</p>
+<p>你打算让 AI 帮你干的第一件「脏活累活」是啥？</p>
+<p>留言区见 👇</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>OpenClaw 官方文档</p>
+</li>
+<li>
+<p>ClawHub 技能注册表</p>
+</li>
+<li>
+<p>GitHub OpenClaw Repository</p>
+</li>
+<li>
+<p>DigitalOcean OpenClaw 指南</p>
+</li>
+<li>
+<p>Milvus Blog OpenClaw 解析</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://docs.openclaw.ai/tools</p>
+</li>
+<li>
+<p>https://docs.openclaw.ai/tools/skills</p>
+</li>
+<li>
+<p>https://github.com/openclaw/openclaw</p>
+</li>
+<li>
+<p>https://github.com/openclaw/clawhub</p>
+</li>
+<li>
+<p>https://clawhub.com</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/what-is-openclaw</p>
+</li>
+<li>
+<p>https://milvus.io/blog/openclaw-formerly-clawdbot-moltbot-explained-a-complete-guide-to-the-autonomous-ai-agent.md</p>
+</li>
+<li>
+<p>https://yu-wenhao.com/en/blog/openclaw-tools-skills-tutorial/</p>
+</li>
+<li>
+<p>https://boilerplatehub.com/blog/openclaw-skills</p>
+</li>
+<li>
+<p>https://github.com/VoltAgent/awesome-openclaw-skills</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文内容均整理自公开互联网资源，仅供学习参考。技术细节以官方文档为准。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-11__published-2650966718-01__openclaw-ai-skills-ai-72github-6" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-04-11__published-1000002928-01__ahrefs.html">← 买外链有效，为什么ahrefs不建议呢？</a><a href="2247485449.html" style="text-align:right">产品自传播 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

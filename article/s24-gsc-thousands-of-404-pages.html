@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GSC 上万个 404 错误页面怎么查？ · 网站出海知识库</title>
+<meta name="description" content="Post Container 大型网站，最怕技术重构 或 技术升级一次网站。 因为其不太会关心 SEO 纬度。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GSC 上万个 404 错误页面怎么查？</h1>
+
+<div class="meta"><time>2026-12-19</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">SEO</span><span class="tag">GSC</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 大型网站，最怕技术重构 或 技术升级一次网站。 因为其不太会关心 SEO 纬度。</p></div>
+<div class="box"><h2>要点</h2><ul><li>服务器日志。 捞一下 Googlebot 请求这批 URL 的记录。如果日志里有 Referer，看看指向哪里。</li><li>Sitemap。 挑几个报 404 的 URL，在站点地图里搜一下，看看有没有把错误地址批量写进去。</li><li>站内链接。 可以让 Codex 查，也可以用 Screaming Frog 这类老工具跑一遍，找到 404 的 URL，看 Inlinks，具体是哪些页面链过去的。</li><li>Canonical 和 hreflang。 页面上找不到可以点击的链接，也顺手翻一下 HTML，看看这两个标签里有没有写错地址。多语言站尤其要看各个语言版本指向了哪儿。</li><li>服务器重定向规则。 拿几个老 URL 跑一遍，看看是不是跳转之后，反倒跳到了一个不存在的地址。</li><li>外链。 看看有没有其他网站还链着改版前的老地址，或者干脆把链接写错了。</li><li>← Previous Post</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>大型网站，最怕技术重构 或 技术升级一次网站。因为其不太会关心 SEO 纬度。过几天打开 Google Search Console，可能就发现几千、上万个 URL 都 404 了。</p>
+<p>现在大家遇到这种问题，第一反应估计都差不多。三下五除二，开始截图，复制几个 URL，或者干脆把表格导出来，一股脑丢给旁边的 AI。</p>
+<p>再偷懒一点，直接让 Codex 打开浏览器 GSC 后台，自己去查，哈哈。</p>
+<p>这里技术 SEO 里很多问题，确实是 1 就是 1，2 就是 2。一个 URL 返回 200 还是 404，请求一下就知道了。AI 基本能解决完工，而且解决的也很细致，比自己用 Screaming Frog 快多了。</p>
+<p><strong>但有一次我排查下来，发现 AI 给的几个原因都不对。</strong></p>
+<p><strong>这个 URL 压根儿就不存在，返回 404 很正常。问题是，Google 怎么知道有这么个 URL 的？</strong></p>
+<h3>1. 去 GSC 看一眼「引荐来源网页」</h3>
+<p>从「未找到 (404)」里挑几个 URL，放到 GSC 的「网址检查」里，展开「网页索引编制」，看「发现」下面的 Referring page，也就是「引荐来源网页」。这里不单单一个，可能多个「引荐来源网页」，也会告诉你 sitemap 对应哪个！</p>
+<p>讲个我碰到的案例。</p>
+<p>当时有几万个 URL，在网站改版后，没多久一下次。某一天增多了。查下来，80% 的 URLs 在 GSC 里显示的引荐来源，都指向其他语言版本的 <code>/pages</code>、<code>/blogs</code>、<code>/collections</code> 这几类列表页、集合页。</p>
+<p>你看，单独打开一个 404 页面，能看出啥？<strong>但把引荐来源放到一起看，排查范围一下就小了。</strong></p>
+<p>比如，拿一个报 404 的 URL，打开引荐来源里的那个多语言列表页，在渲染后的 HTML 里搜一下这条路径。要是搜到了，再对照其他语言版本，看看同一个位置的链接是怎么拼出来的。</p>
+<p>我就是顺着这几类列表页往回查，才把那个藏得挺深的技术问题找了出来。</p>
+<p>所以整体上，<strong>先看 URL 总量，再看同类情况的占比，优先处理占比和数量都大的那类 URL。</strong>不过，这个方法也有个前提：GSC 不一定会把引荐来源完整显示出来。</p>
+<h3>2. GSC 没显示来源，怎么办？</h3>
+<p>我的经验是，有些 URL 明明有引荐来源，GSC 里也不一定会展示。</p>
+<p>如果抽查下来，只有零星几个 URL 没显示来源，我就先跳过，换几个同类的 URL ，比如都是商品详情页，比如都是博客详情页继续看 ～</p>
+<h3>3. 批量排查 404，我还会查这 6 项</h3>
+<ul>
+<li><strong>服务器日志。</strong> 捞一下 Googlebot 请求这批 URL 的记录。如果日志里有 Referer，看看指向哪里。</li>
+<li><strong>Sitemap。</strong> 挑几个报 404 的 URL，在站点地图里搜一下，看看有没有把错误地址批量写进去。</li>
+<li><strong>站内链接。</strong> 可以让 Codex 查，也可以用 Screaming Frog 这类老工具跑一遍，找到 404 的 URL，看 Inlinks，具体是哪些页面链过去的。</li>
+<li><strong>Canonical 和 hreflang。</strong> 页面上找不到可以点击的链接，也顺手翻一下 HTML，看看这两个标签里有没有写错地址。多语言站尤其要看各个语言版本指向了哪儿。</li>
+<li><strong>服务器重定向规则。</strong> 拿几个老 URL 跑一遍，看看是不是跳转之后，反倒跳到了一个不存在的地址。</li>
+<li><strong>外链。</strong> 看看有没有其他网站还链着改版前的老地址，或者干脆把链接写错了。</li>
+</ul>
+<p>查到这里，有两种情况处理起来就很不一样了。</p>
+<p>比如一篇博客换了 URL，老地址还有外链，那就把老地址 301 到这篇博客的新地址。</p>
+<p>如果这个 URL 从来就没存在过，是列表页把链接拼错了，那就去改列表页生成链接的逻辑。改完再打开列表页，看看那条错误链接还在不在。等下次 G 更新这个报告，再确认问题有没有解决。</p>
+<h3>4. 小结</h3>
+<p>因此遇到大批量 404，我不会急着去 GSC 点「验证修复」。<strong>一个本来就不存在的 URL，你再验证一次，它还是 404。</strong></p>
+<p>按上面的 check list 去排查吧 ～</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/seo-traffic-drop-diagnosis/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/seo-priority-pages-planning/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#1-%E5%8E%BB-GSC-%E7%9C%8B%E4%B8%80%E7%9C%BC%E3%80%8C%E5%BC%95%E8%8D%90%E6%9D%A5%E6%BA%90%E7%BD%91%E9%A1%B5%E3%80%8D">1. 去 GSC 看一眼「引荐来源网页」</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#2-GSC-%E6%B2%A1%E6%98%BE%E7%A4%BA%E6%9D%A5%E6%BA%90%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E%EF%BC%9F">2. GSC 没显示来源，怎么办？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#3-%E6%89%B9%E9%87%8F%E6%8E%92%E6%9F%A5-404%EF%BC%8C%E6%88%91%E8%BF%98%E4%BC%9A%E6%9F%A5%E8%BF%99-6-%E9%A1%B9">3. 批量排查 404，我还会查这 6 项</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#4-%E5%B0%8F%E7%BB%93">4. 小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/gsc-thousands-of-404-pages/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s13-970.html.html">← 美国诞生 AI 新职业！</a><a href="s19-best-aso-tools.html" style="text-align:right">Best ASO tools 2026: 14 tools compared by price and use →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

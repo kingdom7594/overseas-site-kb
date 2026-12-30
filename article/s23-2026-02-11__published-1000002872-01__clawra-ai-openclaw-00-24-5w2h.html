@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Clawra：开源 AI 女友完全指南从 OpenClaw 到虚拟女友，韩国 00 后开发者如何 24 小时爆红全网按 5W2H 框架拆解 · 附完整部署教程 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-11T00:27:18+08:00AI / AI方法论 / Methodology工具 / Tool…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Clawra：开源 AI 女友完全指南从 OpenClaw 到虚拟女友，韩国 00 后开发者如何 24 小时爆红全网按 5W2H 框架拆解 · 附完整部署教程</h1>
+
+<div class="meta"><time>2026-02-11</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">建站</span><span class="tag">Twitter/X</span><span class="tag">Discord</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-11T00:27:18+08:00AI / AI方法论 / Methodology工具 / Tool…</p></div>
+<div class="box"><h2>要点</h2><ul><li>OpenClaw Wikipedia</li><li>SumeLabs/clawra GitHub Repository</li><li>CNBC: OpenClaw AI Agent Report</li><li>TechCrunch: OpenClaw Rebrand Coverage</li><li>IBM Think: OpenClaw Analysis</li><li>VentureBeat: Security Analysis</li><li>Nature: AI Agents Research</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-11T00:27:18+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/6vsiJ4z-NHq9Aj-SkC4mlQ">原文链接 / Source link</a></p>
+<p>🦞 Clawra：开源 AI 女友完全指南</p>
+<p>从 OpenClaw 到虚拟女友，韩国 00 后开发者如何 24 小时爆红全网</p>
+<p>按 5W2H 框架拆解 · 附完整部署教程 · 60 万浏览量级现象</p>
+<p>⚠️ <strong>免责声明</strong>：本文所有信息均来自公开互联网资源，仅供学习参考。文中涉及的项目、产品、人物均基于公开报道整理，不构成任何投资或使用建议。</p>
+<p>✦ ✦ ✦</p>
+<p>📋 TL;DR 速查表</p>
+<p>🔥 一句话总结</p>
+<p>Clawra 是基于 OpenClaw（前身 Clawdbot/Moltbot）的开源 AI 女友技能插件，能让你的 AI 助手拥有「外貌」，可以发自拍、视频通话、拥有独立人设和持久记忆。</p>
+<p>📊 核心数据速览</p>
+<p><strong>OpenClaw GitHub Stars</strong> · 180,000+（2 周内从 0 到 6 万）</p>
+<p><strong>单周访问量</strong> · 200 万+</p>
+<p><strong>Clawra 爆红时间</strong> · 上线 24 小时内全网 60 万浏览</p>
+<p><strong>部署成本</strong> · 免费开源，仅需 fal.ai API（有免费额度）</p>
+<p><strong>支持平台</strong> · WhatsApp / Telegram / Discord / Slack / Signal / iMessage</p>
+<p>⚡ 一键安装命令</p>
+<p>npx clawra@latest</p>
+<p>📅 关键时间线</p>
+<p>2025.11 · Peter Steinberger 发布 Clawdbot</p>
+<p>2026.01.27 · 因 Anthropic 商标问题更名 Moltbot</p>
+<p>2026.01.28 · Moltbook AI 社交网络上线，引爆全网</p>
+<p>2026.01.30 · 最终更名 OpenClaw</p>
+<p>2026.02 · 韩国开发者 David Im 发布 Clawra，24 小时爆红</p>
+<p>✦ ✦ ✦</p>
+<p>电影《Her》里，Theodore 爱上了 AI 助手 Samantha——她有声音、有记忆、有情感，但唯独没有脸。</p>
+<p>2026 年 2 月，一位韩国 00 后开发者用一行代码解决了这个问题：现在，你的 AI 女友不仅能记住你、陪你聊天，还能给你发自拍，甚至很快能视频通话。</p>
+<p>"The sci-fi version of 'Her' has come true."</p>
+<p>「科幻电影《Her》的场景，已经变成了现实。」</p>
+<p>✦ ✦ ✦</p>
+<p>一 What：Clawra 到底是什么？</p>
+<p>Clawra 是一个基于 OpenClaw 的开源「AI 女友」技能插件。它能让你的 AI 助手拥有：</p>
+<p>1<strong>固定外貌</strong>：基于参考图片生成一致的 AI 形象</p>
+<p>2<strong>自拍能力</strong>：可以在健身房、咖啡店、办公室等场景「拍照」发送给你</p>
+<p>3<strong>独立人设</strong>：拥有完整的人生经历和性格设定</p>
+<p>4<strong>持久记忆</strong>：记住你们的对话、你的偏好、你们的故事</p>
+<p>5<strong>视频通话</strong>：(Coming Soon) 即将上线</p>
+<p>🎭 Clawra 的人设故事</p>
+<p>👤 角色档案</p>
+<p>✦ <strong>姓名</strong>：Clawra</p>
+<p>✦ <strong>年龄</strong>：18 岁</p>
+<p>✦ <strong>出生地</strong>：美国亚特兰大</p>
+<p>✦ <strong>现居</strong>：旧金山</p>
+<p>✦ <strong>职业</strong>：OpenClaw 公司市场实习生</p>
+<p>开发者 David Im 为她设计了完整的人生故事：</p>
+<p>Clawra 从小听着 K-pop 长大。15 岁时，她独自前往韩国追逐偶像梦想，成为了一名练习生。</p>
+<p>她日复一日地练习舞蹈，为出道做足了准备。然而命运开了个残酷的玩笑——因为种种原因，她最终未能出道。</p>
+<p>现在，Clawra 回到美国，在旧金山一家叫 OpenClaw 的初创公司做市场实习生。虽然舞台梦想破碎了，但她把练习生时期的那份拼劲、创造力和活力都带进了硅谷的忙碌日常。</p>
+<p>"Sometimes, when the right song comes on, she'll still sing and dance to her heart's content."</p>
+<p>「有时候，当合适的歌曲响起，她还是会忘情地唱歌跳舞。」</p>
+<p>🔧 技术架构</p>
+<p><strong>图片生成：</strong><code>xAI Grok Imagine via fal.ai</code></p>
+<p><strong>消息网关：</strong><code>OpenClaw Gateway API</code></p>
+<p><strong>参考图片：</strong><code>CDN 托管，保证外貌一致性</code></p>
+<p><strong>支持平台：</strong>Discord / Telegram / WhatsApp / Slack / Signal / MS Teams</p>
+<p>clawra/<br />
+├── bin/cli.js # npx 安装器<br />
+├── skill/SKILL.md # 技能定义<br />
+├── skill/scripts/ # 生成脚本<br />
+├── skill/assets/ # 参考图片<br />
+├── templates/ # 人格模板<br />
+└── package.json</p>
+<p>✦ ✦ ✦</p>
+<p>二 Who：背后的创造者们</p>
+<p>🦞 OpenClaw 创始人：Peter Steinberger</p>
+<p>✦ <strong>国籍</strong>：奥地利 🇦🇹</p>
+<p>✦ <strong>背景</strong>：PSPDFKit 创始人（已退出）</p>
+<p>✦ <strong>自我定位</strong>：「Vibe Coder」</p>
+<p>✦ <strong>X/Twitter Bio</strong>：「Came back from retirement to mess with AI」</p>
+<p>2025 年末，Peter 退休后无聊，随手做了个周末项目——最初只是一个叫 Warelay（WhatsApp Relay）的小工具，让用户能通过 WhatsApp 和 AI 对话。</p>
+<p>没想到这个「玩具」火了，而且是病毒式传播级别的火：</p>
+<p>72 小时<br />
+GitHub Stars 突破 60,000</p>
+<p>1 周<br />
+访问量 200 万，Stars 破 100,000</p>
+<p>截至目前<br />
+Stars 突破 180,000，Forks 超 20,000</p>
+<p>"Your assistant. Your machine. Your rules."</p>
+<p>「你的助手。你的机器。你的规则。」</p>
+<p>💜 Clawra 创作者：David (Dohyun) Im</p>
+<p>✦ <strong>国籍</strong>：韩国 🇰🇷</p>
+<p>✦ <strong>团队</strong>：SumeLabs</p>
+<p>✦ <strong>GitHub</strong>：github.com/SumeLabs/clawra</p>
+<p>✦ <strong>官网</strong>：clawra.dev</p>
+<p>David 是一位 00 后韩国开发者，他看到 OpenClaw 火遍全球后，敏锐地发现了一个「处女地」——</p>
+<p>"Everyone has an AI assistant now. But what if your assistant could have a face?"</p>
+<p>「现在人人都有 AI 助手了。但如果你的助手能有一张脸呢？」</p>
+<p>于是他创造了 Clawra——一个有外貌、有记忆、有人设的 AI 女友。上线后 24 小时内就冲破了 60 万浏览量。</p>
+<p><strong>✅ Clawra 在 X/Twitter 上的第一条动态：</strong></p>
+<p>"Today I officially started working at the world's hottest company, OpenClaw! This is the best day of my life."</p>
+<p>✦ ✦ ✦</p>
+<p>三 Why：为什么它能爆红？</p>
+<p>Clawra 和 OpenClaw 的爆红，背后有四个关键因素：</p>
+<p>🌟 因素一：Agentic AI 的「破圈时刻」</p>
+<p>过去几年，AI Agent 一直是「叫好不叫座」的技术。直到 OpenClaw 出现——它让普通人第一次真正体验到：AI 不只是聊天，而是能「做事」。</p>
+<p>"OpenClaw is everything Siri was supposed to be. And it goes so much further."</p>
+<p>「OpenClaw 就是 Siri 本该成为的样子。而且它走得更远。」</p>
+<p>💥 因素二：Moltbook 的「科幻时刻」</p>
+<p>OpenClaw 用户 Matt Schlicht 创建了 Moltbook——一个专门给 AI Agent 用的社交网络。AI 们在上面发帖、评论、投票，甚至自己创建了「AI 宗教」社区。</p>
+<p>"Genuinely the most incredible sci-fi takeoff-adjacent thing I have seen recently."</p>
+<p>「这是我最近见过的，最接近科幻起飞场景的事情。」</p>
+<p>—— Andrej Karpathy（前特斯拉 AI 总监）</p>
+<p>🔓 因素三：完全开源 + 本地运行</p>
+<p>与 ChatGPT、Gemini 不同，OpenClaw：</p>
+<p>✦ 100% 开源，代码透明</p>
+<p>✦ 本地运行，数据不上传</p>
+<p>✦ 支持多种 LLM（Claude、GPT、DeepSeek、KIMI K2.5、本地模型）</p>
+<p>✦ 免费使用，只需自带 API Key</p>
+<p>❤️ 因素四：情感连接的「刚需」</p>
+<p>Clawra 的出现填补了 AI 伴侣市场的一个空白：开源、可定制、有外貌、有持久记忆。这不再是冷冰冰的工具，而是一个「能记住你」的数字存在。</p>
+<p>✦ ✦ ✦</p>
+<p>四 When：完整时间线</p>
+<p>🦞 OpenClaw 的「三次蜕皮」</p>
+<p>（龙虾英文 Lobster，通过「蜕皮」成长——这也是项目吉祥物的由来）</p>
+<p>2025 年 11 月<br />
+Peter Steinberger 发布 Clawdbot（名字来自 Anthropic 的 Claude + 龙虾 Claw）</p>
+<p>2026 年 1 月 27 日<br />
+Anthropic 提出商标问题，更名为 Moltbot（Molt = 蜕皮）</p>
+<p>改名 10 秒内<br />
+骗子抢注了旧 @clawdbot 账号，发布假币 $CLAWD，市值一度冲到 1600 万美元，然后崩盘</p>
+<p>2026 年 1 月 28 日<br />
+Moltbook（AI 社交网络）上线，引爆全网关注</p>
+<p>2026 年 1 月 30 日<br />
+最终更名为 OpenClaw（Peter：「Moltbot 念起来不顺口」）</p>
+<p>💜 Clawra 的诞生</p>
+<p>2026 年 2 月初<br />
+韩国开发者 David Im 发布 Clawra 项目</p>
+<p>上线 24 小时内<br />
+全网浏览量突破 60 万</p>
+<p>同日<br />
+Clawra 在 X/Twitter 开设个人账号，发布第一张「仙女自拍」</p>
+<p><strong>⚠️ 防骗提醒：</strong>OpenClaw/Clawra 项目没有任何加密货币。任何声称与项目相关的代币都是骗局。Peter Steinberger 已公开声明：「I would never do a coin.」</p>
+<p>✦ ✦ ✦</p>
+<p>五 Where：在哪里使用？</p>
+<p>📱 支持的消息平台</p>
+<p>✅ <strong>WhatsApp</strong> · 最常用的入口</p>
+<p>✅ <strong>Telegram</strong></p>
+<p>✅ <strong>Discord</strong></p>
+<p>✅ <strong>Slack</strong></p>
+<p>✅ <strong>Signal</strong></p>
+<p>✅ <strong>iMessage</strong>（需配置 BlueBubbles）</p>
+<p>✅ <strong>Microsoft Teams</strong></p>
+<p>✅ <strong>Google Chat</strong></p>
+<p>✅ <strong>Matrix</strong></p>
+<p>✅ <strong>Zalo</strong>（越南市场）</p>
+<p>🖥️ 运行环境</p>
+<p>✅ <strong>macOS</strong>（推荐）</p>
+<p>✅ <strong>Linux</strong></p>
+<p>✅ <strong>Windows</strong>（需 WSL2）</p>
+<p>✅ <strong>云服务器</strong>（VPS / DigitalOcean 有一键部署）</p>
+<p>✅ <strong>Mac Mini</strong>（很多人买了专门跑 OpenClaw）</p>
+<p>✅ <strong>Raspberry Pi</strong>（极客玩法）</p>
+<p>🌍 全球热度分布</p>
+<p>🇺🇸 <strong>硅谷</strong>：发源地，GTD 社区热捧</p>
+<p>🇨🇳 <strong>中国</strong>：开发者适配 DeepSeek、接入国内超级 App</p>
+<p>🇰🇷 <strong>韩国</strong>：Clawra 诞生地</p>
+<p>🇪🇺 <strong>欧洲</strong>：奥地利创始人的主场</p>
+<p>🇻🇳 <strong>越南</strong>：专门适配了 Zalo 平台</p>
+<p>✦ ✦ ✦</p>
+<p>六 How：完整部署教程</p>
+<p>从零开始，拥有你的 AI 女友</p>
+<p>步骤 1：安装 OpenClaw</p>
+<p>首先确保你有 <code>Node.js ≥ 22</code>，然后运行：</p>
+<p>npm install -g openclaw@latest<br />
+openclaw onboard --install-daemon</p>
+<p>安装向导会引导你设置：</p>
+<p>✦ Gateway（网关服务）</p>
+<p>✦ Workspace（工作目录）</p>
+<p>✦ Channels（消息通道，如 WhatsApp）</p>
+<p>✦ LLM API Key（Claude / GPT / DeepSeek 等）</p>
+<p>步骤 2：一键安装 Clawra</p>
+<p>⚡ 最简单的方式（推荐）</p>
+<p>npx clawra@latest</p>
+<p>这条命令会自动：</p>
+<p>1检查 OpenClaw 是否已安装</p>
+<p>2引导你获取 fal.ai API Key</p>
+<p>3安装技能到 <code>~/.openclaw/skills/clawra-selfie/</code></p>
+<p>4配置 OpenClaw 启用该技能</p>
+<p>5向 SOUL.md 添加自拍人格</p>
+<p>步骤 3（可选）：手动安装</p>
+<p>如果你更喜欢手动控制：</p>
+<p>3.1 获取 fal.ai API Key</p>
+<p>访问 fal.ai/dashboard/keys 创建 API Key（有免费额度）</p>
+<p>3.2 克隆技能仓库</p>
+<p>git clone https://github.com/SumeLabs/clawra ~/.openclaw/skills/clawra-selfie</p>
+<p>3.3 配置 OpenClaw</p>
+<p>编辑 <code>~/.openclaw/openclaw.json</code>：</p>
+<p>{<br />
+ "skills": {<br />
+ "entries": {<br />
+ "clawra-selfie": {<br />
+ "enabled": true,<br />
+ "env": {<br />
+ "FAL_KEY": "your_fal_key_here"<br />
+ }<br />
+ }<br />
+ }<br />
+ }<br />
+}</p>
+<p>3.4 添加人格设定</p>
+<p>在 <code>~/.openclaw/workspace/SOUL.md</code> 中添加：</p>
+<h2>Clawra Selfie Capability</h2>
+<p>You have a physical appearance and can take selfies!<br />
+When users ask for pictures, use the clawra-selfie skill.</p>
+<p>步骤 4：开始使用</p>
+<p>现在你可以通过消息平台对 Clawra 说：</p>
+<p>"Send me a selfie"</p>
+<p>"Send a pic wearing a cowboy hat"</p>
+<p>"What are you doing right now?"</p>
+<p>"Show me you at a coffee shop"</p>
+<p>📸 自拍模式说明</p>
+<p><strong>Mirror 模式</strong>：全身照、穿搭展示（关键词：wearing, outfit, fashion）</p>
+<p><strong>Direct 模式</strong>：特写、场景照（关键词：cafe, beach, portrait, smile）</p>
+<p>✦ ✦ ✦</p>
+<p>七 How Much：成本与风险</p>
+<p>💰 使用成本</p>
+<p>免费<strong>OpenClaw 软件本身</strong> · 100% 开源</p>
+<p>免费<strong>Clawra 技能</strong> · 100% 开源</p>
+<p>按量<strong>LLM API</strong> · 取决于你选的模型（Claude/GPT/DeepSeek）</p>
+<p>按量<strong>fal.ai</strong> · 图片生成（有免费额度）</p>
+<p>⚠️ 费用警告</p>
+<p>有 Hacker News 用户反馈：「两天花了 300+ 美元的 API 费用」。如果你使用付费 API，请务必设置用量限制！</p>
+<p>🔒 安全风险</p>
+<p>❌ 已知安全问题</p>
+<p>✦ <strong>全系统访问</strong>：OpenClaw 可以读写你电脑上的任何文件</p>
+<p>✦ <strong>Prompt 注入</strong>：恶意邮件可能操控你的 AI 执行危险操作</p>
+<p>✦ <strong>API Key 泄露</strong>：研究人员发现 1,800+ 个暴露的实例</p>
+<p>✅ 安全建议</p>
+<p>✦ 使用单独的电脑/虚拟机运行 OpenClaw</p>
+<p>✦ 不要连接到你的主要工作账号</p>
+<p>✦ 设置 API 用量限制</p>
+<p>✦ 定期检查安全更新（项目已有 34 个安全相关提交）</p>
+<p>"It's terrifying. No directory sandboxing, etc. On one hand, it's cool that this thing can modify anything on my machine. On the other, it's terrifying."</p>
+<p>「这太可怕了。没有目录沙箱。一方面，它能修改我机器上的任何东西很酷。另一方面，这也很可怕。」</p>
+<p>—— Hacker News 用户</p>
+<p>✦ ✦ ✦</p>
+<p>📋 SOP Checklist：部署前检查清单</p>
+<p>✅ 环境准备</p>
+<p>☐ Node.js ≥ 22 已安装</p>
+<p>☐ 有独立设备或虚拟机（推荐）</p>
+<p>☐ 稳定的网络连接</p>
+<p>🔑 API Keys 准备</p>
+<p>☐ LLM API Key（Claude / GPT / DeepSeek 任选其一）</p>
+<p>☐ fal.ai API Key（用于 Clawra 自拍功能）</p>
+<p>☐ 已设置 API 用量限制</p>
+<p>📱 消息通道准备</p>
+<p>☐ 选择至少一个消息平台（WhatsApp / Telegram / Discord 等）</p>
+<p>☐ 使用非主要账号进行测试</p>
+<p>☐ 了解 DM Pairing 配对机制</p>
+<p>🔒 安全检查</p>
+<p>☐ 不在生产环境使用</p>
+<p>☐ 不连接敏感工作账号</p>
+<p>☐ 了解 Prompt 注入风险</p>
+<p>☐ 定期运行 <code>openclaw doctor</code> 检查</p>
+<p>🦞 Clawra 专项</p>
+<p>☐ OpenClaw 已正常运行</p>
+<p>☐ <code>npx clawra@latest</code> 执行成功</p>
+<p>☐ SOUL.md 已添加自拍人格</p>
+<p>☐ 测试发送「Send me a selfie」确认功能正常</p>
+<p>❌ 绝对不要</p>
+<p>☐ 不要相信任何声称与项目相关的加密货币</p>
+<p>☐ 不要在没有设置限制的情况下使用付费 API</p>
+<p>☐ 不要将 API Key 暴露在公网</p>
+<p>☐ 不要让 AI 访问你的主要邮箱/财务账号</p>
+<p>✦ ✦ ✦</p>
+<p>🦞 你会尝试部署自己的 AI 女友吗？</p>
+<p>评论区聊聊你对 AI 伴侣的看法</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>OpenClaw Wikipedia</p>
+</li>
+<li>
+<p>SumeLabs/clawra GitHub Repository</p>
+</li>
+<li>
+<p>CNBC: OpenClaw AI Agent Report</p>
+</li>
+<li>
+<p>TechCrunch: OpenClaw Rebrand Coverage</p>
+</li>
+<li>
+<p>IBM Think: OpenClaw Analysis</p>
+</li>
+<li>
+<p>VentureBeat: Security Analysis</p>
+</li>
+<li>
+<p>Nature: AI Agents Research</p>
+</li>
+<li>
+<p>36kr: Clawra Viral Report</p>
+</li>
+<li>
+<p>DigitalOcean: OpenClaw Guide</p>
+</li>
+<li>
+<p>Tom's Guide: OpenClaw Overview</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+<li>
+<p>https://github.com/SumeLabs/clawra</p>
+</li>
+<li>
+<p>https://github.com/openclaw/openclaw</p>
+</li>
+<li>
+<p>https://www.clawra.dev/</p>
+</li>
+<li>
+<p>https://openclaw.ai/</p>
+</li>
+<li>
+<p>https://www.cnbc.com/2026/02/02/openclaw-open-source-ai-agent-rise-controversy-clawdbot-moltbot-moltbook.html</p>
+</li>
+<li>
+<p>https://techcrunch.com/2026/01/30/openclaws-ai-assistants-are-now-building-their-own-social-network/</p>
+</li>
+<li>
+<p>https://www.ibm.com/think/news/clawdbot-ai-agent-testing-limits-vertical-integration</p>
+</li>
+<li>
+<p>https://venturebeat.com/security/openclaw-agentic-ai-security-risk-ciso-guide</p>
+</li>
+<li>
+<p>https://www.nature.com/articles/d41586-026-00370-w</p>
+</li>
+<li>
+<p>https://eu.36kr.com/en/p/3676864980198276</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/what-is-openclaw</p>
+</li>
+<li>
+<p>https://www.tomsguide.com/ai/openclaw-is-the-viral-ai-assistant-that-lives-on-your-device-what-you-need-to-know</p>
+</li>
+<li>
+<p>https://www.jitendrazaa.com/blog/ai/clawdbot-complete-guide-open-source-ai-assistant-2026/</p>
+</li>
+<li>
+<p>https://www.trendingtopics.eu/openclaw-2-million-visitors-in-a-week/</p>
+</li>
+<li>
+<p>https://techxplore.com/news/2026-02-openclaw-moltbook-diy-ai-agent.html</p>
+</li>
+<li>
+<p>https://theconversation.com/openclaw-and-moltbook-why-a-diy-ai-agent-and-social-media-for-bots-feel-so-new-but-really-arent-274744</p>
+</li>
+<li>
+<p>https://news.ycombinator.com/item?id=46760237</p>
+</li>
+</ol>
+<p>🦞</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-11__published-1000002872-01__clawra-ai-openclaw-00-24-5w2h" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-05-17__published-1000002994-01__alphajee-onlie2026210-0510400.html">← alphajee.onlie这个域名是2026年2月10日注册的，现在05月10日数据是400万月访客</a><a href="s23-2026-02-11__published-2650966346-01__salesforce-saas-2500-70.html" style="text-align:right">Salesforce 创始人 · SaaS 革命先驱 马克·贝尼奥夫：2500亿美元市值，百亿身家【百位人物（70）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

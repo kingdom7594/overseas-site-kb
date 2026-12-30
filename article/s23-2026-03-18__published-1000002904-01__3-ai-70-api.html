@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>别再用&quot;月薪3万&quot;的模型倒垃圾了AI多模型调度：聪明人的省钱艺术一篇让你少花70%API费用的实操指南 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-18T00:09:00+08:00AI / AI工具 / Tools方法论 / Methodolog…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>别再用&quot;月薪3万&quot;的模型倒垃圾了AI多模型调度：聪明人的省钱艺术一篇让你少花70%API费用的实操指南</h1>
+
+<div class="meta"><time>2026-03-18</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-03-18T00:09:00+08:00AI / AI工具 / Tools方法论 / Methodolog…</p></div>
+<div class="box"><h2>要点</h2><ul><li>IntuitionLabs - AI API Pricing Comparison 2025/2026</li><li>IBM Research - LLM Routing for Quality, Low-cost Responses</li><li>Anyscale - Building an LLM Router</li><li>LMSYS - RouteLLM Framework</li><li>MindStudio - AI Model Router Guide</li><li>阿里云开发者社区 - LLM API Gateway深度指南</li><li><a href="https://intuitionlabs.ai/articles/ai-api-pricing-comparison-grok-gemini-openai-claude" target="_blank" rel="noopener noreferrer">https://intuitionlabs.ai/articles/ai-api-pricing-comparison-grok-gemini-openai-claude</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-03-18T00:09:00+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/xaDi1WghCLAVL-4_uHjhSQ">原文链接 / Source link</a></p>
+<p>💸 别再用"月薪3万"的模型倒垃圾了</p>
+<p>AI多模型调度：聪明人的省钱艺术</p>
+<p>一篇让你少花70%API费用的实操指南</p>
+<p>📌 TL;DR · 30秒速查表</p>
+<p><strong>简单问答/定时任务</strong> → Gemini Flash（最便宜，$0.075/百万token）</p>
+<p><strong>日常编码/对话</strong> → Claude Sonnet / GPT-4o mini（性价比之王）</p>
+<p><strong>复杂推理/架构设计</strong> → Claude Opus / GPT-5（贵但值）</p>
+<p><strong>中文写作</strong> → Kimi / DeepSeek（便宜+中文强）</p>
+<p><strong>省钱潜力</strong> → 30%-85%成本降低（取决于任务分布）</p>
+<p>说个扎心的事实：你可能正在用时薪500块的"高级顾问"帮你查天气、回复"收到"、发"周末愉快"。</p>
+<p>这不是打比方。如果你所有AI任务都用 Claude Opus 或 GPT-4，那你确实在花大价钱干小活。</p>
+<p>✦ ✦ ✦</p>
+<p>一 先搞清楚：你在用"博士后"倒咖啡吗？</p>
+<p>想象一下，你开了家公司，有三种员工可选：</p>
+<p>博士后 时薪500块，能搞定顶级系统架构、复杂推理</p>
+<p>本科生 时薪50块，日常编码、写文档样样能干</p>
+<p>实习生 时薪5块，跑腿、查资料、简单任务足够了</p>
+<p>聪明的老板会怎么做？让实习生跑腿，本科生干活，博士后攻坚。</p>
+<p>但现实中很多人用AI的方式是——让博士后去倒咖啡。</p>
+<p>"Don't be clever with tech, be clever with spending."</p>
+<p>「不要在技术上耍聪明，要在花钱上耍聪明。」</p>
+<p>根据最新的行业数据，企业LLM支出在2025上半年就达到了84亿美元。近40%的企业年花费超过25万美元在语言模型上。</p>
+<p><strong>✅ 好消息：</strong>使用智能模型路由的团队，报告称成本降低了30%-70%，有些特定场景甚至省了98%。</p>
+<p>✦ ✦ ✦</p>
+<p>二 2025-2026模型江湖：谁便宜谁贵一目了然</p>
+<p>先给大家一张"模型价目表"，心里有数才能花明白钱：</p>
+<p>💎 顶级旗舰（博士后级别）</p>
+<p><strong>Claude Opus 4.6</strong> · 输入$5-15/百万token · 输出$25-75/百万token<br />
+最强推理、架构设计、复杂分析</p>
+<p><strong>GPT-5.2</strong> · 输入$1.75/百万token · 输出$14/百万token<br />
+全能选手、多模态、推理能力强</p>
+<p><strong>Gemini 3 Pro</strong> · 输入$2/百万token · 输出$12/百万token<br />
+推理之王、100万token超长上下文</p>
+<p>⚡ 性价比之王（本科生级别）</p>
+<p><strong>Claude Sonnet 4</strong> · 输入$3/百万token · 输出$15/百万token<br />
+编码神器、日常对话、综合能力强</p>
+<p><strong>GPT-4o mini</strong> · 输入$0.15/百万token · 输出$0.60/百万token<br />
+便宜大碗、够用就行</p>
+<p><strong>Kimi K2.5</strong> · 输入约$0.5/百万token<br />
+中文写作最强、长文本处理</p>
+<p>🎯 省钱神器（实习生级别）</p>
+<p><strong>Gemini 2.0 Flash</strong> · 输入$0.075/百万token · 输出约$0.30/百万token<br />
+最便宜！速度快！简单任务首选</p>
+<p><strong>Claude Haiku 3.5</strong> · 输入$0.25-1/百万token · 输出$1.25-5/百万token<br />
+快速响应、简单任务、性价比高</p>
+<p><strong>DeepSeek V3</strong> · 输入约$0.1/百万token<br />
+国产之光、便宜到离谱、中文好</p>
+<p><strong>⚠️ 划重点：</strong>Gemini Flash 的价格是 Claude Opus 的 1/200！用Opus跑定时任务，就像请米其林三星大厨给你热剩饭。</p>
+<p>✦ ✦ ✦</p>
+<p>三 怎么选？一张决策流程图搞定</p>
+<p>别慌，给你一个傻瓜式决策流程，照着走就行：</p>
+<p>任务来了，先问自己：</p>
+<p>│</p>
+<p>├─ 是编码任务？</p>
+<p>│ ├─ 复杂架构/系统设计 → Opus</p>
+<p>│ └─ 日常编码/调试 → Sonnet</p>
+<p>│</p>
+<p>├─ 需要超长上下文（&gt;100k token）？</p>
+<p>│ └─ 是 → Gemini Pro（100万token）</p>
+<p>│</p>
+<p>├─ 是自动化/定时任务/简单问答？</p>
+<p>│ └─ 是 → Gemini Flash（最便宜）</p>
+<p>│</p>
+<p>└─ 是中文写作/博客？</p>
+<p>└─ 是 → Kimi / DeepSeek</p>
+<p>"Use expensive models for hard problems. Use cheap models for easy problems. This is not rocket science."</p>
+<p>「贵模型干难活，便宜模型干简单活。这不是火箭科学，是基本常识。」</p>
+<p>🎯 场景速配表（直接抄作业）</p>
+<p>1<strong>主会话/日常对话</strong> → Claude Sonnet（综合能力强）</p>
+<p>2<strong>复杂架构设计</strong> → Claude Opus（最强推理）</p>
+<p>3<strong>代码审查/重构</strong> → Claude Sonnet（代码理解力强）</p>
+<p>4<strong>中文写作/博客</strong> → Kimi K2.5（中文写作最好）</p>
+<p>5<strong>定时任务/Cron</strong> → Gemini Flash（最便宜够用）</p>
+<p>6<strong>超长文档处理</strong> → Gemini Pro（100万上下文）</p>
+<p>7<strong>多语言翻译</strong> → GPT-4o / GPT-5（多语言能力强）</p>
+<p>8<strong>快速问答</strong> → Gemini Flash / Haiku（响应快便宜）</p>
+<p>✦ ✦ ✦</p>
+<p>四 真实案例：从月花$200到$30的蜕变</p>
+<p>说个真实场景：某独立开发者小李，做了一个AI日报系统，每天自动采集新闻、总结、发送。</p>
+<p>❌ 优化前：月花 $200+</p>
+<p>✦ 所有任务都用 Claude Sonnet</p>
+<p>✦ 每天跑6次定时任务（新闻采集+总结+推送）</p>
+<p>✦ 每次消耗约5万token</p>
+<p>✦ 月消耗：约900万token → $200+</p>
+<p>✅ 优化后：月花 $30</p>
+<p>✦ <strong>新闻采集</strong>（简单任务）→ Gemini Flash</p>
+<p>✦ <strong>内容总结</strong>（中等任务）→ Claude Haiku</p>
+<p>✦ <strong>深度分析</strong>（复杂任务）→ Claude Sonnet（仅周报用）</p>
+<p>✦ 月消耗：同样900万token → $30</p>
+<p><strong>💡 省钱幅度：</strong>85%，效果几乎无差别！</p>
+<p>为什么效果差不多？因为80-90%的日常任务其实很简单，便宜模型完全能胜任。</p>
+<p>"Route simple queries to a small, cheap model. Only send complex queries to the big, expensive one."</p>
+<p>「把简单问题交给便宜小模型，只把复杂问题交给贵的大模型。」</p>
+<p>根据IBM研究院的数据，使用智能路由的系统，在保持95%输出质量的同时，成本降低了85%以上。</p>
+<p>伯克利LMSYS团队的RouteLLM研究也证实：通过智能路由，可以用10%的成本获得90%的输出质量。</p>
+<p>✦ ✦ ✦</p>
+<p>五 模型调度的三大黄金法则</p>
+<p>法则一：从便宜的开始试</p>
+<p>永远从最便宜的模型开始测试。如果便宜模型能搞定，就没必要用贵的。</p>
+<p>1 先用 Gemini Flash / Haiku 试试</p>
+<p>2 不行再换 Sonnet / GPT-4o mini</p>
+<p>3 实在搞不定才上 Opus / GPT-5</p>
+<p>法则二：任务分层，模型分配</p>
+<p>把你的任务分成三层，每层用不同模型：</p>
+<p>🟢 简单层（占70%+）<br />
+查天气、回复确认、简单问答 → <strong>Gemini Flash</strong></p>
+<p>🔵 中等层（占20-25%）<br />
+日常编码、文档写作、数据分析 → <strong>Sonnet / GPT-4o</strong></p>
+<p>🟣 复杂层（占5-10%）<br />
+系统架构、复杂推理、创意策划 → <strong>Opus / GPT-5</strong></p>
+<p>法则三：监控+迭代</p>
+<p>设置成本预警，定期复盘哪些任务用了太贵的模型。</p>
+<p><strong>⚠️ 血泪教训：</strong>有人忘了关测试环境的Opus调用，一个月白烧了$500。监控不到位，钱就是这么没的。</p>
+<p>✦ ✦ ✦</p>
+<p>六 速查小抄 Cheatsheet（收藏这张就够了）</p>
+<p>📋 模型选型速查表</p>
+<p>最便宜<strong>Gemini Flash</strong> · $0.075/百万 · 定时任务/简单问答</p>
+<p>便宜<strong>DeepSeek V3</strong> · $0.1/百万 · 中文任务/日常对话</p>
+<p>性价比<strong>Claude Sonnet</strong> · $3/百万 · 编码/综合任务</p>
+<p>中文强<strong>Kimi K2.5</strong> · $0.5/百万 · 中文写作/长文本</p>
+<p>最强<strong>Claude Opus</strong> · $15+/百万 · 复杂推理/架构设计</p>
+<p>💰 省钱公式</p>
+<p><strong>简单任务（70%）</strong> × <strong>便宜模型</strong> = 省大钱</p>
+<p><strong>中等任务（25%）</strong> × <strong>性价比模型</strong> = 质量保证</p>
+<p><strong>复杂任务（5%）</strong> × <strong>顶级模型</strong> = 关键时刻不掉链子</p>
+<p>"Cost optimization is now a core part of the AI developer playbook."</p>
+<p>「成本优化现在是AI开发者必修课。」</p>
+<p>✦ ✦ ✦</p>
+<p>七 执行清单 SOP Checklist</p>
+<p>✅ 多模型调度实施清单</p>
+<p>第一步：盘点任务</p>
+<p>□ 列出所有AI调用场景</p>
+<p>□ 标记每个场景的复杂度（简单/中等/复杂）</p>
+<p>□ 统计各场景的调用频率</p>
+<p>第二步：匹配模型</p>
+<p>□ 简单任务 → Gemini Flash / Haiku</p>
+<p>□ 中等任务 → Sonnet / GPT-4o mini</p>
+<p>□ 复杂任务 → Opus / GPT-5</p>
+<p>□ 中文写作 → Kimi / DeepSeek</p>
+<p>第三步：测试验证</p>
+<p>□ 每个场景用便宜模型先跑一遍</p>
+<p>□ 对比输出质量，确认是否达标</p>
+<p>□ 不达标再升级到更贵的模型</p>
+<p>第四步：监控优化</p>
+<p>□ 设置每日/每周成本预警</p>
+<p>□ 记录各模型的使用量和费用</p>
+<p>□ 定期复盘，找出优化空间</p>
+<p>□ 关注新模型发布，及时替换更便宜的选项</p>
+<p>⚠️ 避坑清单</p>
+<p>□ <strong>别</strong>忘了关掉测试环境的贵模型调用</p>
+<p>□ <strong>别</strong>用Opus跑定时任务（血亏）</p>
+<p>□ <strong>别</strong>忽视输出token成本（通常是输入的3-5倍）</p>
+<p>□ <strong>别</strong>只看单价，要看总成本（频率×单价）</p>
+<p>□ <strong>别</strong>追新模型盲目替换，先测试再切换</p>
+<p>🎯 最后一句话</p>
+<p>聪明地用模型，就像用人：贵的做难事，便宜的干杂活。</p>
+<p>以最少的成本，换取恰到好处的智慧。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>IntuitionLabs - AI API Pricing Comparison 2025/2026</p>
+</li>
+<li>
+<p>IBM Research - LLM Routing for Quality, Low-cost Responses</p>
+</li>
+<li>
+<p>Anyscale - Building an LLM Router</p>
+</li>
+<li>
+<p>LMSYS - RouteLLM Framework</p>
+</li>
+<li>
+<p>MindStudio - AI Model Router Guide</p>
+</li>
+<li>
+<p>阿里云开发者社区 - LLM API Gateway深度指南</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://intuitionlabs.ai/articles/ai-api-pricing-comparison-grok-gemini-openai-claude</p>
+</li>
+<li>
+<p>https://research.ibm.com/blog/LLM-routers</p>
+</li>
+<li>
+<p>https://www.anyscale.com/blog/building-an-llm-router-for-high-quality-and-cost-effective-responses</p>
+</li>
+<li>
+<p>https://www.mindstudio.ai/blog/what-is-ai-model-router-optimize-cost-llm-providers</p>
+</li>
+<li>
+<p>https://developer.aliyun.com/article/1704564</p>
+</li>
+<li>
+<p>https://www.alexanderthamm.com/en/blog/llm-cost-optimization/</p>
+</li>
+<li>
+<p>https://www.pondhouse-data.com/blog/saving-costs-with-llm-routing</p>
+</li>
+<li>
+<p>https://zhuanlan.zhihu.com/p/1991153206219257611</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文所有信息均来自公开互联网资源，价格数据可能随时变化，请以各平台官方最新定价为准。仅供参考和学习用途。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/03/2026-03-18__published-1000002904-01__3-ai-70-api" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s8-product-hunt-launch-the-2026-playbook-for-winning-1.html">← Win Product Hunt #1: 30-Day Campaign Playbook [2026]</a><a href="2247485224.html" style="text-align:right">Stripe 重复接入新网站 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

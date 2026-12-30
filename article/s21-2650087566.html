@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Google Search Console 更新，支持按月、周、日、小时等不同维度查看数据了 · 网站出海知识库</title>
+<meta name="description" content="前几天大家有没有发现，Google Search Console（下文简称 GSC）的曝光点击排行数据延迟特别严重，最高时延迟了 72 个小时。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Google Search Console 更新，支持按月、周、日、小时等不同维度查看数据了</h1>
+
+<div class="meta"><time>2025-12-09</time><span>·</span><a href="../topic/data.html">数据分析</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：微信公众号「哥飞·养网站防老」 · 养网站防老</span></div>
+<div class="tags"><span class="tag">数据分析</span><span class="tag">GSC</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>前几天大家有没有发现，Google Search Console（下文简称 GSC）的曝光点击排行数据延迟特别严重，最高时延迟了 72 个小时。</p></div>
+<div class="box"><h2>要点</h2><ul><li>好处一：看清趋势，过滤噪音</li><li>好处二：更适合做对比分析</li><li>好处三：识别周期规律</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>前几天大家有没有发现，Google Search Console（下文简称 GSC）的曝光点击排行数据延迟特别严重，最高时延迟了 72 个小时。</p>
+<p>群里这几天大家都发现了，GSC 数据延迟远超之前。</p>
+<p>直到下午，我们才知道，原来是 GSC 更新了数据查看维度了，不过数据暂时依然还在延迟中。</p>
+<p>以前只支持按日查看数据，后来增加了最近 24 小时这个时间段之后，支持按照小时查看最近 24 小时数据了。</p>
+<p>这次更新，则增加了按周和按月查看数据。</p>
+<p>对于一些上线超过 6 个月的网站，其实我们在看日趋势之外，也想看看周趋势和月趋势的，无奈之前不支持。</p>
+<p>这次，终于支持了。</p>
+<p>另外说个大家可能不知道的，GSC 最多只能查看最近 16 个月的数据，如下图这个网站，上线至今是超过了 16个月的，但是当我选择自定义日期范围时，最早只能选择2024年8月7日。</p>
+<p>而这个网站其实是去年 3 月 16 日添加到 GSC 的。</p>
+<p>也就是说，这里的 16 个月是动态更新的，每往后一天，则最开始日期也往后延一天。</p>
+<p>如果我们想要看 16 个月之前的数据，就只能下载数据到本地，然后自己让 AI 写个数据查看器来看了。</p>
+<p>说回 GSC 的新功能，我找个数据量不大的网站来给大家看看不同时间维度数据吧。</p>
+<p>下面是按日查看的效果：</p>
+<p>下面是按周查看的效果：</p>
+<p>下面是按月查看的效果：</p>
+<p>现在有了按周和按月查看数据，确实方便不少，我说几个好处给大家听听看有没有道理。</p>
+<p>好处一：看清趋势，过滤噪音</p>
+<p>按日数据有时候会波动很大，有些网站则工作日和周末差异明显。</p>
+<p>要是遇到节假日更是会突然出现一个尖峰或者一个低谷。</p>
+<p>聚合成周或月之后，这些短期波动就被平滑掉了，隐藏在数据之后的增长或衰退趋势一眼就能看出来。</p>
+<p>好处二：更适合做对比分析</p>
+<p>在实际看数据时，我们更习惯说“这个月比上个月涨了多少”、“Q2比Q1怎么样”。</p>
+<p>按月查看就能直接对比，不用自己再去算每月总和。</p>
+<p>另外，按日查看，十六个月的日数据密密麻麻一大片，换成月数据就16个点，趋势一下就能看清楚了。</p>
+<p>好处三：识别周期规律</p>
+<p>有些网站的流量具有明显的季节性，比如旅游类、节日礼物类，按月查看更容易发现年度周期规律，便于提前布局内容。</p>
+<p>还有没有别的好处呢？</p>
+<p>欢迎大家在评论区发出来。</p>
+<p>上面说看数据规律，但只看十六个月数据其实是不够的，刚哥飞看了下，当选择按月查看数据时，下载下来的也是月度数据。</p>
+<p>那么这里就有一个需求值得去做了，可以搞一个浏览器插件，识别到用户打开了 GSC 网站后，自动打开一个新页面，切换到按月查看数据，自动下载数据到本地保存，然后插件还能提供一个页面来查看本地数据，这样就不用担心只能看十六个月数据了。</p>
+<p>这里为什么哥飞会推荐帮用户保存到本地呢？</p>
+<p>主要是GSC数据其实挺敏感的，如果云端保存，用户就会有疑虑，你这个平台到底是否真的能够帮我保密数据。</p>
+<p>但本地存储就完全没有这个问题了。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650087566&amp;idx=1&amp;sn=ff6f8fd16f2a8c8b00048d692bd54ac1&amp;chksm=bf3f11b5884898a3abe94eaf9a00bdcd47aa9af3a7814fd7a8f627982eb36cc13575f065ec9d#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-21-plays-for-grok-bot-what-to-actually-build-in-your-first-month.html"><span>Grok Bot 的 21 种打法：第一个月到底该做什么</span><time>2026-12-30</time></a><a class="rel" href="s23-a-simple-guide-to-the-meta-auction-cac-ceilings-ltv-and-why-your-hook-doesn-t-matter.html"><span>Meta 拍卖机制简明指南：获客成本上限、LTV 以及为什么你的钩子不重要</span><time>2026-12-30</time></a><a class="rel" href="s23-five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps.html"><span>五个 Grok Agent 跑 Pump.fun：永不睡觉的 Memecoin 流水线</span><time>2026-12-30</time></a><a class="rel" href="s23-forget-about-loop-engineering-think-about-graph-engineering-here-is-why.html"><span>忘掉循环工程，转向图工程——这是为什么</span><time>2026-12-30</time></a><a class="rel" href="s23-from-loop-engineering-to-graph-engineering.html"><span>从循环工程到图工程？</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247484597.html">← grok 上奏折,监测新词</a><a href="s23-2025-12-10__published-1000002735-01__untitled.html" style="text-align:right">一些思考记录 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

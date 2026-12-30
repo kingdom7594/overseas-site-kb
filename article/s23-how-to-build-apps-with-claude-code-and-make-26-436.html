@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>如何用 Claude Code 开发应用并赚 26436 美元 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档独立开发变现与定价 How to Build Apps with Claude Code and Make $26,436">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>如何用 Claude Code 开发应用并赚 26436 美元</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Vercel</span><span class="tag">服务器</span><span class="tag">Stripe</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档独立开发变现与定价 How to Build Apps with Claude Code and Make $26,436</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/how-to-build-apps-with-claude-code-and-make-26-436/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/how-to-build-apps-with-claude-code-and-make-26-436/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 6k 字</li><li>用 Claude Code 开发应用实现 26436 美元收入的方法。</li><li>如何用 Claude Code 构建应用并赚到 $26,436 2026 年 6 月 29 日 · 6 分钟阅读 · 查看原文 ↗ Claude MCP AI…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>独立开发变现与定价</p>
+<p>How to Build Apps with Claude Code and Make $26,436</p>
+<p>中文译文 · 6k 字</p>
+<h5>一句话摘要</h5>
+<p>用 Claude Code 开发应用实现 26436 美元收入的方法。</p>
+<p>如何用 Claude Code 构建应用并赚到 $26,436 2026 年 6 月 29 日 · 6 分钟阅读 · 查看原文 ↗ Claude MCP AI 营销 一个人用来在 2 周内发布真实产品，然后把它变成每月约 $4,000 经常性收入的精确智能体设置和构建顺序。 Claude Code 不是自动补全。它是一个活在你终端里的智能体循环。它读取你的文件、运行 shell 命令、编辑代码、管理 git、调用外部工具，然后不断重复，直到任务完成。到 2026 年 2 月，大约 4% 的公开 GitHub 提交来自它，每天约 135,000 条，而 Anthropic 自己 90% 的代码是由 AI 写的。现在真正重要的技能不是敲代码，而是驾驭这个智能体。 一个能交付的构建者和一个跟工具较劲的人之间的差距，归结于设置。五个层承担了绝大部分重活：一个 CLAUDE.md 文件、MCP 服务器、skills（技能）、hooks（钩子）和 subagents（子智能体）。把它们配置好一次，一个人就能交付过去需要一个小团队才能完成的东西。 0. 安装并选择一个无聊的技术栈 一行命令安装：npm install -g @anthropic-ai/claude-code，然后在你的项目文件夹里运行 claude。 2026 年的独立开发者技术栈"无聊"是有原因的。Next.js 配合 App Router。Supabase 用于 Postgres、认证和存储，每张表都开启行级安全。Vercel 用于部署。Stripe 用于计费。Resend 用于邮件。Tailwind 和严格模式下的 TypeScript。Claude Code 在训练中见过海量这种确切组合，所以相比在一个冷门技术栈上，它猜对的概率要高得多。 1. CLAUDE.md：智能体的记忆 在项目里运行 /init。它会扫描你的文件，并在根目录写下第一份 CLAUDE.md。智能体在每次会话中都会加载这个文件，所以一份好的 CLAUDE.md 意味着它的表现就像已经了解你的代码库一样。 保持精简。只放对每个任务都成立的规则：技术栈、代码风格（TS 严格模式、不用 any）、你的 API 响应的结构、"说完成之前先跑测试"、"永远别碰 src/legacy"。一条只偶尔适用的规则应该放在 skill 里，而不是这里。CLAUDE.md 里每多一行，都会在每一个回合消耗你的上下文。 写一份简短的 prd.md，说明你要构建什么，然后让智能体根据它更新 CLAUDE.md。 2. MCP：给智能体双手和眼睛 用 claude mcp add --transport http &lt;name&gt; &lt;url&gt; 添加一个服务器。对发布一个应用来说，有四个很重要： GitHub。在会话内部完成提交、分支、Pull Request。 Postgres 或 Supabase。智能体在编码时能读取你的真实 schema 和实时数据，这样它就不再凭空捏造列名。 Stripe。计费逻辑接好，而不用你复制粘贴文档。 Playwright。智能体驱动一个真实浏览器，自己检查 UI。你就不用每次改动后手动点击流程了。 保持列表足够短，短到你能够解释清楚为什么每个服务器都在那里。 3. Plan mode（规划模式）：在它动手写之前先思考 对于任何跨越多个文件的任务，切换到 plan mode。智能体会派出一个 Explore 子智能体——快速且只读——来梳理整个仓库，返回一份书面计划，并等待你的批准。然后它才开始构建。这一个习惯就能阻止智能体冲进错误的文件、重写你半个项目。 4. 构建顺序，按序进行 这是真正经得起考验的顺序，而不是演示版本： 脚手架。"初始化一个 Next.js 15 和 TypeScript 项目，使用 App Router、Supabase 认证和一个数据库连接。把环境变量放在 .env.local 里。" 先做 schema 和安全。"为 功能 设计 PostgreSQL DDL。为这些查询模式添加索引：列表。添加 RLS 策略，让用户只能读取自己的行。给我一个可以运行的迁移文件。"行级安全把规则放在数据库里，前端无法绕过它们。 认证先于受保护路由。接入 Supabase Auth，添加中间件，登录时检查用户角色，然后重定向。 一个核心功能，端到端。构建你的产品之所以存在的那个唯一功能。在第一个功能跑通之前，不要开始第二个功能。 最后做支付。Stripe checkout、webhook 和套餐门控，要等到产品有资格收费时再做。 每次绿色改动后都提交。细粒度的历史让 git bisect 在出问题的那一天真正可用。 5. Skills、commands 和 hooks：停止重复自己 Slash 命令是保存为 .md 文件的提示词。为你每天运行的步骤构建 /lint-fix、/ship 和 /pr。它们接受参数，并且可以流水线化工作：扫描仓库、写入改动、跑测试。 Skills 是带有 SKILL.md 的文件夹，当任务匹配时智能体会加载它。在你的 .claude/skills/ 里放一个用于你的部署清单，或者用于智能体总搞错的某个框架约定。元数据放在上下文里，正文只在需要时加载。 Hooks 是在某个事件上每次都会触发的脚本，无论模型决定做什么。有两个立刻就能回本：在 PreToolUse 上阻止破坏性命令，在 PostToolUse 上运行格式化器。 6. Subagents：保护上下文 上下文会随着填充而退化。超过 90 分钟的会话会漂移，忘记早期做出的决定。两道防线就能覆盖大部分情况：在不相关的任务之间运行 /clear，以及把嘈杂的工作推进子智能体。 一个子智能体获得一个干净的上下文窗口，只做一件事，并且只返回结论。读 40 个文件、比较两个库、审查一个 diff。这种探索永远不会膨胀你的主线程。把这类探索路由到一个又快又便宜的模型如 Haiku，把你最强的模型留给架构。 7. 能拯救你周末的护栏 在发布之前，审查每一行涉及认证、支付和访问规则的代码。智能体很快，而"快"再加上一个泄露的数据库，就能终结一个项目。 跳过 bypass-permissions 模式。它会在不询问的情况下运行 rm -rf 级别的命令，一次糟糕的调用就会让你损失一整天来恢复。 8. 部署 把 GitHub 仓库连接到 Vercel。在项目设置里添加 Supabase 环境变量。每次推送到 main 都会在 2 分钟内完成部署，每个 Pull Request 都有一个预览构建，这样你就能在生产之前测试。自定义域名、SSL 和全球 CDN 都是自动配置的。 这套技术栈能扛住真实重量的证明：一位独立开发者用同样的设置在 7 天内交付了一个带认证、支付、搜索和 8 种语言的 marketplace。 赚钱的部分（现在是比较容易的那一半了） 代码不再是瓶颈。把工具定价在每月 $29 到 $49，选一个分发渠道，在上面发布 90 天，然后再加第二个渠道。一个专注的应用爬升到大约 $4,000 MRR，第一年就能净赚约 $26,436。上面这套构建流程，就是让这个数字在你的下一个应用、再下一个应用上可以复现的那部分。 把你的第一个小时花在 CLAUDE.md 和 MCP 上。智能体会用整个星期来回报你。 感谢阅读。如果这帮你省下了一个跟自己设置较劲的周末，关注我，下一次还有构建拆解。标签：# X # Claude # MCP # AI # Marketing # Growth # Thread # Guide 相关文章 如何用 AI 外呼漏斗突破 $100k+/月 那个月入 $100k+ 代理收入的漏斗，概念上并不复杂。AI Marketing Claude MCP </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/how-to-build-apps-with-claude-code-and-make-26-436/">https://maxed.wiki/posts/how-to-build-apps-with-claude-code-and-make-26-436/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/how-to-build-apps-with-claude-code-and-make-26-436/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-how-to-build-and-sell-ai-voice-agents-that-generate-10k-month.html">← 如何构建并销售月入 1 万美元的 AI 语音代理</a><a href="s23-how-to-build-revenue-systems-with-grok-bot-full-guide-2.html" style="text-align:right">如何用 Grok Bot 搭建收入系统（完整指南） →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

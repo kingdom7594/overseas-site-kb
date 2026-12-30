@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Grokbot 101：你需要知道的一切 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI搜索优化 Grokbot 101: Everything you need to know">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Grokbot 101：你需要知道的一切</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI搜索优化 Grokbot 101: Everything you need to know</p></div>
+<div class="box"><h2>要点</h2><ul><li>标题主题：Grokbot 入门必知</li><li>原文参考：<a href="https://maxed.wiki/posts/grokbot-101-everything-you-need-to-know/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/grokbot-101-everything-you-need-to-know/</a> （Maxed.wiki，本页为站内中文整理）</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI搜索优化</p>
+<p>Grokbot 101: Everything you need to know</p>
+<p>中文译文 · 9k 字</p>
+<h5>一句话摘要</h5>
+<p>标题主题：Grokbot 入门必知</p>
+<p>Grokbot 101：你需要知道的一切 2026 年 8 月 22 日 · 8 分钟阅读 · 查看原文 ↗ Grok Bot Hermes Advertising Automation Grokbot 是一个常驻在线的 agent，住在一台你永远不用去设置、也不用 SSH 进去的云电脑上。你打开 App，它就已经在运行了，而且即使你的设备关机，它也继续运行。 在 Grokbot 之前，我是在一台 VPS 上跑 Hermes agent，所以下面大部分内容是我对两者的比较。稍后我会讲到为什么它们不是给同一种人用的。 在这篇文章里我会涵盖：Grokbot 到底是什么、那个让它值得一试的功能、它在哪些地方不如像 Hermes 这样的自托管 agent、一些你可以用它来自动化日常工作的方式，以及如何把它接入一个有意思的 CLI，来产出真正的商业结果。 Grokbot 到底是什么 它是一个常驻在线的云端助手。每个 bot 都有自己的虚拟机，它做的一切都发生在那里，而不是在你的设备上。 它不是 Claude Code 或 Codex 这类编码 agent 的替代品。Grokbot 自动化的是你工作周围那些重复的事情：知识工作 + 网页任务 + 以 agent 的方式接入你用的任何工具来自动化各种事。 帮到我的心智模型是：Hermes 托管在你自己拥有的机器上，而 Grokbot 是一台你租来的、已经预组装好的机器。你跳过了买 VPS，也跳过了整套 SSH + 安装的环节。对大多数人来说，这甚至是理想的选择。 因为执行完全在云端，你的例程（cron 任务）和浏览器会话会在你设备关机时继续跑，你可以随时接入它们。 在手机 App 里，你可以观看那台云电脑的实时屏幕、接管虚拟浏览器，或者随时随地查看进度。 把它和普通聊天模型区分开的另一点，是它所依托的数据。Grok 直接接入实时的 X 对话 + 实时网页，所以它能很快捕捉到信号。对任何内容或市场相关的事情来说，这都是个大优势。 电脑使用（computer use） 界面里有「电脑使用」功能，说实话，它是我目前用过的最直观的 agent UX。 你可以按下它，录下自己做一次某个任务，Grokbot 会把这段录制变成一项可重复的技能。它的官方名称叫「teach a task（教一个任务）」。 例如，你可以导航一个网站、过滤一个仪表盘、下载一份报告、给社区里的帖子点赞，随你。它会观察你做了什么、怎么做的，然后它就能按计划运行，或通过文本/语音触发器运行。 这就是它如何在没有 API 的东西上做网页工作的方式。一个专属客户门户、一个论坛、某个内部管理后台。bot 在它的虚拟机上使用一个真正的 chromium 浏览器。 我认为这正是让 Grokbot 成为「简单易用」与「高功能」之间完美中间地带的功能。想想一个想自动化重复任务和电脑使用、却不想学「技能文件是什么」的非技术人士——这就是为他们打造的。 Grokbot 对比 Hermes agent 我不认为这两者谁更好，我认为它们是面向不同人群的，而且值得诚实地说清楚你是哪一种人。 Grokbot 有更好的界面、更好的 UX，普通用户在第一天就更容易从中得到有用的东西。 Hermes 则是体验上可定制性高出好几个档次。它理解 AI 生态的常见实践——技能、开发工作流、agent 应该如何被扩展——它把你当作一个要在它上面构建东西的人。对开发者来说，它绝对是更好的选择。 我逐渐形成的看法是：任何没有直接集成进你终端、无法从终端驱动的东西，都是为技术门槛更低的人群打造的，灵活性也更少。Grokbot 是有意做出这个设计选择的，而它的干净程度正说明了这一点。 选 Grokbot，如果 你不想买 VPS、SSH 进去、或跑一次安装 你想自动化的任务大多是点来点去逛网站和仪表盘 你不介意通过 App 来工作 你宁愿看结果，而不是读工具调用 选 Hermes，如果 你想让你的 agent 待在 Telegram（或任何别处），并且想自己来做这个选择 你想写自己的技能、像扩展代码库一样扩展 agent 你是开发者 一些可以借鉴灵感的 Grokbot 用例： 一个住在 Grokbot 服务器上的知识库：这是第一个要搭建的，因为其他所有想法都要从它这儿取东西。给 Grokbot 一个通往它自己机器上的 Obsidian 知识库的门户，你的目标、你的产品、你的受众、你做过的决定以及为什么。你只需告诉 bot 一些事就能往里存信息，每当任务需要关于你的上下文时，它就从里面取。你再也不用重复解释一遍了——确保它有一个好索引。 一个内部仪表盘：让它为你整个生活做一个仪表盘，比如你的待办清单、你的下一批任务是什么、你的财务、一个卡路里追踪器、锻炼追踪器——任何需要被追踪的东西。私下把它做出来并托管在网络上（确保它安全）。然后给 Grokbot 一个 API key 让它读写。现在你就能在一个集中化的地方追踪你生活里任何方面的一切。你可以问「我接下来该做什么？」，它会告诉你。 它帮你写并排期你的 X 帖子：把你的 typefully API key 交给 Grokbot。告诉它这周你想说什么，它会帮你起草帖子并替你排期。把它跟知识库搭配起来，它会变得更好，因为现在它能从你真正知道、真正做过的事情里取材，而不是编造泛泛的内容。 一份晨间收件箱简报：一个 Gmail 集成，接收一夜之间进来的所有东西，按重要性分类，每天早上一封消息，只把真正需要你的内容发给你。 抓取你自己的表现数据：把它接到 apify 上，让它抓取你内容的表现。浏览量、回复、收藏等等。然后它分析什么在奏效、什么没有，于是你在基于数据调整策略。 在流失发生之前就预测它：通过 whop CLI 给它你产品的财务数据访问权限。它盯着数字，告诉你流失何时会来、什么可以优化、你的产品如何能变得更好。我会在下一节讲这个 CLI 本身。 一个针对你细分领域的新闻聚合器：每天在设定时间，它给你发你领域里最重要的新闻。这样你就能根据正在真实发生的事，调整你当天做的事、你发的内容、业务走的方向。 一个竞争对手缺陷审计：让它指向一个竞争对手，从 X、reddit 和论坛拉取过去 30 天的实时抱怨，然后把它们归类为产品瓶颈、UI 痛点、定价抱怨。它充当了你该实现什么的路线图。 如果你搭建了其中两个以上，值得有一个固定的主 bot，把任务委派给其他更细分的小 bot。你向它要一份状态更新，它读取其他 bot 的角色描述、给合适的那一个发消息，然后把手上的汇总答案交给你。 Whop CLI 把它变成真正的经济产出…… 当需要让 Grokbot 指向任何驱动真实经济产出的事情——收款、跑广告等等——就该 whop CLI 登场了。 如果你不知道 whop 是什么，快速补个背景：它是我用来收款、并托管我大部分业务的平台。 而如果你不知道 CLI 是什么，它只是一个你从终端用命令驱动的产品版本，而不是在仪表盘上点来点去。 这很重要，因为终端是 agent 使用的唯一界面。仪表盘是为你的眼睛建的，CLI 是为任何能打字的东西建的。所以当 whop 发布他们的 CLI 时，它基本上把他们建了多年的整个业务层，变成了 Grokbot 或任何自主 agent 都能自己操作的东西。 设置跟这篇文章里的其他所有想法一样。你把 whop CLI 给 bot，用你的 whop 账号授权，从那一刻起，它就能读取你的数字并采取行动，而无需你打开一个标签页。 它可以： 成立一家 LLC 即时读取/创建产品、定价和实时结账链接 处理付款、打款、拒付、资金流动 构建和部署托管应用 把你的整个业务上下文（财务、流失、成员、广告支出）导出为结构化数据 它甚至可以直接从终端跑广告 这本质上就是面向 Grokbot 这类自主 agent 的业务层。 结论 如果你一直推迟使用一个常驻 agent，是因为 VPS 设置对你来说感觉有点太「技术」了，那 Grokbot 就是给你的。 说实话，对 99% 的人来说，Grokbot 看起来都是更好的选择——那些只想把事情搞定、而不想自己起一台 Hetzner VPS 的人。 标签：# X # Grok Bot # Hermes # Advertising # Automation # AI # Design # Claude # Marketing # Growth 相关文章 5 Random People Accidentally Discovered the Same Grok Bot Loophole One person ran a job search like a staffing agency. Another put eight named specialists on a crypto desk. A third turned a memecoin habit into a research operation. A fourth automated an entire Whop… Grok Bot Crypto Automation Advertising </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/grokbot-101-everything-you-need-to-know/">https://maxed.wiki/posts/grokbot-101-everything-you-need-to-know/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/grokbot-101-everything-you-need-to-know/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-grok-bot-with-kimi-k3-complete-a-z-guide-to-the-setup-that-beats-hiring-anyone.html">← Grok Bot + Kimi K3：胜过雇佣任何人的完整 A-Z 搭建指南</a><a href="s23-gta-6-ai-money-machine-14-200-month-from-one-game-launch.html" style="text-align:right">GTA 6 AI 赚钱机器：一次游戏发售月入 14200 美元 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

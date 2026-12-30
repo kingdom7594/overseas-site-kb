@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第971天 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-16T06:32:39+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/backlink.html">外链</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第971天</h1>
+
+<div class="meta"><time>2017-03-16</time><span>·</span><a href="../topic/backlink.html">外链</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">外链</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-16T06:32:39+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>就要用到循环</li><li>还有string</li><li>个数递增会用到提示里的 `` abc.length ``</li><li>“引号中的/之后有不同意义，尽管还是引号内的一部分，比如引号中的/n代表引号中的换行，引号中的/t代表引号中的tab charater。”</li><li>开始尝试编写</li><li>仿照前面的循环例子</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-03-16T06:32:39+08:00</p>
+<p>One way to keep momentum going is to have constantly greater goals.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/UE2HTH47IpYWw2hnIxj42g">原文链接 / Source link</a></p>
+<p>5.40起。</p>
+<p>因昨晚随意翻看了一篇关于口语全英文学习文章随笔，作者鼓励用英语留言，然后我就说了很长的一段话........</p>
+<p>这是原文链接：http://mp.weixin.qq.com/s/-AwsxzIRlcBKeAnn4sDQcA</p>
+<p>我关注的几个英语微信公众号之一，其次还有：</p>
+<p>&gt; 教书匠小夏 清晨朗读会 英语学习笔记 FreeGit潇洒毅行 英文杂志</p>
+<p>当然还有其他的，但这些是我每天必看的，或者是非常优质的文章，因为题注都是很优秀的人，要么是留学硕士，要么是英语专业，要么是外国人，所以就业推荐给你，希望你找到喜欢的并坚持下去。</p>
+<p>第一题作业：</p>
+<p>&gt; Looping a triangle output the following results #</p>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+<h6># var abc = "abc" ; console . log ( abc . length ); // → 3 原文链接： http://eloquentjavascript.net/02_program_structure.html （下拉到底，在最下面）</h6>
+<p>想了下，还是慢慢写出来，自己分析下这道题吧。</p>
+<p>&gt; 需要循环七次 每次输出一个# 且个数递增 输出一次后换行</p>
+<p>那么：</p>
+<ul>
+<li>就要用到循环</li>
+<li>还有string</li>
+<li>个数递增会用到提示里的    <code>abc.length</code></li>
+<li>“引号中的/之后有不同意义，尽管还是引号内的一部分，比如引号中的/n代表引号中的换行，引号中的/t代表引号中的tab charater。”</li>
+</ul>
+<p>先看第一步;</p>
+<p>&gt; 循环有三种情况： do loop ——while for loop switch 可能用到break 需要实时更新计数变量和存储变量 应该尽量succinctly（简洁地）</p>
+<p>第二步：</p>
+<p>&gt; 每次输出一个# 那就是输出一个变量所包含的值 个数递增则是i++ 输入一次换行则是 像这样： "This is the first line\nAnd this is the second" This is the first line<br />
+And this is the second</p>
+<p>第三步：</p>
+<ul>
+<li>开始尝试编写</li>
+<li>仿照前面的循环例子</li>
+</ul>
+<p>我挑选了第三章的几个程序，然后都看一下，就会有个大概印象：</p>
+<p>直接输出变量的</p>
+<pre><code>var x = 30;console.log(&quot;the value of x is&quot;, x);// → the value of x is 30
+</code></pre>
+<p>选用else if的</p>
+<pre><code>var theNumber = Number(prompt(&quot;Pick a number&quot;, &quot;&quot;));if (!isNaN(theNumber))  alert(&quot;Your number is the square root of &quot; +
+        theNumber * theNumber);else
+  alert(&quot;Hey. Why didn't you give me a number?&quot;);
+</code></pre>
+<pre><code>var num = Number(prompt(&quot;Pick a number&quot;, &quot;0&quot;));if (num &lt; 10)  alert(&quot;Small&quot;);else if (num &lt; 100)  alert(&quot;Medium&quot;);else
+  alert(&quot;Large&quot;);
+</code></pre>
+<p>while语句</p>
+<pre><code>var number = 0;while (number &lt;= 12) {  console.log(number);  number = number + 2;
+}// → 0// → 2//   … etcetera
+</code></pre>
+<pre><code>var result = 1;var counter = 0;while (counter &lt; 10) {  result = result * 2;  counter = counter + 1;
+}console.log(result);// → 1024
+</code></pre>
+<pre><code>do {  var yourName = prompt(&quot;Who are you?&quot;);
+} while (!yourName);console.log(yourName);
+</code></pre>
+<p>简洁的for 循环语句</p>
+<pre><code>for (var number = 0; number &lt;= 12; number = number + 2)  console.log(number);// → 0// → 2//   … etcetera
+</code></pre>
+<pre><code>for (var current = 20; ; current++) {  if (current % 7 == 0)        break;
+ }console.log(current);// → 21
+</code></pre>
+<p>题目下面还有个提示，但是我想先做点再看看。</p>
+<p>时间到了，下课。</p>
+<p>去吃早饭~~</p>
+<p>书评那篇以及新的一篇书评，放到晚上或者明晚吧，给它预留的时间昨天被占据了==||</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/03/2017-03-16__published-1000000157-01__971" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 外链</h2><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-6-steps-to-get-free-gov-backlinks-and-rank-in-ai-with-claude.html"><span>用 Claude 获取免费 .gov 外链并冲击 AI 排名的 6 步</span><time>2026-12-30</time></a><a class="rel" href="s23-8-seo-link-building-tactics-automated-with-claude.html"><span>用 Claude 自动化的 8 个 SEO 外链建设策略</span><time>2026-12-30</time></a><a class="rel" href="s23-Frevvo--346.html"><span>Frevvo 增长拆解：346%流量增长背后的链接建设策略深度剖析</span><time>2026-12-30</time></a><a class="rel" href="s23-how-i-got-43-high-quality-backlinks-in-4-weeks-to-boost-my-seo-step-by-step.html"><span>我如何在 4 周获得 43 条高质量外链提升 SEO（逐步）</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-03-15__published-1000000156-03__why-you-and-i-can-never-be-just-friends-the-huffington-post.html">← Why You And I Can Never Be Just Friends | The Huffington Post</a><a href="s23-2017-03-16__published-1000000157-02__if-you-want-to-be-happy-at-work-have-a-life-outside-of-it.html" style="text-align:right">If You Want to Be Happy at Work, Have a Life Outside of It →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

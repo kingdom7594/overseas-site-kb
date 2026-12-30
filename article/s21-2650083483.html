@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>【哥飞推荐】新人友好完全无需数据却有管理后台，可以动态更新网站内容的开源CMS · 网站出海知识库</title>
+<meta name="description" content="如果你不会 Next.js ，如果你不知道怎么配置数据库，却想部署一套自己的网站，那么今天哥飞开源的这套代码，绝对值得你拥有。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>【哥飞推荐】新人友好完全无需数据却有管理后台，可以动态更新网站内容的开源CMS</h1>
+
+<div class="meta"><time>2024-08-11</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「哥飞·养网站防老」 · 养网站防老</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Vercel</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>如果你不会 Next.js ，如果你不知道怎么配置数据库，却想部署一套自己的网站，那么今天哥飞开源的这套代码，绝对值得你拥有。</p></div>
+<div class="box"><h2>要点</h2><ul><li>开源代码： <a href="https://github.com/qiayue/GitBase" target="_blank" rel="noopener noreferrer">https://github.com/qiayue/GitBase</a></li><li>演示网站： <a href="https://gitbase.app/" target="_blank" rel="noopener noreferrer">https://gitbase.app/</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>如果你不会 Next.js ，如果你不知道怎么配置数据库，却想部署一套自己的网站，那么今天哥飞开源的这套代码，绝对值得你拥有。</p>
+<p>这个周末，哥飞借助 Claude.ai 的帮助，做出来了一个网站，目前网站长下面这样，还是挺简洁的是吧。</p>
+<p>|  |</p>
+<p>这个网站目前具有资源导航和博客两大功能。</p>
+<p>如果仅仅只有这些功能，其实这个网站一点儿也不稀奇，很多网站都有类似功能。</p>
+<p>不过哥飞做的这个网站有些不太一样的地方，那就是这个网站完全不需要数据库。</p>
+<p>很多朋友都会有这样的困扰，我就想快速上线个网站走完全流程，结果又要配置各种接口，又要配置各种数据库，还得去配置数据库，好麻烦啊，好多卡点啊。</p>
+<p>哥飞昨天突发奇想，既然大家有这样的困扰，哥飞是否可以帮助大家解决这个困扰呢？</p>
+<p>能不能开源一套网站代码，可以一键部署到 Vercel ，不用数据库，不用复杂的配置，就让大家快速上线一个导航+博客网站。</p>
+<p>说干就干，哥飞借助 Claude.ai 肝了一天半，搞出来了目前这些功能，终于在周日晚上把网站第一版代码开源了。</p>
+<p>这套代码的潜力仅仅只是不需要数据库吗？</p>
+<p><strong>当 然 不是！</strong></p>
+<p>基于这个框架，甚至可以实现接入AI之后，让AI自己修改代码，让AI自己增加新功能，让AI自己增加网站内容。</p>
+<p>这一切，都得益于哥飞设计了一套在线数据更新和网站代码自动部署机制。</p>
+<p>当然，要做到这些，离不开 Github 提供的方便的 API，以及 Vercel 提供的自动检测代码变化自动部署机制。</p>
+<p>下面哥飞给大家介绍一下这套代码的运行机制。</p>
+<p><strong>一、网站前台</strong></p>
+<p>网站前台可以简单理解为纯静态的，打开看下下面的性能测试报告，100分，说明性能还是很不错的，打开速度特别快。</p>
+<p>网站有两种数据，一是资源导航列表，二是文章列表，前者数据来自于代码里的 json 文件，后者数据暂时来自于后端代码扫描出来的 markdown 文章列表，后面也可以修改成直接读取 json 文件，进一步加快打开速度。</p>
+<p>因为完全没有读取数据库的操作，所以读取数据的速度就特别快，网站打开也就特别快。</p>
+<p>下面是在一个隐私窗口首次打开时的加载速度，可以说做到了秒开。</p>
+<p>|  |</p>
+<p><strong>二、网站后台</strong></p>
+<p>没错，虽然这套代码没有数据看，但却提供一个在线管理后台，你可以在这个后台里编辑资源导航列表，查看、修改、创建文章。</p>
+<p>下图是资源列表管理后台，可以查看资源列表，修改资源信息，添加新的资源。</p>
+<p>|  |</p>
+<p>说资源大家可能不好理解，说成导航就好理解了。你可以用这套代码轻松上线一个导航网站。</p>
+<p>刚才说了，你甚至可以接入AI，达到AI来自动挖掘新的需要收录的导航数据，实现完全由AI驱动的自我更新的导航网站。</p>
+<p>下面是文章管理后台，你可以查看文章列表，修改旧的文章，或者添加新的文章。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>同样的，文章你也可以在接入AI之后，让AI帮你去写。</p>
+<p>不过暂时今天周日发布的第一版，还没有接入AI。</p>
+<p>那么要如何基于这套代码，快速上线，部署一个网站呢？</p>
+<p>请关注哥飞公众号，明天更新部署教程。</p>
+<p>开源代码：<br />
+https://github.com/qiayue/GitBase</p>
+<p>演示网站：<br />
+https://gitbase.app/</p>
+<p>如果你能够看懂英文的话，其实演示网站里写了好几篇英文版的教程，可以去看一看。</p>
+<p>|  |</p>
+<p>好了，今天的文章就到这里了，请关注哥飞公众号，期待明天的中文版部署教程吧。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650083483&amp;idx=1&amp;sn=7a28e634adff62df78946ec0eeea259b&amp;chksm=bf3f21a08848a8b6feaafd141a2867beab78f572664d5c96a058394135c40e88c0e93c2804be#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s21-2650083432.html">← 2024年7月快要过去了，哥飞的朋友们社群要涨价了</a><a href="s21-2650083508.html" style="text-align:right">哥飞教你如何10分钟快速上线一个导航加博客网站 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第982天——四个变量名笔记 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-04T23:32:23+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/misc.html">工具·心态·公告</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第982天——四个变量名笔记</h1>
+
+<div class="meta"><time>2017-03-04</time><span>·</span><a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-04T23:32:23+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li><a href="http://eloquentjavascript.net/01_values.html" target="_blank" rel="noopener noreferrer">http://eloquentjavascript.net/01_values.html</a></li><li>例如:13，表示为 0001101或者，8+4+1.</li><li>有三种：and, or, not.</li><li>四种变量类型：numbers, strings, Booleans, undefined values</li><li>PDF:<a href="http://eloquentjavascript.net/Eloquent_JavaScript.pdf" target="_blank" rel="noopener noreferrer">http://eloquentjavascript.net/Eloquent_JavaScript.pdf</a></li><li>pdf for phone:<a href="http://eloquentjavascript.net/Eloquent_JavaScript_small.pdf" target="_blank" rel="noopener noreferrer">http://eloquentjavascript.net/Eloquent_JavaScript_small.pdf</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-03-04T23:32:23+08:00</p>
+<p>learn day by day</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/C8NhKSjcOrXLpKlBlHncBg">原文链接 / Source link</a></p>
+<p><strong>Values, Types, and Operators</strong></p>
+<p>http://eloquentjavascript.net/01_values.html</p>
+<p>Below the surface of the machine, the program moves. Without effort, it expands and contracts. In great harmony, electrons scatter and regroup. The forms on the monitor are but ripples on the water. The essence stays invisibly below. Master Yuan-Ma, The Book of Programming</p>
+<p>Inside the computer’s world, there is only data. You can read data, modify data, create new data—but anything that isn’t data simply does not exist. All this data is stored as long sequences of bits and is thus fundamentally alike.</p>
+<p>机器之下，程序运行。屏幕上的内容只是水面的涟漪，本质存在不可见之底。</p>
+<p>电脑的世界里，只有数据。</p>
+<p><strong>bit</strong></p>
+<p>比特，bits，常称为0,1，是两种对立的事物，可表示任何分离信息。</p>
+<p>例如:13，表示为 0001101或者，8+4+1.</p>
+<p>&gt; 0   0   0   0   1   1   0   1 128  64  32  16   8   4   2   1</p>
+<p>So that’s the binary number 00001101, or 8 + 4 + 1, which equals 13.</p>
+<p>&gt; 设想一个比特之海。 现代电脑就是这个样子的。 为了不迷失方向，你可以把这些比特所代表的信息分成各个小块。 在JavaScript环境中，这些就被称为values，各自代表不同角色。 其中有六种基本类型: numbers,strings,booleans, objects, functions, undefined values. 建立一个value（变量）， 你需要唤起它，即命名一个变量。 不需集赞原材料，直接呼之即来，招之即走。</p>
+<p>本章只讲一些简单的可操作变量。</p>
+<p><strong>numbers</strong></p>
+<p>十进制的数字的总数可表示为10的n次方，64位二进制的是2的64次方个数字，就是一个18后面18个0这样的数字。</p>
+<p>小数用小数点表示。</p>
+<p><strong>arithmetic</strong></p>
+<p>数就是用来计算的，JavaScript 中就用+-/*运算。</p>
+<p>%是求余，优先级和乘除一样。</p>
+<p>special numbers</p>
+<p><strong>arithmetic</strong></p>
+<p>infinity和-infinity代表正负，infinity-1仍是正数。</p>
+<p>NaN代表，not a number， 尽管这个是数的类型当你尝试除以零时就会得到这个结果。</p>
+<p><strong>strings</strong></p>
+<p>这个代表文本，text, 写作单/双引号之内。几乎任何东西都可以放进去，但有些比较难，比如引号放在引号里。换行符号也不能放进去。string只能保持一行。</p>
+<p>引号中的/之后有不同意义，尽管还是引号内的一部分，比如引号中的/n代表引号中的换行，引号中的/t代表引号中的tab charater。</p>
+<p>&gt; "This is the first line\nAnd this is the second"</p>
+<p>The actual text contained is this:</p>
+<p>&gt; This is the first line And this is the second</p>
+<p>strings不能被减和乘除运算，但可以加运算，即合并在一块儿。</p>
+<p><strong>unary operators</strong></p>
+<p>console.log代表输出，即看看我们代码运算的结果。</p>
+<p>unary operators 指typeof，只占用一个字符的。</p>
+<p><strong>boolean values</strong></p>
+<p>代表true and false，即是和否，开和关等。</p>
+<p><strong>comparisons</strong></p>
+<p>Here is one way to produce Boolean values:</p>
+<p>&gt; console.log(3 &gt; 2) // → true</p>
+<p>&gt; console.log(3 &lt; 2) // → false</p>
+<p>Strings can be compared in the same way.</p>
+<p>&gt; console.log("Aardvark" &lt; "Zoroaster") // → true</p>
+<p>另外还有，＞＝，＜＝，＝＝，！＝（大于，小于，等于，不等于）。</p>
+<p>比如：</p>
+<p>&gt; console.log("Itchy" != "Scratchy") // → true</p>
+<p>但是：</p>
+<p>There is only one value in JavaScript that is not equal to itself, and that is NaN, which stands for “not a number”.</p>
+<p>&gt; console.log(NaN == NaN) // → false</p>
+<p>NaN is supposed to denote the result of a nonsensical computation, and as such, it isn’t equal to the result of any other nonsensical computations.</p>
+<p><strong>logical operators</strong></p>
+<p>有三种：and, or, not.</p>
+<p>&gt; ＆＆代表and。 ||代表or。 ！代表not。</p>
+<p>他们的优先级是，or最低， and其次，然后是大于小于号。</p>
+<p>最后一个介绍的是，ternary, 写作?：</p>
+<p>看例子：</p>
+<p>&gt; The<br />
+ last logical operator I will discuss is not unary, not binary, but <br />
+ternary, operating on three values. It is written with a question mark <br />
+and a colon, like this:console.log(true ? 1 : 2);// → 1console.log(false<br />
+ ? 1 : 2);// → 2This one is called the conditional operator (or <br />
+sometimes just ternary operator since it is the only such operator in <br />
+the language). The value on the left of the question mark “picks” which <br />
+of the other two values will come out. When it is true, the middle value<br />
+ is chosen, and when it is false, the value on the right comes out.</p>
+<p><strong>undefined values</strong></p>
+<p>null, undefined用作指代不存在的变量名，他们之间基本没区别。</p>
+<p><strong>automatic type conversion</strong></p>
+<p>操作者把不同类型变量混合使用，则Javascript自动偷偷转换它想要的变量类型，称之为type coercion。</p>
+<p>===代表两边完全相等，这个时候就不会有自动转换类型的事情发生了。</p>
+<p>short-circuiting of logical operations</p>
+<p><strong>arithmetic</strong></p>
+<p>看例子：</p>
+<p>&gt; In<br />
+ the case of true || X, no matter what X is—even if it’s an expression <br />
+that does something terrible—the result will be true, and X is never <br />
+evaluated. The same goes for false &amp;&amp; X, which is false and will<br />
+ ignore X. This is called short-circuit evaluation.</p>
+<p><strong>summary</strong></p>
+<p>四种变量类型：numbers, strings, Booleans, undefined values</p>
+<p>&gt; Such<br />
+ values are created by typing in their name (true, null) or value (13, <br />
+"abc"). You can combine and transform values with operators. We saw <br />
+binary operators for arithmetic (+, -, *, /, and %), string <br />
+concatenation (+), comparison (==, !=, ===, !==, &lt;, &gt;, &lt;=, <br />
+&gt;=), and logic (&amp;&amp;, ||), as well as several unary operators <br />
+(- to negate a number, ! to negate logically, and typeof to find a <br />
+value’s type) and a ternary operator (?:) to pick one of two values <br />
+based on a third value.</p>
+<p>由此,javascript可变成你便捷的计算器。当然远不止这些，下一章我们明天讲。</p>
+<p>PDF:http://eloquentjavascript.net/Eloquent_JavaScript.pdf</p>
+<p>pdf for phone:http://eloquentjavascript.net/Eloquent_JavaScript_small.pdf</p>
+<p>点击阅读原文可看我在石墨文档编辑的笔记</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/03/2017-03-04__published-1000000146-01__982" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 工具·心态·公告</h2><a class="rel" href="s23-7-bible-verses-that-taught-me-how-reality-actually-works.html"><span>教会我现实如何运作的 7 句圣经经文</span><time>2026-12-30</time></a><a class="rel" href="s23-99-of-mindset-x-is-slop-only-these-5-things-matter.html"><span>99% 的心态类 X 内容都是垃圾，只有这 5 件事重要</span><time>2026-12-30</time></a><a class="rel" href="s23-Screaming_Frog_SEO.html"><span>Screaming Frog：SEO工具的SEO策略深度拆解</span><time>2026-12-30</time></a><a class="rel" href="s23-agentic-ai-the-killer-use-case-for-blockchain-and-crypto.html"><span>智能体 AI：区块链和加密的杀手级用例</span><time>2026-12-30</time></a><a class="rel" href="s23-claude-for-research-grok-for-funnels-22k-m-info-beast-2.html"><span>Claude 做研究、Grok 做漏斗 = 月入 2.2 万的信息机器</span><time>2026-12-30</time></a><a class="rel" href="s23-claude-for-research-grok-for-funnels-22k-m-info-beast.html"><span>Claude 做研究、Grok 做漏斗：月入 2.2 万美元的信息产品工厂</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-03-03__published-1000000145-01__983notes-of-eloquent-javascript-introduction.html">← 千天计划之第983天——notes of eloquent javascript||introduction</a><a href="s23-2017-03-04__published-1000000146-02__the-subtle-way-most-people-self-sabotage-and-how-to-prevent-it.html" style="text-align:right">The Subtle Way Most People Self-Sabotage And How to Prevent It →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第947天——cubicle · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-29T05:38:34+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第947天——cubicle</h1>
+
+<div class="meta"><time>2017-04-29</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-29T05:38:34+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>程序需要在命令行运行。</li><li>程序启动后，需要显示当前目录下列表。</li><li>选择某个文件时，程序需要显示该文件内容。</li><li>选择一个目录时，程序需要显示该目录下的信息。</li><li>运行结束后程序退出。</li><li>决定采用同步的还是异步的fs</li><li>理解什么是流（stream）</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-04-29T05:38:34+08:00</p>
+<p>Walk with fear and with trembling as on the brink of a gulf;</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/f0wAw3X6CVYAY0uOFzeVQQ">原文链接 / Source link</a></p>
+<p>For the ground you are treading <br />
+Is with thin ice to covered above.</p>
+<p>Schools punish mistakes,</p>
+<p>but we learn by making mistakes.</p>
+<p>A calorie is a calorie, regardless of its source.<br />
+Sufferers are still routinely treated as a danger to society.</p>
+<p>The key to deciding whether an event</p>
+<p>is lucky or unlucky is the comparison you make</p>
+<p>between the actual event and the “counterfactual” alternativeyou’re imagining</p>
+<p>编 程</p>
+<p>开启每日点滴读书模式</p>
+<p>《了不起的Node.js——将JavaScript进行到底》</p>
+<p><em>Smarshing Node.js:JavaScript Everywhere</em></p>
+<p><strong>Part II</strong></p>
+<p>Node重要的API</p>
+<p><strong>CHAPTER 5</strong></p>
+<p><strong>命令行工具（CLI）以及FS API: 首个Node应用</strong></p>
+<p>昨天第四章介绍过，Node通过使用回调和事件机制来实现开发。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzAxMzg0MzMxNg==&amp;mid=2650933743&amp;idx=1&amp;sn=02019311050aabd818e986ea1da005e2&amp;chksm=806ac7f4b71d4ee264b3f3ed74a9682c244f4ac181bea2031b8b73f4a6b084177e3a0931ab44&amp;scene=21#wechat_redirect">千天计划之第948天——salvage</a></p>
+<p>本章将介绍使用Node.js中的一些重量级API：处理进程（studio）的stin以及stdout相关的API，还与文件系统（fs）相关，并构建首个应用：一个简单的命令行文件浏览器，其功能是允许用户读取和创建文件。</p>
+<p><strong>定义需求</strong></p>
+<ul>
+<li>程序需要在命令行运行。</li>
+<li>程序启动后，需要显示当前目录下列表。</li>
+<li>选择某个文件时，程序需要显示该文件内容。</li>
+<li>选择一个目录时，程序需要显示该目录下的信息。</li>
+<li>运行结束后程序退出。</li>
+</ul>
+<p>根据上述需求，可以将此项目细分到如下几个步骤：</p>
+<ul>
+<li>创建模块</li>
+<li>决定采用同步的还是异步的fs</li>
+<li>理解什么是流（stream）</li>
+<li>实现输入输出</li>
+<li>重构</li>
+<li>使用fs进行文件交互</li>
+<li>完成</li>
+</ul>
+<p>便携首个程序，可以使用任意文本编辑器。</p>
+<p><strong>创建模块</strong></p>
+<p><strong>同步还是异步</strong></p>
+<p>fs模块是唯一一个同时提供同步和异步API的模块。</p>
+<p>要在单线程中创建能够处理高并发的高效程序，就带采用异步、事件驱动的程序。</p>
+<p><strong>理解什么是流</strong></p>
+<p>stdin是可读流，而stdout和stderr都是可写流。</p>
+<p>通常执行一个程序，程序会做一些处理，然后退出。但有些运用，程序需要一直处在运行状态来接受用户输入的数据。</p>
+<p>流的另外一个属性，是他默认的编码。</p>
+<p><strong>输入和输出</strong></p>
+<p>好气啊，还是什么都看不懂，或许这本书还是不适合我的水平。</p>
+<p>明天再写，换点其他的。</p>
+<p>英 语</p>
+<p>把正确的小事坚持下去</p>
+<p><strong>1. enthuse</strong></p>
+<p>令人生厌，不建议使用</p>
+<p><strong>2. etc.</strong></p>
+<p>及其他</p>
+<p>=and the rest/ so forth</p>
+<p>不能用在such as, for example之后，不宜用在正式写作中</p>
+<p><strong>3. fact</strong></p>
+<p>只应用于可被直接证实的事实，不要用于判断</p>
+<p><strong>4. facility</strong></p>
+<p>监狱、医院、学校等不适设施</p>
+<p><strong>5. factor</strong></p>
+<p>陈腐之词，尽量换成其他更直接的词</p>
+<p>诗 歌</p>
+<p>诗意地栖居在大地上</p>
+<p><strong>静</strong></p>
+<p>死亡吧，以便进入新生的爱中。</p>
+<p>你的路在另一边豁然开朗。</p>
+<p>转为长空。</p>
+<p>用斧头砍向牢房的墙壁吧。</p>
+<p>逃。</p>
+<p>走出去，像个焕然一新的人。</p>
+<p>立刻动手。</p>
+<p>你被厚厚的云层遮盖了，</p>
+<p>滑到边缘吧。死吧，</p>
+<p>静静地。安静是</p>
+<p>死亡最明确无疑的表征。</p>
+<p>你的前定从寂静中疯狂地逃离，</p>
+<p>无言的满月</p>
+<p>这时出来了。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/04/2017-04-29__published-1000000201-01__947cubicle" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-04-28__published-1000000200-01__948salvage.html">← 千天计划之第948天——salvage</a><a href="s23-2017-04-30__published-1000000202-01__946poultry.html" style="text-align:right">千天计划之第946天——poultry →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

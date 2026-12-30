@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>域名过期的网站该如何处理？ · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-19T00:35:29+08:00建站 / Site Building方法论 / Methodolo…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>域名过期的网站该如何处理？</h1>
+
+<div class="meta"><time>2026-02-19</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">建站</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-19T00:35:29+08:00建站 / Site Building方法论 / Methodolo…</p></div>
+<div class="box"><h2>要点</h2><ul><li>ICANN - 过期域名删除政策（EDDP）</li><li>Palo Alto Networks Unit 42 - Dangling Domains 研究报告</li><li>F5 Labs - The Dangers of DNS Hijacking</li><li>GitHub 官方文档 - Custom Domain &amp; GitHub Pages 安全指南</li><li>Microsoft Azure - Prevent Subdomain Takeovers 安全文档</li><li>Proofpoint - Dangling DNS: Mitigating Impersonation Risks</li><li>Spamhaus - Dangling DNS and the Dangers of Subdomain Hijacking</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-19T00:35:29+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/site-building/">建站 / Site Building</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/x03YqA_ixntK4KnJue7g9w">原文链接 / Source link</a></p>
+<p>🧹 域名过期了？别急着走！</p>
+<p>你的「数字尸体」正在互联网裸奔</p>
+<p>一份独立开发者的域名过期资源清理完全指南</p>
+<p>TLDR 速查表 · 10 大清理项 · 安全风险揭秘 · SOP Checklist</p>
+<p>你有没有这样的经历？某天突然收到一封邮件：「Your domain xxx.com has expired.」——然后你心想："哦，这个项目早不做了，过期就过期吧。"</p>
+<p>但你可能不知道的是，域名过期只是故事的开始。你散落在 Vercel、Cloudflare、GitHub、Supabase、Google Analytics 上的各种配置，就像离开战场后没拆的地雷——随时可能被别人踩到，或者，被别人"利用"。</p>
+<p>✦ ✦ ✦</p>
+<p>⚡ TLDR 速查 Cheatsheet（先收藏再说）</p>
+<p>🚨 一句话总结</p>
+<p>域名过期 ≠ 万事大吉。不清理残留配置 = 安全隐患 + 费用黑洞 + 数字遗产垃圾。</p>
+<p>📋 10 大必清项一览</p>
+<p>1<strong>Vercel</strong> · 删除项目或解绑域名</p>
+<p>2<strong>GitHub</strong> · 归档/删除仓库，检查 Pages 设置</p>
+<p>3<strong>GSC</strong> · Google Search Console 移除站点</p>
+<p>4<strong>GA</strong> · Google Analytics 删除/归档数据流</p>
+<p>5<strong>Cloudflare</strong> · 删除站点，清理 DNS 记录</p>
+<p>6<strong>Cloudflare R2</strong> · 清理存储桶静态资源</p>
+<p>7<strong>Supabase</strong> · 暂停/删除项目，避免持续计费</p>
+<p>8<strong>Ahrefs</strong> · 移除项目监控</p>
+<p>9<strong>本地代码</strong> · 至少保留一份备份</p>
+<p>10<strong>外链资源</strong> · 清理其他项目中的指向链接</p>
+<p>"The internet never forgets — especially the parts you wish it would."</p>
+<p>「互联网从不遗忘——尤其是你希望它遗忘的那些部分。」</p>
+<p>✦ ✦ ✦</p>
+<p>一 为什么域名过期后必须做清理？</p>
+<p>大多数独立开发者和小团队的心态是：「域名不续费了，项目自然就死了嘛。」</p>
+<p>但现实远比你想象的残酷且危险。让我们看看不清理会发生什么：</p>
+<p>💸 风险一：费用黑洞——你以为免费，其实在持续扣钱</p>
+<p>很多云服务是按用量计费的。你的 Supabase 项目即使没人访问，只要没暂停，数据库依然在运行，每月照常计费。Cloudflare R2 存储桶里放着的那些静态资源？只要桶还在，存储费用就在默默累积。</p>
+<p>更隐蔽的是 Ahrefs 等 SEO 监控工具。如果你忘了移除已过期域名的项目监控，那就是在白白浪费订阅额度——把宝贵的配额让给了一个已经不存在的网站。</p>
+<p>"The most expensive code is the code you forgot you deployed."</p>
+<p>「最贵的代码，是你忘了自己部署过的代码。」</p>
+<p>🔓 风险二：安全核弹——你的域名可能正在被坏人利用</p>
+<p>这是最容易被忽视但后果最严重的风险。</p>
+<p>域名过期后，一般会经历三个阶段：</p>
+<p>续费宽限期（30 天左右）<br />
+域名暂停解析，但还能按原价续费恢复</p>
+<p>赎回期（30-70 天）<br />
+域名无法正常管理，需要支付高额赎回费（国内域名赎回费高达 500-2000 元）</p>
+<p>删除期（约 5 天）<br />
+域名被彻底删除，任何人都可以重新注册</p>
+<p>关键来了：一旦你的域名被别人注册，而你的各种 DNS 配置、CNAME 记录、子域名指向还残留在那里——这就形成了安全领域里说的 Dangling DNS（悬挂 DNS）。</p>
+<p>🚨 真实案例警示</p>
+<p>2021 年，安全研究人员发现一个过期域名被攻击者接管后，成功伪造了 TLS 证书，创建了以假乱真的银行和社交媒体钓鱼网站。</p>
+<p>2017 年，Python 生态的 PyPI 仓库曾使用的一个域名过期后被恶意注册，数千名开发者在不知情的情况下连接到了恶意域名，项目代码面临被注入恶意代码的风险。</p>
+<p>2020 年，IBM 的 developerWorks 门户退役后，关联域名未及时续费，攻击者通过残留的 CNAME 记录控制了子域名，部署了恶意内容。</p>
+<p>"An expired domain doesn't disappear — it becomes a weapon."</p>
+<p>「过期的域名不会消失——它会变成武器。」</p>
+<p>想象一下：你之前用 GitHub Pages 部署的项目，CNAME 记录还指向那个过期域名。攻击者注册了这个域名，然后在 GitHub 上用同样的配置搭建了一个钓鱼页面——你的老用户访问时，看到的是一个「看起来完全合法」的恶意网站。</p>
+<p>🗑️ 风险三：数字垃圾堆——管理效率的隐形杀手</p>
+<p>作为独立开发者，你可能同时在跑好几个项目。如果每个废弃项目都留着一堆残留配置，很快你的各种平台账号就会变成数字垃圾堆：</p>
+<p>✦ Vercel 控制台里堆满了早已失效的项目</p>
+<p>✦ Cloudflare 的 DNS 列表里满是指向虚无的记录</p>
+<p>✦ Google Analytics 里一堆零数据的僵尸属性</p>
+<p>✦ GitHub 仓库列表翻三页都找不到正在维护的项目</p>
+<p>当你真正需要在这些平台上操作时，在垃圾里找东西的成本远比你想的大。</p>
+<p><strong>⚠️ 划重点：</strong>域名过期不可怕，可怕的是你以为「不续费 = 什么都不用管了」。真相是——你需要主动善后。</p>
+<p>✦ ✦ ✦</p>
+<p>二 10 大清理项逐个拆解</p>
+<p>下面我们按优先级从高到低，逐一讲清每个平台应该怎么清、为什么要清。</p>
+<p>🛡️ 1. Cloudflare — 删除站点，清理 DNS 记录</p>
+<p>优先级：🔴 最高 — 这是安全风险的重灾区。</p>
+<p>Cloudflare 作为 DNS 服务商，如果你不主动删除站点，那些 A 记录、CNAME 记录、MX 记录都还活着。一旦域名被别人注册并修改 Nameserver，残留的配置可能导致子域名劫持（Subdomain Takeover）。</p>
+<p>📋 操作步骤</p>
+<p>1登录 Cloudflare Dashboard</p>
+<p>2找到对应站点，进入 DNS 设置</p>
+<p>3逐条检查并删除所有 DNS 记录</p>
+<p>4最后删除整个站点（Remove Site）</p>
+<p>"Dangling DNS records are the silent backdoors of the internet."</p>
+<p>「悬挂的 DNS 记录，是互联网上沉默的后门。」</p>
+<p>📦 2. Cloudflare R2 — 清理存储桶内的静态资源</p>
+<p>优先级：🟠 高 — 存储费用会持续产生。</p>
+<p>很多独立开发者用 R2 存放网站的图片、CSS、JS 等静态资源。项目废了，但桶还在，存储费虽然不多，积少成多也是浪费。更重要的是，如果桶设置了公开访问，这些资源可能被爬虫索引或被人利用。</p>
+<p><strong>✅ 建议：</strong>先导出你可能还需要的资源，然后清空并删除整个存储桶。</p>
+<p>▲ 3. Vercel — 删除对应项目或解绑域名</p>
+<p>优先级：🔴 最高 — 子域名劫持重灾区。</p>
+<p>Vercel 上绑定了过期域名的项目尤其危险。如果有人注册了你的过期域名，并在 Vercel 上新建一个项目绑定同样的域名——他们就接管了你原来的网站入口。</p>
+<p>📋 操作步骤</p>
+<p>✦ 进入项目 Settings → Domains，删除所有自定义域名</p>
+<p>✦ 如果项目不再需要，直接删除整个 Vercel 项目</p>
+<p>✦ 检查是否还有其他项目引用了该域名</p>
+<p>🐙 4. GitHub — 归档或删除仓库，检查 Pages 设置</p>
+<p>优先级：🔴 高 — GitHub Pages 子域名劫持是已知高频攻击。</p>
+<p>GitHub 官方文档明确警告过：</p>
+<p>"Make sure you add your custom domain to your GitHub Pages site before configuring your custom domain with your DNS provider."</p>
+<p>「请确保在 DNS 服务商配置自定义域名之前，先在 GitHub Pages 中添加自定义域名。」</p>
+<p>反过来说，如果你在 DNS 上配置了但 GitHub Pages 上没清理，攻击者就可能在你的子域名下托管恶意内容。安全研究团队 Palo Alto Unit 42 的数据显示，在他们检测到的所有悬挂域名中，36.9% 来自 GitHub。</p>
+<p>📋 操作步骤</p>
+<p>✦ 进入仓库 Settings → Pages，移除自定义域名配置</p>
+<p>✦ 删除仓库根目录的 <code>CNAME</code> 文件</p>
+<p>✦ 决定是归档仓库（Archive）还是删除仓库（Delete）</p>
+<p>✦ 建议：代码有参考价值就归档，否则直接删除</p>
+<p>⚡ 5. Supabase — 暂停或删除项目，避免持续计费</p>
+<p>优先级：🟠 高 — 数据库不会因为没人用就停止计费。</p>
+<p>Supabase 的免费计划有项目数量限制。废弃项目如果一直挂着，会占用你的免费额度。如果你用的是付费计划，后端服务会持续计费——你可能会看到账单上莫名其妙多了几十美元。</p>
+<p><strong>✅ 建议：</strong>如果还想保留数据以备后用，先导出数据库，再暂停（Pause）项目。如果确定不需要了，直接删除。</p>
+<p>📊 6 &amp; 7. Google Search Console + Google Analytics</p>
+<p>优先级：🔵 中 — 不清理不会扣钱，但会造成管理混乱。</p>
+<p><strong>GSC（Google Search Console）：</strong>移除站点资源。域名过期后，如果有人重新注册并验证了所有权，他们就能看到你留下的历史搜索数据和索引信息。虽然这通常不是重大安全风险，但出于数据卫生考虑，应该清理。</p>
+<p><strong>GA（Google Analytics）：</strong>删除或归档对应的数据流（Data Stream）。堆积的僵尸属性会让你的 GA 控制台一团糟，找个真正在用的数据流都要翻半天。</p>
+<p>🔍 8. Ahrefs.app — 移除项目监控</p>
+<p>优先级：🔵 中 — 直接影响你的工具使用效率。</p>
+<p>Ahrefs 的项目监控有数量上限。一个死掉的域名还占着坑位，等于浪费你的 SEO 监控配额。而且，如果域名被人重新注册并做了一些「不可描述」的内容，你的 Ahrefs 报告里会突然多出一些非常尴尬的数据。</p>
+<p>💾 9. 本地代码 — 决定是否保留，至少保留一份备份</p>
+<p>优先级：🟢 低但重要 — 代码是你最有价值的资产。</p>
+<p>域名可以不要，项目可以放弃，但代码里沉淀的经验和逻辑不该随便丢。你永远不知道什么时候会想回来看看「当时那个功能是怎么实现的」。</p>
+<p><strong>✅ 建议：</strong>至少在本地或私有 Git 仓库保留一份完整备份。如果代码对其他开发者有帮助，考虑归档为公开仓库。</p>
+<p>🔗 10. 外链资源 — 清理指向过期域名的外链</p>
+<p>优先级：🟠 高 — 这是最容易被遗忘的一项。</p>
+<p>你可能在其他还在运营的项目中，添加了指向这个过期域名的链接——比如博客文章里的引用、README 里的演示链接、个人主页上的项目展示。如果域名被人接管，你正在运营的网站就成了帮恶意网站导流的帮凶。</p>
+<p><strong>⚠️ 特别提醒：</strong>搜索一下你所有项目的代码和文档，全局查找过期域名，把所有引用替换或删除。</p>
+<p>✦ ✦ ✦</p>
+<p>三 域名过期的完整生命周期（知己知彼）</p>
+<p>了解域名过期后会发生什么，能帮你判断「还来得及挽救吗」以及「什么时候必须开始善后」。</p>
+<p>到期当天<br />
+暂停解析，72 小时内未续费，DNS 会被指向广告停放页面</p>
+<p>第 1-30 天（续费宽限期）<br />
+可以按原价续费恢复，系统自动恢复 DNS，最佳挽救窗口</p>
+<p>第 31-60 天（赎回期）<br />
+域名无法管理，需要支付高额赎回费（.com 国际域名约 500-2200 元，CN 域名 500-1500 元）</p>
+<p>第 61-65 天（删除期）<br />
+域名进入 PendingDelete 状态，无法续费、无法赎回，约 5 天后彻底删除</p>
+<p>第 65 天以后<br />
+域名重新开放注册，任何人都可以抢注</p>
+<p><strong>⚠️ 注意：</strong>不同后缀和注册商的时间节点可能有差异。CN 域名过期后约 45 天就会被删除，比国际域名更快。具体以你的注册商通知为准。</p>
+<p>"In the digital world, what's forgotten isn't always gone."</p>
+<p>「在数字世界里，被遗忘的东西并不会真的消失。」</p>
+<p>✦ ✦ ✦</p>
+<p>四 进阶防护：聪明的开发者这样做</p>
+<p>🛡️ 1. 防御性续费（Defensive Registration）</p>
+<p>如果这个域名曾经有一定流量或品牌价值，即使不再使用也建议多续费 1-2 年，防止被人恶意抢注后用于钓鱼或 SEO 污染。域名续费一年也就几十块钱，远比事后处理的成本低。</p>
+<p>📋 2. 建立域名资产清单</p>
+<p>用一个简单的表格记录你所有域名及其关联的服务：注册商、到期时间、绑定的 Vercel/GitHub/Cloudflare 项目、使用的 Supabase 实例等。每季度检查一次。</p>
+<p>⏰ 3. 提前降低 TTL</p>
+<p>如果你已经决定要放弃一个域名，在到期前 1 周把 DNS 记录的 TTL 降到最低。这样到期后，全球的 DNS 缓存能更快过期，减少残留流量被利用的时间窗口。</p>
+<p>🔍 4. 检查 SPF/DKIM/DMARC 记录</p>
+<p>如果你的过期域名曾用于发送邮件，确保移除所有邮件认证记录。攻击者接管域名后，可以利用残留的 SPF 记录通过邮件认证发送钓鱼邮件——而且这些邮件看起来完全「合法」。</p>
+<p>"Domain expiration should not be treated like pulling the plug. It's a multi-step decommission process."</p>
+<p>「域名过期不该被当作简单的拔插头。它是一个需要多步骤执行的退役流程。」</p>
+<p>✦ ✦ ✦</p>
+<p>五 SOP Checklist：域名过期资源清理检查清单</p>
+<p>每次域名过期时，打开这份清单，逐项打钩，确保不遗漏任何一项：</p>
+<p>🔴 高优先级（安全+费用相关）</p>
+<p>☐ <strong>Cloudflare</strong> — 删除站点，清理所有 DNS 记录（A、CNAME、MX、TXT）</p>
+<p>☐ <strong>Cloudflare R2</strong> — 导出需要的资源，清空并删除存储桶</p>
+<p>☐ <strong>Vercel</strong> — 解绑自定义域名，删除对应项目</p>
+<p>☐ <strong>GitHub</strong> — 移除 Pages 自定义域名配置，删除 CNAME 文件，归档/删除仓库</p>
+<p>☐ <strong>Supabase</strong> — 导出数据库（如需要），暂停或删除项目</p>
+<p>☐ <strong>外链资源</strong> — 全局搜索所有项目代码/文档，清理指向该域名的链接</p>
+<p>🟠 中优先级（管理效率相关）</p>
+<p>☐ <strong>GSC（Google Search Console）</strong> — 移除站点资源</p>
+<p>☐ <strong>GA（Google Analytics）</strong> — 删除或归档对应数据流</p>
+<p>☐ <strong>Ahrefs.app</strong> — 移除项目监控，释放配额</p>
+<p>🟢 低优先级但别忘了</p>
+<p>☐ <strong>本地代码</strong> — 至少保留一份完整备份（本地或私有仓库）</p>
+<p>☐ <strong>邮件相关</strong> — 如域名曾用于邮件，检查 SPF/DKIM/DMARC 记录是否已清除</p>
+<p>☐ <strong>域名备案</strong> — 如果是国内域名，记得注销工信部 ICP 备案</p>
+<p>☐ <strong>SSL 证书</strong> — 检查是否有未过期的 SSL 证书需要吊销</p>
+<p>🟣 进阶防护项（推荐）</p>
+<p>☐ <strong>防御性续费</strong> — 评估是否需要多续费 1-2 年防止恶意抢注</p>
+<p>☐ <strong>域名资产清单</strong> — 更新你的域名管理表格</p>
+<p>☐ <strong>降低 TTL</strong> — 到期前提前降低 DNS TTL 值</p>
+<p>☐ <strong>通知团队</strong> — 如果是团队项目，通知相关成员域名即将过期</p>
+<p>✦ ✦ ✦</p>
+<p>六 写在最后</p>
+<p>作为独立开发者，我们经常在「创建」的兴奋中冲锋陷阵，却很少给「善后」留出足够的时间和精力。</p>
+<p>一个域名的生命周期，不是从注册开始、到过期就结束的。它的残留配置就像退租后忘在房间里的钥匙——你以为无所谓，但下一个住客可能用它打开了你不想让人进的门。</p>
+<p>"Ship fast, but decommission carefully."</p>
+<p>「快速上线，谨慎退场。」</p>
+<p>下次当你看到「Your domain has expired」的邮件时，别只是点个「我知道了」然后关掉——打开这份 Checklist，花半小时把数字后事料理干净。</p>
+<p>你的未来自己会感谢现在的你。</p>
+<p>💬 你踩过哪些域名过期的坑？</p>
+<p>欢迎在评论区分享你的经历和教训，让更多开发者避坑！</p>
+<p><strong>📌 声明：</strong>本文所有信息均来自公开互联网资源，仅供参考和学习使用。不同注册商和域名后缀的具体政策可能有差异，请以你的注册商官方通知为准。本文不构成任何法律或安全建议。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>ICANN - 过期域名删除政策（EDDP）</p>
+</li>
+<li>
+<p>Palo Alto Networks Unit 42 - Dangling Domains 研究报告</p>
+</li>
+<li>
+<p>F5 Labs - The Dangers of DNS Hijacking</p>
+</li>
+<li>
+<p>GitHub 官方文档 - Custom Domain &amp; GitHub Pages 安全指南</p>
+</li>
+<li>
+<p>Microsoft Azure - Prevent Subdomain Takeovers 安全文档</p>
+</li>
+<li>
+<p>Proofpoint - Dangling DNS: Mitigating Impersonation Risks</p>
+</li>
+<li>
+<p>Spamhaus - Dangling DNS and the Dangers of Subdomain Hijacking</p>
+</li>
+<li>
+<p>安全内参 - 针对域名历史信誉的潜在滥用分析</p>
+</li>
+<li>
+<p>知乎/CSDN - 域名过期流程与赎回期详解</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://www.icann.org/resources/pages/eddp-2017-01-18-zh</p>
+</li>
+<li>
+<p>https://unit42.paloaltonetworks.com/dangling-domains/</p>
+</li>
+<li>
+<p>https://www.f5.com/labs/articles/the-dangers-of-dns-hijacking</p>
+</li>
+<li>
+<p>https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site</p>
+</li>
+<li>
+<p>https://learn.microsoft.com/en-us/azure/security/fundamentals/subdomain-takeover</p>
+</li>
+<li>
+<p>https://www.proofpoint.com/us/blog/email-and-cloud-threats/dangling-dns-mitigating-impersonation-risk</p>
+</li>
+<li>
+<p>https://www.spamhaus.org/resource-hub/dns/dangling-dns-and-the-dangers-of-subdomain-hijacking/</p>
+</li>
+<li>
+<p>https://www.secrss.com/articles/42729</p>
+</li>
+<li>
+<p>https://zhuanlan.zhihu.com/p/646854584</p>
+</li>
+<li>
+<p>https://www.paloaltonetworks.com/cyberpedia/what-is-a-dangling-dns</p>
+</li>
+<li>
+<p>https://www.namesilo.com/blog/en/domain-lifecycle/expired-domains-dns-security-risks</p>
+</li>
+<li>
+<p>https://dnsmadeeasy.com/resources/dangling-dns-records-and-the-risk-of-domain-hijacking</p>
+</li>
+<li>
+<p>https://dmarcadvisor.com/dns-dangling/</p>
+</li>
+<li>
+<p>https://go2itgroup.com/expired-domains-and-data-breaches/</p>
+</li>
+<li>
+<p>https://www.cnblogs.com/ymwang/p/8520931.html</p>
+</li>
+<li>
+<p>https://blog.csdn.net/llnara/article/details/75316384</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-19__published-1000002876-01__untitled" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-18__published-2650966383-01__coupang-400-79.html">← Coupang创始人金范锡김범석：从哈佛辍学生到&quot;韩国贝佐斯&quot;市值400亿美元【百位人物（79）】</a><a href="s23-2026-02-19__published-2650966391-01__jumiajeremy-hodara-96-86.html" style="text-align:right">Jumia创始人Jeremy Hodara 非洲首家独角兽 · 纽交所敲钟 · 股价暴跌96% · 【百位人物（86）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

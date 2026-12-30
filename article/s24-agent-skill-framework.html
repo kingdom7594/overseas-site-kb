@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>从 0 到 1 构建一个复杂 Agent Skill？一张表就够了 · 网站出海知识库</title>
+<meta name="description" content="Post Container 最近写了个几个复杂 Agent Skill，还在细细打磨中，除了 SEO Audit Agent Skill">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>从 0 到 1 构建一个复杂 Agent Skill？一张表就够了</h1>
+
+<div class="meta"><time>2026-06-25</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">服务器</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 最近写了个几个复杂 Agent Skill，还在细细打磨中，除了 SEO Audit Agent Skill</p></div>
+<div class="box"><h2>要点</h2><ul><li>SKILL.md 告诉模型什么时候用、按什么步骤走</li><li>scripts/ 模型搞不定的，交给脚本</li><li>references/ + assets/ 稳定参考 + 静态资源，用到才加载</li><li>SQL 查询模板</li><li>API 接口文档</li><li>指标计算公式</li><li>品牌规范（颜色值、字体、logo 规格）</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>最近写了个几个复杂 Agent Skill，还在细细打磨中，除了 SEO Audit Agent Skill</p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://github.com/JeffLi1993/seo-audit-skill">github.com/JeffLi1993/seo-audit-skill</a> 已经开源。其他还在 v0.1 版本打磨中</p>
+<p>但其实搞 Agent Skill 真没那么玄乎。拆开来看就三层：</p>
+<ul>
+<li><strong>SKILL.md</strong> 告诉模型什么时候用、按什么步骤走</li>
+<li><strong>scripts/</strong> 模型搞不定的，交给脚本</li>
+<li><strong>references/ + assets/</strong> 稳定参考 + 静态资源，用到才加载</li>
+</ul>
+<p>简单任务一个 SKILL.md 搞定，有时候也不需要 Agent Skill，<strong>不要为了 Skill 而 Skill。</strong></p>
+<p>但复杂任务呢？比如让 AI 自动生成一份洞察月报：数据库字段要对、图表 logo 色号不能错、结论要站得住。你光靠 Markdown 指令去控，控不住的。模型会编数据、搞错格式、画出来的图表颜色跟品牌色差十万八千里。</p>
+<p>重点不是写更多指令。重点就一个：<strong>你哪些步骤让模型上，哪些步骤用脚本锁死。</strong></p>
+<h3>一、模型 vs 脚本：什么时候让谁上</h3>
+<p>先记住两句话：</p>
+<p><strong>模型擅长的</strong>：理解自然语言、归纳总结、写通顺的文字、判断异常、应对边界情况。</p>
+<p><strong>模型搞不定的</strong>：精确计算、格式一致性、公司品牌规范、结构化数据查询、图表样式。这些模型会<strong>幻觉。</strong>它猜一个觉得合理的答案，但那个答案不对。</p>
+<p>| 场景 | 模型做 | 脚本做 |<br />
+| 写一段报告分析文字 | ✅ 能做，而且做得不错 | 没必要 |<br />
+| 从数据库拉上个月销售数据 | ❌ 可能编数据、编字段名 | ✅ 一行 SQL，100% 准确 |<br />
+| 生成一张带公司 logo 和品牌色的图表 | ❌ 颜色、字体、布局几乎必错 | ✅ matplotlib/ECharts 模板，次次一致 |<br />
+| 判断数据有没有异常波动 | ⚠️ 能做但不稳定 | ✅ 阈值规则，可复现 |</p>
+<p><strong>核心判断标准：</strong></p>
+<p><strong>凡是看了不满意会让你重做的东西，用脚本锁死。凡是换一种说法也行的东西，交给模型</strong></p>
+<p><strong>别老想着让模型什么都能干，真不现实</strong></p>
+<h3>二、一张表格，拆清楚</h3>
+<p>以「生成符合公司规范的月度经营分析报告」为例，拆五步。每一步标清楚：谁做、要求什么、有什么 Know-how。</p>
+<p>| 步骤 | 执行方式 | 要求 | Know-how &amp; 规则 | 产出物 |<br />
+| 1. 拉取原始数据 | 纯脚本 | 接口地址、字段名、时间范围精确到不能出错；数据量大做分页；出错得报明确错误码 | SQL/API 脚本放 scripts/ ；连接配置从环境变量读，别写死在脚本里 | 结构化数据文件 |<br />
+| 2. 指标计算与异常检测 | 模型 + 脚本 | 脚本干所有算数活——环比、同比、达成率；模型只读结果，找值得关注的波动，用自然语言解释 | 计算逻辑写死在脚本里，别让模型推公式；阈值规则放 references/thresholds.md ；模型出解读，不出原始数据 | 指标结果表 + 异常清单 |<br />
+| 3. 图表生成 | 纯脚本 | 品牌色、字体、logo 位置、图表类型全锁死；标题格式、坐标轴刻度、数据标签全固定 | 图表模板放 assets/ ；品牌规范放 references/brand-guide.md ；一张图表一个脚本，方便单独调 | PNG/SVG |<br />
+| 4. 报告撰写与排版 | 模型 + 脚本 | 模型写文字——语气、结构、结论；脚本套模板、插图表、统一格式 | 报告模板放 assets/report-template.docx ；写作规范放 references/writing-guide.md ； 脚本管渲染，不管内容 | 完整报告 |<br />
+| 5. 质量审核 | 纯模型 | 通读报告，检查数字是否前后一致、图表和文字对不对应、有没有空白或格式错乱、结论能不能站住 | 检查清单放 references/qc-checklist.md ，逐项核对；发现问题标到审核记录里，别改报告源文件 | 审核记录 + 修订建议 |</p>
+<p>你就是个蒸馏员：</p>
+<h3>三、第五步为什么全交给模型</h3>
+<p>这一步别搞脚本。模型的强项就是读东西、挑毛病。</p>
+<p>让它通读脚本产出的报告，对着检查清单一条一条过。这恰好是脚本干不了的事。脚本能检查格式，但检查不出：你这个结论跟前面第三页的数据对不上。</p>
+<h3>四、references/ 放什么</h3>
+<p>记住一个原则：<strong>稳定、不太变、复杂到模型做参考才能做对的东西</strong></p>
+<p>全塞 <code>references/</code>：</p>
+<ul>
+<li>SQL 查询模板</li>
+<li>API 接口文档</li>
+<li>指标计算公式</li>
+<li>品牌规范（颜色值、字体、logo 规格）</li>
+<li>写作规范（报告结构、每段要求、不能说的话题）</li>
+<li>质量检查清单</li>
+<li>常见错误及修正</li>
+<li>等等</li>
+</ul>
+<p>模型不是一次性全加载，用到才读。</p>
+<p>所以 <strong>SKILL.md 里必须写清楚触发条件</strong>。</p>
+<p>比如当需要判断异常阈值时，读 <code>references/thresholds.md</code>。</p>
+<p><strong>别甩一句 see references for details，那等于没写</strong></p>
+<h3>五、小结</h3>
+<p>别闷头往 SKILL.md 堆 Markdown。</p>
+<p>复杂 Agent Skill 的核心就一件事：拆<strong>步骤，然后给每一步分配合适的执行者。</strong></p>
+<ul>
+<li>模型干推理和表达</li>
+<li>脚本干计算和渲染</li>
+<li>references 存规则和模板</li>
+</ul>
+<p>一张表格说清楚。表有了，写 SKILL.md 和脚本都只是执行。</p>
+<p>最后把这个表格，告诉 CodeX 或 CC 按照</p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://agentskills.io/">agentskills.io</a> 官方 Skill 标准从 0 到 1 创建这个 Skill 即可。</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/hello-world/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/technical-seo-checklist-10-cases/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E6%A8%A1%E5%9E%8B-vs-%E8%84%9A%E6%9C%AC%EF%BC%9A%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E8%AE%A9%E8%B0%81%E4%B8%8A">一、模型 vs 脚本：什么时候让谁上</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E4%B8%80%E5%BC%A0%E8%A1%A8%E6%A0%BC%EF%BC%8C%E6%8B%86%E6%B8%85%E6%A5%9A">二、一张表格，拆清楚</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E7%AC%AC%E4%BA%94%E6%AD%A5%E4%B8%BA%E4%BB%80%E4%B9%88%E5%85%A8%E4%BA%A4%E7%BB%99%E6%A8%A1%E5%9E%8B">三、第五步为什么全交给模型</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81references-%E6%94%BE%E4%BB%80%E4%B9%88">四、references/ 放什么</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81%E5%B0%8F%E7%BB%93">五、小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/agent-skill-framework/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s4-2247502491.html">← 创业者必读——如何拿下你的前10个客户？</a><a href="s23-best-ways-to-use-obsidian-and-claude-as-ai-memory.html" style="text-align:right">把 Obsidian 和 Claude 当作 AI 记忆的最佳方式 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

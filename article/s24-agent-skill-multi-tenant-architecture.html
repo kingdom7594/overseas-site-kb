@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Agent Skill 写完就过时了咋办？这套多租户架构说清楚了 · 网站出海知识库</title>
+<meta name="description" content="Post Container 有天晚上，我在想一个事情：现在开源 Agent Skills 有 2,330,640 个，以后只会更多。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Agent Skill 写完就过时了咋办？这套多租户架构说清楚了</h1>
+
+<div class="meta"><time>2026-07-23</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/data.html">数据分析</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">Google Ads</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 有天晚上，我在想一个事情：现在开源 Agent Skills 有 2,330,640 个，以后只会更多。</p></div>
+<div class="box"><h2>要点</h2><ul><li>通用能力统一升级，所有租户共享收益</li><li>租户业务逻辑独立演进，适配不同业务场景</li><li>基于真实业务反馈持续优化 Agent 能力</li><li>通用任务执行流程</li><li>基础推理能力</li><li>工具调用能力</li><li>通用策略框架</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>有天晚上，我在想一个事情：现在开源 Agent Skills 有 <strong>2,330,640</strong> 个，以后只会更多。这么多 Skills，多少会过时？多少会死去，成为历史的尘埃！</p>
+<p>为啥要有 Agent Skills？大家都明白：Agent Skill 的本质，是<strong>动手能力。好的 Skills，目的是让 Agent 更好地做对事。</strong>基础模型负责理解，Skill 负责执行——二者缺一不可。</p>
+<p>顺着这个思路，我觉得未来 Agent 应用可以这样设计。</p>
+<h3>一、方案概述</h3>
+<p>本方案设计一种可持续进化的多租户 Agent 应用架构。</p>
+<p>核心思想：</p>
+<p><strong>Agent 应用 = Shared Core Agent Skill + Tenant Wrapper Skill + Tenant Context + Feedback Loop</strong></p>
+<p>通过共享通用能力与租户业务能力分层，实现：</p>
+<ul>
+<li><strong>通用能力统一升级，所有租户共享收益</strong></li>
+<li><strong>租户业务逻辑独立演进，适配不同业务场景</strong></li>
+<li><strong>基于真实业务反馈持续优化 Agent 能力</strong></li>
+</ul>
+<p><em>图：四层堆叠 - 共享核心能力在底，租户业务、上下文、反馈闭环依次向上搭建</em></p>
+<h3>二、整体架构</h3>
+<h4>1. Shared Core Agent Skill（共享核心能力层）</h4>
+<p>负责沉淀跨业务通用能力，包括：</p>
+<ul>
+<li>通用任务执行流程</li>
+<li>基础推理能力</li>
+<li>工具调用能力</li>
+<li>通用策略框架</li>
+<li>质量评估机制</li>
+<li>Agent Workflow</li>
+</ul>
+<p>例如：</p>
+<p>Ads Agent：</p>
+<ul>
+<li>用户与市场分析</li>
+<li>投放策略生成</li>
+<li>效果分析</li>
+<li>数据归因</li>
+<li>优化建议</li>
+</ul>
+<p>SEO Agent：</p>
+<ul>
+<li>搜索意图分析</li>
+<li>内容策略生成</li>
+<li>SEO 质量评估</li>
+<li>内容优化流程</li>
+</ul>
+<p>Shared Core Agent Skill 由平台统一维护，通过 Evaluation 验证后进行版本升级。Agent Skill 升级流程大概如下：</p>
+<p>→ 收到能力优化<br />
+→ Offline Evaluation<br />
+→ 小流量验证<br />
+→ 正式发布<br />
+→ 所有租户 Agent 获取升级能力</p>
+<h3>三、Tenant Wrapper Skill（租户业务能力层）</h3>
+<p>每个租户拥有自己的业务 Wrapper Skill。</p>
+<p>Wrapper Skill 基于 Shared Core Agent Skill 扩展业务逻辑，包括：</p>
+<ul>
+<li>行业规则</li>
+<li>业务目标</li>
+<li>执行策略</li>
+<li>优化偏好</li>
+<li>决策规则</li>
+</ul>
+<p>Wrapper Skill 会根据租户自身反馈持续优化。</p>
+<p>例如 Ads Agent：</p>
+<p>客户 A：</p>
+<ul>
+<li>更关注 ROAS</li>
+<li>偏好高转化素材</li>
+<li>特定受众策略</li>
+</ul>
+<p>客户 B：</p>
+<ul>
+<li>更关注品牌曝光</li>
+<li>偏好长期增长</li>
+<li>不同预算策略</li>
+</ul>
+<p><strong>不同租户拥有独立业务演进路径，不互相影响。</strong></p>
+<p><em>图：同一个 Core，客户 A 套 ROAS 外壳，客户 B 套品牌曝光外壳，各自演进。</em></p>
+<h3>四、Tenant Context &amp; Private Data（租户业务上下文层）</h3>
+<p>每个租户拥有独立业务资产：</p>
+<ul>
+<li>产品信息</li>
+<li>用户画像</li>
+<li>历史数据</li>
+<li>业务目标</li>
+<li>配置规则</li>
+<li>品牌偏好</li>
+<li>长期记忆</li>
+</ul>
+<p>这些数据用于驱动 Agent 生成符合业务需求的决策。</p>
+<h3>五、Feedback Loop（持续学习闭环）</h3>
+<p>Agent 执行过程中持续收集反馈：</p>
+<p>数据来源：</p>
+<ul>
+<li>业务指标</li>
+<li>用户行为</li>
+<li>执行结果</li>
+<li>人工修改</li>
+<li>转化数据</li>
+</ul>
+<p>反馈作用：</p>
+<h4>租户级优化</h4>
+<p>影响当前租户：</p>
+<ul>
+<li>策略调整</li>
+<li>参数优化</li>
+<li>Workflow 调整</li>
+<li>业务规则更新</li>
+</ul>
+<h4>通用能力优化</h4>
+<p>当多个租户出现共性需求：</p>
+<ul>
+<li>提交候选能力升级</li>
+<li>进入 Evaluation</li>
+<li>验证有效性</li>
+<li>升级 Shared Core Agent Skill</li>
+</ul>
+<p><strong>升级后，所有租户获得能力提升。</strong></p>
+<p><em>图：反馈像水流回流，一路浇灌租户策略，一路汇入核心能力池，形成闭环。</em></p>
+<h3>六、核心价值</h3>
+<h4>1. 能力复用</h4>
+<p><strong>一次建设 Shared Core Agent Skill，多租户共享。</strong></p>
+<h4>2. 业务适配</h4>
+<p><strong>每个租户通过 Wrapper Skill 实现业务定制。</strong></p>
+<h4>3. 持续进化</h4>
+<p><strong>租户反馈推动业务能力升级，共性经验沉淀到通用能力层。</strong></p>
+<h4>4. 规模化扩展</h4>
+<p><strong>新增业务场景时，只需要创建新的 Tenant Wrapper Skill，无需重新开发完整 Agent。</strong></p>
+<h3>七、核心公式</h3>
+<p>Agent 应用</p>
+<p>= Shared Core Agent Skill</p>
+<ul>
+<li>
+<p>Tenant Wrapper Skill（业务逻辑与反馈学习）</p>
+</li>
+<li>
+<p>Tenant Context（业务数据、配置、记忆）</p>
+</li>
+<li>
+<p>Feedback Loop（持续优化）</p>
+</li>
+</ul>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/geo-fanout-rank/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/long-blog-to-viral-social-posts-agent-skill/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E6%96%B9%E6%A1%88%E6%A6%82%E8%BF%B0">一、方案概述</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84">二、整体架构</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-Shared-Core-Agent-Skill%EF%BC%88%E5%85%B1%E4%BA%AB%E6%A0%B8%E5%BF%83%E8%83%BD%E5%8A%9B%E5%B1%82%EF%BC%89">1. Shared Core Agent Skill（共享核心能力层）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81Tenant-Wrapper-Skill%EF%BC%88%E7%A7%9F%E6%88%B7%E4%B8%9A%E5%8A%A1%E8%83%BD%E5%8A%9B%E5%B1%82%EF%BC%89">三、Tenant Wrapper Skill（租户业务能力层）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81Tenant-Context-Private-Data%EF%BC%88%E7%A7%9F%E6%88%B7%E4%B8%9A%E5%8A%A1%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B1%82%EF%BC%89">四、Tenant Context &amp; Private Data（租户业务上下文层）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81Feedback-Loop%EF%BC%88%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0%E9%97%AD%E7%8E%AF%EF%BC%89">五、Feedback Loop（持续学习闭环）</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%A7%9F%E6%88%B7%E7%BA%A7%E4%BC%98%E5%8C%96">租户级优化</a> - <a target="_blank" rel="noopener noreferrer" href="#%E9%80%9A%E7%94%A8%E8%83%BD%E5%8A%9B%E4%BC%98%E5%8C%96">通用能力优化</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AD%E3%80%81%E6%A0%B8%E5%BF%83%E4%BB%B7%E5%80%BC">六、核心价值</a>  - <a target="_blank" rel="noopener noreferrer" href="#1-%E8%83%BD%E5%8A%9B%E5%A4%8D%E7%94%A8">1. 能力复用</a> - <a target="_blank" rel="noopener noreferrer" href="#2-%E4%B8%9A%E5%8A%A1%E9%80%82%E9%85%8D">2. 业务适配</a> - <a target="_blank" rel="noopener noreferrer" href="#3-%E6%8C%81%E7%BB%AD%E8%BF%9B%E5%8C%96">3. 持续进化</a> - <a target="_blank" rel="noopener noreferrer" href="#4-%E8%A7%84%E6%A8%A1%E5%8C%96%E6%89%A9%E5%B1%95">4. 规模化扩展</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%83%E3%80%81%E6%A0%B8%E5%BF%83%E5%85%AC%E5%BC%8F">七、核心公式</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://bysocket.com/agent-skill-multi-tenant-architecture/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-what-5-000-winning-meta-ads-taught-us-about-selling-coaching-online.html">← 5000 条爆款 Meta 广告教会我们如何在线卖咨询课</a><a href="s23-a-field-guide-for-computational-thinking.html" style="text-align:right">计算思维实战指南 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

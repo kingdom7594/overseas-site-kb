@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第983天——notes of eloquent javascript||introduction · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-03T23:58:58+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/backlink.html">外链</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第983天——notes of eloquent javascript||introduction</h1>
+
+<div class="meta"><time>2017-03-03</time><span>·</span><a href="../topic/backlink.html">外链</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">外链</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-03-03T23:58:58+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>Getting computers to do what you want them to do.</li><li>Two ways of bridging the communication gap between us, and computers.</li><li>Hyperlink:<a href="http://eloquentjavascript.net/" target="_blank" rel="noopener noreferrer">http://eloquentjavascript.net/</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-03-03T23:58:58+08:00</p>
+<p>It is up to you to make the necessary effort.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/CBAcJb6JHR8eZSV3TDmmhA">原文链接 / Source link</a></p>
+<p>This is what I edit while reading the book slowly, namely it is the shorter one, hoping in this way you could save some time.</p>
+<p>《Eloquent JavaScript》</p>
+<p>Written by Marijn Haverbeke.</p>
+<p>Hyperlink:http://eloquentjavascript.net/</p>
+<p><strong>Introduction</strong></p>
+<ul>
+<li>Getting computers to do what you want them to do.</li>
+<li>Two ways of bridging the communication gap between us, and computers.</li>
+</ul>
+<p>&gt; The first is to appeal to our sense of the physical world and build interfaces that mimic that world and allow us to manipulate shapes on a screen with our fingers. The second , is teaching the machine a language.</p>
+<p><strong>It is up to you to make the necessary effort.</strong></p>
+<p>&gt; do not jump to any conclusions about your own capabilities. just need to keep at it Take a break reread some material, always make sure you read and understand the example programs and exercises.</p>
+<p>Learning is hard work, but everything you learn is yours and will make subsequent learning easier.</p>
+<p><strong>CODE</strong></p>
+<p>Programs looked something like this:</p>
+<p>&gt; <code>00110001 00000000 00000000 00110001 00000001 00000001 00110011     00000001 00000010 01010001 00001011 00000010 00100010 00000010     00001000 01000011 00000001 00000000 01000001 00000001 00000001     00010000 00000010 00000000 01100010 00000000 00000000</code></p>
+<p>That is a program to add the numbers from 1 to 10 together and print out the result: 1 + 2 + ... + 10 = 55.</p>
+<p>Each line of the previous program contains a single instruction. It could be written in English like this:</p>
+<p>&gt; Store the number 0 in memory location 0. Store the number 1 in memory location 1. Store the value of memory location 1 in memory location 2. Subtract the number 11 from the value in memory location 2. If the value in memory location 2 is the number 0,  continue with instruction9 Add the value of memory location 1 to memory location 0. Add the number 1 to the value of memory location 1. Continue with instruction 3.</p>
+<p>It might help to use names instead of numbers for the instructions and memory locations.</p>
+<p>&gt; Set “total” to 0. Set “count” to 1. loop Set “compare” to “count”. Subtract 11 from “compare”. If “compare” is zero, continue at end. Add “count” to “total”. Add 1 to “count”. Continue at loop. end Output “total”.</p>
+<p>Here is the same program in JavaScript:</p>
+<p>&gt; var total = 0, count = 1; while (count &lt;= 10) { total += count; count += 1; } console.log(total); // → 55</p>
+<p><strong>What is JavaScript?</strong></p>
+<p>JavaScript was introduced in 1995 as a way to add programs to web pages in the Netscape Navigator browser.</p>
+<p>It is important to note that JavaScript has almost nothing to do with the programming language named Java. The similar name was inspired by marketing considerations, rather than good judgment. When JavaScript was being introduced, the Java language was being heavily marketed and was gaining popularity.</p>
+<p>JavaScript is ridiculously liberal in what it allows. The idea behind this design was that it would make programming in JavaScript easier for beginners. In actuality, it mostly makes finding problems in your programs harder because the system will not point them out to you.</p>
+<p>Code is the text that makes up programs.In my experience, reading code and writing code are indispensable parts of learning to program, so try to <strong>not just glance</strong>over the examples.<strong>Read them attentively</strong> and understand them. Don’t assume you understand them until you’ve actually written a working solution.</p>
+<p>The sandbox on the website provides links to Zip files containing all of the scripts and data files necessary to run the code for a given chapter.</p>
+<p>Hyyperlink of sandbox:http://eloquentjavascript.net/code/</p>
+<p><strong>Overview of this book</strong></p>
+<p>This book contains roughly three parts.</p>
+<p>&gt; The first 11 chapters discuss the JavaScript language itself. The next eight chapters are about web browsers and the way JavaScript is used to program them. Finally, two chapters are devoted to Node.js, another environment to program JavaScript in.</p>
+<p>Good luck!</p>
+<p>And Morning Reading can not be uploaded here. So today there is not one.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/03/2017-03-03__published-1000000145-01__983notes-of-eloquent-javascript-introduction" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 外链</h2><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-6-steps-to-get-free-gov-backlinks-and-rank-in-ai-with-claude.html"><span>用 Claude 获取免费 .gov 外链并冲击 AI 排名的 6 步</span><time>2026-12-30</time></a><a class="rel" href="s23-8-seo-link-building-tactics-automated-with-claude.html"><span>用 Claude 自动化的 8 个 SEO 外链建设策略</span><time>2026-12-30</time></a><a class="rel" href="s23-Frevvo--346.html"><span>Frevvo 增长拆解：346%流量增长背后的链接建设策略深度剖析</span><time>2026-12-30</time></a><a class="rel" href="s23-how-i-got-43-high-quality-backlinks-in-4-weeks-to-boost-my-seo-step-by-step.html"><span>我如何在 4 周获得 43 条高质量外链提升 SEO（逐步）</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-03-02__published-1000000144-01__984.html">← 千天计划之第984天——进阶</a><a href="s23-2017-03-04__published-1000000146-01__982.html" style="text-align:right">千天计划之第982天——四个变量名笔记 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

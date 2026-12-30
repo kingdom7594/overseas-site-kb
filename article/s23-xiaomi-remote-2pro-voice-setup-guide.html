@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>小米蓝牙语音遥控器 2 Pro（99 元）小白一键化配置教程：SayAll + 豆包输入法 + Orca 全按键实战 · 网站出海知识库</title>
+<meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 01 / 100 篇（99 元小米蓝牙语音遥控器当 AI 语音手柄）查看专栏总目录 →AI 效率装备 · 保姆级小白一键化教程 · 99 元神级外设">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>小米蓝牙语音遥控器 2 Pro（99 元）小白一键化配置教程：SayAll + 豆包输入法 + Orca 全按键实战</h1>
+
+<div class="meta"><time>2026-12-15</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>📚 所属专栏：《我用 AI 做的 100 件事》 · 第 01 / 100 篇（99 元小米蓝牙语音遥控器当 AI 语音手柄）查看专栏总目录 →AI 效率装备 · 保姆级小白一键化教程 · 99 元神级外设</p></div>
+<div class="box"><h2>要点</h2><ul><li>最省心日常解法（50 秒分段法）：每口述到 50–55 秒自然停顿松一下语音键，文字瞬间上屏后再接着按继续说，两段无缝衔接；</li><li>进阶防丢兜底（本机实装）：用 Hammerspoon 监听 SayAll 日志，录音时屏幕右上角实时计时；一旦发生切屏/失焦打断，自动从 SayAll 本地留存的 original.m4a 音频里用本地离线 ASR（SenseVoiceSm…</li><li>超长口述解法：在桌前需要连续讲 3–10 分钟时，按 ⌃⌥⌘ I 一键切到 MacBook Pro 内置麦克风（或直接长按键盘 Fn 用电脑麦），彻底绕开 60 秒芯片限制。</li><li>若之前连过小米电视/盒子，先断电或取消电视端蓝牙配对防止抢连；</li><li>同时长按遥控器 「主页键（房子）」+「菜单键（三条杠）」 3–10 秒至指示灯快闪；</li><li>打开 Mac「系统设置 → 蓝牙」（Windows 为蓝牙添加设备），连接 小米蓝牙语音遥控器 / Xiaomi Bluetooth Remote。</li><li>去 <a href="https://sayall.app" target="_blank" rel="noopener noreferrer">https://sayall.app</a> 下载安装并授予「辅助功能」和「麦克风/输入监控」权限；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>📚 所属专栏：<strong>《我用 AI 做的 100 件事》</strong> · 第 01 / 100 篇（99 元小米蓝牙语音遥控器当 AI 语音手柄）<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">查看专栏总目录 →</a>AI 效率装备 · 保姆级小白一键化教程 · 99 元神级外设</p>
+<p>📋 多平台版式一键复制公众号内联样式 · X 长文 / Thread · 小红书 · 纯 Markdown<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/xiaomi-remote-2pro-voice-setup-guide.md">查看 .md 原文</a>预览</p>
+<p>99 元小米蓝牙语音遥控器 2 Pro：一只手躺着/走着指挥多窗口 AI，彻底解放键盘与脖颈。</p>
+<p>最近把<strong>小米蓝牙语音遥控器 2 Pro</strong> 安利给了身边不少做 AI 编程、出海网站、内容创作的朋友。大家最常问的其实就五个问题：去哪买不会踩雷？2 Pro、蓝牙 2 代、红外版到底差在哪？1 分钟录音硬限和远程距离怎么办？SayAll 和豆包/微信等各种输入法怎么配？以及我自己整套按键和 Orca 快捷键怎么抄作业？</p>
+<p>今天干脆把我自己本机跑了 <strong>1,770+ 次实体按键、204+ 分钟真实语音输入</strong> 的实盘配置全盘摊开，做成这篇<strong>小白一键化配置教程</strong>，10 分钟即可直接抄作业落地。</p>
+<p>小米官方商店价<strong>99 元</strong>Type-C 充电 · 蓝牙 5.4单次芯片硬上限<strong>60.0 秒</strong>50s 分段或一键切电脑麦实测远程距离<strong>10m / 5m</strong>空旷 10 米 · 靠墙 5 米本机实盘按键<strong>12 键 → 22 招</strong>短按 + 长按双层全覆盖</p>
+<h3>一、购买避坑指南：一定要在「小米官方商店」买 99 元 2 Pro</h3>
+<p><strong>核心铁律：认准「小米官方商店（小米商城 App / 官网 / 小米之家）」99 元的【小米蓝牙语音遥控器 2 Pro】（型号 RC003）！</strong><br />
+ 别在淘宝、京东第三方店乱买——第三方价格差异极大且普遍溢价（经常卖到 119–159 元），更麻烦的是把「纯红外版」「老款干电池蓝牙 2 代」「第三方山寨款」甚至「单卖遥控器外壳」混在一起，新手极难分辨。小米官方 99 元 2 Pro 参数透明，标配 <strong>内置 300mAh 锂电池 + USB-C 充电口</strong>，闭眼冲绝不踩坑。 </p>
+<h3>二、三款小米遥控器硬核对比（2 Pro vs 蓝牙 2 代 vs 红外线版）</h3>
+<p>| 对比维度 | 小米蓝牙语音遥控器 2 Pro | 小米蓝牙语音遥控器 2 代 | 小米红外线遥控器 |<br />
+| 官方参考价 | 99 元 （小米官方商店） | 约 49–69 元 | 约 19–39 元 |<br />
+| 连接协议 | 蓝牙 5.4 （360° 无死角） | 蓝牙（BLE） | 纯红外线（必须直线对准） |<br />
+| 能否连电脑 | 完美支持 Mac / Win | 支持（需确认带麦克风款） | ❌ 完全不能连电脑 |<br />
+| 供电与充电 | 内置 300mAh 锂电池 + USB-C 充电 | 2 节 7 号干电池（无充电口） | 2 节 7 号干电池 |<br />
+| 手感与特性 | 银灰磨砂 61g、支持 NFC 一触投屏 | 普通塑料，装电池偏重 | 无语音麦克风 |<br />
+| 购买建议 | 闭眼一步到位（强烈推荐） | 高频语音换电池极烦，不推荐 | ❌ 千万别买 |</p>
+<h3>三、两大硬物理限制 &amp; 我的实盘踩坑经验</h3>
+<h4>1. 硬物理限制 ①：单次录音 60 秒芯片硬锁（超 1 分钟电脑端的隐蔽坑！）</h4>
+<p>翻看我本机 <code>SayAll</code> 的真实运行日志，历史最长的 Top 10 单次蓝牙语音记录全部精确卡死在 <strong>60.076s – 60.096s</strong>——这是遥控器芯片在 60 秒整强制发送 <code>ATVV MIC_CLOSE</code> 切断蓝牙音频流的物理限制，软件改不掉。</p>
+<p><strong>⚠️ 本人实盘踩过最大的坑：</strong><br />
+ 当你在电脑上按住遥控器语音键超过 1 分钟，遥控器硬件已经悄悄断流不再往外传声，<strong>但电脑上的语音输入法（如豆包输入法）界面看起来「还在继续录音」</strong>！结果第 60 秒之后形成空录/断截，后面说的话根本没录进去，甚至切窗口失焦时把前面一整段一起丢掉。 </p>
+<ul>
+<li><strong>最省心日常解法（50 秒分段法）</strong>：每口述到 50–55 秒自然停顿松一下语音键，文字瞬间上屏后再接着按继续说，两段无缝衔接；</li>
+<li><strong>进阶防丢兜底（本机实装）</strong>：用 Hammerspoon 监听 SayAll 日志，录音时屏幕右上角实时计时；一旦发生切屏/失焦打断，自动从 SayAll 本地留存的 <code>original.m4a</code> 音频里用本地离线 ASR（SenseVoiceSmall）抢救转文字写入剪贴板，长按「音量-」直接粘贴发送；</li>
+<li><strong>超长口述解法</strong>：在桌前需要连续讲 3–10 分钟时，按 <code>⌃⌥⌘ I</code> 一键切到 <code>MacBook Pro 内置麦克风</code>（或直接长按键盘 <code>Fn</code> 用电脑麦），彻底绕开 60 秒芯片限制。</li>
+</ul>
+<h4>2. 硬物理限制 ②：有效远程距离（空旷 10 米 / 靠墙缩减到 5 米）</h4>
+<p>在无遮挡房间内稳定距离约 <strong>10 米</strong>；只要靠墙、隔门或身体背对电脑，信号立刻衰减缩减到 <strong>约 5 米</strong>。另外遥控器麦克风灵敏度低于贴嘴有线麦，不适合极轻悄悄话，保持距嘴 10–20cm 正常音量说话，且<strong>说完最后一字多按住 0.3–0.5 秒再松手</strong>，绝不吞尾字。</p>
+<h3>四、小白一键化配置全流程（3 步 10 分钟跑通）</h3>
+<h4>第 1 步：蓝牙配对电脑</h4>
+<ul>
+<li>若之前连过小米电视/盒子，先断电或取消电视端蓝牙配对防止抢连；</li>
+<li>同时长按遥控器 <strong>「主页键（房子）」+「菜单键（三条杠）」</strong> 3–10 秒至指示灯快闪；</li>
+<li>打开 Mac「系统设置 → 蓝牙」（Windows 为蓝牙添加设备），连接 <code>小米蓝牙语音遥控器 / Xiaomi Bluetooth Remote</code>。</li>
+</ul>
+<h4>第 2 步：安装核心桥接驱动 —— SayAll（最关键）</h4>
+<p>macOS 原生蓝牙只能把遥控器当方向键，读不到它的 ATVV 麦克风语音流，也不能配长短按快捷键。安装 <strong>SayAll（ sayall.app ）</strong> 后全部打通：</p>
+<ul>
+<li>去 <code>https://sayall.app</code> 下载安装并授予「辅助功能」和「麦克风/输入监控」权限；</li>
+<li>打开 Mac「系统设置 → 声音 → 输入」，选择虚拟麦克风 <code>MiRemoteV 2ch</code>；</li>
+<li><strong>直接照抄本机实盘参数</strong>：麦克风增益调至 <strong>+10 dB</strong>、语音模式设为 <strong>Fn</strong>、勾选「保留本地原始录音」和「本地转写历史」、开启「自定义按键映射」；</li>
+<li><strong>防冲突必做</strong>：去 Mac「系统设置 → 键盘」，把「按下 🌐 (Fn) 键时」改为 <strong>「不执行任何操作」</strong>，防止按语音键狂弹输入法切换框。</li>
+</ul>
+<h4>第 3 步：全主流语音输入法大盘点（豆包首选 + 微信语音 + 全家桶对比）</h4>
+<p>| 语音输入法 / 工具 | 费用 | SayAll 触发热键 | 实测优缺点与推荐场景 |<br />
+| 豆包输入法（首选） | 免费 | 长按 Fn （天生绝配） | 中英技术词混说极准、自动排版标点、响应飞快，我的主力首选 |<br />
+| 微信语音 / 微信输入法 | 免费 | 自定义快捷键 / 面板 | 上手零门槛、中文口语自然，适合轻度口述与日常沟通 |<br />
+| 闪电说 | 免费 / 会员 | 长按 Fn / Option | 专注语音写作，支持自定义专业热词词库 |<br />
+| LazyTyper | 免费 / 付费 | 自定义热键 | 开发者圈口碑好、延迟低，适合中英代码混输 |<br />
+| Typeless / Wispr Flow | 付费订阅 | 长按 Fn / Option | 英文口语智能润色极强，适合纯英文邮件与海外沟通 |<br />
+| 讯飞输入法 | 免费 | 自定义热键 | 方言识别优势大，客户端略偏重 |<br />
+| macOS 自带听写 | 系统自带 | 双击 Fn / 自定义 | 零安装可体验，但中英混说和智能标点弱于豆包 |</p>
+<h3>五、我的 12 键完整映射全景表（短按 + 长按 = 22 个高杠杆动作）</h3>
+<p>小米蓝牙语音遥控器 2 Pro 按键布局与短按/长按双层映射速查图（建议保存手机随时对照）。</p>
+<p>我的设计原则是：<strong>高频无害动作放短按，新开/清空/切换动作放长按防误触</strong>，自定义热键全部绑到 Hyper 键 <code>⌃⌥⌘</code>（Ctrl+Option+Cmd），绝不与日常软件冲突：</p>
+<p>| 实体按键 | 短按功能（高频盲操） | 长按功能（高杠杆进阶） |<br />
+| 语音键 | 按住说话（ Fn → 豆包转文字），松手上屏 | —（受芯片 60s 硬限，50s 自然分段） |<br />
+| OK 确认键 | 回车发送（ Return ） | ⌃⌥⌘ M 呼出大字快捷指令面板（24 条常用指令） |<br />
+| 返回键 | 取消 / 退出面板（ Escape ） | ⌃⌥⌘ X 一键清空当前输入框重写（带焦点保护） |<br />
+| 方向键 ← / → | 切上下一个标签页（ ⌘⇧ / ⌘⇧ ，Orca 内自动切 AI 会话） | ⌃⌥⌘ 4 / 2 直开指定工作槽位会话 |<br />
+| 方向键 ↑ / ↓ | 上下移动 / 选面板条目（ Up / Down ） | ⌃⌥⌘ 1 / 3 直开指定工作槽位会话 |<br />
+| 音量 + / - | 页面顺滑上下滚屏（ScrollAim 自动对准主内容区） | 长按音量-： ⌃⌥⌘ V 一键粘贴并回车发送（空剪贴板拦截） |<br />
+| 主页键（Home） | ⌃⌥⌘ R 一键在 Orca 新开高余量 AI 会话 | ⌃⌥⌘ O 一键把 Orca 窗口拉回最前台 |<br />
+| 菜单键（Menu） | ⌃⌥⌘ M 呼出大字快捷指令面板 | ⌃⌥⌘ D 直开 DeepSeek / Claude 终端会话 |<br />
+| TV 键 | ⌃⌥⌘ N 循环切换桌面空间 Space（不弹缩略图） | ⌃⌥⌘ C 直开 Codex 终端会话 |<br />
+| 关机键（Power） | ⌃⌥⌘ W 安全关闭当前 Orca 会话（仅 Orca 在前台生效） | —（防误触保留） |</p>
+<h3>六、我的 Orca 快捷键设置清单（直接复制即用）</h3>
+<p>如果你也在用 Orca 并行管理多个 AI 会话，直接把下面配置写入 <code>~/.orca/keybindings.json</code>，单手键盘和遥控器左右切 Tab 完美无缝配合（清空 <code>workspace.selectByIndex</code> 防止 <code>⌘1</code> 冲突）：</p>
+<pre><code>{
+  &quot;version&quot;: 1,
+  &quot;keybindings&quot;: {},
+  &quot;platforms&quot;: {
+    &quot;darwin&quot;: {
+      &quot;tab.previousAllTypes&quot;: &quot;Mod+Shift+ArrowLeft&quot;,
+      &quot;tab.nextAllTypes&quot;: &quot;Mod+Shift+ArrowRight&quot;,
+      &quot;tab.newAgent.antigravity&quot;: &quot;Mod+1&quot;,
+      &quot;tab.newAgent.codex&quot;: &quot;Mod+Slash&quot;,
+      &quot;tab.newAgent.cursor&quot;: &quot;Mod+Period&quot;,
+      &quot;tab.newAgent.grok&quot;: &quot;Mod+Comma&quot;,
+      &quot;tab.newAgent.claude&quot;: &quot;Mod+Shift+Period&quot;,
+      &quot;tab.newAgent.kimi&quot;: &quot;Mod+Shift+Comma&quot;,
+      &quot;tab.newAgent.omp&quot;: &quot;Mod+Shift+Slash&quot;,
+      &quot;app.settings&quot;: &quot;Mod+Backslash&quot;,
+      &quot;workspace.selectByIndex&quot;: []
+    }
+  }
+}
+</code></pre>
+<h3>七、小白 3 步装好 Hammerspoon 进阶助手（开箱即用精简脚本）</h3>
+<p>做到前面三步（蓝牙配对 + SayAll + 豆包输入法）就能享受 80% 爽感；想要<strong>「切窗口自动拉回豆包输入法（永不跳回 ABC）+ 长按清空 + 长按粘贴发送 + 一键切麦克风 + 大字快捷指令面板」</strong>，只需终端运行 <code>brew install --cask hammerspoon</code>，给辅助功能权限，把下面脚本放进 <code>~/.hammerspoon/init.lua</code> 并点 Reload Config：</p>
+<pre><code>-- ===== 小米遥控器 2 Pro + 豆包输入法 小白一键核心配置 =====
+local HYPER = {&quot;ctrl&quot;, &quot;alt&quot;, &quot;cmd&quot;}
+local DOUBAO_IME = &quot;com.bytedance.inputmethod.doubaoime.pinyin&quot;
+
+-- 1. 切窗口自动拉回豆包输入法（防 macOS 自动切回 ABC 导致语音键失灵）
+local forceDoubao = true
+local function ensureDoubao()
+    if forceDoubao and hs.keycodes.currentSourceID() ~= DOUBAO_IME then
+        hs.keycodes.currentSourceID(DOUBAO_IME)
+    end
+end
+hs.application.watcher.new(function(_, ev)
+    if ev == hs.application.watcher.activated then
+        hs.timer.doAfter(0.05, ensureDoubao)
+    end
+end):start()
+
+-- 2. 长按返回键 (⌃⌥⌘ X) → 一键清空当前输入框
+hs.hotkey.bind(HYPER, &quot;X&quot;, function()
+    hs.eventtap.keyStroke({&quot;cmd&quot;}, &quot;a&quot;, 10000)
+    hs.timer.doAfter(0.05, function()
+        hs.eventtap.keyStroke({}, &quot;delete&quot;, 10000)
+        hs.alert.show(&quot;🧹 已清空输入&quot;, 0.8)
+    end)
+end)
+
+-- 3. 长按音量- (⌃⌥⌘ V) → 一键粘贴并回车发送（剪贴板空自动拦截）
+hs.hotkey.bind(HYPER, &quot;V&quot;, function()
+    local txt = hs.pasteboard.getContents()
+    if (not txt or not txt:match(&quot;%S&quot;)) and not hs.pasteboard.readImage() then
+        hs.alert.show(&quot;⚠️ 剪贴板为空，未发送&quot;, 1.5)
+        return
+    end
+    hs.eventtap.keyStroke({&quot;cmd&quot;}, &quot;v&quot;, 10000)
+    hs.timer.doAfter(0.10, function()
+        hs.eventtap.keyStroke({}, &quot;return&quot;, 10000)
+        hs.alert.show(&quot;✅ 已粘贴并发送&quot;, 0.8)
+    end)
+end)
+
+-- 4. ⌃⌥⌘ I → 一键切换麦克风（遥控器麦 ↔ MacBook 自带麦）
+hs.hotkey.bind(HYPER, &quot;I&quot;, function()
+    local cur = hs.audiodevice.defaultInputDevice()
+    local target = (cur and cur:name() == &quot;MiRemoteV 2ch&quot;) and &quot;MacBook Pro麦克风&quot; or &quot;MiRemoteV 2ch&quot;
+    local dev = hs.audiodevice.findInputByName(target)
+    if dev and dev:setDefaultInputDevice() then
+        hs.alert.show(&quot;🎙 麦克风切至: &quot; .. target, 1.5)
+    end
+end)
+
+-- 5. 菜单键 / 长按 OK (⌃⌥⌘ M) → 大字快捷指令面板
+local chooser = hs.chooser.new(function(choice)
+    if not choice then return end
+    hs.pasteboard.setContents(choice.phrase)
+    hs.timer.doAfter(0.08, function()
+        hs.eventtap.keyStroke({&quot;cmd&quot;}, &quot;v&quot;, 10000)
+        hs.timer.doAfter(0.08, function() hs.eventtap.keyStroke({}, &quot;return&quot;, 10000) end)
+    end)
+end)
+chooser:choices({
+    {text = &quot;🚀 全部做完交 DONE LIST&quot;, phrase = &quot;继续全部做完，不用问我，直接做完给 DONE LIST&quot;},
+    {text = &quot;✅ 确认按推荐方案执行&quot;, phrase = &quot;确认执行，按你推荐的方案直接做完&quot;},
+    {text = &quot;🔍 先只读排查给结论&quot;, phrase = &quot;先做只读排查，给我结论、根因和最小修复方案&quot;},
+    {text = &quot;📝 极简要点总结&quot;, phrase = &quot;结论先行，用最简短的要点总结刚才的结果&quot;},
+})
+hs.hotkey.bind(HYPER, &quot;M&quot;, function() chooser:show() end)
+</code></pre>
+<p><strong>给朋友的一句话总结：</strong><br />
+ 去<strong>小米官方商店花 99 元买小米蓝牙语音遥控器 2 Pro（带 USB-C 充电）</strong> → 装 <strong>SayAll</strong>（增益 +10dB、语音键设 Fn）→ 配 <strong>豆包输入法</strong>（长按 Fn 说话），10 分钟就能解锁「躺着、走着口述指挥 AI」的新世界。记住 60 秒芯片硬限（50 秒松手分段）和 10m/5m 距离边界，几乎零踩坑！ </p>
+<h4>延伸阅读</h4>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/bluetooth-remote-9248-ai-sessions-guide.html">用 15 美元遥控器指挥 Mac 跑完 9,248 次 AI 会话 进阶版架构拆解：如何用 60 秒浮标、焦点抢救与安全防误触跑通重度并发。</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/tailscale-guide.html">Tailscale 极简组网指南 出门在外用手机直连家里 Mac，和遥控器一起组成随时随地的 AI 指挥台。</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/blog/xiaomi-remote-2pro-voice-setup-guide" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s18-google-is-cooking.html">← Google is cooking: Inside DeepMind’s non-stop push to win the frontier</a><a href="s23-100-things-with-ai.html" style="text-align:right">我用 AI 做的 100 件事 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>外链越买越多，流量还是归零：Loki讲谷歌这十几年在打哪些SEO做法 · 网站出海知识库</title>
+<meta name="description" content="封面：Loki 在大会台上，旁边写着「SEO 变了」 我是哥飞。 一个曾经估值几千万欧元的网站，从 2023 年 9 月开始流量一路往下掉，不到一年几乎归零。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>外链越买越多，流量还是归零：Loki讲谷歌这十几年在打哪些SEO做法</h1>
+
+<div class="meta"><time>2026-12-21</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：微信公众号「哥飞·近期文章」 · 近期文章</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">外链</span><span class="tag">GSC</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>封面：Loki 在大会台上，旁边写着「SEO 变了」 我是哥飞。 一个曾经估值几千万欧元的网站，从 2023 年 9 月开始流量一路往下掉，不到一年几乎归零。</p></div>
+<div class="box"><h2>要点</h2><ul><li>• 入门（Junior）：有人带，照着公司标准手册（SOP）执行——查关键词、改标题描述、加结构化数据（帮搜索引擎读懂页面信息的代码标签）、补内链。一般不碰策略，也不见客户。</li><li>• 中级（Mid Level）：能独当一面，自己做技术排查、自己改站或者给开发提需求，还要盯数据做汇报。最新的招聘要求里，已经开始让中级 SEO 管 AI 搜索——想办法让客户出现在 ChatGPT 的推荐答案里。</li><li>• 高级（Senior）：扛大客户和难啃的硬骨头，把技术、内容、站外策略拧成一张路线图，直接对接客户，顺带带新人。</li><li>• 管理层（Manager / Lead / Head）：管团队、盯续约、把 SEO 直接挂钩客户营收，同时研究 AI 搜索和大模型优化这类最前沿的打法。</li><li>别再死磕单个关键词，要让谷歌和 AI 把 Klook 认作知识图谱里旅游数据的权威实体；</li><li>网站有几百万个动态页面，管好谷歌爬虫的抓取配额（别让爬虫把精力浪费在无效页上），再把整站加载速度和交互体验（Core Web Vitals）大规模修好；</li><li>带工程师做服务端渲染（SSR）和预渲染，彻底告别前面那种爬虫看到白纸的坑，再用高级结构化数据直接给大模型喂饭；</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>封面：Loki 在大会台上，旁边写着「SEO 变了」</p>
+<p>大家好，我是哥飞。</p>
+<p>一个曾经估值几千万欧元的网站，从 2023 年 9 月开始流量一路往下掉，不到一年几乎归零。</p>
+<p>网站背后的 SEO 负责人急了。他以为是网站权重不够，跑去找人买外链，觉得只要多挂几条高权重网站的链接，排名就能拉回来。他找上的卖家，正好是 Loki。</p>
+<p>Loki 后来在台上放出了这个网站的流量分析截图：代表外链数量的蓝线一路往上走，代表自然流量的橙线却笔直砸向零。钱花出去了，外链越买越多，网站照样没救回来。</p>
+<p><strong>打垮它的是谷歌的算法更新，跟权重无关。方向从第一步就错了。</strong></p>
+<p>这是 12 月 13 日上午，Loki Yan 在第七届哥飞出海大会上抛出的一个真实案例，他那天讲的题目叫《SEO 的前世今生》。想先看两天大会全貌的朋友，可以读这篇<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650095495&amp;idx=1&amp;sn=506392297673ccd407d5d3b3651cc1d0&amp;scene=21#wechat_redirect">《900张票提前卖光，第七届哥飞出海大会18场分享都讲了啥》</a>。</p>
+<p>Loki Yan 在第七届哥飞出海大会上分享</p>
+<p>Loki 是 First Optimise 壹优化的联合创始人，2017 年在澳洲入行做 SEO，乙方代理公司（Agency）和大公司内部团队（In-house）都待过。</p>
+<p>他上台没急着讲技巧，而是先晒出一组美国 SEO 招聘数据：<strong>67% 的招聘要求里已经写进了 AI。</strong> 在美国大厂，SEO 正在和 GEO、AEO（专门面向 ChatGPT、Claude 和谷歌 AI 回答做优化，让 AI 在回答用户时推荐你的品牌）合并成同一个岗位。</p>
+<p>不少朋友一开始奇怪，聊 SEO 怎么先从职场经历和招聘要求讲起？当时我跟大家说过一段话：</p>
+<p>&gt; 我平常教给大家的 SEO 知识是一个人如何做好 SEO。Loki 给大家带来的这些信息，有助于大家了解，在公司，做大型网站，如何做好 SEO。</p>
+<p>个人站长和大公司团队，面对的是同一个谷歌、同一套算法。看懂大厂怎么招人、谷歌这十几年怎么出牌、千万级流量大站是怎么一步步掉进坑里的，自己做站能少走很多弯路。</p>
+<h3>疫情丢了工作，一场乌龙面试后他把墨尔本 8 家公司全拿下了</h3>
+<p>Loki 的入行带点阴差阳错。2010 年在上海参加高考后，他觉得自己选了个天坑专业，干脆准备两年出国，去澳洲读本科，2016 年拿了 IT 硕士学位。</p>
+<p>2017 年找第一份实习，进了澳洲一家 IT 培训机构。名义上是做网站，可网站上线没人看也不行，顺带就得研究谷歌自然流量、自己写内容。他代码功底不算拔尖，反倒喜欢琢磨内容，就这么一脚踩进了 SEO 这行。</p>
+<p>后来他从布里斯班搬去墨尔本，回上海结了婚，再回澳洲进了一家跨境电商技术公司，管网站和 SEO。那会儿澳洲代购正火，满大街都是把奶粉、保健品寄回国内的生意，公司专门给他们提供跨境技术服务。</p>
+<p>2020 年疫情一来，跨境物流断了，公司直接倒闭。</p>
+<p>失业后，Loki 把履历挂到领英上，很快就有猎头找上门，推他去面墨尔本一家拿过奖的电商 SEO 乙方公司。他按「SEO 专员（Specialist）」认认真真准备了一整套技术题，到了面试间才发现，人家实际招的是「技术客户经理（Technical Account Manager）」。</p>
+<p>在澳洲，客户经理的核心工作是沟通和维系客户，专员才负责蹲在后台落技术。Loki 整场都在侃侃而谈技术细节，完全没往客户沟通上靠。结果就像他自己调侃的那样：<strong>面试感觉好极了，然后成功错过了这份工作。</strong></p>
+<p>但这事反倒点醒了他——既然猎头会主动找来，说明自己在市场上挺能打。他索性把网上能搜到的 SEO 招聘要求（JD）全翻了一遍，照着上面的硬技能一项项改简历、补短板。</p>
+<p>结果直接来了个 <strong>8 中 8</strong>：墨尔本当时放出来的 8 家 SEO 乙方公司，他全去面了一遍，8 个 Offer 全拿到了。</p>
+<p>背后也有大环境的推力。疫情逼着所有线下商家往线上搬，人人都想靠网站拿免费搜索流量；澳洲当时又封着边境，招不到海外人才，SEO 岗位一下子井喷。</p>
+<p>他挑了家氛围舒服的公司入职，不到 5 个月，又被猎头挖去一家公司做内部 SEO 团队（In-house），一干就是三年多。在那里，他直接和美国一线大站正面交锋，对手里有不少权重（DR）高达八九十的头部网站。</p>
+<p>凭着那几年攒下的一个硬核案例，他申请上了谷歌在曼谷办的 Search Central Live，成了全场唯一一位来自中国的演讲嘉宾。2025 年，他出来创立了自己的 SEO Agency。</p>
+<p>Loki 现场分享自己从 Agency 到 In-house、再到创业的经历</p>
+<h3>谷歌自家的框架，偏偏让谷歌看到一张白纸</h3>
+<p>让他站上谷歌官方大会讲台的那个案例，不少做前端的站长听完都会背脊发凉。</p>
+<p>他当时所在的公司，<strong>80% 的收入来自谷歌自然搜索</strong>，但官网偏偏是用谷歌自家推出的前端框架 Angular 写的，而且早期走的是客户端渲染。</p>
+<p>所谓客户端渲染，就是浏览器打开网页时，先拿到的只是一个空壳子，必须在本地跑完一大段 JavaScript 代码，页面上的文字和内容才会刷出来。</p>
+<p>Angular 本身很重。每次网站发新内容，谷歌爬虫过来抓的时候，动不动就会渲染超时。</p>
+<p>Loki 在曼谷 Google Search Central Live 上讲解谷歌处理 JavaScript 的流程</p>
+<p>谷歌处理 JavaScript 页面要过三关：先抓初始 HTML，再排进渲染队列执行代码，拿到渲染完的最终页面，最后才进索引库参与排名。一旦网站太慢、渲染超时，服务器又没正确返回 404 错误，诡异的一幕就发生了：</p>
+<p><strong>网站明明告诉谷歌「页面正常打开了」（返回状态码 200），可谷歌爬虫眼前看到的却是一张彻底空白的页面。</strong></p>
+<p>这个问题折磨了他很久。Ahrefs、Semrush，甚至公司花大价钱买的更贵工具，全都查不出异常——在工具眼里一切正常。没办法，他只能每天打开 Google Search Console（谷歌站长后台），一页一页手动点开看谷歌到底抓到了什么。</p>
+<p>踩完这个大坑，他定下了一条铁律：<strong>做 SEO 不能只依赖第三方工具，必须练出手搓排查的能力——用肉眼去盯网站，把自己当成一只搜索引擎爬虫。</strong></p>
+<h3>同样叫 SEO，为什么有人拿 6 万，有人拿 28 万美元？</h3>
+<p>在海外，SEO 分成两大阵营：<strong>乙方代理公司（Agency） 和 企业内部团队（In-house）</strong>。Loki 扒了一轮澳洲、新加坡和美国当月的真实招聘薪资，把两边的账摊在了大屏上。</p>
+<p>先看乙方 Agency：</p>
+<p>澳洲、新加坡、美国 Agency 岗位年薪区间（当地币种）</p>
+<p>澳洲入门岗年薪在 6.5 万到 8 万澳币，和美国差不多，新加坡略低。当年 Loki 8 中 8 拿的正是中级岗（7.5 万到 10 万澳币）。往上走，天花板是 Head of SEO，直接向老板汇报，要背整个部门的营收和盈亏。</p>
+<p>同样在乙方，不同级别干的完全不是一回事：</p>
+<ul>
+<li>• <strong>入门（Junior）</strong>：有人带，照着公司标准手册（SOP）执行——查关键词、改标题描述、加结构化数据（帮搜索引擎读懂页面信息的代码标签）、补内链。一般不碰策略，也不见客户。</li>
+<li>• <strong>中级（Mid Level）</strong>：能独当一面，自己做技术排查、自己改站或者给开发提需求，还要盯数据做汇报。最新的招聘要求里，已经开始让中级 SEO 管 AI 搜索——<strong>想办法让客户出现在 ChatGPT 的推荐答案里</strong>。</li>
+<li>• <strong>高级（Senior）</strong>：扛大客户和难啃的硬骨头，把技术、内容、站外策略拧成一张路线图，直接对接客户，顺带带新人。</li>
+<li>• <strong>管理层（Manager / Lead / Head）</strong>：管团队、盯续约、把 SEO 直接挂钩客户营收，同时研究 AI 搜索和大模型优化这类最前沿的打法。</li>
+</ul>
+<p>再看企业内部 In-house，分成两条通道：一条是管理线，从专员一路升到总监、自然增长副总裁（VP Organic Growth）；另一条是专家线，内容、技术、工程、产品经理、GEO / AI 搜索各司其职。真正重视搜索的大公司，专家线几乎是配齐的。</p>
+<p>澳洲、新加坡、美国 In-house 岗位年薪区间（当地币种）</p>
+<p>对比两张表就能看出差距：美国市场卷得厉害，薪资也断层领先——入门岗 6 万美元起步，大厂 Head / Director 年薪给到 13 万到 28.5 万美元，VP 直接冲上 20 万到 28 万美元以上。Loki 在台上看着这张表都忍不住感叹，美国这待遇实在让人眼馋。</p>
+<h3>一家公司懂不懂 SEO，翻开它的招聘 JD 一眼看穿</h3>
+<p>Loki 平时学 SEO 有个实用习惯：<strong>盯头部公司的招聘 JD</strong>。真正跑在前面的公司，JD 里写的要求，就是整个行业接下来两三年要落地的标准动作。</p>
+<p>他挑了两份重量级的高管 JD 当样本。</p>
+<p>第一份来自 <strong>MoneyHero Group</strong>，纳斯达克上市的金融联盟营销平台。在东南亚、香港搜「best credit card（最好的信用卡）」这类高价值词，霸占首页的往往就是他们。他们招 Head of SEO，要直接向公司最高管理层汇报，管企业级流量战略、管建站系统（CMS）迁移、牵头 AI 搜索，同时背流量、线索、收入和获客成本四项硬指标。</p>
+<p>第二份是香港 <strong>Klook（客路旅行）的 SEO / GEO 总监 JD</strong>。Loki 在社交媒体上转发过好几次，直言 Klook 是业内最懂 SEO 的公司之一——这份 JD 几乎把一个顶级 SEO 未来要掌握的技术树全画出来了。</p>
+<p>Klook 香港 SEO / GEO Director 招聘核心要求</p>
+<p>把图片里那些专业词翻译成大白话，Klook 要招的人得干好这四件事：</p>
+<ul>
+<li>
+<ol>
+<li><strong>别再死磕单个关键词</strong>，要让谷歌和 AI 把 Klook 认作知识图谱里旅游数据的权威实体；</li>
+</ol>
+</li>
+<li>
+<ol start="2">
+<li>网站有几百万个动态页面，<strong>管好谷歌爬虫的抓取配额</strong>（别让爬虫把精力浪费在无效页上），再把整站加载速度和交互体验（Core Web Vitals）大规模修好；</li>
+</ol>
+</li>
+<li>
+<ol start="3">
+<li><strong>带工程师做服务端渲染（SSR）和预渲染</strong>，彻底告别前面那种爬虫看到白纸的坑，再用高级结构化数据直接给大模型喂饭；</li>
+</ol>
+</li>
+<li>
+<ol start="4">
+<li><strong>自己定义 GEO 规则</strong>：当用户不再点网页、直接问 AI 时，到底什么才算新的排名？</li>
+</ol>
+</li>
+</ul>
+<p>看完这两份 JD，一个趋势已经摆在明面上：<strong>SEO 做到越往高处走，越拼技术底子。</strong></p>
+<p>Loki 在台上顺嘴吐了句大实话：在公司做 SEO，日常就是天天和开发吵架、和产品经理吵架。开发一句「这需求做不了」，他就得回去翻三天三夜的同行案例，拍在桌上问：「别人家网站能做，咱们为什么做不了？」</p>
+<p>所以，能用工程师听得懂的语言摆证据、谈方案，是公司里做 SEO 绕不开的硬本事。</p>
+<p>除了级别，大公司里同样挂着 SEO 头衔，每天干的活也可能天差地别：</p>
+<ul>
+<li>• <strong>内容 SEO（Content SEO）</strong>：专门研究搜索意图、写页面和博客，每家公司必备；</li>
+<li>• <strong>技术 SEO（Technical SEO）</strong>：专攻收录、抓取预算、JS 渲染和网站速度，通常由开发转行，全行业最稀缺——懂代码的人去写程序工资往往更高，没几个人愿意转来做 SEO；</li>
+<li>• <strong>SEO 产品经理</strong>：专管和搜索相关的产品迭代，和设计、开发、内容组成独立小队。在澳洲 <strong>Canva</strong> 这种靠搜索起家的大公司，产品和开发要发新版本，<strong>SEO 经理不点头签字，根本不让上线</strong>；</li>
+<li>• <strong>SEO 客户经理</strong>：在乙方公司专门管沟通、管预期、保续约。</li>
+</ul>
+<p>往下再细分，还有本地商家地图（Local SEO）、电商、多语言国际站、新闻媒体、联盟营销、医疗金融法律（YMYL）、B2B、应用商店优化（ASO）等十条专线。甚至在欧美，<strong>大型新闻媒体都配有专门的 SEO 部门抢新闻排名，连美国州政府和澳洲政府都有专职 SEO</strong>——别人网站把政府数据或外链写错了，政府人员还会直接发邮件要求更正。</p>
+<p>这么多方向，全世界没几个人能全通。大多数高手都是吃透其中两三条线；等手上攒够案例和经验，往往也就自己出来单干了。</p>
+<h3>67% 的招聘写进 AI：美国大厂已经把 SEO、GEO、AEO 并成一岗</h3>
+<p>聊完行业分工，再看眼下正在发生的剧变。</p>
+<p>美国新放出来的岗位，风向已经从传统的 SEO 转向了 <strong>Discoverability（可被发现度）</strong>——不管用户是在谷歌搜，还是在 ChatGPT、Claude 里问，怎么让品牌和网站被找到，全归同一个人管。</p>
+<p>大厂的动作极其一致：</p>
+<ul>
+<li>• 做 AI 视频的 <strong>Mirage</strong>，招 SEO &amp; AEO Marketing Lead，年薪 <strong>15 万到 21 万美元</strong>外加股票期权；</li>
+<li>• <strong>Stripe</strong> 招 Head of AEO &amp; SEO，<strong>OpenAI</strong> 招 B2B SEO &amp; AEO 增长经理，<strong>Klaviyo</strong> 招 Head of Organic Search (SEO &amp; AEO)；</li>
+<li>• 哪怕是<strong>维多利亚的秘密、Home Depot、欧莱雅</strong>这类传统消费与零售巨头，在招同级别经理时，也把 SEO、GEO、AEO 三个词并排写进了职位名。</li>
+</ul>
+<p>AI 搜索和各类智能体都是在美国最先铺开、冲击最大，大厂反应自然最快。这套新岗位标准很快就会顺着澳洲、英国、欧洲一路传到亚洲。</p>
+<p>一组美国 SEO 招聘市场的数据，把这种变化量化得很直接：</p>
+<p>美国 SEO 招聘数据：67% 提到 AI，GEO 岗位涨 39%，同级薪资高 22–35%</p>
+<ul>
+<li>• <strong>67%</strong> 的美国 SEO 招聘广告里提到了 AI；</li>
+<li>• GEO / AI Search 相关岗位增长了 <strong>39%</strong>，年薪中位数达到 <strong>11.84 万美元</strong>；</li>
+<li>• 同样级别，要求懂 AI 的岗位，薪资直接高出 <strong>22% 到 35%</strong>。</li>
+</ul>
+<p>对现在做站、做 SEO 的人来说，这反而是个好消息：GEO 和 AEO 太新了，国外也没几个真正的老牌专家，<strong>大家全站在同一条起跑线上，早研究一步就能抢出一段窗口期。</strong></p>
+<h3>谷歌这 15 年的算法更新，其实一直在打同一类偷懒做法</h3>
+<p>把 2011 年以来谷歌的历次重大更新串起来，就能看清 SEO 是怎么从堆词、买外链，一路被推到今天的技术、体验和 AI 搜索的——每一次，都是有人找到空子钻，谷歌就落下一记重锤把空子焊死。</p>
+<p>把谷歌这 15 年的出牌分成三个阶段看，一眼就能明白规律：</p>
+<p><strong>第一阶段（2011–2013）：封死堆量、买外链、塞关键词</strong></p>
+<ul>
+<li>• <strong>Panda 熊猫算法（2011）</strong>：给整站打质量分，低质垃圾页一多，全站一起陪葬。直到今天，还有人批量铺了几万、几十万个低质页面，结果一夜之间收录归零——踩的还是 2011 年就立下的红线。</li>
+<li>• <strong>Penguin 企鹅算法（2012）</strong>：早年什么都不用干，花钱买外链、建站群、刷精准锚文本就能排上去；企鹅一来，垃圾外链从资产变成了负债。2016 年起它改成实时运行，垃圾链接直接失效。</li>
+<li>• <strong>Hummingbird 蜂鸟算法（2013）</strong>：谷歌开始读懂整句话的真实意图，一页硬塞上千个关键词的土办法彻底作废。</li>
+</ul>
+<p><strong>第二阶段（2015–2021）：手机优先、拼真实资质、拼打开速度</strong></p>
+<ul>
+<li>• <strong>移动优先索引（2015–2018）</strong>：2018 年起，谷歌干脆以手机端页面为准来收录和排名。设计师和产品往往习惯先画电脑端，如果手机端漏了内容，排名就会吃亏。也因为这波改动，欧美主流做 SEO 的网站早就不单独做 <code>m.</code> 开头的独立手机站了，全改成了响应式页面。</li>
+<li>• <strong>Medic 医疗更新（2018）</strong>：直接重塑医疗、健康、金融、法律这类和钱与命挂钩的领域（行业简称 YMYL）。以前没背景也能写文章占排名；之后谷歌开始追问「凭什么信你」，律师的站排律师的词，医院的站排医院的词。后来评估标准 E-A-T 里又加了一个 E——<strong>Experience（亲身经验）</strong>。</li>
+<li>• <strong>页面体验更新（2021）</strong>：推出 Core Web Vitals（加载速度 LCP、交互响应 INP、画面是否乱跳 CLS）。在竞争白热化的赛道里，排在首页的网站体验分几乎都极高。老站要靠伤筋动骨的重构去追，新站反而占便宜，建站第一天用新框架就能直接解决。</li>
+</ul>
+<p><strong>第三阶段（2022–2025）：清剿「为机器写的内容」与「借壳蹭权」，进入 AI 直接作答时代</strong></p>
+<ul>
+<li>• <strong>Helpful Content Update 有用内容更新（2022–2023）</strong>：用全站级机器学习模型专门抓「只为讨好搜索引擎、不帮人解决问题」的页面，一旦被标上，整站降权好几个月。2023 年 9 月那一波，大半个靠测评和联盟营销赚钱的行业（比如「最好的信用卡」「最好的剃须刀」）和第一批拿 AI 粗暴量产内容的站全被清场，独立站伤得最重。</li>
+<li>• <strong>2024 年 3 月核心更新</strong>：HCU 正式并入核心算法——意味着它不再是隔几个月扫一次，而是<strong>每天都在跑</strong>。同时新增三条红线：<strong>规模化内容滥用</strong>（批量生成垃圾页）、<strong>站点声誉滥用</strong>（大站把子目录包给第三方五五分成，借主站权重赚钱）、<strong>过期域名滥用</strong>（收购疫情期间倒闭公司的老域名，借壳做站）。</li>
+<li>• <strong>AI Overviews（2024）与 AI Mode（2025）</strong>：谷歌直接用 Gemini 在搜索页顶部给答案，AI Mode 还会把用户一个复杂问题拆成好几个子问题同时去搜，百科、定义、基础教程这类信息站点的点击被直接截走。</li>
+</ul>
+<h3>三个至今没爬起来的惨烈案例</h3>
+<p>每次谷歌宣布算法更新，做 SEO 的人心里都会咯噔一下。一直老老实实遵循最佳实践的网站，受到的波动往往最小；哪怕因为业务压力走了激进路线真被降权，网站也并非判了死刑，依然可以做恢复（Recovery）。在 Loki 眼里，<strong>只有真正挨过打、又完整把网站救回来过的人，才算硬核 SEO。</strong></p>
+<p>但前提是，你得找对病因。下面这三个业界真实案例，全都是撞在前面那几条红线上、至今没恢复过来的反面教材。</p>
+<p><strong>第一个，就是开头那个曾经值几千万欧元的网站。</strong></p>
+<p>HCU 之后流量一路跌到归零，外链曲线却还在往上走</p>
+<p>2023 年 9 月 HCU 刚落地，业内还没几个人摸清套路，这个网站一锤子被打进了谷底。团队拿老经验套新问题，认定是「权重不够」，于是跑来找 Loki 买高权重外链。</p>
+<p>结果就是图里那条极具讽刺意味的剪刀差：外链曲线一路走高，流量曲线却滑向地板，到 2024 年年中彻底归零。病因在内容，药却开在外链上，花多少钱都救不回来。</p>
+<p>这波 HCU 刚出来的时候，我写过一篇<a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650080449&amp;idx=1&amp;sn=0b5b45aafef189ed2cf0d3f1df25c6d2&amp;scene=21#wechat_redirect">《2023 的 HCU 是利基网站的杀手吗？哥飞回答你，不是！》</a>，当时的看法是：被打下去的不是利基站，而是只为爬虫写、不解决搜索用户需求的内容。这个网站正好是反面例子。</p>
+<p><strong>第二个，是美国福布斯旗下的 Forbes Advisor。</strong></p>
+<p>靠着福布斯主站的超高权重，这个子目录的自然流量一度冲到 <strong>约 5000 万</strong>。福布斯把它包给了第三方公司做内容，双方五五分成——这正是 2024 年 3 月新规里点名的「站点声誉滥用」。2024 年底，它直接吃到谷歌的人工处罚（Manual Action），流量断崖式暴跌，至今没爬起来。</p>
+<p>Loki 对这套模式门清，因为他们自己公司以前就干过这种第三方，合作的网站同样被 K 过，只不过他们一步步咬牙走完了整套恢复流程。</p>
+<p><strong>第三个，是一个圈内的 AIGC 内容站。</strong></p>
+<p>某 AIGC 网站遭遇算法惩罚，流量与关键词出现断崖下跌</p>
+<p>它的自然流量峰值冲到过 <strong>约 120 万</strong>，靠着 AI 大量生成页面吃过一波红利。2025 年年中，谷歌打击滥用 AI 生成内容的算法落下，这个站的关键词数量从 <strong>约 35 万个直接摔到约 10 万个</strong>，流量断崖下跌，同样至今没缓过来。</p>
+<p>三个大站，三个死法：为机器写测评、借大站壳子分账、拿 AI 批量灌水。没有一个是冤死的。</p>
+<h3>有了 AI，做出能排上名的内容反而更贵了</h3>
+<p>批量灌水走不通，谷歌现在真正买单的内容只有三样：<strong>一手经验（First-hand experience）</strong>、<strong>个人视角（Personal perspective）</strong>、<strong>非同质化内容（Non-commodity content）</strong>。用 Loki 写在 PPT 里的一句大白话讲：<strong>「我做过的、我有经验的、我能写出细节的，才算数。」</strong></p>
+<p>有了 AI，敲出一篇四平八稳的通用文章几乎零成本，谷歌对内容的门槛反倒被彻底抬高了——以前不扣细节也能排上去，现在通用内容一文不值，只有真实的实战细节才值钱。</p>
+<p>他现场拿「怎么解决站点声誉滥用（Site Reputation Abuse）」出了道对比题，高下立判。</p>
+<p><strong>如果让 AI 写，出来的永远是这种标准的正确废话：</strong></p>
+<p>&gt; 站点声誉滥用是谷歌垃圾政策的一部分，指第三方内容利用主站的排名信号获取流量。要解决这个问题，网站需要确保内容质量，遵循谷歌最佳实践，并定期审核站内的第三方内容。</p>
+<p>句句都对，但看完你依然不知道第一步该干嘛。谷歌最烦的就是这种内容。</p>
+<p><strong>而 Loki 亲手把被惩罚的网站救活过，他写出来的全是外面搜不到的硬核操作细节：</strong></p>
+<p>非同质化内容：只有亲手做过恢复才写得出来的 5 条硬核细节</p>
+<ul>
+<li>
+<ol>
+<li><strong>所有内容必须由本公司正式雇员产出</strong>，外包和合作方全都不行——他们当时甚至把员工的劳动合同整理打包，直接提交给了谷歌申诉；</li>
+</ol>
+</li>
+<li>
+<ol start="2">
+<li><strong>子目录、子域名的服务器，必须和主站在同一个国家</strong>；</li>
+</ol>
+</li>
+<li>
+<ol start="3">
+<li><strong>页面里不能挂第三方联盟跳转链接</strong>，必须自己开发一套联盟营销跳转系统；</li>
+</ol>
+</li>
+<li>
+<ol start="4">
+<li><strong>文章作者必须是自己公司的人</strong>，作者的领英档案要明确挂着这家公司，申诉时同样要附上雇佣合同证明；</li>
+</ol>
+</li>
+<li>
+<ol start="5">
+<li><strong>死守网站本身的主题焦点</strong>，做 SEO 的站就老老实实讲 SEO，绝不跨界去蹭医疗、金融的词。</li>
+</ol>
+</li>
+</ul>
+<p>以后自己写页面、发文章，拿一把尺子量一下就行：<strong>把文章里的品牌名删掉，换成任何一家同行，这段话是不是照样成立？</strong> 如果照样成立，说明它就是 AI 随手能写出来的同质化内容，谷歌和 AI 大模型凭什么把流量分给你？</p>
+<h3>SEO 的下一关：网站还得伺候好 AI Agent</h3>
+<p>把 SEO、GEO、AEO 并成一个「自然流量增长 / 可被发现度（Discoverability）」岗位，其实还只是第一步。</p>
+<p>今年冒出来一堆个人智能体（Personal Agents），像 Muse、Grok Bot，越来越多人开始让 AI 替自己干活；谷歌也在全力推 UCP 协议和 <strong>Agentic Commerce（智能体电商）</strong>，让 AI Agent 直接逛你的网站、比价并替用户完成下单。今年美国黑五，用 AI Agent 直接购物的人已经明显多了起来。</p>
+<p>Loki Yan 在第七届哥飞出海大会现场探讨 SEO 的未来</p>
+<p>Loki 在演讲最后把一个极硬的问题留给了全场：</p>
+<p><strong>你的网站，怎么同时撑得起传统搜索引擎（SEO）、AI 对话推荐（GEO），以及直接替人下单的智能体（Agentic）？</strong></p>
+<p>这会是未来很长一段时间，所有做网站、做流量的人绕不开的新考题。</p>
+<h3>给站长和 SEO 从业者的 5 条落地动作</h3>
+<p>听完这场近一小时的分享，落到日常做站上，有五件事现在就能动手：</p>
+<ul>
+<li>
+<ol>
+<li><strong>想摸清行业最新标准，去翻头部大厂的招聘 JD。</strong> Klook、MoneyHero、Stripe 写进招聘要求里的技术栈和职责，比绝大多数二手教程都准。</li>
+</ol>
+</li>
+<li>
+<ol start="2">
+<li><strong>前端渲染的网站，定期去 Google Search Console 手动查抓取结果。</strong> 别全信第三方工具，先确认谷歌爬虫看到的不是一张状态码 200 的白纸。</li>
+</ol>
+</li>
+<li>
+<ol start="3">
+<li><strong>流量一掉，先对照谷歌算法找病因，别病急乱投医。</strong> 内容出问题跑去买外链，只会复制那个几千万欧元网站的悲剧。</li>
+</ol>
+</li>
+<li>
+<ol start="4">
+<li><strong>给内容注入「只有你做过才写得出」的细节。</strong> 踩过的坑、真实步骤、实测数据、截图凭证，才是对抗 AI 灌水的护城河。</li>
+</ol>
+</li>
+<li>
+<ol start="5">
+<li><strong>现在就开始上手研究 GEO 和 AEO。</strong> 美国 67% 的 SEO 招聘已经写进 AI，但全球还没多少真正跑通的老专家，这正是少有的同一起跑线机会。</li>
+</ol>
+</li>
+</ul>
+<p>大会那天上午，我还跟大家说过一段话，拿来收尾正合适：</p>
+<p>&gt; 见多识广，不仅仅只是看更多的词，看更多的站，还需要去更多的了解这个行业，了解更多的获取流量的方式。我们的线下活动，不仅仅只是讲 SEO。每个分享嘉宾讲的东西，都有他的价值，如果你暂时 Get 不到，那就先记住，后面等到了合适的时机，你会想起来的，原来如此呀。</p>
+<p>一个人怎么从零做好 SEO，大公司里怎么搭大型网站的架构，算法更新后怎么排查、怎么恢复，这些正是哥飞的朋友们里大家每天都在实战交流的事。</p>
+<p>如果你是第一次看我的文章，也简单介绍一下我自己。</p>
+<p>我是哥飞，做网站和 SEO 很多年了，现在在运营“哥飞的朋友们”社群。平时我会和大家一起研究怎么挖掘需求、做网站、获取流量，再把流量变成收入。</p>
+<p>如果你对哥飞的朋友们社群感兴趣，可以先看看社群介绍页：</p>
+<p>https://new.web.cafe/about</p>
+<p>如果看完之后觉得这个社群适合你，可以加哥飞微信咨询了解。</p>
+<p>微信搜索框，输入 361079，点击查找 QQ 号，就能加哥飞微信了。</p>
+<p>哥飞微信</p>
+<p>⬇️点击左下角阅读原文，加入哥飞社群⬇️</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://mp.weixin.qq.com/s/SIfwKZ8bZpzTDl7vuB7o1g" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s9-telestars.io.html">← 第 37 期，Telestars，2026 年 11 月真实收款 3.1 万美元，比 3 个月前涨了 133%</a><a href="s16-citation-churn.html" style="text-align:right">Citation churn →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

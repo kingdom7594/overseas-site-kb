@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>我已上线 5 个 iOS 应用，这是每次用的精确清单（拿走不谢） · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档独立开发产品增长与裂变 I&#x27;ve Shipped 5 iOS Apps. Here&#x27;s the Exact Checklist I Use Every Time (Steal It)">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>我已上线 5 个 iOS 应用，这是每次用的精确清单（拿走不谢）</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/seo.html">SEO</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">服务器</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档独立开发产品增长与裂变 I&#x27;ve Shipped 5 iOS Apps. Here&#x27;s the Exact Checklist I Use Every Time (Steal It)</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/</a> （Maxed.wiki…</li><li>中文译文 · 3k 字</li><li>分享上线 iOS 应用的完整检查清单。</li><li>我发布过 5 款 iOS App。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>独立开发产品增长与裂变</p>
+<p>I've Shipped 5 iOS Apps. Here's the Exact Checklist I Use Every Time (Steal It)</p>
+<p>中文译文 · 3k 字</p>
+<h5>一句话摘要</h5>
+<p>分享上线 iOS 应用的完整检查清单。</p>
+<p>我发布过 5 款 iOS App。这是我每次都用的一份精确清单（拿去抄吧） 2026 年 6 月 24 日 · 阅读时长 3 分钟 · 查看原文 ↗ Mobile Apps Paywall 我发布的第一款 App 花了比它本该花的多出好几个月的时间。所以我把所有东西都记了下来。这就是我现在每做一款 App 都会跑一遍的清单，从空仓库到上架 App Store，一步都不跳过。它是为发布 iOS App 的开发者准备的。 收藏它。它能帮你省下好几周的时间。 完整清单 技术配置 用你的编程 Agent（Cursor、Claude、Codex）搭好项目 创建 GitHub 仓库 搭好 Expo Go 构建 安装依赖 OTA 更新（无需完整重新构建，就能推送 JS 修复） 接入 Sentry + Mixpanel 接入 Appsflyer apple-appstore-reviewer（Git 仓库） 导航与基础 接入原生 Liquid Glass 导航栏 准备语言本地化 响应式布局（SafeArea + padding） App Store Connect 准备 创建 Bundle Identifier 在 App Store Connect 里创建 App 只有在你真正需要时才用数据库——只有你在做社交/联网类的东西时才需要；其他所有东西都可以存在设备本地。 存储 / 数据库 创建一个 Supabase 项目，或存到本地 连接到代码（URL + API 密钥） 启用 RLS（Row Level Security） 建模你的数据表 Auth / Apple Sign In / Google Sign In——先上付费墙（paywall），再上注册 定义 onboarding 流程 Edge function（删除用户） Onboarding 启动屏 TikTok Ads SDK 与 ATT——先弹 ATT 提示，然后再初始化 SDK Onboarding 步骤 通知 评分弹窗 付费墙（RevenueCat / Superwall） 注册 / 登录（用"保存你的进度"这个说法来包装） 安全的密码字段：textContentType、autoComplete="off"、清空字段 + 导航前延迟 Mixpanel 接入 用 RevenueCat 处理购买 在 App Store Connect 里创建内购产品 在 RevenueCat 里创建项目，添加 App 创建 entitlement 导入 / 创建产品并把它们关联到 entitlement 创建 offerings（例如 default） 在里面设置 packages（monthly / yearly / lifetime） 初始化 SDK，拉取 offerings 实现购买流程 添加恢复购买（Restore Purchases） 在 Supabase 里存储用户的 entitlement 提交一个（未完成的）构建以供审核 设置订阅保护（受保护的页面） 构建取消流程（带一个特别优惠） App Store Connect 列表 App 名称、副标题、关键词 截图（iPhone / iPad） 描述（SEO + 以利益为导向）、promo 文案 上传隐私政策 支持 URL 本地化 审核备注 额外素材 本地化：翻译所有文本（CFBundleLocalizations 必须出现在最终的 Info.plist 里） App 图标 App Store Connect 子页面（隐私 / 年龄分级 / 等等） Widgets 构建与测试 创建构建 测试登录 / 登出 测试购买 在不同设备上测试（尤其是 iPad 和 Pro 机型） 创建 / 测试通知 这就是全部了 我发布的每一款 App 都跑过这份一模一样的清单。真正让发布出问题的地方，恰恰是那些无聊的环节——所以这份清单，就是一个周末发布和花三周调试之间的区别。 我在公开构建——5 款 App、真实的数字、每一次失败和胜利都实时记录。如果这帮你省了时间，就关注我吧。🚐 标签：# X # Mobile Apps # Paywall # Mobile Apps # Subscriptions 相关文章 How to turn attention into consumer-app customers who don't churn That playbook worked when building the product was hard and distribution was cheap, but the opposite is true in 2026. Mobile Apps Paywall Marketing Advertising </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/">https://maxed.wiki/posts/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i.html">← 我把一个 AI 网红做成 UGC 工厂：构建方法与赚钱点</a><a href="s23-i-ve-tested-8-000-faceless-youtube-scripts-these-7-got-200m-views.html" style="text-align:right">我测试了 8000 多个无真人出镜 YouTube 脚本，这 7 个带来 2 亿播放 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

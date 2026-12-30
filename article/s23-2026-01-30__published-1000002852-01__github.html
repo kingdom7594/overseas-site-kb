@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GitHub小白保姆级入门教程从零到上手完全指南 · 解决中国用户最常遇到的问题 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-30T00:20:58+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GitHub小白保姆级入门教程从零到上手完全指南 · 解决中国用户最常遇到的问题</h1>
+
+<div class="meta"><time>2026-01-30</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-30T00:20:58+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>GitHub官方文档</li><li>Git官方文档</li><li>廖雪峰Git教程</li><li>GitHub Education官方页面</li><li>各平台用户社区经验分享</li><li><a href="https://github.com" target="_blank" rel="noopener noreferrer">https://github.com</a></li><li><a href="https://docs.github.com/zh" target="_blank" rel="noopener noreferrer">https://docs.github.com/zh</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-30T00:20:58+08:00</p>
+<p>🐙 GitHub小白保姆级入门教程从零到上手完全指南 · 解决中国用户最常遇到的问题注册耗时约15分钟 ·</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/MtjEBE2bg1sbJZYuZ4uNIA">原文链接 / Source link</a></p>
+<p>🐙 GitHub小白保姆级入门教程</p>
+<p>从零到上手完全指南 · 解决中国用户最常遇到的问题</p>
+<p>注册耗时约15分钟 · 基础操作1周可掌握</p>
+<p>GitHub是全球最大的代码托管平台，拥有超过1亿开发者。 无论你是学生、初级开发者还是想转行编程的新手，掌握GitHub已经成为现代开发者的必备技能。本教程将手把手带你从注册账号到熟练使用GitHub的核心功能，解决中国用户最常遇到的问题。</p>
+<p>📌 TL;DR 一分钟速览</p>
+<p>✦ <strong>GitHub是什么</strong>：基于Git的代码托管平台，可以存储代码、协作开发、展示项目</p>
+<p>✦ <strong>价格</strong>：免费版完全够用，个人开发者无需付费；学生可申请价值数千美元的免费福利包</p>
+<p>✦ <strong>中国能用吗</strong>：可以直接访问，偶尔不稳定，本文提供多种加速方案</p>
+<p>✦ <strong>注册耗时</strong>：约10-15分钟（含邮箱验证和2FA设置）</p>
+<p>✦ <strong>学习周期</strong>：基础操作1周可掌握，熟练使用约1个月</p>
+<p>✦ ✦ ✦</p>
+<p>🔧 Git核心命令速查表</p>
+<p><code>git clone &lt;url&gt;</code> · 下载远程仓库到本地</p>
+<p><code>git status</code> · 查看文件修改情况</p>
+<p><code>git add .</code> · 将所有修改加入暂存区</p>
+<p><code>git commit -m "说明"</code> · 保存修改到本地仓库</p>
+<p><code>git push</code> · 上传到远程仓库</p>
+<p><code>git pull</code> · 下载远程最新代码</p>
+<p>📋 日常工作流程</p>
+<p>编辑代码 → git add . → git commit -m "说明" → git pull → git push</p>
+<p>✦ ✦ ✦</p>
+<p>一 GitHub是什么？为什么要学？</p>
+<p>🤔 What：GitHub到底是干什么的</p>
+<p>Git是一个版本控制工具，帮你记录代码的每一次修改，就像游戏存档一样可以随时回退。GitHub则是基于Git的在线平台，让你可以把代码存到云端、和别人协作开发、展示自己的项目作品。</p>
+<p>💡 简单类比</p>
+<p>Git是你电脑上的记账软件，GitHub是把账本存到云端的银行，还能和朋友共享账本。</p>
+<p>💡 Why：为什么要学GitHub</p>
+<p>🌟 四大理由</p>
+<p>1<strong>求职必备</strong>：90%以上的技术岗位都要求掌握Git/GitHub</p>
+<p>2<strong>作品展示</strong>：GitHub就是程序员的"作品集"，面试官会看你的GitHub主页</p>
+<p>3<strong>学习资源</strong>：全球最优质的开源项目和代码都在GitHub上</p>
+<p>4<strong>免费福利</strong>：学生可以申请价值数千美元的开发工具包</p>
+<p>📋 基础信息速览</p>
+<p><strong>官网：</strong>https://github.com</p>
+<p><strong>所属公司：</strong>微软（2018年收购）</p>
+<p><strong>用户规模：</strong>全球1亿+开发者</p>
+<p><strong>中国访问：</strong>✅ 可直接访问（偶尔不稳定）</p>
+<p><strong>中文界面：</strong>⚠️ 部分支持（可在设置中切换简体中文）</p>
+<p><strong>免费版：</strong>✅ 功能完整，个人使用完全够用</p>
+<p>✦ ✦ ✦</p>
+<p>二 注册账号：保姆级步骤详解</p>
+<p>🔧 准备工作</p>
+<p><strong>开始注册前，请准备：</strong></p>
+<p>✦ <strong>浏览器</strong>：推荐Chrome、Firefox或Edge（不支持IE）</p>
+<p>✦ <strong>邮箱</strong>：推荐使用QQ邮箱或Gmail（163邮箱可能收不到验证码）</p>
+<p>✦ <strong>网络</strong>：如遇页面加载慢，可能需要科学上网</p>
+<p>📝 注册步骤（约10分钟）</p>
+<p>第1步：访问注册页面</p>
+<p>打开浏览器，访问 <code>https://github.com/signup</code> ，点击页面上的 <strong>Sign up</strong> 按钮开始注册。</p>
+<p>第2步：填写邮箱地址</p>
+<p>在输入框中输入你的邮箱地址。系统验证通过后会显示绿色勾勾✓，点击 <strong>Continue</strong> 继续。</p>
+<p>第3步：设置密码</p>
+<p>🔐 密码要求</p>
+<p>✦ 至少8个字符，且必须包含至少一个小写字母</p>
+<p>✦ 或者纯数字需要15个字符以上</p>
+<p>✦ 建议设置包含大小写字母、数字的强密码</p>
+<p>第4步：选择用户名</p>
+<p>用户名是你在GitHub上的唯一标识，选择时请注意：</p>
+<p>✦ 只能用英文字母、数字和连字符(-)</p>
+<p>✦ 不能以连字符开头或结尾</p>
+<p>✦ 不能使用中文</p>
+<p>✦ 建议使用简洁、专业的名称，如 <code>zhangsan</code> 或 <code>john-doe</code></p>
+<p>第5步：邮件订阅选择</p>
+<p>系统询问是否接收产品更新邮件，输入 <strong>n</strong> 拒绝或 <strong>y</strong> 接受，点击 <strong>Continue</strong>。</p>
+<p>第6步：完成人机验证</p>
+<p>点击 <strong>开始解谜</strong>，按提示完成图像识别任务。如果验证码加载不出来，尝试更换浏览器或使用科学上网。</p>
+<p>第7步：邮箱验证</p>
+<p>GitHub会发送一封包含6-8位数字验证码的邮件到你的邮箱。打开邮件，将验证码填入网页，即可完成注册。</p>
+<p>🔒 必须设置：两步验证(2FA)</p>
+<p>⚠️ 重要提醒</p>
+<p>GitHub强制要求所有用户启用两步验证，不设置会导致部分功能受限。由于GitHub的短信验证不支持中国+86手机号，你必须使用验证器App。</p>
+<p>📱 推荐方式：使用验证器App</p>
+<p>1在手机应用商店下载 Microsoft Authenticator 或 Google Authenticator</p>
+<p>2登录GitHub → 点击头像 → <strong>Settings</strong> → <strong>Password and authentication</strong></p>
+<p>3点击 <strong>Enable two-factor authentication</strong></p>
+<p>4用手机App扫描页面上的二维码</p>
+<p>5输入App显示的6位验证码</p>
+<p>6下载并保存恢复码（极其重要！丢失后账号可能无法恢复）</p>
+<p>🔧 常见注册问题解决</p>
+<p><strong>邮箱收不到验证码</strong> → 检查垃圾邮件文件夹；避免使用163邮箱</p>
+<p><strong>验证码加载失败</strong> → 更换浏览器；清除缓存；使用科学上网</p>
+<p><strong>页面卡住不跳转</strong> → 尝试用手机浏览器完成注册</p>
+<p><strong>2FA没有中国手机选项</strong> → 必须使用验证器App，不支持短信验证</p>
+<p>✦ ✦ ✦</p>
+<p>三 核心功能实操教程</p>
+<p>📁 功能1：创建你的第一个仓库（Repository）</p>
+<p>仓库就是存放项目代码的地方，相当于一个项目文件夹。</p>
+<p>✅ 创建步骤</p>
+<p>1登录GitHub，点击页面右上角的 <strong>+</strong> 图标</p>
+<p>2选择 <strong>New repository</strong></p>
+<p>3填写仓库名称（如 <code>my-first-project</code>）</p>
+<p>4选择 <strong>Public</strong>（公开）或 <strong>Private</strong>（私有）</p>
+<p>5勾选 <strong>Add a README file</strong>（推荐）</p>
+<p>6点击 <strong>Create repository</strong></p>
+<p>🎉 恭喜！</p>
+<p>完成后你就拥有了第一个GitHub仓库！</p>
+<p>💻 功能2：Git基础操作</p>
+<p>在使用Git命令前，需要先安装Git。Windows用户访问 <code>https://git-scm.com/download/win</code> 下载安装，Mac用户在终端执行 <code>xcode-select --install</code>。</p>
+<p>🔧 首次使用配置</p>
+<p>git config --global user.name "你的名字"<br />
+git config --global user.email "你的邮箱"</p>
+<p>📥 克隆仓库到本地</p>
+<p>git clone https://github.com/用户名/仓库名.git</p>
+<p>📤 日常工作流程</p>
+<h1>1. 进入项目文件夹</h1>
+<p>cd 仓库名</p>
+<h1>2. 修改代码后，添加所有改动</h1>
+<p>git add .</p>
+<h1>3. 提交到本地（-m后写本次修改说明）</h1>
+<p>git commit -m "添加了新功能"</p>
+<h1>4. 推送到GitHub</h1>
+<p>git push</p>
+<p>🖥️ 功能3：GitHub Desktop图形化工具</p>
+<p>如果你觉得命令行太难，可以使用GitHub官方的图形化工具。</p>
+<p>📥 安装步骤</p>
+<p>1访问 <code>https://desktop.github.com/download/</code></p>
+<p>2下载对应系统版本并安装</p>
+<p>3登录GitHub账号</p>
+<p><strong>基本操作：</strong>左侧显示文件变化 → 底部输入提交信息 → 点击 <strong>Commit to main</strong> → 点击 <strong>Push origin</strong> 推送到远程</p>
+<p>🌐 功能4：GitHub Pages免费建站</p>
+<p>GitHub Pages可以让你免费搭建个人网站。</p>
+<p>✅ 创建步骤</p>
+<p>1创建一个名为 <code>用户名.github.io</code> 的仓库</p>
+<p>2上传一个 <code>index.html</code> 文件作为首页</p>
+<p>3进入仓库 → Settings → Pages → Source选择 <strong>main</strong> 分支</p>
+<p>4几分钟后访问 <code>https://用户名.github.io</code> 即可看到你的网站</p>
+<p>📋 功能5：Issues任务管理</p>
+<p>Issues用于记录Bug、提出建议或管理任务。</p>
+<p><strong>创建Issue：</strong>进入仓库 → 点击 <strong>Issues</strong> 标签 → 点击 <strong>New Issue</strong> → 填写标题和详细描述 → 点击 <strong>Submit new issue</strong></p>
+<p>🔀 功能6：Pull Request协作流程</p>
+<p>当你想为别人的项目贡献代码时，需要通过PR（Pull Request）：</p>
+<p>1<strong>Fork</strong>：点击目标仓库右上角的 Fork 按钮，复制到自己账号</p>
+<p>2<strong>Clone</strong>：克隆到本地并创建新分支修改代码</p>
+<p>3<strong>Push</strong>：推送修改到自己的Fork仓库</p>
+<p>4<strong>Create PR</strong>：回到GitHub点击 <strong>Compare &amp; pull request</strong></p>
+<p>5等待项目维护者审核和合并</p>
+<p>✦ ✦ ✦</p>
+<p>四 费用详解：Free够用吗？</p>
+<p>💰 定价对比表</p>
+<p>Free<strong>$0 永久免费</strong> · 无限公/私有仓库、2000分钟CI/CD、500MB存储 · 个人开发者首选</p>
+<p>Pro<strong>$4/月</strong> · 3000分钟CI/CD、2GB存储、高级代码审查 · 个人高级需求</p>
+<p>Team<strong>$4/用户/月</strong> · 团队协作功能、多审查者、Web支持 · 中小团队</p>
+<p>Enterprise<strong>$21/用户/月起</strong> · SSO单点登录、高级审计、自托管选项 · 大型企业</p>
+<p>🎁 省钱技巧</p>
+<p>🎓 技巧1：学生免费获取Pro + Copilot</p>
+<p>如果你是在校学生，强烈推荐申请 GitHub Student Developer Pack：</p>
+<p>✦ <strong>GitHub Pro</strong> 免费</p>
+<p>✦ <strong>GitHub Copilot Pro</strong> 免费（AI编程助手，价值$19/月）</p>
+<p>✦ <strong>JetBrains全套IDE</strong> 免费</p>
+<p>✦ <strong>DigitalOcean $200云服务额度</strong></p>
+<p>✦ 以及100多个合作伙伴的免费福利</p>
+<p><strong>申请地址：</strong>https://education.github.com/pack/join</p>
+<p>💡 技巧2：年付更划算</p>
+<p>付费计划选择年付通常可节省约10-17%的费用。</p>
+<p>💎 技巧3：Free版对个人完全够用</p>
+<p>对于个人学习和小项目开发，Free版的功能已经非常完整：</p>
+<p>✦ 无限私有仓库</p>
+<p>✦ 每月2000分钟的GitHub Actions（自动化CI/CD）</p>
+<p>✦ 120核心小时的Codespaces云开发环境</p>
+<p>💳 支付方式说明</p>
+<p>✅<strong>Visa/Mastercard信用卡</strong> · 推荐使用</p>
+<p>✅<strong>PayPal</strong> · 可绑定国内信用卡</p>
+<p>❌<strong>支付宝/微信</strong> · 不支持</p>
+<p>✦ ✦ ✦</p>
+<p>五 真实优缺点分析</p>
+<p>👍 优点：为什么选择GitHub</p>
+<p>✦ <strong>社区最大</strong>：1亿+开发者，几乎所有优质开源项目都在这里</p>
+<p>✦ <strong>功能完善</strong>：Issues、Projects、Actions、Pages等一站式解决</p>
+<p>✦ <strong>免费慷慨</strong>：免费版功能强大，个人使用完全够用</p>
+<p>✦ <strong>求职加分</strong>：GitHub主页就是程序员的简历，面试官会看</p>
+<p>✦ <strong>AI加持</strong>：Copilot是目前最强的AI编程助手</p>
+<p>✦ <strong>生态丰富</strong>：与VS Code、各种CI/CD工具深度集成</p>
+<p>👎 缺点：需要注意的问题</p>
+<p>✦ <strong>中国访问不稳定</strong>：偶尔加载慢或打不开，需要配置加速</p>
+<p>✦ <strong>图片加载问题</strong>：头像和README图片经常加载失败</p>
+<p>✦ <strong>没有中文客服</strong>：遇到问题只能看英文文档或社区求助</p>
+<p>✦ <strong>2FA不支持中国手机</strong>：必须使用验证器App</p>
+<p>✦ <strong>学习曲线</strong>：Git概念对新手有一定门槛</p>
+<p>✦ ✦ ✦</p>
+<p>六 竞品对比：GitHub vs GitLab vs Gitee vs Bitbucket</p>
+<p>📊 功能对比表</p>
+<p><strong>GitHub</strong> · 中国访问⚠️偶尔不稳定 · 社区⭐⭐⭐⭐⭐ · AI助手最强</p>
+<p><strong>GitLab</strong> · 中国访问⚠️一般 · 社区⭐⭐⭐⭐ · DevOps一体化最强</p>
+<p><strong>Gitee（码云）</strong> · 中国访问✅极快 · 中文界面✅完整 · 国内首选</p>
+<p><strong>Bitbucket</strong> · 中国访问⚠️一般 · Atlassian生态深度集成</p>
+<p>🎯 如何选择？</p>
+<p><strong>学习编程、求职展示</strong> → GitHub（全球标准，面试官认可）</p>
+<p><strong>参与开源项目</strong> → GitHub（所有主流开源项目都在这）</p>
+<p><strong>需要最快访问速度</strong> → Gitee（国内服务器，速度最快）</p>
+<p><strong>公司内部项目、数据合规</strong> → Gitee（符合国内法规）</p>
+<p><strong>完整DevOps一体化</strong> → GitLab（CI/CD功能最完善）</p>
+<p><strong>已使用Jira/Confluence</strong> → Bitbucket（Atlassian生态深度集成）</p>
+<p>💡 双平台策略推荐</p>
+<p>对于中国用户，推荐 GitHub + Gitee 双平台策略：</p>
+<p>✦ 主仓库放在GitHub（利用全球社区和求职价值）</p>
+<p>✦ 用Gitee导入GitHub仓库作为镜像（加速克隆下载）</p>
+<p>✦ ✦ ✦</p>
+<p>七 常见问题FAQ</p>
+<p>❓ Q1：Git和GitHub有什么区别？</p>
+<p>Git 是一个版本控制工具，安装在你的电脑上，用于管理代码版本。GitHub 是基于Git的云端平台，用于存储代码和协作。简单说：Git是工具，GitHub是平台。</p>
+<p>❓ Q2：GitHub在中国能正常访问吗？</p>
+<p>可以直接访问，无需翻墙。但偶尔会出现加载慢或图片显示不出来的情况。<strong>解决方案：</strong>修改hosts文件、使用加速工具（如dev-sidecar），或配置Git代理。</p>
+<p>❓ Q3：git clone速度很慢怎么办？</p>
+<p><strong>推荐方案：</strong></p>
+<p>✦ 使用浅克隆：<code>git clone --depth=1 &lt;url&gt;</code></p>
+<p>✦ 使用Gitee导入后从Gitee克隆</p>
+<p>✦ 配置Git代理：<code>git config --global http.proxy http://127.0.0.1:7890</code></p>
+<p>❓ Q4：为什么2FA设置没有中国手机选项？</p>
+<p>GitHub的短信验证不支持+86号码。你必须使用验证器App（如Microsoft Authenticator或Google Authenticator）来完成2FA设置。</p>
+<p>❓ Q5：提交代码时出现冲突怎么办？</p>
+<p>1打开有冲突的文件，找到 <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD</code> 和 <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code> 标记</p>
+<p>2手动选择要保留的代码，删除冲突标记</p>
+<p>3执行 <code>git add .</code> 然后 <code>git commit -m "解决冲突"</code></p>
+<p>4执行 <code>git push</code></p>
+<p>❓ Q6：如何撤销最后一次commit？</p>
+<h1>撤销commit，保留代码修改</h1>
+<p>git reset --soft HEAD^</p>
+<h1>完全撤销，代码也回退</h1>
+<p>git reset --hard HEAD^</p>
+<p>❓ Q7：大文件（超过100MB）怎么上传？</p>
+<p>GitHub限制单文件最大100MB。解决方案是使用Git LFS（Large File Storage）：</p>
+<p>git lfs install<br />
+git lfs track "*.mp4"<br />
+git add .gitattributes<br />
+git add large_file.mp4<br />
+git commit -m "add large file"<br />
+git push</p>
+<p>❓ Q8：忘记保存2FA恢复码怎么办？</p>
+<p>如果你还能登录账号，立即到 <strong>Settings → Password and authentication → Recovery codes</strong> 重新生成并保存。如果已经无法登录且没有恢复码，需要联系GitHub支持团队，可能需要提供身份证明。</p>
+<p>✦ ✦ ✦</p>
+<p>八 Checklist 行动清单</p>
+<p>📅 第一天：完成注册</p>
+<p>☐ 访问 github.com/signup 注册账号</p>
+<p>☐ 完成邮箱验证</p>
+<p>☐ 下载验证器App并设置2FA</p>
+<p>☐ 保存恢复码到安全位置</p>
+<p>☐ 完善个人资料（头像、简介）</p>
+<p>📅 第一周：基础操作</p>
+<p>☐ 安装Git（git-scm.com）</p>
+<p>☐ 配置用户名和邮箱</p>
+<p>☐ 创建第一个仓库</p>
+<p>☐ 学会 git clone/add/commit/push/pull</p>
+<p>☐ 尝试安装GitHub Desktop</p>
+<p>📅 第二周：进阶功能</p>
+<p>☐ 配置SSH Key（免密码操作）</p>
+<p>☐ 学习分支操作（branch/merge）</p>
+<p>☐ 创建第一个Issue</p>
+<p>☐ 尝试Fork一个项目并提交PR</p>
+<p>☐ 如遇访问慢，配置加速方案</p>
+<p>📅 第三周：实战应用</p>
+<p>☐ 用GitHub Pages搭建个人网站</p>
+<p>☐ 完成一个小项目并推送到GitHub</p>
+<p>☐ 如果是学生，申请Student Developer Pack</p>
+<p>☐ 尝试GitHub Actions自动化</p>
+<p>✦ ✦ ✦</p>
+<p>九 延伸学习资源</p>
+<p>📚 官方资源</p>
+<p>✦ <strong>GitHub官方文档（中文）</strong>：https://docs.github.com/zh</p>
+<p>✦ <strong>Git官方教程</strong>：https://git-scm.com/book/zh/v2</p>
+<p>✦ <strong>GitHub Skills</strong>：https://skills.github.com（交互式学习）</p>
+<p>📖 中文教程推荐</p>
+<p>✦ <strong>廖雪峰Git教程</strong>：https://www.liaoxuefeng.com/wiki/896043488029600 （入门首选）</p>
+<p>✦ <strong>菜鸟教程Git</strong>：https://www.runoob.com/git/git-tutorial.html</p>
+<p>✦ <strong>Learn Git Branching</strong>：https://learngitbranching.js.org/?locale=zh_CN （可视化学习）</p>
+<p>🛠️ 练手项目</p>
+<p>✦ <strong>First Contributions</strong>：https://github.com/firstcontributions/first-contributions （完成你的第一次开源贡献）</p>
+<p>✦ <strong>创建个人主页仓库</strong>：创建一个与用户名同名的仓库，README会显示在你的GitHub首页</p>
+<p>🔧 工具推荐</p>
+<p>✦ <strong>GitHub Desktop</strong>：https://desktop.github.com （图形化Git工具）</p>
+<p>✦ <strong>VS Code</strong>：https://code.visualstudio.com （推荐编辑器，内置Git支持）</p>
+<p>✦ <strong>dev-sidecar</strong>：https://github.com/docmirror/dev-sidecar （GitHub访问加速）</p>
+<p>✦ <strong>SwitchHosts</strong>：https://github.com/oldj/SwitchHosts （自动更新hosts）</p>
+<p>✦ ✦ ✦</p>
+<p>🚀 最后提醒</p>
+<p>GitHub的核心价值在于"用起来"。不要追求一次性学会所有功能，先从 clone → add → commit → push 这个基本流程开始，在实际项目中边用边学才是最快的进步方式。</p>
+<p>祝你GitHub之旅顺利！🎉</p>
+<p>📌 <strong>声明</strong>：本文所有信息均来自公开网络资源，仅供参考和学习使用。GitHub产品功能和定价可能随时变化，请以官网为准。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>GitHub官方文档</p>
+</li>
+<li>
+<p>Git官方文档</p>
+</li>
+<li>
+<p>廖雪峰Git教程</p>
+</li>
+<li>
+<p>GitHub Education官方页面</p>
+</li>
+<li>
+<p>各平台用户社区经验分享</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com</p>
+</li>
+<li>
+<p>https://docs.github.com/zh</p>
+</li>
+<li>
+<p>https://git-scm.com/book/zh/v2</p>
+</li>
+<li>
+<p>https://education.github.com/pack</p>
+</li>
+<li>
+<p>https://desktop.github.com</p>
+</li>
+<li>
+<p>https://www.liaoxuefeng.com/wiki/896043488029600</p>
+</li>
+<li>
+<p>https://www.runoob.com/git/git-tutorial.html</p>
+</li>
+<li>
+<p>https://learngitbranching.js.org/?locale=zh_CN</p>
+</li>
+<li>
+<p>https://gitee.com</p>
+</li>
+<li>
+<p>https://about.gitlab.com</p>
+</li>
+<li>
+<p>https://bitbucket.org</p>
+</li>
+<li>
+<p>https://github.com/docmirror/dev-sidecar</p>
+</li>
+<li>
+<p>https://github.com/oldj/SwitchHosts</p>
+</li>
+<li>
+<p>https://github.com/firstcontributions/first-contributions</p>
+</li>
+<li>
+<p>https://skills.github.com</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-30__published-1000002852-01__github" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s21-2650087793.html">← 大白话讲清楚出海网站赚钱逻辑：为什么能赚钱？赚的谁的钱？怎么赚到的？需要做什么？</a><a href="s23-2026-01-30__published-2650966218-01__airbnbbrian-chesky-800-71.html" style="text-align:right">Airbnb创始人Brian Chesky ： 毕业时相信自己一事无成」却市值超过 800亿美元【百位人物（71）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

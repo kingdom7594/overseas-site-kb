@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GEO 开源 Skill：ChatGPT 的 Fan-out Queries 报告 · 网站出海知识库</title>
+<meta name="description" content="Post Container 你问 ChatGPT 一个问题，它在回答前到底搜了什么？ 对做 GEO 的人来说，关键不只是答案，还包括：问题被展开成了哪些搜索词、搜索返回了哪些来源，以及哪些页面最终被引用。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GEO 开源 Skill：ChatGPT 的 Fan-out Queries 报告</h1>
+
+<div class="meta"><time>2026-10-14</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 你问 ChatGPT 一个问题，它在回答前到底搜了什么？ 对做 GEO 的人来说，关键不只是答案，还包括：问题被展开成了哪些搜索词、搜索返回了哪些来源，以及哪些页面最终被引用。</p></div>
+<div class="box"><h2>要点</h2><ul><li>补齐主题覆盖：AI 围绕核心问题还会搜哪些子主题，站内哪些还没回答</li><li>发现内容缺口：对比搜索词、搜索来源和已有页面，找出值得新增的实体、场景、比较关系和用户问题</li><li>调整内容结构：把反复出现的搜索意图组织成专题页、支柱页和内链，搭成 Topic Cluster，而不是零散追单个关键词</li><li>排内容优先级：结合来源类型和最终引用，判断这个主题更适合做产品页、比较页、教程、案例还是数据型内容</li><li>原问题直送：不重写、不偷加研究指令，便于对比不同模型和参数</li><li>保存原始响应：先写入完整 raw-response.json，再做任何解析</li><li>提取可见搜索词：只保留 API 实际返回的 queries 或 query</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>你问 ChatGPT 一个问题，它在回答前到底搜了什么？</p>
+<p>对做 GEO 的人来说，关键不只是答案，还包括：问题被展开成了哪些搜索词、搜索返回了哪些来源，以及哪些页面最终被引用。手动追踪这条链路很麻烦：要调 Responses API、开启 Web Search、保存完整 JSON，再从层层 output 中找 <code>web_search_call</code>、<code>queries</code>、<code>sources</code> 和 <code>url_citation</code>。而且，搜索返回的来源不等于最终答案引用的来源。</p>
+<p>所以我把这套流程做成了 Agent Skill：<strong>chatgpt-fanout-queries</strong>。</p>
+<p>给它一个真实问题，它会保留 API 返回的可见搜索轨迹，提取搜索词、工具调用、来源 URL、最终引用和回答，并生成可离线打开的 HTML 报告。</p>
+<p><strong>开源 + 免费，欢迎用起来、提 Issue、一起把它做得更实用。</strong></p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/open-growth-skills/tree/main/chatgpt-fanout-queries/">https://github.com/JeffLi1993/open-growth-skills/tree/main/chatgpt-fanout-queries/</a></p>
+<h3>一、为什么做这个 Skill？</h3>
+<p>Query fan-out 已经成了 GEO 里一个很重要的视角。</p>
+<p>用户输入的可能只是一句“best ai video generator”，但模型搜索时会把它展开成更具体的方向：某个产品的导出能力、某个工具的 AI 生成功能、某个平台的使用场景。你的页面能不能被看见，往往取决于它是否命中了这些展开后的需求。</p>
+<p>这个 Skill 做的，就是把展开后的搜索词、搜索来源和最终引用原样拿出来。它只记录 Responses API 实际返回的内容。如图：</p>
+<h4>这些输出能拿来做什么？</h4>
+<p>一句话：<strong>把 AI 的可见搜索词和你的站内内容对照，找出已覆盖、覆盖太浅和完全缺失的 topic。</strong> 落到内容营销上，主要有四种用法：</p>
+<ul>
+<li><strong>补齐主题覆盖</strong>：AI 围绕核心问题还会搜哪些子主题，站内哪些还没回答</li>
+<li><strong>发现内容缺口</strong>：对比搜索词、搜索来源和已有页面，找出值得新增的实体、场景、比较关系和用户问题</li>
+<li><strong>调整内容结构：</strong>把反复出现的搜索意图组织成专题页、支柱页和内链，搭成 Topic Cluster，而不是零散追单个关键词</li>
+<li><strong>排内容优先级：</strong>结合来源类型和最终引用，判断这个主题更适合做产品页、比较页、教程、案例还是数据型内容</li>
+</ul>
+<p>要提醒的是，单次结果只是选题线索，不代表搜索量、排名难度，也不保证被 AI 引用。更稳的做法是用多组真实问题重复运行，再结合已有关键词、GSC 数据和业务相关性判断。</p>
+<p><strong>开源 + 免费，欢迎用起来、提 Issue、一起把它做得更实用。</strong></p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/open-growth-skills/tree/main/chatgpt-fanout-queries/">https://github.com/JeffLi1993/open-growth-skills</a></p>
+<h3>二、它具体会做什么？</h3>
+<p>整个工作流不是一句 prompt 碰运气，而是一条可复现的数据流程：</p>
+<ul>
+<li><strong>原问题直送</strong>：不重写、不偷加研究指令，便于对比不同模型和参数</li>
+<li><strong>保存原始响应</strong>：先写入完整 <code>raw-response.json</code>，再做任何解析</li>
+<li><strong>提取可见搜索词</strong>：只保留 API 实际返回的 <code>queries</code> 或 <code>query</code></li>
+<li><strong>分开来源与引用</strong>：搜索结果出现过，不等于最终答案使用了它</li>
+<li><strong>保留调用记录</strong>：搜索、打开页面、页内查找分开计数</li>
+<li><strong>生成结构化产物</strong>：JSON、CSV、Markdown 和一份完整 HTML 报告</li>
+<li><strong>附加白话概览</strong>：在线模式下，默认再调用一次同一模型，根据已采集数据概括搜索角度、来源类型与明显遗漏</li>
+</ul>
+<p>每次运行都会建立一个独立目录，里面保留：</p>
+<p>| 文件 | 用途 |<br />
+| raw-response.json | 完整 API 原始响应 |<br />
+| request.json | 原问题与请求参数，不含 API Key |<br />
+| summary.json | 模型、状态、用量、调用与来源统计 |<br />
+| queries.json | API 暴露的 fan-out 搜索词 |<br />
+| web-search-calls.json | 原样保留的 Web Search 工具调用 |<br />
+| sources.csv | 搜索来源与引用 URL 的并集 |<br />
+| citations.json | 最终答案里的 URL 引用与原始偏移 |<br />
+| answer.md | 回答正文与去重后的引用链接 |<br />
+| overview.md | 模型生成的中文概览，可选 |<br />
+| report.html | 自包含、可离线打开的可视化报告 |</p>
+<p>数据是可以继续分析的，报告是可以直接给人看的。如图：best ai ppt maker 、best ai video generator 案例：</p>
+<h3>三、一个真实案例</h3>
+<p>我用这个 Skill 跑了一次：best ai ppt maker</p>
+<p>结果如下：</p>
+<p>这次 API 返回了 <strong>1 次 Web Search 工具调用</strong>，但这次调用里实际暴露了 <strong>4 条搜索词</strong>：</p>
+<p>另外搜索返回了 <strong>41 个来源 URL</strong>，最终答案则引用了 <strong>3 个 URL</strong>。</p>
+<p>这些结果有啥用呢？</p>
+<p><strong>1、「内容方向」</strong>：如果你要做营销内容，你要创作的主题方向</p>
+<p><strong>2、「内容竞品」</strong>：对应来源 &amp; 被引用的内容 URL 都是你参考对象</p>
+<p><strong>3、「内容营销渠道」</strong>：这些 domains 有些就是你后续做内容营销的平台</p>
+<p>对 GEO 研究来说，这些差异正是最值得分析的部分。</p>
+<p><strong>开源 + 免费，欢迎用起来、提 Issue、一起把它做得更实用。</strong></p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/open-growth-skills/tree/main/chatgpt-fanout-queries/">https://github.com/JeffLi1993/open-growth-skills</a></p>
+<h3>四、怎么用？</h3>
+<p>它是一个标准 Agent Skill，仓库发布后可以这样安装：</p>
+<p>| npx skills add github.com/JeffLi1993/open-growth-skills --skill chatgpt-fanout-queries |</p>
+<p>然后直接把要研究的问题交给 Agent。例如：</p>
+<p>| 用 chatgpt-fanout-queries 分析：best ai website builder for a SaaS startup |</p>
+<p><strong>这个注意，需要你先配置下 Open API 的 key：在 .env 里配置你自己的 OPENAI_API_KEY 和默认模型即可</strong>。API Key 只放在本地，不会写入研究报告。</p>
+<h3>五、这个 Skill 刻意保持克制</h3>
+<p>有些事它是故意不做的：</p>
+<ul>
+<li>API 没给搜索词，不会根据答案去猜</li>
+<li>搜到的来源和答案里引用的来源分开算，不混成一个数</li>
+<li>不会因为某个结果排在前面，就说它更重要、更可信</li>
+<li>不会说 API 跑出来的结果就等于 ChatGPT 网页版</li>
+</ul>
+<p>不是做不到，而是不该做。</p>
+<p><strong>做 GEO，数据少一点没关系，最怕的是把猜的当成真的。</strong></p>
+<h3>最后说两句</h3>
+<p>我做这个 Skill，不是为了又做一个输入问题、输出答案的 AI 工具。</p>
+<p>它真正想解决的是：当你在研究 AI 搜索时，怎么把一次本来很难复核的过程，变成一组可保存、可对比、可重新解析的研究产物。</p>
+<p>问题是怎么被展开的，哪些页面出现在搜索来源中，哪些又真正出现在答案里 - 把这些看清楚，才能让 GEO 从猜模型喜欢什么，走向对可见证据分析 &amp; 内容方向的建设。</p>
+<p>GitHub 地址：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/open-growth-skills/tree/main/chatgpt-fanout-queries/">https://github.com/JeffLi1993/open-growth-skills</a></p>
+<p>觉得有用欢迎给个 Star ⭐，有想法就提 Issue，也欢迎拿你的真实 GEO 问题来测试。</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://saas-seo-playbook/08-seo-foundation/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://saas-seo-playbook/07-url-structure/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%9A%E8%BF%99%E4%B8%AA-Skill%EF%BC%9F">一、为什么做这个 Skill？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E8%BF%99%E4%BA%9B%E8%BE%93%E5%87%BA%E8%83%BD%E6%8B%BF%E6%9D%A5%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F">这些输出能拿来做什么？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E5%AE%83%E5%85%B7%E4%BD%93%E4%BC%9A%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F">二、它具体会做什么？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E4%B8%80%E4%B8%AA%E7%9C%9F%E5%AE%9E%E6%A1%88%E4%BE%8B">三、一个真实案例</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F">四、怎么用？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81%E8%BF%99%E4%B8%AA-Skill-%E5%88%BB%E6%84%8F%E4%BF%9D%E6%8C%81%E5%85%8B%E5%88%B6">五、这个 Skill 刻意保持克制</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E6%9C%80%E5%90%8E%E8%AF%B4%E4%B8%A4%E5%8F%A5">最后说两句</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/chatgpt-fanout-queries/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a><a class="rel" href="s23-1b-retro-arbitrage-liquidating-low-poly-cac.html"><span>10 亿美元复古套利：清算低多边形风格的获客成本</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s21-2650093620.html">← 哥飞带你吃瓜</a><a href="s17-2026-state-of-b2b-gtm-report.html" style="text-align:right">What&#x27;s working in B2B GTM in 2026 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

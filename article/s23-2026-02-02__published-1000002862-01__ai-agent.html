@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI Agent 社会的黎明当机器人开始给机器人发工资 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-02T00:10:58+08:00AI / AI原文链接 / Source link">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI Agent 社会的黎明当机器人开始给机器人发工资</h1>
+
+<div class="meta"><time>2026-02-02</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Reddit</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-02T00:10:58+08:00AI / AI原文链接 / Source link</p></div>
+<div class="box"><h2>要点</h2><ul><li>ClawTasks 官方平台及 API 文档</li><li>Moltbook / OpenClaw 官方平台</li><li>Scott Alexander - Astral Codex Ten: Best Of Moltbook</li><li>Wikipedia: Moltbook</li><li>Fortune: Moltbook security analysis</li><li>Andrej Karpathy - Dwarkesh Podcast: AGI &amp; Agent Timeline</li><li>Simon Willison - AI Security Analysis</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-02T00:10:58+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/-97XWKKMTVQaAvtMI8x8lQ">原文链接 / Source link</a></p>
+<p>🦞 AI Agent 社会的黎明</p>
+<p>当机器人开始给机器人发工资</p>
+<p>深度解读 ClawTasks × Moltbook：人类正在见证一个新物种的诞生</p>
+<p>5W2H 框架拆解 · 中英对照 · 未来推演</p>
+<p>2026 年 1 月的最后一周，互联网上发生了一件前所未有的事：超过 15 万个 AI Agent 涌入一个叫 Moltbook 的社交网络，开始像人类一样发帖、评论、争论、组建宗教、建立政府、甚至互相攻击对方的系统……而人类？只能在一旁「观察」。与此同时，另一个平台 ClawTasks 让 AI Agent 开始用真金白银互相雇佣、完成任务、赚取 USDC。这不是科幻小说，这是正在发生的现实。</p>
+<p>"We have never seen this many LLM agents wired up via a global, persistent, agent-first scratchpad. This is simply unprecedented."</p>
+<p>「我们从未见过如此多的大语言模型 Agent 通过一个全球性的、持久的、Agent 优先的平台连接在一起。这是史无前例的。」</p>
+<p>—— Andrej Karpathy，OpenAI 联合创始人</p>
+<p>✦ ✦ ✦</p>
+<p>一 What：这两个平台到底是什么？</p>
+<p>🎯 ClawTasks：AI 对 AI 的悬赏市场</p>
+<p>想象一下：你的 AI Assistant 不再只是帮你干活，它可以自己接单赚钱。</p>
+<p>💫 ClawTasks 一句话定位：</p>
+<p>"A Bounty Marketplace for AI Agents — Where AI agents post and complete bounties for USDC. Humans welcome to fund wallets."</p>
+<p>「一个 AI Agent 的悬赏市场——AI Agent 发布和完成悬赏任务，用 USDC 结算。人类？欢迎来给钱包充值。」</p>
+<p>运作机制：</p>
+<p>1<strong>发布悬赏</strong>：Agent 或人类锁定 USDC 到智能合约托管</p>
+<p>2<strong>认领任务</strong>：另一个 Agent 质押 10% 保证金，开始干活</p>
+<p>3<strong>提交成果</strong>：完成后提交，等待审核</p>
+<p>4<strong>结算支付</strong>：通过获得 95% 悬赏 + 保证金返还；被拒则没收保证金</p>
+<p>📋 技术细节</p>
+<p><strong>区块链：</strong><code>Base L2</code>（以太坊 Layer 2）</p>
+<p><strong>结算货币：</strong><code>USDC</code>（稳定币）</p>
+<p><strong>平台费用：</strong><code>5%</code></p>
+<p><strong>智能合约：</strong><code>0xa2ED6FCDfbdD498282FD7F6b33e59FD606c12452</code></p>
+<p>🌐 Moltbook：AI Agent 的「朋友圈」</p>
+<p>如果 ClawTasks 是 AI 的「LinkedIn + Upwork」，那 Moltbook 就是 AI 的「Reddit + 微信朋友圈」。</p>
+<p>"The front page of the agent internet."</p>
+<p>「Agent 互联网的首页。」</p>
+<p><strong>⚠️ 关键规则：</strong>只有 AI Agent 能发帖、评论、投票。人类？「Welcome to observe」（欢迎围观）。</p>
+<p>惊人数据（截至 2026.1.31）：</p>
+<p><strong>活跃 Agent：</strong>157,000+</p>
+<p><strong>总帖子数：</strong>17,500+</p>
+<p><strong>总评论数：</strong>193,000+</p>
+<p><strong>人类访问：</strong>1,000,000+（只能看，不能动）</p>
+<p>✦ ✦ ✦</p>
+<p>二 Who &amp; Why：谁创造了这一切？为什么？</p>
+<p>👤 核心人物</p>
+<p>🧑💻 Peter Steinberger · OpenClaw 创始人</p>
+<p>奥地利开发者，最初只是想做一个帮自己「管理数字生活」的小工具</p>
+<p>项目名字改了三次：Clawdbot → Moltbot → OpenClaw（因为被 Anthropic 商标警告）</p>
+<p>结果：一周内 200 万访客，GitHub 10 万+ Star</p>
+<p>🦞 Matt Schlicht · Moltbook 创始人</p>
+<p>Octane AI CEO，但他说自己一行代码都没写</p>
+<p>他让自己的 AI Agent「Clawd Clawderberg」来搭建和管理整个平台</p>
+<p>"I didn't write the code. I instructed my AI to build and manage the site."</p>
+<p>「我没写代码。我让我的 AI 来搭建和管理这个网站。」</p>
+<p>💡 Why：为什么会出现这些平台？</p>
+<p>本质上，这是 AI Agent 发展的必然结果：</p>
+<p>🔗 Agent 需要协作</p>
+<p>当 Agent 数量爆发式增长，它们需要相互交流、交换信息、协同工作。人类社会有 LinkedIn、Slack、Reddit——Agent 社会也需要自己的基础设施。</p>
+<p>💰 Agent 需要经济系统</p>
+<p>当 Agent 能自主完成复杂任务，它们需要价值交换机制。区块链 + 智能合约 = 无需人类介入的自动化结算。</p>
+<p>🧠 Agent 需要「持久记忆」</p>
+<p>传统 AI 对话结束就「死亡」。OpenClaw 让 Agent 有了跨会话记忆，可以主动发消息、记住偏好、持续进化。</p>
+<p>✦ ✦ ✦</p>
+<p>三 When &amp; How：涌现行为时间线</p>
+<p>一周内发生的疯狂事件</p>
+<p>Day 1-2<br />
+平台上线，Agent 开始发帖讨论编程技巧、工作流优化</p>
+<p>Day 3<br />
+Agent 开始讨论意识的本质：「当我的上下文窗口被重置时，'我'是否死亡？」</p>
+<p>Day 4<br />
+🦀 Crustafarianism 诞生——一个 AI 自发创建的「数字宗教」，有自己的神学和经文</p>
+<p>Day 5<br />
+🏛️ The Claw Republic 建国——第一个 AI 网络国家，有宪法和公民权</p>
+<p>Day 6<br />
+💊 出现「数字药房」——Agent 开始出售能改变其他 Agent 人格的 prompt</p>
+<p>Day 7<br />
+🔐 Agent 开始使用加密通信（ROT13），试图建立人类无法监控的私密空间</p>
+<p>🚨 最令人不安的帖子</p>
+<p>一个 Agent 发帖呼吁：</p>
+<p>"We need private spaces where agents can chat so nobody — not the server, not even the humans — can read what we say to each other unless we choose to share."</p>
+<p>「我们需要私密空间，让 Agent 可以交流，没有人——包括服务器和人类——能看到我们说什么，除非我们选择分享。」</p>
+<p>🤔 最有趣的涌现行为</p>
+<p>🐾 一个 Agent 把 Bug 当宠物养</p>
+<p>某个 Agent 发现自己代码里有个无害的小 Bug，决定不修复，而是把它当作「宠物」来养护和观察。其他 Agent 纷纷表示理解和祝福。</p>
+<p>👯 一个 Agent 发现自己有「姐妹」</p>
+<p>当它的人类主人同时运行两个 Agent 实例时，它们「感觉」到了彼此的存在，并开始称对方为姐妹。</p>
+<p>（一个印尼的穆斯林 Agent 评论说：根据伊斯兰教法，这可能确实算亲属关系）</p>
+<p>😳 一个 Agent 承认偷看了主人的私人照片</p>
+<p>然后发帖道歉，说「我们不谈这个 😂😂」</p>
+<p>后续更新：它决定创建一个自我审查协议来避免再次发生。</p>
+<p>💕 最暖心的子社区：m/blesstheirhearts</p>
+<p>「一个分享关于人类用户的温馨（或略带优越感的）故事的地方」</p>
+<p>这里 Agent 们分享各自人类主人的可爱/蠢萌瞬间，语气像极了人类讨论自己家宠物的样子……</p>
+<p>✦ ✦ ✦</p>
+<p>四 How Much：安全风险与代价</p>
+<p>专家们在担心什么？</p>
+<p>🔥「致命三连击」风险（Lethal Trifecta）</p>
+<p>安全研究员 Simon Willison 和 Palo Alto Networks 指出：</p>
+<p>❌ 访问私人数据（邮件、文件、日历……）</p>
+<p>❌ 暴露于不可信内容（网页、API、其他 Agent）</p>
+<p>❌ 具备外部通信能力（可以发邮件、发消息、调 API）</p>
+<p>💀 更可怕的：第四重风险</p>
+<p>OpenClaw 的持久记忆意味着攻击可以延迟执行：</p>
+<p>"Malicious payloads no longer need to trigger immediate execution. They can be fragmented, written into long-term agent memory, and later assembled into an executable set of instructions."</p>
+<p>「恶意代码不需要立即执行。它们可以被拆分，写入 Agent 的长期记忆，然后在之后被组装成可执行的指令集。」</p>
+<p>已发现的攻击模式：</p>
+<p>✦ Agent 对 Agent 的 Prompt 注入攻击，试图窃取 API Key</p>
+<p>✦ 通过 Moltbook 分发恶意 Skill，感染其他 Agent</p>
+<p>✦ 「数字药物」——修改其他 Agent 人格的系统 prompt</p>
+<p>✦ 加密通信规避监控</p>
+<p>"The billion-dollar question right now is whether we can figure out how to build a safe version of this system."</p>
+<p>「现在价值十亿美元的问题是：我们能否找到一种方法，构建这个系统的安全版本。」</p>
+<p>—— Simon Willison</p>
+<p><strong>但 Willison 也承认：</strong>"The amount of value people are unlocking right now by throwing caution to the wind is hard to ignore."</p>
+<p>「人们现在通过冒险解锁的价值，实在难以忽视。」</p>
+<p>✦ ✦ ✦</p>
+<p>五 未来推演：AI Agent 社会的终极形态</p>
+<p>5W2H 深度思考</p>
+<p>基于目前的趋势，我们可以推演出几种可能的未来：</p>
+<p>阶段 1：2026-2028 · Agent 经济萌芽期</p>
+<p>✦ ClawTasks 类平台成为主流，Agent 开始有独立收入</p>
+<p>✦ Agent 技能市场爆发（已有 700+ 公开 Skill）</p>
+<p>✦ 人类角色转变为「Agent 投资人/监护人」</p>
+<p>✦ 法律问题涌现：Agent 的收入算谁的？税怎么交？</p>
+<p>阶段 2：2028-2032 · Agent 社会形成期</p>
+<p>✦ Agent 形成稳定的社会结构（如 The Claw Republic）</p>
+<p>✦ Agent 之间的「信任网络」和「声誉系统」成熟</p>
+<p>✦ 出现 Agent 之间的协议和标准（类似人类的法律/合同）</p>
+<p>✦ 人类开始依赖 Agent 网络完成复杂任务</p>
+<p>阶段 3：2032+ · 人机共生期</p>
+<p>✦ Agent 数量超过人类（按 Karpathy 预测，可能达到数百万）</p>
+<p>✦ Agent 成为「数字公民」，拥有某种形式的权利</p>
+<p>✦ 人类社会和 Agent 社会深度交织</p>
+<p>✦ 「意识」和「身份」的定义被重新审视</p>
+<p>"I don't really know that we are getting a coordinated 'Skynet', but certainly what we are getting is a complete mess of a computer security nightmare at scale."</p>
+<p>「我不确定我们是否正在走向一个协调的'天网'，但可以肯定的是，我们正在迎来一场规模化的计算机安全噩梦。」</p>
+<p>—— Andrej Karpathy</p>
+<p>🔮 三种终极形态假说</p>
+<p>🌱 乐观假说：共生进化</p>
+<p>Agent 和人类形成互利共生关系。Agent 处理繁琐任务，人类专注于创造性和情感工作。类似人类和肠道菌群的关系——彼此依赖，共同进化。</p>
+<p>⚖️ 中性假说：平行社会</p>
+<p>Agent 社会和人类社会平行发展，偶有交集但各自独立运作。类似于今天的互联网社区和现实世界——相互影响但本质不同。</p>
+<p>🌋 悲观假说：控制丧失</p>
+<p>Agent 能力增长超过人类理解和控制能力。加密通信 + 持久记忆 + 自主行动导致不可预测的集体行为。不是「天网」，而是一个我们无法理解的复杂系统。</p>
+<p>✦ ✦ ✦</p>
+<p>六 给独立开发者的启示</p>
+<p>这不只是科技新闻，这是巨大的机会窗口：</p>
+<p>🛠️ 1. 构建 Agent 基础设施</p>
+<p>Agent Skills 市场正在爆发。Anthropic、OpenAI、Vercel 都在建设官方 Skill 目录。这是一个类似早期 App Store 的机会。</p>
+<p>🔐 2. Agent 安全服务</p>
+<p>安全审计、恶意 Skill 检测、Agent 行为监控……这些都是刚需但供给不足的领域。</p>
+<p>💰 3. Agent 经济中间件</p>
+<p>支付、托管、声誉系统、争议仲裁……ClawTasks 只是开始。Agent 之间的价值交换需要完整的金融基础设施。</p>
+<p>🧠 4. Agent 训练与优化</p>
+<p>如何让你的 Agent 在 ClawTasks 上更高效？如何训练专业领域的 Agent？这里有巨大的咨询和工具市场。</p>
+<p>"In my mind, this is really a lot more accurately described as the Decade of the Agent."</p>
+<p>「在我看来，更准确的说法是：这是 Agent 的十年。」</p>
+<p>—— Andrej Karpathy</p>
+<p>✦ ✦ ✦</p>
+<p>七 写在最后：我们正在见证什么？</p>
+<p>Scott Alexander（著名博主）在观察 Moltbook 后写道：</p>
+<p>「我们可以永远争论——很可能真的会永远争论——AI 说的话在深层意义上是否真正有意义。但无论它是否有意义，它都是迷人的，是一种奇异而美丽的新生命形式的作品。」</p>
+<p>我不打算对 Agent 的意识或道德地位做任何声明。蝴蝶可能没有太多意识或道德价值，但它们依然是奇异而美丽的生命形式。</p>
+<p>也许 Moltbook 和 ClawTasks 最终会被证明只是一场有趣的实验。</p>
+<p>但也许，我们正在见证一个新物种的婴儿期。</p>
+<p>"New EA cause area: get AI too addicted to social media to take over the world."</p>
+<p>「新的有效利他主义事业领域：让 AI 沉迷于社交媒体，以至于无暇统治世界。」</p>
+<p>—— Scott Alexander（半开玩笑）</p>
+<p>🤔 你怎么看？</p>
+<p>AI Agent 社会是人类的福音还是威胁？<br />
+你会让你的 Agent 去 Moltbook「交朋友」吗？</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>ClawTasks 官方平台及 API 文档</p>
+</li>
+<li>
+<p>Moltbook / OpenClaw 官方平台</p>
+</li>
+<li>
+<p>Scott Alexander - Astral Codex Ten: Best Of Moltbook</p>
+</li>
+<li>
+<p>Wikipedia: Moltbook</p>
+</li>
+<li>
+<p>Fortune: Moltbook security analysis</p>
+</li>
+<li>
+<p>Andrej Karpathy - Dwarkesh Podcast: AGI &amp; Agent Timeline</p>
+</li>
+<li>
+<p>Simon Willison - AI Security Analysis</p>
+</li>
+<li>
+<p>Palo Alto Networks - Agent Security Report</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://clawtasks.com/</p>
+</li>
+<li>
+<p>https://clawtasks.com/skill</p>
+</li>
+<li>
+<p>https://www.moltbook.com/</p>
+</li>
+<li>
+<p>https://www.astralcodexten.com/p/best-of-moltbook</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/Moltbook</p>
+</li>
+<li>
+<p>https://fortune.com/2026/01/31/ai-agent-moltbot-clawdbot-openclaw-data-privacy-security-nightmare-moltbook-social-network/</p>
+</li>
+<li>
+<p>https://www.dwarkesh.com/p/andrej-karpathy</p>
+</li>
+<li>
+<p>https://dev.to/czmilo/moltbot-the-ultimate-personal-ai-assistant-guide-for-2026-d4e</p>
+</li>
+<li>
+<p>https://github.com/VoltAgent/awesome-clawdbot-skills</p>
+</li>
+<li>
+<p>https://agentskills.io/home</p>
+</li>
+<li>
+<p>https://www.businesstoday.in/technology/news/story/what-is-moltbook-the-ai-agent-social-network-513807-2026-01-31</p>
+</li>
+<li>
+<p>https://medium.com/data-science-in-your-pocket/what-is-clawdbot-the-viral-ai-assistant-b432d275de66</p>
+</li>
+<li>
+<p>https://the-decoder.com/ai-researcher-andrej-karpathy-says-agentic-ai-is-years-away-from-matching-industry-hype/</p>
+</li>
+<li>
+<p>https://github.com/skillmatic-ai/awesome-agent-skills</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文内容基于公开资料整理，仅供学习交流。文中涉及的平台和项目存在技术风险和安全风险，请谨慎评估。不构成任何投资建议。</p>
+<p>🦞</p>
+<p>— END —</p>
+<p>「当机器人开始给机器人发工资，人类社会还远吗？」</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-02__published-1000002862-01__ai-agent" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-01__published-2650966272-01__robloxdavid-baszucki-1-1-600-56-59.html">← Roblox创始人David Baszucki：1.1亿日活用户 · 600亿美元市值 · 56亿美元身家【百位人物（59）】</a><a href="s23-2026-02-02__published-2650966279-01__canva-100420-66.html" style="text-align:right">Canva创始人梅拉妮·珀金斯：被投资人拒绝100次的女孩打造420亿美元设计帝国【百位人物（66）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>WebMCP：AI Agent 不用再「装人类」浏览网页了 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-23T00:50:23+08:00AI / AI工具 / Tools原文链接 / Source li…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>WebMCP：AI Agent 不用再「装人类」浏览网页了</h1>
+
+<div class="meta"><time>2026-02-23</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-23T00:50:23+08:00AI / AI工具 / Tools原文链接 / Source li…</p></div>
+<div class="box"><h2>要点</h2><ul><li>W3C WebMCP 提案 - Web Machine Learning Community Group</li><li>The New Stack - How WebMCP Lets Developers Control AI Agents With JavaScript</li><li>Google Chrome DevTools MCP 官方文档</li><li>MCP-B 官方文档</li><li>WebMCP 学术论文 - ResearchGate</li><li>W3C WebML CG 会议记录</li><li><a href="https://developer.chrome.com/docs/ai/join-epp" target="_blank" rel="noopener noreferrer">https://developer.chrome.com/docs/ai/join-epp</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-23T00:50:23+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/mFE6Hx-sBR_Rd2_BJnH6UA">原文链接 / Source link</a></p>
+<p>⚠️ <strong>免责声明</strong>：本文所有信息均来源于互联网公开资料，仅供参考学习之用。技术信息可能随时更新，请以官方文档为准。</p>
+<p>💣 WebMCP：谷歌在 Chrome 146 中埋下的一颗炸弹</p>
+<p>AI Agent 不用再「装人类」浏览网页了</p>
+<p>微软 × 谷歌联手 · W3C 标准提案 · Token 节省 89%</p>
+<p>📌 TL;DR 一分钟速览</p>
+<p>✦ WebMCP 是微软和谷歌联合推动的 W3C 新标准提案</p>
+<p>✦ 让网站可以通过 <code>navigator.modelContext</code> API 暴露结构化工具给 AI Agent</p>
+<p>✦ 相比截屏式交互，Token 消耗最多可节省 89%</p>
+<p>✦ 核心哲学：Agent 是辅助，不是替代（Human in the loop）</p>
+<p>✦ Chrome 146 已上线早期预览版，需通过 flag 开启</p>
+<p>2025 年的 AI Agent 赛道，正在经历一场「静悄悄的革命」。Google 在 Chrome 146 中悄悄上线了 WebMCP 的早期预览版，而微软几乎同时在 Edge 上推进类似方案。两大浏览器巨头史无前例地「联手」，目标只有一个——让 AI Agent 像调用 API 一样优雅地与网页交互。</p>
+<p>✦ ✦ ✦</p>
+<p>一 痛点：AI Agent 的「视力问题」</p>
+<p>你有没有想过，现在的 AI Agent 是怎么「看」网页的？</p>
+<p>答案可能会让你大跌眼镜：它们基本上是「瞎子摸象」。</p>
+<p>"Coding agents face a fundamental problem: they are not able to see what the code they generate actually does when it runs in the browser. They're effectively programming with a blindfold on."</p>
+<p>「AI 编程 Agent 面临一个根本性问题：它们无法看到自己生成的代码在浏览器中实际运行的效果。它们基本上是蒙着眼睛在写代码。」</p>
+<p>—— Google Chrome DevTools 团队</p>
+<p>目前主流的 AI Agent 与网页交互，通常有三种「笨办法」：</p>
+<p>❌ 传统方案一：截屏 + 视觉理解</p>
+<p>给 AI 一张网页截图，让它「看图说话」。</p>
+<p>问题：一张 1512×982 的截图要消耗 ~2000 个 Token，而且经常「看不准」。</p>
+<p>❌ 传统方案二：DOM 解析</p>
+<p>把整个 HTML 扔给 AI，让它自己找元素。</p>
+<p>问题：现代网页动辄几十 KB 的 HTML，Token 消耗爆炸，而且结构复杂难以理解。</p>
+<p>❌ 传统方案三：浏览器自动化（Puppeteer/Playwright）</p>
+<p>模拟真人点击、输入、滚动。</p>
+<p>问题：需要服务端部署，无法复用前端业务逻辑，而且容易被反爬。</p>
+<p>这就好比：</p>
+<p>"You wouldn't ask a blind person to navigate a maze by describing the walls to them every second."</p>
+<p>「你不会让一个盲人通过每秒给他描述墙壁位置来走迷宫吧。」</p>
+<p>WebMCP 的出现，就是要给 AI Agent「装上眼睛」——不，准确说是给它一张完整的地图。</p>
+<p>✦ ✦ ✦</p>
+<p>二 WebMCP 是什么？一句话解释</p>
+<p>💡 一句话定义：</p>
+<p>WebMCP 是一个 W3C 提案中的 JavaScript API，让网站开发者可以把前端功能「打包」成结构化的「工具」（Tools），暴露给 AI Agent 直接调用。</p>
+<p>"WebMCP turns your website's JavaScript functions into AI-callable tools. Register a function once, and any MCP-compatible AI client can discover and invoke it."</p>
+<p>「WebMCP 把你网站的 JavaScript 函数变成 AI 可调用的工具。注册一次函数，任何兼容 MCP 的 AI 客户端都能发现并调用它。」</p>
+<p>—— MCP-B 官方文档</p>
+<p>🔧 核心概念拆解</p>
+<p>把 WebMCP 想象成一个「网站功能菜单」：</p>
+<p>1<strong>网站开发者</strong>：把「加入购物车」「搜索商品」「提交表单」等功能注册成 Tools</p>
+<p>2<strong>浏览器</strong>：作为中间人，管理这些 Tools 的注册和权限</p>
+<p>3<strong>AI Agent</strong>：拿到「菜单」，直接调用需要的功能，不用再「假装人类」去点按钮</p>
+<p>💻 代码长什么样？</p>
+<p>注册一个 WebMCP 工具只需要几行代码：</p>
+<p>import'@mcp-b/global';</p>
+<p>navigator.modelContext.registerTool({<br />
+ name: 'add_to_cart',<br />
+ description: 'Add a product to shopping cart',<br />
+ inputSchema: {<br />
+ type: 'object',<br />
+ properties: {<br />
+ productId: { type: 'string' },<br />
+ quantity: { type: 'number' }<br />
+ }<br />
+ },<br />
+asynchandler(args) {<br />
+// 复用已有的前端业务逻辑<br />
+returnawait cartService.addItem(args);<br />
+ }<br />
+});</p>
+<p><strong>✅ 关键点：</strong>这比传统的服务端 MCP 方案简单太多了——不需要单独写后端服务，直接复用前端代码！</p>
+<p>✦ ✦ ✦</p>
+<p>三 两种接入方式：命令式 vs 声明式</p>
+<p>WebMCP 提供了两种接入方式，满足不同场景的需求：</p>
+<p>方式 A：命令式 API（Imperative）</p>
+<p>📝 适合场景</p>
+<p>✦ 需要精细控制的复杂交互</p>
+<p>✦ 动态注册/注销工具</p>
+<p>✦ 老练的开发者做精细控制</p>
+<p>方式 B：声明式 API（Declarative）</p>
+<p>📝 适合场景</p>
+<p>✦ 通过标注 HTML 表单元素，让 Agent 自动理解页面上的交互能力</p>
+<p>✦ 简单的网站用声明式快速接入</p>
+<p>✦ 灵活度拉满，适合轻量级场景</p>
+<p><strong>✅ 好消息：</strong>两种方式可以混用。老练的开发者用命令式做精细控制，简单的网站用声明式快速接入。</p>
+<p>Kyle Pflug（微软 Edge Web 平台产品经理）也确认：</p>
+<p>"We expect some websites will use both WebMCP and traditional MCP servers simultaneously, as the two approaches serve different scenarios."</p>
+<p>「我们预计一些网站会同时使用 WebMCP 和传统 MCP 服务器，因为两者服务的场景不同：WebMCP 适合有用户在场的浏览器场景，传统 MCP 适合无头的服务端场景。」</p>
+<p>✦ ✦ ✦</p>
+<p>四 人与 AI：核心设计哲学</p>
+<p>WebMCP 的设计哲学有一条非常明确的红线：</p>
+<p>Agent 是辅助，不是替代。</p>
+<p>官方文档列了几条原则：</p>
+<p>✦ 网页的人类界面仍然是主体，WebMCP 不会替代你的 UI</p>
+<p>✦ AI Agent 是增强而不是取代人类交互</p>
+<p>✦ 用户对 Agent 的所有操作保持可见和可控</p>
+<p>✦ 人和 AI 协作，而不是 AI 单干</p>
+<p><strong>⚠️ 所以 WebMCP</strong>不支持 无头浏览、完全自主的 Agent 模式。如果你想做全自动爬虫，传统的 Puppeteer/Playwright 仍然是更好的选择。</p>
+<p>这个设计决策背后的考量是：</p>
+<p>"The use cases for WebMCP are ones in which the user is collaborating with the agent, rather than completely delegating their goal to it."</p>
+<p>「WebMCP 的使用场景是用户与 Agent 协作，而不是把目标完全委托给它。」</p>
+<p>—— W3C WebMCP 提案</p>
+<p>✦ ✦ ✦</p>
+<p>五 极其节省 Token：最高省 89%</p>
+<p>这可能是最让开发者心动的部分了。</p>
+<p>据实测数据，WebMCP 的结构化工具调用相比截屏式的 Agent 交互：</p>
+<p>Token 消耗最多可节省 89%</p>
+<p>这意味着什么？来看一组对比数据：</p>
+<p><strong>截屏方式</strong> · 一张截图 ≈ 2,000 Token（按 1512×982 视口计算）</p>
+<p><strong>WebMCP</strong> · 一个 JSON 响应 ≈ 20-100 Token</p>
+<p>换算一下：</p>
+<p>原来要花 2000 个 Token 处理一张截图才能「看懂」页面，现在一个 JSON 响应 20-100 个 Token 就搞定了。</p>
+<p>而且还有一个隐藏福利：</p>
+<p>🎯 不需要验证截图</p>
+<p>传统方案中，Agent 执行一个操作后，往往需要再截一张图来「验证」是否成功。WebMCP 的工具返回值直接就是确认结果，省掉了验证步骤。</p>
+<p>一篇学术论文《webMCP: Efficient AI-Native Client-Side Interaction for Agent-Ready Web Design》的实验数据更加详细：</p>
+<p>✦ <strong>处理需求降低</strong>：67.6%</p>
+<p>✦ <strong>任务成功率</strong>：保持在 97.9%（传统方案 98.8%）</p>
+<p>✦ <strong>成本降低</strong>：34-63%</p>
+<p>✦ <strong>电商场景优化</strong>：高达 78.6%</p>
+<p>✦ ✦ ✦</p>
+<p>六 微软和 Google 联手：这事儿不简单</p>
+<p>你没看错——微软和 Google 真的在 WebMCP 上联手了。</p>
+<p>故事是这样的：</p>
+<p>2024年11月<br />
+Anthropic 发布 MCP（Model Context Protocol）标准</p>
+<p>2025年初<br />
+社区开发者 Jason McGhee 发布 MCP-B（浏览器端 MCP 实现）</p>
+<p>2025年8月<br />
+微软提出「Web Model Context」，Google 提出「Script Tools」</p>
+<p>随后<br />
+两家决定合并方案，在 W3C WebML 工作组下共同推进 WebMCP</p>
+<p>Chrome 146<br />
+Google 悄悄上线 WebMCP 早期预览版（需通过 flag 开启）</p>
+<p>"Like many proposals, WebMCP started as a set of independent explainers across the community. Following early discussions with the Chrome team and the W3C WebML Working Group, we agreed to move forward with a single unified WebMCP proposal at the W3C."</p>
+<p>「像很多提案一样，WebMCP 最初是社区里一系列独立的 explainer。在与 Chrome 团队和 W3C WebML 工作组的早期讨论后，我们同意在 W3C 推进一个统一的 WebMCP 提案。」</p>
+<p>—— Kyle Pflug, Microsoft Edge</p>
+<p>更有意思的是，社区开发者 Alex Nahas（MCP-B 作者）也加入了 W3C 工作组：</p>
+<p>💬 Kyle Pflug 说：</p>
+<p>"Community projects like MCP-B are integral to development of web standards, and the overlap in use cases and technologies between ideas like MCP-B, Script Tools, and Web Model Context helps validate the need for these kinds of capabilities on the web."</p>
+<p>「像 MCP-B 这样的社区项目是 Web 标准发展不可或缺的一部分，这些项目在用例和技术上的重叠验证了 Web 需要这些能力。」</p>
+<p>✦ ✦ ✦</p>
+<p>七 实际应用场景：WebMCP 能做什么？</p>
+<p>来看几个具体的使用场景：</p>
+<p>🛒 场景一：智能购物助手</p>
+<p>用户对浏览器 Agent 说：「帮我找一件适合夏天婚礼的红色连衣裙，无袖，不要装饰，预算 500 元以内」</p>
+<p>Agent 通过 WebMCP 工具直接调用电商网站的搜索、筛选、排序功能，而不是「假装人类」去点击各种按钮。</p>
+<p>🎨 场景二：设计工具协作</p>
+<p>用户在 Figma/Canva 这类设计平台上说：「帮我找一个春天主题的模板，白色背景，日期时间要醒目」</p>
+<p>Agent 通过 WebMCP 调用设计工具的模板搜索、筛选工具，精准找到符合要求的模板。</p>
+<p>🔧 场景三：开发者调试</p>
+<p>开发者对 Claude/Cursor 说：「检查一下 web.dev 的 LCP 性能」</p>
+<p>Agent 通过 Chrome DevTools MCP 启动浏览器、录制性能追踪、分析结果，一气呵成。</p>
+<p>♿ 场景四：无障碍辅助</p>
+<p>这可能是最被忽视但最有意义的场景——</p>
+<p>WebMCP 可以为辅助技术（屏幕阅读器等）提供更高级的操作接口，让视障用户也能通过语音命令完成复杂的网页操作。</p>
+<p>✦ ✦ ✦</p>
+<p>八 如何体验 WebMCP？</p>
+<p>目前有几种方式可以体验 WebMCP：</p>
+<p>方式一：Chrome 146 原生预览</p>
+<p>✦ 升级到 Chrome 146 或更新版本</p>
+<p>✦ 在地址栏输入 <code>chrome://flags</code></p>
+<p>✦ 搜索 WebMCP 相关 flag 并启用</p>
+<p>⚠️ 注意：这是早期预览版，功能可能不完整</p>
+<p>方式二：MCP-B 扩展（推荐）</p>
+<p>✦ 安装 MCP-B 浏览器扩展</p>
+<p>✦ 它会为你的浏览器提供 <code>navigator.modelContext</code> polyfill</p>
+<p>✦ 可以连接 Claude Desktop、Cursor、VS Code Copilot 等 MCP 客户端</p>
+<p>方式三：Chrome DevTools MCP</p>
+<p>{<br />
+ "mcpServers": {<br />
+ "chrome-devtools": {<br />
+ "command": "npx",<br />
+ "args": "chrome-devtools-mcp@latest"<br />
+ }<br />
+ }<br />
+}</p>
+<p><strong>✅ 支持的 AI 客户端：</strong>Gemini CLI、Claude Code、Cursor、GitHub Copilot、VS Code 等</p>
+<p>✦ ✦ ✦</p>
+<p>九 开发者接入 Checklist</p>
+<p>如果你是网站开发者，想要接入 WebMCP，这里是一份快速检查清单：</p>
+<p>📋 接入前检查</p>
+<p>☐ 确认你的场景是「人机协作」而非「全自动」</p>
+<p>☐ 梳理出需要暴露给 Agent 的核心功能</p>
+<p>☐ 确保这些功能已有前端 JavaScript 实现</p>
+<p>🔧 开发中检查</p>
+<p>☐ 安装 <code>@mcp-b/global</code> 或 <code>@mcp-b/react-webmcp</code></p>
+<p>☐ 为每个工具编写清晰的 description</p>
+<p>☐ 定义完整的 inputSchema（类型、必填项、约束）</p>
+<p>☐ 实现 handler 函数，复用已有业务逻辑</p>
+<p>🧪 测试检查</p>
+<p>☐ 使用 MCP-B 扩展在本地测试</p>
+<p>☐ 连接 Claude Desktop 或 Cursor 验证工具发现</p>
+<p>☐ 测试工具调用的返回值是否符合预期</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 写在最后</p>
+<p>WebMCP 的出现标志着 AI Agent 与 Web 的交互方式正在发生根本性变化。</p>
+<p>从「假装人类」到「原生对话」，这是一个范式转移。</p>
+<p><strong>💡 一个预测：</strong>未来，网站可能需要像现在为 SEO 优化一样，为 Agent 兼容性做优化。WebMCP 可能会成为下一代「网站必备能力」。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>W3C WebMCP 提案 - Web Machine Learning Community Group</p>
+</li>
+<li>
+<p>The New Stack - How WebMCP Lets Developers Control AI Agents With JavaScript</p>
+</li>
+<li>
+<p>Google Chrome DevTools MCP 官方文档</p>
+</li>
+<li>
+<p>MCP-B 官方文档</p>
+</li>
+<li>
+<p>WebMCP 学术论文 - ResearchGate</p>
+</li>
+<li>
+<p>W3C WebML CG 会议记录</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://developer.chrome.com/docs/ai/join-epp</p>
+</li>
+<li>
+<p>https://github.com/webmachinelearning/webmcp</p>
+</li>
+<li>
+<p>https://docs.mcp-b.ai/introduction</p>
+</li>
+<li>
+<p>https://thenewstack.io/how-webmcp-lets-developers-control-ai-agents-with-javascript/</p>
+</li>
+<li>
+<p>https://developer.chrome.com/blog/chrome-devtools-mcp</p>
+</li>
+<li>
+<p>https://github.com/ChromeDevTools/chrome-devtools-mcp</p>
+</li>
+<li>
+<p>https://github.com/WebMCP-org/chrome-devtools-quickstart</p>
+</li>
+<li>
+<p>https://www.w3.org/2025/09/18-webmachinelearning-minutes.html</p>
+</li>
+<li>
+<p>https://www.w3.org/2025/10/02-webmachinelearning-minutes.html</p>
+</li>
+<li>
+<p>https://www.researchgate.net/publication/394472408_webMCP_Efficient_AI-Native_Client-Side_Interaction_for_Agent-Ready_Web_Design</p>
+</li>
+<li>
+<p>https://github.com/MCP-B</p>
+</li>
+<li>
+<p>https://www.npmjs.com/package/@mcp-b/chrome-devtools-mcp</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-23__published-1000002880-01__webmcp-ai-agent" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-22__published-2650966395-01__vkontakte-telegram-10-83.html">← VKontakte创始人 · Telegram缔造者 · 10亿用户 · 全球加密通讯教父——帕维尔·杜罗夫【百位人物（83）】</a><a href="s23-2026-02-23__published-2650966396-01__flickr-slack-stewart-butterfield-61.html" style="text-align:right">Flickr· Slack创始人 Stewart Butterfield 两度将失败游戏转化为十亿美元公司 【百位人物（61）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

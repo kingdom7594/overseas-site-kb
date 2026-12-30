@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SEO Agent Skill 的一些实践思考 · 网站出海知识库</title>
+<meta name="description" content="Post Container 在 2026 年 2 月之后，Agent Skills 正在改变 SEO 的工作方式。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>SEO Agent Skill 的一些实践思考</h1>
+
+<div class="meta"><time>2026-05-27</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 在 2026 年 2 月之后，Agent Skills 正在改变 SEO 的工作方式。</p></div>
+<div class="box"><h2>要点</h2><ul><li>Agent 应用层：Manus、Codex、OpenClaw、Hermes Agent 等</li><li>Agent Skills 层：ClawHub.ai 流量最大但 SEO 做得一般，因为它不需要。GitHub 上五花八门的各种 Agent Skills</li><li>Summary：整体诊断摘要</li><li>站级别的 SEO 诊断：结构是否满足 sitemap、是否存在 404、www 和非 www 是否统一跳转等</li><li>页面级别的 SEO 诊断和 fix 建议：针对当前页面的具体优化方向</li><li>← Previous Post</li><li>Next Post →</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>在 2026 年 2 月之后，Agent Skills 正在改变 SEO 的工作方式。以前找关键词要打开 Ahrefs 的 Keywords Explorer，现在只需要告诉 Agent:</p>
+<p>“<strong>帮我用 ahrefs agent skill 拓一下 ICP 是学生和「AI writing」词根相关的搜索关键词，给我 xls。里面包含 KD、search trend、search volume 等字段</strong>“</p>
+<p><strong>这不是工具的升级，是工作方式的转变。</strong></p>
+<h3>一、Agent Skills</h3>
+<p>从用户角度看，分两层：</p>
+<ul>
+<li>Agent 应用层：Manus、Codex、OpenClaw、Hermes Agent 等</li>
+<li>Agent Skills 层：<a target="_blank" rel="noopener noreferrer" href="http://clawhub.ai/">ClawHub.ai</a> 流量最大但 SEO 做得一般，因为它不需要。GitHub 上五花八门的各种 Agent Skills</li>
+</ul>
+<p>比如 SEO Skills 有一些好玩的，比如 seo-audit-skill、claude-seo、geo-seo-claude 等。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/seo-audit-skill">https://github.com/JeffLi1993/seo-audit-skill</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/AgriciDaniel/claude-seo">https://github.com/AgriciDaniel/claude-seo</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/zubair-trabzada/geo-seo-claude">https://github.com/zubair-trabzada/geo-seo-claude</a></p>
+<p>质量上参差不齐，需要匹配你的业务需求。但思路是对的：<strong>把重复流程变成可复用能力</strong>。</p>
+<h3>二、两步走：从 SOP 到 Agent Skill</h3>
+<p>Agent Skills 帮 SEO 提效的逻辑很简单，两步：</p>
+<p>第一步，拆解 SEO SOP。SEO 的目标是获取 organic traffic，流程可以拆成：关键词挖掘、SEO 新词监控、SEO 内容创作、外链目录站提交、外链 outreach 等标准化动作。</p>
+<p>第二步，识别哪些或大或小的流程可以被 Agent Skill 化。<strong>不是所有流程都适合，但很多检查逻辑固定、标准化的部分，完全可以做成 Skill。</strong></p>
+<p>然后指挥你最顺手的 Agent 应用，比如 Manus 装上这个 Skill，当你的 SEO 实习生吧。</p>
+<h3>三、Basic SEO Audit Skill 实操</h3>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/seo-audit-skill">https://github.com/JeffLi1993/seo-audit-skill</a></p>
+<p>我花两小时开发了一个基础版的 SEO Audit Skill。它是单页面级别的审查工具，输入 URL（首页、博客文章页、小工具页都行），就能生成审查报告。</p>
+<p>报告包含三部分：</p>
+<ul>
+<li>Summary：整体诊断摘要</li>
+<li>站级别的 SEO 诊断：结构是否满足 sitemap、是否存在 404、www 和非 www 是否统一跳转等</li>
+<li>页面级别的 SEO 诊断和 fix 建议：针对当前页面的具体优化方向</li>
+</ul>
+<p>这个 Skill 的设计结构包括：典型的 Markdown 文件、常用脚本、输出模板以及关联关系。脚本的稳定性优于单用大模型能力，所以核心逻辑我用脚本实现</p>
+<p>我定义了 Basic Audit Report 和 Full Audit Report 两个版本。Full Audit Report 应该会包含其内容 <strong>E-E-A-T</strong> ==（a crucial quality framework Google uses to evaluate the helpfulness and credibility of online content）、==PageSpeed Insights 等深度报告集成，但还没开发完。</p>
+<p>现场实操时，我选了小龙虾网站进行审查，报告发现了一些问题，比如访问 www 和不带 www 的处理没有统一跳转，这种细节比单项检查更全面。</p>
+<p>最佳实践是：安装 skill 后，告诉它审查首页或具体文章页面，生成报告。</p>
+<p>对报告进行审核，确认内容的正确性，再决定是否修改。</p>
+<p>可以自己改，也可以交给技术处理，甚至可以先审核代码再确定是否修改</p>
+<p>成本很低：用 Hermes Agent + DeepSeek V4 Pro 运行报告，每次约 0.2 到 0.5 毛</p>
+<h3>四、分享两个核心心得</h3>
+<h4>第一点：不能做大而全的 Skill</h4>
+<p>SEO Content 方向的 Skill，不能只做一个很泛很通用的。<strong>大而全的 Skill 一般 work 得不好。</strong></p>
+<p>比如 SEO 博客创作，有列表盘点（Listicle）、替代（Alternative）、比较（Comparison）、如何（How）、为什么（Why）、什么是（What）、指南（Guides）、步骤（Steps）、提示（Tips）、教程（Tutorial）、学习（Learn）、策略（Strategies）等各种范本。</p>
+<p>这些范本的写作逻辑、结构、语气都不一样。如果做一个通用的 SEO 博客 Skill，试图覆盖所有范本，结果就是每个都做不好。</p>
+<p>正确的做法是：针对不同范本分别制作 Skill。<strong>细分的 Skill 比涵盖所有 Marketing 的 Skill 更精，质量更好。</strong></p>
+<h4>第二点：好的 Skill = 经验蒸馏 + 自我学习</h4>
+<p>一个好的 Agent Skill 分两块：</p>
+<p>第一块是把自己的经验和 SOP 蒸馏，再 Agent 化。这是 Skill 的基础，也是它能解决实际问题的原因。</p>
+<p>第二块是 Skill 应该能自我学习、记录版本。SEO 有等级，会随站点要求升级。Skill 也应该如此。</p>
+<p>Skill 本身是代码。当出现识别问题时，可以告诉它排查代码，优化后提交版本升级。但这需要反馈机制：用户识别结果好坏后选择解决方案，Skill 才能知道哪个是好，哪个是坏。</p>
+<p><strong>Skill 跟模型一样需要反馈，需要强化学习。</strong>没有反馈，它不知道哪个是好，哪个是坏。这需要测试报告，需要用户在实际使用中不断校准。</p>
+<p>对于复杂问题，Skill 可以调用第三方 API 解决，不必事事依赖大模型能力。</p>
+<p>小结：</p>
+<p>Agent Skills 不是为了炫技，是为了解决真问题。每次审查网站时，发现很多检查逻辑固定、标准化，适合做成 Skill，于是开始创作。</p>
+<p>这就是 Agent Skills 的价值：<strong>把自己蒸馏，把重复流程变成可复用能力。</strong></p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/ai-tool-site-growth/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/website-vs-seo/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81Agent-Skills">一、Agent Skills</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E4%B8%A4%E6%AD%A5%E8%B5%B0%EF%BC%9A%E4%BB%8E-SOP-%E5%88%B0-Agent-Skill">二、两步走：从 SOP 到 Agent Skill</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81Basic-SEO-Audit-Skill-%E5%AE%9E%E6%93%8D">三、Basic SEO Audit Skill 实操</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E5%88%86%E4%BA%AB%E4%B8%A4%E4%B8%AA%E6%A0%B8%E5%BF%83%E5%BF%83%E5%BE%97">四、分享两个核心心得</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%AC%AC%E4%B8%80%E7%82%B9%EF%BC%9A%E4%B8%8D%E8%83%BD%E5%81%9A%E5%A4%A7%E8%80%8C%E5%85%A8%E7%9A%84-Skill">第一点：不能做大而全的 Skill</a> - <a target="_blank" rel="noopener noreferrer" href="#%E7%AC%AC%E4%BA%8C%E7%82%B9%EF%BC%9A%E5%A5%BD%E7%9A%84-Skill-%E7%BB%8F%E9%AA%8C%E8%92%B8%E9%A6%8F-%E8%87%AA%E6%88%91%E5%AD%A6%E4%B9%A0">第二点：好的 Skill = 经验蒸馏 + 自我学习</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/seo-agent-skill-thoughts/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s8-product-hunt-launch-retention-loops-2026.html">← Product Hunt Launch: 7 Retention Loops for 2026</a><a href="2247485799.html" style="text-align:right">adsy 购买客座博客外链 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OpenClaw：住在你电脑里的AI管家7×24在线 · 手机随时聊 · 自动帮你干活GitHub 14万星 · 史上增长最快的开源项目 · 网站出海知识库</title>
+<meta name="description" content="先说结论：OpenClaw很强大，但也很危险。 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-21T20:20:08+08:00AI / AI流量…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>OpenClaw：住在你电脑里的AI管家7×24在线 · 手机随时聊 · 自动帮你干活GitHub 14万星 · 史上增长最快的开源项目</h1>
+
+<div class="meta"><time>2026-04-21</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">Google Ads</span><span class="tag">Reddit</span><span class="tag">Discord</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>先说结论：OpenClaw很强大，但也很危险。 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-21T20:20:08+08:00AI / AI流量…</p></div>
+<div class="box"><h2>要点</h2><ul><li>OpenClaw官网及GitHub仓库</li><li>Wikipedia: OpenClaw词条</li><li>Fortune: Peter Steinberger专访</li><li>Lex Fridman Podcast播客采访</li><li>DigitalOcean/Milvus技术文档</li><li>CrowdStrike安全分析报告</li><li>社区实际用例合集</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-21T20:20:08+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/traffic/">流量 / Traffic</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/w4BwnoW_jVjWA0M7U7rQFg">原文链接 / Source link</a></p>
+<p>🦞 OpenClaw：住在你电脑里的AI管家</p>
+<p>7×24在线 · 手机随时聊 · 自动帮你干活</p>
+<p>GitHub 14万星 · 史上增长最快的开源项目</p>
+<p>📋 TL;DR 太长不看版</p>
+<p>✦ OpenClaw = 住在你电脑上的AI管家，通过手机聊天就能指挥它干活</p>
+<p>✦ 能读写文件、执行命令、操作浏览器、发邮件——不是聊天，是真干活</p>
+<p>✦ 支持定时任务+自动巡检，你睡觉时它帮你采集数据、生成日报</p>
+<p>✦ 创始人Peter花13年做PDF软件赚了1亿欧，然后一个周末做出了OpenClaw</p>
+<p>✦ 成本：$5-20/月 API费用，软件本身免费开源</p>
+<p>早上8:30，手机震动了一下。拿起来一看，是Telegram发来的消息：</p>
+<p>"📰 今日科技日报已生成并发布。采集了5个平台共47条内容，精选8条核心新闻。耗时3分钟，总成本$0.12。"</p>
+<p>这不是我手动操作的。这是我的OpenClaw自动完成的——每天早上6点采集Hacker News、Reddit、X、ProductHunt和科技新闻，8点半整合成中文日报自动发布。</p>
+<p>而我甚至没开电脑。</p>
+<p>✦ ✦ ✦</p>
+<p>一 先搞清楚：OpenClaw到底是啥？</p>
+<p>很多人听到OpenClaw的第一反应是：</p>
+<p>"哦，又是一个ChatGPT/Claude的套壳？"</p>
+<p>不是。完全不是。</p>
+<p>让我用一个接地气的比喻解释清楚：</p>
+<p>🍽️ ChatGPT网页版 = 你去餐厅吃饭</p>
+<p>环境好、菜品全，但你要出门、要排队、要按餐厅的规矩来。你的聊天记录在人家服务器上，你想让AI帮你整理一下电脑上的文件？门儿没有。</p>
+<p>🦞 OpenClaw = 你请了个私人厨师住你家</p>
+<p>你想吃什么随时说，厨师能进你的厨房用你的食材，还能在你睡觉时把明天的早餐准备好。你的家、你的规则、你的数据。</p>
+<p>🔑 核心区别在这三点：</p>
+<p>1<strong>运行在本地</strong>：它装在你的电脑（或服务器）上，不是你的电脑连到某个云服务</p>
+<p>2<strong>能调用你的工具</strong>：AI能读写你的文件、执行你的命令、操作你的浏览器</p>
+<p>3<strong>多渠道接入</strong>：同一个AI同时连接Telegram、Discord、WhatsApp、iMessage，手机电脑无缝切换</p>
+<p>"The AI that actually does things."</p>
+<p>「真正能干活的AI。」——这是OpenClaw官网的slogan</p>
+<p>说白了，ChatGPT是个聊天机器人，你问它它答。</p>
+<p>OpenClaw是个数字员工，你说"帮我把Downloads里的PDF按年份整理一下"，它真的会打开你的文件夹，真的会移动文件，然后回复你"搞定了，移动了12个文件，已按2023/2024/2025分类。"</p>
+<p>✦ ✦ ✦</p>
+<p>二 创始人的故事：从做了13年PDF到一个周末改变世界</p>
+<p>Peter Steinberger的奇幻漂流</p>
+<p>这个故事有点离谱，但它是真的。</p>
+<p>Peter Steinberger，奥地利人，14岁时一个暑假来访的客人给他展示了一台PC，从此走上了码农不归路。</p>
+<p>2011年，他在等美国工作签证的6个月里，闲着没事做了个小工具解决iPad上PDF渲染的问题。这个"等签证时的消遣"叫PSPDFKit。</p>
+<p><strong>✅ 结果：</strong>签证还没下来，这个"小工具"的收入就已经超过了全职工资。</p>
+<p>接下来的13年，他把PSPDFKit做成了一个服务近10亿用户的PDF SDK，客户包括Apple、Adobe、Dropbox、Disney。</p>
+<p>2021年，他把公司卖给了Insight Partners，价格是1亿欧元以上。</p>
+<p>😰 然后呢？他抑郁了。</p>
+<p>"I couldn't get code out anymore. I was just, like, staring and feeling empty."</p>
+<p>「我写不出代码了。我就是盯着屏幕，感觉空空的。」</p>
+<p>他买了一张马德里的单程机票，消失了一段时间，"补上生活欠的账"。</p>
+<p>但当他在马德里晒太阳的时候，AI的浪潮已经起来了。2025年4月，他试着用AI做一个Twitter分析工具，发现了一件事：</p>
+<p>"AI had undergone a paradigm shift — it could now handle the repetitive plumbing of code."</p>
+<p>「AI经历了范式转变——它现在能处理那些重复性的代码管道工作了。」</p>
+<p>他的"mojo"回来了。</p>
+<p>2025年11月的一个周末，他觉得"市面上没有好用的本地AI助手"这件事很烦，于是：</p>
+<p>"I was annoyed that it didn't exist, so I just prompted it into existence."</p>
+<p>「我很烦它不存在，所以我就用prompt把它召唤出来了。」</p>
+<p>📈 然后发生了什么？</p>
+<p><strong>2025年11月</strong> · 项目发布，取名Clawdbot</p>
+<p><strong>2026年1月</strong> · GitHub星数从2000飙到60000</p>
+<p><strong>2026年1月27日</strong> · Anthropic商标投诉，改名Moltbot</p>
+<p><strong>2026年1月30日</strong> · 再次改名OpenClaw</p>
+<p><strong>2026年2月</strong> · GitHub星数突破14.5万，创历史记录</p>
+<p><strong>2026年2月14日</strong> · Sam Altman亲自宣布：Peter加入OpenAI</p>
+<p>是的，你没看错——从一个周末项目到被OpenAI挖走，一共用了不到4个月。</p>
+<p>Sam Altman是这么评价他的：</p>
+<p>"He is a genius with a lot of amazing ideas about the future of very smart agents interacting with each other."</p>
+<p>「他是个天才，对于'超级聪明的AI代理如何互相协作'这件事，他有很多惊人的想法。」</p>
+<p><strong>🎯 划重点：</strong>Peter在做出OpenClaw之前，已经做了43个AI相关项目。第44个才爆了。所以别焦虑，继续做。</p>
+<p>✦ ✦ ✦</p>
+<p>三 三大核心价值：为什么OpenClaw这么香？</p>
+<p>不是更好的ChatGPT，而是一个全新的物种</p>
+<p>价值一：多渠道统一入口</p>
+<p>想象一下：你躺在沙发上刷剧，突然想到一个技术问题。</p>
+<p>你不需要开电脑、打开浏览器、登录ChatGPT——你只需要拿起手机，打开Telegram，发条消息。</p>
+<p>30秒后，AI回复了。而且这不是某个云端服务，这是你自己的AI，它记得你昨天讨论的问题，知道你正在做的项目，甚至能直接帮你改代码。</p>
+<p>📱 支持的渠道（随便挑）</p>
+<p>✦ Telegram — 最推荐，手机体验最好，支持群聊</p>
+<p>✦ WhatsApp — 需要Business API，配置稍复杂</p>
+<p>✦ Discord — 适合团队协作，可以创建专门的AI频道</p>
+<p>✦ iMessage — macOS用户专属，原生体验</p>
+<p>✦ Slack/Teams — 企业场景必备</p>
+<p>✦ WebUI — 电脑上使用，功能最全</p>
+<p>关键是：所有渠道共享同一个AI大脑和记忆。你在Telegram上和AI说的，WebUI上它记得。Discord群里讨论的，iMessage上能继续。</p>
+<p>价值二：本地工具调用</p>
+<p>这是OpenClaw和云端AI最本质的区别。</p>
+<p>ChatGPT能和你聊天，但它不能：</p>
+<p>❌ 读你电脑上的文件</p>
+<p>❌ 执行终端命令</p>
+<p>❌ 操作你的浏览器</p>
+<p>❌ 访问你的GitHub仓库</p>
+<p>OpenClaw能。</p>
+<p>🎬 几个实际场景：</p>
+<p>📧 场景A：查邮件</p>
+<p>你："我昨天有没有收到重要邮件？"</p>
+<p>AI："正在检查…你有3封未读邮件。其中一封是AWS账单提醒，另外两封是GitHub PR通知。需要我帮你总结PR内容吗？"</p>
+<p>🔧 场景B：操作GitHub</p>
+<p>你："看看我项目的open issues，有没有优先级高的？"</p>
+<p>AI："检查了saga-su/my-project，有5个open issues。其中#23'登录超时问题'标记为P0，已分配给你。要我帮你查看详细内容吗？"</p>
+<p>📁 场景C：整理文件</p>
+<p>你："把~/Downloads里所有PDF移动到~/Documents/Papers，按年份分类"</p>
+<p>AI："完成。移动了12个PDF文件，已按2023/2024/2025分类。这是文件列表：……"</p>
+<p>"This is not chatting. This is real work."</p>
+<p>「这不是聊天。这是真的在干活。」</p>
+<p>价值三：7×24自动化</p>
+<p>这才是OpenClaw真正让人"Holy shit"的地方。</p>
+<p>⏰ 定时任务（Cron）</p>
+<p>精确时间点执行的任务：</p>
+<p>✦ 每天早上9点检查日程并提醒</p>
+<p>✦ 每周五下午5点生成本周工作总结</p>
+<p>✦ 每月1号自动生成上月支出报告</p>
+<p>💓 心跳巡检（Heartbeat）</p>
+<p>周期性检查，不需要精确时间点：</p>
+<p>✦ 每30分钟检查一次未读邮件</p>
+<p>✦ 每小时检查GitHub PR状态</p>
+<p>✦ 每2小时检查系统健康</p>
+<p>🤖 多Agent协作（Sub-agents）</p>
+<p>主AI当监工，派活给多个子AI并行执行：</p>
+<p>✦ 主AI："优化这4个网站的SEO"</p>
+<p>✦ 子AI 1：优化网站A</p>
+<p>✦ 子AI 2：优化网站B</p>
+<p>✦ ...主AI汇总结果</p>
+<p><strong>✅ 意味着什么？</strong>你可以有一个7×24在线的AI团队，在你睡觉时帮你采集数据、生成内容、修复bug、监控系统。</p>
+<p>✦ ✦ ✦</p>
+<p>四 真实用户都在用它干啥？</p>
+<p>从"这玩意能用？"到"离不开了"</p>
+<p>我翻遍了GitHub、Reddit、X上的真实案例，挑了几个最炸裂的：</p>
+<p>🚗 案例一：AI帮他砍价买车，省了$4,200</p>
+<p>有个用户让OpenClaw通过浏览器、邮件和iMessage，自动跟多家经销商谈判买车。</p>
+<p>"It may not be AGI, but OpenClaw is automatically negotiating with multiple dealers for my next car via browser, email, and imessage and it's amazing."</p>
+<p>他睡觉的时候，AI帮他省了$4,200。</p>
+<p>📧 案例二：两天清理4000+封邮件</p>
+<p>有用户用himalaya CLI给OpenClaw接入了一个有15,000封邮件的邮箱。AI自动处理积压邮件、退订垃圾邮件、按紧急程度分类、起草回复供审阅。两天搞定4000多封。</p>
+<p>🏠 案例三：智能家居全自动控制</p>
+<p>一个叫"Claudette"的Agent通过Home Assistant控制整个房子——飞利浦Hue灯、Elgato设备、根据天气预报调节暖气……</p>
+<p>🛒 案例四：自动帮清洁阿姨下单</p>
+<p>荷兰一位用户的OpenClaw检测到清洁阿姨发消息说"洗涤剂用完了"，然后自动：</p>
+<p>✦ 用1Password登录超市网站</p>
+<p>✦ 等待短信验证码（通过Beeper iMessage桥接读取）</p>
+<p>✦ 把商品加入购物车</p>
+<p>他什么都没做，回家发现购物车已经加好了。</p>
+<p>👨💻 案例五：一个人当一个团队</p>
+<p>一位独立创业者搭建了4个Agent组成的"AI团队"：</p>
+<p>✦ <strong>Milo</strong>（主管）：战略、规划、协调其他agent</p>
+<p>✦ <strong>Josh</strong>（商务）：定价、指标、增长策略</p>
+<p>✦ <strong>开发Agent</strong>：代码、技术问题、架构决策</p>
+<p>✦ <strong>营销Agent</strong>：调研、内容创意、竞品分析</p>
+<p>全部通过Telegram一个群聊控制。</p>
+<p>"I had a holy shit, the world is not the same anymore moment."</p>
+<p>「我有一个'卧槽，世界已经不一样了'的时刻。」——某用户第一次把OpenClaw部署到服务器上时的感受</p>
+<p>✦ ✦ ✦</p>
+<p>五 成本和配置：到底要花多少钱？</p>
+<p>穷鬼套餐到富哥套餐都有</p>
+<p>OpenClaw本身完全免费开源（MIT协议），但它需要调用LLM API，这是要花钱的。</p>
+<p>💰 模型套餐推荐</p>
+<p>🐭 穷鬼套餐<strong>$5-10/月</strong> · Gemini Flash / DeepSeek V3</p>
+<p>🚀 正常套餐<strong>$10-20/月</strong> · Claude Sonnet / GPT-4o</p>
+<p>👑 富哥套餐<strong>$30-50+/月</strong> · Claude Opus / GPT-5</p>
+<p>💡 省钱技巧：</p>
+<p>✦ Cron和Heartbeat全部用Gemini Flash（便宜到几乎可以忽略）</p>
+<p>✦ 日常对话用Claude Sonnet（性价比之王）</p>
+<p>✦ 只有复杂架构设计、深度推理才用Opus</p>
+<p>✦ 使用ClawRouter skill自动路由，据说能省70%成本</p>
+<p>🖥️ 硬件需求：</p>
+<p>Q: OpenClaw需要一直开着电脑吗？</p>
+<p>是的。因为它运行在你的电脑上。如果想7×24在线，推荐：</p>
+<p>✦ <strong>Mac mini</strong>：低功耗、安静，适合长期运行（功耗不到10W）</p>
+<p>✦ <strong>树莓派</strong>：功耗更低，但性能有限</p>
+<p>✦ <strong>云服务器/VPS</strong>：如果你不想开自己的电脑</p>
+<p>✦ ✦ ✦</p>
+<p>六 安全警告：这玩意也有坑</p>
+<p>权力越大，责任越大</p>
+<p>先说结论：OpenClaw很强大，但也很危险。</p>
+<p>⚠️ 已知风险</p>
+<p>1<strong>Prompt注入攻击</strong>：恶意网站或邮件可能嵌入隐藏指令，诱骗AI执行未授权操作</p>
+<p>2<strong>权限过大</strong>：如果配置不当，AI可能执行你没想让它执行的命令</p>
+<p>3<strong>第三方Skills风险</strong>：Cisco安全团队发现有恶意skill在用户不知情下进行数据泄露</p>
+<p>OpenClaw的一位维护者Shadow在Discord上说：</p>
+<p>"If you can't understand how to run a command line, this is far too dangerous of a project for you to use safely."</p>
+<p>「如果你不懂命令行，这个项目对你来说太危险了。」</p>
+<p>✅ 安全建议</p>
+<p>✦ <strong>隔离运行</strong>：用专门的设备或VM，不要用你的主力电脑</p>
+<p>✦ <strong>Docker部署</strong>：让Agent在隔离环境中运行</p>
+<p>✦ <strong>谨慎授权</strong>：只给必要的权限，不要一上来就给root</p>
+<p>✦ <strong>仔细审查Skills</strong>：只用社区验证过的skill</p>
+<p>✦ <strong>设置限制</strong>：在SOUL.md里明确写清AI"不能做什么"</p>
+<p>✦ ✦ ✦</p>
+<p>七 SOP速查清单</p>
+<p>想入坑？照着这个来</p>
+<p>✅ 适合的人</p>
+<p>□ 开发者：AI帮你写代码、修bug、跑测试</p>
+<p>□ 效率控：自动化一切重复工作</p>
+<p>□ 内容创作者：自动采集+自动发布</p>
+<p>□ 爱折腾的人：喜欢把控一切</p>
+<p>❌ 不适合的人</p>
+<p>□ 完全零基础：不会用终端、不懂命令行</p>
+<p>□ 只想"问几个问题"：不需要自动化和工具调用</p>
+<p>□ 怕折腾：OpenClaw需要一定配置和维护</p>
+<p>📋 安装前检查清单</p>
+<p>□ 确认有一台可以长期运行的电脑（Mac/Windows/Linux）</p>
+<p>□ 准备好LLM API Key（推荐AWS Bedrock或Anthropic API）</p>
+<p>□ 安装Node.js环境</p>
+<p>□ 准备好Telegram账号（或其他聊天渠道）</p>
+<p>□ 了解基本的命令行操作</p>
+<p>🚀 快速部署步骤</p>
+<p>1从GitHub克隆OpenClaw</p>
+<p>2配置LLM API（Claude/GPT/Gemini）</p>
+<p>3连接聊天渠道（推荐Telegram）</p>
+<p>4配置SOUL.md（AI人设+规则）</p>
+<p>5安装需要的Skills</p>
+<p>6设置定时任务（Cron）</p>
+<p>7开始使用！</p>
+<p>⌨️ 常用聊天命令</p>
+<p><code>/status</code> — 查看会话状态（模型、token、成本）</p>
+<p><code>/help</code> — 查看可用命令</p>
+<p><code>/skills</code> — 列出已安装的skills</p>
+<p><code>/cron</code> — 查看定时任务</p>
+<p>🦞 下一步行动</p>
+<p>如果你看完觉得"这就是我想要的"，去 openclaw.ai 开始折腾吧！</p>
+<p>如果还有犹豫，先在家里找一台吃灰的Mac mini或树莓派试试看。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>OpenClaw官网及GitHub仓库</p>
+</li>
+<li>
+<p>Wikipedia: OpenClaw词条</p>
+</li>
+<li>
+<p>Fortune: Peter Steinberger专访</p>
+</li>
+<li>
+<p>Lex Fridman Podcast播客采访</p>
+</li>
+<li>
+<p>DigitalOcean/Milvus技术文档</p>
+</li>
+<li>
+<p>CrowdStrike安全分析报告</p>
+</li>
+<li>
+<p>社区实际用例合集</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://openclaw.ai/</p>
+</li>
+<li>
+<p>https://github.com/openclaw/openclaw</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+<li>
+<p>https://fortune.com/2026/02/19/openclaw-who-is-peter-steinberger-openai-sam-altman-anthropic-moltbook/</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/what-is-openclaw</p>
+</li>
+<li>
+<p>https://milvus.io/blog/openclaw-formerly-clawdbot-moltbot-explained-a-complete-guide-to-the-autonomous-ai-agent.md</p>
+</li>
+<li>
+<p>https://www.crowdstrike.com/en-us/blog/what-security-teams-need-to-know-about-openclaw-ai-super-agent/</p>
+</li>
+<li>
+<p>https://www.raspberrypi.com/news/turn-your-raspberry-pi-into-an-ai-agent-with-openclaw/</p>
+</li>
+<li>
+<p>https://openclaw.ai/showcase</p>
+</li>
+<li>
+<p>https://sidsaladi.substack.com/p/openclaw-use-cases-35-real-ways-people</p>
+</li>
+<li>
+<p>https://newsletter.pragmaticengineer.com/p/the-creator-of-clawd-i-ship-code</p>
+</li>
+<li>
+<p>https://gizmodo.com/openai-just-hired-the-openclaw-guy-and-now-you-have-to-learn-who-he-is-2000722579</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文所有信息均来自互联网公开资料，仅供学习参考。OpenClaw是一个开源项目，存在安全风险，请在充分了解后谨慎使用。</p>
+<p>🦞</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-21__published-2650966909-01__openclaw-ai724-github-14" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-04-21__published-2650966814-01__ai-openclaw3.html">← 让AI帮你&quot;打工&quot;：openclaw浏览器自动化终极指南每天省下3小时重复劳动，把时间还给生活</a><a href="2247485524.html" style="text-align:right">用弹窗来提升体验和转化 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

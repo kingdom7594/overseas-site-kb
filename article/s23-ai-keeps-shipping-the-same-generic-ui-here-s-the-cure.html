@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 总产出千篇一律的界面，这是解药 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档产品增长与裂变AI搜索优化 AI keeps shipping the same generic UI, here&#x27;s the cure">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>AI 总产出千篇一律的界面，这是解药</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档产品增长与裂变AI搜索优化 AI keeps shipping the same generic UI, here&#x27;s the cure</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 6k 字</li><li>解决 AI 生成界面同质化问题的思路与方法。</li><li>AI 总在交付千篇一律的界面，这是解药 2026 年 7 月 25 日 · 6 分钟阅读 · 查看原文 ↗ 设计 AI Claude 营销 我要给你看看，为什么…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>产品增长与裂变AI搜索优化</p>
+<p>AI keeps shipping the same generic UI, here's the cure</p>
+<p>中文译文 · 6k 字</p>
+<h5>一句话摘要</h5>
+<p>解决 AI 生成界面同质化问题的思路与方法。</p>
+<p>AI 总在交付千篇一律的界面，这是解药 2026 年 7 月 25 日 · 6 分钟阅读 · 查看原文 ↗ 设计 AI Claude 营销 我要给你看看，为什么网上每一个 AI 生成的界面，看起来都像同一个网站戴着 40 个不同的图标，以及那个最不起眼、最不性感的工具是如何帮你解决这个问题的。 现在每个人对抗"千篇一律输出"的方式都一样：写更长的提示词，把截图粘贴进对话框，从 codex 换到 claude code 再换回来，结果交付的却还是那套圆角 shadcn 廉价货——这已经成了 AI 低投入的明显标志。 我们先看看这种情况为什么会一直发生，以及如何一劳永逸地打破这个循环。 具体来说，看完这篇你会带走以下所有东西： AI 界面变得千篇一律的真正机制——不是模型的问题，也不是你提示词的问题 每个"盲人"代理在 React 代码库上必然犯的 3 个失败，以及其中哪一个正在悄悄瓦解你的设计系统 那个不起眼、免费、一条命令就能装好的工具，它解决了这个问题 它交给代理的确切上下文负载，以及为什么它能帮你省 token、省 bug 我们直接进入正题。 你的模型其实不是问题，它的眼睛才是 让我告诉你一个关于 AI 模型的真相。 你的界面之所以千篇一律，不是因为模型弱，而是因为模型是"瞎"的。 一个没有指针指向你代码库的代理在生成界面时，本质上是在做统计平均：它根据训练中吸收的所有内容，产出概率最高的那个界面，而概率最高的界面恰恰是分布的正中心……圆角卡片、灰暗的色调、渐变式的首屏、那种这周其他每个盲代理都会伸手去拿的布局。 它做不出更好的东西，因为它的训练目标恰恰就是做这个。这是一个数据问题，不是智能问题。 这就好比你指望你的大语言模型从一出生就是顶级直效文案写手（没有额外帮助，它做不到）。 把提示词写得更用力，并不能让你离开那个中心，因为它本质上用的还是它所拥有的同一份信息——你得到的还是同一个布局，可能只有 1-2% 的改善。 没错，skills 确实能帮上忙，但同样地，你面对的是数据问题，不是智能问题。 但听好了：所有人都在跑同样这 4 个前沿模型，所以那些拥有漂亮审美的界面和那些满是通用 AI 廉价货的界面之间的差别，不在于模型。 差别在于：一个代理能看清哪段代码渲染了哪个像素，而另一个代理只能靠猜。 把工作范围收窄，能让代理的表现比它必须同时盯着所有东西去改一个小地方时好上 100%。 一个盲代理每场会话都以同样的方式失败 3 次 失败 1：目标找错了 你用文字描述界面："定价网格里的第三张卡片，不，不是那张，是带徽章的那张。" 代理去 grep "pricing"，找到 4 个提到它的文件，挑了一个看起来合理的，然后自信地编辑了一个从三月起就没在这个页面渲染过的组件。 你盯着屏幕，什么都没变，你又用更多文字重新描述那个元素，它又改了第二个错误的文件，于是你 20 分钟的会话蒸发成了一场猜谜游戏——而代理根本赢不了，因为没人给它地图。 不是笨，只是没有被正确地划定范围。 而且你要记住，你可能有那些被隐藏起来、但还没有完全从你的生态里移除的功能和元素。 对代理来说，它分不清这个元素到底还在不在使用。 失败 2：重新生成而不是编辑 当代理找不到你的 Button 时，它做了一件比失败更糟的事——它写了一个新的。 现在你有了 2 个按钮，然后是 3 张卡片，再然后是一个和第一个有 90% 相似的第二个弹窗。而每一个重新生成的"相似品"，都是从训练先验里拉出来的，而不是来自你的系统，所以每个副本都会离你设计好的东西再漂移几个像素。 这是会复利累积的失败。一个设计系统不是在某一次重写里死掉的，它是在日积月累中慢慢死掉的。 失败 3：先验填充 代理上下文里的每一个缺口，都会被最可能的东西填上。 它不知道你的间距刻度，于是你得到 tailwind 的默认值；它不知道你的品牌色板，于是你得到 indigo-600；它不知道你的语气，于是按钮文案就变成了那种每个生成界面共有的、礼貌到没有灵魂的腔调。 没错，你应该采用 Google 的 design.md 方法来降低这种概率，但它修不了另外两个失败。 这种千篇一律的外观，不是模型做出的风格选择，而是它对你的应用所知的一百个小缺口的总和。 而"瞎"是会复利累积的。 react-grab 用一次简单的复制粘贴解决了这个问题 ——"一个能从你的网站上抓取元素、并引导你的代理的工具" react-grab 是 aiden bai 开发的开源工具，一句话卖点：为你的代理复制任意一个 UI 元素。 整个工作流只有 3 步：把鼠标悬停在你正在运行的应用中的任意元素上，在 Mac 上按 cmd+C，或在 Windows 上按 ctrl+C，然后粘贴给你的代理。 让我把它说具体。当你在一个登录表单里抓取一个链接时，落到你剪贴板上的负载是这样的： &lt;a class="ml-auto inline-block text-sm" href="#"&gt; Forgot your password? &lt;/a&gt; in LoginForm at components/login-form.tsx:46:19 元素、组件、文件、行、列 代理不再去猜你那 12 个链接里你指的是哪一个，而是像一个一直站在你身后看你指屏幕的同事一样，打开 login-form.tsx 的第 46 行。 这基本上消除了所有不必要的猜测和浪费掉的 token。 就我个人而言，我宁愿先整理出一份指针清单，也不愿意一次又一次地回头找我的代理，冒着代码回归的风险。 指出来，永远胜过描述出来。 安装只需一条命令：npx grab@latest init，并提供对 next.js app router、next.js pages router、vite 和 webpack 的手动安装支持。而且它只在开发环境加载，你的生产构建包永远不会见到这个抓取器。 这是一个简单的工具，却改变了我打造高端 UI 和 UX 的方式（尽管我本人对 UI/UX 一窍不通）。标签：# X # 设计 # AI # Claude # 营销 # 指南 相关文章 如何用 Kimi K3 构建一个公司操作系统（构建者指南） 太长不看版；如果你不想读一篇 4480 字的文章，这里有一个你可以直接交给代理的 GitHub 仓库。 https://github.com/codejunkie99/meridian-company-os AI 设计 Claude 营销</p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/">https://maxed.wiki/posts/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-ai-girlfriend-claude-code-41-000-in-31-days-she-isn-t-real-the-5-file-system-runs-alone.html">← AI 女友 + Claude Code = 31 天赚 4.1 万美元：她不是真的，5 个文件系统自动运行</a><a href="s23-ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20-2.html" style="text-align:right">真正能改变你人生（和银行账户）的 AI 工具——20 分钟里你唯一需要的指南 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

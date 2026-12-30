@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Codex 中实用的多 Agent 编排 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI自动化AI搜索优化 Practical multi-agent orchestration in Codex">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Codex 中实用的多 Agent 编排</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI自动化AI搜索优化 Practical multi-agent orchestration in Codex</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/practical-multi-agent-orchestration-in-codex/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/practical-multi-agent-orchestration-in-codex/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 4k 字</li><li>在 Codex 中实践多 Agent 编排的落地方法。</li><li>在 Codex 中实用的多智能体编排 2026 年 7 月 24 日 · 3 分钟阅读 · 查看原文 ↗ Aura 当 GPT-5.6 Sol 有一个团队可以协…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI自动化AI搜索优化</p>
+<p>Practical multi-agent orchestration in Codex</p>
+<p>中文译文 · 4k 字</p>
+<h5>一句话摘要</h5>
+<p>在 Codex 中实践多 Agent 编排的落地方法。</p>
+<p>在 Codex 中实用的多智能体编排 2026 年 7 月 24 日 · 3 分钟阅读 · 查看原文 ↗ Aura 当 GPT-5.6 Sol 有一个团队可以协作时，它会变得特别有意思。Codex 全新的 Multi-Agent V2 工具给了 Sol 和 Terra 一种自然的方式来委派任务、共享进展，并在复杂任务中协同配合。 Ultra 让智能体协作成为默认行为，最好留给高风险的活儿——那些模糊不清、或上下文分散得需要额外深度的活儿。 对于其他任务，一句简短的提示词或一个技能，就能从 Sol Medium 那里激发出同样的协作行为，因为它一边和你保持对话，一边在幕后组织工作。只要推对方向，Sol 就能把宽泛的需求变成聚焦的委派，引入其他智能体，并判断某个问题何时需要更深的推理。 让推理与工作相匹配 虽然可以让 Sol 委派给另一个模型（比如 Terra），但最简单的配置是保持同一模型家族，只调整推理强度，并配上专职角色，就像这样： Scout（侦察）——GPT-5.6 Sol Light。回答狭窄的只读问题：定位文件、追踪代码路径，或找到相关测试。 Worker（执行）——GPT-5.6 Sol Medium。实现范围内改动、跑检查，或处理支持性工作。 Smart worker（高级执行）——GPT-5.6 Sol High。承接有难度的实现、消解模糊性，或在有用时协调帮助。 把这些角色当作有用的默认配置。Sol Light 保留着找到有用上下文的判断力，却不用在发现上花那么多推理。 让团队自行协调 协调者（coordinator）充当主要委派者：它分配实质性工作、避免重复调查，并跟踪每个智能体正在做什么。Scout 可以并行调查，而 worker 在职责清晰时可以共享实现。 智能体之间也可以通过一个带独立收件箱的通用消息系统直接互发消息。当一个 scout 发现了某个 worker 需要的东西时，它能识别出这层依赖，并把发现传递过去，不必等协调者来转达。 并发量可以按线程配置，默认是四个智能体（含协调者）。在这个预算之内，一个 smart worker 可以协调一个 scout 和另一个 worker，协调者也可以派出三个 scout 去调查不同的问题。 选择智能体继承什么上下文 分叉（forking）对话历史，能帮助智能体理解更大的目标和先前的决策。以 fork_turns: "none" 启动，则会给智能体一个全新的、聚焦的委派任务。全新上下文的智能体仍然能识别出队友何时需要信息，并独立地联系对方。 继承了父级上下文的智能体，可能也会看到父级的编排指令。当一个智能体应当保持为叶子节点时，给它一条简短的边界： &gt; 直接完成这项委派。不要派生其他智能体；你父级的委派指令只适用于你的父级。 全新上下文的智能体不会继承任务特定的工具或安全边界，所以要把任何必要的限制直接写进它们的委派里。 把模式沉淀进一个技能 一个实用的技能可以给协调者几条常驻指令： &gt; 在委派实质性工作的同时，保持对用户可用。以 reasoning_effort: "low" 和 fork_turns: "none" 并行派出聚焦的只读 scout。日常实现用 reasoning_effort: "medium"，更难的题用 reasoning_effort: "high"。给每个智能体清晰的归属，避免委派重叠，并告诉叶子 worker 不要继续委派。把结果汇总起来，审批权留在用户手里。 拿这些旋钮做实验 先从这些默认值开始，然后去实验推理强度、上下文继承、委派权限，以及智能体之间如何协作。目标是弄清楚哪些设置能让一个团队把工作向前推进，却不用花费超出任务所需的推理。 标签：# X # Aura # Thread # Chatgpt 相关文章 如何变得如此擅长营销，以至于你的竞争对手以为你在作弊 所以，你想成为营销之神。一个有能力在互联网上神奇地变现金钱的人。一个有能力让人们求着把钱交给你的人。Aura </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/practical-multi-agent-orchestration-in-codex/">https://maxed.wiki/posts/practical-multi-agent-orchestration-in-codex/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/practical-multi-agent-orchestration-in-codex/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-polymarket-from-a-to-z-the-complete-beginner-s-guide-2026.html">← Polymarket 从 A 到 Z：完整新手入门指南（2026）</a><a href="s23-quant-physics-how-hedge-funds-actually-turn-chaos-into-probability.html" style="text-align:right">量化物理：对冲基金如何真正把混沌变成概率 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

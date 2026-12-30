@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>五个 Grok Agent 跑 Pump.fun：永不睡觉的 Memecoin 流水线 · 网站出海知识库</title>
+<meta name="description" content="增长案例库AI自动化 用五个 Grok Agent 搭 24/7 监控、评分、对抗式否决并风控的 Pump.fun 买入流水线，含架构与代码。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/data.html">数据分析</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>五个 Grok Agent 跑 Pump.fun：永不睡觉的 Memecoin 流水线</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">数据分析</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库AI自动化 用五个 Grok Agent 搭 24/7 监控、评分、对抗式否决并风控的 Pump.fun 买入流水线，含架构与代码。</p></div>
+<div class="box"><h2>要点</h2><ul><li>产品Grok Agent + Pump.fun Memecoin 流水线创始人zostaff（@zostaffsmartarc）</li><li>What 是什么</li><li>五阶段流水线用 Grok Agent 24/7 监控、评分并风控买入 memecoin。</li><li>Why 为什么有效</li><li>脚本算不了 meme 叙事与钱包行为，LLM 能补上，但需要对抗式否决兜底。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/#cat-automation">AI自动化</a></p>
+<p>用五个 Grok Agent 搭 24/7 监控、评分、对抗式否决并风控的 Pump.fun 买入流水线，含架构与代码。</p>
+<p><strong>产品</strong>Grok Agent + Pump.fun Memecoin 流水线<strong>创始人</strong>zostaff（@zostaffsmartarc）</p>
+<h5>What 是什么</h5>
+<p>五阶段流水线用 Grok Agent 24/7 监控、评分并风控买入 memecoin。</p>
+<h5>Why 为什么有效</h5>
+<p>脚本算不了 meme 叙事与钱包行为，LLM 能补上，但需要对抗式否决兜底。</p>
+<h5>Who 适合谁</h5>
+<p>懂加密货币风险、愿先纸面测试再实盘的极少数人。</p>
+<h5>When 何时做</h5>
+<p>先纸面跑一周→微仓实盘→两周数据后再逐步加仓，别跳步。</p>
+<h5>Where 在哪做</h5>
+<p>Grok Bot 云电脑 + pump.fun WebSocket + Solana Tracker + Jito。</p>
+<h5>How 怎么做</h5>
+<p>监控过滤→分析钱包→Narrative+Timing 评分→Checker 对抗否决→硬刹车风控→全量记日志并按序上线。</p>
+<h5>How much 成本/收益</h5>
+<p>仅 1-2% 代币毕业，先 0.01-0.05 SOL 微仓试，亏损上限硬控。</p>
+<h3>Step-by-Step 执行 SOP</h3>
+<p>1</p>
+<h4>接 WebSocket 监控过滤</h4>
+<p>连 pump.fun 数据流，只留「有元数据/买家&gt;5/曲线&lt;40%/存活&gt;2分钟」的代币，把 90% 的死代币挡在 LLM 调用之外。</p>
+<p>2</p>
+<h4>用 TokenAnalyzer 查扩展数据</h4>
+<p>并行拉持有人/交易/风险分，算狙击手数、前五钱包占比（越高越像砸盘）、社交信号，风险分&gt;7 直接跳过。</p>
+<p>3</p>
+<h4>让 Auditor 读钱包行为</h4>
+<p>Grok 识别协调买入、洗盘、creator 砸盘风险，解析失败按最悲观处理（错误=拒绝而非跳过），补上指标看不出的模式。</p>
+<p>4</p>
+<h4>用 Narrative+Timing 评分</h4>
+<p>Grok 评 meme 契合/传播/社群/时机，Timing 每 15-30 分钟缓存市场情绪；代码做决策，模型只给分数不进决策。</p>
+<p>5</p>
+<h4>用 Checker 对抗式否决</h4>
+<p>用更强模型（grok-4 而非 fast）专门找「不该买」的理由，出错即拒绝，把生成与审查分开避免自己审自己。</p>
+<p>6</p>
+<h4>上硬刹车风控</h4>
+<p>单笔上限、当日亏损上限、每日≤10 笔、同时≤3 仓、临限缩仓位；没刹车在这环境就是烧钱机器。</p>
+<p>7</p>
+<h4>全量记日志并按序上线</h4>
+<p>记每笔交易/跳过/止损 JSONL，纸面跑一周看过滤质量→纸面评分看预测力→微仓看真实成本（滑点/MEV/手续费）→再逐步加仓。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps/">查看原文（Maxed.wiki）</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/growth/cases/five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 数据分析</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-21-plays-for-grok-bot-what-to-actually-build-in-your-first-month.html"><span>Grok Bot 的 21 种打法：第一个月到底该做什么</span><time>2026-12-30</time></a><a class="rel" href="s23-a-simple-guide-to-the-meta-auction-cac-ceilings-ltv-and-why-your-hook-doesn-t-matter.html"><span>Meta 拍卖机制简明指南：获客成本上限、LTV 以及为什么你的钩子不重要</span><time>2026-12-30</time></a><a class="rel" href="s23-forget-about-loop-engineering-think-about-graph-engineering-here-is-why.html"><span>忘掉循环工程，转向图工程——这是为什么</span><time>2026-12-30</time></a><a class="rel" href="s23-from-loop-engineering-to-graph-engineering.html"><span>从循环工程到图工程？</span><time>2026-12-30</time></a><a class="rel" href="s23-grok-bot-is-turning-one-person-into-an-entire-ai-team.html"><span>Grok Bot 正把一个人变成整个 AI 团队</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-five-equations-decide-every-dollar-wall-street-makes.html">← 决定华尔街每一美元的五条方程</a><a href="s23-flat-rate-ai-is-a-trap-i-run-5-workers-for-3-million-tokens-the-exact-setup.html" style="text-align:right">包月 AI 是个坑：我用每百万 token 3 美元跑 5 个 Worker，具体配置 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

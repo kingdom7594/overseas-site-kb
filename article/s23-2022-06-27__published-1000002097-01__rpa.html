@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>利用RPA批量生产原创短视频 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-06-27T22:24:21+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>利用RPA批量生产原创短视频</h1>
+
+<div class="meta"><time>2022-06-27</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-06-27T22:24:21+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>相同的思路是：利用RPA自动上传视频和AMZ的POST，都是上传一个就删一个。</li><li>&gt; 创造的成就感：从每天写文章，到搭建机器人程序。</li><li>上篇文章：30 品牌和工厂发展相悖｜亚马逊专栏</li><li>推荐阅读：批量抓取评论 | RPA&amp;ETSY</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2022-06-27T22:24:21+08:00</p>
+<p>技术就是杠杆，不一定要懂代码，利用软件和工具就好。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/cw23KB6VSYB9iJs7ccwIbA">原文链接 / Source link</a></p>
+<p>开篇先看三篇文章：</p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzU5OTE2MDM3Ng==&amp;mid=2247485317&amp;idx=1&amp;sn=9af87ab5b67e18756eeaa6a45f2f2a2e&amp;chksm=feb864d2c9cfedc4c9792ba91e275896d63cb6010f9b411cfdef1018c039cfe0e3965c43b509&amp;scene=21#wechat_redirect">如何3天自动生产1000个优质原创短视频</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzU5OTE2MDM3Ng==&amp;mid=2247486564&amp;idx=1&amp;sn=8ad9595a35bc0fcc8994af3788b5f7cb&amp;chksm=feb86f33c9cfe625dad8e27d38caffa019bf46eb903e1455864e9a6279515d90901fa602a455&amp;scene=21#wechat_redirect">如何3天自动生产1000个优质原创短视频-续篇</a></p>
+<p><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzIxMzgyOTg1MQ==&amp;mid=2247494089&amp;idx=1&amp;sn=55bb883aca1309caaad8ee020575310e&amp;chksm=97b2787da0c5f16b560e3b1474ed0613f6fd20f310835e8590f6bc1c1d7dab29b6a664776346&amp;scene=21#wechat_redirect">如何 1 天自动生产 10000 个爆款书单视频</a></p>
+<p>说实话，我看到第一篇文章的时候，内心是无比激动的。</p>
+<p>可惜我不懂技术，PYHTON到现在还没有实用的程度，目前就比较懂点简单的RPA。</p>
+<p>后来我想啊想，聊天截图太麻烦，段子又不好做视频，感觉好像完不成，于是就什么都没搞了。</p>
+<p>但是我在生财里面，看到越来越多的帖子，在讲自动化生成视频并上传的。</p>
+<p>比如刘小排导师新发的一篇，就是用AI批量写作原创文章并导入智影生成视频的。</p>
+<p>他最开始还有篇精华神贴，是做出来一个完全自动化生产原创有用的无限网站内容，真是太厉害了。</p>
+<p>这些思路都是可以借鉴，但是真正去执行，好难好难，因为自己压根想不出来，于是就惊为天人，这么厉害，自己做不出来，遂然作罢。</p>
+<p>直到今天，我借助这个网站，再配上RPA，完全可以自动化批量生产原创短视频。</p>
+<p>下午大概花了三个钟，再加上晚上两个钟调试，中间还简单刷了下《盗墓笔记》的视频。</p>
+<p>这里说一下我的思路：</p>
+<p>01 文本如何获取？</p>
+<p>我先用最简单的笑话，从网站里抓取就可以。</p>
+<p>02 如何批量抓取？</p>
+<p>我是用web scrapper这个插件，因为网页结构很简单。</p>
+<p>当然RPA也可以批量抓取。</p>
+<p>03 如何生成视频？</p>
+<p>用免费版本的智影-数字人这个网站。</p>
+<p>04 如何批量生产？</p>
+<p>借助RPA，就是模拟人的操作，你用网站生成几个视频，就大概清楚所需固定的操作了。</p>
+<p>05 如何自动化复制？</p>
+<p>最开始我只是简单模拟了人工，因为文件命名和文本复制比较难搞，后来我的解决办法是，直接随机数命名即可；文本复制通过读取EXCEL里面的内容。</p>
+<p>相同的思路是：利用RPA自动上传视频和AMZ的POST，都是上传一个就删一个。</p>
+<p>我也并没有完全去细化RPA的步骤，比如每一步都加个提示，还有后续的动作也可以做，比如自动化批量下载和上传。</p>
+<p>当然我觉得还是分开比较好，这样出错的概率比较小，相当于有很多个机器人，完全配置好后，分开单独长时间运行就可以。</p>
+<p>好了，我的分享完毕，接下来就用电脑继续跑RPA了。</p>
+<p>现在可是有三个亚马逊店铺在VPS里一直跑POST，现在算起来我做出来的RPA机器人已经有五个了。</p>
+<p>技术就是杠杆，不一定要懂代码，利用软件和工具就好。</p>
+<p>君子性非异也，善假于物也。</p>
+<p>以上！</p>
+<p>&gt; 创造的成就感：从每天写文章，到搭建机器人程序。</p>
+<p><strong>愿你富足（：</strong></p>
+<p><strong>上篇文章：</strong><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzAxMzg0MzMxNg==&amp;mid=2650943733&amp;idx=1&amp;sn=c623c99c4fc00f59a52e254799dd0bde&amp;chksm=806afeeeb71d77f813b7523f95a5fece9ae8afaa8911a3dfce65a22890804076f02826e1be63&amp;scene=21#wechat_redirect">30 品牌和工厂发展相悖｜亚马逊专栏</a></p>
+<p><strong>推荐阅读：</strong><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzAxMzg0MzMxNg==&amp;mid=2650943728&amp;idx=1&amp;sn=3408ee2e6fcb9483f05583fd5e4e4278&amp;chksm=806afeebb71d77fd62175d1e8c5dcc80108450df50b28cfa09710cadb942ec66c816d348000f&amp;scene=21#wechat_redirect">批量抓取评论 | RPA&amp;ETSY</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2022/06/2022-06-27__published-1000002097-01__rpa" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2022-06-26__published-1000002096-01__30.html">← 30 品牌和工厂发展相悖｜亚马逊专栏</a><a href="s23-2022-06-28__published-1000002098-01__31.html" style="text-align:right">31 客户需求不等于产品好坏 | 亚马逊专栏 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

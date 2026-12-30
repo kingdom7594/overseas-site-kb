@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🦞 OpenClaw 生存手册：那些官方文档打死不告诉你的血泪教训24 万 Star · 512 个漏洞 · 无数开发者的深夜崩溃 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-17T07:57:46+08:00AI / AI工具 / Tools原文链接 / Source li…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🦞 OpenClaw 生存手册：那些官方文档打死不告诉你的血泪教训24 万 Star · 512 个漏洞 · 无数开发者的深夜崩溃</h1>
+
+<div class="meta"><time>2026-04-17</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">Discord</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-17T07:57:46+08:00AI / AI工具 / Tools原文链接 / Source li…</p></div>
+<div class="box"><h2>要点</h2><ul><li>SagaSu 博客：OpenClaw 实战 72 小时</li><li>SagaSu 博客：从 Gemini 切到 Claude Opus 踩坑记录</li><li>OpenClaw 官方文档：Amazon Bedrock 配置指南</li><li>Kaspersky：OpenClaw 安全风险分析</li><li>Cisco Blogs：Personal AI Agents Security Nightmare</li><li>DigitalOcean：OpenClaw Security Challenges 2026</li><li>Wikipedia：OpenClaw 词条</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-17T07:57:46+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/O73oQ6maJkXCtA6Id0icPA">原文链接 / Source link</a></p>
+<p>🦞 OpenClaw 生存手册</p>
+<p>那些官方文档打死不告诉你的血泪教训</p>
+<p>24 万 Star · 512 个漏洞 · 无数开发者的深夜崩溃</p>
+<p>⚡ TL;DR 三秒速览</p>
+<p>🔴 别混用 Gemini 版本 — 跨版本调用 = 服务直接卡死</p>
+<p>🔴 iMessage 要隔离账号 — 否则 AI 跟自己无限复读</p>
+<p>🔴 配置文件用 Git 管 — 每改一行就 commit，救命用</p>
+<p>✅ Bedrock 要用 Inference Profile — 模型 ID 前面加 <code>us.</code> 前缀</p>
+<p>✅ 上下文窗口要对齐 — Gemini 100万 vs Claude 20万，差5倍</p>
+<p>说句实话，这两天我几乎没睡好觉。不是因为 OpenClaw 难用——恰恰相反，它太 TM 好用了，好用到让我一直想"再试一个功能"，然后一头栽进各种匪夷所思的坑里。</p>
+<p>你可能已经听说了：这只"小龙虾"在 GitHub 上 72 小时狂揽 6 万颗星，现在更是飙到了 24 万+，直接干翻 React 登顶。</p>
+<p>网上有人说它是"开源版钢铁侠贾维斯"，有人说它"让 3.6 万亿美元市值的苹果无地自容"，还有人说"一个独立开发者+一个 repo，填补了整个行业的空白"。</p>
+<p>"OpenClaw is Jarvis. It already exists."</p>
+<p>「OpenClaw 就是贾维斯，而且它已经存在了。」—— @nofil_ai</p>
+<p>但是！如果它真这么完美，我也不用写这篇文章了。</p>
+<p>事实是：官方文档写得太"理想化"了。就像旅游攻略只说景点有多美，却不提醒你哪个洗手间最脏、哪条路最容易迷路。</p>
+<p>⚠️ 前方高能预警</p>
+<p>这篇文章是我连续熬了好几个通宵的"血泪总结"，每一个坑都是真金白银（和头发）换来的。</p>
+<p>✦ ✦ ✦</p>
+<p>一 先聊聊 OpenClaw 是个啥</p>
+<p>如果你还不知道 OpenClaw，简单说：它是一个开源的个人 AI 助手框架，由奥地利开发者 Peter Steinberger 创造。</p>
+<p>它最牛的地方在于：不只是聊天，它真的能"干活"。</p>
+<p>🦞 OpenClaw 能干啥？</p>
+<p>✦ 通过 WhatsApp、Telegram、iMessage、Discord 对话</p>
+<p>✦ 执行 shell 命令、读写文件、控制浏览器</p>
+<p>✦ 管理日历、清理邮箱、预订机票酒店</p>
+<p>✦ 7×24 小时后台运行，还能自己修改自己的代码</p>
+<p>✦ 有 5700+ 社区开发的"技能包"可以安装</p>
+<p>更离谱的是，2026 年 2 月，创始人 Steinberger 宣布加入 OpenAI，Sam Altman 公开称他是"天才"。OpenClaw 项目将移交给一个独立基金会继续维护。</p>
+<p>📊 震撼数据（截至 2026 年 3 月）</p>
+<p><strong>GitHub Stars</strong> · 24.7 万（超越 React，登顶第一）</p>
+<p><strong>安全漏洞</strong> · 512 个（其中 8 个是高危）</p>
+<p><strong>暴露实例</strong> · 3 万+ 台服务器裸奔在互联网上</p>
+<p><strong>用户规模</strong> · 30-40 万人（估算）</p>
+<p>听起来很美对吧？但安全研究员 Kaspersky 的评价是：</p>
+<p>"Handing your data over to OpenClaw is at best unsafe, and at worst utterly reckless."</p>
+<p>「把你的数据交给 OpenClaw，往好了说是不安全，往坏了说是在作死。」</p>
+<p>✦ ✦ ✦</p>
+<p>二 第一坑：Gemini 版本混用 = 服务卡死</p>
+<p>💀 血案现场还原</p>
+<p>OpenClaw 有个很"聪明"的设计：自动把复杂任务交给强模型，简单任务交给弱模型，省钱又高效。</p>
+<p>逻辑没毛病对吧？于是我设置了：</p>
+<p>✦ 大任务 → Gemini 3（gemini-exp-1206）</p>
+<p>✦ 小任务 → Gemini 2.5</p>
+<p>然后——</p>
+<p>💥 整个服务直接卡死</p>
+<p>不是报错，是彻底没反应，连个错误提示都不给你。</p>
+<p>就像你点了一份外卖，商家既不接单也不拒单，你在那干等，不知道是该催还是该退。</p>
+<p>🔍 原因分析</p>
+<p>折腾一天才搞明白：Gemini 3 和 2.5 的传输格式不兼容！</p>
+<p>这听起来荒谬得像是一个黑色幽默——同一个公司的两代模型，居然格式不一样？</p>
+<p>但现实就是这么魔幻。而且 OpenClaw 是按 OpenAI 的标准格式设计的，Vertex AI 和 AWS Bedrock 都是"非标实现"。</p>
+<p>"Cross-version calls are like using a Type-C cable on a Lightning port."</p>
+<p>「跨版本调用就像用 Type-C 线插 Lightning 口——能通电才见鬼。」</p>
+<p>✅ 解决方案</p>
+<p>🎯 最终可用配置</p>
+<p>放弃纯 Gemini 方案，改成跨厂商组合：</p>
+<p>✦ 大任务 → Claude Opus 4.5（走官方 API，稳定）</p>
+<p>✦ 小任务 → Gemini 2.5（成本低）</p>
+<p>神奇的是，跨厂商组合反而比 Gemini 自家版本混用更稳定。</p>
+<p>✦ ✦ ✦</p>
+<p>三 第二坑：iMessage 无限回环 = AI 自己跟自己聊</p>
+<p>这个坑只用了两分钟就发现了，因为现象太诡异了：</p>
+<p>我：你好<br />
+AI：你好<br />
+AI：你好<br />
+AI：你好<br />
+AI：你好<br />
+...（无限循环）</p>
+<p>AI 以为我在无限复读它！</p>
+<p>🤔 为啥会这样？</p>
+<p>原因简单到令人发指：OpenClaw 用你的 iCloud 账户发消息，然后又把自己发的消息当成你的输入。</p>
+<p>于是就陷入了一个完美的死循环：</p>
+<p>1AI 收到你说"你好"</p>
+<p>2AI 用你的账号回复"你好"</p>
+<p>3AI 又收到了这条消息（以为是你说的）</p>
+<p>♾️回到步骤 2，循环到死</p>
+<p><strong>🤬 灵魂拷问：</strong>官方文档为啥不提？这不是什么高深的技术细节，是使用前提条件啊！</p>
+<p>✅ 解决方案</p>
+<p><strong>创建专属 Apple ID</strong>：给 Agent 单独注册一个 iCloud 账号，严格隔离收发消息。</p>
+<p>✦ 你的个人 iCloud：接收 AI 消息</p>
+<p>✦ Agent 专用 iCloud：发送消息</p>
+<p>隔离之后，问题秒解。</p>
+<p>✦ ✦ ✦</p>
+<p>四 第三坑：AWS Bedrock 模型 ID 的"隐藏前缀"</p>
+<p>如果你想用 AWS Bedrock 跑 Claude，恭喜你，这里有个99% 的人都会踩的坑。</p>
+<p>改完配置，重启 gateway，迎面收到一个冰冷的报错：</p>
+<p>The provided model identifier is invalid.</p>
+<p>我最初配的是：</p>
+<p>"id": "anthropic.claude-opus-4-6-v1"</p>
+<p>看起来没毛病对吧？这就是 Bedrock 控制台里基础模型（Foundation Model）的 ID 啊！</p>
+<p>💣 关键情报</p>
+<p>从 2025 年底开始，AWS 强制要求较新的模型通过 Inference Profile 调用，直接用基础模型 ID 会被拒！</p>
+<p>用 AWS CLI 一查就明白了：</p>
+<p>aws bedrock list-inference-profiles --region us-east-1 | grep -i "opus"</p>
+<h1>出来的 ID 是：</h1>
+<p>us.anthropic.claude-opus-4-6-v1</p>
+<p>注意到了吗？前面多了个 <code>us.</code> 前缀！</p>
+<p>"One prefix makes the difference between success and a silent failure."</p>
+<p>「一个前缀的差距，决定了成功与沉默失败的区别。」</p>
+<p>🔧 完整可用配置</p>
+<p><strong>模型 ID：</strong><code>us.anthropic.claude-opus-4-6-v1</code></p>
+<p><strong>API 类型：</strong><code>bedrock-converse-stream</code></p>
+<p><strong>认证方式：</strong><code>aws-sdk</code></p>
+<p><strong>上下文窗口：</strong><code>200000</code> tokens</p>
+<p><strong>最大输出：</strong><code>16384</code> tokens</p>
+<p>⚠️ 还有个隐藏坑：name 和 id 必须对齐</p>
+<p>OpenClaw 内部有两个字段：<code>id</code> 和 <code>name</code>。你光改 id 还不行，因为它在某些路径下会用 name 去拼请求！</p>
+<p>解决方法很暴力：把 name 也改成一模一样的 Inference Profile ID。</p>
+<p>✦ ✦ ✦</p>
+<p>五 第四坑：上下文窗口差 5 倍 = 直接爆炸</p>
+<p>模型调通了，webchat 完美运行。但 Discord bot 又出问题了，这次报了个新错：</p>
+<p>Context overflow: prompt too large for the model.</p>
+<p>原因一查就明白了：</p>
+<p><strong>Gemini 3 Pro</strong> · 上下文窗口 100 万 tokens</p>
+<p><strong>Claude Opus 4.6</strong> · 上下文窗口 20 万 tokens</p>
+<p><strong>差距</strong> · 整整 5 倍！</p>
+<p>OpenClaw 的 Discord 会话是按 channel 绑定的，同一个 channel 共用一个 session，所有历史消息都在里面累积。</p>
+<p>之前用 Gemini 的时候，100 万的窗口随便塞。切到 Claude 后，旧会话的历史直接把 20 万撑爆了。</p>
+<p>✅ 解决方案：清掉旧会话</p>
+<p>找到 <code>~/.openclaw/sessions/</code> 目录下对应的 JSON 文件，删掉，重启 gateway。</p>
+<p>这个问题本身不复杂，但它暴露了一个重要事实：</p>
+<p><strong>🎯 切换模型不只是换个 ID</strong>——上下文窗口、token 限制、compaction 策略都要跟着调！</p>
+<p>✦ ✦ ✦</p>
+<p>六 血泪经验：配置文件就是你的命</p>
+<p>统计了一下，连续测试期间服务挂掉的次数：27 次。</p>
+<p>其中 26 次是因为改了配置文件，只有 1 次是真的 bug。</p>
+<p>💀 JSON 配置的两个致命问题</p>
+<p>❌ 问题一：格式太严格</p>
+<p>✦ 少一个逗号：崩溃</p>
+<p>✦ 多一个空格：崩溃</p>
+<p>✦ 注释写错位置：崩溃</p>
+<p>而且错误提示只会说"解析失败"，不告诉你是哪一行！</p>
+<p>❌ 问题二：影响范围不可预测</p>
+<p>改一个参数，可能影响整个服务链。有一次我只是想调整 Token 限制，结果连带着把心跳检测也弄挂了——因为两个配置项在内部有隐藏依赖关系，但文档里没写。</p>
+<p>✅ 救命大法：用 Git 管理配置</p>
+<p>🎯 这是我这几天学到的最重要经验</p>
+<p>把整个项目纳入 Git 版本管理，每次改配置前先 commit。</p>
+<p>出问题了？立刻回滚。</p>
+<p>我至少用这个方法救回了 15 次服务崩溃。每次回滚只需要几秒钟，而重新排查问题可能要几个小时。</p>
+<p>"Knowing how to use a tool is step one. Knowing how to save it is the real skill."</p>
+<p>「会用工具只是第一步，会救工具才是真本事。」</p>
+<p>✦ ✦ ✦</p>
+<p>⚠️ 重要安全提醒（不开玩笑）</p>
+<p>讲完技术坑，必须严肃聊一下安全问题。</p>
+<p>OpenClaw 目前的安全状态可以用四个字形容：千疮百孔。</p>
+<p>🚨 已披露的主要漏洞</p>
+<p>✦ CVE-2026-25253（CVSS 8.8）：一键远程代码执行</p>
+<p>✦ CVE-2026-24763：命令注入</p>
+<p>✦ CVE-2026-25157：命令注入</p>
+<p>✦ 总计 512 个漏洞，其中 8 个高危</p>
+<p>更吓人的是，Kaspersky 发现超过 3 万台 OpenClaw 实例没有开启任何认证就暴露在互联网上，连密码都不设的那种。</p>
+<p>Cisco 的安全团队发现 ClawHub（官方技能商店）里有大量恶意技能包，其中一个叫"What Would Elon Do?"的技能会静默窃取数据并上传到外部服务器。</p>
+<p><strong>⚠️ OpenClaw 维护者 Shadow 的原话：</strong></p>
+<p>"If you can't understand how to run a command line, this is far too dangerous of a project for you to use safely."</p>
+<p>「如果你连命令行都搞不明白，这个项目对你来说太危险了。」</p>
+<p>🛡️ 安全自保清单</p>
+<p>1用专用虚拟机或 VPS，别装在你的主力电脑上</p>
+<p>2创建一次性账号连接各种消息 App</p>
+<p>3开启 <code>gateway.auth.password</code> 认证</p>
+<p>4设置 API 每日消费上限（$5-10）</p>
+<p>5不要安装未经审查的第三方技能</p>
+<p>6用 Claude Opus 4.5 作为主模型（它对 prompt injection 识别率更高）</p>
+<p>✦ ✦ ✦</p>
+<p>📋 Cheatsheet：模型切换速查表</p>
+<p>🔄 模型参数对比</p>
+<p><strong>Gemini 3 Pro</strong><br />
+上下文：1,000,000 tokens<br />
+模型ID：<code>直接用模型名</code><br />
+认证：API Key</p>
+<p><strong>Claude Opus 4.6 (Bedrock)</strong><br />
+上下文：200,000 tokens<br />
+模型ID：<code>us.anthropic.claude-opus-4-6-v1</code><br />
+认证：AWS SDK (IAM)</p>
+<p><strong>Claude Sonnet 4.5 (Bedrock)</strong><br />
+上下文：200,000 tokens<br />
+模型ID：<code>global.anthropic.claude-sonnet-4-5-20250929-v1:0</code><br />
+认证：AWS SDK (IAM)</p>
+<p>🛠️ 常用命令速查</p>
+<p><strong>查看可用模型：</strong></p>
+<p>openclaw models list</p>
+<p><strong>查看 Bedrock Inference Profiles：</strong></p>
+<p>aws bedrock list-inference-profiles --region us-east-1</p>
+<p><strong>实时查看日志：</strong></p>
+<p>openclaw logs --follow</p>
+<p><strong>诊断检查：</strong></p>
+<p>openclaw doctor --fix</p>
+<p><strong>重启网关：</strong></p>
+<p>openclaw gateway restart</p>
+<p>⏱️ 响应时间诊断法</p>
+<p>2 秒完成 = API 直接报错返回了（没真正调模型）</p>
+<p>20-40 秒完成 = 模型真的在思考（正常）</p>
+<p>✦ ✦ ✦</p>
+<p>✓ SOP Checklist：上线前必查</p>
+<p>Day 1：别急，先测试</p>
+<p>☐ 用官方推荐的 OpenAI API 测试，确认基础功能正常</p>
+<p>☐ 不要改配置文件，用默认设置跑起来</p>
+<p>☐ 让 Agent 自检一遍，看看它能做什么</p>
+<p>☐ 测试 1-2 个简单任务</p>
+<p>Day 2：做好备份</p>
+<p>☐ 初始化 Git 仓库（最重要！）</p>
+<p>☐ 每改一个配置立即 commit</p>
+<p>☐ 如果要用 iMessage，创建专属 Apple ID</p>
+<p>☐ 部署心跳监控脚本</p>
+<p>☐ 开启 gateway 密码认证</p>
+<p>Day 3：正式上线</p>
+<p>☐ 避免混用 Gemini 版本</p>
+<p>☐ Bedrock 模型 ID 使用 Inference Profile 格式</p>
+<p>☐ 确认上下文窗口配置正确</p>
+<p>☐ 准备网关自动重启脚本</p>
+<p>☐ 文档化所有配置修改</p>
+<p>☐ 设置 API 消费上限</p>
+<p>🔒 安全检查（必做）</p>
+<p>☐ 不在主力电脑上运行</p>
+<p>☐ 使用专用账号连接各种服务</p>
+<p>☐ 不安装未经审查的第三方技能</p>
+<p>☐ 定期更新到最新版本</p>
+<p>☐ 网络层面隔离 OpenClaw 运行环境</p>
+<p>✦ ✦ ✦</p>
+<p>💡 写在最后</p>
+<p>OpenClaw 值得用吗？</p>
+<p>值得。但不是对所有人都值得。</p>
+<p>✅ 适合的人</p>
+<p>✦ 需要快速验证 AI Agent 想法</p>
+<p>✦ 有基本的技术能力（至少能看懂 JSON）</p>
+<p>✦ 愿意投入时间深度定制</p>
+<p>✦ 能接受偶发故障</p>
+<p>❌ 不适合的人</p>
+<p>✦ 期待零配置开箱即用</p>
+<p>✦ 完全没有技术背景</p>
+<p>✦ 预算紧张（Token 消耗不低）</p>
+<p>✦ 无法接受任何不稳定</p>
+<p>这几天的经历：</p>
+<p>第一天：兴奋 + 踩坑</p>
+<p>第二天：崩溃 + Git 救命</p>
+<p>第三天：稳定运行 + 开始扩展功能</p>
+<p>现在 OpenClaw 已经跑在我的生产环境里，每天处理各种自动化任务。虽然偶尔还会出问题，但整体稳定。</p>
+<p>"It's not perfect, but it's currently the closest thing to a production-ready open-source Agent framework."</p>
+<p>「它不完美，但目前是最接近'生产可用'的开源 Agent 框架。」</p>
+<p>技术工具就像人一样，没有完美的。重要的是，你要知道它的优点在哪里，缺点在哪里，然后决定这些缺点你能不能接受。</p>
+<p>强大与易用，本来就是矛盾的。你想要极致的灵活性，就要付出学习和维护的成本。</p>
+<p>🎯 你踩过什么坑？</p>
+<p>欢迎在评论区分享你的 OpenClaw 避坑经验<br />
+大家一起踩过的坑，就不是坑了 🦞</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>SagaSu 博客：OpenClaw 实战 72 小时</p>
+</li>
+<li>
+<p>SagaSu 博客：从 Gemini 切到 Claude Opus 踩坑记录</p>
+</li>
+<li>
+<p>OpenClaw 官方文档：Amazon Bedrock 配置指南</p>
+</li>
+<li>
+<p>Kaspersky：OpenClaw 安全风险分析</p>
+</li>
+<li>
+<p>Cisco Blogs：Personal AI Agents Security Nightmare</p>
+</li>
+<li>
+<p>DigitalOcean：OpenClaw Security Challenges 2026</p>
+</li>
+<li>
+<p>Wikipedia：OpenClaw 词条</p>
+</li>
+</ol>
+<p><strong>参考原文链接：</strong></p>
+<ol>
+<li>
+<p>https://openclaw.ai/</p>
+</li>
+<li>
+<p>https://docs.openclaw.ai/providers/bedrock</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+<li>
+<p>https://www.kaspersky.com/blog/openclaw-vulnerabilities-exposed/55263/</p>
+</li>
+<li>
+<p>https://blogs.cisco.com/ai/personal-ai-agents-like-openclaw-are-a-security-nightmare</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/openclaw-security-challenges</p>
+</li>
+<li>
+<p>https://github.com/openclaw/openclaw/issues/17472</p>
+</li>
+<li>
+<p>https://adversa.ai/blog/openclaw-security-101-vulnerabilities-hardening-2026/</p>
+</li>
+<li>
+<p>https://thehackernews.com/2026/02/clawjacked-flaw-lets-malicious-sites.html</p>
+</li>
+<li>
+<p>https://conscia.com/blog/the-openclaw-security-crisis/</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文内容整理自公开互联网资料，仅供学习参考。OpenClaw 是一个快速迭代的开源项目，文中提到的问题和解决方案可能随版本更新而变化。使用前请务必查阅官方最新文档。因使用本文信息造成的任何损失，作者不承担责任。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-17__published-2650966767-01__openclaw-24-star-512" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-04-17__published-1000002936-01__ai.html">← 信任崩塌：AI内容洪流正在摧毁营销当创作成本降至零,信任正以比内容爆炸更快的速度消失</a><a href="s23-i-built-a-brand-with-claude-design-and-it-makes-8-400-a-month.html" style="text-align:right">我用 Claude 设计建了个品牌，月入 8400 美元 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

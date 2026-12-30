@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GEO 开源 Prompt Research：URL to Prompts · 网站出海知识库</title>
+<meta name="description" content="Post Container GEO 的 Prompt Research 开源了。 V0.1 版我自己都嫌弃，当时装完 Skill，居然要我双击一个 .command 文件、手动填 API Key。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GEO 开源 Prompt Research：URL to Prompts</h1>
+
+<div class="meta"><time>2026-12-29</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">建站与开发</span><span class="tag">关键词</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container GEO 的 Prompt Research 开源了。 V0.1 版我自己都嫌弃，当时装完 Skill，居然要我双击一个 .command 文件、手动填 API Key。</p></div>
+<div class="box"><h2>要点</h2><ul><li>prompt-research-web，跑在线版。页面、每天的免费额度、Cloudflare 上的任务调度、报告存储，都放这里。地址：<a href="https://promptresearch.online/" target="_blank" rel="noopener noreferrer">https://promptresearch.online/</a></li><li>prompt-research-core，也就是这次开源的 Prompt Research 研究引擎。</li><li>做外链，拿图里的 NotebookLM alternatives，找找哪些作者写过这类对比。把文章和自己的产品文档放一起看，哪篇漏了「从研究资料直接做成 Slides」这个场景？有现成案例的话，就拿这个去跟作者聊。</li><li>做 PR 呢？</li><li>涉及到内容营销的各个渠道，是不是都可以考虑起来？</li><li>Next Post →</li><li>一、这次开源，我把哪部分拆出来了？</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>GEO 的 Prompt Research 开源了。V0.1 版我自己都嫌弃，当时装完 Skill，居然要我双击一个 <code>.command</code> 文件、手动填 API Key。<strong>我自己都嫌麻烦，谁还愿意用啊。</strong></p>
+<p>现在改成了一条命令，在 Codex 等 Agent 里输入即可：</p>
+<p>| npx skills add https://github.com/JeffLi1993/aeo-prompt-research --skill prompt-research |</p>
+<p>最早做网页版，想得很简单。你给我一个 URL，我帮你看看这个 Topic 下，大家会怎么搜，AI 联网又会搜些什么，再按主题和搜索意图分好组。</p>
+<p>真到开源的时候，我想多做一步。<strong>能不能让你在自己的项目里，跟平时干活的 Agent 说一句话，跑完接着干？</strong></p>
+<p>如果这个项目对你有用，或者你也想看看它接下来会长成什么样，<strong>欢迎去 GitHub 点个 Star ⭐</strong>。自己跑一跑、提个 Issue，或者把它分享给正在做 GEO 的朋友，也都欢迎。</p>
+<p>开源地址：<a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/aeo-prompt-research">https://github.com/JeffLi1993/aeo-prompt-research</a></p>
+<h3>一、这次开源，我把哪部分拆出来了？</h3>
+<p>现在我本地就两个工程：</p>
+<ul>
+<li><code>prompt-research-web</code>，跑在线版。页面、每天的免费额度、Cloudflare 上的任务调度、报告存储，都放这里。地址：<a target="_blank" rel="noopener noreferrer" href="https://promptresearch.online/">https://promptresearch.online/</a></li>
+<li><code>prompt-research-core</code>，也就是这次开源的 Prompt Research 研究引擎。从读网页、提取主词，到扩词、去重、判断搜索意图、按 Topic 聚类，整套研究逻辑都在里面。Skill、MCP 和命令行也一起放出来了。地址：<a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/aeo-prompt-research">https://github.com/JeffLi1993/aeo-prompt-research</a></li>
+</ul>
+<p>拿这两天修的一个 Bug 举例，就知道为什么要这么拆。</p>
+<p>我用自己的站跑 <code>prompt research</code>，最后只剩 20 条。查接口记录发现，Google 自动补全给了 15 条，却一条都没进报告。原来我之前为了找长尾词，写了个限制：不够 6 个单词就扔掉。<strong>结果接口钱花了，最相关的词也没了。</strong></p>
+<p>v0.5.5 改成了：先合并各来源并去重，100 条以内先不按长度筛，交给后面判断相关性。</p>
+<p>取数据的 API 则单独抽成 Provider，也就是数据源适配层。现在默认接 Sandbase，配置一个 Key 就能用；以后接自己的数据源，只需按接口写适配器，后面的去重、分类、聚类都不用改。</p>
+<h3>二、装个 Skill，为什么还要折腾 MCP？</h3>
+<p><strong>其实可以不装 MCP。</strong></p>
+<p>如果你的项目里已经配了 MCP，Skill 就通过它发起任务、查进度、取结果。没配也没关系，Skill 自己带了能在本地跑的脚本，直接调同一个模块。</p>
+<p>准备好 Node.js 20.19+ 和 npm，装 Skill 就这一条命令。</p>
+<p>| npx skills add https://github.com/JeffLi1993/aeo-prompt-research --skill prompt-research |</p>
+<p>没配，第一次会在本机浏览器打开一个输入框，填完 Key，刚才的任务接着跑。福利，新注册 key，送 5 刀，能跑几个报告了 ～</p>
+<p>我拿 OpenArt 的生图页试了下，在 Codex 里就发了个页面地址。</p>
+<p>跑完看报告，你就会发现真有意思。</p>
+<p>你可以顺着报告，让 Codex 帮你把现有页面的问题找出来，或者看看需要新增哪些页面。</p>
+<p>这就是我想把它做成 Skill 的原因。这个开源项目<strong>负责把问题找出来。你的 Agent 能读到项目代码、产品文档和知识库，就有条件把答案也找出来。</strong></p>
+<h3>三、同一份报告，还能拿来干嘛？</h3>
+<p>再看另一个项目 youmind.com。下面这张图里，<code>PDF to PPT</code> 出现了两次。</p>
+<p>一处建议补到已有的 AI Slides 页面里，另一处又建议单独做个 PDF to PPT 专题页。</p>
+<p>做站的朋友应该很熟悉这个纠结。<strong>到底改老页面，还是开新页面？</strong></p>
+<p>我会让 Agent 先翻一下项目里的路由和页面，看看现状再定。如果 AI Slides 已经支持上传 PDF，进去就能转，那先把入口露出来，补个转换前后的例子。要是项目里单独做了个转换器，一直藏在编辑器里，那就值得考虑给它一个独立落地页。</p>
+<p>站内内容可以这么干，外链建设呢？PR 呢？</p>
+<ul>
+<li>做外链，拿图里的 <code>NotebookLM alternatives</code>，找找哪些作者写过这类对比。把文章和自己的产品文档放一起看，哪篇漏了「从研究资料直接做成 Slides」这个场景？有现成案例的话，就拿这个去跟作者聊。</li>
+<li>做 PR 呢？</li>
+<li>涉及到内容营销的各个渠道，是不是都可以考虑起来？</li>
+</ul>
+<p>这些活儿，你最清楚手上有哪些资料。<strong>把研究结果放回自己的项目里，Agent 才好接着往下做。</strong></p>
+<h3>四、小结</h3>
+<p>选择开源还有个原因，<strong>我希望这个项目能长青。</strong></p>
+<p>我拿自己的站跑，才发现前面那个六个单词的限制有多离谱。你拿自己的产品跑，可能会发现某类问题压根没采到，或者明明是去找某个品牌，结果给分到了购买意图里。</p>
+<p>碰到这种情况，把那条词和你觉得应该怎么分丢到 GitHub 上，就很有用。愿意动手的，也可以直接改项目代码，提个 PR。大家一起把它磨好～</p>
+<p>我的初心挺简单的。<strong>看到有趣、有用的想法就动手做。享受过程，顺手分享，不强求商业化 ～</strong></p>
+<p>如果这个项目对你有用，或者你也想看看它接下来会长成什么样，<strong>欢迎去 GitHub 点个 Star ⭐</strong>。自己跑一跑、提个 Issue，或者把它分享给正在做 GEO 的朋友，也都欢迎。</p>
+<p>开源地址：<a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/aeo-prompt-research">https://github.com/JeffLi1993/aeo-prompt-research</a></p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/geo-prompt-research-tool/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E8%BF%99%E6%AC%A1%E5%BC%80%E6%BA%90%EF%BC%8C%E6%88%91%E6%8A%8A%E5%93%AA%E9%83%A8%E5%88%86%E6%8B%86%E5%87%BA%E6%9D%A5%E4%BA%86%EF%BC%9F">一、这次开源，我把哪部分拆出来了？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E8%A3%85%E4%B8%AA-Skill%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E8%A6%81%E6%8A%98%E8%85%BE-MCP%EF%BC%9F">二、装个 Skill，为什么还要折腾 MCP？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E5%90%8C%E4%B8%80%E4%BB%BD%E6%8A%A5%E5%91%8A%EF%BC%8C%E8%BF%98%E8%83%BD%E6%8B%BF%E6%9D%A5%E5%B9%B2%E5%98%9B%EF%BC%9F">三、同一份报告，还能拿来干嘛？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E5%B0%8F%E7%BB%93">四、小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://bysocket.com/geo-prompt-research-open-source/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s13-981.html.html">← Minecraft玩家看过来！超流畅rust重写版来了！</a><a href="s18-how-i-ai-inside-microsofts-bet-on.html" style="text-align:right">🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

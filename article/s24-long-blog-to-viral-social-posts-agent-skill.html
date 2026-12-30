@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>无聊蒸馏自己：长文转爆款社媒帖子 Agent Skill 开源 · 网站出海知识库</title>
+<meta name="description" content="Post Container 一、先看效果 文章：https://bysocket.com/seo-link-building-conversion-data/">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>无聊蒸馏自己：长文转爆款社媒帖子 Agent Skill 开源</h1>
+
+<div class="meta"><time>2026-07-22</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">GEO/AI 流量</span><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 一、先看效果 文章：<a href="https://bysocket.com/seo-link-building-conversion-data/" target="_blank" rel="noopener noreferrer">https://bysocket.com/seo-link-building-conversion-data/</a></p></div>
+<div class="box"><h2>要点</h2><ul><li>从长文里挑出 2-3 个核心观点</li><li>针对不同平台改写开头（领英要专业叙事，X 要短平快）</li><li>想一个能让人停下来的 Hook</li><li>加互动引导和 CTA</li><li>配一张能传达核心信息的图</li><li>ICP 推断：自动判断目标读者是谁（具体到角色、痛点、认知阶段）</li><li>Hook：从 5 个候选里评分选出最强的开头</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>&gt; 首先这里特别感谢 ChenChang x.com/changchen_cc 在 WorkShop 中分享 KOL Marketing 中分享了下这个 Viral Content。感谢启发 ～</p>
+<h3>一、先看效果</h3>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>实操一个案例：</p>
+<p>文章：<a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/seo-link-building-conversion-data/">https://bysocket.com/seo-link-building-conversion-data/</a></p>
+<p>如上图，等会，给出下面两个结果挺好的：</p>
+<h5>结果一：</h5>
+<h5>结果二：</h5>
+<p>我们选个 Post 2，后会建议你配图方案</p>
+<p>你选个配图方案后。将配图 + 文案 自动发布即可！！！</p>
+<h3>二、为什么做这个</h3>
+<p>做内容的人都知道，写完一篇长文只是开始。真正吃时间的是<strong>分发。</strong></p>
+<p>把一篇 3000 字的博客，拆成适合 LinkedIn、X、小红书的短帖子，还得每个平台调语气、换结构、想 Hook、配图。</p>
+<p>我自己做了大半年内容分发，总结下来就两个字：<strong>重复</strong>。</p>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>每次都是同一套动作：</p>
+<ul>
+<li>从长文里挑出 2-3 个核心观点</li>
+<li>针对不同平台改写开头（领英要专业叙事，X 要短平快）</li>
+<li>想一个能让人停下来的 Hook</li>
+<li>加互动引导和 CTA</li>
+<li>配一张能传达核心信息的图</li>
+</ul>
+<p>80% 的工作是策略性的重复劳动，20% 是对具体内容的判断。</p>
+<p>上次做 seo-audit-skill，我用的是 <strong>Script + LLM 双层架构，</strong>脚本跑确定性检查，LLM 做语义判断。</p>
+<p>但内容分发这件事不一样：没有 API 可以调，没有 HTML 可以解析，核心全是<strong>策略知识。</strong>什么样的 Hook 能拿到注意力，怎么从一篇文章里提取不同角度，怎么让三篇帖子互不重复又各有分工。</p>
+<p>所以这次的思路是：<strong>把策略知识蒸馏成 Prompt，让 Agent 按我的方法论执行。</strong></p>
+<h3>三、它能干什么</h3>
+<p>给它一篇长文（博客、研究报告、案例分析、产品指南都行），它会输出<strong>3 篇差异化的社媒帖子</strong>，覆盖 LinkedIn 和 X 两个平台。</p>
+<p>每篇帖子包含：</p>
+<ul>
+<li><strong>ICP 推断</strong>：自动判断目标读者是谁（具体到角色、痛点、认知阶段）</li>
+<li><strong>Hook</strong>：从 5 个候选里评分选出最强的开头</li>
+<li><strong>Value Content</strong>：源内容支撑的价值主体，不是泛泛总结</li>
+<li><strong>互动引导</strong>：让读者想评论的问题设计</li>
+<li><strong>软 CTA</strong>：不硬推，自然过渡到行动</li>
+<li><strong>置顶/首评 CTA</strong>：带转化链接的评论区内容</li>
+</ul>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>三篇帖子不是同一篇文章的三种改写，而是一个<strong>内容组合</strong>：</p>
+<p>| 帖子 | 主要职责 | 典型角度 |<br />
+| Post 1 | Attention（拿注意力） | 反直觉观点、信念颠覆 |<br />
+| Post 2 | Engagement（拿互动） | 框架、清单、决策规则 |<br />
+| Post 3 | Conversion（拿转化） | 故事、案例、资源桥接 |</p>
+<p>选完帖子后，还会推荐 3 种配图方案，选一个直接生成。</p>
+<p>支持中英文。中文模式有专门的<strong>去 AI 化写作规则</strong>——不是翻译英文帖子，而是用中文社媒的原生节奏重写。</p>
+<h3>四、怎么用</h3>
+<p>两种方式：</p>
+<h4>方式 1：CLI 安装</h4>
+<p>| npx skills add JeffLi1993/content-repurposing-skills --skill long-blog-to-viral-social-posts |</p>
+<h4>方式 2：插件安装</h4>
+<p>| /plugin marketplace add JeffLi1993/content-repurposing-skills /plugin install long-blog-to-viral-social-posts |</p>
+<p>装好后直接对话：</p>
+<p>| 把这篇文章转成 3 条社媒帖子：https://your-blog-url.com/post |</p>
+<p>它会自动抓取内容、清洗、提取、生成。你选一条帖子，它再推荐配图方案，选完直接出图。</p>
+<h3>五、核心设计思路</h3>
+<p>这个 Skill 和 seo-audit 最大的区别：<strong>没有一行脚本，全靠策略知识蒸馏。</strong></p>
+<p>seo-audit 的逻辑是”能用代码确认的就不让 LLM 猜” - robots.txt 存不存在，跑个 HTTP 请求就知道了。但内容分发没有这种确定性检查，核心全是决策：从哪个角度切、Hook 怎么写、三篇帖子怎么分工。</p>
+<p>所以我做的事情是：<strong>把自己手动做了上百次内容分发的经验，编码成一套可执行的工作流。</strong></p>
+<p>具体来说，蒸馏了这几层知识：</p>
+<p><strong>1. 原子提取框架</strong></p>
+<p>长文不是拿来总结的，是拿来拆的。我定义了 9 类”内容原子”——Claims、Data、Insights、Frameworks、Stories、Proof、Quotes、Objections、Resources。Agent 先把长文拆成这些原子，再从中组合帖子。</p>
+<p><strong>2. 组合策略</strong></p>
+<p>三篇帖子不能用同一个原子、同一个 Hook 家族、同一种互动机制。这是我反复踩坑总结出来的：如果三条帖子只是换了开头，读者一眼就看出来是同一篇文章的三种包装。</p>
+<p><strong>3. 70/20/10 评分模型</strong></p>
+<p>每篇帖子用 100 分制打分：Attention 占 70（Hook 25 + 观点 15 + 洞察 15 + 模式打断 15），Engagement 占 20，Conversion 占 10。低于 80 分的自动修订。这个权重分配是我观察了大量爆款帖子后总结的——社媒上，注意力就是一切的前提。</p>
+<p><strong>4. Hook 生成流程</strong></p>
+<p>不是直接写一个 Hook，而是先生成 5 个候选，从不同的 Hook 家族里选，然后按张力、好奇缺口、简洁度、ICP 相关性、证据匹配度打分，选最强的那个。</p>
+<p><strong>5. 中文去 AI 化规则</strong></p>
+<p>中文社媒帖子最怕的就是”翻译腔”和”AI 味”。我专门写了一套规则：用中文原生节奏重建句序，不直译英文连接词；保留作者第一人称经验；具体事实优先于抽象判断；干掉重复的二元对比、假洞察标记、讲课式铺垫。</p>
+<p>整个 Skill 就是一份 SKILL.md + 两份参考文档（Hook 模板库和平台规则），没有脚本依赖。纯粹靠把策略知识写得足够精确、足够结构化，让 Agent 能按步骤执行。</p>
+<h3>六、项目结构</h3>
+<p>| content-repurposing-skills/ └── long-blog-to-viral-social-posts/ ├── SKILL.md                          # Skill 定义 + 12步工作流 └── references/ ├── hook-templates.md             # Hook 模板库（按家族分类） └── platform-rules.md             # LinkedIn / X 平台规则 |</p>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<h3>欢迎交流</h3>
+<p>这个工具是我自己做内容分发时的效率产物，希望能帮到同样在做内容的朋友。</p>
+<p><strong>如果你：</strong></p>
+<ul>
+<li>经常写长文但没精力做分发 - 直接用</li>
+<li>觉得生成的帖子哪里不对 - 提 Issue</li>
+<li>有更好的 Hook 模板或平台规则补充 - 提 PR</li>
+</ul>
+<p><strong>开源 + 免费，期待你的反馈！</strong></p>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<h3>最后说两句</h3>
+<p>上次 seo-audit-skill 我说的是先手动跑几十个网站，才知道哪些检查该用脚本、哪些该用 LLM。</p>
+<p>这次也一样。这个 Skill 里的每一条规则：</p>
+<p>原子怎么提取、Hook 怎么评分、三篇帖子怎么分工</p>
+<p>都不是我拍脑袋想出来的，是手动做了上百次内容分发，一条条总结出来的。</p>
+<p><strong>蒸馏自己，就是把隐性经验变成显性规则，再把显性规则编码成可执行的工作流。</strong></p>
+<p>这件事 AI 替代不了你。它能执行你的策略，但策略本身得你自己先趟出来。</p>
+<p>没有下过苦功夫的人，写不出精确的 Prompt；没有反复踩过坑的人，不知道哪些环节需要约束、哪些地方需要留白。</p>
+<p>所以我的建议还是那句话：<strong>先自己做，做到能教别人，再让 AI 帮你规模化。</strong></p>
+<p>希望这个工具能帮你省点分发的时间，把精力放在写出更好的内容上 🚀</p>
+<p><strong>Agent Skill GitHub 地址：</strong></p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://github.com/JeffLi1993/content-repurposing-skills">https://github.com/JeffLi1993/content-repurposing-skills</a></p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/agent-skill-multi-tenant-architecture/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/seo-link-building-conversion-data/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81%E5%85%88%E7%9C%8B%E6%95%88%E6%9E%9C">一、先看效果</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%BB%93%E6%9E%9C%E4%B8%80%EF%BC%9A">结果一：</a> - <a target="_blank" rel="noopener noreferrer" href="#%E7%BB%93%E6%9E%9C%E4%BA%8C%EF%BC%9A">结果二：</a></li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E5%81%9A%E8%BF%99%E4%B8%AA">二、为什么做这个</a><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E5%AE%83%E8%83%BD%E5%B9%B2%E4%BB%80%E4%B9%88">三、它能干什么</a><a target="_blank" rel="noopener noreferrer" href="#%E5%9B%9B%E3%80%81%E6%80%8E%E4%B9%88%E7%94%A8">四、怎么用</a></p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E6%96%B9%E5%BC%8F-1%EF%BC%9ACLI-%E5%AE%89%E8%A3%85">方式 1：CLI 安装</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E6%96%B9%E5%BC%8F-2%EF%BC%9A%E6%8F%92%E4%BB%B6%E5%AE%89%E8%A3%85">方式 2：插件安装</a></li>
+</ul>
+<p><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%94%E3%80%81%E6%A0%B8%E5%BF%83%E8%AE%BE%E8%AE%A1%E6%80%9D%E8%B7%AF">五、核心设计思路</a><a target="_blank" rel="noopener noreferrer" href="#%E5%85%AD%E3%80%81%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84">六、项目结构</a><a target="_blank" rel="noopener noreferrer" href="#%E6%AC%A2%E8%BF%8E%E4%BA%A4%E6%B5%81">欢迎交流</a><a target="_blank" rel="noopener noreferrer" href="#%E6%9C%80%E5%90%8E%E8%AF%B4%E4%B8%A4%E5%8F%A5">最后说两句</a> Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://bysocket.com/long-blog-to-viral-social-posts-agent-skill/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-this-one-idea-will-10x-your-revenue.html">← 这一个点子能让你的收入翻 10 倍</a><a href="s20-the-postmark-mcp-server-one-year-later-from-4-tools-to-24.html" style="text-align:right">The Postmark MCP server, one year later: from 4 tools to 24 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

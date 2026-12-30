@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cloud Mail：零成本搭建专属邮箱保姆级部署教程 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-27T00:16:04+08:00工具 / Tools原文链接 / Source link">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Cloud Mail：零成本搭建专属邮箱保姆级部署教程</h1>
+
+<div class="meta"><time>2026-01-27</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">服务器</span><span class="tag">域名邮箱</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-27T00:16:04+08:00工具 / Tools原文链接 / Source link</p></div>
+<div class="box"><h2>要点</h2><ul><li>Cloud Mail 项目官方文档</li><li>Cloudflare Workers 官方文档</li><li>Cloudflare Email Routing 产品介绍</li><li>Resend 官方定价和文档</li><li>Cloudflare Email Service 私测公告（2025年9月）</li><li><a href="https://github.com/maillab/cloud-mail" target="_blank" rel="noopener noreferrer">https://github.com/maillab/cloud-mail</a></li><li><a href="https://doc.skymail.ink" target="_blank" rel="noopener noreferrer">https://doc.skymail.ink</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-27T00:16:04+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/cYMDUOgG1gJqndHiFZIf3A">原文链接 / Source link</a></p>
+<p>📧 Cloud Mail：零成本搭建专属邮箱</p>
+<p>保姆级部署教程</p>
+<p>一个域名 + Cloudflare 免费账号 = 拥有像 Gmail 一样的私人邮箱服务</p>
+<p>手把手教你从零开始部署 · 全程零服务器成本</p>
+<p>想拥有 boss@yourcompany.com 这样的专业邮箱，却不想每年花几百块买企业邮箱？Cloud Mail 是一个开源项目，让你用 零服务器成本 搭建完整的邮箱服务。本教程用最通俗的语言，带你从零开始部署！</p>
+<p>🌟 为什么选择 Cloud Mail？</p>
+<p>✦ 真正零成本 —— 完全运行在 Cloudflare 免费额度内</p>
+<p>✦ 一键部署 —— GitHub Actions 自动化部署，小白友好</p>
+<p>✦ 功能完善 —— 收发邮件、附件、管理后台一应俱全</p>
+<p>✦ 隐私安全 —— 数据存在你自己的 Cloudflare 账号里</p>
+<p>✦ ✦ ✦</p>
+<p>一 这个项目到底是什么？</p>
+<p>想象一下，你有一个域名 <code>coolcompany.com</code>，想创建 <code>boss@coolcompany.com</code>、<code>hr@coolcompany.com</code> 这样的专业邮箱。</p>
+<p>传统方法有两条路：</p>
+<p>❌ 传统方案的痛点</p>
+<p>💸 <strong>花钱买企业邮箱</strong> —— 腾讯企业邮、阿里企业邮，每年几百到几千</p>
+<p>🔧 <strong>自己租服务器搭建</strong> —— 技术门槛高、维护麻烦、服务器费用不菲</p>
+<p>Cloud Mail 提供了第三条路：把邮箱服务"寄生"在 Cloudflare 上。</p>
+<p>"Deploy your own email service on Cloudflare with zero server cost."</p>
+<p>「在 Cloudflare 上部署你自己的邮箱服务，服务器成本为零。」</p>
+<p>Cloudflare 提供免费的边缘计算服务（Workers）、免费的数据库（D1）、免费的文件存储（R2），这个项目巧妙地把这些免费资源组合起来，变成一个完整的邮箱系统。</p>
+<p>📦 核心功能一览</p>
+<p>📧<strong>邮件收发</strong> —— 集成 Resend 发送邮件，支持群发、内嵌图片和附件</p>
+<p>📎<strong>附件处理</strong> —— 使用 R2 对象存储保存和下载文件</p>
+<p>👥<strong>多用户管理</strong> —— RBAC 权限控制，对功能及资源进行限制</p>
+<p>🔔<strong>邮件推送</strong> —— 接收邮件后可转发到 Telegram 或其他邮箱</p>
+<p>📊<strong>数据可视化</strong> —— ECharts 图表展示系统数据和增长趋势</p>
+<p>📱<strong>响应式界面</strong> —— 手机电脑都能完美使用</p>
+<p>✦ ✦ ✦</p>
+<p>二 技术架构：像搭积木一样理解它</p>
+<p>把 Cloud Mail 想象成一栋房子，每层有不同的功能：</p>
+<p>┌─────────────────────────────────────────────┐</p>
+<p>│ 🏠 用户界面：Vue3 网页（漂亮的收件箱） │</p>
+<p>├─────────────────────────────────────────────┤</p>
+<p>│ 🧠 大脑：Hono 框架（处理所有业务逻辑） │</p>
+<p>├─────────────────────────────────────────────┤</p>
+<p>│ 📦 仓库：D1数据库 + R2存储（存附件） │</p>
+<p>├─────────────────────────────────────────────┤</p>
+<p>│ 🏗️ 地基：Cloudflare Workers（免费服务器）│</p>
+<p>└─────────────────────────────────────────────┘</p>
+<p>🔧 技术栈对照表（给懂技术的朋友看）</p>
+<p><strong>运行平台</strong> · <code>Cloudflare Workers</code> · 相当于免费的"无形服务器"</p>
+<p><strong>后端框架</strong> · <code>Hono</code> · 类似 Express，但更轻量、更快</p>
+<p><strong>数据库</strong> · <code>Cloudflare D1</code> · 免费的 SQLite 数据库</p>
+<p><strong>文件存储</strong> · <code>Cloudflare R2</code> · 类似阿里云 OSS，存附件用</p>
+<p><strong>缓存</strong> · <code>Cloudflare KV</code> · 存登录状态等临时数据</p>
+<p><strong>前端</strong> · <code>Vue3 + Element Plus</code> · 现代化的网页界面</p>
+<p><strong>邮件发送</strong> · <code>Resend API</code> · 第三方发信服务（每月免费 3000 封）</p>
+<p>📁 项目结构：代码都放在哪里</p>
+<p>cloud-mail/</p>
+<p>│</p>
+<p>├── 📂 mail-worker/← 后端代码（大脑）</p>
+<p>│ ├── src/</p>
+<p>│ │ ├── api/← 处理 /api/xxx 请求</p>
+<p>│ │ ├── service/← 邮件发送等核心逻辑</p>
+<p>│ │ ├── dao/← 增删改查数据库</p>
+<p>│ │ ├── email/← 邮件接收处理</p>
+<p>│ │ └── security/← 登录验证、权限</p>
+<p>│ └── wrangler.toml← ⚠️ 最重要的配置文件</p>
+<p>│</p>
+<p>├── 📂 mail-vue/← 前端代码（脸面）</p>
+<p>│ └── src/</p>
+<p>│ ├── views/← 页面组件</p>
+<p>│ └── components/← 可复用组件</p>
+<p>│</p>
+<p>└── README.md</p>
+<p>✦ ✦ ✦</p>
+<p>三 部署前的准备工作清单</p>
+<p>在开始之前，确保你有以下"原材料"：</p>
+<p>必须<strong>域名</strong> · 阿里云/腾讯云/Namesilo 购买</p>
+<p>必须<strong>Cloudflare 账号</strong> · cloudflare.com 免费注册</p>
+<p>必须<strong>GitHub 账号</strong> · github.com 免费注册</p>
+<p>必须<strong>Resend 账号</strong> · resend.com 免费注册（发信功能需要）</p>
+<p>可选<strong>本地开发环境</strong> · Node.js 18+（用 GitHub Actions 可跳过）</p>
+<p><strong>⚠️ 域名小贴士：</strong>避免使用 <code>.top</code>、<code>.xyz</code> 等廉价后缀，容易被邮件服务商标记为垃圾邮件。建议用 .com、.net 等主流后缀。</p>
+<p>✦ ✦ ✦</p>
+<p>四 第一步：把域名托管到 Cloudflare</p>
+<p>这一步相当于把你的域名"搬家"到 Cloudflare，让它来管理 DNS 解析。</p>
+<p>1登录 Cloudflare Dashboard（dash.cloudflare.com）</p>
+<p>2点击「<strong>添加站点</strong>」，输入你的域名（如 <code>example.com</code>）</p>
+<p>3选择 Free 免费计划</p>
+<p>4Cloudflare 会给你两个 NS 服务器地址</p>
+<p>ada.ns.cloudflare.com</p>
+<p>bob.ns.cloudflare.com</p>
+<p>5去你的域名注册商后台，把 DNS 服务器改成这两个地址</p>
+<p>6等待生效（通常几分钟到 24 小时）</p>
+<p><strong>✅ 验证成功：</strong>Cloudflare 显示域名状态为「活动」即可。</p>
+<p>✦ ✦ ✦</p>
+<p>五 第二步：创建 Cloudflare 资源</p>
+<p>我们需要在 Cloudflare 创建三个"仓库"：</p>
+<p>2.1 创建 D1 数据库（存邮件数据）</p>
+<p>1进入 Cloudflare Dashboard → 「存储和数据库」→「D1 SQL 数据库」</p>
+<p>2点击「创建」，名称填 <code>cloudmail_db</code></p>
+<p>3创建后，复制保存 database_id</p>
+<p>2.2 创建 KV 命名空间（存登录状态）</p>
+<p>1「存储和数据库」→「KV」→「创建命名空间」</p>
+<p>2名称填 <code>mail_kv</code></p>
+<p>3复制保存 ID</p>
+<p>2.3 创建 R2 存储桶（存附件文件）</p>
+<p>1「存储和数据库」→「R2 对象存储」→「创建存储桶」</p>
+<p>2名称填 <code>email</code>（或任意名称）</p>
+<p>3进入桶设置 →「自定义域」→ 添加域名，如 <code>r2.example.com</code></p>
+<p>4复制保存存储桶名称</p>
+<p>2.4 获取 API Token</p>
+<p>1点击右上角头像 →「我的个人资料」→「API 令牌」</p>
+<p>2点击「创建令牌」→ 使用「编辑 Cloudflare Workers」模板</p>
+<p>3添加 D1 数据库的编辑权限（这一步很容易漏！）</p>
+<p>4创建后 复制保存 Token（只显示一次）</p>
+<p>2.5 获取 Account ID</p>
+<p>在任意 Cloudflare 页面的右侧边栏，找到「<strong>账户 ID</strong>」并复制保存。</p>
+<p>✦ ✦ ✦</p>
+<p>六 第三步：Fork 项目并配置 Secrets</p>
+<p>🔱 3.1 Fork 项目</p>
+<p>访问 https://github.com/maillab/cloud-mail，点击右上角「Fork」按钮，把项目复制到你的 GitHub 账号下。</p>
+<p>🔐 3.2 配置 GitHub Secrets</p>
+<p>进入你 Fork 的仓库 → 「Settings」→「Secrets and variables」→「Actions」→「New repository secret」</p>
+<p>逐个添加以下密钥：</p>
+<p><code>CLOUDFLARE_ACCOUNT_ID</code> · 账户 ID</p>
+<p><code>CLOUDFLARE_API_TOKEN</code> · API 令牌</p>
+<p><code>D1_DATABASE_ID</code> · D1 数据库 ID</p>
+<p><code>KV_NAMESPACE_ID</code> · KV 命名空间 ID</p>
+<p><code>R2_BUCKET_NAME</code> · R2 存储桶名称</p>
+<p><code>DOMAIN</code> · <code>"example.com"</code> JSON 数组格式</p>
+<p><code>ADMIN</code> · 管理员邮箱（如 admin@example.com）</p>
+<p><code>JWT_SECRET</code> · 随机字符串（自己编一个复杂的）</p>
+<p><strong>⚠️ DOMAIN 格式注意：</strong>必须是 JSON 数组格式 <code>"example.com"</code>，多域名写成 <code>"a.com","b.com"</code></p>
+<p>✦ ✦ ✦</p>
+<p>七 第四步：一键部署</p>
+<p>进入你的仓库 → 「<strong>Actions</strong>」→ 左侧找到「<strong>Deploy cloud-mail</strong>」→ 「<strong>Run workflow</strong>」→ 选择 <code>main</code> 分支 → 「<strong>Run workflow</strong>」</p>
+<p><strong>✅ 部署成功：</strong>等待几分钟，看到绿色对勾 ✅ 表示部署成功！</p>
+<p>✦ ✦ ✦</p>
+<p>八 第五步：绑定域名和初始化</p>
+<p>🌐 5.1 绑定自定义域名</p>
+<p>1Cloudflare Dashboard →「Workers 和 Pages」→ 找到 <code>cloud-mail</code></p>
+<p>2「设置」→「触发器」→「自定义域」→ 添加域名，如 <code>mail.example.com</code></p>
+<p>🔧 5.2 初始化数据库</p>
+<p>在浏览器访问：</p>
+<p>https://mail.example.com/api/init/你的JWT_SECRET值</p>
+<p><strong>✅ 成功标志：</strong>看到「初始化成功」表示数据库表已创建完毕。</p>
+<p>✦ ✦ ✦</p>
+<p>九 第六步：配置邮件接收（Email Routing）</p>
+<p>这一步让发到 <code>xxx@example.com</code> 的邮件能被你的系统接收。</p>
+<p>1Cloudflare Dashboard → 点击你的域名 →「电子邮件」→「电子邮件路由」</p>
+<p>2「开始使用」，按提示添加所需的 DNS 记录</p>
+<p>3「路由规则」→「<strong>Catch-all 地址</strong>」→ 操作选择「发送到 Worker」→ 选择 <code>cloud-mail</code></p>
+<p>💡 <strong>打个比方：</strong>这相当于告诉邮局"所有寄给 example.com 的信，都送到我的 Worker 程序处理"。</p>
+<p>✦ ✦ ✦</p>
+<p>十 第七步：配置邮件发送（Resend）</p>
+<p>Cloudflare Email Routing 只能收信不能发信，发信需要借助 Resend 服务。</p>
+<p>"Resend is a developer-focused email delivery platform with clean APIs and a generous free tier."</p>
+<p>「Resend 是一个面向开发者的邮件发送平台，API 简洁，免费额度慷慨。」</p>
+<p>📧 7.1 注册并验证域名</p>
+<p>1访问 https://resend.com 注册账号</p>
+<p>2「Domains」→「Add Domain」→ 输入你的域名</p>
+<p>3按照 Resend 的提示，在 Cloudflare DNS 中添加 DKIM、SPF 等记录</p>
+<p>4等待验证通过（通常几分钟）</p>
+<p>🔑 7.2 创建 API Key</p>
+<p>「API Keys」→「Create API Key」→ 复制保存</p>
+<p>🔔 7.3 配置 Webhook（可选但推荐）</p>
+<p>「Webhooks」→「Add Webhook」：</p>
+<p>✦ URL 填：<code>https://mail.example.com/api/webhooks</code></p>
+<p>✦ 勾选事件：<code>email.bounced</code>、<code>email.delivered</code>、<code>email.delivery_delayed</code></p>
+<p>💰 Resend 免费额度（2025年最新）</p>
+<p>✦ 每月 3,000 封事务性邮件</p>
+<p>✦ 每天限制 100 封（免费版）</p>
+<p>✦ 付费版 $20/月可发 50,000 封，无每日限制</p>
+<p>✦ ✦ ✦</p>
+<p>十一 第八步：登录并完成后台配置</p>
+<p>1访问 <code>https://mail.example.com</code></p>
+<p>2使用你配置的 ADMIN 邮箱地址 注册（自动获得管理员权限）</p>
+<p>3登录后进入「<strong>系统设置</strong>」</p>
+<p>⚙️ 系统设置清单</p>
+<p>✦ 填入 <strong>Resend API Key</strong></p>
+<p>✦ 填入 <strong>R2 域名</strong>（如 <code>https://r2.example.com</code>）</p>
+<p>✦ 按需配置其他选项</p>
+<p>🎉 恭喜！你的私人邮箱服务已经搭建完成！</p>
+<p>现在可以开始收发邮件了</p>
+<p>✦ ✦ ✦</p>
+<p>附 所有配置项速查表</p>
+<p>📄 wrangler.toml 核心配置</p>
+<p>name = "cloud-mail" # Worker 名称</p>
+<p>main = "src/index.js" # 入口文件</p>
+<p>[d1_databases]</p>
+<p>binding = "db" # env.db 访问</p>
+<p>database_id = "xxx" # 你的 D1 ID</p>
+<p>[kv_namespaces]</p>
+<p>binding = "kv" # env.kv 访问</p>
+<p>id = "xxx" # 你的 KV ID</p>
+<p>[r2_buckets]</p>
+<p>binding = "r2" # env.r2 访问</p>
+<p>bucket_name = "email" # 存储桶名</p>
+<p>vars</p>
+<p>domain = "example.com" # 邮箱域名</p>
+<p>admin = "admin@example.com" # 管理员</p>
+<p>jwt_secret = "your-secret" # JWT 密钥</p>
+<p>⚙️ 系统后台可配置项</p>
+<p><strong>Resend API Key</strong> · 邮件发送凭证</p>
+<p><strong>R2 域名</strong> · 附件下载地址</p>
+<p><strong>开放注册</strong> · 是否允许新用户注册</p>
+<p><strong>人机验证</strong> · Turnstile 站点密钥</p>
+<p><strong>TG 推送</strong> · Telegram Bot Token 和 Chat ID</p>
+<p><strong>多号模式</strong> · 一个用户可创建多个邮箱地址</p>
+<p>💰 免费额度够用吗？</p>
+<p><strong>Workers</strong> · 每天 10 万请求 · 小团队足够</p>
+<p><strong>D1</strong> · 5GB 存储 · 约 10 万封邮件</p>
+<p><strong>R2</strong> · 每月 10GB · 中等附件量</p>
+<p><strong>Resend</strong> · 每月 3,000 封 · 个人/小团队</p>
+<p>✦ ✦ ✦</p>
+<p>常见问题和踩坑指南</p>
+<p>❓ 部署失败：提示 Token 权限不足</p>
+<p><strong>原因：</strong>创建 API Token 时没有添加 D1 编辑权限。</p>
+<p><strong>解决：</strong>重新创建 Token，在「账户资源」中添加「Cloudflare D1」的编辑权限。</p>
+<p>❓ 收不到邮件</p>
+<p><strong>排查步骤：</strong></p>
+<p>✦ 检查 Email Routing 是否已启用</p>
+<p>✦ Catch-all 是否设置为「发送到 Worker」</p>
+<p>✦ DNS 的 MX 记录是否正确</p>
+<p><strong>常见原因：</strong>域名之前配置过其他邮箱服务的 MX 记录，需要删除旧记录。</p>
+<p>❓ 发送的邮件进垃圾箱</p>
+<p><strong>优化建议：</strong></p>
+<p>✦ 确保在 Resend 添加了完整的 DKIM、SPF、DMARC 记录</p>
+<p>✦ 避免使用 <code>.top</code>、<code>.xyz</code> 等廉价域名</p>
+<p>✦ 新域名需要"养号"，不要一开始就大量群发</p>
+<p>❓ 邮件显示"由 Resend 代发"</p>
+<p><strong>说明：</strong>这是 Resend 服务的固有特性，收件人的邮箱客户端会显示「via resend.com」。目前无解决方案，不影响正常使用。</p>
+<p>❓ 更新代码后数据丢失？</p>
+<p><strong>不会丢失！</strong>D1 数据库的数据是持久化的，重新部署只会更新代码，不会清空数据。但要注意重新部署后可能需要重新绑定 D1/KV/R2。</p>
+<p>✦ ✦ ✦</p>
+<p>总结</p>
+<p>Cloud Mail 是一个非常优秀的开源项目，它巧妙地利用 Cloudflare 的免费资源，让普通人也能拥有专业的域名邮箱服务。</p>
+<p>👥 适合人群</p>
+<p>✦ 想要专业域名邮箱但不想花钱的个人开发者</p>
+<p>✦ 初创团队需要轻量级邮箱解决方案</p>
+<p>✦ 学习 Cloudflare Workers 全栈开发的技术爱好者</p>
+<p>✨ 项目亮点</p>
+<p>✦ 真正零成本 —— 完全运行在免费额度内</p>
+<p>✦ 部署简单 —— GitHub Actions 一键部署</p>
+<p>✦ 功能完善 —— 收发、附件、管理、统计一应俱全</p>
+<p>✦ 代码规范 —— 清晰的三层架构，易于学习和二次开发</p>
+<p>🎯 相关资源</p>
+<p>📦 项目仓库：github.com/maillab/cloud-mail</p>
+<p>🌐 在线演示：skymail.ink</p>
+<p>📖 官方文档：doc.skymail.ink</p>
+<p>💬 Telegram 群：t.me/cloud_mail_tg</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Cloud Mail 项目官方文档</p>
+</li>
+<li>
+<p>Cloudflare Workers 官方文档</p>
+</li>
+<li>
+<p>Cloudflare Email Routing 产品介绍</p>
+</li>
+<li>
+<p>Resend 官方定价和文档</p>
+</li>
+<li>
+<p>Cloudflare Email Service 私测公告（2025年9月）</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com/maillab/cloud-mail</p>
+</li>
+<li>
+<p>https://doc.skymail.ink</p>
+</li>
+<li>
+<p>https://developers.cloudflare.com/email-routing/</p>
+</li>
+<li>
+<p>https://www.cloudflare.com/developer-platform/products/email-routing/</p>
+</li>
+<li>
+<p>https://blog.cloudflare.com/email-service/</p>
+</li>
+<li>
+<p>https://resend.com/pricing</p>
+</li>
+<li>
+<p>https://resend.com/docs/knowledge-base/account-quotas-and-limits</p>
+</li>
+<li>
+<p>https://fylsen.com/posts/2025/07/cloudflare-workers-resend-custom-domain-email-service/</p>
+</li>
+<li>
+<p>https://www.infoq.com/news/2025/10/cloudflare-email-service/</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文仅供技术学习参考，部署过程中请遵守相关服务条款和法律法规。邮件服务涉及用户隐私，请妥善保管数据安全。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-27__published-1000002846-01__cloud-mail" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247484982.html">← 网站内容检查</a><a href="s23-2026-01-27__published-2650966205-01__google-elizabeth-reid-google.html" style="text-align:right">Google 反垄断案揭秘搜索排名的核心机密Elizabeth Reid 法庭声明首次暴露 Google 搜索引擎技术内核 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

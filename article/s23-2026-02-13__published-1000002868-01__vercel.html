@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vercel 完全指南从零到精通的保姆级教程账号注册 · 部署实战 · 费用预算 · 平台对比 · 避坑指南 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-13T00:29:26+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Vercel 完全指南从零到精通的保姆级教程账号注册 · 部署实战 · 费用预算 · 平台对比 · 避坑指南</h1>
+
+<div class="meta"><time>2026-02-13</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-13T00:29:26+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>Vercel 官方文档</li><li>Vercel 定价页面</li><li>Digital Applied - Vercel vs Netlify vs Cloudflare Pages 对比</li><li>FlexPrice - Vercel 2025 定价分析</li><li>CSDN - Vercel 部署教程系列</li><li>少数派 - Vercel 开箱即用指南</li><li><a href="https://vercel.com/docs" target="_blank" rel="noopener noreferrer">https://vercel.com/docs</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-13T00:29:26+08:00</p>
+<p>🚀 Vercel 完全指南从零到精通的保姆级教程账号注册 · 部署实战 · 费用预算 · 平台对比 · 避坑</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/traffic/">流量 / Traffic</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/AvTMMMW2jHSD2j0gKHs69A">原文链接 / Source link</a></p>
+<p>🚀 Vercel 完全指南</p>
+<p>从零到精通的保姆级教程</p>
+<p>账号注册 · 部署实战 · 费用预算 · 平台对比 · 避坑指南</p>
+<p>你是否还在为服务器配置头疼？还在被SSL证书折腾？还在为CI/CD流水线抓狂？今天这篇文章，手把手教你用 Vercel 实现一键部署，5分钟让你的项目全球上线！</p>
+<p>✦ ✦ ✦</p>
+<p>⚡ TL;DR 速查表（懒人必看）</p>
+<p>📊 Vercel 是什么？一句话说清</p>
+<p>Vercel = 全球CDN + 自动CI/CD + 免费SSL + Serverless函数，一个平台搞定前端部署所有事！</p>
+<p>💰 价格速览（2025年最新）</p>
+<p>Hobby<strong>$0 永久免费</strong> · 100GB带宽 · 100小时构建 · 个人项目首选</p>
+<p>Pro<strong>$20/人/月</strong> · 1TB带宽 · 团队协作 · 专业开发者</p>
+<p>Enterprise<strong>$20,000+/年起</strong> · 99.99% SLA · SSO/SCIM · 企业级安全</p>
+<p>⌨️ 常用命令速查</p>
+<p>// 安装 Vercel CLI</p>
+<p>npm i -g vercel</p>
+<p>// 部署到预览环境</p>
+<p>vercel</p>
+<p>// 部署到生产环境</p>
+<p>vercel --prod</p>
+<p>// 拉取环境变量到本地</p>
+<p>vercel env pull</p>
+<p>🎯 三大核心优势</p>
+<p>1零配置部署 — git push 自动构建上线</p>
+<p>2全球边缘网络 — 100+ 节点，毫秒级响应</p>
+<p>3自动HTTPS — Let's Encrypt 证书自动申请续期</p>
+<p>✦ ✦ ✦</p>
+<p>一 账号注册：5分钟搞定</p>
+<p>📱 Step 1：访问官网</p>
+<p>打开浏览器，访问 vercel.com，点击右上角 "Start Deploying" 按钮。</p>
+<p>🔗 Step 2：选择注册方式</p>
+<p>Vercel 支持三种注册方式：</p>
+<p>★ GitHub（强烈推荐） — 授权后可直接导入仓库</p>
+<p>✦ GitLab — 支持私有部署的 GitLab</p>
+<p>✦ Bitbucket — Atlassian 生态用户</p>
+<p>"The easiest way to deploy is with a single git push."</p>
+<p>「最简单的部署方式就是一次 git push。」— Vercel 官方</p>
+<p>📞 Step 3：手机验证</p>
+<p>授权后会弹出手机验证，操作如下：</p>
+<p>1 点击输入框左边的国旗图标</p>
+<p>2 找到 "China +86" 选项</p>
+<p>3 输入手机号，等待验证码（可能需要 30 秒）</p>
+<p>4 填入验证码，点击确定</p>
+<p>⚠️ 常见注册问题</p>
+<p><strong>问题1：</strong>GitHub 授权后显示"认证未通过"</p>
+<p>→ 解决：访问 github.com/apps/vercel 点击 Install，或换个邮箱重新注册 GitHub</p>
+<p><strong>问题2：</strong>收不到短信验证码</p>
+<p>→ 解决：检查垃圾短信、等待 1-2 分钟、尝试重新发送</p>
+<p><strong>✅ 注册完成！</strong>看到 Dashboard 界面就说明注册成功了，接下来开始部署你的第一个项目！</p>
+<p>✦ ✦ ✦</p>
+<p>二 第一次部署：从代码到上线</p>
+<p>🎯 方式一：导入 Git 仓库（推荐）</p>
+<p>1 点击 Dashboard 的 "Add New Project"</p>
+<p>2 选择要部署的 Git 仓库（Vercel 会自动检测框架类型）</p>
+<p>3 点击 "Deploy"，等待 1-3 分钟</p>
+<p>4🎉 部署完成！获得专属域名 xxx.vercel.app</p>
+<p>🔍 Vercel 自动检测示例</p>
+<p><strong>检测到：</strong>Next.js</p>
+<p><strong>框架预设：</strong>Next.js</p>
+<p><strong>构建命令：</strong><code>next build</code></p>
+<p><strong>输出目录：</strong><code>.next</code></p>
+<p>⌨️ 方式二：命令行部署（CLI）</p>
+<h1>进入项目目录</h1>
+<p>cd my-project</p>
+<h1>登录 Vercel</h1>
+<p>vercel login</p>
+<h1>一键部署</h1>
+<p>vercel</p>
+<p>🌐 绑定自定义域名</p>
+<p>部署完成后，Vercel 会给你一个 <code>xxx.vercel.app</code> 域名。如果想用自己的域名：</p>
+<p>1 进入项目 → Settings → Domains</p>
+<p>2 输入你的域名，点击 Add</p>
+<p>3 按提示配置 DNS 记录（CNAME 指向 <code>cname.vercel-dns.com</code>）</p>
+<p>4 等待 5-10 分钟，SSL 证书自动生成！</p>
+<p><strong>⚠️ 国内访问提醒：</strong><code>*.vercel.app</code> 域名在国内部分地区可能被屏蔽，强烈建议绑定自己的域名！</p>
+<p>✦ ✦ ✦</p>
+<p>三 费用预算：精打细算指南</p>
+<p>💵 免费版（Hobby）能做什么？</p>
+<p>✅ 免费版包含：</p>
+<p>✦ 100 GB 带宽/月</p>
+<p>✦ 100 小时 构建时间/月</p>
+<p>✦ 100 万次 Serverless 函数调用/月</p>
+<p>✦ 100 次 部署/天</p>
+<p>✦ 无限 个人项目</p>
+<p>✦ 自动 HTTPS、全球 CDN、Preview 部署</p>
+<p>❌ 免费版限制：</p>
+<p>✦ 仅限非商业用途</p>
+<p>✦ 函数执行时间最长 10 秒</p>
+<p>✦ 并发构建 1 个</p>
+<p>✦ 达到限额后无法超额付费，只能升级</p>
+<p>📊 超额费用明细</p>
+<p><strong>带宽超额</strong> · $0.15/GB（Pro 计划 1TB 后）</p>
+<p><strong>函数调用超额</strong> · $0.60/百万次</p>
+<p><strong>额外并发构建</strong> · $50/个/月</p>
+<p><strong>Web Analytics</strong> · $0.00003/事件</p>
+<p>"Start free, pay as you grow."</p>
+<p>「先免费开始，成长后再付费。」— Vercel 的定价哲学</p>
+<p>🎯 不同场景的预算建议</p>
+<p>👤 个人博客/作品集</p>
+<p>预算：$0 — Hobby 免费版完全够用</p>
+<p>🚀 独立开发者 SaaS</p>
+<p>预算：$20-50/月 — Pro 计划 + 适量超额</p>
+<p>👥 小型团队（3-5人）</p>
+<p>预算：$60-100/月 — Pro 计划 × 团队人数</p>
+<p><strong>💡 省钱技巧：</strong>Vercel 默认消费预算是 $200，可以在 Settings → Billing → Spend Management 设置硬性限制，达到 100% 时自动暂停项目，防止意外超支！</p>
+<p>✦ ✦ ✦</p>
+<p>四 平台对比：Vercel vs 竞品</p>
+<p>市面上有不少类似平台，到底选哪个？看完这张对比表你就懂了：</p>
+<p>🆚 Vercel vs Cloudflare Pages</p>
+<p><strong>Vercel 优势：</strong></p>
+<p>✦ Next.js 亲儿子，集成最深 ✦ 开发体验丝滑 ✦ Preview 部署强大</p>
+<p><strong>Cloudflare 优势：</strong></p>
+<p>✦ 带宽完全免费 ✦ 300+ 边缘节点 ✦ Workers 生态强</p>
+<p>🆚 Vercel vs Netlify</p>
+<p><strong>Vercel 优势：</strong></p>
+<p>✦ 部署速度更快 ✦ 函数冷启动更短 ✦ ISR/SSR 更成熟</p>
+<p><strong>Netlify 优势：</strong></p>
+<p>✦ 内置表单处理 ✦ 插件生态丰富 ✦ JAMstack 老牌</p>
+<p>🎯 场景推荐</p>
+<p><strong>Next.js 项目</strong> → Vercel（首选！）</p>
+<p><strong>高流量静态站</strong> → Cloudflare Pages（带宽免费）</p>
+<p><strong>预算敏感项目</strong> → Cloudflare / Render</p>
+<p><strong>全栈 + 数据库</strong> → Railway / Render</p>
+<p>"Choose Vercel for DX, Cloudflare for scale, Netlify for JAMstack."</p>
+<p>「选 Vercel 看重开发体验，选 Cloudflare 看重扩展性，选 Netlify 玩 JAMstack。」</p>
+<p>✦ ✦ ✦</p>
+<p>五 优缺点：真实使用体验</p>
+<p>✅ 优点（真香警告）</p>
+<p>✦ 零配置部署 — 导入仓库，点击 Deploy，完事</p>
+<p>✦ 自动 CI/CD — git push 自动触发构建部署</p>
+<p>✦ Preview 部署 — 每个 PR 自动生成预览链接</p>
+<p>✦ 全球 CDN — 100+ 边缘节点，访问飞快</p>
+<p>✦ 免费 SSL — 自动申请 Let's Encrypt 证书</p>
+<p>✦ Serverless 函数 — 无需服务器跑后端 API</p>
+<p>✦ Next.js 深度集成 — ISR、SSR、Edge Functions 一键开启</p>
+<p>❌ 缺点（避坑指南）</p>
+<p>✦ 国内访问问题 — *.vercel.app 域名部分地区被墙</p>
+<p>✦ 高流量成本高 — 带宽超额 $0.15/GB 比 Cloudflare 贵</p>
+<p>✦ 函数时间限制 — Hobby 版最长 10 秒，Pro 版最长 800 秒</p>
+<p>✦ 文件上传限制 — 单文件最大 4.5 MB</p>
+<p>✦ 数据库停服 — Vercel Postgres/KV 已迁移至第三方</p>
+<p>✦ 厂商锁定风险 — 深度使用后迁移成本较高</p>
+<p>"Vercel is amazing for DX, but watch your costs at scale."</p>
+<p>「Vercel 的开发体验无敌，但流量大了要盯紧账单。」</p>
+<p>✦ ✦ ✦</p>
+<p>六 进阶技巧：用到极致</p>
+<p>🔧 vercel.json 常用配置</p>
+<p>{</p>
+<p>"buildCommand": "npm run build",</p>
+<p>"outputDirectory": "dist",</p>
+<p>"redirects": [</p>
+<p>{ "source": "/old", "destination": "/new", "permanent": true }</p>
+<p>],</p>
+<p>"headers": [</p>
+<p>{ "source": "/(.*)", "headers": { "key": "X-Frame-Options", "value": "DENY" } }</p>
+<p>]</p>
+<p>}</p>
+<p>⚡ 环境变量管理</p>
+<p>Vercel 支持三种环境，每种可设置不同变量：</p>
+<p><strong>Production</strong> — 正式环境 → myapp.com</p>
+<p><strong>Preview</strong> — PR 预览 → myapp-pr-123.vercel.app</p>
+<p><strong>Development</strong> — 本地开发 → localhost:3000</p>
+<p>🚀 Serverless vs Edge Functions</p>
+<p><strong>Serverless Functions（Node.js）</strong></p>
+<p>冷启动 100-1000ms · 单区域 · 完整 Node API · 最长 800秒</p>
+<p><strong>Edge Functions（V8）</strong></p>
+<p>冷启动 &lt;50ms · 全球边缘 · Web APIs · 适合认证/重定向</p>
+<p><strong>💡 选择原则：</strong>需要完整 Node.js 或长时间执行 → Serverless；追求最低延迟 → Edge</p>
+<p>✦ ✦ ✦</p>
+<p>七 常见问题 FAQ</p>
+<p>Q1：部署失败怎么办？</p>
+<p>A：检查构建日志，常见原因：① 依赖安装失败 → 删除 package-lock.json 重试 ② 环境变量缺失 ③ 构建命令/输出目录配置错误</p>
+<p>Q2：国内访问慢或打不开？</p>
+<p>A：*.vercel.app 域名部分地区被墙，解决方案：① 绑定自己的域名 ② 使用 Cloudflare CDN 加速</p>
+<p>Q3：函数超时怎么解决？</p>
+<p>A：① 升级 Pro 计划获得更长执行时间 ② 优化代码逻辑 ③ 使用后台任务 + Webhook 回调</p>
+<p>Q4：怎么回滚到之前的版本？</p>
+<p>A：进入 Dashboard → Deployments → 找到历史部署 → 点击右侧三个点 → 选择 "Promote to Production"</p>
+<p>✦ ✦ ✦</p>
+<p>✓ 部署前 Checklist</p>
+<p>📋 准备工作</p>
+<p>□ 本地 <code>npm run build</code> 构建成功</p>
+<p>□ 代码已推送到 GitHub/GitLab/Bitbucket</p>
+<p>□ 必要的环境变量已整理好</p>
+<p>⚙️ 部署配置</p>
+<p>□ 框架类型自动检测是否正确</p>
+<p>□ 构建命令/输出目录配置正确</p>
+<p>□ 环境变量已在 Dashboard 设置</p>
+<p>🔒 安全检查</p>
+<p>□ API Key 等敏感信息仅存于服务端变量</p>
+<p>□ CORS 已正确配置（如需要）</p>
+<p>□ 消费预算限制已设置</p>
+<p>🚀 上线后检查</p>
+<p>□ 自定义域名已绑定并验证 SSL</p>
+<p>□ 所有关键页面可正常访问</p>
+<p>□ 已安装 Speed Insights / Analytics（可选）</p>
+<p>□ 国内访问速度测试通过</p>
+<p>🎯 现在就去部署你的第一个项目吧！</p>
+<p>有问题？欢迎留言区交流，我会尽量解答～</p>
+<p>📌 <strong>免责声明：</strong>本文信息整理自公开网络资源，价格以 Vercel 官网最新公告为准，仅供学习参考。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Vercel 官方文档</p>
+</li>
+<li>
+<p>Vercel 定价页面</p>
+</li>
+<li>
+<p>Digital Applied - Vercel vs Netlify vs Cloudflare Pages 对比</p>
+</li>
+<li>
+<p>FlexPrice - Vercel 2025 定价分析</p>
+</li>
+<li>
+<p>CSDN - Vercel 部署教程系列</p>
+</li>
+<li>
+<p>少数派 - Vercel 开箱即用指南</p>
+</li>
+</ol>
+<p><strong>参考原文链接：</strong></p>
+<ol>
+<li>
+<p>https://vercel.com/docs</p>
+</li>
+<li>
+<p>https://vercel.com/pricing</p>
+</li>
+<li>
+<p>https://vercel.com/docs/limits</p>
+</li>
+<li>
+<p>https://www.digitalapplied.com/blog/vercel-vs-netlify-vs-cloudflare-pages-comparison</p>
+</li>
+<li>
+<p>https://flexprice.io/blog/vercel-pricing-breakdown</p>
+</li>
+<li>
+<p>https://blog.csdn.net/qq_62928039/article/details/144529084</p>
+</li>
+<li>
+<p>https://sspai.com/post/63028</p>
+</li>
+<li>
+<p>https://www.cnblogs.com/echolun/p/17524216.html</p>
+</li>
+<li>
+<p>https://tailkits.com/blog/vercel-alternatives/</p>
+</li>
+<li>
+<p>https://dev.to/dataformathub/cloudflare-vs-vercel-vs-netlify-the-truth-about-edge-performance-2026-50h0</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-13__published-1000002868-01__vercel" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-12__published-2650966359-01__ai-ai.html">← AI时代：一个人如何赚到十亿美金？从互联网富豪到AI独角兽，普通人的十亿美金路线图深度调研 · 大白话拆解 · 可执行方法论</a><a href="s23-2026-02-13__published-2650966361-01__adyenpieter-van-der-does400-95.html" style="text-align:right">Adyen联合创始人Pieter van der Does七人创业团队打造了市值超过400亿欧元【百位人物（95）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

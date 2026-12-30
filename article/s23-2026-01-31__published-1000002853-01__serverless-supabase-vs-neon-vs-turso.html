@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Serverless 数据库三剑客Supabase vs Neon vs Turso出海开发者实操指南 · 保姆级教程 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-31T00:24:15+08:00未分类 / Other原文链接 / Source link">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Serverless 数据库三剑客Supabase vs Neon vs Turso出海开发者实操指南 · 保姆级教程</h1>
+
+<div class="meta"><time>2026-01-31</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">Vercel</span><span class="tag">服务器</span><span class="tag">Discord</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-31T00:24:15+08:00未分类 / Other原文链接 / Source link</p></div>
+<div class="box"><h2>要点</h2><ul><li>MAU（月活用户）超 5 万后 $0.00325/用户</li><li>带宽超 5 GB 后 $0.09/GB</li><li>⚠️ 按行扫描计费，不是返回行数！</li><li>无索引查询会全表扫描，消耗大量配额</li><li>超限后查询直接报错（BLOCKED）</li><li>PlanetScale 已取消免费版（2024年3月），最低 $39/月</li><li>Fauna 将于 2025 年 5 月关闭服务</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-31T00:24:15+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/qC-ywkv9V6WKLhAu9p8QJw">原文链接 / Source link</a></p>
+<p>🗄️ Serverless 数据库三剑客</p>
+<p>Supabase vs Neon vs Turso</p>
+<p>出海开发者实操指南 · 保姆级教程</p>
+<p>从注册到部署 · 30分钟上手 · 费用全解析</p>
+<p>⚡ TL;DR 三分钟选型结论</p>
+<p>Supabase最全能的"瑞士军刀"，数据库+认证+存储一站式服务</p>
+<p>Neon最纯粹的 Serverless PostgreSQL，分支功能让开发效率翻倍</p>
+<p>Turso边缘计算的成本之王，$4.99/月支持无限数据库</p>
+<p><strong>🇨🇳 中国用户福音：</strong>三者都无需翻墙即可访问，选择新加坡节点获得最佳体验！</p>
+<p>在 AI 驱动开发的新时代，数据库选型变得前所未有的重要。2025 年 5 月，Databricks 以约 10 亿美元收购 Neon，Supabase 估值飙升至 50 亿美元——这场 Serverless 数据库大战，谁才是出海独立开发者的最佳选择？</p>
+<p>✦ ✦ ✦</p>
+<p>📊 Cheatsheet 速查表</p>
+<p>📋 平台定位与核心差异</p>
+<p><strong>一句话定位</strong><br />
+Supabase：开源 Firebase 替代品 · Neon：Serverless PostgreSQL · Turso：边缘分布式 SQLite</p>
+<p><strong>数据库引擎</strong><br />
+Supabase：PostgreSQL 15+ · Neon：PostgreSQL 17 · Turso：libSQL (SQLite 分支)</p>
+<p><strong>融资规模</strong><br />
+Supabase：$521M (估值$50亿) · Neon：$130M (被Databricks收购) · Turso：$7M</p>
+<p><strong>免费存储</strong><br />
+Supabase：500 MB · Neon：0.5 GB/项目 · Turso：5 GB ✨最慷慨</p>
+<p><strong>免费项目数</strong><br />
+Supabase：2 个 · Neon：100 个 · Turso：500 个 ✨</p>
+<p><strong>月费起步</strong><br />
+Supabase：$25 (Pro) · Neon：按量付费 · Turso：$4.99 ✨最便宜</p>
+<p><strong>中国可访问</strong><br />
+✅ 三者均可访问（Supabase 偏慢，建议选新加坡节点）</p>
+<p>✦ ✦ ✦</p>
+<p>一 公司背景与可靠性评估</p>
+<p>🟢 Supabase：硅谷顶级资本加持的明星项目</p>
+<p>Supabase 由 Paul Copplestone 和 Ant Wilson 于 2020 年创立，短短五年估值飙升至 50 亿美元。2025 年 10 月刚完成由 Accel 和 Peak XV 领投的 E 轮融资，累计融资超过 5.21 亿美元。</p>
+<p><strong>📈 用户规模：</strong>服务超过 400 万开发者和 10 万+客户，包括 PwC、McDonald's、GitHub Next、Meta、Netflix 等知名企业。</p>
+<p>"Supabase is a battery-included Postgres platform."</p>
+<p>「Supabase 是一个功能齐全、开箱即用的 Postgres 平台。」</p>
+<p>🔵 Neon：PostgreSQL 大神创业，Databricks 重金收购</p>
+<p>Neon 的创始团队堪称豪华：CEO Nikita Shamgunov 是前 Meta/Microsoft 工程师，曾创立 SingleStore（原 MemSQL）；核心成员 Heikki Linnakangas 是 PostgreSQL 长期贡献者和 committer。</p>
+<p><strong>💰 重磅收购：</strong>2025 年 5 月，Databricks 以约 10 亿美元收购 Neon，这意味着 Neon 的技术得到了数据行业巨头的认可。</p>
+<p>有趣的是，超过 80% 的 Neon 数据库是由 AI 代理自动创建的，而非人类手动创建——这使其成为 AI 时代的理想数据库选择。</p>
+<p>🟣 Turso：专注边缘的精品小团队</p>
+<p>Turso 由 Glauber Costa 创立（公司原名 ChiselStrike），2022 年完成 700 万美元种子轮。团队约 10 人，规模虽小但专注于边缘数据库这一细分赛道。</p>
+<p>"Turso is the lightweight database that scales to millions of agents."</p>
+<p>「Turso 是一个可扩展到数百万代理的轻量级数据库。」</p>
+<p><strong>🔧 技术创新：</strong>Turso 开发了 libSQL——SQLite 的开源开放贡献分支，解决了 SQLite 不接受外部贡献的历史问题。目前正在用 Rust 重写 SQLite（项目名 Limbo），野心不小！</p>
+<p>✦ ✦ ✦</p>
+<p>二 注册流程实操（附踩坑指南）</p>
+<p>🟢 Supabase 注册：最简单的一键登录</p>
+<p><strong>支持方式：</strong>GitHub（推荐）、Google、邮箱</p>
+<p>📋 完整流程</p>
+<p>1访问 https://supabase.com/dashboard</p>
+<p>2点击 <strong>Sign in with GitHub</strong>（最快）</p>
+<p>3授权后自动创建账号</p>
+<p>4创建项目时选择 Singapore (Southeast Asia) 区域</p>
+<p>5设置数据库密码（务必保存！）</p>
+<p>6约 2 分钟后项目创建完成</p>
+<p>🇨🇳 中国用户必看</p>
+<p>✅ <strong>无需翻墙</strong>，但加载速度偏慢，耐心等待</p>
+<p>✅ <strong>无需信用卡</strong>，免费版直接可用</p>
+<p>⚠️ <strong>区域选择</strong>：务必选新加坡，离中国最近</p>
+<p>⚠️ <strong>7 天暂停规则</strong>：免费项目 7 天不活跃会自动暂停，需访问 Dashboard 恢复</p>
+<p>❌ 常见问题</p>
+<p>GitHub 登录后卡在加载页面——刷新几次或换浏览器即可。</p>
+<p>🔵 Neon 注册：秒级创建数据库</p>
+<p><strong>支持方式：</strong>GitHub（推荐）、Google、邮箱</p>
+<p>📋 完整流程</p>
+<p>1访问 https://console.neon.tech/signup</p>
+<p>2选择 GitHub/Google/Email 登录</p>
+<p>3创建项目时选择 aws-ap-southeast-1 (Singapore)</p>
+<p>4系统自动创建默认数据库 neondb</p>
+<p>5立即获得连接字符串</p>
+<p>🇨🇳 中国用户必看</p>
+<p>✅ <strong>无需翻墙</strong>，偶有网络波动</p>
+<p>✅ <strong>无需信用卡</strong></p>
+<p>⚠️ <strong>5 分钟暂停</strong>：免费版数据库 5 分钟不活跃后自动休眠，首次连接会有 500-800ms 冷启动延迟</p>
+<p>💡 <strong>小技巧</strong>：连接超时设置为 10 秒 <code>connect_timeout=10</code></p>
+<p>🟣 Turso 注册：CLI 优先体验</p>
+<p><strong>支持方式：</strong>GitHub、Google、Email、SSO（企业版）</p>
+<p>💻 CLI 完整流程</p>
+<h1>1. 安装 CLI (macOS)</h1>
+<p>brew install tursodatabase/tap/turso</p>
+<h1>Linux/macOS 通用</h1>
+<p>curl -sSfL https://get.tur.so/install.sh | bash</p>
+<h1>2. 注册/登录（会打开浏览器）</h1>
+<p>turso auth signup # 新用户<br />
+turso auth login # 老用户</p>
+<h1>3. 创建数据库</h1>
+<p>turso db create mydb</p>
+<h1>4. 获取连接信息</h1>
+<p>turso db show mydb --url<br />
+turso db tokens create mydb</p>
+<p>🇨🇳 中国用户必看</p>
+<p>✅ <strong>无需翻墙</strong></p>
+<p>✅ <strong>无需信用卡</strong></p>
+<p>⚠️ <strong>Windows 用户</strong>：需要 WSL 环境</p>
+<p>💡 Turso 默认选择最近的边缘节点，亚太区域有节点</p>
+<p>✦ ✦ ✦</p>
+<p>三 定价深度对比（开发者最关心的部分）</p>
+<p>💰 免费版额度 PK</p>
+<p><strong>数据库存储</strong><br />
+Supabase: 500 MB · Neon: 0.5 GB/项目 · Turso: 5 GB ✨</p>
+<p><strong>项目/数据库数</strong><br />
+Supabase: 2 个 · Neon: 100 个 · Turso: 500 个 ✨</p>
+<p><strong>认证 MAU</strong><br />
+Supabase: 5 万 · Neon: 6 万 · Turso: -</p>
+<p><strong>自动暂停</strong><br />
+Supabase: 7 天 · Neon: 5 分钟 · Turso: 无 ✅</p>
+<p><strong>📊 结论：</strong>Turso 免费版最慷慨（5GB + 500 数据库），适合多租户架构；Neon 项目数量多（100 个）适合多项目开发；Supabase 功能最全但存储紧张。</p>
+<p>💵 付费版对比</p>
+<p>Supabase Pro<strong>$25/月</strong> · 8 GB 存储 · 含 $10 算力 · 无限项目 · 每日备份</p>
+<p>Neon Launch<strong>按量付费</strong> · $0.35/GB 存储 · $0.106/CU-hour · 100 项目 · 7天 PITR</p>
+<p>Turso Developer<strong>$4.99/月 ✨</strong> · 9 GB 存储 · 25 亿行读取 · 无限数据库</p>
+<p>🧮 真实费用场景模拟</p>
+<p>📱 场景 1：个人博客/小型 SaaS</p>
+<p>月访问 1 万 PV，数据库 100 MB</p>
+<p>Supabase：$0（免费版足够）</p>
+<p>Neon：$0（免费版足够）</p>
+<p>Turso：$0（免费版足够）</p>
+<p>🚀 场景 2：中型 SaaS 应用</p>
+<p>月活 1 万用户，数据库 2 GB，需要认证功能</p>
+<p>Supabase：$25/月（Pro 版含认证）</p>
+<p>Neon：约 $15-20/月（纯数据库，需额外认证方案）</p>
+<p>Turso：约 $29/月（Scaler 版）</p>
+<p>🏢 场景 3：多租户应用（100 个租户）</p>
+<p>每租户独立数据库</p>
+<p>Supabase：❌ 不支持（最多 2 个免费项目）</p>
+<p>Neon：约 $35/月（Launch 版存储费）</p>
+<p>Turso：$4.99/月 ✨（无限数据库）</p>
+<p>⚠️ 费用踩坑预警</p>
+<p>❌ Supabase 常见超额</p>
+<p>• MAU（月活用户）超 5 万后 $0.00325/用户</p>
+<p>• 带宽超 5 GB 后 $0.09/GB</p>
+<p>💡 <strong>建议</strong>：开启 Spend Cap 功能防止意外账单</p>
+<p>❌ Turso 计费陷阱</p>
+<p>• ⚠️ 按行扫描计费，不是返回行数！</p>
+<p>• 无索引查询会全表扫描，消耗大量配额</p>
+<p>• 超限后查询直接报错（BLOCKED）</p>
+<p>💡 <strong>建议</strong>：确保所有查询都有合适的索引</p>
+<p>✦ ✦ ✦</p>
+<p>四 核心功能对比详解</p>
+<p>🗃️ 数据库能力对比</p>
+<p><strong>SQL 完整性</strong><br />
+Supabase: 完整 PostgreSQL · Neon: 完整 PostgreSQL · Turso: SQLite 子集</p>
+<p><strong>向量搜索</strong><br />
+Supabase: pgvector ✅ · Neon: pgvector ✅ · Turso: 原生支持 ✅</p>
+<p><strong>地理空间</strong><br />
+Supabase: PostGIS ✅ · Neon: PostGIS ✅ · Turso: ❌</p>
+<p>🟢 Supabase 独有功能</p>
+<p>Supabase 的核心优势是全栈 BaaS，一站式解决后端需求：</p>
+<p>🔐 Auth 认证（省去 Auth0 费用）</p>
+<p>✦ 30+ 社交登录（Google、GitHub、Apple、Discord 等）</p>
+<p>✦ 邮箱/密码、Magic Link、OTP</p>
+<p>✦ Row Level Security（行级安全）</p>
+<p>✦ 免费版 5 万 MAU，比 Auth0 便宜太多</p>
+<p>📦 Storage 存储 + ⚡ Realtime 实时 + 🌐 Edge Functions</p>
+<p>✦ S3 兼容的对象存储 · 图片实时处理 · CDN 加速</p>
+<p>✦ 数据库变更实时推送 · 在线状态同步 · 广播消息</p>
+<p>✦ Deno 运行时 · 全球边缘部署 · 冷启动约 400ms</p>
+<p>🔵 Neon 独有功能</p>
+<p>🌿 数据库分支（核心卖点）</p>
+<p>main (生产)<br />
+├── development (开发)<br />
+├── staging (预发布)<br />
+└── preview/pr-123 (PR 预览)</p>
+<p>✦ 使用 Copy-on-Write 技术，秒级创建完整数据库副本</p>
+<p>✦ 子分支只存储差异，不增加存储成本</p>
+<p>✦ 完美配合 Vercel 预览部署：每个 PR 自动创建独立数据库环境</p>
+<p>💤 Scale-to-Zero + 📈 自动扩缩容</p>
+<p>✦ 5 分钟不活跃自动休眠，休眠期间零计算费用</p>
+<p>✦ 100ms 内完成扩容，业务无感知</p>
+<p>✦ 开发/测试环境成本极低</p>
+<p>🟣 Turso 独有功能</p>
+<p>🌍 边缘复制（Edge Replicas）</p>
+<p>✦ 数据自动复制到 26+ 全球节点</p>
+<p>✦ 读取从最近节点提供，延迟 &lt;10ms</p>
+<p>✦ 写入自动代理到主数据库</p>
+<p>📱 嵌入式复制（Embedded Replicas）</p>
+<p>const client = createClient({<br />
+url: "file:local-replica.db", // 本地 SQLite<br />
+syncUrl: "libsql://your-db.turso.io",<br />
+syncInterval: 60, // 每 60 秒同步<br />
+});<br />
+// 读取：微秒级（本地文件）<br />
+// 写入：自动同步到远程</p>
+<p>✦ 适用场景：VPS、容器化应用、桌面/移动应用</p>
+<p>✦ ✦ ✦</p>
+<p>五 与现代开发栈集成</p>
+<p>🔗 Vercel / Next.js 集成</p>
+<p><strong>Supabase</strong>：Vercel Marketplace 一键安装 ⭐⭐⭐⭐⭐</p>
+<p><strong>Neon</strong>：Vercel 原生集成 + 分支联动 ⭐⭐⭐⭐⭐</p>
+<p><strong>Turso</strong>：手动配置环境变量 ⭐⭐⭐⭐</p>
+<p><strong>💡 Neon + Vercel 最佳实践：</strong>每个 Git 分支自动创建对应数据库分支，PR 预览环境拥有独立的测试数据库。</p>
+<p>☁️ Cloudflare Workers 集成</p>
+<p><strong>🏆 最佳搭配：</strong>Turso 与 Cloudflare Workers 配合最佳，两者都专注边缘计算。</p>
+<p>🛠️ ORM 支持</p>
+<p><strong>Drizzle ORM</strong> ⭐⭐⭐⭐⭐ Serverless 首选<br />
+Supabase ✅ · Neon ✅ · Turso ✅ 原生支持</p>
+<p><strong>Prisma</strong> ⭐⭐⭐⭐ 功能全面<br />
+Supabase ✅ · Neon ✅ · Turso Preview</p>
+<p>✦ ✦ ✦</p>
+<p>六 开发者社区真实评价</p>
+<p>🇨🇳 V2EX 中文社区声音</p>
+<p>"Supabase 免费 0.5G 真的不够用"</p>
+<p>— V2EX 用户</p>
+<p>"用 Supabase 云的免费项目似乎没有亚太地区，国内访问很慢"</p>
+<p>— V2EX 用户</p>
+<p>"对于独立开发者，BaaS 真的比手搓后端香太多了"</p>
+<p>— Java 转全栈开发者</p>
+<p>⏱️ 冷启动延迟实测数据</p>
+<p><strong>Supabase Edge Functions</strong><br />
+冷启动：400-1000ms · 热请求：125ms</p>
+<p><strong>Neon (Scale-to-Zero)</strong><br />
+冷启动：500-800ms · 热请求：80-350ms</p>
+<p><strong>Turso (边缘)</strong><br />
+冷启动：&lt;100ms ✨ · 热请求：&lt;10ms ✨</p>
+<p>✦ ✦ ✦</p>
+<p>七 选型决策树</p>
+<p>🌲 你需要什么？</p>
+<p><strong>完整后端服务（认证+存储+实时+数据库）</strong><br />
+→ ✅ Supabase</p>
+<p><strong>纯数据库，需要分支/预览环境</strong><br />
+→ ✅ Neon</p>
+<p><strong>边缘低延迟 / 多租户架构 / 预算紧张</strong><br />
+→ ✅ Turso</p>
+<p><strong>需要 PostgreSQL 高级功能（PostGIS、复杂查询）</strong><br />
+→ ✅ Supabase 或 Neon</p>
+<p><strong>配合 Cloudflare Workers</strong><br />
+→ ✅ Turso（最佳）或 Neon</p>
+<p>📊 场景推荐总结</p>
+<p><strong>个人项目/MVP</strong> → 首选 Supabase Free</p>
+<p><strong>SaaS 产品（出海）</strong> → 首选 Supabase Pro</p>
+<p><strong>多租户应用</strong> → 首选 Turso</p>
+<p><strong>实时协作应用</strong> → 首选 Supabase</p>
+<p><strong>边缘计算应用</strong> → 首选 Turso</p>
+<p><strong>开发测试环境</strong> → 首选 Neon</p>
+<p>✦ ✦ ✦</p>
+<p>八 竞品补充：其他值得关注的选择</p>
+<p><strong>Cloudflare D1</strong> · SQLite Serverless · 1GB + 500万行读/天 · Cloudflare 生态</p>
+<p><strong>Upstash Redis</strong> · Serverless Redis · 256MB + 50万命令 · 缓存、队列</p>
+<p><strong>Xata</strong> · PostgreSQL + 搜索 · 15 GB（最大）· 全文搜索应用</p>
+<p>⚠️ 重要信息</p>
+<p>• <strong>PlanetScale 已取消免费版</strong>（2024年3月），最低 $39/月</p>
+<p>• <strong>Fauna 将于 2025 年 5 月关闭服务</strong></p>
+<p>✦ ✦ ✦</p>
+<p>✅ 行动 Checklist</p>
+<p>📋 30 分钟上手清单</p>
+<p>☐ 注册三个平台，创建免费项目</p>
+<p>☐ 使用 Supabase 完成一个带登录的 Todo 应用</p>
+<p>☐ 体验 Neon 的分支功能</p>
+<p>☐ 用 Turso + Drizzle 构建边缘 API</p>
+<p>☐ 对比三者延迟和开发体验</p>
+<p>☐ 确定主力工具，开始构建产品</p>
+<p>🎯 给中国出海开发者的建议</p>
+<p>如果你是独立开发者，从 <strong>Supabase 免费版</strong>开始是最明智的选择——认证、存储、实时功能一步到位，省去大量基础设施工作。</p>
+<p>如果你追求极致成本控制，<strong>Turso</strong> 的 $4.99/月无限数据库方案是市场上最具性价比的选择，特别适合多租户 SaaS。</p>
+<p>如果你的团队使用 Vercel + 现代前端栈，<strong>Neon</strong> 的数据库分支与 Vercel 预览部署的联动会大幅提升开发效率。</p>
+<p><strong>🚀 三个平台都不需要翻墙，选择新加坡节点即可获得相对较好的访问速度。开源、免费起步、按需付费——这是 Serverless 数据库给出海开发者带来的最大福音。</strong></p>
+<p><strong>📚 官方资源汇总：</strong></p>
+<p>• Supabase 文档：https://supabase.com/docs | Discord | GitHub Star 75k+</p>
+<p>• Neon 文档：https://neon.com/docs | Discord | GitHub Star 15k+</p>
+<p>• Turso 文档：https://docs.turso.tech | Discord | libSQL GitHub</p>
+<p><strong>📖 参考来源：</strong></p>
+<ol>
+<li>
+<p>https://www.bytebase.com/blog/neon-vs-supabase/</p>
+</li>
+<li>
+<p>https://vela.simplyblock.io/neon-vs-supabase/</p>
+</li>
+<li>
+<p>https://bertomill.medium.com/supabase-vs-neon-the-battle-of-postgresql-titans</p>
+</li>
+<li>
+<p>https://pilcrow.vercel.app/blog/serverless-database-latency</p>
+</li>
+<li>
+<p>https://turso.tech/pricing</p>
+</li>
+<li>
+<p>https://turso.tech/blog/turso-cloud-debuts-the-new-developer-plan</p>
+</li>
+<li>
+<p>https://docs.turso.tech/libsql</p>
+</li>
+<li>
+<p>https://turso.tech/blog/introducing-embedded-replicas-deploy-turso-anywhere</p>
+</li>
+<li>
+<p>https://dev.to/dataformathub/serverless-postgresql-2025</p>
+</li>
+<li>
+<p>https://noahflk.com/blog/best-free-database-providers</p>
+</li>
+<li>
+<p>https://www.leanware.co/insights/supabase-vs-neon</p>
+</li>
+<li>
+<p>https://www.devtoolsacademy.com/blog/neon-vs-supabase/</p>
+</li>
+</ol>
+<p>⚠️ <strong>免责声明：</strong>本文所有信息均整理自公开互联网资源，仅供参考和学习使用。定价和功能可能随时变化，请以官方最新信息为准。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-31__published-1000002853-01__serverless-supabase-vs-neon-vs-turso" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247485009.html">← kie 省钱小妙招</a><a href="s23-2026-01-31__published-2650966228-01__untitled.html" style="text-align:right">出海社群，只推荐哥飞。 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

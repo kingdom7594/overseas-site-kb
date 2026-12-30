@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stripe vs PayPal vs Creem出海SaaS开发者支付平台终极选择指南费率对比 · 注册教程 · 风控避坑 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-26T00:58:16+08:00变现 / Monetization流量 / Traffic方法论…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/payment.html">支付与收款</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Stripe vs PayPal vs Creem出海SaaS开发者支付平台终极选择指南费率对比 · 注册教程 · 风控避坑</h1>
+
+<div class="meta"><time>2026-01-26</time><span>·</span><a href="../topic/payment.html">支付与收款</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">支付与收款</span><span class="tag">Stripe</span><span class="tag">PayPal</span><span class="tag">收款/提现</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-26T00:58:16+08:00变现 / Monetization流量 / Traffic方法论…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Stripe官方文档 - stripe.com/docs</li><li>PayPal开发者文档 - developer.paypal.com</li><li>Creem官方文档 - docs.creem.io</li><li>V2EX出海支付讨论</li><li>知乎Stripe注册经验分享</li><li>知无不言PayPal风控案例</li><li>即刻App出海收款话题</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-26T00:58:16+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/traffic/">流量 / Traffic</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/Uj7wPoJMo9w69u4kzfq_Uw">原文链接 / Source link</a></p>
+<p>💳 Stripe vs PayPal vs Creem</p>
+<p>出海SaaS开发者支付平台终极选择指南</p>
+<p>费率对比 · 注册教程 · 风控避坑 · 税务合规</p>
+<p>2025年最新版 · 中国开发者专属攻略</p>
+<p>出海收款不踩坑，3个平台各有千秋——Stripe是开发者首选但对中国用户门槛高，PayPal覆盖广但风控严、资金易被冻，Creem作为新兴MoR平台对独立开发者极为友好，支持支付宝提现。本文将为你拆解三者的完整费率、注册流程、风控规则和税务合规方案，助你在2025年做出最优选择。</p>
+<p>"The best payment processor is the one that lets you focus on building, not accounting."</p>
+<p>「最好的支付平台是让你专注于产品开发，而非财务问题的那个。」</p>
+<p>✦ ✦ ✦</p>
+<p>一 TL;DR 30秒速览</p>
+<p>💙 Stripe</p>
+<p>开发者体验最佳、费率最低（2.9%+$0.30），但中国用户必须注册海外公司才能使用</p>
+<p><strong>适合：</strong>已有/愿意注册美国或香港公司的SaaS团队</p>
+<p>💛 PayPal</p>
+<p>全球覆盖最广、用户信任度高，但风控严格、21天资金冻结是噩梦，费率偏高（3.49%+$0.49起）</p>
+<p><strong>适合：</strong>需要覆盖习惯PayPal支付的欧美用户</p>
+<p>💚 Creem</p>
+<p>新兴MoR平台，无需公司主体、支持支付宝提现、自动处理全球税务，费率3.9%+$0.40包含一切</p>
+<p><strong>适合：</strong>中国独立开发者、微型SaaS、快速验证MVP</p>
+<p>🎯 选择决策树</p>
+<p>✦ 月收入&gt;$3000且愿意注册美国公司 → Stripe</p>
+<p>✦ 需要PayPal作为补充支付方式 → PayPal（但别作为主力）</p>
+<p>✦ 个人开发者/不想处理税务合规 → Creem</p>
+<p>✦ ✦ ✦</p>
+<p>二 Cheatsheet 速查表</p>
+<p>📊 核心对比一览</p>
+<p><strong>官网</strong> · Stripe: stripe.com | PayPal: paypal.com | Creem: creem.io</p>
+<p><strong>模式</strong> · Stripe/PayPal: PSP支付服务商 | Creem: MoR记录商户</p>
+<p><strong>标准费率</strong> · Stripe: 2.9%+$0.30 | PayPal: 3.49%+$0.49 | Creem: 3.9%+$0.40</p>
+<p><strong>国际卡附加费</strong> · Stripe/PayPal: +1.5% | Creem: 0%</p>
+<p><strong>订阅附加费</strong> · Stripe: 0.7%/笔 | PayPal/Creem: 0%</p>
+<p><strong>中国大陆直接注册</strong> · Stripe: ❌ | PayPal: ❌(功能受限) | Creem: ✅</p>
+<p><strong>需要公司主体</strong> · Stripe: ✅ | PayPal: 推荐 | Creem: ❌</p>
+<p><strong>支付宝提现</strong> · Stripe/PayPal: ❌ | Creem: ✅</p>
+<p><strong>自动税务处理</strong> · Stripe: 需Stripe Tax | PayPal: ❌ | Creem: ✅全包</p>
+<p><strong>风控严格程度</strong> · Stripe: 中 | PayPal: 高 | Creem: 低</p>
+<p>✦ ✦ ✦</p>
+<p>三 这是什么：三个平台的定位与使用场景</p>
+<p>💙 Stripe：开发者的瑞士军刀</p>
+<p>Stripe于2010年由爱尔兰兄弟Patrick和John Collison创立，总部位于旧金山和都柏林。2021年估值曾达950亿美元，是全球最大支付独角兽之一。Stripe的核心优势在于极致的开发者体验——API文档堪称业界标杆，支持100+种支付方式和135种货币。</p>
+<p>🎯 典型使用场景</p>
+<p>✦ 成熟的SaaS产品需要完整的订阅管理（Stripe Billing）</p>
+<p>✦ 需要嵌入式支付体验（Stripe Elements/Checkout）</p>
+<p>✦ 技术团队有能力处理自定义集成</p>
+<p>✦ 已有美国/香港公司主体</p>
+<p>💛 PayPal：覆盖最广的老牌选手</p>
+<p>PayPal成立于1998年，拥有4.34亿活跃用户，覆盖约200个国家。作为许多欧美用户的"支付习惯"，PayPal的品牌信任度无可替代。但其严格的风控政策和高费率让许多卖家又爱又恨。</p>
+<p>🎯 典型使用场景</p>
+<p>✦ 面向欧美消费者的产品（用户期待看到PayPal选项）</p>
+<p>✦ 作为Stripe的补充支付方式</p>
+<p>✦ 需要PayPal买家保护提升转化率</p>
+<p>✦ 低频、小额交易场景</p>
+<p>💚 Creem：MoR模式的破局者</p>
+<p>Creem是2024年成立的新兴MoR平台，由爱沙尼亚公司Armitage Labs运营。创始团队包括曾在Adyen负责KYC基础设施的CTO。2025年完成€180万Pre-seed融资，已达€93万ARR。</p>
+<p>"MoR (Merchant of Record) means Creem is legally the seller."</p>
+<p>「MoR（记录商户）意味着Creem在法律上是"卖家"：客户的信用卡账单显示的是Creem，所有税务责任、退款处理、合规义务都由Creem承担。」</p>
+<p>🎯 典型使用场景</p>
+<p>✦ 独立开发者/Indie Hackers快速出海</p>
+<p>✦ 不想处理全球税务合规（VAT/GST/销售税）</p>
+<p>✦ 中国大陆开发者无海外公司</p>
+<p>✦ 数字产品、SaaS、软件License销售</p>
+<p>✦ ✦ ✦</p>
+<p>四 为什么要用它：各平台解决的核心痛点</p>
+<p>💙 Stripe解决的痛点</p>
+<p>1<strong>复杂支付方式统一管理</strong>：一个API支持信用卡、Apple Pay、支付宝、Klarna等100+方式</p>
+<p>2<strong>订阅支付自动化</strong>：Stripe Billing提供试用期、阶梯定价、用量计费、智能重试</p>
+<p>3<strong>全球收款本地化</strong>：支持135种货币，自动显示本地支付方式</p>
+<p>4<strong>开发效率最大化</strong>：Webhook、SDK、测试沙盒一应俱全</p>
+<p>💛 PayPal解决的痛点</p>
+<p>1<strong>用户信任壁垒</strong>：许多欧美用户只信任PayPal支付</p>
+<p>2<strong>无需输入卡号</strong>：一键支付提升转化率</p>
+<p>3<strong>买家保护背书</strong>：降低用户支付顾虑</p>
+<p>4<strong>快速到账</strong>：余额即时可用</p>
+<p>💚 Creem解决的痛点</p>
+<p>1<strong>全球税务合规</strong>：自动计算、收取、申报100+国家的VAT/GST/销售税</p>
+<p>2<strong>无公司门槛</strong>：中国身份证即可注册，无需海外公司</p>
+<p>3<strong>支付宝提现</strong>：独家支持直接提现到支付宝（虽有限制，见下文）</p>
+<p>4<strong>法律责任转移</strong>：退款、拒付、合规责任全由Creem承担</p>
+<p>✦ ✦ ✦</p>
+<p>五 保姆级注册教程</p>
+<p>💙 Stripe注册教程</p>
+<p>方案一：通过Stripe Atlas注册美国公司（推荐）</p>
+<p><strong>费用</strong>：$500一次性 + $100/年（注册代理） + ~$450/年（特拉华州税）</p>
+<p>📋 操作步骤</p>
+<p>1访问 stripe.com/atlas，点击"Get started"</p>
+<p>2填写创始人信息（姓名用护照拼音，名在前姓在后）</p>
+<p>3填写公司信息（公司名、业务描述、网站URL）</p>
+<p>4选择公司类型（推荐C Corporation，如需税务简单可选LLC）</p>
+<p>5支付$500费用</p>
+<p>6等待10-20个工作日获得EIN</p>
+<p>7使用Atlas内置功能开设Mercury银行账户</p>
+<p>8Stripe账户自动激活，可开始收款</p>
+<p>⚠️ 重要避坑</p>
+<p>付费时使用真实IP，不要开VPN，否则大概率被拒。知乎用户反馈："付费时用了VPN，两张卡都被拒。关掉VPN用真实IP后才成功。"</p>
+<p>方案二：自行注册美国公司 + Stripe</p>
+<p><strong>费用</strong>：$150-$400（注册费）+ ~$1500/年（维护费）</p>
+<p>📋 操作步骤</p>
+<p>1通过Firstbase、Clerky或代理注册怀俄明州LLC（免州税，年费最低$100）</p>
+<p>2申请EIN（IRS官网可免费申请，约4-6周）</p>
+<p>3申请Mercury银行账户（写清楚业务说明，通过率约60%）</p>
+<p>4访问 dashboard.stripe.com/register，选择United States</p>
+<p>5填写公司EIN和信息，绑定Mercury银行账户</p>
+<p>6完成身份验证（上传护照），等待审核（通常24小时内）</p>
+<p><strong>✅ 真实经验：</strong>V2EX用户"美国企业主体+中国护照，12小时内通过。怀俄明州注册费2600RMB，州年审费1500RMB。"</p>
+<p>方案三：注册香港公司 + Stripe</p>
+<p><strong>费用</strong>：¥5000-8000/年（含公司维护）</p>
+<p>📋 操作步骤</p>
+<p>1找代理注册香港公司（获得BR商业登记证、CR公司注册证书）</p>
+<p>2开设香港银行账户或使用Payoneer香港账户</p>
+<p>3购买香港手机号（淘宝约40元或使用易博通虚拟号）</p>
+<p>4访问 dashboard.stripe.com/register，选择Hong Kong</p>
+<p>5填写8位商业登记号码，上传BR/CR文件</p>
+<p>6绑定香港银行账户，完成身份验证，等待审核（1-3天）</p>
+<p><strong>⚠️ 避坑提醒：</strong>使用万里汇签发的香港银行账户+非真实地址注册存在合规风险，后期审核可能出问题。</p>
+<p>💛 PayPal注册教程</p>
+<p>中国商业账户注册</p>
+<p>1访问 paypal.cn，点击"注册" → 选择"商业账户"</p>
+<p>2填写企业信息（需有营业执照）</p>
+<p>3上传营业执照、法人身份证</p>
+<p>4绑定中国大陆银行账户（银联卡）</p>
+<p>5完成邮箱验证，等待审核（3-7天）</p>
+<p><strong>❌ 限制：</strong>中国PayPal账户只能接收跨境付款，不能接收个人转账，提现强制转换为人民币。</p>
+<p>美国商业账户注册（推荐）</p>
+<p><strong>前提</strong>：需有美国公司（LLC/Corporation）、EIN、美国银行账户</p>
+<p>1访问 paypal.com → "Sign Up" → "Business Account"</p>
+<p>2选择业务类型，填写公司信息（名称、地址、URL、业务描述）</p>
+<p>3提供EIN，填写个人信息（需SSN后4位或ITIN）</p>
+<p>4绑定美国银行账户，完成两笔小额存款验证</p>
+<p><strong>⚠️ 2023年起美国PayPal要求ITIN：</strong>非美国居民需申请ITIN才能完成高级验证。</p>
+<p>💚 Creem注册教程</p>
+<p><strong>费用</strong>：$0</p>
+<p>📋 操作步骤</p>
+<p>1访问 creem.io，点击注册，创建账户（邮箱+密码）</p>
+<p>2创建第一个产品：设置名称、描述、价格、税务类别、订阅周期</p>
+<p>3进入"Balance" → "Payout Account"</p>
+<p>4填写个人信息：姓名（拼音格式，名字和姓氏之间加空格）</p>
+<p>5身份证明（中国身份证或护照均可）、税务居住国</p>
+<p>6提交账户审核，等待审核（部分用户报告8-10分钟即通过）</p>
+<p>7审核通过后获取支付链接或API Key</p>
+<p>📋 网站要求（审核必备）</p>
+<p>✅ 隐私政策页面</p>
+<p>✅ 服务条款页面</p>
+<p>✅ 可联系的客户支持邮箱</p>
+<p>✅ 清晰展示的产品定价</p>
+<p>❌ 不要使用虚假的Product Hunt徽章（会被拒）</p>
+<p><strong>⚠️ 提现注意：</strong>虽然Creem支持支付宝收款，但V2EX用户反馈"支付宝提现审核很难通过，建议办一张港卡（如ZA Bank）作为提现通道。"</p>
+<p>✦ ✦ ✦</p>
+<p>六 费用详解完整对比</p>
+<p>💰 基础费率对比</p>
+<p><strong>标准交易费</strong> · Stripe: 2.9%+$0.30 | PayPal: 3.49%+$0.49 | Creem: 3.9%+$0.40</p>
+<p><strong>国际卡费</strong> · Stripe/PayPal: +1.5% | Creem: 0%</p>
+<p><strong>货币转换费</strong> · Stripe: +1% | PayPal: 3-4% | Creem: 含在费率中</p>
+<p><strong>订阅交易费</strong> · Stripe: +0.7%/笔 | PayPal/Creem: 0%</p>
+<p><strong>Chargeback费</strong> · Stripe: $15 | PayPal: $20 | Creem: MoR承担</p>
+<p>📊 真实成本测算（月收款$10,000）</p>
+<p>💙 Stripe</p>
+<p>交易手续费：~$320 | 国际卡（50%）：+$75 | 订阅费：+$70 | 税务合规：+$100/月起</p>
+<p><strong>总成本：~$565</strong></p>
+<p>💛 PayPal</p>
+<p>交易手续费：~$400 | 国际卡（50%）：+$75 | 税务合规：+$100/月起</p>
+<p><strong>总成本：~$575</strong></p>
+<p>💚 Creem</p>
+<p>交易手续费：~$430 | 国际卡：$0 | 订阅费：$0 | 税务合规：$0（全包）</p>
+<p><strong>总成本：~$430</strong></p>
+<p>"When you factor in tax compliance, Creem's actual total cost may be lower."</p>
+<p>「关键洞察：虽然Creem基础费率看似更高，但考虑到0国际卡费+0订阅费+全包税务合规，对于全球销售的SaaS产品，Creem的实际总成本可能更低。」</p>
+<p>✦ ✦ ✦</p>
+<p>七 风控避坑指南（重点章节）</p>
+<p>🛡️ Stripe风控机制解析</p>
+<p>Stripe使用Radar机器学习系统进行风控，基于数十亿数据点实时评估每笔交易风险（0-100分）。</p>
+<p>❌ 常见被封原因</p>
+<p>🔴 <strong>极高风险</strong>：拒付率超过1%、销售禁止商品（成人内容、赌博、仿品）、KYC信息不符</p>
+<p>🟠 <strong>高风险</strong>：交易量突然暴涨（从$100/月突然到$10000/月）</p>
+<p>🟡 <strong>中风险</strong>：频繁修改银行账户、IP与业务不匹配（中国IP运营美国公司）</p>
+<p>✅ 养号策略（来自V2EX社区真实经验）</p>
+<p>1<strong>新账户不要一开始就大量收款</strong>——先通过Twitter Premium等可信来源收$100-200</p>
+<p>2<strong>保持稳定的登录习惯</strong>——同一台电脑、同一IP</p>
+<p>3<strong>开启Radar</strong>——dashboard.stripe.com/settings/radar启用</p>
+<p>4<strong>网站必须完善</strong>——About Us、Privacy Policy、Refund Policy、Contact页面缺一不可</p>
+<p>5<strong>逐步提升交易量</strong>——每周增长不超过50%</p>
+<p>⚠️ PayPal风控重灾区</p>
+<p>PayPal的风控以严格著称，尤其对新卖家和数字商品卖家。</p>
+<p>💀 21天资金持有规则</p>
+<p>新账户首次收款后资金冻结21天</p>
+<p><strong>可提前解冻条件</strong>：上传物流单号、买家确认收货、建立3个月良好记录</p>
+<p>💀 180天永久限制</p>
+<p><strong>触发条件</strong>：高争议率、AUP违规、欺诈嫌疑</p>
+<p><strong>后果</strong>：资金冻结180天，期满后可能被扣款清零</p>
+<p><strong>AUP违规</strong>：每次可扣款$2,500</p>
+<p>"自3月底以来PayPal风控趋严，已上市跨境大卖也被审核。180天冻结后资金被直接划走，涉及金额从数百到上千万美金不等。"</p>
+<p>——来自知无不言社区真实案例</p>
+<p>✅ PayPal避坑指南</p>
+<p>✦ <strong>新账号不要收大额款项</strong>——前3个月控制在$500/月以内</p>
+<p>✦ <strong>定期提现</strong>——不要让大额资金在账户过夜</p>
+<p>✦ <strong>发货后立即上传物流单号</strong>——可加快资金解冻</p>
+<p>✦ <strong>控制客诉率在1.5%以下</strong>——投诉过多必被封</p>
+<p>✦ <strong>被封第一时间联系客服，态度强硬</strong>——系统封停可申诉回来</p>
+<p>💚 Creem风控优势</p>
+<p>作为MoR平台，Creem的风控对卖家相对友好：</p>
+<p>✅ <strong>拒付责任</strong>：传统PSP卖家承担 → Creem承担</p>
+<p>✅ <strong>欺诈损失</strong>：传统PSP卖家承担 → Creem承担</p>
+<p>✅ <strong>争议处理</strong>：传统PSP卖家自行处理 → Creem处理</p>
+<p>✅ <strong>PCI合规</strong>：传统PSP卖家确保 → Creem负责</p>
+<p>✦ ✦ ✦</p>
+<p>八 税务合规指南</p>
+<p>🏛️ MoR vs 非MoR模式对比</p>
+<p><strong>税务责任</strong> · 非MoR: 卖家自行承担 | MoR: MoR承担</p>
+<p><strong>需在各国注册税务</strong> · 非MoR: ✅需要 | MoR: ❌不需要</p>
+<p><strong>自动计税</strong> · Stripe: 需Stripe Tax $0.50/笔 | PayPal: ❌ | Creem: ✅包含</p>
+<p><strong>聘请跨国会计师</strong> · 非MoR: 可能需要 | MoR: ❌不需要</p>
+<p><strong>3年3地区估算成本</strong> · 非MoR: $12,000+ | MoR: $0（含在费率中）</p>
+<p>⚠️ 需要关注的税务门槛</p>
+<p>✦ <strong>欧盟VAT</strong>：€10,000全境销售即需注册</p>
+<p>✦ <strong>美国Sales Tax</strong>：各州不同（Nexus规则）</p>
+<p>✦ <strong>澳大利亚GST</strong>：A$75,000/年</p>
+<p>✦ <strong>加拿大GST/HST</strong>：C$30,000/年</p>
+<p><strong>💡 推荐：</strong>如果你是独立开发者，没有财务团队，强烈建议使用MoR平台避免税务合规噩梦。</p>
+<p>✦ ✦ ✦</p>
+<p>九 优缺点分析</p>
+<p>💙 Stripe</p>
+<p>✅ 优点</p>
+<p>✦ 费率最低（2.9%+$0.30）</p>
+<p>✦ API文档业界标杆</p>
+<p>✦ 订阅管理功能最强</p>
+<p>✦ 支持100+支付方式</p>
+<p>✦ Radar智能风控</p>
+<p>❌ 缺点</p>
+<p>✦ 中国用户必须有海外公司</p>
+<p>✦ 税务合规需自行处理</p>
+<p>✦ 客服响应慢（非企业客户）</p>
+<p>✦ 新账户可能被风控</p>
+<p>✦ Atlas $500成本</p>
+<p>💛 PayPal</p>
+<p>✅ 优点</p>
+<p>✦ 全球4.34亿用户信任</p>
+<p>✦ 覆盖200个国家</p>
+<p>✦ 买家保护提升转化</p>
+<p>✦ 即时到账余额</p>
+<p>❌ 缺点</p>
+<p>✦ 21天/180天资金冻结风险</p>
+<p>✦ 费率高（3.49%+$0.49起）</p>
+<p>✦ 风控严格且不透明</p>
+<p>✦ 客诉处理偏向买家</p>
+<p>✦ 提现到国内流程复杂</p>
+<p>💚 Creem</p>
+<p>✅ 优点</p>
+<p>✦ 无需公司主体</p>
+<p>✦ 支付宝收款（需港卡提现）</p>
+<p>✦ 全包税务合规</p>
+<p>✦ 国际卡0附加费</p>
+<p>✦ MoR责任转移</p>
+<p>✦ 审核快（可能10分钟）</p>
+<p>❌ 缺点</p>
+<p>✦ 平台较新（2024年成立）</p>
+<p>✦ 账单显示Creem非自己品牌</p>
+<p>✦ 提现周期长（每月1/15日）</p>
+<p>✦ 只支持EUR/USD结算</p>
+<p>✦ 不支持实物商品</p>
+<p>✦ 支付宝提现审核困难</p>
+<p>✦ ✦ ✦</p>
+<p>十 竞品对比与最佳组合</p>
+<p>📊 完整多维度对比</p>
+<p><strong>Paddle</strong> · MoR模式 | 费率5%+$0.50 | 支持中国银行提现$15费用</p>
+<p><strong>LemonSqueezy</strong> · MoR模式 | 费率5%+$0.50 | 2023年停止中国银行提现</p>
+<p><strong>Gumroad</strong> · 数字产品销售 | 费率10%</p>
+<p><strong>Ko-fi</strong> · 打赏/会员 | 费率0%/5%</p>
+<p>🎯 中国开发者最佳组合</p>
+<p>📋 按阶段选择</p>
+<p><strong>MVP验证期</strong> · Creem + 港卡 → 零门槛，快速启动</p>
+<p><strong>月收&lt;$3000</strong> · Creem/Paddle + PayPal备用 → 平衡成本与覆盖</p>
+<p><strong>月收&gt;$3000</strong> · 美国公司 + Stripe + PayPal → 最低费率，最合规</p>
+<p><strong>规模化</strong> · Stripe + PayPal + 本地支付 → 全渠道覆盖</p>
+<p>✦ ✦ ✦</p>
+<p>十一 常见问题FAQ</p>
+<p>💙 Stripe相关</p>
+<p>Q1：中国护照能直接注册Stripe吗？</p>
+<p>A：不能。Stripe官方明确表示"全球没有国家支持中国大陆护照以个人身份注册"。必须通过香港公司或美国公司。</p>
+<p>Q2：Stripe Atlas值得吗？</p>
+<p>A：如果你计划长期出海，值得。$500一次性费用 + 每年约$550维护费，换来合规的美国公司、EIN、银行账户，以及$50,000+的合作伙伴福利（AWS、OpenAI等）。</p>
+<p>Q3：Stripe提现到国内银行最佳路径？</p>
+<p>A：Stripe → Mercury → Wise → 国内银行。或者Stripe → Payoneer → 国内银行（Payoneer提现费1.2%）。</p>
+<p>💛 PayPal相关</p>
+<p>Q4：如何避免PayPal 21天资金冻结？</p>
+<p>A：上传物流单号、让买家点击"确认收货"、保持3个月良好交易记录（无争议）。</p>
+<p>Q5：PayPal被封后资金怎么拿回来？</p>
+<p>A：180天后可申请提取余额。期间可尝试：联系客服申诉、向BBB投诉、联系当地消费者保护机构。</p>
+<p>💚 Creem相关</p>
+<p>Q6：Creem支付宝提现真的可行吗？</p>
+<p>A：理论上支持，但V2EX用户反馈"支付宝提现审核很难通过"。建议办一张港卡（如ZA Bank、汇丰等）作为提现通道。</p>
+<p>Q7：Creem适合什么类型的产品？</p>
+<p>A：数字商品、SaaS订阅、软件License、在线课程。不支持实物商品。</p>
+<p>Q8：Creem会不会跑路？</p>
+<p>A：2025年刚完成€180万融资，有Antler等知名VC背书。但作为新平台，建议不要将全部收入依赖单一渠道。</p>
+<p>🔄 通用问题</p>
+<p>Q9：应该同时接入几个支付平台？</p>
+<p>A：建议至少2个。主力（Stripe或Creem）+ 备用（PayPal）。避免单点故障。</p>
+<p>Q10：没有海外公司怎么收款？</p>
+<p>A：优先选择Creem（支持中国身份证）。其次考虑LemonSqueezy（但不支持中国银行提现）。</p>
+<p>✦ ✦ ✦</p>
+<p>十二 Checklist行动清单</p>
+<p>📋 注册前准备</p>
+<p>□ 确定业务类型（SaaS/数字产品/实物商品）</p>
+<p>□ 准备网站并完善以下页面：</p>
+<p>□ 隐私政策（Privacy Policy）</p>
+<p>□ 服务条款（Terms of Service）</p>
+<p>□ 退款政策（Refund Policy）</p>
+<p>□ 联系我们（Contact Us）</p>
+<p>□ 准备护照扫描件</p>
+<p>□ 准备一张国际信用卡（用于支付注册费）</p>
+<p>🎯 选择平台</p>
+<p>□ 评估月收入规模和预期增长</p>
+<p>□ 决定是否需要注册海外公司</p>
+<p>□ 选择主力支付平台（Stripe/Creem/PayPal）</p>
+<p>□ 规划备用支付渠道</p>
+<p>💙 Stripe路线（有海外公司）</p>
+<p>□ 注册美国/香港公司（或使用Stripe Atlas）</p>
+<p>□ 获取EIN/商业登记号</p>
+<p>□ 开设对应银行账户（Mercury/Payoneer）</p>
+<p>□ 注册Stripe账户</p>
+<p>□ 完成身份验证</p>
+<p>□ 开启Radar风控</p>
+<p>□ 测试沙盒环境</p>
+<p>□ 集成到产品</p>
+<p>💚 Creem路线（无海外公司）</p>
+<p>□ 注册Creem账户</p>
+<p>□ 创建产品和价格</p>
+<p>□ 提交账户审核</p>
+<p>□ 办理港卡（ZA Bank/汇丰等）用于提现</p>
+<p>□ 配置Webhook</p>
+<p>□ 测试支付流程</p>
+<p>□ 上线收款</p>
+<p>🔄 运营维护</p>
+<p>□ 定期提现，不积压大额资金</p>
+<p>□ 监控争议率（控制在1%以下）</p>
+<p>□ 保留所有交易凭证</p>
+<p>□ 及时响应客户问题</p>
+<p>□ 每月审查费率和成本</p>
+<p>✦ ✦ ✦</p>
+<p>🎯 结语</p>
+<p>支付平台的选择没有绝对的"最好"，只有"最适合"。对于刚起步的独立开发者，Creem的零门槛和全包税务是巨大优势；对于规模化的SaaS团队，Stripe的低费率和强大功能不可替代；而PayPal作为用户信任的象征，始终是值得接入的补充渠道。</p>
+<p>建议从Creem或Stripe二选一起步，配合PayPal作为备用，随着业务增长再逐步优化支付架构。祝你出海顺利！🚀</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Stripe官方文档 - stripe.com/docs</p>
+</li>
+<li>
+<p>PayPal开发者文档 - developer.paypal.com</p>
+</li>
+<li>
+<p>Creem官方文档 - docs.creem.io</p>
+</li>
+<li>
+<p>V2EX出海支付讨论</p>
+</li>
+<li>
+<p>知乎Stripe注册经验分享</p>
+</li>
+<li>
+<p>知无不言PayPal风控案例</p>
+</li>
+<li>
+<p>即刻App出海收款话题</p>
+</li>
+<li>
+<p>硬地骇客LemonSqueezy使用报告</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://stripe.com</p>
+</li>
+<li>
+<p>https://stripe.com/atlas</p>
+</li>
+<li>
+<p>https://stripe.com/docs</p>
+</li>
+<li>
+<p>https://paypal.com</p>
+</li>
+<li>
+<p>https://paypal.cn</p>
+</li>
+<li>
+<p>https://developer.paypal.com</p>
+</li>
+<li>
+<p>https://creem.io</p>
+</li>
+<li>
+<p>https://docs.creem.io</p>
+</li>
+<li>
+<p>https://paddle.com</p>
+</li>
+<li>
+<p>https://lemonsqueezy.com</p>
+</li>
+<li>
+<p>https://mercury.com</p>
+</li>
+<li>
+<p>https://wise.com</p>
+</li>
+<li>
+<p>https://payoneer.com</p>
+</li>
+<li>
+<p>https://v2ex.com (Stripe/PayPal讨论帖)</p>
+</li>
+<li>
+<p>https://book.hardhacker.com/appendix/lemonsqueezy</p>
+</li>
+</ol>
+<p><strong>⚠️ 免责声明：</strong>本文所有信息均来自公开互联网资源，仅供参考和学习使用。各平台政策、费率可能随时变化，请以官方最新信息为准。选择支付平台前请根据自身情况谨慎评估。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-26__published-1000002844-01__stripe-vs-paypal-vs-creemsaas" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 支付与收款</h2><a class="rel" href="s23-3-marketing-emails-that-print-money-from-dead-leads.html"><span>3 封从「死」线索中印钞的营销邮件</span><time>2026-12-30</time></a><a class="rel" href="s23-agentic-ai-the-killer-use-case-for-blockchain-and-crypto.html"><span>智能体 AI：区块链和加密的杀手级用例</span><time>2026-12-30</time></a><a class="rel" href="s23-fanvue-four-text-files-43-000-in-30-days-here-s-how-the-machine-works.html"><span>Fanvue + 四个文本文件 = 30 天 4.3 万，这台机器如何运转</span><time>2026-12-30</time></a><a class="rel" href="s23-i-rebuilt-my-arbitrage-bot-with-grok-bot-and-now-it-makes-12k-per-week-full-guide-code.html"><span>我用 Grok Bot 重建套利机器人，如今每周赚 1.2 万（完整指南+代码）</span><time>2026-12-30</time></a><a class="rel" href="s23-ih-indie-hackers.html"><span>IndieHackers：公开收入的访谈社区，被 Stripe 收购</span><time>2026-12-30</time></a><a class="rel" href="s23-polymarket-from-a-to-z-the-complete-beginner-s-guide-2026.html"><span>Polymarket 从 A 到 Z：完整新手入门指南（2026）</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247484969.html">← ads 设置目标，让机器更好的学习数据</a><a href="s23-2026-01-26__published-2650966189-01__onlyfanstim-stokely-80-60.html" style="text-align:right">OnlyFans创始人Tim Stokely:从银行家之子到成人内容帝国 80亿美元 【百位人物（60）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

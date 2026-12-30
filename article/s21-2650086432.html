@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>【哥飞SEO教程】Google Search Console 提示站点地图 Sitemap 无法抓取怎么办？ · 网站出海知识库</title>
+<meta name="description" content="当我们在 Google Search Console 里提交 Sitemap 时，正常情况下，能够提交成功，状态是“成功”。">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/misc.html">工具·心态·公告</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>【哥飞SEO教程】Google Search Console 提示站点地图 Sitemap 无法抓取怎么办？</h1>
+
+<div class="meta"><time>2025-07-22</time><span>·</span><a href="../topic/misc.html">工具·心态·公告</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：微信公众号「哥飞·养网站防老」 · 养网站防老</span><div class="badge" style="display:inline-block;margin-left:6px">公告/推广</div></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">GSC</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>当我们在 Google Search Console 里提交 Sitemap 时，正常情况下，能够提交成功，状态是“成功”。</p></div>
+<div class="box"><h2>要点</h2><ul><li>直接拿网页地址去提交了，而不是拿 Sitemap 地址去提交，那么修改成正确Sitemap地址即可；</li><li>Sitemap 地址无法访问，可能是 Sitemap 文件没有放在网页根目录下，而是放在了代码根目录下，这时候根据你代码框架要求设置即可；</li><li>Sitemap 文件格式错误，这个让AI帮你修复，或者找个模板重写就可以了；</li><li>GSC 上设置的域名与Sitemap网址的域名不一致，这个改成一致即可。还有种类似情况，你在GSC后台添加的是网址前缀，然后Sitemap网址却又有这个网址前缀不一致；</li><li>某些域名后缀Bug，如 cc 域名，目前比较多朋友提到即使 Sitemap 网址可访问，格式也正确，但就是提示无法抓取。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>当我们在 Google Search Console 里提交 Sitemap 时，正常情况下，能够提交成功，状态是“成功”。</p>
+<p>但是也有不少朋友遇到过，提示站点地图无效，或者无法抓取。</p>
+<p>哥飞总结了一下，大概有几种情况：</p>
+<ol>
+<li>
+<p>直接拿网页地址去提交了，而不是拿 Sitemap 地址去提交，那么修改成正确Sitemap地址即可；</p>
+</li>
+<li>
+<p>Sitemap 地址无法访问，可能是 Sitemap 文件没有放在网页根目录下，而是放在了代码根目录下，这时候根据你代码框架要求设置即可；</p>
+</li>
+<li>
+<p>Sitemap 文件格式错误，这个让AI帮你修复，或者找个模板重写就可以了；</p>
+</li>
+<li>
+<p>GSC 上设置的域名与Sitemap网址的域名不一致，这个改成一致即可。还有种类似情况，你在GSC后台添加的是网址前缀，然后Sitemap网址却又有这个网址前缀不一致；</p>
+</li>
+<li>
+<p>某些域名后缀Bug，如 cc 域名，目前比较多朋友提到即使 Sitemap 网址可访问，格式也正确，但就是提示无法抓取。</p>
+</li>
+</ol>
+<p>对于最后一种情况，又有社群里的朋友测试发现，不放在网站根目录，而是放在下级目录下就可以抓取到了，如可以放在 /sitemap/ ，目录下，完整地址是 域名/sitemap/sitemap.xml 下。</p>
+<p>今天的文章有点短，因为该讲的都讲完了，下次大家遇到了Sitemap无法抓取，就按照上面这几种情况去排查即可。</p>
+<p>下面我们拓展一点知识吧，其实除了 XML 格式的 Sitemap 外，还有 HTML 格式的 Sitemap 。</p>
+<p>两者的区别是，XML 的 Sitemap 只给搜索引擎爬虫看，而 HTML 格式的 Sitemap 既给爬虫看，又给人看。</p>
+<p>也就是 HTML 格式的 Sitemap 还承担了站点内部页面导航的作用。</p>
+<p>如上图，是 ebay.com 的 footer 截图，里边有一个 HTML 格式 Sitemap，网址是：</p>
+<p>https://pages.ebay.com/sitemap.html</p>
+<p>打开这个网址，长下面这样，Ebay 很明确说了，这是一个 Sitemap 页面。</p>
+<p>大家仔细看就会发现，HTML格式的Sitemap 跟 XML 格式的 Sitemap 还是有些不一样的，HTML 格式的 Sitemap 按照分类把所有重要页面都列出来了。</p>
+<p>而 XML 格式的 Sitemap 则没有层级关系，直接列出全部网址。</p>
+<p>当然，因为 Ebay 的网址实在是太多了，所以其实也分开放在了多个 XML 格式的 Sitemap 文件里，并且在 robots.txt 文件里一一列出来。</p>
+<p>|  |</p>
+<p>关于 HTML 格式和 XML 格式的 Sitemap 更详细讲解，哥飞推荐一篇文章给大家：</p>
+<p>https://www.sitecentre.com.au/blog/html-sitemap-vs-xml-sitemap</p>
+<p>好了，今天的文章就到这里了。</p>
+<p>微信搜索框，输入 361079 ，点击查找QQ号，就能加哥飞微信了。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&amp;mid=2650086432&amp;idx=1&amp;sn=d0d7cc75b19173cd42907d14204635e8&amp;chksm=bf3f2d1b8848a40d2aa88f31f892c589596572b3a49dda1444ceb21a2921bae3ec03c583d971#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 工具·心态·公告</h2><a class="rel" href="s23-7-bible-verses-that-taught-me-how-reality-actually-works.html"><span>教会我现实如何运作的 7 句圣经经文</span><time>2026-12-30</time></a><a class="rel" href="s23-99-of-mindset-x-is-slop-only-these-5-things-matter.html"><span>99% 的心态类 X 内容都是垃圾，只有这 5 件事重要</span><time>2026-12-30</time></a><a class="rel" href="s23-Screaming_Frog_SEO.html"><span>Screaming Frog：SEO工具的SEO策略深度拆解</span><time>2026-12-30</time></a><a class="rel" href="s23-agentic-ai-the-killer-use-case-for-blockchain-and-crypto.html"><span>智能体 AI：区块链和加密的杀手级用例</span><time>2026-12-30</time></a><a class="rel" href="s23-claude-for-research-grok-for-funnels-22k-m-info-beast-2.html"><span>Claude 做研究、Grok 做漏斗 = 月入 2.2 万的信息机器</span><time>2026-12-30</time></a><a class="rel" href="s23-claude-for-research-grok-for-funnels-22k-m-info-beast.html"><span>Claude 做研究、Grok 做漏斗：月入 2.2 万美元的信息产品工厂</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2025-07-22__published-1000002579-01__untitled.html">← 月入万刀，核心是流量而不是数量</a><a href="s23-2025-07-23__published-1000002580-01__3app.html" style="text-align:right">看这个高中生如何做到3个APP赚到五万美金。 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

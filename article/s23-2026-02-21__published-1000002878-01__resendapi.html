@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Resend邮件服务完全指南开发者的现代邮件API · 从零到一保姆级教程 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-21T00:04:14+08:00工具 / Tools变现 / Monetization原文链接 /…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Resend邮件服务完全指南开发者的现代邮件API · 从零到一保姆级教程</h1>
+
+<div class="meta"><time>2026-02-21</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">Cloudflare</span><span class="tag">域名</span><span class="tag">域名邮箱</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-21T00:04:14+08:00工具 / Tools变现 / Monetization原文链接 /…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Resend官方文档与定价页</li><li>React Email官方文档</li><li>Y Combinator创始人Paul Graham推荐</li><li>独立开发者社区使用反馈</li><li><a href="https://resend.com" target="_blank" rel="noopener noreferrer">https://resend.com</a></li><li><a href="https://resend.com/pricing" target="_blank" rel="noopener noreferrer">https://resend.com/pricing</a></li><li><a href="https://resend.com/docs" target="_blank" rel="noopener noreferrer">https://resend.com/docs</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-21T00:04:14+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/16FN42kkVzvEYUXabqd59Q">原文链接 / Source link</a></p>
+<p>📧 Resend邮件服务完全指南</p>
+<p>开发者的现代邮件API · 从零到一保姆级教程</p>
+<p>注册配置 · 费用预算 · 竞品对比 · 实战代码</p>
+<p>Resend被Y Combinator创始人Paul Graham称为"邮件界的Stripe"，这家成立于2023年的公司在15个月内就吸引了超过40万开发者用户。它的核心卖点很简单：让发送邮件这件事变得像调用一个API那样简单，同时支持用React组件来写邮件模板。</p>
+<p>✦ ✦ ✦</p>
+<p>⚡ TL;DR · 30秒速览</p>
+<p><strong>这是什么：</strong>专为开发者设计的现代邮件发送API服务，React Email的官方搭档</p>
+<p><strong>适合谁用：</strong>全栈开发者、独立开发者、SaaS创业团队、Next.js/React技术栈项目</p>
+<p><strong>核心价值：</strong>极简API设计 + React邮件模板 + 快速上手（5分钟发出第一封邮件）</p>
+<p><strong>免费额度：</strong>每月3,000封邮件（每日上限100封）</p>
+<p><strong>付费起步：</strong>Pro版 $20/月，包含50,000封邮件</p>
+<p><strong>上手难度：</strong>⭐⭐☆☆☆（非常简单，前端开发者友好）</p>
+<p><strong>💡 我的评价：</strong>如果你用React/Next.js技术栈，这是目前开发体验最好的邮件服务，没有之一</p>
+<p>✦ ✦ ✦</p>
+<p>📋 Cheatsheet · 速查表</p>
+<p><strong>官网</strong> · https://resend.com</p>
+<p><strong>定价页</strong> · https://resend.com/pricing</p>
+<p><strong>文档</strong> · https://resend.com/docs</p>
+<p><strong>React Email</strong> · https://react.email</p>
+<p><strong>支付方式</strong> · 信用卡</p>
+<p><strong>是否需翻墙</strong> · 通常不需要（中国大陆可直接访问）</p>
+<p><strong>中文支持</strong> · ❌ 无中文界面，文档全英文</p>
+<p><strong>替代方案</strong> · SendGrid、Postmark、Loops、AWS SES</p>
+<p><strong>推荐指数</strong> · ⭐⭐⭐⭐⭐（React/Next.js项目首选）</p>
+<p>✦ ✦ ✦</p>
+<p>一 这是什么：重新定义开发者邮件体验</p>
+<p>Resend是一个事务性邮件API服务，由Zeno Rocha和Bu Kinoshita于2023年创立，公司总部位于旧金山，是Y Combinator 2023冬季批次成员。</p>
+<p>"The email API for developers"</p>
+<p>「专为开发者打造的邮件API」—— 这是Resend的官方Slogan</p>
+<p>🎯 它解决的核心问题</p>
+<p>传统邮件服务（如SendGrid、Mailgun）的开发体验太糟糕了——API设计臃肿、文档混乱、Dashboard像上个世纪的产物。Resend的定位就是成为"邮件界的Stripe"，用现代化的API设计和开发者体验来重新定义邮件发送。</p>
+<p>🌟 最大差异化卖点</p>
+<p>与React Email的深度整合。React Email是Resend团队开源的邮件模板库，让你可以用React组件而非痛苦的HTML表格来编写邮件模板。这对React/Next.js开发者来说是巨大的生产力提升。</p>
+<p>📬 典型使用场景</p>
+<p>1用户注册欢迎邮件</p>
+<p>2密码重置邮件</p>
+<p>3订单确认邮件</p>
+<p>4通知类邮件等所有「事务性邮件」</p>
+<p><strong>💡 小提示：</strong>Resend也支持营销邮件（Broadcasts功能），但核心优势还是在事务性邮件API。</p>
+<p>✦ ✦ ✦</p>
+<p>二 为什么要用它：告别邮件开发噩梦</p>
+<p>😰 开发者的痛点</p>
+<p>如果你曾经用过SendGrid或AWS SES，你一定体验过这些痛苦：</p>
+<p>❌ 文档像迷宫 · 找一个简单的发送邮件示例要翻好几页</p>
+<p>❌ 邮件模板是噩梦 · 写HTML邮件要&lt;table&gt;布局，像回到了2005年</p>
+<p>❌ 调试困难 · 邮件发出去了吗？被退信了吗？找日志要点很多地方</p>
+<p>❌ 入门门槛高 · AWS SES需要申请生产权限，SendGrid要审核</p>
+<p>✅ Resend的解决方案</p>
+<p><strong>⚡ 5分钟上手</strong><br />
+注册→验证域名→拿到API Key→发送第一封邮件，整个流程可以在5分钟内完成。无需像AWS SES那样申请生产权限等待审批。</p>
+<p><strong>⚛️ React组件写模板</strong><br />
+告别&lt;table&gt;地狱，直接用React组件 + Tailwind CSS写邮件模板，支持热更新预览。</p>
+<p><strong>📊 清爽的Dashboard</strong><br />
+一眼就能看到发送状态、打开率、退信率，所有日志都有详细的请求/响应记录。</p>
+<p><strong>🔒 类型安全</strong><br />
+官方SDK完全支持TypeScript，API参数有完整的类型提示。</p>
+<p>🎯 什么时候该用Resend？</p>
+<p>✅ 适合</p>
+<p>✦ 个人项目、独立开发</p>
+<p>✦ SaaS产品的事务性邮件</p>
+<p>✦ React/Next.js技术栈</p>
+<p>✦ 注重开发体验</p>
+<p>❌ 不太适合</p>
+<p>✦ 需要复杂营销自动化（推荐用Loops）</p>
+<p>✦ 超大规模发送（&gt;100万/月，考虑AWS SES）</p>
+<p>✦ 需要中文界面和本地化支持</p>
+<p>✦ 预算极其有限（免费额度只有3000封/月）</p>
+<p>✦ ✦ ✦</p>
+<p>三 保姆级注册教程（How-账号篇）</p>
+<p>Step 1：注册账号</p>
+<p>1打开 https://resend.com/signup</p>
+<p>2输入你的邮箱地址</p>
+<p>3设置密码（建议使用强密码）</p>
+<p>4点击注册，然后去邮箱收验证邮件</p>
+<p>5点击验证链接，完成邮箱验证</p>
+<p>6成功进入Dashboard</p>
+<p><strong>⚠️ 坑点提醒：</strong>如果长时间收不到验证邮件，检查垃圾邮件文件夹，或尝试用Gmail邮箱注册。</p>
+<p>Step 2：添加发送域名</p>
+<p>❓ 为什么需要域名？</p>
+<p>Resend的免费测试只允许给自己的注册邮箱发送。要给其他人发邮件，必须验证你拥有一个域名。</p>
+<p>1在左侧边栏点击 <strong>Domains</strong></p>
+<p>2点击 <strong>+ Add Domain</strong> 按钮</p>
+<p>3输入你的域名（强烈建议使用子域名，如 mail.yourdomain.com）</p>
+<p>4选择发送区域（默认North America，如果用户主要在亚洲可选Asia Pacific）</p>
+<p>5点击 <strong>Add Domain</strong></p>
+<p><strong>💡 为什么用子域名？</strong> 如果主域名以后出现发信问题（如被标记垃圾邮件），不会影响你主域名的邮件信誉。这是业界最佳实践。</p>
+<p>Step 3：配置DNS记录（关键步骤）</p>
+<p>添加域名后，Resend会显示需要配置的DNS记录。你需要去你的域名DNS管理处（如Cloudflare、阿里云DNS、腾讯云DNSPod）添加这些记录。</p>
+<p>📋 需要添加的记录类型</p>
+<p><strong>MX记录</strong> · 接收退信反馈，用于处理bounce和complaint</p>
+<p><strong>TXT记录（SPF）</strong> · 发送权限验证，声明哪些IP可以代表你的域名发邮件</p>
+<p><strong>TXT/CNAME记录（DKIM）</strong> · 邮件签名，防止邮件被篡改，提高送达率</p>
+<p><strong>TXT记录（DMARC）</strong> · 可选但推荐，进一步提升邮件信誉</p>
+<p>🚨 重要坑点</p>
+<p><strong>DNS生效时间：</strong>通常几分钟到几小时，最长可能需要24-48小时</p>
+<p><strong>72小时验证窗口：</strong>如果72小时内DNS记录没被检测到，验证会失败</p>
+<p><strong>Cloudflare用户福利：</strong>Resend支持一键配置Cloudflare，点击"Sign in to Cloudflare"可自动添加记录</p>
+<p><strong>记录值复制要完整：</strong>特别是DKIM的值很长，确保完整复制</p>
+<p><strong>部分DNS服务商要加点：</strong>某些服务商（如Gandi）要求记录名末尾加.</p>
+<p><strong>✅ 验证失败怎么办？</strong> 使用Resend官方工具 https://dns.email 检查你的DNS记录是否正确配置。</p>
+<p>Step 4：生成API Key</p>
+<p>1在左侧边栏点击 <strong>API Keys</strong></p>
+<p>2点击 <strong>Create API Key</strong></p>
+<p>3输入名称（如"Production"或"my-nextjs-app"）</p>
+<p>4选择权限：<strong>Full access</strong>（完全权限）或 Sending access（仅发送权限，<strong>推荐用于应用代码</strong>）</p>
+<p>5可选：限制Key只能用于特定域名</p>
+<p>6点击 <strong>Add</strong></p>
+<p><strong>🚨 超级重要：</strong>API Key只会显示一次！立即复制保存到安全的地方（如密码管理器或.env文件）。</p>
+<p>API Key格式：<code>re_</code>开头，例如 re_123abc456def...</p>
+<p>Step 5：发送测试邮件</p>
+<p>域名验证成功后，可以发送测试邮件验证配置：</p>
+<p>curl -X POST 'https://api.resend.com/emails' \<br />
+-H 'Authorization: Bearer re_YOUR_API_KEY' \<br />
+-H 'Content-Type: application/json' \<br />
+-d '{"from":"hello@mail.yourdomain.com","to":"your@email.com","subject":"测试邮件","html":"&lt;p&gt;恭喜！Resend配置成功🎉&lt;/p&gt;"}'</p>
+<p><strong>✅ 成功标志：</strong>如果返回一个包含 <code>id</code> 的JSON，说明配置成功！</p>
+<p>✦ ✦ ✦</p>
+<p>四 核心功能实操（How-使用篇）</p>
+<p>⚡ 功能一：通过API发送邮件</p>
+<p><strong>使用场景：</strong>程序触发的事务性邮件，如注册确认、密码重置、订单通知等。</p>
+<p>📦 Node.js SDK安装</p>
+<p>npm install resend</p>
+<h1>或</h1>
+<p>pnpm add resend</p>
+<p>📝 基础发送示例</p>
+<p>import { Resend } from 'resend';</p>
+<p>const resend = new Resend(process.env.RESEND_API_KEY);</p>
+<p>const { data, error } = await resend.emails.send({<br />
+from: 'Your App &lt;hello@mail.yourdomain.com&gt;',<br />
+to: 'user@example.com',<br />
+subject: '欢迎加入！',<br />
+html: '&lt;h1&gt;你好！&lt;/h1&gt;&lt;p&gt;感谢注册。&lt;/p&gt;',<br />
+});</p>
+<p>💡 进阶技巧</p>
+<p>✦ 使用 <code>tags</code> 参数添加自定义标签，方便后续在Dashboard筛选和追踪</p>
+<p>✦ 同时设置 <code>html</code> 和 <code>text</code>，确保纯文本邮件客户端也能正常显示</p>
+<p>✦ 使用测试邮箱 <code>delivered@resend.dev</code> 和 <code>bounced@resend.dev</code> 来测试不同场景</p>
+<p>✦ 支持定时发送（最多提前72小时），使用 <code>scheduled_at</code> 参数</p>
+<p>⚛️ 功能二：React Email模板</p>
+<p><strong>使用场景：</strong>需要精美设计、复杂布局的邮件，如营销邮件、周报、产品更新等。</p>
+<p>❓ 为什么选择React Email？</p>
+<p>传统邮件模板要用大量 <code>&lt;table&gt;</code> 嵌套来实现布局（因为邮件客户端不支持现代CSS），这让邮件开发变成噩梦。React Email封装了这些复杂性，让你用正常的React组件来写邮件。</p>
+<p>📦 安装</p>
+<p>npm install react-email @react-email/components -E</p>
+<p>🔥 核心特性</p>
+<p>✦ 支持 Tailwind CSS 直接使用类名</p>
+<p>✦ 本地热更新预览（npm run email）</p>
+<p>✦ 完整 TypeScript 类型支持</p>
+<p>✦ 经过主流邮件客户端（Gmail、Outlook、Apple Mail）兼容性测试</p>
+<p>🔔 功能三：Webhook配置</p>
+<p><strong>使用场景：</strong>实时追踪邮件状态，如用户打开邮件时更新数据库，邮件退信时自动清理无效地址。</p>
+<p>📋 支持的Webhook事件</p>
+<p><strong>email.sent</strong> · API请求成功，邮件开始发送</p>
+<p><strong>email.delivered</strong> · 邮件成功送达收件方服务器</p>
+<p><strong>email.opened</strong> · 收件人打开了邮件</p>
+<p><strong>email.clicked</strong> · 收件人点击了邮件中的链接</p>
+<p><strong>email.bounced</strong> · 邮件被退信（地址无效等）</p>
+<p><strong>email.complained</strong> · 收件人标记为垃圾邮件</p>
+<p>🚀 功能四：Next.js完整集成</p>
+<p>📝 Server Actions示例（Next.js 14+推荐）</p>
+<p>'use server'</p>
+<p>import { Resend } from 'resend';<br />
+const resend = new Resend(process.env.RESEND_API_KEY);</p>
+<p>export async function sendEmail(formData: FormData) {<br />
+const { error } = await resend.emails.send({<br />
+from: 'App &lt;noreply@mail.yourdomain.com&gt;',<br />
+to: formData.get('email') as string,<br />
+subject: '欢迎加入！',<br />
+html: '&lt;p&gt;感谢注册&lt;/p&gt;',<br />
+});<br />
+return { success: !error };<br />
+}</p>
+<p><strong>📋 环境变量配置（.env.local）</strong></p>
+<p>RESEND_API_KEY=re_xxxxxxxxxxxxxxxx<br />
+RESEND_WEBHOOK_SECRET=whsec_xxxxxxxx</p>
+<p>✦ ✦ ✦</p>
+<p>五 费用详解：如何花最少的钱办最多的事</p>
+<p>💰 事务性邮件定价</p>
+<p>Free<strong>$0</strong> · 3,000封/月（每日100封） · 1个域名 · 数据保留1天</p>
+<p>Pro<strong>$20/月</strong> · 50,000封/月 · 10个域名 · 数据保留3天</p>
+<p>Scale<strong>$90/月</strong> · 100,000封/月 · 1,000个域名 · 数据保留7天 · Slack支持</p>
+<p>Enterprise<strong>定制</strong> · 定制配额 · 不限域名 · 定制数据保留 · 优先支持</p>
+<p><strong>⚠️ Free版限制：</strong>每日最多发送100封，适合开发测试，不适合生产环境。</p>
+<p>📈 超额计费（Pay-As-You-Go）</p>
+<p>✦ <strong>超额费率：</strong>$0.90 / 每1000封</p>
+<p>✦ <strong>需手动开启：</strong>Settings → Transactional Overages</p>
+<p>✦ <strong>按1000封一档计费：</strong>发1001封算2000封的钱</p>
+<p><strong>示例：</strong>Pro套餐（$20，50,000封）+ 超额15,000封 = $20 + $13.50 = $33.50</p>
+<p>💡 省钱技巧</p>
+<p>1<strong>从Free开始：</strong>开发阶段完全够用，每月3000封免费</p>
+<p>2<strong>YC创业公司福利：</strong>YC当期batch可获得$25,000信用额度</p>
+<p>3<strong>控制发送量：</strong>设置发送提醒（80%、100%配额时告警）</p>
+<p>4<strong>不要开启不必要的追踪：</strong>打开/点击追踪会增加请求量</p>
+<p>5<strong>批量发送：</strong>使用batch API减少请求次数</p>
+<p>🎯 不同阶段建议</p>
+<p><strong>个人项目/MVP</strong> · Free · $0</p>
+<p><strong>早期创业（用户&lt;1000）</strong> · Pro · $20</p>
+<p><strong>成长期（用户1000-10000）</strong> · Scale · $90</p>
+<p><strong>规模化（用户&gt;10000）</strong> · Enterprise · 协商</p>
+<p>✦ ✦ ✦</p>
+<p>六 优缺点分析：真实用户怎么说</p>
+<p>✅ 优点</p>
+<p><strong>1. 开发体验顶级（DX）</strong><br />
+这是用户提到最多的优点。API设计简洁，文档清晰，SDK类型完善。有用户评价："用过Mailgun、SendGrid、Mandrill，没有一个能提供Resend这样的开发体验。"</p>
+<p><strong>2. React Email改变游戏规则</strong><br />
+用React组件写邮件模板，告别&lt;table&gt;嵌套地狱。支持Tailwind CSS、热更新预览、TypeScript类型提示。</p>
+<p><strong>3. 上手速度快</strong><br />
+从注册到发出第一封邮件可以在5分钟内完成。无需像AWS SES那样申请生产权限等待审批。</p>
+<p><strong>4. Dashboard简洁直观</strong><br />
+一眼就能看到发送状态、打开率、退信率，所有日志都有详细的请求/响应记录。</p>
+<p><strong>5. 多区域发送</strong><br />
+支持从北美、南美、欧洲、亚太区域发送，降低延迟。</p>
+<p>❌ 缺点</p>
+<p><strong>1. 数据保留时间短</strong><br />
+Free版只保留1天日志，Pro版3天，要7天以上需要Scale（$90/月）。这是很多用户抱怨的点。</p>
+<p><strong>2. 偶发稳定性问题</strong><br />
+2025年11月有过几次服务中断，包括域名验证故障、邮件发送延迟等。作为较新的服务，稳定性仍在完善中。</p>
+<p><strong>3. 技术支持响应参差不齐</strong><br />
+有用户反馈账号被暂停后超过24小时没有得到支持回复。但也有用户表示支持响应很快，体验因人而异。</p>
+<p><strong>4. 成立时间短，经验积累有限</strong><br />
+2023年成立，相比SendGrid、Postmark等老牌服务，缺乏长期运营的track record。</p>
+<p><strong>5. 营销自动化功能弱</strong><br />
+核心是事务性邮件，如果需要复杂的drip campaign、自动化序列，需要配合其他工具。</p>
+<p><strong>6. 无中文支持</strong><br />
+界面和文档全英文，对英文不太好的开发者有一定门槛。</p>
+<p>✦ ✦ ✦</p>
+<p>七 竞品对比：9款邮件服务全面PK</p>
+<p><strong>Resend</strong> · 事务性邮件API · 免费3,000/月 · $20起 · ⭐⭐⭐⭐⭐ · React/Next.js开发者首选</p>
+<p><strong>SendGrid</strong> · 全能型 · 免费100/天 · $19.95起 · ⭐⭐⭐⭐ · 企业级大规模发送</p>
+<p><strong>Postmark</strong> · 事务性邮件 · 测试100/月 · $15起 · ⭐⭐⭐⭐⭐ · 对送达速度要求极高</p>
+<p><strong>Loops</strong> · SaaS产品邮件 · 免费4,000/月 · $49起 · ⭐⭐⭐⭐ · SaaS生命周期邮件</p>
+<p><strong>ConvertKit</strong> · 创作者营销 · 免费10,000订阅者 · $39起 · ⭐⭐⭐ · 博主、课程卖家</p>
+<p><strong>Beehiiv</strong> · Newsletter · 免费2,500订阅者 · $43起 · ⭐⭐⭐ · Newsletter创业者</p>
+<p><strong>Substack</strong> · 付费订阅 · 免费（直到变现） · 收入10% · ⭐⭐ · 独立写作者</p>
+<p><strong>Buttondown</strong> · 极简Newsletter · 免费100订阅者 · $9起 · ⭐⭐⭐⭐ · 极简主义开发者</p>
+<p>📊 选择建议</p>
+<p><strong>选Resend：</strong>React/Next.js开发者，需要发送事务性邮件，追求极致开发体验</p>
+<p><strong>选SendGrid：</strong>需要同时处理大量事务性邮件和营销邮件，或需要多渠道（SMS、WhatsApp）支持</p>
+<p><strong>选Postmark：</strong>对邮件送达速度有极高要求（如密码重置邮件需要秒到），或需要更长的数据保留期</p>
+<p><strong>选Loops：</strong>做SaaS产品，需要统一管理产品邮件、营销邮件、事务性邮件</p>
+<p>✦ ✦ ✦</p>
+<p>八 常见问题FAQ</p>
+<p>Q1：免费版能用于生产环境吗？</p>
+<p>技术上可以，但不推荐。免费版每日限制100封，数据只保留1天，无法调试历史问题。建议开发测试用免费版，上线后切换到Pro（$20/月）。</p>
+<p>Q2：邮件进垃圾箱怎么办？</p>
+<p>✦ 确保DKIM、SPF、DMARC全部正确配置</p>
+<p>✦ 避免使用垃圾邮件敏感词（如"免费"、"赚钱"）</p>
+<p>✦ 发送量大时考虑使用独立IP（Scale套餐）</p>
+<p>✦ 确保from地址使用已验证的域名</p>
+<p>Q3：可以发送营销邮件吗？</p>
+<p>可以。Resend有Broadcasts功能支持营销邮件，但这不是它的核心优势。如果你主要发营销邮件，考虑Loops或ConvertKit。</p>
+<p>Q4：支持中文邮件内容吗？</p>
+<p>完全支持。邮件内容可以是任何语言，只是Resend的Dashboard和文档是英文的。</p>
+<p>Q5：忘记复制API Key怎么办？</p>
+<p>API Key只显示一次，无法找回。需要删除旧Key，重新创建一个新的。</p>
+<p>Q6：中国大陆能正常使用吗？</p>
+<p>Resend.com通常可以直接访问，API调用api.resend.com一般也没问题。但网络情况可能有变化，建议实际测试。</p>
+<p>Q7：和AWS SES比，为什么选Resend？</p>
+<p>AWS SES价格更便宜（$0.10/1000封），但开发体验很差，需要申请生产权限，没有好用的Dashboard。Resend是"用钱买时间"——贵一点但省心很多。</p>
+<p>✦ ✦ ✦</p>
+<p>✓ Checklist · 行动清单</p>
+<p>📝 注册配置阶段</p>
+<p>☐ 访问 resend.com/signup 注册账号</p>
+<p>☐ 完成邮箱验证</p>
+<p>☐ 添加发送域名（建议使用子域名如 mail.yourdomain.com）</p>
+<p>☐ 在DNS服务商添加MX、SPF、DKIM记录</p>
+<p>☐ 使用 dns.email 验证DNS配置正确</p>
+<p>☐ 等待域名验证通过（最长48小时）</p>
+<p>☐ 创建API Key（选择Sending access权限）</p>
+<p>☐ 将API Key保存到 .env 文件</p>
+<p>☐ 将 .env 添加到 .gitignore</p>
+<p>💻 开发集成阶段</p>
+<p>☐ 安装SDK：npm install resend</p>
+<p>☐ 安装React Email（可选）：npm install react-email @react-email/components</p>
+<p>☐ 创建邮件模板组件</p>
+<p>☐ 设置本地预览脚本</p>
+<p>☐ 使用测试邮箱 delivered@resend.dev 测试发送</p>
+<p>☐ 配置Webhook接收邮件事件</p>
+<p>☐ 实现Webhook签名验证</p>
+<p>🚀 上线前检查</p>
+<p>☐ 确认使用生产域名（非测试域名）</p>
+<p>☐ 确认API Key权限最小化</p>
+<p>☐ 设置发送配额告警</p>
+<p>☐ 测试真实邮件送达情况</p>
+<p>☐ 检查邮件在Gmail、Outlook、QQ邮箱的显示效果</p>
+<p>✦ ✦ ✦</p>
+<p>📚 延伸阅读</p>
+<p>🔗 官方资源</p>
+<p>✦ Resend官网：https://resend.com</p>
+<p>✦ API文档：https://resend.com/docs/api-reference</p>
+<p>✦ React Email文档：https://react.email/docs</p>
+<p>✦ Next.js集成指南：https://resend.com/docs/send-with-nextjs</p>
+<p>✦ DNS检测工具：https://dns.email</p>
+<p>✦ 服务状态页：https://resend-status.com</p>
+<p>💡 相关教程</p>
+<p>✦ Resend GitHub：https://github.com/resend</p>
+<p>✦ React Email GitHub：https://github.com/resend/react-email</p>
+<p>✦ Resend + Next.js示例项目：https://github.com/resend/resend-next-server-actions-example</p>
+<p>🔄 竞品官网</p>
+<p>✦ SendGrid：https://sendgrid.com</p>
+<p>✦ Postmark：https://postmarkapp.com</p>
+<p>✦ Loops：https://loops.so</p>
+<p>✦ ConvertKit：https://convertkit.com</p>
+<p>✦ Beehiiv：https://beehiiv.com</p>
+<p>🎯 结语</p>
+<p>Resend代表了邮件服务的新一代演进——专注开发者体验，用现代化的API设计和React Email这样的创新工具，把发邮件这件"本该简单"的事情真正变得简单。如果你是React/Next.js技术栈的开发者，需要在项目中集成邮件发送功能，Resend几乎是目前最好的选择。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Resend官方文档与定价页</p>
+</li>
+<li>
+<p>React Email官方文档</p>
+</li>
+<li>
+<p>Y Combinator创始人Paul Graham推荐</p>
+</li>
+<li>
+<p>独立开发者社区使用反馈</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://resend.com</p>
+</li>
+<li>
+<p>https://resend.com/pricing</p>
+</li>
+<li>
+<p>https://resend.com/docs</p>
+</li>
+<li>
+<p>https://react.email</p>
+</li>
+<li>
+<p>https://react.email/docs</p>
+</li>
+<li>
+<p>https://dns.email</p>
+</li>
+<li>
+<p>https://resend-status.com</p>
+</li>
+<li>
+<p>https://github.com/resend</p>
+</li>
+<li>
+<p>https://github.com/resend/react-email</p>
+</li>
+<li>
+<p>https://sendgrid.com</p>
+</li>
+<li>
+<p>https://postmarkapp.com</p>
+</li>
+<li>
+<p>https://loops.so</p>
+</li>
+<li>
+<p>https://convertkit.com</p>
+</li>
+<li>
+<p>https://beehiiv.com</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-21__published-1000002878-01__resendapi" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-20__published-2650966393-01__guillermo-rauch-next-js-vercel-ceo-93-73.html">← 高中辍学的Guillermo Rauch：Next.js 创造者 · Vercel CEO · 93亿美元【百位人物（73）】</a><a href="s23-2026-02-21__published-2650966394-01__wordpressmatt-mullenweg-75-68.html" style="text-align:right">WordPress创始人Matt Mullenweg（马特·穆伦维格）75亿美元【百位人物（68）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

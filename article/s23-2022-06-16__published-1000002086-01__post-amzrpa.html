@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>壹，店铺批量自动发POST | AMZ与RPA · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-06-16T23:14:15+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>壹，店铺批量自动发POST | AMZ与RPA</h1>
+
+<div class="meta"><time>2022-06-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-06-16T23:14:15+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-06-16T23:14:15+0…</li><li>详细到每一个步骤和截图。</li><li>未分类 / Other原文链接 / Source link</li><li>本来今天打算写跨境物流费十年来的变化，因为我在个群里看到相关讨论，也有个网站打算好好研究下。</li><li>不过事实上我一直在鼓捣RPA自动发AMZON POST的事情，首先是获取大量图片，其次是把上传帖子的流程捋顺，最后是不断测试看程序可优化的点。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2022-06-16T23:14:15+08:00</p>
+<p>详细到每一个步骤和截图。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/kPKcWIsSYH54EOxvj1mgtA">原文链接 / Source link</a></p>
+<p>本来今天打算写跨境物流费十年来的变化，因为我在个群里看到相关讨论，也有个网站打算好好研究下。</p>
+<p>不过事实上我一直在鼓捣RPA自动发AMZON POST的事情，首先是获取大量图片，其次是把上传帖子的流程捋顺，最后是不断测试看程序可优化的点。</p>
+<p>我之前发了一篇视频号自动批量发布的RPA程序，后面就有程序员开发出了自动定时发布的软件。</p>
+<p>几年前刚毕业还在深圳的时候，我是用按键精灵，批量自动发布售后邮件，当时几千封发送的单调动作，真是让人觉得生无可恋。</p>
+<p>后来我在生财，看到阿愚呱呱从发现RPA可以自动化微信号加入，到全职投入去搭建团队做培训，那是两年之内的事情了。</p>
+<p>为什么我比较热衷这类技术呢，一部分原因可能是我属于理工男，另一部分是我确实不懂代码，但见识到了那些程序员，依靠软件批量生产视频，完全自动化躺赚的威力。</p>
+<p>君子性非异也，善假于物也。</p>
+<p>代码，软件，程序本质上是杠杆，不仅解放你的双手，还能复制你的时间。</p>
+<p>我在写文章的此刻，已经整理好两个店铺的流程，程序在自动化批量发布POST了。</p>
+<p>本文是完全教程，考虑到发布后可能引起行业内卷，我就把价格设置得高点，因为如果你不懂RPA，那大概率要花费挺多时间研究，所以不建议来看也可能看不懂。</p>
+<p>如果你真的买了，有需要可以找我来协助配置。</p>
+<p>一，引言</p>
+<p>今天在拓跋勇群里，勇哥向我确认了，他差不多两三分钟发个帖子，由此我就安心大批量发布了，本来还打算等发完的帖子看情况。</p>
+<p>现在广告的付费流量那么昂贵，POST是完全免费且小众的一个工具。</p>
+<p>我们作为商家，站内可做的动作真心不多，早期评论人已经关闭，免费赠送样品早就没了，AMZ VINE又那么昂贵，来领取的人还少，于是太多人在广告投放上烧钱。</p>
+<p>其实我觉得亚马逊完全可以开放视频发布功能给到商家，你看淘宝和拼多多都被抖快比得改版，估计AMZ早晚被TIKTOK取代。</p>
+<p>二，基础</p>
+<p>AMZON POST是去年亚马逊推出的一项测试计划，仅适用于在美国市场中拥有活跃店面的品牌注册卖家。</p>
+<p>目前是免费的，但需要完成店铺创建并上传链接的条件。</p>
+<p>我很早就听说过，有人通过大量上传产品相关的图片，以此获取非常多的亚马逊站内免费流量。</p>
+<p>但我一直都还没试过，一来是上班时公司没重视，店铺都没创建，也没产品素材；二来搭建团队的时候，碍于整体成本和时间精力，顾不上那边去。</p>
+<p>现在我则有比较多的时间，也达到了基础认知，通过一些方法能够比较快速地完成大量的帖子发布。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2022/06/2022-06-16__published-1000002086-01__post-amzrpa" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2022-06-15__published-1000002085-01__untitled.html">← 三点随想</a><a href="s23-2022-06-17__published-1000002087-01__untitled.html" style="text-align:right">推荐个网站 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

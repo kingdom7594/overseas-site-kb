@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🦞 帮人代安装clawdbot，3天赚17000美元 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-01T00:18:50+08:00AI / AI变现 / Monetization工具 / Tool…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🦞 帮人代安装clawdbot，3天赚17000美元</h1>
+
+<div class="meta"><time>2026-02-01</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/cases.html">案例与复盘</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-01T00:18:50+08:00AI / AI变现 / Monetization工具 / Tool…</p></div>
+<div class="box"><h2>要点</h2><ul><li>首先安装 Node.js v18+，配置 PATH 环境变量</li><li>克隆仓库，运行 npm install --legacy-peer-deps</li><li>配置 MCP server，设置 stdio transport...</li><li>修改 claude_desktop_config.json...</li><li>Ira Bodnar (@irabukht) 原始帖子</li><li>Clawdbot/Moltbot 官方 GitHub 仓库</li><li>Model Context Protocol 官方文档</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-01T00:18:50+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/b4ylluoEZ--k4VLQsjzkcg">原文链接 / Source link</a></p>
+<p>🦞 3天赚17000美元</p>
+<p>帮人敲一行 npm install 的疯狂生意</p>
+<p>当技术人还在纠结代码优雅，她已经用"代装服务"收割了121个客户</p>
+<p>独立开发者赚钱新思路 · 把技术门槛变成印钞机</p>
+<p>2026年1月，一个叫 Ira Bodnar 的女生在社交媒体上发了一篇帖子，标题是："How we made $17K in 3 days setting up Clawdbot for people who don't know what MCP is"（我们如何在3天内赚了17000美元，就靠帮不懂MCP的人装Clawdbot）。</p>
+<p>这篇帖子瞬间引爆了独立开发者圈子。</p>
+<p>因为她做的事情简单到令人发指：收119美元，帮人敲一行 npm install。</p>
+<p>💰 3天战绩一览</p>
+<p><strong>广告支出：</strong>$9,900</p>
+<p><strong>总收入：</strong>~$17,000</p>
+<p><strong>客户数量：</strong>121人</p>
+<p><strong>ROAS：</strong>1.7x（广告回报率）</p>
+<p>✦ ✦ ✦</p>
+<p>一 故事背景：Clawdbot 是什么？</p>
+<p>先来科普一下主角——Clawdbot（龙虾机器人🦞）。</p>
+<p>这是2026年初最火爆的开源项目之一，由 PSPDFKit 创始人 Peter Steinberger 开发。简单说，它是一个自托管的 AI 私人助理，可以：</p>
+<p>1连接你的 WhatsApp、Telegram、Discord、微信</p>
+<p>2帮你管理邮件、日历、智能家居</p>
+<p>3执行终端命令、写代码、自动化任务</p>
+<p>4拥有持久记忆，不会像 ChatGPT 那样"失忆"</p>
+<p>它被称为"24小时在线的贾维斯"，是很多极客梦寐以求的私人AI管家。</p>
+<p>"Clawdbot is essentially a 'Claude with hands' — an AI that doesn't just chat but actually does things."</p>
+<p>「Clawdbot 本质上是'长了手的 Claude'——一个不只是聊天、而是真正能干活的 AI。」</p>
+<p>问题来了：这玩意儿开源免费，但安装需要：</p>
+<p>🤯 技术门槛清单</p>
+<p>✦ 了解什么是 <code>npm</code>（Node.js 包管理器）</p>
+<p>✦ 知道什么是 <code>CLI</code>（命令行界面）</p>
+<p>✦ 理解 <code>MCP</code>（Model Context Protocol，模型上下文协议）</p>
+<p>✦ 会配置服务器、API 密钥、环境变量</p>
+<p>对程序员来说，这些都是基础操作。</p>
+<p>但对97%的普通人来说？这些词简直像外星语言。</p>
+<p>✦ ✦ ✦</p>
+<p>二 Ira 的洞察：把技术恐惧变成生意</p>
+<p>💡 她是怎么发现这个机会的？</p>
+<p>Ira Bodnar 自己承认：</p>
+<p>"I wasn't technical for a very long time. Words like CLI and MCP scared me. 97% of people feel the same."</p>
+<p>「我很长一段时间都不懂技术。CLI、MCP 这些词让我害怕。97%的人都有同样的感受。」</p>
+<p>但与此同时，Clawdbot 在社交媒体上疯狂刷屏。每个人都在讨论它，每个人都想要它，但几乎没人会装。</p>
+<p>她意识到了一个关键点：</p>
+<p>"Every good marketer knows this — when something is hyped, half the work is done. The audience is already aware, already interested. All you have to do is convert them."</p>
+<p>「每个优秀的营销人都知道——当一个东西被炒热了，一半的工作就完成了。受众已经知道它、对它感兴趣了。你要做的只是转化他们。」</p>
+<p>🚀 几小时内上线</p>
+<p>她和团队的执行速度惊人：</p>
+<p>第一步<br />
+搭建简单的落地页，提供两个选项：免费自己装（写满技术术语）vs 付费代装</p>
+<p>第二步<br />
+定价策略：基础版 $119，高级版 $229（含额外功能配置）</p>
+<p>第三步<br />
+投放 Google 广告，主要针对品牌词搜索</p>
+<p>第四步<br />
+工程团队负责交付：配置服务器、安装 Clawdbot、发送登录信息给客户</p>
+<p>"We were live within a few hours. Then people started buying. Before we had a process. Before we had anything figured out."</p>
+<p>「几小时内我们就上线了。然后人们开始付款。在我们有流程之前。在我们搞清楚任何事情之前。」</p>
+<p>✦ ✦ ✦</p>
+<p>三 绝妙的定价心理学</p>
+<p>最精妙的部分来了——她故意把免费选项写得很吓人。</p>
+<p>"And kept the free option written in max scary technical language."</p>
+<p>「我们故意用最吓人的技术语言来写免费选项。」</p>
+<p>想象一下这个场景：</p>
+<p>🆓 免费选项（故意写得很复杂）</p>
+<ol>
+<li>
+<p>首先安装 Node.js v18+，配置 PATH 环境变量</p>
+</li>
+<li>
+<p>克隆仓库，运行 npm install --legacy-peer-deps</p>
+</li>
+<li>
+<p>配置 MCP server，设置 stdio transport...</p>
+</li>
+<li>
+<p>修改 claude_desktop_config.json...</p>
+</li>
+</ol>
+<p>💳 付费选项（简单明了）</p>
+<p>付 $119，我们帮你搞定一切。</p>
+<p>24小时内发送登录信息到你邮箱。</p>
+<p>绝大多数人看到那堆技术术语，直接选择了付费。</p>
+<p>这就是锚定效应的完美应用。</p>
+<p>✦ ✦ ✦</p>
+<p>四 客户工单：技术小白的真实声音</p>
+<p>最搞笑的部分是他们收到的客服工单。这些问题充分说明了目标客户有多"小白"：</p>
+<p>🎫 真实客服工单节选</p>
+<p><strong>"What is API?"</strong><br />
+「API是什么？」</p>
+<p><strong>"Who is Claude?"</strong><br />
+「Claude 是谁？」</p>
+<p><strong>"What is a server?"</strong><br />
+「服务器是什么？」</p>
+<p><strong>"Just take my money!"</strong><br />
+「别说了，收钱吧！」</p>
+<p><strong>"Who is root?"</strong><br />
+「root 是谁？」</p>
+<p><strong>"Is npm a virus?"</strong><br />
+「npm 是病毒吗？」</p>
+<p>看到这些问题，你就明白为什么人们愿意付 $119 了。</p>
+<p>对他们来说，这不是付钱装一个软件，而是付钱买"不用学这些可怕的东西"的自由。</p>
+<p>✦ ✦ ✦</p>
+<p>五 数据复盘：广告打法解析</p>
+<p>来看看她的广告投放数据：</p>
+<p>📊 广告数据详解</p>
+<p><strong>广告支出：</strong>$9,900</p>
+<p><strong>总收入：</strong>~$17,000</p>
+<p><strong>ROAS：</strong>1.7x（广告支出回报率）</p>
+<p><strong>CTR：</strong>17.8%（点击率，主要来自品牌词搜索）</p>
+<p><strong>CPC：</strong>~$0.90（单次点击成本）</p>
+<p><strong>客户分布：</strong>121人，大部分选 $119，少数选 $229</p>
+<p>关键点：17.8% 的点击率在广告界是极高的数字。</p>
+<p>原因？</p>
+<p><strong>✅ 关键成功因素：</strong>大部分流量来自品牌词搜索（Clawdbot setup、install Clawdbot 等）。这些人已经知道 Clawdbot，只是不会装——精准到爆。</p>
+<p>她还补充说，他们本身在做一个广告科技创业公司，所以投广告是他们的专长。</p>
+<p>"On top of that, we're building an adtech startup — so we know how to run ads."</p>
+<p>「另外，我们正在做一个广告科技创业公司——所以我们知道怎么投广告。」</p>
+<p>✦ ✦ ✦</p>
+<p>六 核心洞察：价值十亿美元的机会</p>
+<p>文章最后，Ira 分享了她从这次实验中得到的最大领悟：</p>
+<p>"Whoever cracks selling tech to non-techies becomes a billionaire."</p>
+<p>「谁能破解'把技术卖给不懂技术的人'这个难题，谁就能成为亿万富翁。」</p>
+<p>她接着解释：</p>
+<p>"The demand is insane — and going 100x. I'm active in marketing communities (think sorority girl club) and they're trying Cursor, asking about AI."</p>
+<p>「需求疯狂——而且在100倍增长。我在营销社区很活跃（想象一下女大学生俱乐部那种），她们都在尝试 Cursor，在问 AI 的事情。」</p>
+<p>这说明什么？</p>
+<p>✦ AI 工具的需求已经从技术圈外溢到普通人群</p>
+<p>✦ 但技术门槛依然是巨大的鸿沟</p>
+<p>✦ 谁能架起这座桥，谁就能赚到大钱</p>
+<p>✦ ✦ ✦</p>
+<p>七 给独立开发者的启示</p>
+<p>这个案例对我们有什么启发？</p>
+<p>💡 启示一：不要只盯着技术，要看需求</p>
+<p>程序员的思维是"我能做什么"，商业思维是"别人需要什么"。npm install 对我们来说是基础操作，但对普通人来说就是天书。</p>
+<p>💡 启示二：借势比造势容易100倍</p>
+<p>Ira 没有自己造一个产品，而是借了 Clawdbot 的热度。当一个东西已经火了，你要做的只是降低使用门槛，然后收费。</p>
+<p>💡 启示三：执行速度决定一切</p>
+<p>"几小时内上线，流程后面再完善"——这种速度才是抓住风口的关键。完美是优秀的敌人。</p>
+<p>💡 启示四：定价心理学比产品更重要</p>
+<p>把免费选项写得很吓人，让付费选项显得无比简单——这是锚定效应的完美应用。</p>
+<p>💡 启示五：技术能力是护城河，但桥梁更值钱</p>
+<p>技术本身不值钱，把技术转化为普通人能用的服务才值钱。你的竞争优势不是会写代码，而是能帮不会写代码的人解决问题。</p>
+<p>✦ ✦ ✦</p>
+<p>🦞 Ira 的核心公式</p>
+<p>热门技术 × 技术门槛 × 快速执行 = 💰</p>
+<p>🎯 思考题</p>
+<p>你身边有什么"技术人觉得很简单，但普通人完全搞不定"的事情？</p>
+<p>那可能就是你的下一个收入来源。</p>
+<p>📚 延伸阅读：什么是 MCP？</p>
+<p><strong>MCP（Model Context Protocol）</strong>是 Anthropic 推出的开放协议，被称为"AI 界的 USB-C"。它让 AI 模型能够以标准化的方式连接外部工具和数据源。简单说，就是让 Claude 这样的 AI 能够"长出手来"，操作你的电脑、访问你的数据。</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Ira Bodnar (@irabukht) 原始帖子</p>
+</li>
+<li>
+<p>Clawdbot/Moltbot 官方 GitHub 仓库</p>
+</li>
+<li>
+<p>Model Context Protocol 官方文档</p>
+</li>
+<li>
+<p>DEV Community: Clawdbot 技术解析</p>
+</li>
+<li>
+<p>Docker Blog: Clawdbot + DMR 私有化部署指南</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com/clawdbot/clawdbot</p>
+</li>
+<li>
+<p>https://dev.to/sivarampg/clawdbot-the-ai-assistant-thats-breaking-the-internet-1a47</p>
+</li>
+<li>
+<p>https://www.docker.com/blog/clawdbot-docker-model-runner-private-personal-ai/</p>
+</li>
+<li>
+<p>https://modelcontextprotocol.io/</p>
+</li>
+<li>
+<p>https://www.godofprompt.ai/blog/clawdbot-guide-2026</p>
+</li>
+<li>
+<p>https://snyk.io/articles/clawdbot-ai-assistant/</p>
+</li>
+<li>
+<p>https://medium.com/jonathans-musings/my-first-three-days-with-clawdbot-now-moltbot-18835f351903</p>
+</li>
+</ol>
+<p>⚠️ 免责声明：本文内容基于公开信息整理，仅供学习交流。文中提及的商业案例和数据来自原作者分享，不构成投资建议。独立开发有风险，创业需谨慎。</p>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-01__published-1000002860-01__clawdbot-317000" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s2-2247485346.html">← 读完哥飞的几百篇文章，我总结了这份从 1 到 10 的“流量倍增”扩张策略。</a><a href="s23-2026-02-01__published-2650966258-01__untitled.html" style="text-align:right">彼得·德鲁克《自我管理》完整解读《哈佛商业评论》史上重印次数最多的文章 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

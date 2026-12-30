@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>马斯克又更新了开源推特算法 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-16T07:35:56+08:00方法论 / Methodology变现 / Monetizatio…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>马斯克又更新了开源推特算法</h1>
+
+<div class="meta"><time>2026-05-16</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/demand.html">需求与选品</a> / <a href="../topic/build.html">建站与开发</a> / <a href="../topic/seo.html">SEO</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">服务器</span><span class="tag">Stripe</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-16T07:35:56+08:00方法论 / Methodology变现 / Monetizatio…</p></div>
+<div class="box"><h2>要点</h2><ul><li>搜高互动内容</li><li>搜竞品和大号</li><li>搜新工具、新项目、新失败</li><li>too expensive</li><li>too complex</li><li>not specific enough</li><li>paid alternatives</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-05-16T07:35:56+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/monetization/">变现 / Monetization</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/site-building/">建站 / Site Building</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/LZxGBqaclmb-H_LnTgi3rg">原文链接 / Source link</a></p>
+<p>这条图的本质不是马斯克又发了个 GitHub 链接，而是 X 把 For You 推荐系统的核心逻辑公开了。对你做 X 账号来说，最重要的理解是：</p>
+<p>你不是在给粉丝发帖，你是在给一个推荐模型喂信号。</p>
+<p>X 官方仓库说明，现在 For You 信息流会同时抓两类内容：一类是你关注账号的内容，也就是 In-Network / Thunder；另一类是系统从全局内容库里发现的内容，也就是 Out-of-Network / Phoenix Retrieval。之后用 Phoenix 这个 Grok-based Transformer 来预测用户会不会点赞、回复、转发、点击、停留、关注作者、不感兴趣、屏蔽、举报等，再加权排序。官方 README 还明确写到，系统已经基本去掉手工设计特征和大多数启发式规则，改成让 Grok-based Transformer 根据用户互动历史来学习相关性。</p>
+<p>所以做 X 账号，不要再想我今天发什么会不会爆。你要想的是：</p>
+<p>我的账号在模型眼里，是不是一个稳定、清晰、可推荐的信号源。</p>
+<p>真正的策略是：</p>
+<p>先选定一个极窄人群，再持续输出同一类高密度内容，让系统把你和某个用户兴趣向量绑定起来。对你来说，最适合的路线不是泛泛聊 AI，也不是鸡汤式独立开发，而是做成一个公开商业实验室：</p>
+<p>我每天研究 AI 工具、趋势词、SEO 缺口、用户抱怨和独立开发项目，并公开从发现机会、验证需求、做 MVP、拿流量、变现失败和成功的全过程。</p>
+<p>这就是你的 X 账号定位。</p>
+<p>Cheatsheet</p>
+<p>一句话理解 X 新算法：</p>
+<p>X 不再只是看一条帖子有多少点赞，它在预测某个具体用户看到这条内容后，会不会发生一组行为。</p>
+<p>这组行为包括 favorite、reply、repost、quote、click、profile_click、video_view、photo_expand、share、dwell、follow_author，以及 not_interested、block_author、mute_author、report 等负面行为。官方 README 里把这些预测项列得很清楚，最终分数是不同动作概率乘以权重后的总和，正向动作加分，负向动作减分。</p>
+<p>你应该这样理解每个信号：</p>
+<p>点赞：轻量认可。</p>
+<p>回复：用户愿意花脑力参与，强信号。</p>
+<p>转发：用户愿意替你背书，强信号。</p>
+<p>引用：用户愿意把你带进自己的社交图谱，强信号。</p>
+<p>点击头像：你的内容让人想知道你是谁。</p>
+<p>关注作者：你的账号人设和内容资产成立。</p>
+<p>停留：内容有信息密度，用户没有立刻划走。</p>
+<p>不感兴趣、拉黑、静音、举报：你在用噪音换曝光，短期可能热闹，长期账号会被模型打上危险标签。</p>
+<p>你要做的不是骗点赞，而是让目标用户连续产生：停留、回复、收藏、点头像、关注、转发。</p>
+<p>这几个信号组合起来，才是账号增长的发动机。</p>
+<p>一、先解读这张图：马斯克这条推文到底意味着什么</p>
+<p>图里马斯克说，最新 X algorithm 已经发布到 GitHub，链接是 xai-org/x-algorithm。</p>
+<p>这条推文有三个含义。</p>
+<p>第一，X 想把推荐系统从黑箱，往半透明推进。注意，是半透明，不是完全透明。官方仓库公开的是核心推荐系统、示例模型、pipeline 和架构，但 Phoenix README 也写了，公开的是 mini 版本和冻结 checkpoint，生产系统使用更大的模型，并且持续用实时互动数据训练。也就是说，别以为看了代码就能完全预测 X；你能看到的是方向，不是每天真实生产环境的全部参数。</p>
+<p>第二，X 的推荐逻辑已经明显 AI 化。官方说 Phoenix 用 transformer 架构做两件事：先从海量候选里找相关内容，再对较小候选集进行排序。它不是简单的点赞数排行榜，而是基于用户上下文、互动历史、候选内容一起做预测。</p>
+<p>第三，X 的商业内容也会越来越像推荐系统生意，而不是社交平台生意。5月15日更新里，官方仓库提到新增了 end-to-end inference pipeline、Grox 内容理解 pipeline、广告混排系统、query hydrators、candidate hydrators 和更多候选来源，包括 ads、who to follow、Phoenix topics、prompts 等。</p>
+<p>这意味着什么？</p>
+<p>以前你可能觉得，发帖就是写得好、蹭热点、找人转。现在不够了。</p>
+<p>现在你要做的是：</p>
+<p>让系统知道你是谁；</p>
+<p>让系统知道你适合推给谁；</p>
+<p>让系统知道用户看到你之后会发生什么；</p>
+<p>让系统知道你不会制造大量负反馈。</p>
+<p>这就是 X 账号运营从内容手艺，变成推荐系统工程。</p>
+<p>说人话就是：</p>
+<p>你不是在写帖子，你是在训练平台怎么看你。</p>
+<p>二、推荐系统的真实流程：候选、过滤、打分、分发</p>
+<p>官方架构大概是这样的：</p>
+<p>用户打开 For You。</p>
+<p>Home Mixer 先拿用户上下文，包括互动历史、关注列表等。</p>
+<p>系统从 Thunder 抓用户关注账号最近内容，从 Phoenix Retrieval 抓全局内容库里可能相关的内容。</p>
+<p>之后内容会被补充元数据，比如文本、媒体、作者信息、视频时长、订阅状态等。</p>
+<p>然后过滤掉重复、太旧、自己发的、屏蔽作者、静音词、看过的、刚推过的内容。</p>
+<p>最后 Phoenix Scorer 预测互动概率，Weighted Scorer 组合成分数，再经过作者多样性等处理，选出最终内容。</p>
+<p>这个流程，对你做账号有非常具体的启发。</p>
+<p>第一，内容要新鲜。</p>
+<p>过滤阶段会处理太旧、重复、看过、刚服务过的内容。你不能靠每天复制同一个观点吃饭。你可以有固定主题，但必须有新案例、新数据、新角度、新实验。</p>
+<p>第二，内容要机器能看懂。</p>
+<p>因为内容会被分类、embedding、候选召回。你一条帖子如果又讲爱情，又讲 AI，又讲玄学，又讲日入十万刀，模型会觉得你像噪声。你以为自己有才华，系统觉得你没归属。</p>
+<p>第三，作者本身也有信号。</p>
+<p>官方架构里有 author info、mutual follow scores、brand safety signals、language codes、media detection、quote post expansion 等 candidate hydrators。</p>
+<p>所以账号头像、简介、稳定主题、互动对象、语言、内容安全性、是否经常被某类人转发，这些都不是装饰。</p>
+<p>第四，单条爆款不如连续可识别。</p>
+<p>推荐系统最怕不确定。你今天发一个 AI 工具爆了，明天发地缘政治，后天发狗血情感，系统不敢稳定推你。它不知道你到底是什么内容源。</p>
+<p>有个小故事。</p>
+<p>一个卖早餐的人，每天早上在同一个路口卖包子，三个月后，路过的人不用看招牌都知道：这里有热包子。另一个人今天卖包子，明天卖盲盒，后天卖二手键盘，大后天卖塔罗牌。他可能每次都很努力，但路人记不住他。</p>
+<p>算法就是那个路人。</p>
+<p>你要让它记住你。</p>
+<p>三、做 X 账号的第一性原理：不要做内容号，要做资产号</p>
+<p>很多人做 X，犯的最大错误是把自己当内容创作者。</p>
+<p>这太平庸了。</p>
+<p>你不是去表演的。你是去建立资产的。</p>
+<p>X 账号真正有价值的四个资产：</p>
+<p>第一，市场雷达。</p>
+<p>你每天通过 X 搜索用户抱怨、趋势、竞品、需求、爆款帖，找到真实机会。</p>
+<p>第二，信任账本。</p>
+<p>你持续公开你的判断、实验、失败、收入、流量、代码、产品截图。用户慢慢知道：这个人不是嘴炮，他在一线打仗。</p>
+<p>第三，分发入口。</p>
+<p>当你做出工具、模板、课程、报告、社群时，X 是你的第一批高意愿用户池。</p>
+<p>第四，产品反馈系统。</p>
+<p>你发一个产品想法，评论区就是免费用户访谈。你发一个 demo，转发和回复就是早期市场信号。</p>
+<p>所以你的 X 账号，不应该叫内容号。</p>
+<p>应该叫：独立开发商业实验室。</p>
+<p>你的人设不是：</p>
+<p>我很懂 AI。</p>
+<p>我很懂增长。</p>
+<p>我很懂独立开发。</p>
+<p>而是：</p>
+<p>我每天把一个互联网赚钱机会拆给你看，并且自己下场验证。</p>
+<p>这才有力量。</p>
+<p>四、你的账号定位：别泛，越窄越狠</p>
+<p>你现在的目标是做独立开发，最终做到高收入。那 X 账号要服务这个目标，不要服务虚荣。</p>
+<p>我建议你的定位是：</p>
+<p>AI Indie Builder Research Lab</p>
+<p>中文翻译：</p>
+<p>AI 独立开发机会研究所。</p>
+<p>更具体一点：</p>
+<p>我研究 AI 工具、SEO 缺口、X 热点、用户抱怨和小型 SaaS，把它们拆成可以 48 小时验证的产品实验，并公开过程。</p>
+<p>你的英文 bio 可以这样写：</p>
+<p>I research AI tools, SEO gaps, user complaints, and tiny SaaS opportunities.</p>
+<p>Building in public: idea → MVP → traffic → revenue.</p>
+<p>再狠一点：</p>
+<p>I turn internet complaints into AI web tools.</p>
+<p>Sharing the exact research, build, traffic, and revenue process.</p>
+<p>你要记住，账号简介不是自我介绍，是给推荐系统和陌生用户看的分类标签。</p>
+<p>你的内容不要超过这 6 个主题：</p>
+<p>AI 工具机会</p>
+<p>SEO / pSEO 缺口</p>
+<p>X 用户抱怨研究</p>
+<p>独立开发 MVP</p>
+<p>流量实验</p>
+<p>收入和失败复盘</p>
+<p>其他内容，不是不许发，是别现在发。</p>
+<p>你现在账号还没成型，别浪。一个小号最怕的不是没人看，是系统刚想理解你，你自己先人格分裂。</p>
+<p>五、联网搜索深度调研：你每天到底怎么找内容</p>
+<p>X 官方自己也把平台定位成实时趋势和 social listening 的地方，商业页面明确提到可以通过 X 了解实时趋势、做 social listening、观察品牌声誉、监控竞争对手和创建 Lists。</p>
+<p>所以你的 X 内容来源，不应该是坐在椅子上憋观点。</p>
+<p>你应该每天像侦探一样搜。</p>
+<ol>
+<li>搜用户抱怨</li>
+</ol>
+<p>搜索模板：</p>
+<p>"I hate" "AI tool" lang:en</p>
+<p>"too expensive" "AI" "tool"</p>
+<p>"I wish there was" "AI"</p>
+<p>"anyone know a tool" "AI"</p>
+<p>"is there an app" "for" "AI"</p>
+<p>"this is annoying" "workflow"</p>
+<p>你要找的不是热词，是痛感。</p>
+<p>小故事。</p>
+<p>有个年轻人想开餐厅，每天研究米其林菜单，最后发现自己什么也开不了。另一个阿姨每天站在写字楼门口听白领抱怨：中午太贵、排队太久、吃完犯困。她最后开了一个 18 元健康盒饭摊，第一周就排队。</p>
+<p>市场机会不在概念里，在抱怨里。</p>
+<p>X 搜索就是你站在写字楼门口偷听。</p>
+<ol start="2">
+<li>搜高互动内容</li>
+</ol>
+<p>你可以用高级搜索筛出某个主题下高转发、高回复内容。X Pro 官方文档提到搜索列可以按关键词、日期、语言、媒体、用户、认证账号、最低转发/点赞/回复等过滤，也给了 min_reposts:20、filter:verified、排除转发等示例。</p>
+<p>搜索模板：</p>
+<p>"AI agent" min_reposts:50 lang:en</p>
+<p>"built with Cursor" min_faves:500</p>
+<p>"AI SaaS" min_replies:20</p>
+<p>"launched" "AI tool" min_faves:100</p>
+<p>"made $" "AI" "tool"</p>
+<p>你要研究的不是这条内容为什么好看，而是它为什么让人互动。</p>
+<p>每条高互动内容，你都拆 5 个问题：</p>
+<p>它的第一句话钩子是什么？</p>
+<p>它给了什么具体结果？</p>
+<p>它有没有截图、数字、过程？</p>
+<p>评论区的人在问什么？</p>
+<p>这条内容背后能不能变成产品、文章、数据库、课程或工具？</p>
+<ol start="3">
+<li>搜竞品和大号</li>
+</ol>
+<p>X API 搜索文档列出 from:、to:、"exact phrase"、#、@ 等操作符，用来按作者、回复对象、精确短语、话题标签和提及账号搜索。</p>
+<p>搜索模板：</p>
+<p>from:某竞品账号 "launch"</p>
+<p>from:某大号 "AI tool"</p>
+<p>to:某竞品账号 "pricing"</p>
+<p>@某竞品账号 "bug"</p>
+<p>@某竞品账号 "too expensive"</p>
+<p>你不是为了抄竞品。你是为了读它的用户。</p>
+<p>评论区通常比正文值钱。</p>
+<p>正文是创始人想让你看到的东西。</p>
+<p>评论区是市场不小心露出来的底牌。</p>
+<ol start="4">
+<li>搜新工具、新项目、新失败</li>
+</ol>
+<p>搜索模板：</p>
+<p>"I built" "AI" "weekend"</p>
+<p>"I launched" "SaaS" "AI"</p>
+<p>"shut down" "SaaS"</p>
+<p>"failed" "AI startup"</p>
+<p>"pivoted" "AI tool"</p>
+<p>这里你要找故事。</p>
+<p>因为 X 用户爱故事，不爱论文。</p>
+<p>同样是说一个产品失败，别写：</p>
+<p>很多 AI SaaS 失败是因为没有 PMF。</p>
+<p>这叫废话。</p>
+<p>你要写：</p>
+<p>我今天看到一个 AI 简历工具关站了。它不是死于技术，而是死于一个残酷事实：用户找工作的时候很急，但一旦拿到工作就不再续费。这个品类天然适合一次性付费，不适合订阅。</p>
+<p>这才是内容。</p>
+<p>六、内容不是灵感，是生产线</p>
+<p>你的内容生产线应该是这样：</p>
+<p>搜索 30 分钟。</p>
+<p>截图 10 条有价值内容。</p>
+<p>归类成 3 个机会。</p>
+<p>每个机会写一条短帖。</p>
+<p>当天选一个机会写长帖。</p>
+<p>第二天把长帖扩展成文章或产品需求文档。</p>
+<p>第三天尝试做一个 MVP 或 landing page。</p>
+<p>第四天公开反馈。</p>
+<p>你每天就做这个循环。</p>
+<p>别搞玄学。</p>
+<p>你要像矿工，不像诗人。</p>
+<p>诗人等灵感。矿工知道矿在哪，一铲一铲挖。</p>
+<p>七、X 账号内容结构：五个栏目就够了</p>
+<p>栏目一：Trend I Found</p>
+<p>中文叫：我今天发现的趋势。</p>
+<p>格式：</p>
+<p>I found a strange AI trend today:</p>
+<p>People are searching for:</p>
+<p>关键词</p>
+<p>But most existing tools are either:</p>
+<ol>
+<li>
+<p>too expensive</p>
+</li>
+<li>
+<p>too complex</p>
+</li>
+<li>
+<p>not specific enough</p>
+</li>
+</ol>
+<p>Tiny MVP idea:</p>
+<p>一句话产品</p>
+<p>I’d validate it with:</p>
+<p>验证动作</p>
+<p>这种内容的好处是，用户会停留，因为他想知道机会是什么；会收藏，因为他想以后研究；会回复，因为他可能有补充。</p>
+<p>栏目二：Website I Studied</p>
+<p>中文叫：我拆了一个网站。</p>
+<p>格式：</p>
+<p>I studied a small AI website today.</p>
+<p>What it does:</p>
+<p>产品</p>
+<p>Why it gets traffic:</p>
+<p>关键词 / 分享 / 模板 / 免费工具</p>
+<p>What I’d copy:</p>
+<p>策略</p>
+<p>What I’d avoid:</p>
+<p>坑</p>
+<p>Tiny lesson:</p>
+<p>Distribution before features.</p>
+<p>这个栏目会建立你的研究能力。</p>
+<p>小故事。</p>
+<p>两个木匠比赛。一个木匠每天晒自己磨刀，说我的刀锋利无比。另一个木匠每天拆一把椅子，告诉别人这把椅子为什么稳、哪里偷工减料、怎么改能卖更贵。三个月后，第二个木匠接到了订单。</p>
+<p>用户不关心你多努力，他关心你能不能看穿东西。</p>
+<p>栏目三：MVP I Shipped</p>
+<p>中文叫：我今天做了什么实验。</p>
+<p>格式：</p>
+<p>I shipped a tiny MVP in 4 hours.</p>
+<p>Problem:</p>
+<p>用户痛点</p>
+<p>Input:</p>
+<p>用户上传什么</p>
+<p>Output:</p>
+<p>产品生成什么</p>
+<p>Validation:</p>
+<p>I’ll send it to 20 people who complained about this exact problem.</p>
+<p>Not building more until someone asks for it.</p>
+<p>这个栏目会让你不像纸上谈兵。</p>
+<p>栏目四：Mistake I Made</p>
+<p>中文叫：我犯了一个错。</p>
+<p>格式：</p>
+<p>I wasted 6 hours on the wrong idea.</p>
+<p>Why I thought it was good:</p>
+<p>原因</p>
+<p>Why it was actually bad:</p>
+<p>反证</p>
+<p>The lesson:</p>
+<p>Search volume means nothing if urgency is low.</p>
+<p>Next time I’ll check:</p>
+<ol>
+<li>
+<p>paid alternatives</p>
+</li>
+<li>
+<p>repeated complaints</p>
+</li>
+<li>
+<p>painful deadline</p>
+</li>
+<li>
+<p>willingness to switch</p>
+</li>
+</ol>
+<p>失败内容很重要。因为成功内容容易让人嫉妒，失败内容让人信任你。</p>
+<p>栏目五：Revenue / Traffic Lesson</p>
+<p>中文叫：收入和流量教训。</p>
+<p>格式：</p>
+<p>Traffic lesson from today:</p>
+<p>A keyword is not an opportunity unless it has one of these:</p>
+<ol>
+<li>
+<p>user wants to finish a task</p>
+</li>
+<li>
+<p>existing tools are painful</p>
+</li>
+<li>
+<p>output is valuable</p>
+</li>
+<li>
+<p>problem repeats</p>
+</li>
+<li>
+<p>user can pay before trust is high</p>
+</li>
+</ol>
+<p>Otherwise it’s just internet noise.</p>
+<p>这个栏目负责沉淀你的商业判断。</p>
+<p>八、长帖怎么写：不要写文章，要写一次侦查报告</p>
+<p>你可以用这个结构：</p>
+<p>第一段：我研究了什么。</p>
+<p>第二段：我原本以为是什么。</p>
+<p>第三段：我发现真正关键点是什么。</p>
+<p>第四段：拆三个案例。</p>
+<p>第五段：总结可复用原则。</p>
+<p>第六段：我下一步怎么验证。</p>
+<p>第七段：问用户一个具体问题。</p>
+<p>示例：</p>
+<p>I studied 20 AI tool ideas from X complaints.</p>
+<p>The pattern was brutal:</p>
+<p>Most ideas are not products.</p>
+<p>They are one-time annoyances.</p>
+<p>A real AI tool opportunity needs 4 signals:</p>
+<ol>
+<li>
+<p>repeated pain</p>
+</li>
+<li>
+<p>clear buyer</p>
+</li>
+<li>
+<p>ugly existing workflow</p>
+</li>
+<li>
+<p>output worth saving or sharing</p>
+</li>
+</ol>
+<p>Example 1:</p>
+<p>People complain about writing cold emails.</p>
+<p>Bad idea: generic AI email writer.</p>
+<p>Better idea: cold email generator for B2B agencies using scraped company signals.</p>
+<p>Example 2:</p>
+<p>People complain about making thumbnails.</p>
+<p>Bad idea: AI image generator.</p>
+<p>Better idea: YouTube thumbnail tester for one niche, with title pairing.</p>
+<p>Example 3:</p>
+<p>People complain about legal templates.</p>
+<p>Bad idea: generic legal AI.</p>
+<p>Better idea: contract clause explainer for freelancers, with risk flags.</p>
+<p>My rule now:</p>
+<p>Don’t build AI tools for tasks.</p>
+<p>Build AI tools for stressful moments.</p>
+<p>这条就有信息密度，有故事，有判断，有可复用框架。</p>
+<p>九、你要优化的不是曝光，而是曝光后的行为链</p>
+<p>X 官方帮助中心说，view count 显示的是帖子被查看的总次数，且不一定是唯一用户；同一个人多次查看也可能被多次计入。</p>
+<p>所以你不能只看浏览量。</p>
+<p>浏览量像电影院门口经过的人数。</p>
+<p>真正重要的是：有多少人走进来，有多少人坐下，有多少人看完，有多少人买票，有多少人第二天带朋友来。</p>
+<p>你要看这几个比率：</p>
+<p>曝光到点赞：内容是否有轻度认可。</p>
+<p>曝光到回复：内容是否引发思考或争议。</p>
+<p>曝光到转发：内容是否值得别人背书。</p>
+<p>曝光到主页点击：用户是否想知道你是谁。</p>
+<p>主页点击到关注：你的账号定位是否清楚。</p>
+<p>关注到私信 / 邮件 / waitlist：是否有商业价值。</p>
+<p>如果一条帖 10 万浏览，只有 20 个赞、0 回复、0 关注，不要高兴。那不是爆款，那是路人看了一眼路边吵架。</p>
+<p>如果一条帖只有 3000 浏览，但有 50 个精准回复、20 个关注、3 个潜在客户，那是黄金。</p>
+<p>十、一个深度研究案例：从 X 搜索到产品内容闭环</p>
+<p>下面我写一个完整案例。不是让你照抄，是让你学这个思维。</p>
+<p>案例标题：我如何把一个用户抱怨，变成 7 天 X 内容计划和一个 AI 小工具</p>
+<p>人物叫阿辰。</p>
+<p>阿辰一开始做 X，天天发：</p>
+<p>今天继续学习 React。</p>
+<p>今天研究了 Stripe。</p>
+<p>今天修了一个 bug。</p>
+<p>今天我要努力。</p>
+<p>发了两周，没人理。</p>
+<p>他很委屈。他觉得自己很勤奋。</p>
+<p>但市场不奖励勤奋，市场奖励别人感到有用。</p>
+<p>后来他改方法。</p>
+<p>他每天不先写内容，而是先搜抱怨。</p>
+<p>有一天，他搜：</p>
+<p>"I wish there was" "AI" "invoice"</p>
+<p>又搜：</p>
+<p>"too expensive" "invoice software"</p>
+<p>然后他看到很多小商家、自由职业者抱怨开票、催款、邮件跟进麻烦。</p>
+<p>他没有马上做一个大 SaaS。</p>
+<p>他先写第一条 X：</p>
+<p>I found a boring AI tool idea today:</p>
+<p>Freelancers don’t need “AI finance software.”</p>
+<p>They need this:</p>
+<p>Upload invoice → generate polite follow-up email → track payment status → remind again in 7 days.</p>
+<p>Tiny. Ugly. Boring.</p>
+<p>But boring workflows are where money hides.</p>
+<p>这条发出去，没爆，但有几个自由职业者回复：</p>
+<p>I need this.</p>
+<p>Does it work with Stripe?</p>
+<p>Can it make the email less awkward?</p>
+<p>I hate chasing clients.</p>
+<p>阿辰这时没有装大师，他截图这些回复，第二天发：</p>
+<p>Yesterday I posted a tiny invoice follow-up idea.</p>
+<p>The replies taught me something:</p>
+<p>The painful part isn’t invoicing.</p>
+<p>It’s the social awkwardness of asking for money.</p>
+<p>So the product shouldn’t be “AI invoice tool.”</p>
+<p>It should be:</p>
+<p>AI payment reminder that sounds polite, firm, and human.</p>
+<p>这条就比第一条更强了。因为它不是观点，是从真实用户反馈里提炼的洞察。</p>
+<p>第三天，他做了一个最小页面：</p>
+<p>输入：客户名、金额、逾期天数、关系语气。</p>
+<p>输出：三种催款邮件：温和、正式、强硬。</p>
+<p>他没有说我做了一个伟大的 SaaS。</p>
+<p>他发：</p>
+<p>I shipped the ugly version.</p>
+<p>Input: client name, overdue days, amount.</p>
+<p>Output: 3 payment reminder emails.</p>
+<p>No dashboard.</p>
+<p>No login.</p>
+<p>No “AI finance platform.”</p>
+<p>Just one stressful moment solved.</p>
+<p>这条内容有产品截图，有明确痛点，有克制感。</p>
+<p>第四天，他把评论区的问题整理成长帖：</p>
+<p>What I learned from building a tiny payment reminder AI:</p>
+<ol>
+<li>People don’t hate writing emails.</li>
+</ol>
+<p>They hate emotional friction.</p>
+<ol start="2">
+<li>“Professional tone” is too vague.</li>
+</ol>
+<p>Users want: polite but not weak.</p>
+<ol start="3">
+<li>The best MVP is not smaller software.</li>
+</ol>
+<p>It is a smaller moment.</p>
+<p>这就是内容资产。</p>
+<p>第七天，他把这个小工具做成免费工具，页面下面放一个高级功能：</p>
+<p>保存客户模板</p>
+<p>自动提醒</p>
+<p>多语言语气</p>
+<p>导出邮件</p>
+<p>团队版本</p>
+<p>这时候 X 账号不是孤立的内容号。</p>
+<p>X 搜索带来需求。</p>
+<p>需求带来帖子。</p>
+<p>帖子带来评论。</p>
+<p>评论带来产品判断。</p>
+<p>产品截图带来新帖子。</p>
+<p>新帖子带来用户。</p>
+<p>用户带来收入可能。</p>
+<p>这就是闭环。</p>
+<p>平庸的人每天问，我发什么能火。</p>
+<p>聪明的人每天问，我今天能从市场偷听到什么真话。</p>
+<p>十一、你的内容风格：要像战地笔记，不要像公众号作文</p>
+<p>X 上最有价值的内容通常有几个特点：</p>
+<p>短句。</p>
+<p>明确判断。</p>
+<p>具体数字。</p>
+<p>真实截图。</p>
+<p>敢说取舍。</p>
+<p>有反常识。</p>
+<p>有下一步动作。</p>
+<p>比如不要写：</p>
+<p>AI 工具未来有很大的发展空间，独立开发者应该抓住机会。</p>
+<p>这句话正确，但没用。</p>
+<p>改成：</p>
+<p>Most AI tool ideas are too generic.</p>
+<p>Bad: AI writing assistant.</p>
+<p>Better: refund email writer for Shopify sellers.</p>
+<p>Best: refund email writer that detects anger level and suggests 3 tones.</p>
+<p>Niche first.</p>
+<p>Platform later.</p>
+<p>这就能发。</p>
+<p>再比如不要写：</p>
+<p>我认为 SEO 很重要。</p>
+<p>改成：</p>
+<p>SEO is not “write blog posts.”</p>
+<p>For tiny AI tools, SEO means:</p>
+<p>Find one painful query.</p>
+<p>Build the tool that answers it.</p>
+<p>Add examples.</p>
+<p>Add FAQ.</p>
+<p>Add schema.</p>
+<p>Show output before signup.</p>
+<p>A landing page is not enough.</p>
+<p>The page must solve part of the problem.</p>
+<p>这就有用。</p>
+<p>十二、账号 90 天路线图</p>
+<p>第 1 到 7 天：建立账号识别度</p>
+<p>你只做三件事：</p>
+<p>改 bio。</p>
+<p>固定头像和背景。</p>
+<p>连续发同一主题内容。</p>
+<p>每天内容：</p>
+<p>1 条趋势发现</p>
+<p>1 条竞品拆解</p>
+<p>1 条独立开发观察</p>
+<p>1 条回复型内容</p>
+<p>10 个高质量评论</p>
+<p>这里的目标不是爆，是让系统和人都知道你是谁。</p>
+<p>第 8 到 30 天：建立内容数据库</p>
+<p>每天做一次 X 搜索。</p>
+<p>每天截图 10 条市场信号。</p>
+<p>每天写 3 条短帖。</p>
+<p>每两天写 1 条长帖。</p>
+<p>每周做 1 个小案例文章。</p>
+<p>30 天后，你至少有：</p>
+<p>90 条短帖</p>
+<p>15 条长帖</p>
+<p>300 条高质量评论</p>
+<p>30 个机会卡片</p>
+<p>4 篇深度案例</p>
+<p>1 个可验证产品方向</p>
+<p>第 31 到 60 天：开始公开做 MVP</p>
+<p>每周选一个机会，做一个极小工具或 landing page。</p>
+<p>不要做大。</p>
+<p>每个 MVP 只解决一个时刻。</p>
+<p>比如：</p>
+<p>AI refund response generator</p>
+<p>AI cold email teardown</p>
+<p>AI landing page critique</p>
+<p>AI YouTube title variation tool</p>
+<p>AI product idea validator</p>
+<p>AI SEO page generator for tiny tools</p>
+<p>每个 MVP 都有 5 条内容：</p>
+<p>发现痛点</p>
+<p>拆竞品</p>
+<p>做原型</p>
+<p>用户反馈</p>
+<p>复盘结果</p>
+<p>这时候内容和产品互相喂养。</p>
+<p>第 61 到 90 天：变现测试</p>
+<p>你不要一上来想着 X 创作者分成。X Premium FAQ 里写到，Creator Revenue Sharing 需要 Premium 或 Verified Organizations、过去 3 个月累计至少 500 万 organic impressions、至少 500 followers 和身份验证；分成还按认证用户互动计算。</p>
+<p>你的早期变现不要靠平台分成。</p>
+<p>你要靠：</p>
+<p>小工具订阅</p>
+<p>研究报告</p>
+<p>机会数据库</p>
+<p>模板包</p>
+<p>付费社群</p>
+<p>1 对 1 产品诊断</p>
+<p>Micro SaaS 收费</p>
+<p>X 分成是零食，不是饭。</p>
+<p>真正的饭，是你用 X 找到用户，然后卖给用户真正有用的东西。</p>
+<p>十三、你可以直接用的 X 发帖模板</p>
+<p>模板 1：机会发现</p>
+<p>I found a tiny AI tool opportunity today.</p>
+<p>People are not asking for:</p>
+<p>“AI productivity platform.”</p>
+<p>They are asking for:</p>
+<p>“Help me finish this painful task faster.”</p>
+<p>The niche: 人群</p>
+<p>The pain: 痛点</p>
+<p>The MVP: 一句话工具</p>
+<p>The validation: 怎么找 20 个用户</p>
+<p>Boring? Yes.</p>
+<p>Useful? Probably.</p>
+<p>模板 2：竞品拆解</p>
+<p>I studied tool today.</p>
+<p>What looks impressive:</p>
+<p>表面亮点</p>
+<p>What actually matters:</p>
+<p>真正增长点</p>
+<p>What I’d copy:</p>
+<p>可复制策略</p>
+<p>What I’d avoid:</p>
+<p>坑</p>
+<p>Lesson:</p>
+<p>Don’t copy features. Copy the distribution logic.</p>
+<p>模板 3：失败复盘</p>
+<p>I almost built the wrong thing.</p>
+<p>The idea looked good because:</p>
+<p>理由</p>
+<p>But it failed 3 checks:</p>
+<ol>
+<li>
+<p>no urgent buyer</p>
+</li>
+<li>
+<p>no repeated use</p>
+</li>
+<li>
+<p>no painful switching moment</p>
+</li>
+</ol>
+<p>New rule:</p>
+<p>Never build from “cool idea.”</p>
+<p>Build from repeated complaints.</p>
+<p>模板 4：执行记录</p>
+<p>Today’s build:</p>
+<p>Problem: 痛点</p>
+<p>User: 人群</p>
+<p>MVP: 产品</p>
+<p>Time: 耗时</p>
+<p>Validation: 动作</p>
+<p>I’m not adding features until someone asks for the same thing twice.</p>
+<p>模板 5：长帖开头</p>
+<p>I spent 3 hours researching topic.</p>
+<p>My conclusion:</p>
+<p>Most people are looking at the wrong layer.</p>
+<p>They talk about 表层.</p>
+<p>But the money is in 深层.</p>
+<p>Here are 5 patterns I found:</p>
+<p>十四、回复策略：评论区是你低成本拿推荐的地方</p>
+<p>不要只发自己的内容。你每天要回复 10 到 20 条目标圈层的内容。</p>
+<p>但不要写：</p>
+<p>Great point.</p>
+<p>Amazing.</p>
+<p>Agree.</p>
+<p>Thanks for sharing.</p>
+<p>这种回复是空气。</p>
+<p>你要写：</p>
+<p>I agree with the direction, but I’d separate this into two problems: demand validation and distribution. Most indie builders fail before product because they never find a repeatable channel.</p>
+<p>或者：</p>
+<p>The underrated part here is not the AI feature. It’s the painful moment. If users only need this once, I’d price it as pay-per-use, not subscription.</p>
+<p>你要让别人看到：这个人有脑子。</p>
+<p>小故事。</p>
+<p>一个人在酒会上拼命递名片，没人记得他。另一个人只说了三句话，但每句话都指出了别人项目里的关键风险。第二天所有人都问：昨天那个很犀利的人是谁？</p>
+<p>X 的评论区就是酒会。</p>
+<p>你不是去捧场，你是去留下判断力。</p>
+<p>十五、最容易踩的坑</p>
+<p>坑一：追热点但没有主线</p>
+<p>热点可以蹭，但必须翻译成你的领域。</p>
+<p>比如马斯克开源 X algorithm。</p>
+<p>平庸的人发：马斯克太牛了。</p>
+<p>你应该发：我读了 X algorithm，发现独立开发者做账号要从内容运营转成信号工程。</p>
+<p>这就是同一个热点，不同层次。</p>
+<p>坑二：只发结论，不发过程</p>
+<p>结论容易被复制。过程才有护城河。</p>
+<p>不要只说：</p>
+<p>AI 工具要垂直。</p>
+<p>你要说：</p>
+<p>我研究了 12 个 AI 写作工具，发现泛写作工具都在卷价格，但针对 Shopify refund email、recruiter outreach、Airbnb review reply 的小工具更容易让用户立刻理解价值。</p>
+<p>过程让你可信。</p>
+<p>坑三：做太多主题</p>
+<p>你想日入十万刀，就不要像街边转盘抽奖一样什么都发。</p>
+<p>你现在最重要的不是丰富，是聚焦。</p>
+<p>账号初期要像钉子，先钉进一个木板。</p>
+<p>坑四：为了互动制造廉价争议</p>
+<p>模型会预测负面行为。你可以有锋芒，但不要变成噪音源。官方评分里明确有 not_interested、block_author、mute_author、report 这类负向预测。</p>
+<p>短期争吵换来的曝光，可能长期污染账号画像。</p>
+<p>坑五：把链接放在内容核心位置</p>
+<p>公开代码没有直接告诉你外链一定被惩罚，所以别把这句话当铁律。但从行为逻辑看，如果用户点走、停留少、回复少，帖子自然可能弱。你的主帖最好先讲清楚价值，链接可以放在回复或后半段。重点不是迷信规则，而是让用户先在 X 上完成一次高质量互动。</p>
+<p>十六、你的账号核心公式</p>
+<p>我给你一个公式：</p>
+<p>X 增长 = 清晰人群 × 稳定主题 × 高密度洞察 × 可验证过程 × 正向互动链</p>
+<p>拆开说：</p>
+<p>清晰人群：独立开发者、AI 工具创业者、SEO 增长玩家、小 SaaS 创始人。</p>
+<p>稳定主题：AI 工具机会、趋势研究、产品验证、流量、变现。</p>
+<p>高密度洞察：每条内容至少有一个别人可以带走的判断。</p>
+<p>可验证过程：截图、数据、实验、失败、收入、用户反馈。</p>
+<p>正向互动链：停留、回复、收藏、点头像、关注、转发。</p>
+<p>你每天发帖前问自己一句：</p>
+<p>这条内容，是在建设我的账号资产，还是只是在表达情绪？</p>
+<p>如果只是表达情绪，删掉。</p>
+<p>十七、一篇可以直接改写发布的深度文章</p>
+<p>标题：</p>
+<p>我读了 X 新开源算法，发现做账号的人要彻底换脑子了</p>
+<p>正文：</p>
+<p>我以前以为做 X 账号，核心是写得好。</p>
+<p>后来我读了 X 最新开源的 For You algorithm，发现这件事比写作复杂，也更残酷。</p>
+<p>X 的 For You 不只是把热门内容推给更多人。它先从你关注的人和全局内容库里抓候选内容，再用 Phoenix 这个 Grok-based Transformer 预测你看到每条内容后会不会点赞、回复、转发、点击、停留、点作者主页、关注作者，甚至会不会不感兴趣、静音、拉黑、举报。最后这些概率被加权，变成排序分数。</p>
+<p>这改变了我对账号的理解。</p>
+<p>账号不是发帖机器。</p>
+<p>账号是一个长期信号源。</p>
+<p>如果你的内容每天换主题，系统就不知道该把你推给谁。</p>
+<p>如果你的内容只有情绪，用户可能看一眼就走。</p>
+<p>如果你的内容制造负反馈，短期热闹，长期会污染账号画像。</p>
+<p>如果你的内容能让同一类人反复停留、回复、收藏、关注，你就开始变成一个可推荐对象。</p>
+<p>我想起一个小故事。</p>
+<p>有两个人在集市摆摊。</p>
+<p>第一个人每天换货。今天卖杯子，明天卖袜子，后天卖玩具。他很勤奋，天天喊得嗓子哑，但没有老顾客。</p>
+<p>第二个人只卖修鞋工具。他的摊很小，但每次有人鞋坏了，别人都会说：去找那个修鞋的。他不需要解释自己是谁，市场已经给了他身份。</p>
+<p>X 账号也是这样。</p>
+<p>你不能每天都重新介绍自己。你要让系统和用户形成条件反射：</p>
+<p>看到 AI 独立开发机会，就想到你。</p>
+<p>看到 SEO 缺口，就想到你。</p>
+<p>看到小工具验证，就想到你。</p>
+<p>看到用户抱怨变产品，就想到你。</p>
+<p>所以我准备把 X 账号改造成一个公开实验室。</p>
+<p>每天做四件事：</p>
+<p>第一，搜索用户抱怨。</p>
+<p>比如我会搜：I wish there was、too expensive、anyone know a tool、this is annoying。</p>
+<p>我不找大词，我找痛感。</p>
+<p>第二，拆高互动内容。</p>
+<p>不是看谁火，而是看用户为什么愿意回复、转发、收藏。每条爆款后面都有一个行为诱因。</p>
+<p>第三，做极小 MVP。</p>
+<p>不做平台，不做大而全，只解决一个具体时刻。比如自由职业者催款邮件，不是 AI finance platform；YouTuber 标题变体，不是 AI content suite。</p>
+<p>第四，公开复盘。</p>
+<p>做对了写为什么，做错了也写为什么。失败比成功更能建立信任，因为失败说明你真的在前线。</p>
+<p>我现在有一个判断：</p>
+<p>未来做 X，最重要的不是文案技巧，而是研究能力。</p>
+<p>谁能更快从真实对话里找到需求，谁就有内容。</p>
+<p>谁能把需求变成实验，谁就有产品。</p>
+<p>谁能把实验变成复盘，谁就有信任。</p>
+<p>谁能把信任变成分发，谁就有生意。</p>
+<p>这才是账号的本质。</p>
+<p>不是表达自己。</p>
+<p>是把自己变成市场里一个可靠的观察点。</p>
+<p>一句话总结：</p>
+<p>不要做一个努力发帖的人。</p>
+<p>要做一个让系统和用户都知道你值什么的人。</p>
+<p>SOP</p>
+<ol>
+<li>每天固定搜索 30 分钟</li>
+</ol>
+<p>用 X 搜索用户抱怨、竞品评论、高互动内容、失败案例、产品发布。重点看评论区，不只看正文。</p>
+<ol start="2">
+<li>每天记录 10 条市场信号</li>
+</ol>
+<p>每条信号包括：用户是谁、痛点是什么、原话是什么、已有解决方案是什么、能否做成小工具、是否适合写内容。</p>
+<ol start="3">
+<li>每天产出 3 条短帖</li>
+</ol>
+<p>一条机会发现，一条产品/网站拆解，一条原则总结或失败复盘。</p>
+<ol start="4">
+<li>每两天产出 1 条长帖</li>
+</ol>
+<p>长帖必须有研究对象、过程、案例、结论、下一步验证，不写空泛观点。</p>
+<ol start="5">
+<li>每天回复 10 到 20 条高质量评论</li>
+</ol>
+<p>只回复目标圈层。每条回复要提供判断、补充案例、反例或框架。</p>
+<ol start="6">
+<li>每周做 1 个小 MVP 或 landing page</li>
+</ol>
+<p>不要超过 48 小时。只验证一个痛点，不做大系统。</p>
+<ol start="7">
+<li>每周做 1 篇复盘</li>
+</ol>
+<p>复盘包括：我假设什么、我做了什么、用户怎么反应、数据如何、下一步砍掉什么、保留什么。</p>
+<ol start="8">
+<li>每月整理 1 个资产</li>
+</ol>
+<p>把 30 天内容整理成数据库、报告、模板、免费工具、Newsletter 或产品页面。</p>
+<p>Checking List</p>
+<p>发帖前检查：</p>
+<p>这条内容是否服务同一个账号定位？</p>
+<p>是否能让模型更清楚地知道我是哪个领域的人？</p>
+<p>是否有明确目标用户？</p>
+<p>是否有具体痛点，而不是泛泛观点？</p>
+<p>是否有数字、截图、案例、过程中的至少一个？</p>
+<p>第一句话是否能让人停下来？</p>
+<p>读完后用户能不能学到一个动作？</p>
+<p>有没有引导真实回复，而不是廉价互动？</p>
+<p>有没有可能引发大量不感兴趣、静音、拉黑？</p>
+<p>是否值得目标用户收藏或转发？</p>
+<p>是否能引导用户点头像了解我是谁？</p>
+<p>是否能沉淀成文章、产品、数据库或复盘？</p>
+<p>是否和我未来赚钱路径有关？</p>
+<p>账号周检查：</p>
+<p>过去 7 天内容是否集中在 3 到 6 个主题内？</p>
+<p>有没有至少 1 篇深度案例？</p>
+<p>有没有至少 1 个真实实验？</p>
+<p>有没有从评论区得到产品线索？</p>
+<p>有没有记录失败？</p>
+<p>有没有把爆过的内容改写成第二版？</p>
+<p>有没有观察哪些内容带来关注，而不只是浏览？</p>
+<p>有没有建立固定栏目？</p>
+<p>有没有和目标圈层的人高质量互动？</p>
+<p>有没有一条内容明显偏离账号主线？</p>
+<p>5W2H</p>
+<p>Who：</p>
+<p>目标人群是 AI 独立开发者、小 SaaS 创始人、SEO 增长玩家、想用 AI 工具赚钱的人、正在找产品机会的人。</p>
+<p>What：</p>
+<p>账号内容是 AI 工具机会研究、X 用户抱怨分析、竞品拆解、MVP 构建、流量实验、收入复盘、失败教训。</p>
+<p>Why：</p>
+<p>因为 X 新推荐逻辑更依赖用户互动历史、内容相关性、多行为预测和负反馈控制。稳定、清晰、高密度的账号更容易被系统识别，也更容易让用户持续关注。</p>
+<p>Where：</p>
+<p>主阵地是 X。内容资产再同步到个人网站、Newsletter、GitHub、YouTube Shorts、小红书或公众号。X 用来发现需求和建立信任，网站用来沉淀 SEO 和变现。</p>
+<p>When：</p>
+<p>每天做搜索和短帖。每两天做长帖。每周做案例和 MVP。每月整理资产。热点出现后 24 小时内要把它翻译成你的领域观点。</p>
+<p>How：</p>
+<p>用搜索发现真实抱怨，用评论区验证痛点，用小 MVP 测试需求，用复盘建立信任，用持续栏目让算法和用户记住你。</p>
+<p>How much：</p>
+<p>前 30 天目标不是赚钱，是账号画像清晰。</p>
+<p>前 60 天目标不是爆款，是建立 2 到 3 个可重复栏目。</p>
+<p>前 90 天目标不是平台分成，是找到第一个能收费的小工具、模板、报告或服务。</p>
+<p>最后一句狠话：别再问我发什么能火。那是平庸之辈的问题。你该问的是，我今天能不能从互联网噪音里挖出一个别人还没看懂的赚钱信号。X 账号不是舞台，是雷达；不是日记，是武器。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/05/2026-05-16__published-2650967415-01__untitled" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-05-16__published-2650967414-01__175.html">← 一个“能不能洗澡”的网站，为什么能一个月内冲到 175 万访问？</a><a href="s23-how-i-automated-my-tiktok-content-workflow-from-scratch.html" style="text-align:right">我如何从零自动化我的 TikTok 内容工作流 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

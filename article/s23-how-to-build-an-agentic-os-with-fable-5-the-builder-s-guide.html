@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>用 Fable 5 构建 Agentic OS 的构建者指南 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI自动化AI搜索优化 How to Build an Agentic OS with Fable 5 – The Builder’s Guide">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>用 Fable 5 构建 Agentic OS 的构建者指南</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">SEO</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI自动化AI搜索优化 How to Build an Agentic OS with Fable 5 – The Builder’s Guide</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 5k 字</li><li>用 Fable 5 打造智能体操作系统的构建者指南。</li><li>如何用 Fable 5 构建一个 Agentic OS——构建者指南 2026 年 7 月 7 日 · 5 分钟阅读 · 查看原文 ↗ Claude AI Fa…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI自动化AI搜索优化</p>
+<p>How to Build an Agentic OS with Fable 5 – The Builder’s Guide</p>
+<p>中文译文 · 5k 字</p>
+<h5>一句话摘要</h5>
+<p>用 Fable 5 打造智能体操作系统的构建者指南。</p>
+<p>如何用 Fable 5 构建一个 Agentic OS——构建者指南 2026 年 7 月 7 日 · 5 分钟阅读 · 查看原文 ↗ Claude AI Fable 5 是现在能力最强的模型。随手用，它是生成令人印象深刻的错误的昂贵方式。放在一个合适的系统里用，它就变成你每天几美元能租到的最接近一个完整员工的东西。 本指南给你构建那个系统的实际文件、顺序和检查点。不是理论。不是哲学。是具体结构，无人值守地运行，保持诚实，并随时间不断改进。 设置 2 小时后你得到的东西： 一份坚如磐石的 CLAUDE.md 宪法，模型无法与它讨价还价 一个每日心跳循环，Fable 5 做决策但几乎不花 token（便宜模型干粗活） 一个绝不给自己作业打分的独立验证者 一份信任账本，按技能根据真实通过率自动授予和撤销自主权 一个目标目录，完成的工作变成会被重新验证的不变量，永远不会悄悄腐坏 一个自我执行的预算，在你超支之前警告你 可选的高级循环（quorum、ratchet、sparring、compost），带清晰的安装条件 前置条件 Bash + 终端 带 Fable 5 访问权限的 Claude Code（已启用用量额度） 带 OpenRouter key 的 llm CLI，用于便宜模型 jq、git、make、cron 一个至少有一条测试命令的仓库 3 条核心原则（一切都遵循这些） 法则，不是建议。每条规则都有一个编号、一个"绝不"、或一条检查它的命令。软建议会被优化掉。 没有任何东西给自己的作业打分。规划者、工作者、验证者和守门人是分开的几方。最后一方是确定性的。 完成的工作毕业成为不变量。一个你只验证一次的目标，只是一个带时间戳的假设。 BUILD 0：引擎配置（来自 Anthropic 自己的文档） 使用这些官方设置： BUILD 1：宪法（CLAUDE.md） 这个文件不可谈判。把它放在你仓库的根目录。 它必须包含的关键规则： 未经询问，绝不改动超过 X 行代码 绝不在无人值守时碰 auth、计费、迁移或生产配置 完成 = 验证脚本通过。其他一概不算。 绝不凭空捏造 secret、端点或约定 未经在 STATE.md 中提出，绝不添加依赖 绝不以自我评估来报告工作已完成 保持在 150 行以内。每一行都应该有一个编号、一个"绝不"、或一条可验证的命令。 BUILD 2：墙与门 创建 contract.md，含三个部分：自行行动、排队等我、叫醒我。 这个脚本在干净代码上必须 exit 0。整个系统都站在它上面。 BUILD 3：心跳（loop.sh） 这是通过 cron 每天运行的核心循环。 分诊阶段（便宜模型）决定是否有任何可行动的事。 指挥（Fable 5）决定下一步最佳行动。 工作者执行。 验证者检查。 守门人决定发布还是复核。 所有沟通都通过结构化工单进行。模型只看到它们需要看到的东西。 BUILD 4：信任账本 自主权是按技能授予的，而不是按 agent。在 trust.tsv 里跟踪运行次数和通过率。 20+ 次运行且 95%+ 通过率 → 自动发布 低于阈值 → 观望或排队 降级是自动的、大声的。账本对每一项技能都说真话。 BUILD 5：常驻目标 完成的工作毕业进入 goals/ 文件夹。每个目标都有一个谓词（shell 命令），每天检查一次。 如果一个目标失败，它就叫醒你并列出嫌疑对象。完成的工作再也不悄悄腐坏。 BUILD 6：预算执行 记录每一笔开销。每日检查在触顶时停止循环。确切知道每个阶段的花费。 BUILD 7-8：高级循环与运维 加上 quorum 投票、ratchet 指标、sparring（构建者 vs 破坏者）、每周 compost（提出系统改进建议）。 30 天信任时间表 第 1 周：有人监督，手动打勾 第 2 周：带复核的草稿 第 3 周：可信技能自动发布 第 4 周：成长、修剪，让系统自我改进 30 天后，你拥有一个真正的 Agentic OS，大部分时间无人值守地运行，保持诚实，并随时间复利能力。 这不是又一个 prompt 合集。这是实际的系统文件和规则，把 Fable 5 从令人印象深刻的 demo 变成可靠的基础设施。 今晚就从 BUILD 1 开始。做完检查点。当 verify-goals.sh 第一次在你以为已完成的东西上抓到一个静默回归时，你就会明白为什么这个结构重要。 模型从来不是难的那部分。在它周围构建一个当你不再盯着它时依然保持诚实的东西——那才是难的那部分。 你刚刚把它建出来了。 你构建你自己的人生。 Prompts - Model: claude-fable-5 - Context: 1M tokens, up to 128k output - Pricing: $10/M in, $50/M out - Effort: high (default) for most work, xhigh only for long conductor reviews - Never use prompts that ask it to "show your thinking" — this triggers refusals. 创建 guardrails/verify.sh——你的确定性最终守门（npm test、typecheck、lint 等）。 Makefile + cron 把一切串起来。 链接 loop.sh verify-goals.sh 标签：# X # Claude # AI # Guide # Fable 相关文章 10 个 SEO 反链 Claude 自动化，3 个月换来 6.1 万次 AI 提及 外链建设是试错的过程。 SEO AI Claude Automation</p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/">https://maxed.wiki/posts/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-how-to-build-an-agentic-os-using-kimi-k3-builder-s-guide.html">← 用 Kimi K3 构建 Agentic OS（构建者指南）</a><a href="s23-how-to-build-an-ai-agent-that-finds-clients-while-you-sleep.html" style="text-align:right">如何做一个在你睡觉时帮你找客户的 AI 智能体 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

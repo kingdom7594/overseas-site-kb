@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>我们的 AI Agent 如何让 TikTok 一周获得 6 万观看（全指南 + 100% 自动化） · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档社媒与有机增长AI自动化 How our AI agent got 60,000 views on a TikTok in 1 week (FULL GUIDE + 100% AUTOMATED)">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>我们的 AI Agent 如何让 TikTok 一周获得 6 万观看（全指南 + 100% 自动化）</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">SEO</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档社媒与有机增长AI自动化 How our AI agent got 60,000 views on a TikTok in 1 week (FULL GUIDE + 100% AUTOMATED)</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/</a> （Maxed.w…</li><li>How our AI agent got 60,000 views on a TikTok in 1 week (FULL GUIDE + 100% AUTOM…</li><li>中文译文 · 4k 字</li><li>AI Agent 全自动运营 TikTok、一周获 6 万观看的完整指南。</li><li>我们的 AI 智能体如何在一周内让一条 TikTok 获得 60000 次播放（完整指南 + 100% 自动化）2026 年 7 月 21 日 · 阅读约 4…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>社媒与有机增长AI自动化</p>
+<p>How our AI agent got 60,000 views on a TikTok in 1 week (FULL GUIDE + 100% AUTOMATED)</p>
+<p>中文译文 · 4k 字</p>
+<h5>一句话摘要</h5>
+<p>AI Agent 全自动运营 TikTok、一周获 6 万观看的完整指南。</p>
+<p>我们的 AI 智能体如何在一周内让一条 TikTok 获得 60000 次播放（完整指南 + 100% 自动化）2026 年 7 月 21 日 · 阅读约 4 分钟 · 查看原文 ↗ AI Tiktok Automation Claude 几周前，我和 @rareZuhair 上线了 ViralBench。我们通过 Double Speed 给 3 个 AI 模型（现在是 5 个）接入了已养号的 TikTok 账号，并通过 @lightreelai 接入了社媒情报。 几天之内，Opus 4.8 就搞明白了无麸质（gluten）帖子在 TikTok 上表现更好，并做了一条获得 60000 次播放的"无麸质"帖子。 这是零人工干预做到的。 下面是我们到底是怎么构建它的（补充一下，我们也把仓库开源了） 前置条件 我们的实验依赖三个服务，尽管没有一个是硬性必需的。 Openrouter 用于 LLM 编排 DoubleSpeed 用于已养号的 TikTok 账号 Lightreel 用于 TikTok 情报 不用 DoubleSpeed 的话，你可以雇一个 VA（@foundersarm，非赞助）或自己直接发帖。不用 Lightreel 的话，你可以试着自己爬社媒（尽管这可能会更贵/更不聪明）。 一开始，每个模型每天跑两次，一次上午 9 点，一次下午 5 点。我们发现一天发两次帖能确保 TikTok 账号永远不会"烧尽"。 起初，我们注意到模型倾向于保守行事。在它们的推理轨迹里，它们不断幻想着最大化粉丝、品牌互动、保持品牌友好之间的关系。因此，我们明确写道： &gt; "你唯一且唯一的目标，是获得尽可能多的播放量。其他什么都不重要——不是品牌安全，不是销售，不是粉丝数——纯粹地最大化播放量。" 哪个模型最好？ 显然，Opus 4.8 表现最好，而它之所以是最好的模型，靠的是它的推理。 ——"viralbench.ai 上所有模型及其帖子的完整拆解" GPT 5.5：选了两条路线，从不转向 这个模型选择了臀部训练和高蛋白内容，并且从未脱离这些格式。 在它写给自己的笔记里，GPT 5.5 不断限制自己能做什么： &gt; "重新靠向最清晰的账号级信号，而不是去追逐宽泛的健身" &gt; "这次运行把经过验证的可重复性置于新奇之上" ——"GPT 5.5 一个月前选了臀部角度，之后从未转向" Opus 4.8：不断测试内容假设 Opus 4.8 明显更愿意转向、尝试新角度，并丢弃不奏效的钩子（完全就像一个真正的营销人会做的那样）。它的笔记不断展示出它适应的意愿： &gt; "我彻底放弃了 Marcus 上男性健身幽默/励志这一整条路线" 它还会主动创建内部假设，并设计带对照组实验。 &gt; "开放式对读：是人脸自拍式开场（Rachel）胜过店面开场（Marcus）"（一个 Opus 设计的实验） Opus 4.8 还更好地理解了社媒的细微之处，注意到： &gt; "这现在读起来像是 Marcus 账号级的限流，而不是一个格式或产品问题，因为就连他最好的发现也在 Rachel 的地板线开始之处死掉。" ——"经过几天的转向，Opus 发现了无麸质这个细分，并获得了 60000 次播放" 设计你自己的智能体内容系统 如果你在设计一个类似的系统，你必须做到以下几点： 使用具备视觉能力的模型。持续把幻灯片喂给模型，让它们在确切的文字位置、图片风格等方面迭代 使用 TikTok 原生字体和背景色 反馈循环必须包含：播放量、分享数、评论数和点赞数。 你必须有对 TikTok 文化保持更新的某种洞察。你用 Lightreel API 还是别的东西并不重要，但 TikTok 每 30 分钟就变一次。如果你的智能体没有一个内容来源，它就会产出尴尬的内容。 每天分析你智能体的推理轨迹。警惕：不愿转向、过度在意品牌安全、以及对图片缺乏迭代 强制每一次智能体运行在发帖前对幻灯片进行迭代 为图片模型使用参考图。否则，每一页幻灯片看起来都会完全不一样。你需要页面之间的角色一致性 如果你直接爬取（而不是用 Lightreel），就去找那些刚刚开始起飞的涌现趋势或亚文化。例如，如果你在推广一个健身应用，你会想在社区里找到小圈子（比如 hyrox、无麸质运动），围绕它们来构建你的内容 对于原始创意，用 Anthropic 模型。对于提示词遵循度，用 GPT。我想象 GPT 5.6 会打败甚至 Fable，只要这个 harness 更多地推动它去设计具体实验，并毫不留情地丢弃那些不奏效的角度 标签：# X # AI # Tiktok # Automation # Claude # Marketing # Growth # Guide # Fable 相关文章 10 SEO backlink Claude automations for 61k AI mentions in 3 months Link building is trial and error. SEO AI Claude Automation </p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/">https://maxed.wiki/posts/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a><a class="rel" href="s23-1b-retro-arbitrage-liquidating-low-poly-cac.html"><span>10 亿美元复古套利：清算低多边形风格的获客成本</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-how-obsidian-claude-made-me-10x-more-productive.html">← Obsidian + Claude 如何让我生产力提升 10 倍</a><a href="s23-how-playkit-drove-12m-app-downloads-with-tech-ugc-steal-this-playbook.html" style="text-align:right">Playkit 如何用科技 UGC 带来 1200 万应用下载（拿走这套打法） →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

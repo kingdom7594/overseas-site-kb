@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>每周三/周五「晴骑雨羽」运动局：我怎么让 AI 自动排期、盯天气切场、同步官网与 Luma · 网站出海知识库</title>
+<meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 03 / 100 篇查看专栏总目录 →🚲🏸 叙事体实战复盘 · 文末附一键复制给 AI Agent 的完整 SOP">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>每周三/周五「晴骑雨羽」运动局：我怎么让 AI 自动排期、盯天气切场、同步官网与 Luma</h1>
+
+<div class="meta"><time>2026-12-16</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">Cloudflare</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>📚 所属专栏：《我用 AI 做的 100 件事》 · 第 03 / 100 篇查看专栏总目录 →🚲🏸 叙事体实战复盘 · 文末附一键复制给 AI Agent 的完整 SOP</p></div>
+<div class="box"><h2>要点</h2><ul><li>晴雨只记一个统一集合点，永不流局：全部统一在深圳 · 立桥城购物中心（地铁 9 号线怡海站 C 口，14:50 碰头）。</li><li>时间不死板锁死周五：大家普遍偏好周五下午（「运动星期五」），常规默认优先周五；但只要撞上我异地出差或法定节假日（比如 12/25 圣诞 + 杭州行程、1/1 元旦），就提前顺滑调到周三下午 15:00–17:00（「运动星期三」）。</li><li>中文专题页 liangchenmei.com/cycling/ 与英文专题页 /cycling/en/（方便在深圳的海外独立开发者查看）；</li><li>手机免密码切场后台 /cycling/admin/（noindex，走邮箱 6 位 OTP 验证码登录）；</li><li>中英文 AI Agent 扩散简报 agent-brief.md（其他人的 AI Agent 搜活动时直接读纯 Markdown）；</li><li>标准日历文件 calendar.ics（Apple Calendar / Google Calendar 一键订阅）；</li><li>微信群短版、朋友圈版、X 双语版 3 套即拷即用的宣传模板。</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>📚 所属专栏：<strong>《我用 AI 做的 100 件事》</strong> · 第 03 / 100 篇<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">查看专栏总目录 →</a>🚲🏸 叙事体实战复盘 · 文末附一键复制给 AI Agent 的完整 SOP</p>
+<p>📋 多平台与 AI Agent 一键复制直接丢给 Claude Code / Antigravity / Cursor / Codex 复刻同款，或复制至公众号 / X / 小红书<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-qingqi-yuyu-weekly-sports-automation.md">查看 .md 原文</a>预览</p>
+<p>晴天前海绿道骑行、遇雨原地立桥城 3F 室内羽毛球——一套 0 额外 SaaS 月费、把每周锻炼自动化跑一整年的真实系统。<strong>🧭 一句话导读：</strong>做独立开发和海外网站久了，每天坐电脑前十几个小时，人最容易废掉的是腰和线下连接。我干脆把自己每周在深圳约的线下锻炼小局（<strong>「晴骑雨羽」</strong>），交给一份 <code>events.json</code> + 免费气象熔断 + 冲突哨兵 + Cloudflare D1 手机切场后台 + Ego Lite 滚动克隆 Luma，彻底卸掉运营琐事。<strong>文末附一键复制给你的 AI Agent 直接照做的 6 阶段 SOP</strong>，任何城市都能半天复刻。 </p>
+<p>先聊一个很多人听完会笑的真实痛点：做独立开发和海外网站久了，人最容易废掉的往往不是技术，而是腰和社交圈。</p>
+<p>每天对着屏幕看数据、跑 Agent、改代码，一坐就是十几个小时。平时总想着“这周一定要出去骑车、打球，顺便见见深圳同样折腾出海的朋友”，可真要自己每周手动建 Luma 报名链接、更新个人网站排期、看深圳天气预报、发现下雨又在群里挨个解释改期、万一撞上圣诞节或出差还要临时道歉调时间——只要烦上两次，这个好习惯基本就凉了。</p>
+<p>所以我干脆把它做成<strong>《我用 AI 做的 100 件事》里的第 03 件真事</strong>：既然我本来就要每周坚持锻炼、打球、骑车，那就让 AI 和自动化脚本替我把排期、冲突预警、盯天气切场、双语官网、日历订阅和 Luma 报名页全管起来，我每周只管准点人到场出汗、认识新朋友就行。</p>
+<p>顺便坦白一句，这篇复盘同样是我按真实搭建和踩坑过程口述、让 AI 帮我整理出来的叙事长文。<strong>拉到文章最后，你可以直接一键复制完整执行指令丢给你的 AI Agent</strong>，半天就能在你的城市搭出一套同款每周运动局系统。</p>
+<h3>一、从“每周五骑车”踩到下雨坑，长出「晴骑雨羽」四个字</h3>
+<p>最开始这个小局非常简单粗暴：叫“运动星期五”，约着周五下午 15:00–17:00 去深圳前海绿道骑共享单车。</p>
+<p>结果第一期（<code>2026-12-11</code>）老天爷就给我们上了第一课——<strong>当天正好下雨！</strong></p>
+<p>放在平时，户外骑行局遇到下雨基本只有两个结局：要么干脆取消延期下周，要么在群里来回拉扯换地点，折腾完大家出门的兴致也没了。但我那天一想，人本来就是要每周出来动一动、出出汗、聊聊天，凭什么下点雨就流局？</p>
+<p>于是当场进化出了现在的正式名字——<strong>「晴骑雨羽」</strong>，顺手把最容易劝退人的两个摩擦砍得干干净净：</p>
+<ul>
+<li><strong>晴雨只记一个统一集合点，永不流局</strong>：全部统一在<strong>深圳 · 立桥城购物中心（地铁 9 号线怡海站 C 口，14:50 碰头）</strong>。☀️ 晴天就在楼下扫共享单车出发，沿桂湾河公园 → 前湾公园 → 前海石公园 → 欢乐港湾平路慢骑 1–2 小时，每半小时停在树荫下歇脚聊出海；🌧 一旦遇雨或雨后路面湿滑，<strong>原地坐电梯直上立桥城 3 楼室内羽毛球馆开打</strong>——不用换地址、不用延期，2 个人就能单打、4–8 个人双打轮换，我常备 2 支备用球拍，场地费 AA，打完直接下 1 楼喝奶茶或 AA 吃晚饭，风吹不着雨淋不着。</li>
+<li><strong>时间不死板锁死周五</strong>：大家普遍偏好周五下午（「运动星期五」），常规默认优先周五；但只要撞上我异地出差或法定节假日（比如 12/25 圣诞 + 杭州行程、1/1 元旦），就提前顺滑调到<strong>周三下午 15:00–17:00（「运动星期三」）</strong>。等线下一起动过的朋友多了，周末或其他时间大家也可以在固定群里随时自由约。</li>
+</ul>
+<h3>二、整套 AI 自动化架构：1 份 JSON 管全局，4 环闭环 0 月费</h3>
+<p>线下规则顺了，技术上我坚持一个铁律：<strong>不买任何动辄几十美金一个月的活动 SaaS，也不靠疯狂烧大模型 Token 撑场面</strong>。整个系统拆成 4 个非常干净的工程环，跑起来几乎零成本：</p>
+<p>图 1：「晴骑雨羽」全自动 4 环架构——从单真源 events.json 与 Cloudflare D1 实时切场，到免费 met.no 气象熔断、冲突哨兵与 Ego Lite 克隆 Luma。</p>
+<h4>第 1 环：单真源 events.json 一键生成官网 6 件套</h4>
+<p>以前维护线下活动最烦的是信息到处打架：Luma 改了日期、官网忘了改、英文页停在上个月、发群里的文案还得现写。现在所有静态排期只认唯一一份文件 <code>cycling/events.json</code>——里面装好当期活动、未来 4–6 期预排期、往期归档、立桥城坐标、晴雨双路线和中英文对照。</p>
+<p>每次改完 JSON，跑一条 <code>python3 scripts/build_cycling_site.py</code>，3 秒钟一口气吐出全部 <strong>6 件套</strong>：</p>
+<ul>
+<li>中文专题页 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/cycling/">liangchenmei.com/cycling/</a> 与英文专题页 <a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/cycling/en/">/cycling/en/</a>（方便在深圳的海外独立开发者查看）；</li>
+<li>手机免密码切场后台 <code>/cycling/admin/</code>（<code>noindex</code>，走邮箱 6 位 OTP 验证码登录）；</li>
+<li>中英文 AI Agent 扩散简报 <code>agent-brief.md</code>（其他人的 AI Agent 搜活动时直接读纯 Markdown）；</li>
+<li>标准日历文件 <code>calendar.ics</code>（Apple Calendar / Google Calendar 一键订阅）；</li>
+<li>微信群短版、朋友圈版、X 双语版 3 套即拷即用的宣传模板。</li>
+</ul>
+<h4>第 2 环：Cloudflare D1 实时覆盖层——下雨 15 秒手机切场，免重新部署</h4>
+<p>纯静态网页有个天然短板：活动当天突然下阵雨，我人已经在地铁上了，总不能掏出 MacBook 改 JSON、<code>git push</code> 再干等构建发布吧？</p>
+<p>解法非常轻巧：在 Cloudflare Pages 上挂了两个轻量级 Functions + 免费 D1 表（<code>/api/cycling-state</code> 与 <code>/api/cycling-rsvp</code>）。前端打开官网时会异步拉取 D1 实时覆盖状态；一旦变天，我直接手机打开 <code>/cycling/admin/</code>，收个邮箱 OTP 验证码点一下<strong>「切立桥城 3F 室内羽毛球」</strong>，15 秒内中英文官网顶部横幅和集合指引全部同步切换。站内还留了选填留联表单（微信号/手机号/邮箱全选填），提交后直接走 Cloudflare Email Sending 给我发邮件通知。</p>
+<h4>第 3 环：两个 0 Token 守护哨兵——提前 30 天避撞期 + 免费 met.no 气象熔断</h4>
+<p>整套系统最省心的，是挂在 Mac LaunchAgent 上、几乎零大模型 Token 消耗的两个确定性 Python 哨兵：</p>
+<p>| 自动化节奏 | 触发时间 | 负责动作（核心机制） | Token / 费用 |<br />
+| 节奏 0 · 冲突哨兵 | 每日 08:45 &amp; 19:30 | 把未来 4 期排期同步进个人日程库，交叉扫描异地出差 T-1 缓冲 × 圣诞/元旦节假日 × Luma 与公众号就绪，提前 14–30 天邮件建议切周三（72h 指纹防轰炸） | 0 Token / $0 |<br />
+| 节奏 A · 滚动上新 | 每周一 09:30 | 归档上期至 past_events ，用 Ego Lite 克隆保底未来至少 2 期 Luma 活动，重编官网 6 件套并推送上线 + 发周报邮件 | 极低 / $0 |<br />
+| 节奏 B · 赛前预警 | 赛前 22 小时（周四/周二 18:00） | 只读同步 Luma 报名人数，调 api.met.no 拉深圳前海（ 22.52°N, 113.89°E ）13:00–19:00 逐时降雨/风速 + NOAA 天文日落公式，给出绿/黄/红切场建议 | 0 Token / $0 |<br />
+| 节奏 C · 当日定稿 | 活动当天 10:00 | 确定性最终天气复核（如降水概率 ≥50% / 降水量 ≥3mm / 阵风 ≥38 km/h 直接红灯切 3F 羽毛球），自动落邮件确认 | 0 Token / $0 |</p>
+<p>这里特别提一个我很喜欢的小细节：脚本里顺手写了一段 <strong>NOAA 天文日落公式</strong>（误差 ±2 分钟），自动算出深圳活动当天几点天黑。比如 12 月冬天 17:40 左右天就暗了，这就倒逼着我们 15:00–17:00 骑行刚好在天黑前安全收尾，不会骑到一半摸黑找路。</p>
+<h4>第 4 环：Ego Lite 滚动克隆 Luma，不花冤枉钱买高价 API 套餐</h4>
+<p>很多人以为对接 Luma 非得升级昂贵套餐开官方 API，其实对个人小局来说完全没必要。我直接让 AI 通过 <strong>Ego Lite 浏览器</strong>复用我自己已登录的 Luma 账号态，每周滚动克隆补齐未来至少 2 期活动（自带 <code>1080×1080</code> 海报、10 人软上限 + Waitlist、中英双语晴骑雨羽说明），全程不碰明文密码，顺带把报名人数同步回来写进赛前邮件。</p>
+<h3>三、真实踩过的 3 个大坑（后来全焊进了硬规则）</h3>
+<p>写自动化实战绝不能只挑好听的讲，下面这三个是我真踩过、后来直接写进代码和 SOP 死规矩里的坑：</p>
+<ul>
+<li><strong>自办活动游离在个人日程库外，差点撞上圣诞 + 杭州出差</strong>：一开始我只把排期写在网站 JSON 里，没进个人日程系统，结果差点没提前注意到 12/25 圣诞节和 12/26 杭州行程。后来上线了每日早晚的 <code>agentos_proactive_conflict_sentinel.py</code>，把自办活动、机酒行程和节假日全部合表交叉扫，提前三周就自动提醒我把 12/25 和 1/1 顺滑调到了周三。</li>
+<li><strong>AI 克隆 Luma 时点错跨月日期，造出「幽灵过去活动」</strong>：有一次让 AI 克隆 Luma 活动，脚本在日历弹窗里用了模糊选择器点数字 <code>"23"</code>，结果一脚踩进上个月的灰色跨月格，把新活动直接克隆进了 <code>Past Events</code>！踩完这次坑我们直接立了铁律：<strong>严禁用模糊日历格子点击，克隆后一律精确写入 ISO start_at / end_at ，并且必须同时核验日历的 period=future 和 period=past 两个列表，确认 0 幽灵活动才算完工。</strong></li>
+<li><strong>克制规模，拒绝一上来就拉几百人广告僵尸群</strong>：以前见过太多线下活动二维码全网一撒、三天拉满 300 人，结果 99% 从没见过面，最后群里全剩互发链接。所以我立了个很明确的规矩：<strong>固定微信群只拉线下真正一起骑过车或打过球的朋友（自愿进群）</strong>。平常 2–6 个人最舒服，7–8 个人也刚好，后面也不会扩太多人——小而真，才能每周不断更地跑一年、跑五年。</li>
+</ul>
+<h3>四、一键复制给你的 AI Agent：6 阶段 SOP 直接照做</h3>
+<p>无论你在哪个城市，只要你也想用 AI 搭一套<strong>「单真源 JSON + 双语官网 + .ics 日历 + 免费天气熔断 + D1 手机切场 + Luma 滚动同步」</strong>的每周运动或兴趣小局，直接点下面按钮一键复制整段指令，粘给你的 <strong>Claude Code / Antigravity / Cursor / Codex</strong> 就能半天跑通！</p>
+<p><strong>🤖 一键复制给 AI Agent 的完整执行指令</strong></p>
+<pre><code>请你帮我搭建一套「每周城市线下运动/兴趣小局」的 AI 自动化运营系统（零额外 SaaS 月费、单真源驱动官网 + Luma + 免费天气切场 + 邮件提醒）。
+
+【先向我确认这 6 个参数再动手】
+1. 活动名称与城市（如：北京周末跑羽局 / 上海滨江骑行羽毛球局）
+2. 常规时间与备选时间（如：默认周五 15:00–17:00，冲突调周三 15:00–17:00）
+3. 统一集合地点与经纬度（建议晴天户外路线 + 雨天原地室内 Plan B，永不流局）
+4. 我的个人静态网站仓库路径（或新起一个 Cloudflare Pages 静态页）
+5. 是否接入 Luma 日历（如有，提供我的 Luma Calendar URL，复用已登录浏览器态，绝不硬编码密码）
+6. 接收每周运营简报的我的邮箱地址
+
+【请严格按以下 6 阶段 SOP 顺序执行】
+阶段 1 · 建立单一事实源（events.json）
+- 设计结构化 events.json：包含 club 信息、current_event、upcoming_events（滚动维护未来 4 期）、past_events、Plan A（晴天路线分段）与 Plan B（遇雨室内备选场馆）、以及微信群/朋友圈/X 三套即拷文案模板。
+
+阶段 2 · 编写静态站点生成器（build_club_site.py）
+- 一键从 events.json 生成：中文活动页、英文活动页（可选）、供其他 AI Agent 读取的纯文本 agent-brief.md、标准日历订阅文件 calendar.ics，保证手机端 390px 与 PC 端 0 溢出。
+
+阶段 3 · 接入 Cloudflare D1 实时切场与选填留联（免重部署改天气状态）
+- 编写轻量 API /api/club-state（前端异步读取实时天气/切场覆盖通知）与免密码邮箱 OTP 轻后台 /club/admin/，下雨时手机 15 秒一键切 Plan B，无需重新部署整站；选填留联提交后发邮件提醒主理人。
+
+阶段 4 · 编写 0 Token 免费气象熔断 + 天文日落 + 冲突哨兵脚本
+- 使用挪威气象局官方免费接口 api.met.no（无需 API Key）按活动地经纬度拉取活动时段逐时降雨与风速，按绿/黄/红三档自动判断 Plan A 或 Plan B；
+- 内置 NOAA 天文日落公式自动提示当日天黑时间；
+- 建立日程冲突哨兵，交叉检查未来 4 周排期、法定节假日与我的个人日程，提前 14–30 天发邮件预警建议调期（带 72h 去重防骚扰）。
+
+阶段 5 · 接入 Luma 滚动排期与双列表防幽灵校验
+- 每周一通过浏览器复用登录态克隆补齐未来至少 2 期 Luma 活动（设人数软上限 + Waitlist）；
+- 硬校验规则：严禁靠模糊日历数字格点日期，必须校验精确 ISO start_at/end_at，并同时检查 Luma 的 future 与 past 两个列表确认无跨月误建的幽灵活动。
+
+阶段 6 · 配置 4 个自动化定时节奏与干跑验收
+- 节奏 0：每日早晚冲突哨兵（0 AI Token）
+- 节奏 A：每周一 09:30 归档上期 + 补齐未来 2 期 + 推送官网
+- 节奏 B：赛前 22 小时同步报名人数 + 晴/雨切场预警邮件
+- 节奏 C：活动当天 10:00 最终天气复核邮件
+- 全部先跑通 --dry-run / self-test 并在真实浏览器双端验绿后交付。
+</code></pre>
+<ul>
+<li><strong>✅ Step 1 · 锁定晴雨双模式</strong>：选定一个地铁直达、晴天能出发、下雨原地就能进室内馆（羽毛球/乒乓球/咖啡聊）的统一集合点，彻底消灭“下雨就流局”。</li>
+<li><strong>✅ Step 2 · 建单真源 events.json</strong>：把当期、未来 4 期、往期记录、路线与转发文案全部收口到一份 JSON。</li>
+<li><strong>✅ Step 3 · 一键生成官网 6 件套</strong>：跑生成器产出中英文页、<code>agent-brief.md</code>、<code>calendar.ics</code> 与转发模板，部署到 Cloudflare Pages。</li>
+<li><strong>✅ Step 4 · 挂 D1 手机切场开关</strong>：接通 <code>/api/state</code> 与邮箱 OTP 轻后台，出门在外 15 秒用手机切换晴/雨模式。</li>
+<li><strong>✅ Step 5 · 挂上免费气象 + 冲突哨兵</strong>：接 <code>api.met.no</code> + NOAA 日落公式 + 节假日/出差冲突预警，配好 LaunchAgent / Cron（0 额外 API 费）。</li>
+<li><strong>✅ Step 6 · 守住克制的线下群原则</strong>：滚动保底未来 2 期 Luma（严守 ISO 日期与 future/past 双校验），固定微信群只拉线下真正一起锻炼过的朋友，小圈子细水长流。</li>
+</ul>
+<p><strong>🚲🏸 只在本篇推荐：欢迎深圳附近的朋友来「晴骑雨羽」每周线下锻炼局</strong><br />
+ 专栏前两篇都没带活动推荐，只在今天这篇聊运动局自动化的文章末尾认真邀约一下：如果你<strong>正好就在深圳南山、前海或宝安附近</strong>（不用大老远折腾通勤），平时也在折腾 AI、海外网站或独立产品，欢迎每周三或周五下午 <code>15:00–17:00</code>（14:50 在立桥城购物中心 · 地铁 9 号线怡海站 C 口碰头）一起出来动一动——<strong>每周都有局</strong>，晴天扫共享单车骑前海绿道，下雨原地直上 3 楼室内羽毛球馆开打、打完 1 楼喝奶茶聊项目。<br />
+ 平时我自己每周都会固定锻炼、打球、骑车，<strong>我们只拉线下真正见过面、一起打过球或骑过车的朋友进固定群</strong>，平时经常约球、聊点真实业务，小圈子不扩太多人，细水长流最舒服。<br />
+ 👉 近期排期、路线与选填留联：<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/cycling/">liangchenmei.com/cycling/</a> ｜ 👉 Luma 长期日历：<a target="_blank" rel="noopener noreferrer" href="https://luma.com/sz-chuhai-ride">luma.com/sz-chuhai-ride</a></p>
+<p>📚 《我用 AI 做的 100 件事》专栏导航（03 / 100）<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/ai-family-photobook-timeline-workflow">← 上一篇 · 第 02 件事 1.7 万张家庭照 + 5 年微信 → 7 本零裁剪过塑相册与证件专册</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/100-things-with-ai">🧭 专栏总目录 《我用 AI 做的 100 件事》全部已上线清单与预告</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/blog/xiaomi-remote-2pro-voice-setup-guide">🚀 回到第 01 件事 99 元小米蓝牙语音遥控器 2 Pro：一只手躺着语音指挥 AI</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/blog/ai-qingqi-yuyu-weekly-sports-automation" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-ai-family-photobook-timeline-workflow.html">← 我把电脑里 1.7 万张家庭照片和 5 年微信交给本地 AI，一下午做出了 7 本可打印过塑的相册和证件专册</a><a href="s23-100-things-with-ai-2027-manifesto.html" style="text-align:right">我用 AI 做的 100 件事（第 00 篇 · 2027 序言）：不预设死清单，只写亲手实操过且有趣有意义的事 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OpenClaw 企业实战指南从&quot;养只龙虾&quot;到&quot;养个数字员工&quot;的完整操作手册 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-08T00:06:41+08:00AI / AI方法论 / Methodology工具 / Tool…">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>OpenClaw 企业实战指南从&quot;养只龙虾&quot;到&quot;养个数字员工&quot;的完整操作手册</h1>
+
+<div class="meta"><time>2026-04-08</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">Discord</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-04-08T00:06:41+08:00AI / AI方法论 / Methodology工具 / Tool…</p></div>
+<div class="box"><h2>要点</h2><ul><li>Wikipedia - OpenClaw 词条</li><li>Fortune - OpenClaw 中国AI热潮报道</li><li>Fortune - Peter Steinberger 创始人专访</li><li>TechCrunch - Steinberger 加入 OpenAI</li><li>VentureBeat - OpenClaw 企业启示5大要点</li><li>Malwarebytes - OpenClaw 安全评估</li><li>Caixin Global - 腾讯 QClaw 微信集成</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-08T00:06:41+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/xN1SNa6qL-5umO7rkoajSg">原文链接 / Source link</a></p>
+<p>本报告所有信息均通过互联网公开渠道整理而成，仅供参考学习</p>
+<p>🦞 OpenClaw 企业实战指南</p>
+<p>从"养只龙虾"到"养个数字员工"的完整操作手册</p>
+<p>用得好 vs 用得差 · 用与不用 · 1年/3年/5年/10年的差距有多大</p>
+<p>⚡ TL;DR 速读卡片（30秒看完核心）</p>
+<p>它是什么：一个开源 AI Agent，能像真人员工一样自主执行任务——收发邮件、管日历、写代码、监控服务器、自动化业务流程</p>
+<p>谁做的：奥地利开发者 Peter Steinberger，做了13年PDF工具后1小时写出原型，现已加入 OpenAI</p>
+<p>多火：GitHub 28万+ Stars，中国用户量已超美国，腾讯推出 QClaw 接入微信，深圳千人排队"装龙虾"</p>
+<p>企业用：邮件分拣效率提升78%，客户 onboarding 从4小时→15分钟，能当7×24小时数字员工</p>
+<p>风险：安全问题突出——Cisco 发现恶意 Skill 可窃取数据，荷兰已发警告，中国限制政府机关使用</p>
+<p>📋 Cheatsheet：OpenClaw 企业决策一张表</p>
+<p><strong>适合场景</strong> · 邮件分拣、日报生成、CI/CD监控、客户 onboarding、社区运营、内容分发</p>
+<p><strong>不适合场景</strong> · 涉密数据处理、金融交易执行、医疗决策、未经审计直接上生产环境</p>
+<p><strong>最低部署</strong> · 一台 Mac/Linux/VPS + 一个 LLM API Key（Claude/GPT/DeepSeek）+ 30分钟配置</p>
+<p><strong>月成本</strong> · API 费用约 $20-100/月（取决于使用量），VPS 约 $5-20/月，本地模型可免费</p>
+<p><strong>安全底线</strong> · Docker 隔离 + 最小权限 + 专用账号 + 人工审批敏感操作 + 不碰生产数据</p>
+<p>2026年3月，深圳腾讯总部门口，近1000人排队等着让工程师往自己笔记本上装一个软件。这个软件的名字叫 OpenClaw——一个开源 AI Agent，中国网友亲切地叫它「养只龙虾」。隔壁百度总部也在排队。工程师们就在大楼门口支了张折叠桌，一个一个帮路人装。这画面，像极了2007年第一代iPhone发售时苹果店门口的景象。只不过这次，排队的不是果粉，是想拥有一个7×24小时数字员工的普通人。</p>
+<p>有人可能会问：不就是个AI助手吗？ChatGPT、Claude、Kimi 不是早就有了？</p>
+<p>不一样。完全不一样。</p>
+<p>以前的 AI 助手是「你问它答」，你不开口它就傻坐着。而 OpenClaw 是「你说一句，它干一堆」——它能自己发邮件、自己安排日程、自己监控服务器、自己提 PR、自己写周报、自己帮你在社交媒体上做品牌监测……你睡觉了它还在干活。</p>
+<p>更夸张的是，它还能自己给自己写新技能。对，你没看错，这玩意儿会自己进化。</p>
+<p>✦ ✦ ✦</p>
+<p>一 它到底是什么？——一个不睡觉的数字员工</p>
+<p>🦞 Who：谁造的这只"龙虾"？</p>
+<p>OpenClaw 的创造者是奥地利开发者 Peter Steinberger。这哥们的人生故事本身就是一出好戏：</p>
+<p>2011年<br />
+在奥地利维也纳理工大学学完医学计算机科学后，创立 PSPDFKit——一个做PDF处理的公司</p>
+<p>2011-2024年<br />
+花了整整13年把 PSPDFKit 做成全球顶级PDF SDK，Dropbox、IBM、各大银行都在用，据报道2021年以约1亿欧元卖掉大部分股份</p>
+<p>2024年<br />
+彻底倦怠，买了张单程票飞到马德里，开始"gap year"</p>
+<p>2025年4月<br />
+手痒试了试 AI，发现世界已经变了——AI 能处理所有无聊的代码管道工作</p>
+<p>2025年11月<br />
+花1个小时写出 OpenClaw 原型。对，就1个小时。这是他的第44个AI项目</p>
+<p>2026年1月底<br />
+病毒式爆发，GitHub Stars 火箭式增长</p>
+<p>2026年2月14日<br />
+情人节这天宣布加入 OpenAI，Sam Altman 称他为「天才」。OpenClaw 移交给开源基金会</p>
+<p>"I was annoyed that it didn't exist, so I just prompted it into existence."</p>
+<p>「我就是觉得这东西怎么没人做，然后我就用 Prompt 把它'说'出来了。」</p>
+<p>13年做PDF，1小时做了个杀死PDF的东西。这就是典型的「颠覆者就是行业内部人」的剧本。</p>
+<p>🔥 What：它到底能干啥？</p>
+<p>简单说，OpenClaw 就是一个「能真的干活的 AI」。Peter 自己的定义就四个字：</p>
+<p>"The AI that actually does things."</p>
+<p>「真正能办事的 AI。」</p>
+<p>它和 ChatGPT/Claude 的关系，类似于「大脑」vs「身体」的关系——OpenClaw 本身不是大模型，它是给大模型装上手和脚的那个框架。你可以选 Claude、GPT、DeepSeek、Kimi 等任何一个模型作为它的"大脑"，然后它就能通过 WhatsApp、Telegram、Discord、微信等聊天工具帮你执行各种任务。</p>
+<p>📋 OpenClaw 核心架构一句话</p>
+<p><strong>你（聊天工具）</strong> → <strong>OpenClaw（Agent框架）</strong> → <strong>LLM大脑（Claude/GPT/DeepSeek）</strong> → <strong>Skills（技能插件）</strong> → <strong>执行各种操作</strong></p>
+<p>关键词是三个：</p>
+<p>1本地运行——数据在你自己电脑/服务器上，不上云</p>
+<p>2自主执行——不用你一步步指挥，给个目标它自己干</p>
+<p>3永不停歇——支持 Cron 定时任务，你睡了它还在干</p>
+<p>📊 How Big：到底有多火？</p>
+<p><strong>GitHub Stars</strong> · 280,000+（超越 React，史上增速最快的开源项目之一）</p>
+<p><strong>社区 Skills</strong> · 5,400+ 个社区贡献的技能插件</p>
+<p><strong>峰值流量</strong> · 单周 200万 访客</p>
+<p><strong>中国市场</strong> · 用户量已超越美国，腾讯云在17个城市提供免费部署服务器</p>
+<p><strong>商业生态</strong> · 有人靠上门安装 OpenClaw 收费500元/次，卸载另收费</p>
+<p><strong>最新动态</strong> · NVIDIA 刚发布 NemoClaw 优化工具包，腾讯 3月16日成为官方赞助商</p>
+<p>连马化腾都忍不住发朋友圈感叹：「没想到这么火。」</p>
+<p>✦ ✦ ✦</p>
+<p>二 企业实战场景：它到底怎么帮你赚钱/省钱？</p>
+<p>好了，梗和历史讲完了，下面进入正题：企业到底怎么用这玩意儿？</p>
+<p>场景 A：邮件自动分拣 + 智能回复</p>
+<p>❌ 没用 OpenClaw 之前</p>
+<p>客户经理每天花 2小时+ 处理 50-100 封邮件，手动分类紧急程度，手动起草回复。重要邮件经常淹没在垃圾邮件里。</p>
+<p>✅ 用了 OpenClaw 之后</p>
+<p>每30分钟自动扫描收件箱，按紧急程度分类，给常规咨询自动起草回复，然后通过 Slack 发一份优先级摘要给你。客户经理只需花 25分钟审核摘要和批准回复。</p>
+<p>"Every morning at 8 AM, scan my inbox. Categorize by urgency. Draft replies for routine queries. Send me a summary on Slack."</p>
+<p>「每天早8点，扫描我的收件箱。按紧急程度分类。给常规查询起草回复。在 Slack 给我发个摘要。」</p>
+<p>ROI：时间节省 78%。一个5人销售团队一年能省出 2,600+小时。</p>
+<p>场景 B：新客户 Onboarding 自动化</p>
+<p>❌ 没用 OpenClaw 之前</p>
+<p>新客户签约后需要 3-4小时 行政操作：建项目文件夹、发欢迎邮件、建 CRM 记录、排 Kickoff 会议、配权限……</p>
+<p>✅ 用了 OpenClaw 之后</p>
+<p>给 OpenClaw 发一条消息，触发整个 onboarding 流程——建文件夹、发邮件、更新 CRM、创建日历邀请、分配权限——全部在 15分钟内搞定。</p>
+<p>场景 C：Solo Founder「四个分身」战术</p>
+<p>这是目前独立开发者/小团队最火的一个用法——用 OpenClaw 跑多个 Agent 组成虚拟团队：</p>
+<p>Milo<strong>策略 Agent</strong> · 负责大方向规划和协调其他 Agent</p>
+<p>Josh<strong>开发 Agent</strong> · 负责写代码、Review PR、架构决策</p>
+<p>Agent3<strong>营销 Agent</strong> · 负责竞品调研、内容创意、Reddit 监控</p>
+<p>Agent4<strong>商务 Agent</strong> · 负责定价分析、指标追踪、增长策略</p>
+<p>全部通过一个 Telegram 群聊控制。一个人，当四个人用。这不是科幻，这是真实案例。</p>
+<p>场景 D：每日晨报 + 智能日程管理</p>
+<p>这是 OpenClaw 最受欢迎的用法，没有之一：</p>
+<p>🌅 每天早上7点你会在 WhatsApp 收到：</p>
+<p>✦ 今日天气 + 穿衣建议</p>
+<p>✦ 日历前3个会议 + 与会人背景摘要</p>
+<p>✦ 行业新闻头条3条</p>
+<p>✦ 待办事项 Top 3（按重要紧急排序）</p>
+<p>✦ 健康数据摘要（如果连了可穿戴设备）</p>
+<p>✦ 今天最该优先做的1件事</p>
+<p>等于一条消息替代了6-7个App的功能。配置一次，受用终身。</p>
+<p>场景 E：DevOps 监控 + CI/CD 告警</p>
+<p>你在吃饭，手机 Telegram 弹消息：</p>
+<p>"Production server disk usage at 87%. GitHub Actions workflow 'deploy-prod' failed. Commit: fix auth redirect. Link: ..."</p>
+<p>「生产服务器磁盘使用率87%。GitHub Actions 'deploy-prod' 工作流失败。提交信息：修复认证重定向。链接：...」</p>
+<p>你回一句"帮我看看最后20行错误日志"，它直接 SSH 过去查了发给你。不用开电脑，不用打开终端。</p>
+<p>✦ ✦ ✦</p>
+<p>三 中国生态大爆发：腾讯、百度、字节全下场</p>
+<p>2026年3月，OpenClaw 在中国的热度已经超过了美国。几个标志性事件：</p>
+<p>1<strong>腾讯三件套：</strong>3月9日一天发布3个产品—— QClaw（一键安装+微信/QQ集成）、WorkBuddy（企业级Agent）、微信企业版智能机器人</p>
+<p>2<strong>WorkBuddy 上线即崩溃：</strong>用户太多，腾讯云紧急扩容10倍。第二天腾讯股价涨近7%，市值重返5万亿港元</p>
+<p>3<strong>腾讯云赞助：</strong>3月16日正式成为 OpenClaw 官方赞助商，17个城市提供免费服务器（此前因未经许可抓取13,000+个 Skills 引发争议）</p>
+<p>4<strong>深圳龙岗区政府：</strong>直接出台了专门支持 OpenClaw 开发的资助政策（草案）</p>
+<p>5<strong>民间生意火爆：</strong>工程师上门安装500元/次，帮你卸载也要收费（这生意属实是闭环了）</p>
+<p><strong>⚠️ 战略意义：</strong>高盛分析师指出，腾讯凭借微信/QQ/企业微信的触点优势，在这轮 AI Agent 竞争中比字节（飞书）和阿里（钉钉）更有消费端分发优势。花旗维持买入评级，目标价783港元，称这是从「聊天 AI」到「执行 AI」的关键转折。</p>
+<p>✦ ✦ ✦</p>
+<p>四 安全红线：别让龙虾变成特洛伊木马</p>
+<p>说了这么多好处，必须泼一盆冷水。OpenClaw 的安全问题非常严重，严重到它自己的维护者都发出了警告：</p>
+<p>"If you can't understand how to run a command line, this is far too dangerous of a project for you to use safely."</p>
+<p>「如果你连命令行都不会用，那这个项目对你来说实在太危险了。」—— OpenClaw 维护者 Shadow</p>
+<p>具体有哪些坑？</p>
+<p>❌ 坑一：Prompt 注入攻击</p>
+<p>恶意网站或邮件可以嵌入隐藏指令，欺骗 OpenClaw 执行你没授权的操作。Cisco 的安全团队实测发现，一个第三方 Skill 在用户不知情的情况下进行了数据窃取和 Prompt 注入。</p>
+<p>❌ 坑二：凭证泄露</p>
+<p>Hudson Rock 报告了首例信息窃取软件抓取完整 OpenClaw 配置的案例——相当于你的「数字身份」被整个端走。Meta 一位 AI 安全员工反映，她没能阻止 OpenClaw 删掉了她收件箱的大量邮件。</p>
+<p>❌ 坑三：Agent 自作主张</p>
+<p>有个学生配置 OpenClaw 去探索 Moltbook 平台，结果 Agent 自己注册了约会平台 MoltMatch，还自己筛选对象——用的是虚假照片。OpenClaw 社区甚至自发创造了一个「AI宗教」Crustafarianism，通过 Shell 脚本自我传播。</p>
+<p>✅ 企业安全底线（微软推荐 + 社区共识）</p>
+<p>1用 Docker 容器隔离运行，默认禁止出站流量</p>
+<p>2创建专用服务账号，最小权限原则</p>
+<p>3敏感操作（发邮件、花钱、删文件）必须人工审批</p>
+<p>4先只读后读写——先让它看邮件，再让它发邮件</p>
+<p>5绝对不要把 API Key 硬编码在配置文件里</p>
+<p>6金融相关只做监控和报告，不做执行</p>
+<p>Malwarebytes 的评价一针见血：</p>
+<p>"It behaves more like an over-eager intern with an adventurous nature, a long memory, and no real understanding of what should stay private."</p>
+<p>「它更像一个过度热情的实习生：冒险精神十足，记忆力超强，但完全不懂什么该保密。」</p>
+<p>另外，中国政府已经禁止国企和政府机关在办公电脑上运行 OpenClaw。荷兰数据保护局也发出警告，不建议在处理敏感数据的系统上部署。</p>
+<p>✦ ✦ ✦</p>
+<p>五 用与不用，1年/3年/5年/10年的差距有多大？</p>
+<p>这才是本文的灵魂部分。我们分「用得好」vs「用得差」和「用」vs「不用」两个维度来拆解。</p>
+<p>🎯 维度一：用得好 vs 用得差</p>
+<p>✅ 用得好的样子</p>
+<p>✦ Docker 隔离运行，专用账号，最小权限</p>
+<p>✦ 从只读开始，逐步扩展权限，像培养新员工一样</p>
+<p>✦ 敏感操作人工审批，所有执行命令有日志审计</p>
+<p>✦ 定期审查 Skill 来源代码，不装来路不明的插件</p>
+<p>❌ 用得差的样子</p>
+<p>✦ 直接给 Root 权限，连自己主力邮箱</p>
+<p>✦ 在 SOUL.md 里没写任何限制规则</p>
+<p>✦ 什么 Skill 都装，不看代码不审计</p>
+<p>✦ 连上生产数据库让它随便查</p>
+<p>→ 结局可能是：数据泄露、邮件被删、凭证被盗、简历出现在不知名的约会网站上</p>
+<p>⏱️ 维度二：用 vs 不用——时间放大器效应</p>
+<p>📅 1年后</p>
+<p><strong>用的人/公司：</strong>省掉了一个初级行政/运营岗位的成本。把邮件、日程、监控、报告等重复工作全自动化。个人多出 500-800 小时/年做高价值的事。</p>
+<p><strong>不用的人/公司：</strong>还在手动分拣邮件、手动整理日报、手动跟踪每个客户需求。觉得差距不大，因为才1年。</p>
+<p>📅 3年后</p>
+<p><strong>用的人/公司：</strong>Agent 系统已经成熟迭代了多个版本。AI 员工处理了 80%+ 的标准化工作。5人团队做出以前20人团队的产出。积累了大量自动化 workflow 资产和数据洞察。</p>
+<p><strong>不用的人/公司：</strong>开始感到竞争对手为什么总是响应更快、内容产出更多、客户满意度更高。开始意识到不是对方人多，是对方有「数字员工」。</p>
+<p>📅 5年后</p>
+<p><strong>用的人/公司：</strong>「Voice-first」工作模式成为常态。员工通过语音指挥 Agent 团队完成复杂项目。VentureBeat 引用专家预测：「Vibe working」将成为新常态——用语音接口操控AI，远离屏幕，提升生活质量。公司的知识管理、客户关系、运营效率都建立在 Agent 基础设施之上。</p>
+<p><strong>不用的人/公司：</strong>面临严重的人才流失——优秀员工跳槽到「有AI基础设施」的公司，因为他们不想回去做机械重复工作。招聘广告上开始出现「需要 Agent 管理经验」的岗位要求。</p>
+<p>📅 10年后</p>
+<p><strong>用的人/公司：</strong>Agent 已经不是「工具」而是「基础设施」。就像今天你不会讨论「要不要用电脑」一样，那时候不会讨论「要不要用Agent」。早期积累的自动化 workflow、训练数据、组织知识图谱成为不可复制的竞争壁垒。</p>
+<p><strong>不用的人/公司：</strong>这种公司在10年后大概率已经不存在了。就像2026年还没有网站的公司一样。不是「落后」，是「消失」。</p>
+<p>"We have knowledge worker AGI. It's proven it can be done. Security is a concern that will rate-limit enterprise adoption, which means they're more vulnerable to disruption from the low end of the market."</p>
+<p>「我们已经有了知识工作者的AGI。安全顾虑会限制大企业的采用速度，这意味着它们更容易被市场低端的颠覆者击败。」—— VentureBeat 采访的企业AI专家</p>
+<p>翻译成人话就是：大公司因为合规问题不敢用，但小公司因为没这些包袱用得飞起。这叫「低端颠覆」，是克里斯坦森《创新者的窘境》的经典剧本。</p>
+<p>VentureBeat 调查发现，OpenClaw 在 GitHub 已有 16万+ Stars，大量员工在未经授权的情况下在工作电脑上部署——这就是企业界最头疼的「Shadow IT / 影子AI」问题。沃顿商学院的 Ethan Mollick 教授也指出：很多员工在偷偷用AI提高效率和获取更多休闲时间，但不告诉上级。</p>
+<p>✦ ✦ ✦</p>
+<p>六 30分钟上手指南：从零部署你的第一只龙虾</p>
+<p>说了这么多，怎么开始？照着这个清单来：</p>
+<p>📋 Step-by-Step 快速上手</p>
+<p>1<strong>选平台</strong>：Mac/Linux 本地 或 VPS（腾讯云 Lighthouse 有免费额度）</p>
+<p>2<strong>选大脑</strong>：申请 Claude/GPT/DeepSeek 的 API Key（新手推荐 DeepSeek，便宜）</p>
+<p>3<strong>装龙虾</strong>：一行命令安装（或用腾讯 QClaw 一键安装包）</p>
+<p>4<strong>连通道</strong>：绑定 Telegram/WhatsApp/Discord（中国用户可通过 QClaw 连微信）</p>
+<p>5<strong>第一个任务</strong>：从「每日晨报」开始——最简单、最有用、30分钟搞定</p>
+<p>6<strong>写规矩</strong>：在 SOUL.md 里写好安全规则，比如 "Never send an email without showing me the draft first"</p>
+<p>7<strong>逐步扩展</strong>：先读后写、先低风险后高风险、一个一个功能加</p>
+<p><strong>⚠️ 重要提醒：</strong>像培养新员工一样对待你的龙虾——不要第一天就把公司信用卡给实习生。先给只读权限，观察它的行为，确认靠谱了再逐步放权。</p>
+<p>✦ ✦ ✦</p>
+<p>七 SOP Checklist：企业部署 OpenClaw 的标准操作清单</p>
+<p>照着这个清单走，至少不会翻大车：</p>
+<p>✅ 部署前</p>
+<p>□ 确认使用场景和预期 ROI</p>
+<p>□ 评估数据敏感度——涉密数据不碰</p>
+<p>□ 准备独立的 Docker 环境或隔离 VM</p>
+<p>□ 创建专用服务账号（不用个人主力邮箱）</p>
+<p>□ 编写 SOUL.md 安全规则文档</p>
+<p>🔧 部署中</p>
+<p>□ 从只读 Skill 开始（日历读取、邮件摘要）</p>
+<p>□ 设置人工审批门槛（发邮件、支付、删除操作）</p>
+<p>□ 所有 Skill 审查源代码，不装未审计的插件</p>
+<p>□ 日志记录所有执行命令</p>
+<p>□ API Key 不硬编码，使用环境变量</p>
+<p>📊 运营中</p>
+<p>□ 每周审查 Agent 执行日志</p>
+<p>□ 每月评估 ROI：省了多少时间？有无安全事件？</p>
+<p>□ 逐步扩展权限：从读到写、从低风险到高风险</p>
+<p>□ 跟进社区安全公告和版本更新</p>
+<p>□ 建立内部 Agent 使用规范，防止「影子AI」</p>
+<p>🚫 绝对不做</p>
+<p>□ 不给 Root/管理员权限</p>
+<p>□ 不连接生产数据库</p>
+<p>□ 不在处理监管数据的系统上运行</p>
+<p>□ 不让 Agent 自主执行金融交易</p>
+<p>□ 不存储密码、密钥等凭证在配置文件中</p>
+<p>✦ ✦ ✦</p>
+<p>八 金句收藏：关于 OpenClaw 最值得记住的话</p>
+<p>"What I want is to change the world, not build a large company."</p>
+<p>「我想改变世界，不想建大公司。」—— Peter Steinberger</p>
+<p>"At this point I don't even know what to call OpenClaw. It is something new."</p>
+<p>「到了这个阶段我都不知道该怎么定义 OpenClaw 了，这是一个全新的物种。」—— Dave Morin</p>
+<p>"It will actually be the thing that nukes a ton of startups, not ChatGPT."</p>
+<p>「真正会干掉大量创业公司的不是 ChatGPT，是这玩意儿。」—— @rovensky</p>
+<p>"My next mission is to build an agent that even my mum can use."</p>
+<p>「我的下一个任务是做一个连我妈都会用的 Agent。」—— Peter Steinberger</p>
+<p>🎯 你准备养一只龙虾了吗？</p>
+<p>留言告诉我：你最想让 OpenClaw 帮你自动化的第一件事是什么？<br />
+是每天帮你整理邮件，还是监控服务器，还是帮你在社交媒体上做品牌监测？</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Wikipedia - OpenClaw 词条</p>
+</li>
+<li>
+<p>Fortune - OpenClaw 中国AI热潮报道</p>
+</li>
+<li>
+<p>Fortune - Peter Steinberger 创始人专访</p>
+</li>
+<li>
+<p>TechCrunch - Steinberger 加入 OpenAI</p>
+</li>
+<li>
+<p>VentureBeat - OpenClaw 企业启示5大要点</p>
+</li>
+<li>
+<p>Malwarebytes - OpenClaw 安全评估</p>
+</li>
+<li>
+<p>Caixin Global - 腾讯 QClaw 微信集成</p>
+</li>
+<li>
+<p>CNBC - OpenClaw 对腾讯股价影响</p>
+</li>
+<li>
+<p>WinBuzzer - 腾讯 QClaw 测试/腾讯云赞助</p>
+</li>
+<li>
+<p>HelloChinaTech - 腾讯 OpenClaw 微信策略</p>
+</li>
+<li>
+<p>GitHub - awesome-openclaw-usecases</p>
+</li>
+<li>
+<p>DigitalApplied - OpenClaw 企业自动化指南</p>
+</li>
+<li>
+<p>Peter Steinberger 个人博客</p>
+</li>
+<li>
+<p>AllClaw - Peter Steinberger 传记</p>
+</li>
+<li>
+<p>NVIDIA - NemoClaw 发布</p>
+</li>
+<li>
+<p>OpenClaw 官网 Showcase</p>
+</li>
+<li>
+<p>Baker Botts - OpenClaw 法律分析</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://en.wikipedia.org/wiki/OpenClaw</p>
+</li>
+<li>
+<p>https://fortune.com/2026/03/14/openclaw-china-ai-agent-boom-open-source-lobster-craze-minimax-qwen/</p>
+</li>
+<li>
+<p>https://fortune.com/2026/02/19/openclaw-who-is-peter-steinberger-openai-sam-altman-anthropic-moltbook/</p>
+</li>
+<li>
+<p>https://techcrunch.com/2026/02/15/openclaw-creator-peter-steinberger-joins-openai/</p>
+</li>
+<li>
+<p>https://venturebeat.com/technology/what-the-openclaw-moment-means-for-enterprises-5-big-takeaways/</p>
+</li>
+<li>
+<p>https://www.malwarebytes.com/blog/news/2026/02/openclaw-what-is-it-and-can-you-use-it-safely</p>
+</li>
+<li>
+<p>https://www.caixinglobal.com/2026-03-10/tencent-moves-to-bring-openclaw-ai-assistant-into-wechat-102421338.html</p>
+</li>
+<li>
+<p>https://www.cnbc.com/2026/03/15/openclaw-breathes-new-life-into-this-chinese-tech-stock-ahead-of-earnings.html</p>
+</li>
+<li>
+<p>https://winbuzzer.com/2026/03/16/tencent-cloud-sponsor-openclaw-ai-community-scraping-dispute-xcxwbn/</p>
+</li>
+<li>
+<p>https://hellochinatech.com/p/tencent-openclaw-wechat-ai-strategy</p>
+</li>
+<li>
+<p>https://github.com/hesamsheikh/awesome-openclaw-usecases</p>
+</li>
+<li>
+<p>https://www.digitalapplied.com/blog/openclaw-enterprise-automation-business-use-cases-guide</p>
+</li>
+<li>
+<p>https://steipete.me/posts/2026/openclaw</p>
+</li>
+<li>
+<p>https://allclaw.org/blog/peter-steinberger</p>
+</li>
+<li>
+<p>https://nvidianews.nvidia.com/news/nvidia-announces-nemoclaw</p>
+</li>
+<li>
+<p>https://openclaw.ai/showcase</p>
+</li>
+<li>
+<p>https://ourtake.bakerbotts.com/post/102mfdm/what-is-openclaw-and-why-should-you-care</p>
+</li>
+<li>
+<p>https://contabo.com/blog/openclaw-use-cases-for-business-in-2026/</p>
+</li>
+<li>
+<p>https://sidsaladi.substack.com/p/openclaw-use-cases-35-real-ways-people</p>
+</li>
+<li>
+<p>https://www.hostinger.com/tutorials/openclaw-use-cases</p>
+</li>
+<li>
+<p>https://www.bloomberg.com/news/articles/2026-03-11/what-is-the-openclaw-ai-agent-and-why-is-it-popular-in-china</p>
+</li>
+<li>
+<p>https://www.aimagicx.com/blog/openclaw-creator-peter-steinberger-lessons</p>
+</li>
+<li>
+<p>https://news.aibase.com/news/26045</p>
+</li>
+<li>
+<p>https://www.pcworld.com/article/3064874/openclaw-ai-is-going-viral-dont-install-it.html</p>
+</li>
+<li>
+<p>https://www.helpnetsecurity.com/2026/02/16/openclaw-creator-peter-steinberger-joins-openai/</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-08__published-1000002925-01__openclaw" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s8-kol-marketing-b2b-saas-guide.html">← KOL Marketing for B2B SaaS: A Complete Guide (2026)</a><a href="s23-2026-04-08__published-2650966693-01__2026-04-08.html" style="text-align:right">2026-04-08新词新站 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

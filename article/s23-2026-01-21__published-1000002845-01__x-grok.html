@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>刚刚！X 官方算法源码全公开小白保姆级深度解读：Grok 是怎么决定你看到什么的？ · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-21T00:08:33+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/seo.html">SEO</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>刚刚！X 官方算法源码全公开小白保姆级深度解读：Grok 是怎么决定你看到什么的？</h1>
+
+<div class="meta"><time>2026-01-21</time><span>·</span><a href="../topic/seo.html">SEO</a> / <a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/product.html">产品与定价</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">SEO</span><span class="tag">关键词</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-01-21T00:08:33+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>X 官方开源算法仓库 (2026年1月19日公开)</li><li>xAI Grok-1 开源模型</li><li>仓库 README.md 文档</li><li><a href="https://github.com/xai-org/x-algorithm" target="_blank" rel="noopener noreferrer">https://github.com/xai-org/x-algorithm</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-01-21T00:08:33+08:00</p>
+<p>⚠️ 免责声明：本文基于 X 官方开源代码库解读整理，旨在帮助理解算法原理。平台政策持续迭代中，具体运营效果因人而异，仅供参考学习。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/YOtSXeB6T-knGOHJDJnYhQ">原文链接 / Source link</a></p>
+<p>⚠️ <strong>免责声明</strong>：本文基于 X 官方开源代码库解读整理，旨在帮助理解算法原理。平台政策持续迭代中，具体运营效果因人而异，仅供参考学习。</p>
+<p>🔥 刚刚！X 官方算法源码全公开</p>
+<p>小白保姆级深度解读：Grok 是怎么决定你看到什么的？</p>
+<p>2026年1月19日 · GitHub: xai-org/x-algorithm · 大白话拆解</p>
+<p>🚨 刚刚发生的大事</p>
+<p>就在几小时前，X（原 Twitter）正式在 GitHub 开源了他们的最新推荐算法！</p>
+<p>这不是 2023 年那个旧版本，而是全新的 Grok AI 驱动版本——代码仓库才 3 颗星，你可能是第一批看到这篇解读的人！</p>
+<p>📍 github.com/xai-org/x-algorithm</p>
+<p>✦ ✦ ✦</p>
+<p>⚡ TL;DR 速览：30秒看懂核心变化</p>
+<p>📋 Cheatsheet：新算法 vs 旧算法</p>
+<p><strong>❌ 旧算法（2023）</strong><br />
+手工设计特征 + 规则系统 + 多个独立模型</p>
+<p><strong>✅ 新算法（2026）</strong><br />
+Grok Transformer 一个模型搞定一切，完全消除手工特征</p>
+<p>🎯 一句话总结</p>
+<p>Grok 会阅读你的每一次互动历史，然后预测你对每条帖子会做什么（点赞？回复？拉黑？），按预测分数排序推给你。</p>
+<p>🧩 四大核心组件（记住这四个名字）：</p>
+<p><strong>🏠 Home Mixer</strong> · 总指挥 · 协调所有流程</p>
+<p><strong>⚡ Thunder</strong> · 关注流 · 你关注的人发的帖子</p>
+<p><strong>🔥 Phoenix</strong> · AI大脑 · Grok模型做检索+排序</p>
+<p><strong>🔧 Candidate Pipeline</strong> · 流水线框架 · 可复用的推荐管道</p>
+<p>✦ ✦ ✦</p>
+<p>一 大白话：X 算法到底在干啥？</p>
+<p>先别慌，咱们用点外卖来打个比方 👇</p>
+<p>🍜 想象你打开美团点外卖...</p>
+<p>美团怎么知道该给你推什么？</p>
+<p>✦ 你之前点过什么（互动历史）</p>
+<p>✦ 你收藏了哪些店（关注列表）</p>
+<p>✦ 你给差评的店（屏蔽/拉黑）</p>
+<p>✦ 附近还有什么新店（全网发现）</p>
+<p>X 的 For You 信息流，原理一模一样！只不过"外卖"变成了"帖子"。</p>
+<p>📐 核心公式（人话版）</p>
+<p>你看到的帖子 = 关注的人发的 + AI 帮你发现的</p>
+<p>（Thunder 提供） + （Phoenix 提供）</p>
+<p>🔄 一条帖子是怎么出现在你首页的？</p>
+<p>1<strong>你打开 X</strong><br />
+系统开始给你"备菜"</p>
+<p>2<strong>Thunder 去冰箱拿食材</strong><br />
+把你关注的人最近发的帖子全拿出来</p>
+<p>3<strong>Phoenix 去外面采购</strong><br />
+用 AI 从全网找你可能喜欢的帖子</p>
+<p>4<strong>过滤掉坏食材</strong><br />
+删重复的、太老的、你拉黑的人发的...</p>
+<p>5<strong>Grok 大厨来打分</strong><br />
+预测你会对每道菜做什么（吃？扔？投诉？）</p>
+<p>6<strong>按分数排序上菜</strong><br />
+分高的帖子先让你看到</p>
+<p>✦ ✦ ✦</p>
+<p>二 Phoenix：算法的"AI 大脑"深度解析</p>
+<p>Phoenix 是整个系统的灵魂，它干两件事：</p>
+<p>🔍 功能1：检索（Two-Tower Model）</p>
+<p><strong>作用：</strong>从全网几十亿条帖子里，找出你可能感兴趣的那几千条</p>
+<p>🏗️ 怎么实现的？双塔模型！</p>
+<p>User Tower（用户塔）：把你的特征（关注谁、最近点赞啥）变成一串数字</p>
+<p>Candidate Tower（候选塔）：把每条帖子也变成一串数字</p>
+<p>匹配：用向量点积找最像的帖子（就像找"味道最像"的菜）</p>
+<p>💡 打个比方：这就像相亲软件</p>
+<p>把你变成一个"画像"（喜欢什么、讨厌什么），把帖子也变成"画像"，然后找最匹配的介绍给你。</p>
+<p>📊 功能2：排序（Grok Transformer）</p>
+<p><strong>作用：</strong>对检索出来的帖子精排，决定谁排第一、谁排最后</p>
+<p>🎯 Grok 会预测你对每条帖子的 15 种行为概率：</p>
+<p>✅ 正向行为（分数加分）：</p>
+<p><code>P(favorite)</code> 点赞概率</p>
+<p><code>P(reply)</code> 回复概率</p>
+<p><code>P(repost)</code> 转发概率</p>
+<p><code>P(quote)</code> 引用转发概率</p>
+<p><code>P(click)</code> 点击详情概率</p>
+<p><code>P(profile_click)</code> 点击作者主页概率</p>
+<p><code>P(video_view)</code> 看视频概率</p>
+<p><code>P(photo_expand)</code> 展开图片概率</p>
+<p><code>P(share)</code> 分享概率</p>
+<p><code>P(dwell)</code> 停留阅读概率 ⭐</p>
+<p><code>P(follow_author)</code> 关注作者概率 ⭐</p>
+<p>❌ 负向行为（分数减分）：</p>
+<p><code>P(not_interested)</code> 点"不感兴趣"概率</p>
+<p><code>P(block_author)</code> 拉黑作者概率 💀</p>
+<p><code>P(mute_author)</code> 静音作者概率</p>
+<p><code>P(report)</code> 举报概率 ☠️</p>
+<p>📐 最终分数计算公式：</p>
+<p>Final Score = Σ (weight × P(action))</p>
+<p>正向行为权重为正，负向行为权重为负<br />
+如果 Grok 预测你大概率会拉黑这条帖子，它的分数会被压得很低</p>
+<p>✦ ✦ ✦</p>
+<p>三 过滤器：哪些帖子会被"踢出局"？</p>
+<p>在打分之前和之后，系统会用一堆过滤器把不该出现的帖子干掉：</p>
+<p>🚧 打分前过滤（Pre-Scoring Filters）：</p>
+<p><strong>DropDuplicatesFilter</strong> · 删重复帖子</p>
+<p><strong>AgeFilter</strong> · 删太老的帖子</p>
+<p><strong>SelfpostFilter</strong> · 删你自己发的帖子（不会给你推你自己的）</p>
+<p><strong>AuthorSocialgraphFilter</strong> · 删你拉黑/静音的人的帖子</p>
+<p><strong>MutedKeywordFilter</strong> · 删包含你屏蔽关键词的帖子</p>
+<p><strong>PreviouslySeenPostsFilter</strong> · 删你已经看过的帖子</p>
+<p><strong>PreviouslyServedPostsFilter</strong> · 删这次会话已经推给你的帖子</p>
+<p><strong>IneligibleSubscriptionFilter</strong> · 删你没订阅看不了的付费内容</p>
+<p>🛡️ 打分后过滤（Post-Selection Filters）：</p>
+<p><strong>VFFilter</strong> · 删已删除/垃圾/暴力/血腥等违规内容</p>
+<p><strong>DedupConversationFilter</strong> · 删同一个对话线程的重复分支</p>
+<p><strong>💡 运营启示：</strong></p>
+<p>如果你的帖子从来没被推荐过，先检查：</p>
+<p>✦ 是不是被当成"太老"的帖子过滤了？</p>
+<p>✦ 是不是触发了某些安全审核？</p>
+<p>✦ 是不是被目标用户设置了关键词屏蔽？</p>
+<p>✦ ✦ ✦</p>
+<p>四 官方透露的 5 个关键设计决策</p>
+<p>这部分是 X 官方在 README 里直接写的，非常有价值：</p>
+<p>🎯 决策1：完全消除手工特征</p>
+<p>官方原话："We have eliminated every single hand-engineered feature."</p>
+<p><strong>人话翻译：</strong>以前算法是"工程师觉得什么重要就加什么特征"，现在全交给 Grok 自己学。</p>
+<p><strong>运营启示：</strong>没有"绝对的规则"了，Grok 会根据用户反馈动态调整什么重要。</p>
+<p>🔒 决策2：候选隔离（Candidate Isolation）</p>
+<p>官方原话："Candidates cannot attend to each other—only to the user context."</p>
+<p><strong>人话翻译：</strong>一条帖子的分数，不会因为"同一批里有哪些其他帖子"而变化。</p>
+<p><strong>运营启示：</strong>你的帖子是"独立打分"的，不用担心被同时期的爆款"压下去"。</p>
+<p>🎲 决策3：基于哈希的嵌入</p>
+<p>官方原话："Both retrieval and ranking use multiple hash functions for embedding lookup."</p>
+<p><strong>人话翻译：</strong>用哈希技术来快速查找相似内容，效率极高。</p>
+<p>📊 决策4：多行为预测</p>
+<p>官方原话："Rather than predicting a single 'relevance' score, the model predicts probabilities for many actions."</p>
+<p><strong>人话翻译：</strong>不是简单的"相关/不相关"，而是预测 15 种具体行为的概率。</p>
+<p><strong>运营启示：</strong>想被推荐，就要让 Grok 预测用户会对你做出正向行为（点赞、回复、转发...）</p>
+<p>🧩 决策5：可组合的管道架构</p>
+<p>官方原话："Easy addition of new sources, hydrations, filters, and scorers."</p>
+<p><strong>人话翻译：</strong>整个系统是模块化的，可以随时加新功能。</p>
+<p><strong>运营启示：</strong>算法会持续迭代，保持学习和观察。</p>
+<p>✦ ✦ ✦</p>
+<p>五 给普通人的运营启示</p>
+<p>基于这份源码，我们可以得出一些可执行的策略：</p>
+<p>🎯 新算法下的核心原则</p>
+<p>让 Grok 预测用户会对你的帖子做正向行为，而不是做负向行为</p>
+<p>✅ 策略1：最大化「正向行为概率」</p>
+<p>✦ 写能引发回复的内容（提问、观点争议、征求意见）</p>
+<p>✦ 写能引发转发的内容（实用干货、独家爆料、情绪共鸣）</p>
+<p>✦ 写能让人停留阅读的内容（P(dwell) 是关键指标！）</p>
+<p>✦ 写能让人想关注你的内容（展示专业性、独特价值）</p>
+<p>❌ 策略2：最小化「负向行为概率」</p>
+<p>✦ 避免发让人想拉黑的内容（人身攻击、极端言论）</p>
+<p>✦ 避免发让人想静音的内容（刷屏、重复内容）</p>
+<p>✦ 避免发让人想举报的内容（违规、低质、垃圾）</p>
+<p>✦ 避免发让人点不感兴趣的内容（与你账号定位不符的内容）</p>
+<p>💡 策略3：理解「互动历史」的重要性</p>
+<p>Grok 是根据用户的历史互动来预测的，这意味着：</p>
+<p>✦ 和你互动过的用户，更容易再看到你的内容</p>
+<p>✦ 回复别人的评论很重要——这会增加"双向互动记录"</p>
+<p>✦ 持续发布内容，建立稳定的"互动用户群"</p>
+<p>📌 策略4：关于「网外流量」的机会</p>
+<p>Phoenix Retrieval 会从全网帮用户发现内容，这对小号是好消息：</p>
+<p>✦ 即使没人关注你，只要内容好，也可能被 AI 推给潜在用户</p>
+<p>✦ 关键是让你的内容"匹配"上某类用户的兴趣画像</p>
+<p>✦ 专注垂直领域，让 AI 更容易把你归入某个"兴趣社区"</p>
+<p>✦ ✦ ✦</p>
+<p>六 SOP Checklist：发帖前检查清单</p>
+<p>每次发帖前，用这个清单过一遍：</p>
+<p>✅ 发帖前检查（提升正向行为概率）</p>
+<p>☐ 这条帖子有没有引发回复的点？（问题、观点、征求意见）</p>
+<p>☐ 这条帖子有没有转发价值？（对别人有用、能帮他表达观点）</p>
+<p>☐ 这条帖子能不能让人停下来看完？（信息密度、故事性、悬念）</p>
+<p>☐ 这条帖子符合我的账号定位吗？（避免让关注者"不感兴趣"）</p>
+<p>☐ 如果是视频，前3秒吸引人吗？（P(video_view) 很重要）</p>
+<p>☐ 如果有图片，会让人想点开看大图吗？（P(photo_expand)）</p>
+<p>❌ 避免事项（降低负向行为概率）</p>
+<p>☐ 避免人身攻击、极端言论（P(block) 飙升）</p>
+<p>☐ 避免短时间内刷屏发相似内容（P(mute) 飙升）</p>
+<p>☐ 避免发违规/低质/垃圾内容（P(report) 飙升 + VFFilter 过滤）</p>
+<p>☐ 避免发与账号定位完全无关的内容（P(not_interested) 飙升）</p>
+<p>☐ 避免使用被大量用户屏蔽的关键词（被 MutedKeywordFilter 过滤）</p>
+<p>📊 发帖后检查</p>
+<p>☐ 前30分钟是否在线回复评论？（增加互动历史权重）</p>
+<p>☐ 有没有引导用户做正向行为？（点赞、转发、回复）</p>
+<p>☐ 有没有关注数据表现，记录什么类型内容效果好？</p>
+<p>🛡️ 长期账号维护</p>
+<p>☐ 保持稳定的发帖频率（建立用户互动习惯）</p>
+<p>☐ 保持垂直领域聚焦（让 AI 更容易给你打标签）</p>
+<p>☐ 主动与粉丝互动（增加双向互动记录）</p>
+<p>☐ 避免被大量用户拉黑/静音/举报（负向信号会累积）</p>
+<p>✦ ✦ ✦</p>
+<p>七 一句话总结</p>
+<p>新算法的本质：</p>
+<p>Grok 在预测「用户会对你做什么」</p>
+<p>让它预测到正向行为，你就赢了</p>
+<p>"The Grok-based transformer does all the heavy lifting by understanding your engagement history."</p>
+<p>「Grok Transformer 通过理解你的互动历史来完成所有重活。」—— X 官方 README</p>
+<p>💬 互动话题</p>
+<p>你觉得这个新算法对小创作者是好事还是坏事？</p>
+<p>欢迎在评论区分享你的看法！</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>X 官方开源算法仓库 (2026年1月19日公开)</p>
+</li>
+<li>
+<p>xAI Grok-1 开源模型</p>
+</li>
+<li>
+<p>仓库 README.md 文档</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://github.com/xai-org/x-algorithm</p>
+</li>
+<li>
+<p>https://github.com/xai-org/grok-1</p>
+</li>
+<li>
+<p>https://github.com/xai-org/x-algorithm/blob/main/phoenix/README.md</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/01/2026-01-21__published-1000002845-01__x-grok" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · SEO</h2><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html"><span>10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html"><span>10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html"><span>18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html"><span>18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="2247484937.html">← ads 监控通知和标题获取</a><a href="s23-2026-01-21__published-2650966136-01__43-8-84.html" style="text-align:right">乐天创始人三木谷浩史-日本电商教父：成绩垫底的&quot;问题儿童&quot; 福布斯日本富豪榜上身价43.8亿美元的互联网巨头【百位人物（84）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

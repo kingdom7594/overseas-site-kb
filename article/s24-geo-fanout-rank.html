@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GEO 流量密码因子之一：Fan-out Rank · 网站出海知识库</title>
+<meta name="description" content="Post Container 里面 Fan-out Rank 到底是什么？ 有什么对我们做 SEO 或做 GEO 有什么提示？">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GEO 流量密码因子之一：Fan-out Rank</h1>
+
+<div class="meta"><time>2026-07-27</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/seo.html">SEO</a> / <a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「写增长的子木」</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">SEO</span><span class="tag">Reddit</span><span class="tag">GEO/AI 流量</span><span class="tag">AI 工具</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>Post Container 里面 Fan-out Rank 到底是什么？ 有什么对我们做 SEO 或做 GEO 有什么提示？</p></div>
+<div class="box"><h2>要点</h2><ul><li>Best CRM for small business in 2026</li><li>Best free CRM for small business in 2026</li><li>Best CRM for healthcare small business in 2026</li><li>CRM software pricing 2026</li><li>CRM software features 2026</li><li>社区用户研究：从 Reddit、Quora、G2 等真实讨论中提取用户场景、痛点和隐藏需求</li><li>LLM 模拟 Fan-out：让 ChatGPT / Claude 模拟 AI Search，生成回答一个 Query 前可能展开的子查询</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>Post Container </p>
+<p>听 Span 的 Workshop，关于 GEO 的影响因子如下图：</p>
+<p>&gt; 原文 https://signal.zyppy.com/p/ai-citation-ranking-factors</p>
+<p>里面 Fan-out Rank 到底是什么？有什么对我们做 SEO 或做 GEO 有什么提示？</p>
+<p>下面是我 Research &amp; 一些实操心得在最后一个模块。我们先了解下面，是第一步：</p>
+<h3>一、GEO 工作原理 &amp; Query Fan-out Model 是什么？</h3>
+<p>如上图，把下面这个论文的图，我微调了下。具体来源，你们看：「GEO：生成式引擎优化 <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/html/2311.09735v3">https://arxiv.org/html/2311.09735v3</a> 」</p>
+<p>类似 ChatGPT ，不仅仅会改写你的 Query &amp; 还会 Query Fan-out（查询扩散）。</p>
+<h4>第一步：Query Reformulation（查询改写）</h4>
+<p>例如，用户输入：</p>
+<p>&gt; best CRM</p>
+<p>进入查询改写，可能改成：</p>
+<p>&gt; best CRM for small business 2026</p>
+<p>注意这里的 small business，要思考下为啥？因为 best crm 其实信息不足的：面向谁？大概什么使用场景？等等</p>
+<p>这时候 ChatGPT 只能无脑推行业老大吗？不对！它根据你的历史数据、上下文、你之前的记录等信号，改写成它认为高概率的查询。俗称千人千面</p>
+<p>但你依旧问的很具体，它基本不会大改或者不改</p>
+<h4>第二步：Query Fan-out（查询扩散）</h4>
+<p>在上面改写后的主意图 Query 基础上，下一步拆成多个 Sub Queries</p>
+<p>子 Query：</p>
+<ul>
+<li>Best CRM for small business in 2026</li>
+<li>Best <strong>free</strong> CRM for small business in 2026</li>
+<li>Best CRM for<strong> healthcare small business</strong> in 2026</li>
+<li>CRM software <strong>pricing</strong> 2026</li>
+<li>CRM software <strong>features</strong> 2026</li>
+<li>…</li>
+</ul>
+<p>这就是 <strong>Query Fan-out（查询扩散）</strong></p>
+<p>这记住：<strong>free</strong> 、<strong>pricing</strong>、<strong>features</strong>… 不是人类真正搜的，是 AI 扩散出来的！！</p>
+<p>重点提：<strong>healthcare</strong> ，这个词「<strong>Best CRM for healthcare small business in 2026</strong>」如果这是你的 ICP 理想付费客户画像的搜索意图，那就找到「金矿词」了。</p>
+<p>大家都知道你可以围绕这个词，先做 SEO 文章内容！</p>
+<h3>二、那如何 Research 出更多的 Fan-out Queries</h3>
+<p>方式方法很多，我举几个我感觉很靠谱的：</p>
+<h4>方法一：竞品调研</h4>
+<p>profound ai 为首的 AI 去围绕词根 Research 他们的 Queries。如下图</p>
+<h4>方法二：ChatGPT 下拉框</h4>
+<p>不多说，如下图：</p>
+<h4>方法三等等：</h4>
+<ul>
+<li>社区用户研究：从 Reddit、Quora、G2 等真实讨论中提取用户场景、痛点和隐藏需求</li>
+<li>LLM 模拟 Fan-out：让 ChatGPT / Claude 模拟 AI Search，生成回答一个 Query 前可能展开的子查询</li>
+<li>ChatGPT 新账号自己 Query，看结果反推</li>
+<li>Bing 或 Clarity 数据反推</li>
+</ul>
+<p>要记住，本来都是 Search 用户，只是换了个输入框 Query 而已。底层逻辑没变，人还是那个人，需求还是那些需求，只是 AI 帮用户把没说出口的话，全扩散出来了。</p>
+<p>大模型根据你的主 Query，推导出你的 <strong>不同意图、不同维度、以及隐含的背景问题</strong>，大概覆盖以下维度：</p>
+<ul>
+<li><strong>意图重构</strong>：判断你是购买决策、了解概念、还是找替代方案，拆成更精确的子查询。</li>
+<li><strong>背景原理</strong>：补全没说出口的上下文，如 “CRM 是什么”、”CRM 怎么提效”。</li>
+<li><strong>主题搜索</strong>：横向扩展关联词，如 “CRM integrations”、”CRM vs help desk”。</li>
+<li><strong>商业决策与对比</strong>：扩散出价格、竞品对比、ROI 等强决策意图词——<strong>这些词背后站着准备掏钱的用户。</strong></li>
+<li><strong>实时数据与垂直图谱</strong>：拉取最新价格、版本更新，拼入 healthcare、legal 等行业标签做精准匹配。</li>
+</ul>
+<p>这里的你，就是我们想要的 <strong>ICP 理想客户画像</strong>。</p>
+<p>你要代入进去：如果你的付费客户是 healthcare 行业的 small business，那 “Best CRM for healthcare small business” 这条扩散词就是金矿</p>
+<p>它既是 AI 后台会去爬的子查询，又精准卡在你的 ICP 决策路径上。<strong>用 ICP 去筛选 Fan-out Queries，留下来的才是值得 All in 的内容选题。</strong></p>
+<h3>三、怎么应用到 SEO 或 GEO？</h3>
+<p>我们用 <strong>“best AI video generators”</strong> 这个词来完整走一遍实操流程。</p>
+<p>用户输入 <code>"best ai video generators"</code> 时，不会只用这一个词去搜，而是在后台并发调用 8-12 个子查询，其中大概率包含：</p>
+<ul>
+<li><em>“best ai video generators for content creators”</em></li>
+<li><em>“best ai video generators for short-form social media”</em></li>
+<li><em>“ai video generator pricing comparison 2026”</em></li>
+<li><em>“best free ai video generators”</em></li>
+<li><em>“ai video generator that can create animations”</em></li>
+<li>…</li>
+</ul>
+<p>背后对应不同用户决策阶段：</p>
+<ul>
+<li><strong>Content creators</strong> → 用户画像</li>
+<li><strong>Short-form social media</strong> → 使用场景</li>
+<li><strong>Pricing comparison</strong> → 商业决策</li>
+<li><strong>Free AI video generators</strong> → 价格约束</li>
+<li><strong>Animations</strong> → 功能需求</li>
+<li><strong>Runway vs HeyGen</strong> → 竞品比较</li>
+</ul>
+<p><strong>基础实操：</strong>如果你单独写了一篇极度垂直、高质量的 <strong>“best ai video generators for content creators”</strong> 并在传统 SEO 中排到了前几名。那肯定会有 GEO 流量</p>
+<p>文章建议：</p>
+<ul>
+<li><strong>结论先行</strong>：在文章开头，用一到两句话直接回答。例如：<em>”For content creators who need fast social clips, Runway Gen-3 offers the best motion quality; for talking-head avatars, HeyGen is the go-to choice.”</em></li>
+<li><strong>块状结构化表格（Table/List）</strong>：用表格对比价格、功能、输出时长、分辨率</li>
+<li><strong>覆盖多个子意图</strong>：Runway vs HeyGen 、Best AI video generator for YouTube creators、for TikTok shorts …</li>
+<li>…</li>
+</ul>
+<p><strong>进阶实操</strong>：站内同理 1 到 N，同主题继续原创多篇分发到 <strong>LLMs 喜欢的信源</strong></p>
+<p>既然你发现了这个点，不要只写一篇孤立的文章。</p>
+<p>同时同步建设<strong>外部信号</strong>：</p>
+<ul>
+<li><strong>Reddit</strong> discussions</li>
+<li><strong>G2</strong> reviews</li>
+<li><strong>覆盖 AI 常引用的信源地方</strong></li>
+<li>…</li>
+</ul>
+<h3>小结</h3>
+<p>GEO 的核心逻辑就三句话：</p>
+<p><strong>AI 搜索会把用户的一个主 Query 扩散成 8-12 个子查询（Fan-out）</strong></p>
+<p><strong>你的内容只要精准命中其中一条子查询并排在前列，就能被 AI 引用为 Citation。</strong></p>
+<p>所以实操路径很清晰：先用 ICP 筛出属于你的「金矿子查询」，再围绕它做垂直深度内容 + 结构化金句，最后外部信源同步放大，让 AI 在多个子查询维度都能抓到你。</p>
+<p>WeChat Ad <strong>👋 加我微信，交流 AI 出海 &amp; SEO</strong></p>
+<p>微信号：qqcode168</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/reddit-blue-ocean-seo-geo/">← Previous Post</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://bysocket.com/agent-skill-multi-tenant-architecture/">Next Post →</a></li>
+</ul>
+<p>加入新的评论系统</p>
+<ul>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%80%E3%80%81GEO-%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86-Query-Fan-out-Model-%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F">一、GEO 工作原理 &amp; Query Fan-out Model 是什么？</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9AQuery-Reformulation%EF%BC%88%E6%9F%A5%E8%AF%A2%E6%94%B9%E5%86%99%EF%BC%89">第一步：Query Reformulation（查询改写）</a> - <a target="_blank" rel="noopener noreferrer" href="#%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9AQuery-Fan-out%EF%BC%88%E6%9F%A5%E8%AF%A2%E6%89%A9%E6%95%A3%EF%BC%89">第二步：Query Fan-out（查询扩散）</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%BA%8C%E3%80%81%E9%82%A3%E5%A6%82%E4%BD%95-Research-%E5%87%BA%E6%9B%B4%E5%A4%9A%E7%9A%84-Fan-out-Queries">二、那如何 Research 出更多的 Fan-out Queries</a>  - <a target="_blank" rel="noopener noreferrer" href="#%E6%96%B9%E6%B3%95%E4%B8%80%EF%BC%9A%E7%AB%9E%E5%93%81%E8%B0%83%E7%A0%94">方法一：竞品调研</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%96%B9%E6%B3%95%E4%BA%8C%EF%BC%9AChatGPT-%E4%B8%8B%E6%8B%89%E6%A1%86">方法二：ChatGPT 下拉框</a> - <a target="_blank" rel="noopener noreferrer" href="#%E6%96%B9%E6%B3%95%E4%B8%89%E7%AD%89%E7%AD%89%EF%BC%9A">方法三等等：</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E4%B8%89%E3%80%81%E6%80%8E%E4%B9%88%E5%BA%94%E7%94%A8%E5%88%B0-SEO-%E6%88%96-GEO%EF%BC%9F">三、怎么应用到 SEO 或 GEO？</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="#%E5%B0%8F%E7%BB%93">小结</a></li>
+</ul>
+<p>Sidebar Container  Featured Tags  Friends Blog</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://bysocket.com/geo-fanout-rank/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a><a class="rel" href="s23-1b-retro-arbitrage-liquidating-low-poly-cac.html"><span>10 亿美元复古套利：清算低多边形风格的获客成本</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-the-cal-ai-distribution-and-scaling-blueprint.html">← Cal AI 的分发与规模化蓝图</a><a href="s23-how-to-cook-100-viral-slideshows-in-10s-with-opus-5.html" style="text-align:right">如何用 Opus 5 在 10 秒内制作 100 多个爆款幻灯片 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

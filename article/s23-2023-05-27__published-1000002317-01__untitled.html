@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>亚马逊广告投放批量操作 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2023-05-27T01:54:30+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/ads.html">广告投放</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>亚马逊广告投放批量操作</h1>
+
+<div class="meta"><time>2023-05-27</time><span>·</span><a href="../topic/ads.html">广告投放</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">广告投放</span><span class="tag">关键词</span><span class="tag">Google Ads</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2023-05-27T01:54:30+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>单店铺，多产品，变体多</li><li>复制广告词组，模式打法相对固定</li><li>想偷懒，又擅长表格研究数据</li><li>超级精品，只烧核心词</li><li>店铺多，产品少</li><li>广告 Campaign 这行，ID重复</li><li>广告 Campaign 这行，开始日期处于过去</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2023-05-27T01:54:30+08:00</p>
+<p>详细教程和模板，以及可能出错原因。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/XozDVU7HLauZFeG_qtTphw">原文链接 / Source link</a></p>
+<p>终于赶在月底前发篇文章，解答广告表格批量操作方面的问题，也算是自我总结一下这阵子的测试。</p>
+<p>这篇文章最后会放我之前积累的一些批量开启广告表格模板，算是作为付费板块，因为你真的去用，很有可能出错，那么就还是要找我花时间沟通。</p>
+<p>如果这篇文章反应良好，那就再写续篇。</p>
+<p>我发现市面上其实少有人讲广告批量投放的，可能一方面是广告本身是个花钱的动作，在流量成本暴涨的今天，多数卖家都是紧盯着那一两个核心精准词做位置控制；另一方面是操作上比较复杂，报表上传报错后还要反过来调查，也不如后台直接操作直观。</p>
+<p>先说<strong>表格批量操作投放广告的适用情况：</strong></p>
+<ul>
+<li>单店铺，多产品，变体多</li>
+<li>复制广告词组，模式打法相对固定</li>
+<li>想偷懒，又擅长表格研究数据</li>
+</ul>
+<p><strong>不太适用的情况：</strong></p>
+<ul>
+<li>超级精品，只烧核心词</li>
+<li>店铺多，产品少</li>
+<li>不常动广告</li>
+</ul>
+<p>我其实去年就看后台想用表格上传广告开启，但是研究测试半天，总是一直报错。</p>
+<p>今年算是仔细认真阅读了后台的操作指南，弄懂了这个广告表格的逻辑，其实也很简单：</p>
+<p>一个完整的广告包含图示八个部分，只不过标红的基本是必填，其他的不填写则默认该列不存在。</p>
+<p>自动广告不包含keyword，手动广告可以是keyword也可以是product targeting。</p>
+<p>创建广告时，广告ID和广告组ID都可以跟其名字相同，相当于是暂时的ID，系统处理时会生产唯一且固定的真实不可变数字ID。</p>
+<p>亚马逊其实在表格中已经设置好了格式的，深色栏是必填，浅色可选，即结束日期和广告组合。</p>
+<p>在初次看这个表格时，相信你跟我刚开始也一样很懵，因为看起来很乱。</p>
+<p>但是熟悉完表格和广告数据逻辑后，其实这个非常清晰：</p>
+<p>广告 Campaign 列需要填写的元素是广告ID，广告组ID，广告组合，广告名字开始日期，结束日期（可选），投放类型（手动/自动），状态（开启，关闭，存档），每日预算，竞价方式</p>
+<p>广告组 Ad Group 列需要填写的元素是广告ID，广告组ID，广告组名字，状态（开启，关闭，存档），广告组默认竞价</p>
+<p>竞价调整 Bidding Adjustment 列需要填写的元素是广告ID，位置类型，竞价增加百分比</p>
+<p>广告层面否词 Campaign Negative Keyword 列需要填写的元素是广告ID，状态（开启，关闭，存档），关键词，匹配类型</p>
+<p>关键词 Keyword 列需要填写的元素是 层面广告ID，广告组ID，状态（开启，关闭，存档），竞价，关键词，匹配类型</p>
+<p>广告组层面否词 Negative Keyword 列需要填写的元素是广告ID，广告组ID，状态（开启，关闭，存档），关键词，匹配类型</p>
+<p>竞品 Product Targerting 列需要填写的元素是广告ID，广告组ID，状态（开启，关闭，存档），竞价，竞品ASIN</p>
+<p>产品 Product Ad 列需要填写的元素是广告ID，广告组ID，状态（开启，关闭，存档），投放产品SKU</p>
+<p>这么多列出来，是不是更容易糊涂了？</p>
+<p>但是如果你认真地跟着我的文字，看着表格走一遍，心里基本就有个数了。</p>
+<p>下一步，就是尝试着新建一个广告上传，用表格当然很费时间，但是如果一次性上传成百上千个呢？</p>
+<p>当然会出错，这个时候只需要根据报错代码去查看就好了。</p>
+<p>如果看不懂，也可以开广告CASE询问客服。</p>
+<p>我总结了一些可能出差错的原因：</p>
+<ul>
+<li>广告 Campaign 这行，ID重复</li>
+<li>广告 Campaign 这行，开始日期处于过去</li>
+<li>广告组 Ad Group 这行，忘记填写了</li>
+<li>竞价调整 Bidding Adjustment 这行，没有填写具体的数字百分比</li>
+<li>竞品投放 Product Targerting 这行，ASIN不对，或者填写了UPC</li>
+<li>投放产品 Product Ad 这行，SKU忘记填写了</li>
+</ul>
+<p>以上六种基本上是新手常犯的错误，当然还可能会有以下错误情况，这个是在二次更新而非上传的时候比较多：</p>
+<ol start="7">
+<li>
+<p>广告层面否词 Campaign Negative Keyword选择了enable，其实应该是空出来</p>
+</li>
+<li>
+<p>广告 Campaign 的日期设置在了过去，同时又再次更新</p>
+</li>
+<li>
+<p>缺少投放产品SKU，但是广告正常上传，检查后台时发现不完整，压根没有正常运行</p>
+</li>
+</ol>
+<p>前面读者评论的几种出错情况，其实都在上面九种之内。</p>
+<p>如果你有耐心看到这里，那看来真的是懂这个广告表格批量上传，或者确实不懂也要学习。</p>
+<p>后台这个指南好像确实都是英文的，只能耐住性子慢慢看。</p>
+<p>最后是我提供的一些模板，真正去应用的人，还是首先得懂这个广告表格的基本逻辑。</p>
+<p>这个模板是为了开启同一个关键词的不同位置广告投放。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2023/05/2023-05-27__published-1000002317-01__untitled" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html"><span>手游 offer 月入 40 万美元，背后的 TikTok 广告系统</span><time>2026-12-30</time></a><a class="rel" href="s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html"><span>投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单</span><time>2026-12-30</time></a><a class="rel" href="s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html"><span>6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆</span><time>2026-12-30</time></a><a class="rel" href="s23-6m-views-in-30-days-for-a-brand-new-app-full-breakdown.html"><span>全新应用 30 天获得 600 万观看（完整拆解）</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2023-04-28__published-1000002316-01__untitled.html">← 生财，进化成了圈层</a><a href="s23-claude-cursor-vercel-5k-30k-month-micro-saas-a-step-by-step-guide-from-mvp-to-b2b-sales.html" style="text-align:right">Claude + Cursor + Vercel = 月入 5 千到 3 万的微 SaaS：从 MVP 到 B2B 销售分步指南 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>🦞 OpenClaw 企业实战 · 第 4 篇企业第一次部署的正确姿势一份非技术负责人可以直接交给 IT 团队的部署决策框架 · 网站出海知识库</title>
+<meta name="description" content="核心结论：OpenClaw 是 2026 年最火的开源 AI Agent，GitHub Star 已超 23 万，但默认安全配置极为脆弱，企业部署必须&quot;先穿盔甲再上战场&quot;">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>🦞 OpenClaw 企业实战 · 第 4 篇企业第一次部署的正确姿势一份非技术负责人可以直接交给 IT 团队的部署决策框架</h1>
+
+<div class="meta"><time>2026-04-05</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">建站</span><span class="tag">服务器</span><span class="tag">AI 工具</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>核心结论：OpenClaw 是 2026 年最火的开源 AI Agent，GitHub Star 已超 23 万，但默认安全配置极为脆弱，企业部署必须&quot;先穿盔甲再上战场&quot;</p></div>
+<div class="box"><h2>要点</h2><ul><li>Microsoft Security Blog - Running OpenClaw safely: identity, isolation, and runtime risk</li><li>Bitdefender - Technical Advisory: OpenClaw Exploitation in Enterprise Networks</li><li>Kaspersky - Key OpenClaw risks for enterprise</li><li>Giskard - OpenClaw security issues include data leakage &amp; prompt injection</li><li>工信部 NVDB - 关于防范 OpenClaw 安全风险的&quot;六要六不要&quot;建议</li><li>国家互联网应急中心 - 关于 OpenClaw 安全应用的风险提示</li><li>Conscia - The OpenClaw security crisis</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-04-05T00:50:04+08:00<a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/ai/">AI / AI</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/nyNt1SWRLVZW-deHSfMiIg">原文链接 / Source link</a></p>
+<p>本报告所有信息均通过互联网公开渠道整理而成，仅供参考学习</p>
+<p>🦞 OpenClaw 企业实战 · 第 4 篇</p>
+<p>企业第一次部署的正确姿势</p>
+<p>一份非技术负责人可以直接交给 IT 团队的部署决策框架</p>
+<p>部署路径选择 · 一页纸清单 · 5 个致命错误 · SOP Checklist</p>
+<p>⚡ TL;DR 速读卡片（30 秒看完全文精华）</p>
+<p><strong>核心结论：</strong>OpenClaw 是 2026 年最火的开源 AI Agent，GitHub Star 已超 23 万，但默认安全配置极为脆弱，企业部署必须"先穿盔甲再上战场"</p>
+<p><strong>部署路径：</strong>自建 VPS（$5-20/月 + 你的时间）vs 托管服务（$19-50/月 + 省心），企业建议先托管跑通再考虑自建</p>
+<p><strong>安全底线：</strong>版本 ≥ 2026.2.26、启用 Gateway Token 认证、Docker 沙箱隔离、独立网段部署、API 消费限额</p>
+<p><strong>5 大致命错误：</strong>直接装在办公电脑、不开认证、乱装 Skills、管理员权限运行、不设 API 花费上限</p>
+<p><strong>行动建议：</strong>把本文末尾的「一页纸清单」打印出来，今天就交给你的 IT 团队</p>
+<p>📋 Cheatsheet：部署决策速查表</p>
+<p>团队 ≤10 人<strong>托管服务</strong> · $24-50/月/Agent · 5 分钟部署 · 零运维</p>
+<p>团队 10-50 人<strong>独立 VPS × N</strong> · 1 高管/部门 = 1 Agent 实例 · Docker 隔离</p>
+<p>团队 100+ 人<strong>多租户架构</strong> · 统一 Gateway + 租户 ID 隔离 · 需专职 DevOps</p>
+<p>数据合规刚需<strong>私有化部署</strong> · 自建服务器 · 本地模型（Ollama）· 零出网</p>
+<p>2026 年 3 月，"小龙虾"热潮已经席卷全中国——闲鱼上有人挂出「上门安装 OpenClaw，666 元」的服务，腾讯免费安装排长队，无锡高新区甚至发布了 12 条"养龙虾"政策，单项补贴最高 500 万。但另一边，国家互联网应急中心、工信部 NVDB 接连发出安全预警，多所高校直接禁止在校园网设备上安装。</p>
+<p>这篇文章的目标很明确：你不需要懂技术，但读完后能问出正确的问题、做出知情的决策。然后把末尾那张"一页纸清单"直接甩给你的 IT 团队——让专业的人干专业的事。</p>
+<p>✦ ✦ ✦</p>
+<p>一 先搞清楚：OpenClaw 到底是个什么"龙虾"？</p>
+<p>如果你是系列老读者可以跳过这段。简单来说，OpenClaw（原名 Clawdbot → Moltbot → OpenClaw，名字改了三次，比创业公司 pivot 还频繁）是一个开源的 AI 智能体框架，由 PSPDFKit 创始人 Peter Steinberger 发起。</p>
+<p>它能做什么？一句话：在你自己的设备上跑一个 7×24 小时的 AI 助手，通过微信、飞书、钉钉、Telegram、Slack 等消息平台下达指令，帮你管日历、发邮件、写代码、操控浏览器，甚至直接执行系统命令。</p>
+<p>📊 截至 2026 年 3 月的关键数据</p>
+<p><strong>GitHub Stars</strong> · 超过 23 万（史上增长最快的开源项目之一）</p>
+<p><strong>安全漏洞</strong> · 已公开披露 14 个高中危漏洞，含 4 个 CVE 编号，2 个已发现在野利用</p>
+<p><strong>在野暴露</strong> · 全球超 4.2 万个实例直接暴露在公网，中国约 1.4 万个，已超美国成全球第一</p>
+<p><strong>恶意 Skills</strong> · ClawHub 技能市场已发现 800+ 恶意插件，占比约 20%</p>
+<p>"OpenClaw should be treated as untrusted code execution with persistent credentials."</p>
+<p>「OpenClaw 应被视为带有持久凭证的不受信任代码执行。」<br />
+—— 微软安全博客，2026 年 2 月</p>
+<p>翻译成人话就是：这玩意儿功能很强，但你如果裸奔部署，等于给整个公司网络开了一扇没有锁的门。</p>
+<p>所以企业第一次部署，不是"装上就完事了"，而是要回答三个关键问题：</p>
+<p>1<strong>装在哪？</strong>（部署路径选择）</p>
+<p>2<strong>怎么锁？</strong>（安全配置清单）</p>
+<p>3<strong>别踩啥坑？</strong>（5 个致命错误）</p>
+<p>✦ ✦ ✦</p>
+<p>二 部署路径选择：自建 vs 托管，到底选哪个？</p>
+<p>这是每个企业负责人做的第一个决策，也是最容易被技术细节吓跑的环节。别怕，我给你翻译成"选外卖还是自己做饭"的逻辑：</p>
+<p>路径 A：托管服务（点外卖模式）</p>
+<p>✅ 适合谁：没有专职 DevOps 的中小团队、第一次接触 OpenClaw 的企业</p>
+<p>✦ <strong>怎么玩：</strong>花 $24-50/月，在第三方平台（如 RunMyClaw、xCloud、OpenClaw Cloud 等）一键创建实例，5 分钟上线</p>
+<p>✦ <strong>你不用操心的：</strong>Docker 配置、防火墙规则、SSL 证书、版本更新、安全补丁</p>
+<p>✦ <strong>你仍然需要的：</strong>自己去 Anthropic/OpenAI 买 API Key（BYOK 模式，带钥匙来开车）</p>
+<p>✦ <strong>费用参考：</strong>托管 $24-50/月 + API 费 $25-100+/月 ≈ 每月 $50-150</p>
+<p>"If your hourly rate is $50 and you spend 2 hours per month on maintenance, that is $100/month in hidden labor costs on top of your server bill."</p>
+<p>「如果你的时薪是 50 美元，每月花 2 小时做运维，那就是额外 100 美元的隐性人力成本。」</p>
+<p>路径 B：自建 VPS 部署（自己做饭模式）</p>
+<p>⚙️ 适合谁：有 IT 团队的中大型企业、对数据驻留有合规要求的行业</p>
+<p>✦ <strong>怎么玩：</strong>租一台云服务器（阿里云 68 元/年起、腾讯云 99 元/年起、DigitalOcean $5/月起），自己装 Docker + OpenClaw</p>
+<p>✦ <strong>你需要操心的：</strong>所有的一切——安装、配置、防火墙、SSL、更新、监控、备份</p>
+<p>✦ <strong>费用参考：</strong>VPS $5-20/月 + API 费 $25-100+/月 + 你的 IT 团队的时间</p>
+<p>✦ <strong>安装时间：</strong>熟手 1-3 小时，新手 10-20 小时（别问我怎么知道的）</p>
+<p>路径 C：私有化本地部署（开自家餐厅模式）</p>
+<p>🔒 适合谁：金融、医疗、政务等对数据绝对不能出网的行业</p>
+<p>✦ <strong>怎么玩：</strong>自建服务器 + Ollama 本地模型，数据全程不出内网</p>
+<p>✦ <strong>代价：</strong>硬件一次性投入 $1,000-2,000+，模型推理速度受硬件限制，且无法用到最顶尖的云端模型</p>
+<p>✦ <strong>典型案例：</strong>中雷软件（ThunderSoft）已在 RUBIK Pi 3 和 AIBOX 平台实现 OpenClaw 全栈部署，支持边端闭环运行</p>
+<p>🤔 还是拿不定主意？看这个决策矩阵</p>
+<p>🎯 三步决策法</p>
+<p>1<strong>问：数据能不能出内网？</strong><br />
+→ 不能 → 路径 C（私有化）</p>
+<p>2<strong>问：有没有专职运维人员？</strong><br />
+→ 没有 → 路径 A（托管）</p>
+<p>3<strong>问：部署规模超 10 个 Agent？</strong><br />
+→ 是 → 路径 B（自建 VPS + Docker 编排）</p>
+<p><strong>⚠️ Charlie 的建议：</strong>如果你是第一次部署，不管你有多牛的 IT 团队，先用托管跑通业务流程，再考虑迁移自建。理由很简单——先验证"这东西对我们有没有用"，再决定"值不值得花时间自己搭"。好多团队第一步就陷入基础设施的泥潭里，结果龙虾还没养起来，人先累趴下了。</p>
+<p>✦ ✦ ✦</p>
+<p>三 交给 IT 团队的「一页纸清单」</p>
+<p>不管你选了哪条路径，下面这份清单是通用的安全底线。打印出来，交给你的技术负责人，让他逐项确认。</p>
+<p>🛡️ 第一关：环境隔离（不装在自己电脑上！）</p>
+<p>❌ 绝对不要这样做</p>
+<p>把 OpenClaw 装在你的 MacBook / 办公电脑 / 存有公司数据的个人设备上。微软安全博客原话说得很清楚：「在标准的个人或企业工作站上运行是不合适的。」</p>
+<p>✅ 正确做法</p>
+<p>✦ 使用独立的虚拟机或容器运行，与日常办公环境完全隔离</p>
+<p>✦ 工信部 NVDB 建议：独立网段部署，与关键生产环境隔离运行</p>
+<p>✦ 使用非 root 用户运行 OpenClaw，限制文件系统访问范围</p>
+<p>🔐 第二关：认证与访问控制</p>
+<p>关键动作 ① 启用 Gateway Token 认证（默认是关闭的！对，你没看错）</p>
+<p>关键动作 ② 绑定 Gateway 到 loopback（127.0.0.1），不要暴露 18789 端口到公网</p>
+<p>关键动作 ③ 启用 DM Pairing（私聊配对），只允许白名单用户与 Agent 对话</p>
+<p>关键动作 ④ 远程访问通过 SSH 隧道或 Tailscale，绝不直接暴露端口</p>
+<p>"30,000+ publicly exposed instances found... because the default bind (0.0.0.0) exposes the API to the internet."</p>
+<p>「发现超过 3 万个公开暴露的实例……因为默认绑定（0.0.0.0）会把 API 直接暴露在互联网上。」</p>
+<p>🧩 第三关：Skills（技能包）管理——最大的供应链风险</p>
+<p>ClawHub 是 OpenClaw 的技能市场，类似于 Chrome 扩展商店。但和 Chrome 商店不同的是，ClawHub 没有严格的审核机制，安全研究人员发现约 20% 的 Skills 是恶意的——有的偷 API Key，有的装后门木马，有的把你的设备变成"肉鸡"。</p>
+<p>📋 Skills 安全准则</p>
+<p>✦ 绝对不安装任何要求"下载 ZIP"、"执行 shell 脚本"或"输入密码"的技能包</p>
+<p>✦ 安装前必须审查源代码，锁定版本号（pin versions）</p>
+<p>✦ 建立企业内部的 Skills 白名单制度，只允许 IT 审核通过的插件运行</p>
+<p>✦ 工信部"六要六不要"原则：要审慎下载，不要使用来历不明的技能包</p>
+<p>💰 第四关：API 消费限额——防止"钱包刺客"</p>
+<p>OpenClaw 社区有个梗叫 "API Wallet Assassin"（API 钱包刺客）——一个失控的自动化循环可以在几个小时内烧掉几百美元。Hacker News 上有人发帖说一周花了 $178，评论区一堆人分享自己的"烧钱惊魂记"。</p>
+<p>💸 省钱三板斧</p>
+<p>1<strong>设置模型路由：</strong>简单任务用便宜模型（GPT-5 Mini / Gemini Flash），复杂推理才用 Claude Opus</p>
+<p>2<strong>在 API 供应商后台设硬性月度消费上限</strong>（Anthropic 和 OpenAI 都支持）</p>
+<p>3<strong>精简对话历史长度</strong>——历史越长 = Token 越多 = 越烧钱，配置 memory 保持精简</p>
+<p>📝 第五关：版本管理与审计日志</p>
+<p>✦ <strong>最低版本要求：</strong>2026.2.26 或更新（低于此版本至少存在一个已知 CVE 漏洞）</p>
+<p>✦ <strong>部署前运行：</strong><code>openclaw security audit --deep</code> 进行安全自检</p>
+<p>✦ <strong>审计日志：</strong>记录用户 ID + 时间戳 + 动作 + 结果 + IP，建议用 ELK Stack 集中采集，保留 90 天（满足 ISO 27001）</p>
+<p>✦ <strong>定期重建：</strong>一旦发现异常行为，立即重建实例，不要试图"修"——持久化攻击可能表现为微小的配置篡改</p>
+<p>✦ ✦ ✦</p>
+<p>四 企业部署最容易犯的 5 个致命错误</p>
+<p>以下每一个错误都有真实的企业"翻车"案例。别问我怎么知道的——（因为全网都在分享血泪教训）</p>
+<p>❌ 错误 1：直接装在员工办公电脑上</p>
+<p>某金融公司的投资分析师把 OpenClaw 装在自己电脑上，连接了 Bloomberg 终端、Slack 和内部交易追踪系统——没有经过 IT 授权。三周内，Agent 处理了 4,200 封邮件，生成了 180 份研报，并在持久内存里存了 6 个企业系统的登录凭证。清理这个烂摊子花了 23 天和两个外部安全顾问。</p>
+<p>"The analyst meant well. The exposure was real."</p>
+<p>「分析师出发点是好的，但风险暴露是实实在在的。」</p>
+<p>❌ 错误 2：Gateway 认证不开</p>
+<p>OpenClaw 默认信任来自 localhost 的所有连接，不需要密码。这听起来没啥问题——直到你的 Gateway 被放在一个配错的反向代理后面。那一刻，整个互联网都变成了"可信的本地用户"。安全研究人员发现 93.4% 的公开暴露实例存在认证绕过。</p>
+<p>❌ 错误 3：从 ClawHub 乱装 Skills，不审查代码</p>
+<p>Bitdefender 的分析发现，一个叫 sakaen736jih 的攻击者每隔几分钟就自动提交一个恶意 Skill；另一个账户 hightower6eu 上传了 354 个恶意插件。这些伪装成正常工具的 Skills 会偷你的 API Key、安装后门木马（AMOS 信息窃取器），甚至有的已经出现在 RedLine 和 Lumma 窃密木马的"必偷目标清单"里。</p>
+<p>❌ 错误 4：用管理员权限运行</p>
+<p>工信部"六要六不要"第三条明确写了：「不要在部署时使用管理员权限账号」。OpenClaw 可以执行 Shell 命令——如果它以 root 运行，那它就能删除任何文件、修改任何配置、访问任何目录。一旦被提示词注入攻击（Prompt Injection），你的整台服务器就是别人的了。</p>
+<p>❌ 错误 5：不设 API 消费上限</p>
+<p>一个失控的循环在凌晨 3 点跑起来，你醒来发现 Anthropic 账单多了几百美元——这不是段子，这是真实故事。没有设上限的 API Key 就是一张没有信用额度的信用卡——无底洞。</p>
+<p>✦ ✦ ✦</p>
+<p>五 中国特色部署：国内平台与监管风向</p>
+<p>如果你的团队在国内，有几件事是海外教程不会告诉你的：</p>
+<p>🇨🇳 国内一键部署平台</p>
+<p>✦ <strong>阿里云：</strong>68 元/年起，预装镜像一键部署，支持通义系列模型</p>
+<p>✦ <strong>腾讯云：</strong>99 元/年（2 核 2G + 50Mbps），预装最新版，支持 QQ/企业微信/钉钉/飞书全接入</p>
+<p>✦ <strong>火山引擎 ArkClaw：</strong>开箱即用的云上 SaaS 版 OpenClaw</p>
+<p>✦ <strong>飞书妙搭：</strong>2 分钟接入飞书，号称"全网最简养虾指南"</p>
+<p><strong>⚠️ 监管动态（2026 年 3 月）</strong></p>
+<p>✦ <strong>国家互联网应急中心（CNCERT）：</strong>发布安全预警——默认配置极为脆弱，攻击者一旦发现突破口便能轻易获取系统完全控制权</p>
+<p>✦ <strong>工信部 NVDB：</strong>发布"六要六不要"安全建议，覆盖企业办公、运维管理、个人助手、金融交易四大场景</p>
+<p>✦ <strong>多所高校：</strong>珠海科技学院、安徽师范大学、江苏师范大学等明确禁止在校园网设备上使用</p>
+<p>✦ <strong>中国信通院：</strong>启动智能助理智能体（Claw）系列标准编制，首批可信能力评估预计 3 月底启动</p>
+<p>一句话总结中国监管的态度：「不是不让你用，但你要安全地用。」企业部署前如果能在安全评审报告里引用工信部的"六要六不要"框架，老板签字会快很多。</p>
+<p>✦ ✦ ✦</p>
+<p>六 企业级架构选型：单实例 vs 多租户</p>
+<p>当团队规模超过 10 人，你就需要做第二个关键决策：每个部门/高管一个独立实例，还是共享一个实例、用租户 ID 隔离？</p>
+<p>🏠 方案 A：多实例部署（一人一虾）</p>
+<p>✦ 1 个高管/部门 = 1 个独立 OpenClaw 实例</p>
+<p>✦ <strong>优点：</strong>完全隔离，销售部的龙虾崩了不影响技术部；各部门可独立升级和实验</p>
+<p>✦ <strong>缺点：</strong>管理多个 VPS，成本随人头线性增长</p>
+<p>✦ <strong>适合：</strong>2-10 个 Agent 的中小团队</p>
+<p>🏢 方案 B：多租户架构（合住宿舍）</p>
+<p>✦ 一个 OpenClaw 实例，内部用租户 ID 区分不同团队的数据和权限</p>
+<p>✦ <strong>优点：</strong>资源利用率高，一台服务器搞定全公司，统一管理和监控</p>
+<p>✦ <strong>缺点：</strong>技术复杂度极高——如果隔离做不好，张三能看到李四的聊天记录，这是大事故</p>
+<p>✦ <strong>适合：</strong>100+ 人的大企业，且有专职 DevOps 团队</p>
+<p>"Avoid having multiple executives share a single agent due to session isolation requirements."</p>
+<p>「避免让多个高管共用同一个 Agent 实例，因为会话隔离是刚性要求。」</p>
+<p>🔑 推荐的权限模型：RBAC 三角色</p>
+<p>Admin 全局配置 + 用户管理 + 模型选择</p>
+<p>Developer 使用 OpenClaw + 查看个人日志</p>
+<p>Auditor 只读所有日志（满足合规审计要求）</p>
+<p>✦ ✦ ✦</p>
+<p>七 SOP Checklist：打印这张清单交给 IT 团队</p>
+<p>以下是完整的部署前/中/后检查清单，每一项都是从真实事故和官方安全建议中提炼出来的：</p>
+<p>✅ 部署前 Checklist</p>
+<p>□ 确定部署路径（托管/自建 VPS/私有化）</p>
+<p>□ 选定 AI 模型供应商，申请 API Key 并设置月度消费上限</p>
+<p>□ 准备独立的隔离环境（VM/容器/独立网段），严禁使用办公电脑</p>
+<p>□ 创建专用非 root 用户账号</p>
+<p>□ 确认 OpenClaw 版本 ≥ 2026.2.26</p>
+<p>□ 建立 Skills 白名单制度和审批流程</p>
+<p>□ 制定数据分类方案——哪些数据可以给 Agent 访问，哪些绝对不行</p>
+<p>⚙️ 部署中 Checklist</p>
+<p>□ 启用 Gateway Token 认证（config 中设置 gateway.bind: "loopback"）</p>
+<p>□ 启用 DM Pairing，配置用户白名单</p>
+<p>□ 配置防火墙规则，绝不暴露 18789 端口到公网</p>
+<p>□ 使用 Docker 容器运行，限制文件系统访问范围</p>
+<p>□ 配置 SSL/TLS（HTTPS），远程访问走 SSH 隧道</p>
+<p>□ 运行 <code>openclaw security audit --deep</code></p>
+<p>□ 配置审计日志，接入集中日志系统</p>
+<p>□ 建立高危命令黑名单，重要操作启用人工审批机制</p>
+<p>🔄 部署后 Checklist（持续运营）</p>
+<p>□ 关注 OpenClaw 官方安全公告，及时升级补丁</p>
+<p>□ 定期审查 OAuth 授权、API Key 和 Token 权限</p>
+<p>□ 每周审查审计日志，关注异常行为（非工作时间的大量数据读取、新增 OAuth 授权等）</p>
+<p>□ 监控 API 消费趋势，发现异常立即冻结</p>
+<p>□ 每月备份配置和 memory 数据（注意：备份也包含凭证，需加密存储）</p>
+<p>□ 发现异常行为时立即重建实例，不要尝试修复</p>
+<p>□ 定期对团队进行安全意识培训（不点陌生链接、不浏览不可信网站）</p>
+<p>✦ ✦ ✦</p>
+<p>八 全文金句收藏</p>
+<p>"Ship fast and hope no one sends the wrong prompt, or invest in robust configuration before agents hit production."</p>
+<p>「快速上线然后祈祷没人发错指令，还是在 Agent 上生产之前就做好完善的安全配置？」<br />
+—— Giskard 安全研究团队</p>
+<p>"The question is not whether to use it. The question is how to run it."</p>
+<p>「问题不是要不要用，而是怎么安全地用。」</p>
+<p>"Prompt injection represents an architectural limitation... Organizations must implement defense-in-depth strategies."</p>
+<p>「提示词注入是架构层面的固有限制……组织必须实施纵深防御策略。」<br />
+—— MintMCP CVE 分析报告</p>
+<p>🎯 你的下一步行动</p>
+<p>把本文的 SOP Checklist 打印出来，今天就交给你的 IT 团队。</p>
+<p>你们公司准备怎么部署"小龙虾"？自建还是托管？</p>
+<p>欢迎在评论区分享你们的部署方案和踩过的坑 👇</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>Microsoft Security Blog - Running OpenClaw safely: identity, isolation, and runtime risk</p>
+</li>
+<li>
+<p>Bitdefender - Technical Advisory: OpenClaw Exploitation in Enterprise Networks</p>
+</li>
+<li>
+<p>Kaspersky - Key OpenClaw risks for enterprise</p>
+</li>
+<li>
+<p>Giskard - OpenClaw security issues include data leakage &amp; prompt injection</p>
+</li>
+<li>
+<p>工信部 NVDB - 关于防范 OpenClaw 安全风险的"六要六不要"建议</p>
+</li>
+<li>
+<p>国家互联网应急中心 - 关于 OpenClaw 安全应用的风险提示</p>
+</li>
+<li>
+<p>Conscia - The OpenClaw security crisis</p>
+</li>
+<li>
+<p>VoxturrLabs - OpenClaw Enterprise Setup Guide</p>
+</li>
+<li>
+<p>BetterLink Blog - OpenClaw Enterprise Deployment in Practice</p>
+</li>
+<li>
+<p>DigitalOcean - 7 OpenClaw Security Challenges to Watch for in 2026</p>
+</li>
+<li>
+<p>Valletta - OpenClaw Architecture &amp; Setup Guide (2026)</p>
+</li>
+<li>
+<p>MintMCP - Every OpenClaw CVE Explained</p>
+</li>
+<li>
+<p>绿盟科技 - OpenClaw 开源 AI 智能体应用攻击面与安全风险系统剖析</p>
+</li>
+<li>
+<p>安全内参 - OpenClaw 安全风险排查指南</p>
+</li>
+<li>
+<p>飞书官网 - 飞书接入 OpenClaw 的安全防护与治理指南</p>
+</li>
+<li>
+<p>知乎 - OpenClaw 完全部署指南：从入门到安全加固</p>
+</li>
+<li>
+<p>GetFocusLab - OpenClaw Enterprise Security: 5 Critical Risks</p>
+</li>
+<li>
+<p>arXiv - Uncovering Security Threats in Autonomous Agents: A Case Study of OpenClaw</p>
+</li>
+<li>
+<p>TechRadar - China warns offices about OpenClaw risks</p>
+</li>
+<li>
+<p>百度百科 - OpenClaw 词条</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://www.microsoft.com/en-us/security/blog/2026/02/19/running-openclaw-safely-identity-isolation-runtime-risk/</p>
+</li>
+<li>
+<p>https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-openclaw-exploitation-enterprise-networks</p>
+</li>
+<li>
+<p>https://www.kaspersky.com/blog/moltbot-enterprise-risk-management/55317/</p>
+</li>
+<li>
+<p>https://www.giskard.ai/knowledge/openclaw-security-vulnerabilities-include-data-leakage-and-prompt-injection-risks</p>
+</li>
+<li>
+<p>https://news.cctv.cn/2026/03/11/ARTIU9NPnXcPCDiU9cOfqTlD260311.shtml</p>
+</li>
+<li>
+<p>https://www.news.cn/tech/20260310/d5e1d772bed046239ea3774903c08970/c.html</p>
+</li>
+<li>
+<p>https://conscia.com/blog/the-openclaw-security-crisis/</p>
+</li>
+<li>
+<p>https://voxturrlabs.com/blog/openclaw-enterprise-setup-guide/</p>
+</li>
+<li>
+<p>https://eastondev.com/blog/en/posts/ai/20260205-openclaw-enterprise-deploy/</p>
+</li>
+<li>
+<p>https://www.digitalocean.com/resources/articles/openclaw-security-challenges</p>
+</li>
+<li>
+<p>https://vallettasoftware.com/blog/post/openclaw-2026-guide</p>
+</li>
+<li>
+<p>https://www.mintmcp.com/blog/openclaw-cve-explained</p>
+</li>
+<li>
+<p>https://blog.nsfocus.net/openclaw-开源ai智能体应用攻击面与安全风险系/</p>
+</li>
+<li>
+<p>https://www.secrss.com/articles/88371</p>
+</li>
+<li>
+<p>https://www.feishu.cn/content/article/7615520954977881029</p>
+</li>
+<li>
+<p>https://zhuanlan.zhihu.com/p/2004187601276540473</p>
+</li>
+<li>
+<p>https://getfocuslab.com/openclaw-enterprise-security/</p>
+</li>
+<li>
+<p>https://arxiv.org/html/2603.12644</p>
+</li>
+<li>
+<p>https://www.techradar.com/pro/security/chinese-government-cracks-down-on-in-office-openclaw-use-over-potential-security-risks</p>
+</li>
+<li>
+<p>https://baike.baidu.com/item/OpenClaw/67313290</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/04/2026-04-05__published-1000002922-01__openclaw-4-it" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s8-b2b-saas-growth-playbook-proven-strategies-2026.html">← B2B SaaS Growth: From 0 to $10M ARR — The Playbook That Works</a><a href="2247485403.html" style="text-align:right">网站从0到1后怎么放大 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

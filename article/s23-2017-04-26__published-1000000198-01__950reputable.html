@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>千天计划之第950天——reputable · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-26T06:20:38+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/demand.html">需求与选品</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>千天计划之第950天——reputable</h1>
+
+<div class="meta"><time>2017-04-26</time><span>·</span><a href="../topic/demand.html">需求与选品</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">需求与选品</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2017-04-26T06:20:38+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>TypeError: Property &#x27;a&#x27; of object #&lt;Object&gt; is not a function</li><li>var a = { a: &#x27;b&#x27;, c: &#x27;d&#x27; };</li><li>下午 17：14 完稿</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2017-04-26T06:20:38+08:00</p>
+<p>世界是物质的，物质是运动的，运动是有规律的，规律是系统的，系统是有方法的。 美却不是。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/Hq6ST0hgZZz9ZgGmODv9Rw">原文链接 / Source link</a></p>
+<p>日落有时看起来俏似日出</p>
+<p>你能辨识出真爱的真面目吗？</p>
+<p>你在哭，你说你焚烧了你自己。</p>
+<p>但你可曾想过，谁不是烟雾缭绕？</p>
+<p>编 程</p>
+<p>开启读书模式</p>
+<p>继承</p>
+<p><strong>JavaScript</strong>有基于原型的继承特点，可以先定义一个继承自<strong>Animal</strong>的构造器，在创建一个<strong>Animal</strong>对象，然后赋值，随后位子类定义属性和方法，最后通过<strong>prototype</strong>来重写和调用父类函数。</p>
+<p><code>funtion Ferret(){};</code></p>
+<p><code>//实现继承</code></p>
+<p><code>Ferret.prototype = new Animal();</code></p>
+<p><code>//为所有ferrets实例定义type属性</code></p>
+<p><code>Ferret.prototype.type = 'domestic';</code></p>
+<p><code>Ferret.prototype.eat = function (food)</code></p>
+<p><code>{</code></p>
+<p><code>Animal.prototype.eat.call(this, food);</code></p>
+<p><code>//ferret特有的逻辑写在这里</code></p>
+<p><code>}</code></p>
+<p>相比其他函数式技巧，它是同类方案中最好的，而且不会破坏<strong>instanceof</strong>操作符的结果。</p>
+<p>最大的不足就是声明继承的时候，创建的对象总要初始化<strong>（Ferret.protorype = new Animal）</strong>。</p>
+<p>一种解决该问题的方法就是在构造器中添加判断条件：</p>
+<p><code>funtion Animal(a)</code></p>
+<p><code>{</code></p>
+<p><code>if (false !== a ) return;</code></p>
+<p><code>//初始化</code></p>
+<p><code>}</code></p>
+<p><code>Ferret.prototype = new Animal(false);</code></p>
+<p>另外一个办法就是，在定义一个新的空构造器，并重写它的原型：</p>
+<p><code>funtion Animal()</code></p>
+<p><code>{</code></p>
+<p><code>//constructor stuff</code></p>
+<p><code>}</code></p>
+<p><code>function f () {};</code></p>
+<p><code>f.prototype =Animal.prototype;</code></p>
+<p><code>Ferret.prototype = new f;</code></p>
+<p>后面会介绍用V8做的更简洁的方案。</p>
+<p>TRY { } CATCH { }</p>
+<p><strong>try/catch</strong>允许进行异常捕获。</p>
+<p><code>&gt; var a = 5;</code></p>
+<p><code>&gt; a ()</code></p>
+<p><code>TypeError: Property 'a' of object #&lt;Object&gt; is not a function</code></p>
+<p><code>funbction ()</code></p>
+<p><code>{</code></p>
+<p><code>throw new Error ('hi')</code>;</p>
+<p><code>console.log('hi'); // 这里永远不会被执行</code></p>
+<p><code>}</code></p>
+<p><strong>OBJECT#KEYS</strong></p>
+<p><code>var a = { a: 'b', c: 'd' };</code></p>
+<p><code>Object.keys(a)； //'a', 'c'</code></p>
+<p><code>var a = { a: 'b', c: 'd' };</code></p>
+<p>获取对象的键，通常会使用迭代的方式。</p>
+<p><code>for (var i in a) {</code></p>
+<p><code>if (a.hasOwnProperty(i)) {}</code></p>
+<p><code>}</code></p>
+<p>通过对键进行迭代，可以将它们收集到一个数组中。在V8中获取对象所有的自由键是最简单</p>
+<p><code>var a = { a: 'b', c: 'd' };</code></p>
+<p><code>Object.keys(a)； //'a', 'c'</code></p>
+<p><strong>ARRAY#ISARRAY</strong>对数组返回<strong>true</strong>，对其他值则返回<strong>false</strong>。</p>
+<p>数组方法</p>
+<p>要遍历数组，可以使用<strong>forEach；</strong></p>
+<p>要过滤数组元素，可以使用<strong>filter；</strong></p>
+<p>要改变数组中每个元素的值，可以使用<strong>map。</strong></p>
+<p><strong>小结</strong></p>
+<p>大多数语言本身具有不足，JavaScript运行环境也很糟糕，如老版本的浏览器。</p>
+<p>多年来JavaScript发展缓慢，许多开发者投入大量时间书写出更高效、可维护的JavaScript代码，同时也总结出了JavaScript一些诡异的工作方式。</p>
+<p>V8很酷，它始终坚定不移地实现最新版本的ECMA标准，Node.js也是如此，我们可以使用它提供的更易理解且执行效率更高的API。</p>
+<p>英 语</p>
+<p>每天记五组单词</p>
+<p><strong>clever</strong></p>
+<p>形容人，表示聪明的；</p>
+<p>形容马，表示温顺的；</p>
+<p>a clever horse</p>
+<p>不是一匹聪明的马</p>
+<p><strong>compare</strong></p>
+<p>compare to 比作之意，指出或暗指两类不同事物间的相似性；</p>
+<p>compare with 比较之意，着重指出本质相同的事物间的差异性</p>
+<p>因此人生可被比作一场朝圣、一出戏剧或一场战斗；</p>
+<p>而美国国会可与英国议会相比较；</p>
+<p>巴黎被比作古时的雅典，也可与现代的伦敦进行比较。</p>
+<p><strong>comprise</strong></p>
+<p>包含</p>
+<p>= embrace、 include</p>
+<p>A zoo comprises mammals, reptiles and birds. They constitute a zoo.</p>
+<p><strong>consider</strong></p>
+<p>believe to be</p>
+<p>认为，觉得</p>
+<p>后面不跟as</p>
+<p>I consider him as competent.</p>
+<p>修正：</p>
+<p>I consider him competent.</p>
+<p><strong>consider</strong></p>
+<p>examine/discuss</p>
+<p>表示仔细考虑或讨论时，后接as</p>
+<p>The lecturer considered Eisenhower first as soldier and second as administrator.</p>
+<p><strong>contact</strong></p>
+<p>及物动词</p>
+<p>这个词模糊而傲慢：</p>
+<p>表示与别人联系时，不用contact，用get in touch wih, look ...up, phone, find, meeet</p>
+<p>随 笔</p>
+<p>人生初体验</p>
+<p>风景。</p>
+<p>竹林</p>
+<p>小路</p>
+<p>草地</p>
+<p>刚才，早上因为写作花了一个多小时，没吃早饭，上午一二节课上完课，去食堂吃晚饭，中午就直接在教室——五楼，比较困，昏沉睡去，醒来后，一个小时过去，看会书，饿了，去吃面。</p>
+<p>回来，下雨天。走在那条不常去的小路上，仍是一样的竹、草、路、花。但我突然感觉这风景真美。</p>
+<p>雾雨天，算不上湿濛濛的，视野倒也清澈，除了眼镜上的一滴水，看着前面，脚在走，心里也还是想着事情，眼睛却一直张望着。</p>
+<p>这次不想听英语，只是感觉这风景被忽视了就怪可惜的。</p>
+<p>越过小路，来到大路上，同学渐多，都在打着伞，又是一番风景。</p>
+<p>看着前面的脚，和面庞上的清秀，配着细密的雨幕，这会儿草稀疏了，雨水就现出来了。</p>
+<p>待路过那个每天见无数次的湖，以及旁边的亭子，湖边散着垂柳，柳树下绽放了几朵花，扁柏和湖岸的青草，都突然在雨景中显得很青翠，像是雕琢过的。</p>
+<p>每次都感觉，青少年华，配着这如美画卷，倒也值了。</p>
+<p>走到那里在想，要不要每季都拍些照片，相同地方的不同风景也是别样风味。</p>
+<p>路还是接着延伸，脚下不停，心也不止，继续向着稍后和明天的事情。回到宿舍楼，走在长长的廊道里，灯光很暗，昏昏的，直至转了楼梯。</p>
+<p>这意境，想着用古诗描摹，肯定就变味了，成了几千年前的旧景；现在就是用文字说，也淡了，过了几个小时，味道就散；就算是拍成的照片，物品还在，没了新韵。</p>
+<p>就留了三张，一时兴起的错落。</p>
+<p>很美。</p>
+<p>2017.4.25</p>
+<p>下午 17：14 完稿</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2017/04/2017-04-26__published-1000000198-01__950reputable" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 需求与选品</h2><a class="rel" href="s23-11-braindead-b2b-sales-mistakes-you-constantly-make.html"><span>你经常犯的 11 个愚蠢的 B2B 销售错误</span><time>2026-12-30</time></a><a class="rel" href="s23-11-things-people-judge-you-for.html"><span>人们评判你的 11 件事</span><time>2026-12-30</time></a><a class="rel" href="s23-2-easiest-youtube-automation-niches-to-get-monetized-fast-just-copy-these.html"><span>最快变现的 2 个 YouTube 自动化细分赛道（直接照抄）</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-31-211-month-selling-testosterone-to-clavicular-s-fans-6-claude-prompts-replaced-a-5k-month-team.html"><span>向 Clavicular 粉丝卖睾酮月入 31211 美元，6 个 Claude 提示词取代 5 千美元/月团队</span><time>2026-12-30</time></a><a class="rel" href="s23-38-ways-to-find-1m-startup-ideas.html"><span>找到百万美元创业点子的 38 种方式</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2017-04-25__published-1000000197-01__951remnant.html">← 千天计划之第951天——remnant</a><a href="s23-2017-04-27__published-1000000199-01__949invariably.html" style="text-align:right">千天计划之第949天——invariably →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

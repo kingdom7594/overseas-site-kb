@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Claude 第二大脑与文件夹工作流：完整指南 · 网站出海知识库</title>
+<meta name="description" content="增长案例库Maxed 归档AI自动化 Claude Second Brain &amp; Folder Workflow: The Complete Guide">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>Claude 第二大脑与文件夹工作流：完整指南</h1>
+
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span><span class="tag">AI 工具</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>增长案例库Maxed 归档AI自动化 Claude Second Brain &amp; Folder Workflow: The Complete Guide</p></div>
+<div class="box"><h2>要点</h2><ul><li>原文参考：<a href="https://maxed.wiki/posts/claude-second-brain-folder-workflow-the-complete-guide/" target="_blank" rel="noopener noreferrer">https://maxed.wiki/posts/claude-second-brain-folder-workflow-the-complete-guide/</a> （Maxed.wiki，本页为站内中文整理）</li><li>中文译文 · 6k 字</li><li>用 Claude 构建第二大脑及文件夹工作流的完整指南。</li><li>Claude 第二大脑与文件夹工作流：完整指南 2026年7月19日 · 5 分钟阅读 · 查看原文 ↗ Claude AI Obsidian Loops 用简…</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/index.html">增长案例库</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/growth/maxed-archive/">Maxed 归档</a>AI自动化</p>
+<p>Claude Second Brain &amp; Folder Workflow: The Complete Guide</p>
+<p>中文译文 · 6k 字</p>
+<h5>一句话摘要</h5>
+<p>用 Claude 构建第二大脑及文件夹工作流的完整指南。</p>
+<p>Claude 第二大脑与文件夹工作流：完整指南 2026年7月19日 · 5 分钟阅读 · 查看原文 ↗ Claude AI Obsidian Loops 用简单的 Markdown 文件夹和一个 CLAUDE.md 索引文件映射，构建你的 AI 原生第二大脑 "第二大脑"听起来有点装腔作势，但归根结底，它只是塞在几个文件夹里的一把文本文件，由一个引导 AI 该往哪儿看的索引文件来管理。没有 Obsidian，没有复杂数据库，没有臃肿的应用，只有躺在你硬盘上的纯 Markdown。 在这个教程里，我们将从零构建这套架构：组织目录结构、写出你的路线图（CLAUDE.md 文件）、设定命名规范，并准确解释 agent 如何解析这一切。到结束时，你会拥有一套稳健的、可以复制的、并且可以立即开始填充的系统。 简短答案 一个"第二大脑"不过是一组组织在简单文件夹里的扁平 .md 文件，根目录里放一个 CLAUDE.md 文件充当你的索引。它像一枚指南针，告诉 agent 信息在哪里、文件如何组织、以及读取它们的协议。黄金法则：一个文件一个主题。CLAUDE.md 就是 agent 用来导航你知识的那张地图。你不需要一个专门的笔记应用。 你需要什么 一个能读取项目目录的 AI agent（比如 Claude Code 或类似的）。 任意文本编辑器。这些都是标准 .md 文件，跟任何东西都兼容。 五分钟。这足够建好文件夹了。你可以边做边填充，不需要一次性把所有数据都灌进去。 注意：不涉及安装脚本或复杂配置。这是一个文件结构和一个索引，不是一个软件产品。 原则：扁平文件优先于应用 下载 Obsidian 或搭一个花哨的 Notion 数据库的冲动，通常是个陷阱。应用会强加它们自己的专有格式、存储逻辑和界面，这常常给 AI 制造摩擦。当一个 agent 能直接读取你硬盘上的一个简单文本文件、中间没有任何层时，它工作得最好。 这就是为什么这里的基础是扁平 Markdown 文件。"扁平"意味着带标准格式（标题、要点）的纯文本，没有嵌套数据库，没有专有链接。它随处可及，人类和 AI 都可读。这不是为了简单而做出的牺牲，而是一种战略优势：格式越干净，挡在你知识和 agent 之间的墙就越少。 骨架：语义化文件夹 布局依赖语义化组织，根据内容对文件夹分组。这是基本结构： 这三个核心文件夹几乎覆盖所有用例： notes/：事实和主题条目。如果你学到了什么，把它提炼到这里。一个文件一个主题。 people/：联系人或公司的卡片：他们是谁、会议摘要、关键细节。一个人一个文件。 projects/：项目状态：你当前在做什么、在哪里暂停、以及下一步。 此外，用根目录文件来记录工作流的元数据：MEMORY.md（长期的、核心信息）、LEARNINGS.md（经验教训）和 decisions.md（你选择的审计日志）。 <strong>CLAUDE.md，那张地图</strong> 这是大脑的神经系统。文件夹只是存储；要让它们可执行，你需要一张地图。根目录里的 CLAUDE.md 文件告诉 agent 如何解读你的结构。 为什么是 CLAUDE.md？如果你用 Claude Code，它启动时会自动把这个文件加载进系统提示。你不需要提示 agent"去读地图"，它在你问第一个问题之前就已经知道了交战规则。 你的地图文件示例： 专业提示：利用 @-连接 对于更进阶的设置，你可以给 agent 做预热：你的 CLAUDE.md 可以用 @ 路径直接引用核心文件。通过把 @MEMORY.md 或 @decisions.md 加进地图，agent 会始终把这些高层上下文保持在它的活动记忆里。慎用这一点，只用于那些真正需要持续保持焦点的事情。 命名规则：纪律就是一切 "一个文件 = 一个主题"这条规则，是大多数系统成败的分水岭。 一个文件 = 一个主题。避免把几个不相干的点"倾倒"进 notes.md。如果它是关于"税务政策"，就创建 tax-policy.md。 主题做名字。按内容给文件命名。用 ivan-petrov.md 而不是 note-12.md。 统一风格。坚持小写和连字符，避免歧义。 Agent 如何读取它 当你开启一个会话时，agent 摄入 CLAUDE.md。当你问一个问题时，它用地图定位正确的文件、解析它、并综合出一个带引用的答案。如果信息不在那里，它会报告失败，而不是幻觉。你唯一的责任是维护一个干净的结构；agent 负责检索。 常见陷阱 FAQ 地图必须叫 CLAUDE.md 吗？如果你用 Claude Code，是的，它是自动的。对于其他 agent，用一个 README.md 或等效的根级索引。 我应该从多少个文件夹开始？保持简单。坚持三个主文件夹和你的根级文件。只有当某个主题大到足以拥有自己的目录时才扩展。 我必须搬移所有旧笔记吗？不用。现在先建骨架，边做边迁移或创建新内容。 底线 你的第二大脑只是一堆扁平 .md 文件、一条严格的"一个主题 = 一个文件"纪律、以及一张引导 agent 的 CLAUDE.md 地图。忘掉复杂的软件，只需把你的文本文件在硬盘上组织好。把你的时间投资在地图上；一份清晰的 CLAUDE.md，就是一团混乱和一个能用的 AI 助手之间的区别。标签：# X # Claude # AI # Obsidian # Loops # Guide 相关文章 How to Build an AI-Native Company: Hiring, Standards, and Cadence <em>We spent a year running hackathons, AI trainings, and office hours. But nothing changed until we made AI capability a requirement.</em> AI Loops Claude Marketing</p>
+<p>原文参考：<a target="_blank" rel="noopener noreferrer" href="https://maxed.wiki/posts/claude-second-brain-folder-workflow-the-complete-guide/">https://maxed.wiki/posts/claude-second-brain-folder-workflow-the-complete-guide/</a> （Maxed.wiki，本页为站内中文整理）</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/growth/maxed/claude-second-brain-folder-workflow-the-complete-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-10-claude-prompts-that-save-hours-a-week.html">← 10 个每周省下数小时的 Claude 提示词</a><a href="s23-graph-engineering-replaced-rag-at-microsoft-stanford-and-anthropic-here-s-how-it-works.html" style="text-align:right">图工程在微软、斯坦福和 Anthropic 取代了 RAG，这是它的原理 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

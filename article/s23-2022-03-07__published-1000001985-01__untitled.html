@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>如何筛查出单高峰时段并设置自动定时策略 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-03-07T21:28:46+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/cases.html">案例与复盘</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>如何筛查出单高峰时段并设置自动定时策略</h1>
+
+<div class="meta"><time>2022-03-07</time><span>·</span><a href="../topic/cases.html">案例与复盘</a> / <a href="../topic/data.html">数据分析</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">案例与复盘</span><span class="tag">增长/案例</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2022-03-07T21:28:46+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>上篇文章：亚马逊开发案例：流行元素与常用载体</li><li>推荐阅读：亚马逊的两种思维</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2022-03-07T21:28:46+08:00</p>
+<p>写点基础教程。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/kFPQBbAXfCUGjZW6XVQMVg">原文链接 / Source link</a></p>
+<p>本文是比较简单的教程，我也看了下网上的方法，不过跟我的不太一样，所以就写出来了，本来打算是写圣帕里克节日相关产品，但是感觉时间太短了，且大部分是那些装饰性产品，我还没看到太多有意思的东西值得分享。</p>
+<p>这个板块也是我们今天刚在做的，刚好摸索的细节还历历在目，就挨个截图写下来吧。</p>
+<p>如有更多高深玩法，欢迎一起讨论哈哈。</p>
+<p>首先下载订单报表数据，后台只能按月导出，我们就以一个月的为例吧，建议大家可以把历史全部数据导出来汇总分析，甚至有全年记录也可以按十二个月份去看一下。</p>
+<p>然后我们得到这份订单报表，时间按照中国区，店铺后台则是美国夏令时时间。</p>
+<p>我没有用网上的公式处理，直接就是数据先按T的符号来分列。</p>
+<p>于是得到了两列数据，一列是日期，另一列是时间。</p>
+<p>接下来我们要把小时数提取出来，我采用的方法是，先手动输入几个表格，然后直接用快捷键，Contrl+E引申填充即可。</p>
+<p>其他则快速复制，这里面用到的快捷键比较低，比如Ctrl+向下箭头，Ctrl+Home, Ctrl+Shift+向下箭头，实在不行就用鼠标拉吧，有时候键盘也会按错很正常的。</p>
+<p>我看网上普遍是直接用这个公式：</p>
+<p>如果这个店铺里面有多个产品，那就筛选一下，把某个SKU挑出来，然后全选复制到另一个工作簿里。</p>
+<p>因为接下来要进行数据透视，不需要的数据要去除掉，否则会影响结果。</p>
+<p>具体操作是，小时拉到行，SKU拉到值，（这里选用ASIN或者标题也都是可以的)</p>
+<p>时间按照中国区，店铺后台则是美国夏令时时间。这句话展开说明一下，就是表格里面的订单时间是系统已经换算成了中国区时间，后台订单详情页则还是美国区时间。</p>
+<p>举个例子，同一个订单，表格里面的数据purchase-date：2022/2/2804:55:59+00:00，后台订单的数据：</p>
+<p>| Purchase date : | Sun, Feb 27, 2022, 8:55 PM PST |</p>
+<p>两者的时差是八个小时，不是我之前以为的十二个钟，所以中国时间下午四点，是美国时间零点。</p>
+<p>把透视出来的数据复制一下形成数字格式，然后按照降序排列。</p>
+<p>分别计算出中国和美国时区的出单时间，然后大概挑出来两个出单密集的时间段。</p>
+<p>比如我看到的中国时间凌晨0-4点，下午12-15点；那就是美国时间16-20时，04-7时的出单比较多。</p>
+<p>就算这个时间问题，我搞迷糊半天，还是用公式一拉比较省心。</p>
+<p>看来数字这行我确实不太擅长，接触的太少了。</p>
+<p>最后的定时策略，是采用sellerspace，可以调整竞价也可以自动加预算。</p>
+<p>当然用这个还是需要授予API权限，包括广告和后台两个。</p>
+<p>具体我就不多阐述了，官方有很多教程，也没打广告。</p>
+<p>以上！</p>
+<p>&gt; 跨境不缺人才，还需要很多时间去培育出海品牌。</p>
+<p><strong>愿你富足（：</strong></p>
+<p><strong>上篇文章：</strong><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzAxMzg0MzMxNg==&amp;mid=2650943299&amp;idx=1&amp;sn=cb241baa13ad06d39e617bdbffd51770&amp;chksm=806ae158b71d684e0368f9885deba4375c6ffdd52330cfb6003a83a424674aa3c005a8b00d20&amp;scene=21#wechat_redirect">亚马逊开发案例：流行元素与常用载体</a></p>
+<p><strong>推荐阅读：</strong><a target="_blank" rel="noopener noreferrer" href="http://mp.weixin.qq.com/s?__biz=MzAxMzg0MzMxNg==&amp;mid=2650943275&amp;idx=1&amp;sn=538f5d77872856210480e1fb7093d9ee&amp;chksm=806ae130b71d6826c8f6b1517e7dabaeb8bf589d79e05ede27d34852c04abf5d550ee15b6be3&amp;scene=21#wechat_redirect">亚马逊的两种思维</a></p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2022/03/2022-03-07__published-1000001985-01__untitled" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html"><span>一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）</span><time>2026-12-30</time></a><a class="rel" href="s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html"><span>$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-12-hermes-articles-from-100-of-hours-spent.html"><span>花 100 多个小时写成的 12 篇 Hermes 文章</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2022-03-06__published-1000001984-01__untitled.html">← 亚马逊开发案例：流行元素与常用载体</a><a href="s23-2022-03-08__published-1000001986-01__untitled.html" style="text-align:right">一天杂谈 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

@@ -1,8 +1,8 @@
-# 出海独立站知识库（619 篇）· Agent 使用说明
+# 出海独立站知识库（5120 篇）· Agent 使用说明
 
 处理出海独立站 / 建站 / SEO / 找需求选词 / 外链 / Reddit·Twitter·YouTube 推广 / GEO / Google Ads / Stripe·PayPal 收款 / 定价 / 数据分析 / 复盘 等相关问题时，**先查这个知识库再回答**。
 
-资料来自以下公众号与博客，共 619 篇：
+资料来自以下公众号与博客，共 5120 篇：
 - 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记）
 - 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
 - 「stackzeng」（单篇精选，流量分析与市场情报工具）
@@ -23,9 +23,14 @@
 - 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS）
 - 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析）
 - 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践）
+- 「哥飞·养网站防老」（公众号合集，254 篇：SEO、建站、找词、案例与出海复盘）
+- 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇）
+- 「良辰美知识库」（liangchenmei.com，4064 篇：独立开发出海公众号归档、原创深文与增长案例）
+- 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操）
+- 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章）
 
 - 数据最近更新：2026-12-30 08:07（Asia/Shanghai；每天 08:00 自动抓取与重建，09:00 独立质检）
-- 文章发布日期范围：2024-09-23 ~ 2026-12-29（这是文章发布日期，不是抓取/更新时间；新增文章可能发表日期更早）
+- 文章发布日期范围：2015-12-06 ~ 2026-12-30（这是文章发布日期，不是抓取/更新时间；新增文章可能发表日期更早）
 
 ## 入口
 
@@ -34,6 +39,7 @@
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
 - 进阶路线：https://kingdom7594.github.io/overseas-site-kb/advanced.html
 - 最佳实战（SOP 清单）：https://kingdom7594.github.io/overseas-site-kb/best.html
+- 案例库（真实产品/站点案例：收入、流量、定价、渠道、证据）：https://kingdom7594.github.io/overseas-site-kb/cases.html
 - 工具库（201 个出海增长工具，整理自 Gingiris tools.gingiris.com）：https://kingdom7594.github.io/overseas-site-kb/tools.html
 - 增长博客列表（Gingiris 出海增长 Blog 75 篇英文长文，支持中文/English 浏览；每篇文章页含中文译文与 English 原文切换）：https://kingdom7594.github.io/overseas-site-kb/blog.html
 - 主题页：`https://kingdom7594.github.io/overseas-site-kb/topic/<slug>.html`
@@ -43,6 +49,6 @@
 
 ## 检索步骤
 
-先按关键词在 `INDEX.md` 或 `data.js` 里定位 → 打开对应主题页看「推荐先读」→ 需要细节时读文章页（全文）→ 回答时附上原文链接，并注明来源公众号与作者（「网站出海每日分享」赫兹 / 「浅滩小虾米」 / stackzeng / 刘小排r / 技术刘出海记 / 中年AI出海手记 / 浅滩小虾米博客 / Gingiris Blog）。知识库里没有的内容直说没有，再用通用知识补充并注明。文章发布日期 2024-09-23 ~ 2026-12-29，数据最近更新 2026-12-30 08:07；涉及工具价格/政策时提醒可能已变化。全文归档在私有仓库 `kingdom7594/overseas-site-kb-archive`（`kb/articles/`）。
+先按关键词在 `INDEX.md` 或 `data.js` 里定位 → 打开对应主题页看「推荐先读」→ 需要细节时读文章页（全文）→ 回答时附上原文链接，并注明来源公众号与作者（「网站出海每日分享」赫兹 / 「浅滩小虾米」 / stackzeng / 刘小排r / 技术刘出海记 / 中年AI出海手记 / 浅滩小虾米博客 / Gingiris Blog）。知识库里没有的内容直说没有，再用通用知识补充并注明。文章发布日期 2015-12-06 ~ 2026-12-30，数据最近更新 2026-12-30 08:07；涉及工具价格/政策时提醒可能已变化。全文归档在私有仓库 `kingdom7594/overseas-site-kb-archive`（`kb/articles/`）。
 
 版权：文章版权归原作者所有，仅供个人学习，不要批量转载全文。

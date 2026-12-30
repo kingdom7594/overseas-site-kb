@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>开源许可证完全指南从 MIT 到 GPL：一文搞懂所有主流许可证演化历史 · 权限对比 · 命名由来 · 选型指南 · 网站出海知识库</title>
+<meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-22T00:14:28+08:00">
+<link rel="stylesheet" href="../style.css?v=202612300937">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/build.html">建站与开发</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>开源许可证完全指南从 MIT 到 GPL：一文搞懂所有主流许可证演化历史 · 权限对比 · 命名由来 · 选型指南</h1>
+
+<div class="meta"><time>2026-02-22</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「良辰美知识库」</span></div>
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">服务器</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-02-22T00:14:28+08:00</p></div>
+<div class="box"><h2>要点</h2><ul><li>GNU 项目官方文档和许可证列表</li><li>Open Source Initiative (OSI) 认证许可证</li><li>Choose a License (choosealicense.com)</li><li>Free Software Foundation 历史档案</li><li>Wikipedia 开源许可证相关条目</li><li>Apache Software Foundation 官方 FAQ</li><li><a href="https://www.gnu.org/licenses/license-list.en.html" target="_blank" rel="noopener noreferrer">https://www.gnu.org/licenses/license-list.en.html</a></li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/">返回时间线 / Back to timeline</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/">主题归类 / Topic catalog</a>已发布 / Published2026-02-22T00:14:28+08:00</p>
+<p>⚠️ 声明：本文所有信息均来自公开互联网资料，仅供参考学习。许可证选择涉及法律问题，建议咨询专业律师。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/other/">未分类 / Other</a><a target="_blank" rel="noopener noreferrer" href="https://mp.weixin.qq.com/s/upM9uz7epUvAtDnB19S2Mw">原文链接 / Source link</a></p>
+<p>⚠️ 声明：本文所有信息均来自公开互联网资料，仅供参考学习。许可证选择涉及法律问题，建议咨询专业律师。</p>
+<p>📜 开源许可证完全指南</p>
+<p>从 MIT 到 GPL：一文搞懂所有主流许可证</p>
+<p>演化历史 · 权限对比 · 命名由来 · 选型指南</p>
+<p>你是否在 GitHub 上看到过 MIT、GPL、Apache 2.0 这些许可证名称，却一直搞不清它们之间的区别？选错许可证可能让你的代码被"绑架"，或者让你意外违法。本文将带你从历史源头到实战选型，彻底搞懂开源许可证的一切！</p>
+<p>✦ ✦ ✦</p>
+<p>TL;DR 开源许可证速览表</p>
+<p>先上结论！如果你只有 30 秒，记住这张表：</p>
+<p>🎯 许可证分类速查</p>
+<p>🟢 宽松型（Permissive）<br />
+MIT · BSD · Apache 2.0 · ISC · Unlicense<br />
+→ 随便用，保留版权声明即可，可闭源商用</p>
+<p>🟡 弱 Copyleft<br />
+LGPL · MPL · EPL<br />
+→ 修改的文件需开源，但可链接到闭源代码</p>
+<p>🔴 强 Copyleft<br />
+GPL v2 · GPL v3 · AGPL<br />
+→ 整个衍生作品都必须开源，"传染性"许可证</p>
+<p>🟣 Source-available（非开源）<br />
+BSL · SSPL · Elastic License<br />
+→ 可看源码，但有商业限制，不是真正的开源</p>
+<p>"When in doubt, use MIT for libraries, Apache 2.0 for larger projects."</p>
+<p>「拿不准就用 MIT 做库，Apache 2.0 做大项目。」— 开源社区通用建议</p>
+<p>✦ ✦ ✦</p>
+<p>一 开源许可证的演化史</p>
+<p>开源许可证的历史，其实是一部程序员争取代码自由的斗争史。</p>
+<p>📍 1980 年代初期 — 黑暗时代降临<br />
+1980 年，美国修改版权法，软件被视为"文学作品"受版权保护。公司开始封锁源代码，程序员无法再自由分享和修改软件。</p>
+<p>📍 1983 年 — GNU 计划诞生<br />
+MIT 程序员 Richard Stallman 宣布启动 GNU 计划，要创建一个完全自由的操作系统。</p>
+<p>📍 1985 年 — Copyleft 概念诞生<br />
+Stallman 发布 GNU Emacs 时，首次使用 Emacs General Public License。"Copyleft"一词来自程序员 Don Hopkins 寄给 Stallman 的一封信上的贴纸。</p>
+<p>📍 1989 年 — GPL v1 发布<br />
+第一个通用的 GNU General Public License 诞生，开启了 Copyleft 许可证时代。</p>
+<p>📍 1988-1990 年 — BSD 许可证出现<br />
+加州大学伯克利分校为其 BSD Unix 系统创建了许可证，成为宽松型许可证的鼻祖。</p>
+<p>📍 1991 年 — GPL v2 发布<br />
+增加了"自由或死亡"条款。同年，Linus Torvalds 用 GPL v2 发布 Linux 内核。</p>
+<p>📍 1995 年 — Apache 许可证诞生<br />
+Apache Group（后来的 Apache 软件基金会）为 Apache HTTP Server 创建许可证。</p>
+<p>📍 1998 年 — "开源"一词诞生<br />
+Eric Raymond 和 Bruce Perens 创立开源倡议组织（OSI），"Open Source"正式成为术语。</p>
+<p>📍 1999 年 — BSD 广告条款删除<br />
+伯克利删除了著名的"广告条款"，3-clause BSD 诞生，解决了与 GPL 的兼容性问题。</p>
+<p>📍 2004 年 — Apache 2.0 发布<br />
+新增明确的专利授权和专利报复条款，成为企业最爱。</p>
+<p>📍 2007 年 — GPL v3 和 AGPL 发布<br />
+GPL v3 解决了专利和 DRM 问题；AGPL 堵住了"SaaS 漏洞"——网络服务也要开源。</p>
+<p>📍 2018 年后 — Source-available 兴起<br />
+MongoDB 推出 SSPL，Redis、Elastic 等纷纷效仿，应对云厂商"白嫖"问题。</p>
+<p>"The central idea of copyleft is to use copyright law, but flip it over to serve the opposite of its usual purpose."</p>
+<p>「Copyleft 的核心思想是利用版权法，但将其颠倒过来，达到与其通常目的相反的效果。」— Richard Stallman</p>
+<p>✦ ✦ ✦</p>
+<p>二 这些名字都是怎么来的？</p>
+<p>为什么叫 MIT？BSD 又是什么缩写？让我们揭秘这些许可证名字背后的故事。</p>
+<p>🎓 MIT License — 麻省理工学院许可证</p>
+<p>起源于 Massachusetts Institute of Technology（麻省理工学院），最早用于 1980 年代的 X Window System 项目。</p>
+<p>有趣的是，MIT 这个名字有点"模糊"——其实有好几个版本（X11 License、Expat License），但大家现在说的 MIT 通常指 OSI 认证的 Expat 版本。</p>
+<p>🐡 BSD License — 伯克利软件发行版许可证</p>
+<p>全称 Berkeley Software Distribution，来自加州大学伯克利分校为其 Unix 变体创建的许可证。</p>
+<p>4-clause：原版（1990），有烦人的广告条款<br />
+3-clause：1999 年删除广告条款，最常用<br />
+2-clause：又称 FreeBSD License，更简洁</p>
+<p>🪶 Apache License — 阿帕奇许可证</p>
+<p>来自 Apache Software Foundation，最初为 Apache HTTP Server 创建。</p>
+<p>"Apache" 名字据说来自"a patchy server"（一个打满补丁的服务器）的双关语，也是向美洲原住民阿帕奇部落致敬。</p>
+<p>🐃 GPL — GNU 通用公共许可证</p>
+<p>GNU General Public License，由 Richard Stallman 为 GNU 项目创建。</p>
+<p>GNU 是个递归缩写："GNU's Not Unix"（GNU 不是 Unix）。程序员的幽默感。</p>
+<p>📚 LGPL — GNU 宽松通用公共许可证</p>
+<p>Lesser General Public License，最初叫 "Library GPL"（库 GPL）。</p>
+<p>后来改名为 "Lesser"（宽松的），因为 FSF 不想让人觉得所有库都应该用它。</p>
+<p>☁️ AGPL — Affero 通用公共许可证</p>
+<p>Affero General Public License，以 Affero 公司命名。</p>
+<p>2002 年 Affero 公司需要一个能覆盖网络服务的许可证，于是和 Stallman 合作创建了它。</p>
+<p>🦊 MPL — Mozilla 公共许可证</p>
+<p>Mozilla Public License，由 Netscape 在 1998 年为 Mozilla 项目创建。</p>
+<p>当时 Netscape 想开源浏览器代码，但觉得 GPL 太严格，于是自己写了一个。</p>
+<p>🌐 ISC License — 互联网系统联盟许可证</p>
+<p>Internet Systems Consortium 许可证，用于 BIND DNS 服务器等项目。</p>
+<p>功能上等同于简化版 BSD，是 OpenBSD 项目的默认许可证。</p>
+<p>💡 彩蛋：Copyleft 一词的来源</p>
+<p>1984 年，程序员 Don Hopkins 给 Stallman 寄了一封信，信封上贴着一个贴纸，写着 "Copyleft Ⓛ — All Rights Reversed"（Copyleft — 所有权利颠倒）。Stallman 觉得这个词太妙了，于是采用了它。</p>
+<p>✦ ✦ ✦</p>
+<p>三 主流许可证详细对比</p>
+<p>🟢 宽松型许可证（Permissive）</p>
+<p>这类许可证限制最少，基本上是"随便用，别告我"。</p>
+<p>🏆 MIT License — 最简单，最流行</p>
+<p>✅ 可商用 · ✅ 可修改 · ✅ 可分发 · ✅ 可闭源<br />
+❗ 必须保留版权声明和许可证文本</p>
+<p><strong>代表项目：</strong>React、Vue.js、Node.js、jQuery、Ruby on Rails</p>
+<p>"Do whatever you want, just don't sue me."</p>
+<p>🛡️ Apache 2.0 — 企业首选，有专利保护</p>
+<p>✅ 可商用 · ✅ 可修改 · ✅ 可分发 · ✅ 可闭源<br />
+✅ 明确的专利授权 · ✅ 专利报复条款<br />
+❗ 必须保留版权 · ❗ 必须注明修改内容</p>
+<p><strong>代表项目：</strong>Android、Kubernetes、TensorFlow、Spark</p>
+<p>"Same as MIT, but with patent protection and more words lawyers like."</p>
+<p>🐡 BSD 3-Clause — 老牌经典</p>
+<p>✅ 与 MIT 几乎相同<br />
+❗ 额外条款：不能用原作者名字做背书</p>
+<p><strong>代表项目：</strong>FreeBSD、macOS（Darwin 内核）、Nginx</p>
+<p>📝 ISC License — 更精简的 BSD</p>
+<p>功能等同于 BSD 2-Clause，但措辞更简洁</p>
+<p><strong>代表项目：</strong>OpenBSD、npm 包默认许可证</p>
+<p>🆓 Unlicense — 直接放弃版权</p>
+<p>等同于公共领域（Public Domain），无任何限制</p>
+<p>⚠️ 在某些国家/地区可能有法律问题，建议用 CC0 代替</p>
+<p>🟡 弱 Copyleft 许可证</p>
+<p>这类许可证介于宽松和严格之间，修改的部分要开源，但可以链接到闭源代码。</p>
+<p>📚 LGPL — 库的 GPL</p>
+<p>✅ 可用于闭源软件（通过动态链接）<br />
+❗ 对 LGPL 库本身的修改必须开源<br />
+❗ 用户必须能替换 LGPL 库</p>
+<p><strong>代表项目：</strong>GNU C Library (glibc)、Qt（双许可）</p>
+<p>🦊 MPL 2.0 — 文件级 Copyleft</p>
+<p>✅ 只有修改的 文件 需要开源<br />
+✅ 新增的文件可以用任何许可证<br />
+✅ 与 GPL v3 兼容</p>
+<p><strong>代表项目：</strong>Firefox、Thunderbird</p>
+<p>"The middle ground between BSD and GPL."</p>
+<p>🔴 强 Copyleft 许可证</p>
+<p>这类许可证具有"传染性"——使用了这些代码，你的整个项目都要开源。</p>
+<p>🐧 GPL v2 — Linux 内核的选择</p>
+<p>❗ 任何衍生作品必须同样 GPL<br />
+❗ 分发时必须提供源代码<br />
+⚠️ 与 Apache 2.0 不兼容</p>
+<p><strong>代表项目：</strong>Linux 内核、Git、WordPress</p>
+<p>🔒 GPL v3 — 更严格的保护</p>
+<p>✅ 与 Apache 2.0 兼容<br />
+❗ 包含专利授权条款<br />
+❗ 反 DRM 条款（"Tivoization" 限制）</p>
+<p><strong>代表项目：</strong>GCC、GIMP、Bash</p>
+<p>☁️ AGPL v3 — 最严格的开源许可证</p>
+<p>❗ GPL v3 的所有限制<br />
+❗ 网络交互也触发开源义务（堵住 SaaS 漏洞）</p>
+<p><strong>代表项目：</strong>Grafana、Mastodon、MongoDB（曾用）</p>
+<p>"If users interact over a network, you must give them the source code."</p>
+<p>🟣 Source-Available 许可证（非开源）</p>
+<p>⚠️ 注意：这些不是开源许可证！</p>
+<p>虽然代码可见，但有商业使用限制，不被 OSI 认可为开源。</p>
+<p>⏰ BSL — 商业源码许可证</p>
+<p>✅ 可看源码，可修改<br />
+❌ 不能用于生产环境（商业用途）<br />
+✅ 4 年后自动转为开源（通常是 Apache 2.0）</p>
+<p><strong>代表项目：</strong>MariaDB、HashiCorp Terraform/Vault</p>
+<p>🌩️ SSPL — 服务器端公共许可证</p>
+<p>基于 AGPL，但要求更极端：<br />
+❌ 如果提供 SaaS，必须开源所有相关基础设施代码</p>
+<p><strong>代表项目：</strong>MongoDB、Elastic（后改用）</p>
+<p>⚠️ 被 Debian、Fedora 等发行版禁止</p>
+<p>✦ ✦ ✦</p>
+<p>四 权限速查 Cheatsheet</p>
+<p>把这张表收藏起来，选许可证时对照看：</p>
+<p>📊 许可证权限对比表</p>
+<p><strong>许可证</strong> | 商用 | 修改 | 分发 | 专利 | 闭源 | Copyleft</p>
+<p><strong>MIT</strong> | ✅ | ✅ | ✅ | ⚠️隐含 | ✅ | ❌</p>
+<p><strong>Apache 2.0</strong> | ✅ | ✅ | ✅ | ✅明确 | ✅ | ❌</p>
+<p><strong>BSD 3-Clause</strong> | ✅ | ✅ | ✅ | ⚠️隐含 | ✅ | ❌</p>
+<p><strong>MPL 2.0</strong> | ✅ | ✅ | ✅ | ✅ | ⚠️部分 | 🟡文件级</p>
+<p><strong>LGPL</strong> | ✅ | ✅ | ✅ | ✅ | ⚠️动态链接 | 🟡弱</p>
+<p><strong>GPL v2</strong> | ✅ | ✅ | ✅ | ⚠️隐含 | ❌ | 🔴强</p>
+<p><strong>GPL v3</strong> | ✅ | ✅ | ✅ | ✅明确 | ❌ | 🔴强</p>
+<p><strong>AGPL</strong> | ✅ | ✅ | ✅ | ✅明确 | ❌ | 🔴最强</p>
+<p>⚠️ 兼容性陷阱</p>
+<p>GPL v2 和 Apache 2.0 不兼容！因为 Apache 2.0 的专利条款在 GPL v2 看来是"额外限制"。</p>
+<p>GPL v3 解决了这个问题，可以和 Apache 2.0 混用。</p>
+<p>✦ ✦ ✦</p>
+<p>五 如何选择许可证？</p>
+<p>选许可证就像选政治立场，取决于你的价值观和目标：</p>
+<p>🎯 你想让更多人用你的代码？</p>
+<p>→ 选 MIT 或 Apache 2.0（企业项目推荐 Apache）</p>
+<p>🔧 你担心专利纠纷？</p>
+<p>→ 选 Apache 2.0，有明确的专利授权和报复条款</p>
+<p>🛡️ 你想确保改进永远开源？</p>
+<p>→ 选 GPL v3，防止被闭源商业化</p>
+<p>☁️ 你的软件会被当成 SaaS 使用？</p>
+<p>→ 选 AGPL，堵住 SaaS 漏洞</p>
+<p>📚 你在做一个库/框架？</p>
+<p>→ MIT（最大采用率）或 LGPL（希望改进回流）</p>
+<p>🌳 快速决策树</p>
+<p>1️⃣ 在乎被闭源商用吗？→ 不在乎：MIT/Apache → 在乎：下一步</p>
+<p>2️⃣ 只要修改的部分开源？→ 是：MPL/LGPL → 否：下一步</p>
+<p>3️⃣ 网络服务也要开源？→ 是：AGPL → 否：GPL</p>
+<p>"Niche down your license choice like you niche down your product."</p>
+<p>「选许可证就像选细分市场——想清楚你要什么，不要什么。」</p>
+<p>✦ ✦ ✦</p>
+<p>六 开源许可证合规 SOP Checklist</p>
+<p>不管你是发布开源项目还是使用开源代码，都按这个清单检查：</p>
+<p>📤 发布开源项目前检查</p>
+<p>1 确定项目目标：想最大化采用率？想保护改进不被闭源？</p>
+<p>2 检查依赖项许可证兼容性（GPL 不兼容 Apache 2.0 等）</p>
+<p>3 在项目根目录添加 LICENSE 文件（完整许可证文本）</p>
+<p>4 在 README.md 中说明许可证类型</p>
+<p>5 在 package.json / Cargo.toml 等配置文件中声明 license 字段</p>
+<p>6 （可选）在源代码文件头部添加版权声明</p>
+<p>📥 使用开源代码前检查</p>
+<p>1 识别所有依赖项的许可证（使用 <code>license-checker</code> 等工具）</p>
+<p>2 检查是否有 Copyleft 许可证（GPL/AGPL）影响你的闭源代码</p>
+<p>3 保留所有版权声明和许可证文本</p>
+<p>4 Apache 2.0：如有修改，需注明修改内容</p>
+<p>5 GPL/LGPL：确保满足源代码分发要求</p>
+<p>6 在最终产品中包含 NOTICE 文件或第三方许可证列表</p>
+<p>🛠️ 常用合规检查工具</p>
+<p><code>license-checker</code> — npm 包许可证检查<br />
+<code>FOSSA</code> — 企业级许可证合规平台<br />
+<code>ScanCode</code> — 开源许可证扫描工具<br />
+<code>licensee</code> — GitHub 官方许可证检测</p>
+<p>✦ ✦ ✦</p>
+<p>💬 你的项目用的是什么许可证？</p>
+<p>欢迎在评论区分享你的选择和理由！<br />
+如果这篇文章对你有帮助，记得点赞收藏～</p>
+<p><strong>📚 参考来源：</strong></p>
+<ol>
+<li>
+<p>GNU 项目官方文档和许可证列表</p>
+</li>
+<li>
+<p>Open Source Initiative (OSI) 认证许可证</p>
+</li>
+<li>
+<p>Choose a License (choosealicense.com)</p>
+</li>
+<li>
+<p>Free Software Foundation 历史档案</p>
+</li>
+<li>
+<p>Wikipedia 开源许可证相关条目</p>
+</li>
+<li>
+<p>Apache Software Foundation 官方 FAQ</p>
+</li>
+</ol>
+<p><strong>参考原文信息列表：</strong></p>
+<ol>
+<li>
+<p>https://www.gnu.org/licenses/license-list.en.html</p>
+</li>
+<li>
+<p>https://opensource.org/licenses</p>
+</li>
+<li>
+<p>https://choosealicense.com/licenses/</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/Open-source_license</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/GNU_General_Public_License</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/MIT_License</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/BSD_licenses</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/Apache_License</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/GNU_Affero_General_Public_License</p>
+</li>
+<li>
+<p>https://en.wikipedia.org/wiki/Copyleft</p>
+</li>
+<li>
+<p>https://www.free-soft.org/gpl_history/</p>
+</li>
+<li>
+<p>https://snyk.io/articles/open-source-licenses/</p>
+</li>
+<li>
+<p>https://fossa.com/blog/open-source-software-licenses-101-bsd-3-clause-license/</p>
+</li>
+<li>
+<p>https://fossa.com/blog/open-source-licenses-101-apache-license-2-0/</p>
+</li>
+<li>
+<p>https://www.mend.io/blog/open-source-copyleft-licenses/</p>
+</li>
+<li>
+<p>https://memgraph.com/blog/history-of-open-source-licenses-what-license-to-choose</p>
+</li>
+<li>
+<p>https://www.apache.org/licenses/LICENSE-2.0</p>
+</li>
+<li>
+<p>https://opensource.guide/legal/</p>
+</li>
+</ol>
+<p>✨</p>
+<p>— END —</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://liangchenmei.com/weofficial/articles/published/2026/02/2026-02-22__published-1000002879-01__mit-gpl" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a><a class="rel" href="s23-10-folders-with-the-best-skills-for-claude.html"><span>10 个装满了 Claude 最佳技能的文件夹</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s23-2026-02-21__published-2650966394-01__wordpressmatt-mullenweg-75-68.html">← WordPress创始人Matt Mullenweg（马特·穆伦维格）75亿美元【百位人物（68）】</a><a href="s23-2026-02-22__published-2650966395-01__vkontakte-telegram-10-83.html" style="text-align:right">VKontakte创始人 · Telegram缔造者 · 10亿用户 · 全球加密通讯教父——帕维尔·杜罗夫【百位人物（83）】 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-30 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>
