@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元 · 网站出海知识库</title>
-<meta name="description" content="收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；累计实收 37 万美元、MRR 2.54 万美元、1184 个活跃订阅，2026-11 较 3 个月前下降 3%。">
-<link rel="stylesheet" href="../style.css?v=202612290913">
+<meta name="description" content="收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；2026-11 实收 2.67 万美元（较 3 个月前 -3%），MRR 2.48 万美元、1,149 个活跃订阅，累计实收 37.47 万美元。">
+<link rel="stylesheet" href="../style.css?v=202612300813">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -18,13 +18,13 @@
 
 
 <div class="artpanel" data-panel="en">
-<div class="box"><h2>摘要</h2><p>收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；累计实收 37 万美元、MRR 2.54 万美元、1184 个活跃订阅，2026-11 较 3 个月前下降 3%。</p></div>
+<div class="box"><h2>摘要</h2><p>收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；2026-11 实收 2.67 万美元（较 3 个月前 -3%），MRR 2.48 万美元、1,149 个活跃订阅，累计实收 37.47 万美元。</p></div>
 <div class="box"><h2>要点</h2><ul><li>2021 年底到 2023 年，巴厘岛试错与模板攒粉法国计算机科班出身的 Marc Louvion 被裁员后揣着约 2 万美元搬去巴厘岛，连做二十多个小项目后靠一次性付费模板 ShipFast 赚到第一桶金，攒下数十万独立开发者受众与新加坡…</li><li>2024 年 7 月到 2025 年底，124 天慢爬坡与支付打通2024 年下半年上线 DataFast，最初 9 美元套餐承诺不限网站数，足足熬了约 4 个月才破 1000 美元 MRR自报。</li><li>2026 年 1 月到 10 月，密集迭代加拆档提价冲上 3.15 万峰值1 月底拿 Product Hunt 当日第一（830 票），2 月发手机 App，年中连推子域名反向代理、AI 爬虫统计与 MCP 服务，并把多网站与 X 链接归因…</li><li>2026 年 11 月到 12 月下旬，高位回撤与补齐录屏11 月实收回落至 2.67 万美元，12 月 18 日补上会话录屏功能留客。</li><li>先别做大而全的统计后台，挑一个具体收款平台（比如 Polar、Creem、Lemon Squeezy 或 Shopify）做极简归因小插件，只回答哪条外链和哪篇博客真正带来了付款这一个问题。</li><li>第一版就用列式数据库配边缘节点做好子域名反向代理，保证装了广告屏蔽器的程序员访客也能被准确记下，同时把单客存储成本锁死在地板价。</li><li>借鉴超额锁面板但不丢数据的免费试用策略，给足 14 天免绑卡体验，并在后台做出一张站长忍不住想截图发社交平台的蓝橙流量收入对比卡。</li></ul></div>
 <div class="box"><h2>全文</h2><div class="md"><h3>一、先说结论：43 万粉丝也没法让订阅工具一夜爆单，真正跑通靠的是直连账单和拆档提价</h3>
 <p>在免费有 Google Analytics、开源有 Plausible 和 Umami 的网站统计红海里，DataFast 硬切出了一个让小站长甘愿掏月费的窄口子，不堆复杂的跳出率和停留时长报表，直接把访客进站时的来源参数跟 Stripe、Lemon Squeezy、Polar、Shopify 的收款回调打通，一眼看清哪条帖子、哪个关键词真正收到了钱。截至 2026 年 12 月 20 日，这款单人维护的工具累计真实收款已达 37.00 万美元，当前活跃付费订阅 1184 个，MRR 为 2.54 万美元。</p>
 <p>很多人看到创始人是坐拥 43 万 X 粉丝的法国独立开发者 Marc Lou，第一反应会觉得这又是网红靠名气随便割一波的快钱。但我们把历史网页快照、数据处理协议、62 期更新日志和 Google 广告信息公开中心交叉翻了一遍，看到的却是另一幅更真实的图景，他卖一次性代码模板时确实来钱快，可转做每月 9 美元起步的订阅制 DataFast 时，头 124 天才勉强熬到 1000 美元 MRR自报，到 2026 年秋冲上单月 3.15 万美元峰值后，年末同样要面对独立开发者客群项目关停带来的退订回撤。顺手查广告库时我们还撞见一桩怪事，他官方一分钱 Google 广告没投，域名底下却蹲着 6 家香港和越南公司买搜索广告截胡他的 50% 高额分销佣金推测。</p>
-<p>最近完整月收款（2026-11）<strong>$26.7K</strong>近 30 天实收 $24.0K比 3 个月前<strong>▼ 3%</strong>$27.5K 到 $26.7KMRR<strong>$25.4K</strong>1,184 个活跃订阅，平均每月约 $21累计收款<strong>$370.0K</strong>历史累计真实收款</p>
-<p><strong>数据截至 2026年12月20日</strong>。上方收款、MRR 和活跃订阅数均为实际入账记录，不含流量推算。下方拆解写于 2026年12月27日，文中数字以撰写当日为准。</p>
+<p>最近完整月收款（2026-11）<strong>$26.7K</strong>近 30 天实收 $23.1K比 3 个月前<strong>▼ 3%</strong>$27.5K 到 $26.7KMRR<strong>$24.8K</strong>1,149 个活跃订阅，平均每月约 $22累计收款<strong>$374.7K</strong>历史累计真实收款</p>
+<p><strong>数据截至 2026年12月28日</strong>。上方收款、MRR 和活跃订阅数均为实际入账记录，不含流量推算。下方拆解写于 2026年12月27日，文中数字以撰写当日为准。</p>
 <h3>二、它卖什么：跳过虚荣浏览量直连收款账单，再靠拆档把客单价抬高一倍</h3>
 <p>看这张官方在线演示看板就很直观。上方蓝色曲线是每日访客，叠在底下的橙色柱子是当天实际到账的美元。再看左下角的来源表，Direct 直接访问有 1000 人、X 来了 648 人，却连半根橙色收入条都没有，反倒是排在后面的 Google 搜索（576 人）和个人主页导流（527 人）拖着长长的橙色实收条。站长不用切去支付后台对表格，一眼就知道该往哪使劲。</p>
 <p>做过海外独立站的人都清楚那种割裂感，Google Analytics 免费但配置繁琐，还得防着欧盟隐私投诉和浏览器插件屏蔽，换上 Plausible 或 Umami 这类清爽的开源统计后，每天看着几千浏览量挺开心，可打开 Stripe 后台一看只有三笔订单，到底是谁付的钱、从哪篇帖子点进来的，两边根本对不上号。DataFast 干的核心活只有一件，在访客落地时种下第一方标识，等用户点进 Stripe、Lemon Squeezy、Polar、Paddle 或 Shopify 结账时把这个标识写进交易元数据，付款成功的瞬间由回调接口把金额原路贴回最初的引荐渠道上。</p>
@@ -83,7 +83,7 @@
 <div class="related"><h2>同主题文章 · 案例与复盘</h2><a class="rel" href="s18-how-i-ai-inside-microsofts-bet-on.html"><span>🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook</span><time>2026-12-28</time></a><a class="rel" href="s18-inside-looms-ai-playbook-codex-cursor.html"><span>Inside Loom’s AI playbook: Codex, Cursor, and tiny teams</span><time>2026-12-28</time></a><a class="rel" href="s9-apiframe.ai.html"><span>第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%</span><time>2026-12-28</time></a><a class="rel" href="s9-peptiq.io.html"><span>第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%</span><time>2026-12-28</time></a><a class="rel" href="s9-posteverywhere.ai.html"><span>第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%</span><time>2026-12-28</time></a><a class="rel" href="s9-decorai.io.html"><span>第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%</span><time>2026-12-27</time></a></div>
 <div class="pager"><a href="s13-979.html.html">← Web出海之善用变体词和GPT</a><a href="s9-decorai.io.html" style="text-align:right">第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171% →</a></div>
 </div></div>
-<div class="site-updated">数据最近更新：<b>2026-12-29 08:11</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-28 · <a href="../updates.html">查看更新日志</a></div>
+<div class="site-updated">数据最近更新：<b>2026-12-30 08:07</b>（Asia/Shanghai） · 文章发布日期：2024-09-23 ~ 2026-12-29 · <a href="../updates.html">查看更新日志</a></div>
 
 </body>
 </html>

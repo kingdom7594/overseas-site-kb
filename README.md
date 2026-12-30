@@ -1,6 +1,6 @@
 # 网站出海知识库
 
-全库共 618 篇（文章发布日期 2024-09-23 ~ 2026-12-28；数据最近更新 2026-12-29 08:11，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
+全库共 619 篇（文章发布日期 2024-09-23 ~ 2026-12-29；数据最近更新 2026-12-30 08:07，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
 
 - 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记）
 - 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
@@ -15,7 +15,7 @@
 - 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文）
 - 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解）
 - 「独元殇 Web 出海」（ccgxk.com，12 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记）
-- 「Google Search Central Blog」（developers.google.com/search/blog，10 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告）
+- 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告）
 - 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究）
 - 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析）
 - 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解）

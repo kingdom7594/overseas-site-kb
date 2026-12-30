@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，75 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，34 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，12 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，10 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践），共 618 篇；文章发布日期 2024-09-23 ~ 2026-12-28；数据最近更新 2026-12-29 08:11（Asia/Shanghai）。
+来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，75 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，34 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，12 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践），共 619 篇；文章发布日期 2024-09-23 ~ 2026-12-29；数据最近更新 2026-12-30 08:07（Asia/Shanghai）。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -16,16 +16,16 @@
 ## 主题导航
 
 - **需求与选品**（55 篇）— 找需求、找词、找竞品、判断一个词或一个产品值不值得做。 → `topics/demand.md` · https://kingdom7594.github.io/overseas-site-kb/topic/demand.html
-- **SEO**（126 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
+- **SEO**（127 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
 - **外链**（23 篇）— 外链获取、客座博客、DR/权威度、外链质量判断与检测工具。 → `topics/backlink.md` · https://kingdom7594.github.io/overseas-site-kb/topic/backlink.html
 - **流量与社媒**（92 篇）— Twitter/X、Reddit、YouTube、Discord、Newsletter、GEO 与 AI 流量。 → `topics/traffic.md` · https://kingdom7594.github.io/overseas-site-kb/topic/traffic.html
 - **广告投放**（20 篇）— Google Ads、Reddit 广告、投流基础、目标设置与投放实操。 → `topics/ads.md` · https://kingdom7594.github.io/overseas-site-kb/topic/ads.html
 - **支付与收款**（23 篇）— Stripe/PayPal/Creem 注册、收款提现、手续费、防封与争议处理。 → `topics/payment.md` · https://kingdom7594.github.io/overseas-site-kb/topic/payment.html
-- **产品与定价**（69 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
-- **建站与开发**（82 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
+- **产品与定价**（67 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
+- **建站与开发**（83 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（22 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
 - **案例与复盘**（66 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
-- **工具·心态·公告**（40 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
+- **工具·心态·公告**（41 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
 
 ## 需求与选品（55 篇）
 
@@ -140,8 +140,10 @@
 - 2025-09-29 · [信息溯源，快速找到新词](https://kingdom7594.github.io/overseas-site-kb/article/2247483992.html) — 我们如果看Google 趋势，会发现在网站的早期，其实很难第一时间察觉到这个热词的出现，但是去看query.domains又会发现大家在信息出现的第一时间就注册了域名  
   归档：`articles/018-信息溯源-快速找到新词-3992.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483992&idx=1&sn=5fcdac627a4c4fe1404d656f7894c3ae&chksm=c28d2603f5faaf15235b50aac159e7f7e30e68aea092713b63cfaef79d45bd9bd6c560bd3f7c#rd
 
-## SEO（126 篇）
+## SEO（127 篇）
 
+- 2026-12-29 · [Thank you, 2026! (With extra confetti and rubber chickens!)](https://kingdom7594.github.io/overseas-site-kb/article/s14-thank-you-2026.html)（Google Search Central） — 感谢 2026！（附赠彩带和橡胶鸡！）——年末 Search Central 回顾 2026 年搜索与 SEO 变化，聚焦 AI 功能、新术语和网站动态。  
+  归档：`articles/619-Thank-you-2026-With-extra-confetti-and-r-2026.md` · 原文：https://developers.google.com/search/blog/2026/12/thank-you-2026
 - 2026-12-28 · [6 examples of AEO tactics that work](https://kingdom7594.github.io/overseas-site-kb/article/s16-6-examples-of-aeo-tactics-that-work.html)（Growth Memo） — 6 个奏效的 AEO 战术案例——本期 Growth Memo 分享 6 个奏效的 AEO 战术，聚焦比较页、文档和定价页等可落地做法，并提醒 Premium 年费将在 1 月 15 日后从 150 美元涨至 200 美元。  
   归档：`articles/614-6-examples-of-AEO-tactics-that-work-work.md` · 原文：https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work
 - 2026-12-26 · [Web出海之善用变体词和GPT](https://kingdom7594.github.io/overseas-site-kb/article/s13-979.html.html)（独元殇） — 未来10年的风口，不是Web 3 ，是AI Web 出海。 因为在 AI 没有爆发之前，Web ，也就是做网站，在海外就是一个不错的生意。  
@@ -723,12 +725,8 @@
 - 2025-09-24 · [香港办理银行卡流程](https://kingdom7594.github.io/overseas-site-kb/article/2247483938.html) — 今天我分享一下我这2天香港办港卡的流程。 我是线上预约办理了天星、中银、众安、汇丰。 去之前准备事项  
   归档：`articles/013-香港办理银行卡流程-3938.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483938&idx=1&sn=1eb0511cca96a5a47c3b10335351c564&chksm=c28d2679f5faaf6f4519ce526cd598bee638adefe24b579b8a0c8c115214e3606bfd31d68406#rd
 
-## 产品与定价（69 篇）
+## 产品与定价（67 篇）
 
-- 2026-12-28 · [🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-i-ai-inside-microsofts-bet-on.html)（Lenny's Newsletter） — 🎙️ How I AI：微软押注 AI 同事 + Loom 的 AI 打法——微软 Copilot 负责人谈为何上下文比模型智能更关键，以及如何把 Office 接入 Copilot，并涉及 Loom 的 AI 实践。  
-  归档：`articles/617-How-I-AI-Inside-Microsoft-s-bet-on-AI-co-t-on.md` · 原文：https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on
-- 2026-12-28 · [Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://kingdom7594.github.io/overseas-site-kb/article/s18-inside-looms-ai-playbook-codex-cursor.html)（Lenny's Newsletter） — Loom 的 AI 打法：Codex、Cursor 与小型团队——Loom 用 AI 在六周内重做 Mac 应用，设计师和产品经理也能直接交付代码，并分享 Codex、Cursor 与小型团队实践。  
-  归档：`articles/615-Inside-Loom-s-AI-playbook-Codex-Cursor-a-rsor.md` · 原文：https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
 - 2026-12-23 · [How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-microsoft-fixed-copilot-and-why.html)（Lenny's Newsletter） — Microsoft 如何修复 Copilot：为什么上下文比更聪明模型更重要 | Jacob Andreou——Jacob Andreou 讲述 Copilot 改进路径，强调工作场景中上下文比模型智能更关键，并介绍 Copilot Code。  
   归档：`articles/583-How-Microsoft-fixed-Copilot-and-why-cont--why.md` · 原文：https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why
 - 2026-12-22 · [Why AI is creating a boom of new artists | Inside the next creator economy](https://kingdom7594.github.io/overseas-site-kb/article/s18-why-ai-is-creating-a-boom-of-new.html)（Lenny's Newsletter） — AI 为何催生新艺术家热潮｜下一代创作者经济内部观察——Suno CPO Jack Brody 谈 AI 如何催生新艺术家，并颠覆他在 Snap 十年积累的产品经验，揭示创作者经济的新机会。  
@@ -864,10 +862,12 @@
 - 2025-09-14 · [定价策略](https://kingdom7594.github.io/overseas-site-kb/article/2247483834.html) — 成本定价：确保每次调用都不亏，并覆盖支付/CDN/客服等隐性成本，然后确定一个毛利率去进行定价。  
   归档：`articles/002-定价策略-3834.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483834&idx=1&sn=22dac165080f5243dafe1751bdf04599&chksm=c28d25e1f5faacf755dcf36a58d50afda5f35fa8634c9db28416f7b555627a9d0a5371feec2a#rd
 
-## 建站与开发（82 篇）
+## 建站与开发（83 篇）
 
-- 2026-12-28 · [Minecraft玩家看过来！超流畅rust重写版来了！](https://kingdom7594.github.io/overseas-site-kb/article/s13-981.html.html)（独元殇） — 作者分享用 Rust + AI 重写 Minecraft 的开源项目 horizon：兼容原版存档与服务器，启动速度提升 3.5 倍、内存占用更低，并自带模组生态与 Vulkan 渲染。  
-  归档：`articles/616-Minecraft玩家看过来-超流畅rust重写版来了-html.md` · 原文：https://www.ccgxk.com/981.html
+- 2026-12-28 · [🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-i-ai-inside-microsofts-bet-on.html)（Lenny's Newsletter） — 🎙️ How I AI：微软押注 AI 同事 + Loom 的 AI 打法——微软 Copilot 负责人谈为何上下文比模型智能更关键，以及如何把 Office 接入 Copilot，并涉及 Loom 的 AI 实践。  
+  归档：`articles/617-How-I-AI-Inside-Microsoft-s-bet-on-AI-co-t-on.md` · 原文：https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on
+- 2026-12-28 · [Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://kingdom7594.github.io/overseas-site-kb/article/s18-inside-looms-ai-playbook-codex-cursor.html)（Lenny's Newsletter） — Loom 的 AI 打法：Codex、Cursor 与小型团队——Loom 用 AI 在六周内重做 Mac 应用，设计师和产品经理也能直接交付代码，并分享 Codex、Cursor 与小型团队实践。  
+  归档：`articles/615-Inside-Loom-s-AI-playbook-Codex-Cursor-a-rsor.md` · 原文：https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
 - 2026-12-27 · [蓝牙7.0来了，终于迈入视频时代了](https://kingdom7594.github.io/overseas-site-kb/article/s13-980.html.html)（独元殇） — 作者点评蓝牙 7.0 将 LE 比特率从 2M 提升到 7.5M，可实时传输 720p 视频，并比较其与 WiFi 在功耗、延时和成本上的差异，展望蓝牙摄像头等新场景  
   归档：`articles/610-蓝牙7-0来了-终于迈入视频时代了-html.md` · 原文：https://www.ccgxk.com/980.html
 - 2026-12-27 · [个人博客六天多了七次提交，谁在更新？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-autopilot.html)（eigentime） — 12 月 20 日，给两篇 Skydive 文章换了配音视频。 本地的 eigentime 就停在这里。  
@@ -1082,11 +1082,11 @@
 
 - 2026-12-28 · [第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%](https://kingdom7594.github.io/overseas-site-kb/article/s9-apiframe.ai.html)（闷声赚美金） — 用一个 API 调用多种 AI 模型生成图片、视频和音乐的服务 Apiframe；2026-11 实收 3.92 万美元、较 3 个月前 +23%，MRR 2.76 万美元、626 个活跃订阅。  
   归档：`articles/611-第-51-期-Apiframe-2026-年-11-月真实收款-3-9-万美元--e.ai.md` · 原文：https://mszmj.com/s/apiframe.ai/
-- 2026-12-28 · [第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%](https://kingdom7594.github.io/overseas-site-kb/article/s9-peptiq.io.html)（闷声赚美金） — 肽类知识、用药方案与健康指标管理应用 PeptIQ；2026-11 实收 2.21 万美元、较 3 个月前 +4%，MRR 1.56 万美元、1655 个活跃订阅。  
+- 2026-12-28 · [第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%](https://kingdom7594.github.io/overseas-site-kb/article/s9-peptiq.io.html)（闷声赚美金） — 肽类知识、用药方案与健康指标管理应用 PeptIQ；2026-11 实收 2.21 万美元、较 3 个月前 +4%，MRR 1.59 万美元、1,678 个活跃订阅，累计实收 16.98 万美元。  
   归档：`articles/612-第-52-期-一个人做的-PeptIQ-2026-年-11-月真实收款-2-2--q.io.md` · 原文：https://mszmj.com/s/peptiq.io/
-- 2026-12-28 · [第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%](https://kingdom7594.github.io/overseas-site-kb/article/s9-posteverywhere.ai.html)（闷声赚美金） — 让 AI 智能体通过命令行、MCP 或接口自动定时发布和管理社交媒体的工具 PostEverywhere；2026-11 实收 1.33 万美元、较 3 个月前 +56%，MRR 1.3 万美元、643 个活跃订阅。  
+- 2026-12-28 · [第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%](https://kingdom7594.github.io/overseas-site-kb/article/s9-posteverywhere.ai.html)（闷声赚美金） — 让 AI 智能体通过命令行、MCP 或接口自动定时发布和管理社交媒体的工具 PostEverywhere；2026-11 实收 1.33 万美元、较 3 个月前 +56%，MRR 1.32 万美元、655 个活跃订阅，累计实收 8.74 万美元。  
   归档：`articles/613-第-53-期-PostEverywhere-2026-年-11-月真实收款-1--e.ai.md` · 原文：https://mszmj.com/s/posteverywhere.ai/
-- 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；累计实收 37 万美元、MRR 2.54 万美元、1184 个活跃订阅，2026-11 较 3 个月前下降 3%。  
+- 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；2026-11 实收 2.67 万美元（较 3 个月前 -3%），MRR 2.48 万美元、1,149 个活跃订阅，累计实收 37.47 万美元。  
   归档：`articles/602-DataFast-43-万粉丝独立开发者转做收入归因统计工具-熬过-4-个月冷启-a.st.md` · 原文：https://mszmj.com/s/datafa.st/
 - 2026-12-27 · [第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%](https://kingdom7594.github.io/overseas-site-kb/article/s9-decorai.io.html)（闷声赚美金） — AI 房间/外立面/花园重设计工具 DecorAI：上传照片几秒出效果图；2026-11 实收 3,176 美元、较 3 个月前 +171%，MRR 3,045 美元、127 个活跃订阅。  
   归档：`articles/603-第-48-期-DecorAI-2026-年-11-月真实收款-3-176-美元--i.io.md` · 原文：https://mszmj.com/s/decorai.io/
@@ -1213,8 +1213,10 @@
 - 2025-09-18 · [如何查看成功网站的来时路](https://kingdom7594.github.io/overseas-site-kb/article/2247483892.html) — 使用到的工具是：https://web.archive.org 输入你要查看网站的网址，就能看到这个网站的快照信息  
   归档：`articles/006-如何查看成功网站的来时路-3892.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&mid=2247483892&idx=1&sn=8d3509dda8993c0d57781801dd86307a&chksm=c28d25aff5faacb9f06ec2a974cfe333d1c8e095e61e2843b0aec9dc28384ee4cbdddc3b0173#rd
 
-## 工具·心态·公告（40 篇）
+## 工具·心态·公告（41 篇）
 
+- 2026-12-28 · [Minecraft玩家看过来！超流畅rust重写版来了！](https://kingdom7594.github.io/overseas-site-kb/article/s13-981.html.html)（独元殇） — 作者分享用 Rust + AI 重写 Minecraft 的开源项目 horizon：兼容原版存档与服务器，启动速度提升 3.5 倍、内存占用更低，并自带模组生态与 Vulkan 渲染。  
+  归档：`articles/616-Minecraft玩家看过来-超流畅rust重写版来了-html.md` · 原文：https://www.ccgxk.com/981.html
 - 2026-12-23 · [分享个向 AI 精准描述需求的超强批注截屏神器！](https://kingdom7594.github.io/overseas-site-kb/article/s13-975.html.html)（独元殇） — 你需要一个优秀的批注工具。 真的，我一直到 2026 年的最后 10 天才使用上这个工具。  
   归档：`articles/584-分享个向-AI-精准描述需求的超强批注截屏神器-html.md` · 原文：https://www.ccgxk.com/975.html
 - 2026-12-23 · [出海站长社群讨论精华（下）：选题、变现与 SEO 误区](https://kingdom7594.github.io/overseas-site-kb/article/s7-seo-community-takeaways-2026-12-part2.html)（浅滩小虾米博客） · 公告/推广 — 这是一个出海独立开发者和 SEO 站长社群 12 月讨论精华的下篇，覆盖 12 月 9 日到 22 日。  
