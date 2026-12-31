@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>AI Agent 应用对应的 PRD 模板（含示例） · 网站出海知识库</title>
 <meta name="description" content="Post Container 这篇 PRD 模板专为想做 AI Agent 产品的团队准备。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -73,12 +73,42 @@
 <h3>四、能力拆解：Agent 的”技能树”</h3>
 <h4>原子能力清单（Tools/Abilities）</h4>
 <p>把 Agent 想象成一个实习生，他需要掌握哪些技能？</p>
-<p>| 能力名称 | 功能描述 | 拟人化理解 |<br />
-| brand_analyzer | 分析品牌信息，提取关键特征 | 像设计师看 Brief，理解客户需求 |<br />
-| design_generator | 基于品牌特征生成设计概念 | 像设计师脑暴，想创意方向 |<br />
-| image_creator | 调用 AI 绘图 API 生成图像 | 像设计师用 PS，把想法变成图 |<br />
-| feedback_processor | 处理用户反馈，优化设计 | 像设计师听客户意见，调整方案 |<br />
-| file_exporter | 导出各种格式的设计文件 | 像设计师交付，准备各种格式 |</p>
+<table>
+<thead>
+<tr>
+<th>能力名称</th>
+<th>功能描述</th>
+<th>拟人化理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>brand_analyzer</td>
+<td>分析品牌信息，提取关键特征</td>
+<td>像设计师看 Brief，理解客户需求</td>
+</tr>
+<tr>
+<td>design_generator</td>
+<td>基于品牌特征生成设计概念</td>
+<td>像设计师脑暴，想创意方向</td>
+</tr>
+<tr>
+<td>image_creator</td>
+<td>调用 AI 绘图 API 生成图像</td>
+<td>像设计师用 PS，把想法变成图</td>
+</tr>
+<tr>
+<td>feedback_processor</td>
+<td>处理用户反馈，优化设计</td>
+<td>像设计师听客户意见，调整方案</td>
+</tr>
+<tr>
+<td>file_exporter</td>
+<td>导出各种格式的设计文件</td>
+<td>像设计师交付，准备各种格式</td>
+</tr>
+</tbody>
+</table>
 <p><strong>每个能力都要拟人化定义，这样开发和测试时更容易理解！</strong></p>
 <h3>五、Node 流程编排：Agent 怎么”干活”？</h3>
 <h4>Node 编排思维</h4>

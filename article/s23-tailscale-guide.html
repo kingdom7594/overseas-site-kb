@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Tailscale 极简入门指南：AI 时代，用 5 分钟把你的所有电脑、手机和云服务器连成一台机器 · 网站出海知识库</title>
 <meta name="description" content="极简入门指南 · 人类 3 分钟读懂 × AI Agent 自动装机 × 多平台一键复制 📋 多平台版式一键复制（自动适配各平台编辑器规则）X 长文用纯净富文本 · 公众号用内联 CSS · 小红书用呼吸感纯文本 · Agent 用纯…">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -58,13 +58,54 @@
 <p>哪怕你不折腾 ADB，平时混用 Mac、Windows、iPhone 和安卓，用自带的 <strong>Taildrop</strong> 传原图和几百兆大视频，一样是跨系统、跨距离的无损「隔空投送」。</p>
 <h3>三、免费版自带的 6 个宝藏功能（新手按需开启）</h3>
 <p>和用任何高上限工具一样，<strong>起步阶段千万别贪全</strong>。下面这 6 个功能个人免费版全都开了，但我的建议非常明确：<strong>新手第一天只开前 2 个就够了，后面 4 个什么时候真碰到需求再回来翻表。</strong></p>
-<p>| 功能 | 大白话干嘛用 | 推荐阶段 | 一句话怎么开 |<br />
-| 1. MagicDNS 起小名 | 给每台机器起英文短名（如 home-mac ），彻底告别死记 100.x.x.x 数字串 | 必开（Day 1） | 网页后台 DNS 页点开 MagicDNS，改好设备名即可 |<br />
-| 2. Taildrop 隔空传 | 全平台版 AirDrop：Mac / Windows / 安卓 / iOS 不限距离无损传大文件 | 必开（Day 1） | 后台 General 开启 Send Files，右键文件或命令行秒发 |<br />
-| 3. 子网路由 Subnet Router | 让家里一台常开机当「门卫」，你在外面直接管家里路由器、打印机等装不了客户端的老设备 | 进阶按需 | 主机发布 192.168.x.0/24 网段，网页后台点一下批准 |<br />
-| 4. 出口节点 Exit Node | 出差连酒店公共 Wi-Fi 时，一键把上网流量加密钻回家里或公司宽带再出门 | 进阶按需 | 目标机设为 Exit Node 并在后台批准，托盘菜单一键切换 |<br />
-| 5. 单台设备分享 Share | 临时让同事或朋友连你某一台机器看工具/拿素材，碰不到你网里其他设备 | 进阶按需 | 后台设备右侧点三个点 → Share 生成链接，用完一键收回 |<br />
-| 6. 临时公网网址 Funnel | AI 在本机写了个小网页想发给没装 Tailscale 的朋友看一眼，免买服务器和域名 | 谨慎按需 | 终端跑 tailscale funnel 3000 出 HTTPS 链接，看完立刻关 |</p>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>大白话干嘛用</th>
+<th>推荐阶段</th>
+<th>一句话怎么开</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. MagicDNS 起小名</td>
+<td>给每台机器起英文短名（如 home-mac ），彻底告别死记 100.x.x.x 数字串</td>
+<td>必开（Day 1）</td>
+<td>网页后台 DNS 页点开 MagicDNS，改好设备名即可</td>
+</tr>
+<tr>
+<td>2. Taildrop 隔空传</td>
+<td>全平台版 AirDrop：Mac / Windows / 安卓 / iOS 不限距离无损传大文件</td>
+<td>必开（Day 1）</td>
+<td>后台 General 开启 Send Files，右键文件或命令行秒发</td>
+</tr>
+<tr>
+<td>3. 子网路由 Subnet Router</td>
+<td>让家里一台常开机当「门卫」，你在外面直接管家里路由器、打印机等装不了客户端的老设备</td>
+<td>进阶按需</td>
+<td>主机发布 192.168.x.0/24 网段，网页后台点一下批准</td>
+</tr>
+<tr>
+<td>4. 出口节点 Exit Node</td>
+<td>出差连酒店公共 Wi-Fi 时，一键把上网流量加密钻回家里或公司宽带再出门</td>
+<td>进阶按需</td>
+<td>目标机设为 Exit Node 并在后台批准，托盘菜单一键切换</td>
+</tr>
+<tr>
+<td>5. 单台设备分享 Share</td>
+<td>临时让同事或朋友连你某一台机器看工具/拿素材，碰不到你网里其他设备</td>
+<td>进阶按需</td>
+<td>后台设备右侧点三个点 → Share 生成链接，用完一键收回</td>
+</tr>
+<tr>
+<td>6. 临时公网网址 Funnel</td>
+<td>AI 在本机写了个小网页想发给没装 Tailscale 的朋友看一眼，免买服务器和域名</td>
+<td>谨慎按需</td>
+<td>终端跑 tailscale funnel 3000 出 HTTPS 链接，看完立刻关</td>
+</tr>
+</tbody>
+</table>
 <h3>四、国内 AI 玩家 90% 会踩的 4 个硬核大坑（含 Clash 共存终极解）</h3>
 <p>教程看起来总是风平浪静，真装上去第一天把人劝退的，90% 都卡在下面这 4 个真实坑里——尤其是第一个。</p>
 <p>图 2：把私有网段与 UDP 打洞放行直连，Tailscale 和代理软件就能各自跑在独立车道上，互不抢路。</p>

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>28 种找词方法怎么用？我拿四行数据试了三个工具站 · 网站出海知识库</title>
 <meta name="description" content="搜“批量转换时间戳”，我找到了好几个现成的工具。 往前三个工具里各贴四行数据，三个页面都只显示了三条结果。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -31,12 +31,42 @@
 <p>2026 年 12 月 13 日，我在桌面端用 Google 搜这个词，界面选英文，地区参数设为美国。相关搜索里有 <code>Excel</code>、<code>Discord</code>、<code>milliseconds</code>，还有 <code>Current Unix timestamp</code>。排在前面的 <a target="_blank" rel="noopener noreferrer" href="https://www.epochconverter.com/">Epoch Converter</a> 首页又给了我两个入口，<code>Batch converter</code> 和 <code>Time zone converter</code>。</p>
 <p>这两处地方值得分开记。<strong>搜索结果告诉我别人怎么问，网站的菜单告诉我站长把哪些动作单独做成了工具。</strong> 顺着菜单里的 <code>Batch</code> 再搜一遍，得到的就是 <code>batch unix timestamp converter</code>。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 找到的说法 | 用户想带走什么 | 我怎么处理 |<br />
-| current unix timestamp | 此刻的一个数字 | 先看搜索页能否直接给出，暂缓 |<br />
-| unix timestamp converter milliseconds | 把毫秒值转成日期 | 在转换器里加单位选项 |<br />
-| unix timestamp converter Excel | 在原表里算出一整列日期 | 先试一条公式能否解决 |<br />
-| batch unix timestamp converter | 一列可以贴回去的结果 | 找同类工具，拿四行数据去试 |<br />
-| unix timestamp converter Discord | 可能想生成聊天里能用的时间标记 | 另查使用场景，先放到另一组 |</p>
+<table>
+<thead>
+<tr>
+<th>找到的说法</th>
+<th>用户想带走什么</th>
+<th>我怎么处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>current unix timestamp</td>
+<td>此刻的一个数字</td>
+<td>先看搜索页能否直接给出，暂缓</td>
+</tr>
+<tr>
+<td>unix timestamp converter milliseconds</td>
+<td>把毫秒值转成日期</td>
+<td>在转换器里加单位选项</td>
+</tr>
+<tr>
+<td>unix timestamp converter Excel</td>
+<td>在原表里算出一整列日期</td>
+<td>先试一条公式能否解决</td>
+</tr>
+<tr>
+<td>batch unix timestamp converter</td>
+<td>一列可以贴回去的结果</td>
+<td>找同类工具，拿四行数据去试</td>
+</tr>
+<tr>
+<td>unix timestamp converter Discord</td>
+<td>可能想生成聊天里能用的时间标记</td>
+<td>另查使用场景，先放到另一组</td>
+</tr>
+</tbody>
+</table>
 <p>这样分完，五个词不用做五页。<code>milliseconds</code> 可以是一个选项。<code>Excel</code> 可能只需要一段说明。<code>Discord</code> 看着只多了一个词，用户最后想复制的东西却可能完全不同。</p>
 <p>换个方向也好用。拿 <code>qr code generator</code> 来说，<code>WiFi</code> 决定要填网络名和密码，<code>SVG</code> 决定下载的文件格式，<code>editable after printing</code> 涉及印出去以后还能换目标地址。前两项可以在浏览器里完成，最后一项得长期维护跳转服务。<strong>多一个修饰词，有时只多一个按钮，有时多了一门要长期负责的生意。</strong></p>
 <h3>二、用同一份输入试前三个页面</h3>
@@ -51,10 +81,32 @@ bad
 </code></pre>
 <p>先写下我想要的结果，再点转换。按 UTC 算，第一行是 2024 年 1 月 1 日零点，第二行留空，第三行在原地报错，第四行是 1 月 2 日零点，后面还有 123 毫秒。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 页面和设置 | 这次屏幕上看到了什么 | 贴回原表前还要做什么 |<br />
-| Epoch Converter 的 UTC、默认格式 | 识别出混合单位， bad 显示 can't convert ，列了三条 | 补回空行。默认结果只显示到秒 |<br />
-| UnixConverter 的 Process Batch | 选秒时末行到了 55972 年，整批改成毫秒后首行到了 1970 年。两次都是三条 | 先把两种单位分开，转完再按原顺序合回来 |<br />
-| Genie9 的 Batch &amp; Examples | 显示总计 3 条，2 条成功，1 条失败。成功和失败分区列出 | 找回空行和出错行的位置，再对齐成功结果 |</p>
+<table>
+<thead>
+<tr>
+<th>页面和设置</th>
+<th>这次屏幕上看到了什么</th>
+<th>贴回原表前还要做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epoch Converter 的 UTC、默认格式</td>
+<td>识别出混合单位， bad 显示 can't convert ，列了三条</td>
+<td>补回空行。默认结果只显示到秒</td>
+</tr>
+<tr>
+<td>UnixConverter 的 Process Batch</td>
+<td>选秒时末行到了 55972 年，整批改成毫秒后首行到了 1970 年。两次都是三条</td>
+<td>先把两种单位分开，转完再按原顺序合回来</td>
+</tr>
+<tr>
+<td>Genie9 的 Batch &amp; Examples</td>
+<td>显示总计 3 条，2 条成功，1 条失败。成功和失败分区列出</td>
+<td>找回空行和出错行的位置，再对齐成功结果</td>
+</tr>
+</tbody>
+</table>
 <p>这次只比较页面上看到的输出，没把下载文件和其他格式一起算进去。把一串数字清理干净再转，忽略空白很合理。可要是旁边还跟着订单号，<strong>空白本身就带着信息</strong>。</p>
 <p>我的候选需求这才写得具体了一点。</p>
 <p>&gt; 给从表格里复制一列时间戳的人，转完还能原样贴回去。进来多少行，出去就多少行。空行留空，错行在原位标出来。</p>
@@ -130,11 +182,37 @@ bad
 <p>这是我理解的“保小图大”。先把一个小任务做完整，等到有人反复用，再决定要不要接着做时区转换、CSV 列选择，甚至整套时间工具。页面上线后，去 <a target="_blank" rel="noopener noreferrer" href="https://otoo.me/gsc-regex-keyword-opportunities/">Search Console 看这个网址实际获得的查询</a>，再对照开始转换、完成和复制的次数。统计动作就够了，别把用户粘贴的内容写进日志。</p>
 <h3>六、只有一小时，我会这样安排</h3>
 <p>左右滑动查看完整表格。</p>
-<p>| 时间 | 做什么 | 留下什么 |<br />
-| 前 10 分钟 | 选一个词根，翻下拉、相关搜索和站内菜单 | 一小列原词和来源 |<br />
-| 接着 15 分钟 | 按任务分组，看趋势，排除导航词和直接答案 | 三个想继续看的查询 |<br />
-| 再用 20 分钟 | 选一个查询，打开靠前的三个页面，用同一份样本试 | 每个页面卡在哪一步 |<br />
-| 最后 15 分钟 | 试现成替代办法，写决定和复查条件 | 一句能问用户的话，或一条可验收的要求 |</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>做什么</th>
+<th>留下什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前 10 分钟</td>
+<td>选一个词根，翻下拉、相关搜索和站内菜单</td>
+<td>一小列原词和来源</td>
+</tr>
+<tr>
+<td>接着 15 分钟</td>
+<td>按任务分组，看趋势，排除导航词和直接答案</td>
+<td>三个想继续看的查询</td>
+</tr>
+<tr>
+<td>再用 20 分钟</td>
+<td>选一个查询，打开靠前的三个页面，用同一份样本试</td>
+<td>每个页面卡在哪一步</td>
+</tr>
+<tr>
+<td>最后 15 分钟</td>
+<td>试现成替代办法，写决定和复查条件</td>
+<td>一句能问用户的话，或一条可验收的要求</td>
+</tr>
+</tbody>
+</table>
 <p><a target="_blank" rel="noopener noreferrer" href="https://otoo.me/keyword-research-playbook/keyword-research.xlsx">找词练习表（Excel）</a>里按原顺序留了 28 种方法。缺词的时候翻“28种找法”，选好一个查询就用“试用对照”记下各个页面的表现。最后切回“选词记录”，写明下一步和哪天再看，免得又攒了一份很长的收藏夹。</p>
 <p>找词到最后，最有用的一句话可能根本没人照着搜过。比如这次，是“第四笔订单的时间，贴回去还得在第四行”。它不适合拿去查搜索量，却很适合写进第一版的验收要求。</p>
 <h3>参考</h3>

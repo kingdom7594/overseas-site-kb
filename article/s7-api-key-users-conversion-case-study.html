@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>建了 API Key 的用户付费率 71%：一笔 20 刀大单的复盘与改法 · 网站出海知识库</title>
 <meta name="description" content="这篇复盘一个出海 AI 生图 SaaS 的第一笔 20 美元积分包订单。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -33,9 +33,30 @@
 <p>为什么跳过 5 美元包？<code>get_account</code> 会返回各档报价，MCP 服务端说明里也写明：免费积分只能跑标准画质，高画质任务每条 20 积分，只能用付费积分。我的推测是，他打算批量跑一整套成品，5 美元的 100 积分不够，又不想被月付绑定，20 美元的一次性大包刚好合适。这是推测，没有对用户做过访谈。</p>
 <h3>创建过 API Key 的用户付费率：5/7 对比 14/925</h3>
 <p>我顺手拉了全站数据：</p>
-<p>| 用户群体 | 人数 | 付费人数 | 付费转化率 |<br />
-| 全站自然外部注册 | 925 | 14 | 1.5% |<br />
-| 创建过 API Key 的外部用户 | 7 | 5 | 71.4% |</p>
+<table>
+<thead>
+<tr>
+<th>用户群体</th>
+<th>人数</th>
+<th>付费人数</th>
+<th>付费转化率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>全站自然外部注册</td>
+<td>925</td>
+<td>14</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>创建过 API Key 的外部用户</td>
+<td>7</td>
+<td>5</td>
+<td>71.4%</td>
+</tr>
+</tbody>
+</table>
 <p>这 5 个人占全站付费人数的 35.7%。全站第一笔 12 美元月付和这笔 20 美元大包都在其中。</p>
 <p>但有两点必须说清楚：</p>
 <ul>

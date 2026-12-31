@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News · 网站出海知识库</title>
 <meta name="description" content="Show HN 发布指南：46,284 篇帖子数据复盘——基于 4.6 万篇 Show HN 帖子的数据分析，如何提高上首页概率。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -22,14 +22,44 @@
 <p>本指南分为两部分：HN实际发布的规则，以及我们在 2026 年 1 月至 11 月期间每个Show HN 帖子中发现的内容。</p>
 <h3>2026 年Show HN：数字</h3>
 <p>我们于 2026 年 12 月 9 日从公众 <a target="_blank" rel="noopener noreferrer" href="https://hn.algolia.com/api">HN Algolia API</a> 中提取了 <strong>2026 年 1 月 1 日至 11 月 30 日（UTC）</strong>期间提交的所有 Show HN 帖子：<strong>46,284 个帖子</strong>。积分和评论数均为当天数值。</p>
-<p>|结果|分享Show HN帖子|<br />
-| 2+ 点 | 65.8% |<br />
-| 5+分| 17.2% |<br />
-| 10+分 | 7.8% |<br />
-| 50+ 积分 | 2.9% |<br />
-| 100+ 积分 | 1.6% |<br />
-| 300+积分 | 0.4% |<br />
-|没有评论 | 63.0% |</p>
+<table>
+<thead>
+<tr>
+<th>结果</th>
+<th>分享Show HN帖子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2+分</td>
+<td>65.8%</td>
+</tr>
+<tr>
+<td>5+分</td>
+<td>17.2%</td>
+</tr>
+<tr>
+<td>10+分</td>
+<td>7.8%</td>
+</tr>
+<tr>
+<td>50+分</td>
+<td>2.9%</td>
+</tr>
+<tr>
+<td>100+分</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>300+积分</td>
+<td>0.4%</td>
+</tr>
+<tr>
+<td>没有评论</td>
+<td>63.0%</td>
+</tr>
+</tbody>
+</table>
 <p>帖子中位数有 <strong>2 分</strong> 和 <strong>0 条评论</strong>。每天大约提交 140 个Show HN 帖子，因此工作产品和清晰的标题是最低要求，而不是优势。</p>
 <p>方法和限制：我们对标记为<code>show_hn</code>的每个项目进行了计数，按照美国东部时间的提交时间对帖子进行了分组，并按照达到 10 分和 100 分的比例进行了分组比较。这些是许多帖子之间的相关性，并不能证明一项更改会带来更多分数。</p>
 <h3>官方规则怎么说</h3>
@@ -58,47 +88,229 @@
 <li>重复转发相同的内容。仅当版本显着不同时，新版本的新 Show HN 才可以，并且可能每年只使用一两次。</li>
 </ul>
 <h3>五种常见说法，已检查</h3>
-<p>|声称您将在启动指南中看到|证据表明什么 |<br />
-| “高业力账户排名更高，所以先建立业力”| HN 常见问题解答：“业力越多的用户发布的帖子排名越高吗？不会。”几个月的评论可以帮助您了解社区，而不是排名。 |<br />
-| “第一个小时组织10-30名支持者投票”|明确违反规则，反滥用软件会降低一些选票。 |<br />
-| “第一个小时内你需要 30-50 票赞成”| HN 不公布任何门槛。常见问题解答指出，您无法仅根据投票和时间来获得排名。 |<br />
-| “Show HN 从反对票中获得宽限期”|故事根本没有向下箭头。他们可以被标记。 |<br />
-| “仅在周二至周四东部时间上午 9 点至 10 点发布”| 2026 年的数据显示，工作日利差为 7.4%–8.4%，达到 10 个点，周末表现稍好一些。见下文。 |</p>
+<table>
+<thead>
+<tr>
+<th>声称您将在启动指南中看到</th>
+<th>证据表明什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“高业力账户排名更高，所以先建立业力”</td>
+<td>HN 常见问题解答：“业力越多的用户发布的帖子排名越高吗？不会。”几个月的评论可以帮助您了解社区，而不是排名。</td>
+</tr>
+<tr>
+<td>“第一个小时组织10-30名支持者投票”</td>
+<td>明确违反规则，反滥用软件会降低一些选票。</td>
+</tr>
+<tr>
+<td>“第一个小时内你需要 30-50 票赞成”</td>
+<td>HN没有公布门槛。常见问题解答指出，您不能仅根据选票和时间来获得排名。</td>
+</tr>
+<tr>
+<td>“Show HN 从反对票中获得宽限期”</td>
+<td>故事根本没有向下箭头。他们可以被标记。</td>
+</tr>
+<tr>
+<td>“仅在周二至周四东部时间上午 9 点至 10 点发布”</td>
+<td>2026 年的数据显示，工作日利差为 7.4%–8.4%，达到 10 个点，周末表现稍好一些。见下文。</td>
+</tr>
+</tbody>
+</table>
 <h3>发布时间重要吗？</h3>
 <p>比大多数指南说的要少。</p>
 <p><strong>白天（美国东部时间）</strong></p>
-<p>|日 |帖子 |达到10+分 |达到100+积分 |<br />
-|星期一 | 6,988 | 7.8% | 1.7% |<br />
-|周二 | 8,359 | 8,359 7.9% | 1.6% |<br />
-|周三 | 7,641 | 7,641 7.4% | 1.3% |<br />
-|星期四 | 7,492 | 7,492 7.8% | 1.5% |<br />
-|星期五 | 5,993 | 5,993 7.6% | 1.6% |<br />
-|周六 | 4,647 | 4,647 8.4% | 2.0% |<br />
-|太阳 | 5,164 | 5,164 8.4% | 1.9% |</p>
+<table>
+<thead>
+<tr>
+<th>日</th>
+<th>帖子</th>
+<th>达到10+分</th>
+<th>积分达到100+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>周一</td>
+<td>6,988</td>
+<td>7.8%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>星期二</td>
+<td>8,359</td>
+<td>7.9%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>周三</td>
+<td>7,641</td>
+<td>7.4%</td>
+<td>1.3%</td>
+</tr>
+<tr>
+<td>星期四</td>
+<td>7,492</td>
+<td>7.8%</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>周五</td>
+<td>5,993</td>
+<td>7.6%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>星期六</td>
+<td>4,647</td>
+<td>8.4%</td>
+<td>2.0%</td>
+</tr>
+<tr>
+<td>太阳</td>
+<td>5,164</td>
+<td>8.4%</td>
+<td>1.9%</td>
+</tr>
+</tbody>
+</table>
 <p><strong>按一天中的时间（美国东部时间）</strong></p>
-<p>|已提交 |帖子 |达到10+分 |达到100+积分 |<br />
-| 00:00–03:00 | 2,998 | 2,998 6.3% | 1.2% |<br />
-| 03:00–06:00 | 4,203 | 4,203 5.3% | 1.1% |<br />
-| 06:00–09:00 | 7,156 | 6.6% | 1.3% |<br />
-| 09:00–12:00 | 11,172 | 11,172 8.3% | 1.7% |<br />
-| 12:00–15:00 | 8,300 | 9.0% | 2.2% |<br />
-| 15:00–18:00 | 5,946 | 5,946 8.4% | 1.6% |<br />
-| 18:00–21:00 | 3,639 | 3,639 9.8% | 2.0% |<br />
-| 21:00–24:00 | 2,870 | 2,870 7.6% | 1.1% |</p>
-<p>最繁忙的时间段是东部时间 09:00–12:00，大约占所有Show HN 帖子的四分之一，但不是最好的时间段。周末和下午的竞争帖子较少，表现稍好一些。东部时间深夜（03:00–06:00）最弱。</p>
+<table>
+<thead>
+<tr>
+<th>已提交</th>
+<th>帖子</th>
+<th>达到10+分</th>
+<th>积分达到100+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00–03:00</td>
+<td>2,998</td>
+<td>6.3%</td>
+<td>1.2%</td>
+</tr>
+<tr>
+<td>03:00–06:00</td>
+<td>4,203</td>
+<td>5.3%</td>
+<td>1.1%</td>
+</tr>
+<tr>
+<td>06:00–09:00</td>
+<td>7,156</td>
+<td>6.6%</td>
+<td>1.3%</td>
+</tr>
+<tr>
+<td>09:00–12:00</td>
+<td>11,172</td>
+<td>8.3%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>12:00–15:00</td>
+<td>8,300</td>
+<td>9.0%</td>
+<td>2.2%</td>
+</tr>
+<tr>
+<td>15:00–18:00</td>
+<td>5,946</td>
+<td>8.4%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>18:00–21:00</td>
+<td>3,639</td>
+<td>9.8%</td>
+<td>2.0%</td>
+</tr>
+<tr>
+<td>21:00–24:00</td>
+<td>2,870</td>
+<td>7.6%</td>
+<td>1.1%</td>
+</tr>
+</tbody>
+</table>
+<p>最繁忙的时间段是东部时间 09:00–12:00，大约占所有 Show HN 帖子的四分之一，但不是最好的时间段。周末和下午的竞争帖子较少，表现稍好一些。东部时间深夜（03:00–06:00）最弱。</p>
 <p>该怎么做：在接下来的四到六个小时内您可以回答评论的日期和时间发布。从中国来说，12:00–15:00 ET 是冬季北京时间 01:00–04:00，因此 09:00–12:00 ET（冬季北京时间 22:00–01:00）是一个合理的折衷方案。</p>
 <h3>哪些游戏表现更好</h3>
-<p>|标题或链接功能 |帖子 |达到10+分 |达到100+积分 |<br />
-|说“开源” | 2,444 | 2,444 10.7% | 2.4% |<br />
-|没有| 43,840 | 43,840 7.7% | 1.6% |<br />
-| 50 个字符或更少 | 7,766 | 8.9% | 2.1% |<br />
-|超过 70 个字符 | 19,301 | 19,301 7.4% | 1.5% |<br />
-|说“我建造/制作/编写/创建”| 2,243 | 2,243 9.5% | 2.2% |<br />
-|提及 AI、LLM、GPT、代理、Claude 或 MCP | 14,487 | 14,487 6.4% | 1.0% |<br />
-|没有| 31,797 | 31,797 8.5% | 1.9% |<br />
-|链接到 github.com | 16,724 | 8.6% | 1.7% |<br />
-|链接到另一个网站 | 27,369 | 27,369 7.5% | 1.6% |<br />
-|仅文本，无链接 | 2,191 | 2,191 5.8% | 1.0% |</p>
+<table>
+<thead>
+<tr>
+<th>标题或链接功能</th>
+<th>帖子</th>
+<th>达到10+分</th>
+<th>积分达到100+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>说“开源”</td>
+<td>2,444</td>
+<td>10.7%</td>
+<td>2.4%</td>
+</tr>
+<tr>
+<td>没有</td>
+<td>43,840</td>
+<td>7.7%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>50 个字符或更少</td>
+<td>7,766</td>
+<td>8.9%</td>
+<td>2.1%</td>
+</tr>
+<tr>
+<td>超过70个字符</td>
+<td>19,301</td>
+<td>7.4%</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>说“我建造/制作/编写/创造”</td>
+<td>2,243</td>
+<td>9.5%</td>
+<td>2.2%</td>
+</tr>
+<tr>
+<td>提及 AI、LLM、GPT、代理、Claude 或 MCP</td>
+<td>14,487</td>
+<td>6.4%</td>
+<td>1.0%</td>
+</tr>
+<tr>
+<td>没有</td>
+<td>31,797</td>
+<td>8.5%</td>
+<td>1.9%</td>
+</tr>
+<tr>
+<td>github.com 链接</td>
+<td>16,724</td>
+<td>8.6%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>链接到另一个网站</td>
+<td>27,369</td>
+<td>7.5%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>只有文字，没有链接</td>
+<td>2,191</td>
+<td>5.8%</td>
+<td>1.0%</td>
+</tr>
+</tbody>
+</table>
 <p>有三件事很突出：</p>
 <ul>
 <li><strong>人工智能头衔很拥挤。</strong> 2026 年 Show HN 头衔中几乎有三分之一提到了人工智能、Agent 或 LLM，并且他们达到 100 分的可能性约为一半。如果人工智能是一个实施细节，请以产品的功能为主导。</li>
@@ -117,7 +329,7 @@
 <li>人们可以立即尝试，最好无需注册。如果需要注册，请提供演示帐户或视频。</li>
 <li>README 或登陆页面用一句话说明了它的作用。我们的 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-readme-generator/?via=show_hn">README 生成器</a> 有助于第一个屏幕。</li>
 <li>您的服务器、速率限制和错误消息可以应对流量高峰。</li>
-<li>你已经手写了背景故事：为什么要构建它，技术上有什么不同，什么还不起作用，以及你想要什么反馈。</li>
+<li>您已经手写了背景故事：为什么要构建它，技术上有什么不同，什么还不起作用，以及您想要什么反馈。</li>
 <li>您的 HN 用户名是个人的，您的个人资料中有一个电子邮件地址，以便版主可以与您联系。</li>
 </ul>
 <p><strong>当日</strong></p>
@@ -125,7 +337,7 @@
 <li>使用 <code>Show HN:</code> 前缀和背景故事文本提交。</li>
 <li>留在线程中。回答具体的技术问题，感谢人们的错误报告，并承认缺失的内容。</li>
 <li>不要要求任何人公开或私下投票或发表评论。</li>
-<li>观看注册、GitHub Stars和问题。 HN 访问会显示在分析中，并带有引荐来源网址 <code>news.ycombinator.com</code>。我们的<a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-star-tracker/?via=show_hn#stRepo">GitHub星追踪器</a>显示了采样的恒星历史。</li>
+<li>观看注册、GitHub Stars和问题。 HN 访问会显示在分析中，并带有引荐来源网址 <code>news.ycombinator.com</code>。我们的<a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-star-tracker/?via=show_hn#stRepo">GitHub Star追踪器</a>显示了采样的Star历史。</li>
 </ul>
 <p><strong>之后</strong></p>
 <ul>
@@ -137,7 +349,7 @@
 <p>用你自己的话写下这个。 dang 的提示要求提供人工书写的文本。</p>
 <p>&gt; 我构建了 [项目] 因为 [你遇到的具体问题]。它[用一句话来描述它的作用]。您可以在[链接]上尝试，无需注册。有何不同：[一两个技术决策及其权衡]。目前还不起作用：[已知限制]。我特别希望获得有关[一个具体问题]的反馈。</p>
 <h3>我们从AFFiNE学到了什么</h3>
-<p>在 Iris Wei 在 AFFiNE 期间，其 GitHub 存储库从 0 颗星增长到 33K 星（此后已超过 80K）。开源发布在 72 小时内达到了 1K 颗星，在 7 天内达到了 6K 颗星，在 43 天内达到了 10K 颗星，其中Hacker News是多个频道中的一个，因此我们不会将这些数字单独归因于HN。</p>
+<p>在 Iris Wei 在 AFFiNE 期间，其 GitHub 仓库从 0 个 Star增长到 33K 星（此后已超过 80K）。开源发布在 72 小时内达到了 1K 个 Star，在 7 天内达到了 6K 个 Star，在 43 天内达到了 10K 个 Star，其中Hacker News是多个频道中的一个，因此我们不会将这些数字单独归因于HN。</p>
 <p>关于该项目最明显的HN主题并不是发布帖子。 2023年6月，外部用户提交了【BlockSuite，AFFiNE的开源编辑器】(https://news.ycombinator.com/item?id=36505318)，评分达到243分，评论99条。人们热衷于技术理念，即具有多人支持的开源块编辑器，他们可以尝试一下。这符合上面的数据：一个具体的、可检查的项目，有一个简单的标题。</p>
 <h3>相关阅读</h3>
 <ul>
@@ -151,7 +363,7 @@
 <h4>📚 阅读完整系列</h4>
 <p>本文是 <strong>如何获得更多 GitHub Stars：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
 <ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub Star成长战术</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
 </ul>
@@ -170,14 +382,44 @@
 <p>This guide has two parts: the rules HN actually publishes, and what we found in every Show HN post from January to November 2026.</p>
 <h3>Show HN in 2026: the numbers</h3>
 <p>We pulled all Show HN posts submitted between <strong>January 1 and November 30, 2026 (UTC)</strong> from the public <a target="_blank" rel="noopener noreferrer" href="https://hn.algolia.com/api">HN Algolia API</a> on December 9, 2026: <strong>46,284 posts</strong>. Points and comment counts are the values on that day.</p>
-<p>| Outcome | Share of Show HN posts |<br />
-| 2+ points | 65.8% |<br />
-| 5+ points | 17.2% |<br />
-| 10+ points | 7.8% |<br />
-| 50+ points | 2.9% |<br />
-| 100+ points | 1.6% |<br />
-| 300+ points | 0.4% |<br />
-| No comments | 63.0% |</p>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Share of Show HN posts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2+ points</td>
+<td>65.8%</td>
+</tr>
+<tr>
+<td>5+ points</td>
+<td>17.2%</td>
+</tr>
+<tr>
+<td>10+ points</td>
+<td>7.8%</td>
+</tr>
+<tr>
+<td>50+ points</td>
+<td>2.9%</td>
+</tr>
+<tr>
+<td>100+ points</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>300+ points</td>
+<td>0.4%</td>
+</tr>
+<tr>
+<td>No comments</td>
+<td>63.0%</td>
+</tr>
+</tbody>
+</table>
 <p>The median post had <strong>2 points</strong> and <strong>0 comments</strong>. About 140 Show HN posts are submitted per day, so a working product and a clear title are the minimum, not an advantage.</p>
 <p>Methodology and limits: we counted every item tagged <code>show_hn</code>, grouped posts by submission time in US Eastern time, and compared groups by the share that reached 10 and 100 points. These are correlations across many posts, not proof that one change causes more points.</p>
 <h3>What the official rules say</h3>
@@ -206,47 +448,229 @@
 <li>Reposting the same thing repeatedly. A new Show HN for a new version is fine only if the version is significantly different, and probably only once or twice a year.</li>
 </ul>
 <h3>Five common claims, checked</h3>
-<p>| Claim you will see in launch guides | What the evidence says |<br />
-| “High-karma accounts rank higher, so build karma first” | The HN FAQ: “Do posts by users with more karma rank higher? No.” Commenting for months helps you understand the community, not the ranking. |<br />
-| “Organise 10–30 supporters to upvote in the first hour” | Explicitly against the rules, and anti-abuse software drops some votes. |<br />
-| “You need 30–50 upvotes in the first hour” | HN publishes no threshold. The FAQ says you can’t derive rank from votes and time alone. |<br />
-| “Show HN gets a grace period from downvotes” | Stories have no down arrows at all. They can be flagged. |<br />
-| “Only post 9–10 AM ET, Tuesday to Thursday” | In 2026 data the weekday spread was 7.4%–8.4% reaching 10 points, and weekends did slightly better. See below. |</p>
+<table>
+<thead>
+<tr>
+<th>Claim you will see in launch guides</th>
+<th>What the evidence says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“High-karma accounts rank higher, so build karma first”</td>
+<td>The HN FAQ: “Do posts by users with more karma rank higher? No.” Commenting for months helps you understand the community, not the ranking.</td>
+</tr>
+<tr>
+<td>“Organise 10–30 supporters to upvote in the first hour”</td>
+<td>Explicitly against the rules, and anti-abuse software drops some votes.</td>
+</tr>
+<tr>
+<td>“You need 30–50 upvotes in the first hour”</td>
+<td>HN publishes no threshold. The FAQ says you can’t derive rank from votes and time alone.</td>
+</tr>
+<tr>
+<td>“Show HN gets a grace period from downvotes”</td>
+<td>Stories have no down arrows at all. They can be flagged.</td>
+</tr>
+<tr>
+<td>“Only post 9–10 AM ET, Tuesday to Thursday”</td>
+<td>In 2026 data the weekday spread was 7.4%–8.4% reaching 10 points, and weekends did slightly better. See below.</td>
+</tr>
+</tbody>
+</table>
 <h3>Does posting time matter?</h3>
 <p>Less than most guides say.</p>
 <p><strong>By day (US Eastern time)</strong></p>
-<p>| Day | Posts | Reached 10+ points | Reached 100+ points |<br />
-| Mon | 6,988 | 7.8% | 1.7% |<br />
-| Tue | 8,359 | 7.9% | 1.6% |<br />
-| Wed | 7,641 | 7.4% | 1.3% |<br />
-| Thu | 7,492 | 7.8% | 1.5% |<br />
-| Fri | 5,993 | 7.6% | 1.6% |<br />
-| Sat | 4,647 | 8.4% | 2.0% |<br />
-| Sun | 5,164 | 8.4% | 1.9% |</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Posts</th>
+<th>Reached 10+ points</th>
+<th>Reached 100+ points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mon</td>
+<td>6,988</td>
+<td>7.8%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>Tue</td>
+<td>8,359</td>
+<td>7.9%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>Wed</td>
+<td>7,641</td>
+<td>7.4%</td>
+<td>1.3%</td>
+</tr>
+<tr>
+<td>Thu</td>
+<td>7,492</td>
+<td>7.8%</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>Fri</td>
+<td>5,993</td>
+<td>7.6%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>Sat</td>
+<td>4,647</td>
+<td>8.4%</td>
+<td>2.0%</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td>5,164</td>
+<td>8.4%</td>
+<td>1.9%</td>
+</tr>
+</tbody>
+</table>
 <p><strong>By time of day (US Eastern time)</strong></p>
-<p>| Submitted | Posts | Reached 10+ points | Reached 100+ points |<br />
-| 00:00–03:00 | 2,998 | 6.3% | 1.2% |<br />
-| 03:00–06:00 | 4,203 | 5.3% | 1.1% |<br />
-| 06:00–09:00 | 7,156 | 6.6% | 1.3% |<br />
-| 09:00–12:00 | 11,172 | 8.3% | 1.7% |<br />
-| 12:00–15:00 | 8,300 | 9.0% | 2.2% |<br />
-| 15:00–18:00 | 5,946 | 8.4% | 1.6% |<br />
-| 18:00–21:00 | 3,639 | 9.8% | 2.0% |<br />
-| 21:00–24:00 | 2,870 | 7.6% | 1.1% |</p>
+<table>
+<thead>
+<tr>
+<th>Submitted</th>
+<th>Posts</th>
+<th>Reached 10+ points</th>
+<th>Reached 100+ points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00–03:00</td>
+<td>2,998</td>
+<td>6.3%</td>
+<td>1.2%</td>
+</tr>
+<tr>
+<td>03:00–06:00</td>
+<td>4,203</td>
+<td>5.3%</td>
+<td>1.1%</td>
+</tr>
+<tr>
+<td>06:00–09:00</td>
+<td>7,156</td>
+<td>6.6%</td>
+<td>1.3%</td>
+</tr>
+<tr>
+<td>09:00–12:00</td>
+<td>11,172</td>
+<td>8.3%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>12:00–15:00</td>
+<td>8,300</td>
+<td>9.0%</td>
+<td>2.2%</td>
+</tr>
+<tr>
+<td>15:00–18:00</td>
+<td>5,946</td>
+<td>8.4%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>18:00–21:00</td>
+<td>3,639</td>
+<td>9.8%</td>
+<td>2.0%</td>
+</tr>
+<tr>
+<td>21:00–24:00</td>
+<td>2,870</td>
+<td>7.6%</td>
+<td>1.1%</td>
+</tr>
+</tbody>
+</table>
 <p>The busiest slot, 09:00–12:00 ET, gets about a quarter of all Show HN posts but is not the best slot. Weekends and afternoons have fewer competing posts and did slightly better. Late night ET (03:00–06:00) was the weakest.</p>
 <p>What to do: post on a day and hour when you can answer comments for the next four to six hours. From China, 12:00–15:00 ET is 01:00–04:00 Beijing time in winter, so 09:00–12:00 ET (22:00–01:00 Beijing time in winter) is a reasonable compromise.</p>
 <h3>Which titles did better</h3>
-<p>| Title or link feature | Posts | Reached 10+ points | Reached 100+ points |<br />
-| Says “open source” | 2,444 | 10.7% | 2.4% |<br />
-| Doesn’t | 43,840 | 7.7% | 1.6% |<br />
-| 50 characters or fewer | 7,766 | 8.9% | 2.1% |<br />
-| More than 70 characters | 19,301 | 7.4% | 1.5% |<br />
-| Says “I built / made / wrote / created” | 2,243 | 9.5% | 2.2% |<br />
-| Mentions AI, LLM, GPT, agent, Claude or MCP | 14,487 | 6.4% | 1.0% |<br />
-| Doesn’t | 31,797 | 8.5% | 1.9% |<br />
-| Links to github.com | 16,724 | 8.6% | 1.7% |<br />
-| Links to another site | 27,369 | 7.5% | 1.6% |<br />
-| Text only, no link | 2,191 | 5.8% | 1.0% |</p>
+<table>
+<thead>
+<tr>
+<th>Title or link feature</th>
+<th>Posts</th>
+<th>Reached 10+ points</th>
+<th>Reached 100+ points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Says “open source”</td>
+<td>2,444</td>
+<td>10.7%</td>
+<td>2.4%</td>
+</tr>
+<tr>
+<td>Doesn’t</td>
+<td>43,840</td>
+<td>7.7%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>50 characters or fewer</td>
+<td>7,766</td>
+<td>8.9%</td>
+<td>2.1%</td>
+</tr>
+<tr>
+<td>More than 70 characters</td>
+<td>19,301</td>
+<td>7.4%</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>Says “I built / made / wrote / created”</td>
+<td>2,243</td>
+<td>9.5%</td>
+<td>2.2%</td>
+</tr>
+<tr>
+<td>Mentions AI, LLM, GPT, agent, Claude or MCP</td>
+<td>14,487</td>
+<td>6.4%</td>
+<td>1.0%</td>
+</tr>
+<tr>
+<td>Doesn’t</td>
+<td>31,797</td>
+<td>8.5%</td>
+<td>1.9%</td>
+</tr>
+<tr>
+<td>Links to github.com</td>
+<td>16,724</td>
+<td>8.6%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>Links to another site</td>
+<td>27,369</td>
+<td>7.5%</td>
+<td>1.6%</td>
+</tr>
+<tr>
+<td>Text only, no link</td>
+<td>2,191</td>
+<td>5.8%</td>
+<td>1.0%</td>
+</tr>
+</tbody>
+</table>
 <p>Three things stand out:</p>
 <ul>
 <li><strong>AI titles are crowded.</strong> Almost a third of 2026 Show HN titles mention AI, agents or LLMs, and they were about half as likely to reach 100 points. If AI is an implementation detail, lead with what the product does.</li>
@@ -311,7 +735,7 @@
 <p>Browse all skills at <strong>tools.gingiris.com/skills/</strong>.</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/07/how-to-launch-on-hacker-news-show-hn-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s17-the-growth-tactics-that-defined-2026.html"><span>The growth tactics that defined 2026</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s8-developer-community-directory-where-to-find-your-first-1000-users.html">← 100+ Developer Communities: Find Your First 1,000 Users (2026)</a><a href="s23-2026-04-07__published-1000002924-01__url.html" style="text-align:right">粗野主义设计风格：一些微网站url的案例 →</a></div>
 </div></div>
 <div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>

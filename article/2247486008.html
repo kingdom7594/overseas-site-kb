@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>记录一次Reddit 广告投放 · 网站出海知识库</title>
 <meta name="description" content="最近有和群友交流，群友和我投稿分享了他的一次reddit 广告投放经历，刚好我后续也打算试试，群友说他的这个经历也可以分享给大家，希望对大家有一点的帮助。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -72,30 +72,124 @@
 <p>这部分基本可以按官方文档和 AI Agent 辅助完成，技术难度不算高。只是里面的事件设计可能需要好好想想。</p>
 <h3>投放数据</h3>
 <p>整体数据：</p>
-<p>| 指标 | 数据 |<br />
-| 花费 | $42.57 |<br />
-| 展示 | 15,302 |<br />
-| 点击 | 165 |<br />
-| eCPM | $2.78 |<br />
-| CPC | $0.26 |<br />
-| CTR | 1.078% |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>花费</td>
+<td>$42.57</td>
+</tr>
+<tr>
+<td>展示</td>
+<td>15,302</td>
+</tr>
+<tr>
+<td>点击</td>
+<td>165</td>
+</tr>
+<tr>
+<td>eCPM</td>
+<td>$2.78</td>
+</tr>
+<tr>
+<td>CPC</td>
+<td>$0.26</td>
+</tr>
+<tr>
+<td>CTR</td>
+<td>1.078%</td>
+</tr>
+</tbody>
+</table>
 <p>拆成 3 个 Campaign：</p>
-<p>| Campaign | 展示 | 点击 | CPC | CTR | 花费 |<br />
-| Campaign 1 | 2,450 | 40 | $0.20 | 1.633% | $8.14 |<br />
-| Campaign 2 | 9,333 | 95 | $0.24 | 1.018% | $23.24 |<br />
-| Campaign 3 | 3,519 | 30 | $0.37 | 0.853% | $11.19 |<br />
-| 总计 | 15,302 | 165 | $0.26 | 1.078% | $42.57 |</p>
+<table>
+<thead>
+<tr>
+<th>Campaign</th>
+<th>展示</th>
+<th>点击</th>
+<th>CPC</th>
+<th>CTR</th>
+<th>花费</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Campaign 1</td>
+<td>2,450</td>
+<td>40</td>
+<td>$0.20</td>
+<td>1.633%</td>
+<td>$8.14</td>
+</tr>
+<tr>
+<td>Campaign 2</td>
+<td>9,333</td>
+<td>95</td>
+<td>$0.24</td>
+<td>1.018%</td>
+<td>$23.24</td>
+</tr>
+<tr>
+<td>Campaign 3</td>
+<td>3,519</td>
+<td>30</td>
+<td>$0.37</td>
+<td>0.853%</td>
+<td>$11.19</td>
+</tr>
+<tr>
+<td>总计</td>
+<td>15,302</td>
+<td>165</td>
+<td>$0.26</td>
+<td>1.078%</td>
+<td>$42.57</td>
+</tr>
+</tbody>
+</table>
 <p>从广告层面看，$0.26 的CPC 对早期冷启动测试来说不贵。CTR 也说明素材不是完全没人感兴趣。</p>
 <p>但最后结果是： 有 1 个用户走到付款页，最终 0 付费。所以这次测试的核心问题不是点击成本，而是转化意图。</p>
 <h3>最大的发现：目标人群匹配，不等于付费意愿匹配</h3>
 <p>这是这次测试最重要的结论。一开始以为：r/UnsentLetters 这种社区里的人，天然会适合 apology / unsent message 产品。</p>
 <p>但实际投完后，发现这个判断太粗了。不同 subreddit 的用户心理状态不一样。</p>
 <p>比如：</p>
-<p>| 社区 | 用户状态 | 可能需求 |<br />
-| breakups | 分手后情绪释放 | 安慰、复盘、走出来 |<br />
-| relationship_advice | 寻求建议 | 判断、行动建议 |<br />
-| UnsentLetters | 写给自己看的信 | 自我疗愈、情绪表达 |<br />
-| unsenttext | 没发出的消息 | 共鸣、宣泄、替代发送 |</p>
+<table>
+<thead>
+<tr>
+<th>社区</th>
+<th>用户状态</th>
+<th>可能需求</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>breakups</td>
+<td>分手后情绪释放</td>
+<td>安慰、复盘、走出来</td>
+</tr>
+<tr>
+<td>relationship_advice</td>
+<td>寻求建议</td>
+<td>判断、行动建议</td>
+</tr>
+<tr>
+<td>UnsentLetters</td>
+<td>写给自己看的信</td>
+<td>自我疗愈、情绪表达</td>
+</tr>
+<tr>
+<td>unsenttext</td>
+<td>没发出的消息</td>
+<td>共鸣、宣泄、替代发送</td>
+</tr>
+</tbody>
+</table>
 <p>问题就在这里： UnsentLetters 的人不一定真的想发送那封信。很多时候，他们只是想把情绪写出来，留在那里。</p>
 <p>而我的产品当时更接近：帮你生成并发送一个 apology / message。</p>
 <p>这中间差了一层心理距离。他们感兴趣、会点、可能也会看。但他们未必准备好真的行动，更未必准备好付费。</p>
@@ -109,7 +203,7 @@
 <p>&gt; 目标人群匹配度高，不代表付费意愿高。 社区文化匹配，不代表产品动作匹配。 点击是兴趣，付款才是意图。 投流的最大的作用，是直接面向真实用户，真实的市场反应，也是最直接的产品验证。</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="http://mp.weixin.qq.com/s?__biz=MzkzNzYzNzE3Mg==&amp;mid=2247486008&amp;idx=1&amp;sn=5a9c02c9c0f1b72c7cde36d913dda888&amp;chksm=c28d2e63f5faa77567aab2a2680c8c9f383e52ddcfcda14863be2d8232c4650af18901f65a9b#rd" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html"><span>手游 offer 月入 40 万美元，背后的 TikTok 广告系统</span><time>2026-12-30</time></a><a class="rel" href="s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html"><span>投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单</span><time>2026-12-30</time></a><a class="rel" href="s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html"><span>6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆</span><time>2026-12-30</time></a><a class="rel" href="s23-6m-views-in-30-days-for-a-brand-new-app-full-breakdown.html"><span>全新应用 30 天获得 600 万观看（完整拆解）</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s17-the-growth-tactics-that-defined-2026.html"><span>The growth tactics that defined 2026</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html"><span>手游 offer 月入 40 万美元，背后的 TikTok 广告系统</span><time>2026-12-30</time></a><a class="rel" href="s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html"><span>投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单</span><time>2026-12-30</time></a><a class="rel" href="s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html"><span>6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s23-how-to-earn-with-claude-ai-platforms-100-5-000-mo.html">← 如何用 Claude AI + 平台从 100 美元做到月入 5000 美元</a><a href="s23-ai-skills-now-pay-62-more-most-people-can-t-name-one.html" style="text-align:right">AI 技能如今薪资高出 62%，但大多数人一个都说不出来 →</a></div>
 </div></div>
 <div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>

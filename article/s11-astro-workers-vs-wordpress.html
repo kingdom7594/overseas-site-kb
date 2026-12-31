@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>不用 WordPress 的代价：一个博客自建了哪些东西 · 网站出海知识库</title>
 <meta name="description" content="这个博客用 Astro 生成静态页面，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，内容是 Git 仓库里的 Markdown。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -28,12 +28,42 @@
 <p>代码只在 <code>wrangler.toml</code> 的 <code>run_worker_first</code> 列出的路径上运行，截至 2026-11-20 共 33 条。除去改名跳转和下线路径，真正承载功能的是 <code>/api/*</code>、<code>/cms-api/*</code>、<code>/cms-auth/*</code>、<code>/console/*</code>、<code>/media/*</code>、<code>/x402/*</code> 这几组。其余路径上，就算 Worker 代码写错了，也碰不到静态页面。</p>
 <h3>为此自建的东西</h3>
 <p>WordPress 核心自带、或者装个插件就有的功能，这里每一样都要自己接。下表左边一列只写官方文档里核对过的内容。</p>
-<p>| 功能 | WordPress | 本站 |<br />
-| 后台编辑 | 核心自带后台 | /admin/ 自研 CMS：Cloudflare Access 校验身份，GitHub App 开分支、提 PR；合并、部署、撤稿都在 CMS 之外 |<br />
-| 评论 | 核心自带评论和审核，防垃圾评论建议装 Akismet 等插件 | 嵌入 Giscus，读者要有 GitHub 账号；第一方评论的方案已经定了，还没实施 |<br />
-| 定时发布 | 文章状态 future ，核心自带 | 只有快讯（WIRE）有定时发布；普通文章写了未来日期就保持草稿 |<br />
-| 站点地图 | 5.5 起默认输出 /wp-sitemap.xml | 构建时由 @astrojs/sitemap 生成 |<br />
-| 双语 | 官方文档说不开箱支持，需要社区插件 | 路由层分 /zh/ 、 /en/ ，同一篇文章的两个语言版本共用一个 contentId ，译文有翻译状态字段，未审的机翻不能发布 |</p>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>WordPress</th>
+<th>本站</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>后台编辑</td>
+<td>核心自带后台</td>
+<td>/admin/ 自研 CMS：Cloudflare Access 校验身份，GitHub App 开分支、提 PR；合并、部署、撤稿都在 CMS 之外</td>
+</tr>
+<tr>
+<td>评论</td>
+<td>核心自带评论和审核，防垃圾评论建议装 Akismet 等插件</td>
+<td>嵌入 Giscus，读者要有 GitHub 账号；第一方评论的方案已经定了，还没实施</td>
+</tr>
+<tr>
+<td>定时发布</td>
+<td>文章状态 future ，核心自带</td>
+<td>只有快讯（WIRE）有定时发布；普通文章写了未来日期就保持草稿</td>
+</tr>
+<tr>
+<td>站点地图</td>
+<td>5.5 起默认输出 /wp-sitemap.xml</td>
+<td>构建时由 @astrojs/sitemap 生成</td>
+</tr>
+<tr>
+<td>双语</td>
+<td>官方文档说不开箱支持，需要社区插件</td>
+<td>路由层分 /zh/ 、 /en/ ，同一篇文章的两个语言版本共用一个 contentId ，译文有翻译状态字段，未审的机翻不能发布</td>
+</tr>
+</tbody>
+</table>
 <p>下面这些在 WordPress 里通常靠插件，本文没有逐个核对具体插件，只列本站的做法：</p>
 <ul>
 <li>访客统计、点赞和投票：<code>/api/stats</code> 等四个公开接口，数据存在 Cloudflare KV。同一访客的重复计数用加盐的每日访客哈希去重，盐 25 小时后自动过期，计数键不用裸 IP 的哈希。没有 KV 绑定时接口返回 501，额度用完时降级，不返回 500。</li>

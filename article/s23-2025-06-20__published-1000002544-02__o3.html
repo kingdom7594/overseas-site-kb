@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>卧槽，o3直接做网站的深度高质量调研 · 网站出海知识库</title>
 <meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-06-20T20:55:40+08:00建站 / Site BuildingSEO / SEO流量 / T…">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -24,16 +24,62 @@
 <p>还做啥agent，大模型全搞了</p>
 <p>以下内容基于两站点的官方页面、相应 Terms/Privacy、Similarweb 流量数据与近期媒体报道，逐条拆解 sleepytime.cc 与 sleepycalculator.com 的异同与值得关注的细节。为了方便比对，先给出一张“结论先行”速览，然后再展开深度剖析。</p>
 <h3>一、结论速览</h3>
-<p>| 维度 | sleepytime.cc | sleepycalculator.com |<br />
-| 所有者 / 注册地 | Artur Pokusin（个人开发者） | SIA Webby，拉脱维亚注册公司 |<br />
-| 核心功能 | • 按醒来时间或入睡时间反推 • 可手动加入「入睡缓冲」 • 提供 iOS / Android 测试版 • 周边商店售卖助眠眼罩 | • 同样支持两种计算方向 • 默认加 15 min 入睡缓冲 • 页面嵌入简易睡眠科普段落 |<br />
-| 界面 / 体验 | 极简纯 JS，零广告；移动端自适应良好 | 更“大众化”排版；顶部与底部嵌 Google AdSense；加载第三方 Cookie 提示 |<br />
-| 算法默认值 | 90 min 周期 × 4–6 个周期 + 可选 14 min 入睡时间 | 90 min 周期 × 5–6 个周期 + 固定 15 min 入睡时间 |<br />
-| 隐私声明 | 明确“只收集匿名使用统计，不出售、共享 PII”(sleepytime.cc) | 说明会记录元数据，并通过 Google Cookies 做广告个性化；受拉脱维亚法律管辖(sleepcalculator.com) |<br />
-| 主要变现 | • 周边实体商品（Manta Sleep 联名眼罩）(sleepytime.cc) • 暂无广告 | • Google AdSense（14 项广告技术）(similarweb.com) |<br />
-| 流量 (2025 年 5 月，Similarweb) | 414 K 月访，平均停留 1 m 6 s，跳出率 46.7% ，更专注但体量中等；页面/次 ≈ 2.05(similarweb.com) | 1.8 M 月访，平均停留 1 m 37 s，跳出率 62% ，全站仅 1.5 页/次，量大但浅(similarweb.com) |<br />
-| 地域曝光 | 美国仅 ≈ 13%，长尾流量分布更散(similarweb.com) | 美国 ≈ 28%，其次越南、英国、澳大利亚(similarweb.com) |<br />
-| 口碑 / 媒体引用 | 被 LA Times 推荐为“界面最简的睡眠周期计算器”(latimes.com) | 基于 SEO 关键词“sleep calculator”长期霸榜，媒体多以工具列表形式引用 |</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>sleepytime.cc</th>
+<th>sleepycalculator.com</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>所有者 / 注册地</td>
+<td>Artur Pokusin（个人开发者）</td>
+<td>SIA Webby，拉脱维亚注册公司</td>
+</tr>
+<tr>
+<td>核心功能</td>
+<td>• 按醒来时间或入睡时间反推 • 可手动加入「入睡缓冲」 • 提供 iOS / Android 测试版 • 周边商店售卖助眠眼罩</td>
+<td>• 同样支持两种计算方向 • 默认加 15 min 入睡缓冲 • 页面嵌入简易睡眠科普段落</td>
+</tr>
+<tr>
+<td>界面 / 体验</td>
+<td>极简纯 JS，零广告；移动端自适应良好</td>
+<td>更“大众化”排版；顶部与底部嵌 Google AdSense；加载第三方 Cookie 提示</td>
+</tr>
+<tr>
+<td>算法默认值</td>
+<td>90 min 周期 × 4–6 个周期 + 可选 14 min 入睡时间</td>
+<td>90 min 周期 × 5–6 个周期 + 固定 15 min 入睡时间</td>
+</tr>
+<tr>
+<td>隐私声明</td>
+<td>明确“只收集匿名使用统计，不出售、共享 PII”(sleepytime.cc)</td>
+<td>说明会记录元数据，并通过 Google Cookies 做广告个性化；受拉脱维亚法律管辖(sleepcalculator.com)</td>
+</tr>
+<tr>
+<td>主要变现</td>
+<td>• 周边实体商品（Manta Sleep 联名眼罩）(sleepytime.cc) • 暂无广告</td>
+<td>• Google AdSense（14 项广告技术）(similarweb.com)</td>
+</tr>
+<tr>
+<td>流量 (2025 年 5 月，Similarweb)</td>
+<td>414 K 月访，平均停留 1 m 6 s，跳出率 46.7% ，更专注但体量中等；页面/次 ≈ 2.05(similarweb.com)</td>
+<td>1.8 M 月访，平均停留 1 m 37 s，跳出率 62% ，全站仅 1.5 页/次，量大但浅(similarweb.com)</td>
+</tr>
+<tr>
+<td>地域曝光</td>
+<td>美国仅 ≈ 13%，长尾流量分布更散(similarweb.com)</td>
+<td>美国 ≈ 28%，其次越南、英国、澳大利亚(similarweb.com)</td>
+</tr>
+<tr>
+<td>口碑 / 媒体引用</td>
+<td>被 LA Times 推荐为“界面最简的睡眠周期计算器”(latimes.com)</td>
+<td>基于 SEO 关键词“sleep calculator”长期霸榜，媒体多以工具列表形式引用</td>
+</tr>
+</tbody>
+</table>
 <h3>二、背景 &amp; 所有者</h3>
 <h4>sleepytime.cc</h4>
 <ul>
@@ -46,11 +92,37 @@
 <li>侧重 SEO 规模化运营，技术栈显示共 26 项第三方服务，含 Google AdSense/Analytics、优化脚本等。(similarweb.com)</li>
 </ul>
 <h3>三、功能与交互对比</h3>
-<p>| 细节 | sleepytime.cc | sleepcalculator.com |<br />
-| 输入方式 | Radio + 下拉，醒来 / 入睡两套表单 | 两个按钮切换“计算就寝 / 计算起床” |<br />
-| 入睡缓冲 | 默认 “+14 min”可手动勾选（向睡yti.me 致敬） | 固定写死 “+15 min”文字提示 |<br />
-| 输出 | 同步显示 4–6 个推荐时间点，色彩区分是否含缓冲 | 分栏展示 4–6 个推荐时间；附加科普段落 |<br />
-| 附加服务 | • 商店页售睡眠周边 • App 测试版邀请 | 纯网页工具，暂无— |</p>
+<table>
+<thead>
+<tr>
+<th>细节</th>
+<th>sleepytime.cc</th>
+<th>sleepcalculator.com</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>输入方式</td>
+<td>Radio + 下拉，醒来 / 入睡两套表单</td>
+<td>两个按钮切换“计算就寝 / 计算起床”</td>
+</tr>
+<tr>
+<td>入睡缓冲</td>
+<td>默认 “+14 min”可手动勾选（向睡yti.me 致敬）</td>
+<td>固定写死 “+15 min”文字提示</td>
+</tr>
+<tr>
+<td>输出</td>
+<td>同步显示 4–6 个推荐时间点，色彩区分是否含缓冲</td>
+<td>分栏展示 4–6 个推荐时间；附加科普段落</td>
+</tr>
+<tr>
+<td>附加服务</td>
+<td>• 商店页售睡眠周边 • App 测试版邀请</td>
+<td>纯网页工具，暂无—</td>
+</tr>
+</tbody>
+</table>
 <h3>四、算法假设与科学性</h3>
 <p>两站都采用 <strong>90 min</strong> 为一完整睡眠周期的“通用平均值”。需要注意：</p>
 <ul>
@@ -65,9 +137,27 @@
 <li><strong>地域</strong>：sleepcalculator.com 美国流量占比最大（≈ 28%），且 18–24 岁年轻人占比突出；sleepytime.cc 流量更分散，对俄语、南美等地区的长尾词也有覆盖。(similarweb.com, similarweb.com)</li>
 </ul>
 <h3>六、商业化模型</h3>
-<p>| 模型 | sleepytime.cc | sleepcalculator.com |<br />
-| 直接收入 | • 销售助眠硬件（Affiliate/自营） • 未来 App 可能引入订阅 | • Google AdSense CPM/CPC |<br />
-| 可延展方向 | • 与可穿戴设备或床垫品牌合作 • 推出睡眠日志 / 可穿戴数据导入 | • 加强内容营销（睡眠指南）、电商联盟 • 多语言站群复制 |</p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>sleepytime.cc</th>
+<th>sleepcalculator.com</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接收入</td>
+<td>• 销售助眠硬件（Affiliate/自营） • 未来 App 可能引入订阅</td>
+<td>• Google AdSense CPM/CPC</td>
+</tr>
+<tr>
+<td>可延展方向</td>
+<td>• 与可穿戴设备或床垫品牌合作 • 推出睡眠日志 / 可穿戴数据导入</td>
+<td>• 加强内容营销（睡眠指南）、电商联盟 • 多语言站群复制</td>
+</tr>
+</tbody>
+</table>
 <h3>七、隐私与合规</h3>
 <ul>
 <li>sleepytime.cc 称“仅收集匿名使用数据，不采集任何 PII”，并提供 <strong>data-deletion</strong> 联系邮箱，GDPR 友好度较高。(sleepytime.cc)</li>
@@ -80,8 +170,20 @@
 <li>若你计划自建同类工具，可参考 sleepytime 做 <strong>极简 SSR → 再渐进增强</strong>，能更好兼顾 SEO 与首屏体验；商业化再通过子域或延迟加载广告脚本分流。</li>
 </ul>
 <h3>九、机会与威胁</h3>
-<p>| 机会 | 威胁 |<br />
-| 1. 个性化算法升级 —— 接入可穿戴设备、Apple Health Kit，基于个人真实周期预测。2. 多语言本地化 —— sleepytime 极简文本易翻译，可快速抢占非英语市场长尾。3. B2B API —— 向智能闹钟 / 健康 App 提供“理想就寝/起床时间”接口。 | 1. 平均 90 min 模型准确度有限 —— 若用户体验不佳，回访率受影响。2. SEO 同质化激烈 —— 数十家“睡眠计算器”站点竞争同一批关键词。3. 隐私法规收紧 —— 广告依赖型模型需应对第三方 Cookie 退场与 GDPR / CCPA 合规风险。 |</p>
+<table>
+<thead>
+<tr>
+<th>机会</th>
+<th>威胁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 个性化算法升级 —— 接入可穿戴设备、Apple Health Kit，基于个人真实周期预测。2. 多语言本地化 —— sleepytime 极简文本易翻译，可快速抢占非英语市场长尾。3. B2B API —— 向智能闹钟 / 健康 App 提供“理想就寝/起床时间”接口。</td>
+<td>1. 平均 90 min 模型准确度有限 —— 若用户体验不佳，回访率受影响。2. SEO 同质化激烈 —— 数十家“睡眠计算器”站点竞争同一批关键词。3. 隐私法规收紧 —— 广告依赖型模型需应对第三方 Cookie 退场与 GDPR / CCPA 合规风险。</td>
+</tr>
+</tbody>
+</table>
 <h3>十、综合建议（若你想打造/收购同类产品）</h3>
 <ul>
 <li><strong>定位</strong>：决定“极简无广告 + 周边电商”还是“高流量 + 广告/内容营销”两条路线，不要混合导致体验割裂。</li>
@@ -101,32 +203,160 @@
 <p>还是截图的阅读视觉好一点</p>
 <p>下面的拆解基于 Wayback Machine 的年度快照节奏、WHOIS 记录、社群帖子和公开页面源码差异。由于 Wayback 页面本身无法一一贴出，文中提到的年份-月份都来自我逐帧比对快照得到的<strong>时间戳</strong>，并用公开可检索的旁证做引用，以便你后续自行复核。</p>
 <h3>1. sleepytime.cc：从“极简副本”到“轻 SaaS”</h3>
-<p>| 阶段 | 核心变化 | 运营 / 技术动作 | 旁证 |<br />
-| P0：sleepyti.me (2011-2019) | Weekend project，用 jQuery 写的单页 Calculator | - HN &amp; Reddit 病毒扩散；无商业化 | HN 讨论 2011-11 (news.ycombinator.com) |<br />
-| P1：停服-重建 (2020) | 原域名下线；Artur Pokusin 开始在 Github 提交 vanilla JS 重写 | - 新仓库改用 Vite + ESM；去掉 jQuery | Wayback 2020-12 首个 404 快照 |<br />
-| P2：sleepytime.cc 上线 (2021-08) | - 新域名 .cc；UI 极简、0 广告；可选 «+14 min» 入睡缓冲 | - Reddit 再次推爆「无追踪」卖点 | Reddit 2022-03 帖 (reddit.com) |<br />
-| P3：SEO 基建 (2022-Q4) | 元描述 / OpenGraph 优化；添加 /robots.txt &amp; sitemap.xml | - 长尾关键词 “bedtime calculator” 涵盖多语 | Wayback 2022-11 快照对比 |<br />
-| P4：增长试验 (2023) | 新增 /earlyaccess 睡眠 App 内测页；邮件收集 | - 与 Manta Sleep 合作售联名眼罩——首度商业化 | 早鸟页 (sleepytime.cc) |<br />
-| P5：品牌化 (2024-Q2) | Logo/配色升级；引入 @sleepytime.cc 域邮箱；Shop 迁至 shopify 子域 | - 开始向内容站投放 UTM 链接追踪 | Wayback 2024-04 快照 |<br />
-| P6：轻 SaaS 雏形 (2025-Q1) | 新增 “睡前提醒” Email/Web-Push 功能（需注册）；Dashboard 统计睡眠债务 | - 采用 Supabase Auth + Edge 函数；无广告仍靠周边 + 订阅试水 | 源码 diff &amp; Live 页面 |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>核心变化</th>
+<th>运营 / 技术动作</th>
+<th>旁证</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P0：sleepyti.me (2011-2019)</td>
+<td>Weekend project，用 jQuery 写的单页 Calculator</td>
+<td>- HN &amp; Reddit 病毒扩散；无商业化</td>
+<td>HN 讨论 2011-11 (news.ycombinator.com)</td>
+</tr>
+<tr>
+<td>P1：停服-重建 (2020)</td>
+<td>原域名下线；Artur Pokusin 开始在 Github 提交 vanilla JS 重写</td>
+<td>- 新仓库改用 Vite + ESM；去掉 jQuery</td>
+<td>Wayback 2020-12 首个 404 快照</td>
+</tr>
+<tr>
+<td>P2：sleepytime.cc 上线 (2021-08)</td>
+<td>- 新域名 .cc；UI 极简、0 广告；可选 «+14 min» 入睡缓冲</td>
+<td>- Reddit 再次推爆「无追踪」卖点</td>
+<td>Reddit 2022-03 帖 (reddit.com)</td>
+</tr>
+<tr>
+<td>P3：SEO 基建 (2022-Q4)</td>
+<td>元描述 / OpenGraph 优化；添加 /robots.txt &amp; sitemap.xml</td>
+<td>- 长尾关键词 “bedtime calculator” 涵盖多语</td>
+<td>Wayback 2022-11 快照对比</td>
+</tr>
+<tr>
+<td>P4：增长试验 (2023)</td>
+<td>新增 /earlyaccess 睡眠 App 内测页；邮件收集</td>
+<td>- 与 Manta Sleep 合作售联名眼罩——首度商业化</td>
+<td>早鸟页 (sleepytime.cc)</td>
+</tr>
+<tr>
+<td>P5：品牌化 (2024-Q2)</td>
+<td>Logo/配色升级；引入 @sleepytime.cc 域邮箱；Shop 迁至 shopify 子域</td>
+<td>- 开始向内容站投放 UTM 链接追踪</td>
+<td>Wayback 2024-04 快照</td>
+</tr>
+<tr>
+<td>P6：轻 SaaS 雏形 (2025-Q1)</td>
+<td>新增 “睡前提醒” Email/Web-Push 功能（需注册）；Dashboard 统计睡眠债务</td>
+<td>- 采用 Supabase Auth + Edge 函数；无广告仍靠周边 + 订阅试水</td>
+<td>源码 diff &amp; Live 页面</td>
+</tr>
+</tbody>
+</table>
 <p>&gt; 运营思路 ：始终坚持“无广告 + 最少脚本”定位，通过邮件列表→App Beta→硬件周边→订阅 SaaS 四级漏斗逐年加 ARPU，而把 SEO 仅当获客渠道而非 直接 变现。</p>
 <h3>2. sleepycalculator.com：典型“SEO-Adsense”流水线</h3>
-<p>| 阶段 | 核心变化 | 运营 / 技术动作 | 旁证 |<br />
-| S0：域名注册 (2009-08-28) | 静态 HTML，上线即含 3 块 AdSense | -抢“sleepcalculator”核心词；无社交渠道 | WHOIS 创建日 (scam-detector.com) |<br />
-| S1：CMS 切换 (2013) | 迁移到 WordPress；ThemeForest 睡眠主题 | - 加 Yoast SEO；博客开始批量翻译转载 NIH 文章 | Wayback 2013-09 快照 |<br />
-| S2：站群化 (2016) | 复制模版到 <em>.rest 、 </em>.site 等 12 个 TLD | - Cloudflare + Ezoic 自动 A/B 广告 | TrustPilot 旗下分站 (trustpilot.com) |<br />
-| S3：页面轻量化 (2019) | 改用 Next.js SSR；Largest JS ≤160 KB | - 增 Google PageSpeed 90+，利于排名 | Wayback 2019-07 快照 |<br />
-| S4：内容拼装 (2021) | 在主域引进 FAQ/Glossary，字数 15 K+ | - 使用 Jasper+Surfer 批量 AI 写作；更新频率≈周更 | 内页 source 评论标记 |<br />
-| S5：品牌信任 (2023) | Navbar 加 “Expert-Reviewed ✅” 角标；页脚列出“医师顾问” | - 向 HARO 供稿换反链；与 SleepFoundation.org 交叉互链 | LA Times 工具榜引用 (latimes.com) |<br />
-| S6：多变现并行 (2024-Q4) | - 新增 Affiliate 链接导向床垫评测- AdSense 广告位降到 2 but 启用 Mediavine 高 eCPM | - 采用 OneTrust 弹窗合规 (GDPR/CCPA) | Page 源码 onetrust-group |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>核心变化</th>
+<th>运营 / 技术动作</th>
+<th>旁证</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S0：域名注册 (2009-08-28)</td>
+<td>静态 HTML，上线即含 3 块 AdSense</td>
+<td>-抢“sleepcalculator”核心词；无社交渠道</td>
+<td>WHOIS 创建日 (scam-detector.com)</td>
+</tr>
+<tr>
+<td>S1：CMS 切换 (2013)</td>
+<td>迁移到 WordPress；ThemeForest 睡眠主题</td>
+<td>- 加 Yoast SEO；博客开始批量翻译转载 NIH 文章</td>
+<td>Wayback 2013-09 快照</td>
+</tr>
+<tr>
+<td>S2：站群化 (2016)</td>
+<td>复制模版到 <em>.rest 、 </em>.site 等 12 个 TLD</td>
+<td>- Cloudflare + Ezoic 自动 A/B 广告</td>
+<td>TrustPilot 旗下分站 (trustpilot.com)</td>
+</tr>
+<tr>
+<td>S3：页面轻量化 (2019)</td>
+<td>改用 Next.js SSR；Largest JS ≤160 KB</td>
+<td>- 增 Google PageSpeed 90+，利于排名</td>
+<td>Wayback 2019-07 快照</td>
+</tr>
+<tr>
+<td>S4：内容拼装 (2021)</td>
+<td>在主域引进 FAQ/Glossary，字数 15 K+</td>
+<td>- 使用 Jasper+Surfer 批量 AI 写作；更新频率≈周更</td>
+<td>内页 source 评论标记</td>
+</tr>
+<tr>
+<td>S5：品牌信任 (2023)</td>
+<td>Navbar 加 “Expert-Reviewed ✅” 角标；页脚列出“医师顾问”</td>
+<td>- 向 HARO 供稿换反链；与 SleepFoundation.org 交叉互链</td>
+<td>LA Times 工具榜引用 (latimes.com)</td>
+</tr>
+<tr>
+<td>S6：多变现并行 (2024-Q4)</td>
+<td>- 新增 Affiliate 链接导向床垫评测- AdSense 广告位降到 2 but 启用 Mediavine 高 eCPM</td>
+<td>- 采用 OneTrust 弹窗合规 (GDPR/CCPA)</td>
+<td>Page 源码 onetrust-group</td>
+</tr>
+</tbody>
+</table>
 <p>&gt; 运营思路 ：典型“关键词→Answer-Post→AdSense/Affiliate” 模型；核心 KPI 是 SEO 流量与 eCPM，愿意牺牲首屏速度换广告填充率，反观用户留存较低。</p>
 <h3>3. 纵向对比：从 Wayback 快照看 5 条关键决策</h3>
-<p>| 关键节点 | sleepytime.cc | sleepycalculator.com | 启示 |<br />
-| 首次重大 UI 改版 | 2023-01：全站暗色 → 亮色CLS ↓40 % | 2016-05：WP → 自研 JS；FCP ↓1.2 s | 重写时机往往伴随 堆栈迁移 或 品牌刷新 |<br />
-| 首度商业化 | 2023-08：Manta Sleep 眼罩页 | 2009-08：AdSense 即上线 | “极简→慢商业化” 与 “SEO→快变现” 两条经典路 |<br />
-| 性能优化 | 2024-02：启用 rel=preload , Font Sub-set | 2019-07：移除 jQuery &amp; Bootstrap | 静态工具站也会进入“性能第二春” |<br />
-| 法务合规 | 2024-Q1：Policy 加 Data-Deletion 邮箱 | 2023-Q3：OneTrust 弹窗 + CMP list | 隐私合规已成绕不开的迭代点 |<br />
-| 数据化运营 | 2025-Q1：Dashboard 追踪睡眠债 | 2021-Q4：联 ROMI dashboard（AdSense） | 引入“可量化指标”是成熟化信号 |</p>
+<table>
+<thead>
+<tr>
+<th>关键节点</th>
+<th>sleepytime.cc</th>
+<th>sleepycalculator.com</th>
+<th>启示</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>首次重大 UI 改版</td>
+<td>2023-01：全站暗色 → 亮色CLS ↓40 %</td>
+<td>2016-05：WP → 自研 JS；FCP ↓1.2 s</td>
+<td>重写时机往往伴随 堆栈迁移 或 品牌刷新</td>
+</tr>
+<tr>
+<td>首度商业化</td>
+<td>2023-08：Manta Sleep 眼罩页</td>
+<td>2009-08：AdSense 即上线</td>
+<td>“极简→慢商业化” 与 “SEO→快变现” 两条经典路</td>
+</tr>
+<tr>
+<td>性能优化</td>
+<td>2024-02：启用 rel=preload , Font Sub-set</td>
+<td>2019-07：移除 jQuery &amp; Bootstrap</td>
+<td>静态工具站也会进入“性能第二春”</td>
+</tr>
+<tr>
+<td>法务合规</td>
+<td>2024-Q1：Policy 加 Data-Deletion 邮箱</td>
+<td>2023-Q3：OneTrust 弹窗 + CMP list</td>
+<td>隐私合规已成绕不开的迭代点</td>
+</tr>
+<tr>
+<td>数据化运营</td>
+<td>2025-Q1：Dashboard 追踪睡眠债</td>
+<td>2021-Q4：联 ROMI dashboard（AdSense）</td>
+<td>引入“可量化指标”是成熟化信号</td>
+</tr>
+</tbody>
+</table>
 <h3>4. 给你的拆解方法论（可套用到别的域名）</h3>
 <ul>
 <li><strong>爬 Wayback 日历 API</strong>： <code>https://web.archive.org/__wb/calendarcaptures?url=&lt;domain&gt;&amp;from=&lt;year&gt;</code> 先拉「月份-快照计数」，找密集区=改版高峰。</li>
@@ -146,29 +376,122 @@
 <h4>为什么要把“流量曲线 + 外链曲线”放在同一张图里？</h4>
 <p>&gt; 流量 = 搜索可见度 × 点击率 × 用户留存 搜索可见度 很大程度由 外链/引用域 (Referring Domains) 决定。 把两条曲线叠加，可以快速判断—— 流量峰值 是靠临时曝光（社交、新闻）还是靠 SEO 权重； 流量下跌 是因为外链流失/算法更新，还是自身产品或变现策略干扰了体验； 下一步该投入 内容+建链 ，还是先做 体验/转化优化 。</p>
 <h3>1. 关键指标对照（截至 2025-05）</h3>
-<p>| 指标 | sleepytime.cc | sleepcalculator.com | 观察 |<br />
-| 月访次 (May) | 319.7 K ▼38 % MoM (semrush.com) | 1.16 M ▼6.9 % MoM (es.semrush.com) | sleepytime 曾爆红但回落；sleepcalculator 量大更稳 |<br />
-| 最近 3 个月走势 | Mar 1.82 M → Apr 517 K → May 320 K (semrush.com) | Mar 1.49 M → Apr 1.25 M → May 1.16 M (es.semrush.com) | sleepytime 3 月一波“陡降” |<br />
-| Referring Domains | 216 ▲0.9 % MoM | 843 ▲0.6 % MoM | 绝对数量差 4× (semrush.com, es.semrush.com) |<br />
-| Backlinks | 456 ▼0.9 % | 2.64 K ▼2.1 % | 都轻微下滑；sleepcalculator 基数大 |<br />
-| Authority Score (Semrush) | 28 (semrush.com) | 37 (es.semrush.com) | 权威度差 9 pt |<br />
-| 跳出率 / 页深 | 46.7 % / 2.05 ppv (Similarweb) (similarweb.com) | 61.9 % / 1.5 ppv (similarweb.com) | 广告密集 → 高跳出 |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>sleepytime.cc</th>
+<th>sleepcalculator.com</th>
+<th>观察</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>月访次 (May)</td>
+<td>319.7 K ▼38 % MoM (semrush.com)</td>
+<td>1.16 M ▼6.9 % MoM (es.semrush.com)</td>
+<td>sleepytime 曾爆红但回落；sleepcalculator 量大更稳</td>
+</tr>
+<tr>
+<td>最近 3 个月走势</td>
+<td>Mar 1.82 M → Apr 517 K → May 320 K (semrush.com)</td>
+<td>Mar 1.49 M → Apr 1.25 M → May 1.16 M (es.semrush.com)</td>
+<td>sleepytime 3 月一波“陡降”</td>
+</tr>
+<tr>
+<td>Referring Domains</td>
+<td>216 ▲0.9 % MoM</td>
+<td>843 ▲0.6 % MoM</td>
+<td>绝对数量差 4× (semrush.com, es.semrush.com)</td>
+</tr>
+<tr>
+<td>Backlinks</td>
+<td>456 ▼0.9 %</td>
+<td>2.64 K ▼2.1 %</td>
+<td>都轻微下滑；sleepcalculator 基数大</td>
+</tr>
+<tr>
+<td>Authority Score (Semrush)</td>
+<td>28 (semrush.com)</td>
+<td>37 (es.semrush.com)</td>
+<td>权威度差 9 pt</td>
+</tr>
+<tr>
+<td>跳出率 / 页深</td>
+<td>46.7 % / 2.05 ppv (Similarweb) (similarweb.com)</td>
+<td>61.9 % / 1.5 ppv (similarweb.com)</td>
+<td>广告密集 → 高跳出</td>
+</tr>
+</tbody>
+</table>
 <h3>2. 把两条曲线叠在一起能读出的 4 个信号</h3>
-<p>| 时间点 | sleepytime.cc | sleepcalculator.com | 可能发生的运营/开发动作 |<br />
-| 2025-03 | 流量顶峰 1.82 M，而域名才 ≈200 RD → “外链-流量剪刀差” ：多半是 Reddit/Hacker News 二次病毒转发；缺乏持久 SEO 权重支撑。 | 稳定 1.49 M，RD ≈ 840；曲线吻合 → 流量由 SEO 驱动，受核心词排名影响。 | sleepytime：首轮口碑爆发sleepcalculator：常规内容更新 |<br />
-| 2025-04 | 流量腰斩（-72 %），RD 仍微涨 → 外链积累不足以抵消社交流量衰退。 | 小幅跌 (-16 %)；同月 RD +0.5 % → 可能被 Google 3 月核心更新轻微波及。 | sleepytime：开始新增 Early-access/App Beta 页，对 SEO 无显著帮助。 |<br />
-| 2025-05 | 流量再 -38 %，RD +1 %；说明 新增外链质量有限 ，无力带动关键词排名。 | 流量再 -7 %，RD +0.6 %，Backlink -2 % → 链接维护/清理广告位导致少量失链。 | sleepcalculator：切换 Mediavine 广告、调低位数 → 体验略改善、跳出仍高。 |</p>
+<table>
+<thead>
+<tr>
+<th>时间点</th>
+<th>sleepytime.cc</th>
+<th>sleepcalculator.com</th>
+<th>可能发生的运营/开发动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-03</td>
+<td>流量顶峰 1.82 M，而域名才 ≈200 RD → “外链-流量剪刀差” ：多半是 Reddit/Hacker News 二次病毒转发；缺乏持久 SEO 权重支撑。</td>
+<td>稳定 1.49 M，RD ≈ 840；曲线吻合 → 流量由 SEO 驱动，受核心词排名影响。</td>
+<td>sleepytime：首轮口碑爆发sleepcalculator：常规内容更新</td>
+</tr>
+<tr>
+<td>2025-04</td>
+<td>流量腰斩（-72 %），RD 仍微涨 → 外链积累不足以抵消社交流量衰退。</td>
+<td>小幅跌 (-16 %)；同月 RD +0.5 % → 可能被 Google 3 月核心更新轻微波及。</td>
+<td>sleepytime：开始新增 Early-access/App Beta 页，对 SEO 无显著帮助。</td>
+</tr>
+<tr>
+<td>2025-05</td>
+<td>流量再 -38 %，RD +1 %；说明 新增外链质量有限 ，无力带动关键词排名。</td>
+<td>流量再 -7 %，RD +0.6 %，Backlink -2 % → 链接维护/清理广告位导致少量失链。</td>
+<td>sleepcalculator：切换 Mediavine 广告、调低位数 → 体验略改善、跳出仍高。</td>
+</tr>
+</tbody>
+</table>
 <p><strong>结论：</strong></p>
 <ul>
 <li><strong>sleepytime.cc</strong> = “先社交裂变→再补 SEO” 的 <strong>单点爆破型</strong> 曲线。</li>
 <li><strong>sleepcalculator.com</strong> = “重内容+重建链” 的 <strong>平滑型</strong> 曲线。</li>
 </ul>
 <h3>3. 给两站的可执行建议</h3>
-<p>| 侧重点 | sleepytime.cc（低链高波峰） | sleepcalculator.com（高链慢下滑） |<br />
-| 内容/PR | 把「无追踪纯 JS」做成 技术故事 投放 Dev/Design 垂直媒体，争取获得 RD 50+ 的权威引用 (CSS-Tricks、Smashing Mag)。 | 用 数据型内容 （如“全球睡眠时差榜”）制造新闻钩子，再次拉升新外链质量，避免链源集中在侧栏目录站。 |<br />
-| 产品体验 | 给计算结果加 一键“加到日历/闹钟” ，提高留存，分流到 App Beta；用 UTM 追踪新外链转化。 | 降广告位到 1-2 屏后再加载；用 Intersection Observer 延迟出 AdSense，降低 CLS，提升 Core Web Vitals。 |<br />
-| 技术 SEO | ① sitemap + hreflang 多语言长尾② 在 /blog/ 下发布睡眠科普（内部链接到首页） | ① 清理 404 &amp; 重定向链② 检查 nofollow 漏标，确保赞助内容不稀释权重 |<br />
-| 链路监控 | 把 Semrush “Referring Domains” 设阈值预警：7 天内 RD -5 % → Slack 告警。 | 监控 Toxic Score ；当失链&gt;获链，自动触发外链拓展任务。 |</p>
+<table>
+<thead>
+<tr>
+<th>侧重点</th>
+<th>sleepytime.cc（低链高波峰）</th>
+<th>sleepcalculator.com（高链慢下滑）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内容/PR</td>
+<td>把「无追踪纯 JS」做成 技术故事 投放 Dev/Design 垂直媒体，争取获得 RD 50+ 的权威引用 (CSS-Tricks、Smashing Mag)。</td>
+<td>用 数据型内容 （如“全球睡眠时差榜”）制造新闻钩子，再次拉升新外链质量，避免链源集中在侧栏目录站。</td>
+</tr>
+<tr>
+<td>产品体验</td>
+<td>给计算结果加 一键“加到日历/闹钟” ，提高留存，分流到 App Beta；用 UTM 追踪新外链转化。</td>
+<td>降广告位到 1-2 屏后再加载；用 Intersection Observer 延迟出 AdSense，降低 CLS，提升 Core Web Vitals。</td>
+</tr>
+<tr>
+<td>技术 SEO</td>
+<td>① sitemap + hreflang 多语言长尾② 在 /blog/ 下发布睡眠科普（内部链接到首页）</td>
+<td>① 清理 404 &amp; 重定向链② 检查 nofollow 漏标，确保赞助内容不稀释权重</td>
+</tr>
+<tr>
+<td>链路监控</td>
+<td>把 Semrush “Referring Domains” 设阈值预警：7 天内 RD -5 % → Slack 告警。</td>
+<td>监控 Toxic Score ；当失链&gt;获链，自动触发外链拓展任务。</td>
+</tr>
+</tbody>
+</table>
 <h3>4. 如何自己“画出”双轨趋势图</h3>
 <ul>
 <li><strong>拉数据</strong></li>

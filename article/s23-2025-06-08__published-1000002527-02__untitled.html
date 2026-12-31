@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>有趣的故事学代码 · 网站出海知识库</title>
 <meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2025-06-08T15:32:33+08:00">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -96,13 +96,47 @@
 <li><strong>请求方法：</strong></li>
 </ul>
 <p><strong>总结与关键区别：</strong></p>
-<p>| 特性 | HTTP 301 (永久重定向) | HTTP 302 (临时重定向) / Found |<br />
-| 含义 | 资源永久移动 | 资源临时移动 |<br />
-| SEO权重传递 | 传递大部分或全部权重给新URL | 通常不传递权重，或传递很少 |<br />
-| 浏览器缓存 | 通常会缓存，下次直接访问新URL | 通常不缓存，或缓存时间短，每次仍请求旧URL |<br />
-| 搜索引擎索引 | 搜索引擎会用新URL替换旧URL索引 | 搜索引擎会保留旧URL索引，新URL可能也会被抓取 |<br />
-| 使用时机 | 永久性URL变更 | 临时性URL变更，旧URL未来可能恢复 |<br />
-| 对旧URL的态度 | 旧URL作废 | 旧URL依然有效，只是暂时不可用或指向别处 |</p>
+<table>
+<thead>
+<tr>
+<th>特性</th>
+<th>HTTP 301 (永久重定向)</th>
+<th>HTTP 302 (临时重定向) / Found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>含义</td>
+<td>资源永久移动</td>
+<td>资源临时移动</td>
+</tr>
+<tr>
+<td>SEO权重传递</td>
+<td>传递大部分或全部权重给新URL</td>
+<td>通常不传递权重，或传递很少</td>
+</tr>
+<tr>
+<td>浏览器缓存</td>
+<td>通常会缓存，下次直接访问新URL</td>
+<td>通常不缓存，或缓存时间短，每次仍请求旧URL</td>
+</tr>
+<tr>
+<td>搜索引擎索引</td>
+<td>搜索引擎会用新URL替换旧URL索引</td>
+<td>搜索引擎会保留旧URL索引，新URL可能也会被抓取</td>
+</tr>
+<tr>
+<td>使用时机</td>
+<td>永久性URL变更</td>
+<td>临时性URL变更，旧URL未来可能恢复</td>
+</tr>
+<tr>
+<td>对旧URL的态度</td>
+<td>旧URL作废</td>
+<td>旧URL依然有效，只是暂时不可用或指向别处</td>
+</tr>
+</tbody>
+</table>
 <p><strong>简单来说：</strong></p>
 <ul>
 <li>如果你想告诉所有人：“我们彻底搬家了，以后都去新地址找我！旧地址的信誉和名气都带到新家！” —— <strong>用301</strong>。</li>
@@ -133,13 +167,47 @@
 <li><strong>注意事项</strong>  ：</li>
 </ul>
 <p><strong>核心区别总结</strong></p>
-<p>| 特性 | 301 Moved Permanently (永久重定向) | 302 Found (临时重定向) / 307 Temporary Redirect |<br />
-| 目的 | 资源位置 永久 改变 | 资源位置 临时 改变 |<br />
-| SEO 权重 | 传递 到新 URL | 不传递 或很少传递到新 URL，保留在旧 URL |<br />
-| 浏览器缓存 | 响应可以被缓存，浏览器可能更新书签 | 默认不可缓存，浏览器不更新书签 |<br />
-| 搜索引擎索引 | 更新索引，用新 URL 替换旧 URL | 继续索引旧 URL，认为其未来会恢复 |<br />
-| 请求方法 | 某些情况下，重定向后的请求可能变为 GET | 302: 很多浏览器会变为 GET； 307: 不改变请求方法 |<br />
-| 适用场景 | 域名更换、URL 结构调整、HTTP 转 HTTPS | 网站维护、A/B 测试、临时活动页面 |</p>
+<table>
+<thead>
+<tr>
+<th>特性</th>
+<th>301 Moved Permanently (永久重定向)</th>
+<th>302 Found (临时重定向) / 307 Temporary Redirect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>目的</td>
+<td>资源位置 永久 改变</td>
+<td>资源位置 临时 改变</td>
+</tr>
+<tr>
+<td>SEO 权重</td>
+<td>传递 到新 URL</td>
+<td>不传递 或很少传递到新 URL，保留在旧 URL</td>
+</tr>
+<tr>
+<td>浏览器缓存</td>
+<td>响应可以被缓存，浏览器可能更新书签</td>
+<td>默认不可缓存，浏览器不更新书签</td>
+</tr>
+<tr>
+<td>搜索引擎索引</td>
+<td>更新索引，用新 URL 替换旧 URL</td>
+<td>继续索引旧 URL，认为其未来会恢复</td>
+</tr>
+<tr>
+<td>请求方法</td>
+<td>某些情况下，重定向后的请求可能变为 GET</td>
+<td>302: 很多浏览器会变为 GET； 307: 不改变请求方法</td>
+</tr>
+<tr>
+<td>适用场景</td>
+<td>域名更换、URL 结构调整、HTTP 转 HTTPS</td>
+<td>网站维护、A/B 测试、临时活动页面</td>
+</tr>
+</tbody>
+</table>
 <p>理解并正确使用 301 和 302 (以及相关的 303, 307, 308) 对于网站维护、用户体验和搜索引擎优化都至关重要。选择哪一个，取决于你希望浏览器和搜索引擎如何理解这次“搬家”的性质。</p>
 <p>哈哈，没问题！我们来给 Next.js 这位前端界的“网红小能手”编个有趣的故事，让你轻松 get 到它的知识点。</p>
 <p><strong>故事名字：《超级乐高城与全能建筑师 Next.js》</strong></p>

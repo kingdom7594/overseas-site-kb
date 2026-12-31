@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>【哥飞SEO教程】再聊 Canonical 标签，用好有好处，用错有坏处，需要小心用 · 网站出海知识库</title>
 <meta name="description" content="先说结论，Canonical 目的是为了解决重复网址问题，注意，哥飞说的是重复网址，而不是重复网页哦。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -95,8 +95,20 @@ https://gefei.vip/shequn/</p>
 <p>所以 Canonical 的正确用法就是用来指定每一个网页的规范化URL到底是哪个。</p>
 <p><strong>三、多语言时 Canonical 怎么写</strong></p>
 <p>假设你的网站有多种语言，如同时支持中文和英文，网址分别是：</p>
-<p>| 中文 | https://gefei.vip /shequn/ |<br />
-| 英文 | https://gefei.vip /en/shequn/ |</p>
+<table>
+<thead>
+<tr>
+<th>中文</th>
+<th>https://gefei.vip /shequn/</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>英文</td>
+<td>https://gefei.vip /en/shequn/</td>
+</tr>
+</tbody>
+</table>
 <p>这个时候就要注意了，在英文页面的 html 里， Canonical 就要这样写：</p>
 <pre><code>&lt;link rel=&quot;canonical&quot; href=&quot;https://gefei.vip/en/shequn/&quot;&gt;
 </code></pre>

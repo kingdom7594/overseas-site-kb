@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案 · 网站出海知识库</title>
 <meta name="description" content="我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -25,10 +25,32 @@
 <h3>为什么只装 GA4 不够</h3>
 <p>我一开始也以为埋点就是把 GA4 代码贴上去，然后看报表。真跑起来才发现，GA4 默认报表只能告诉你“来了多少人”，很难告诉你“这个人卡在了哪一步”，更对不上“这一单是谁、从哪来的”。</p>
 <p>所以我现在三层一起用：</p>
-<p>| 层 | 用什么 | 回答什么问题 |<br />
-| 第一层：第三方统计 | GA4、Clarity、Umami | 来了多少人、从哪来、在页面上怎么操作的 |<br />
-| 第二层：自己库里的业务事件 | 数据库里的一张事件表 | 每个用户走到了哪一步、在哪一步卡住了 |<br />
-| 第三层：首触归因 | 数据库里的一张归因表 | 这个注册、这笔付款，最开始是从哪个渠道来的 |</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>用什么</th>
+<th>回答什么问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一层：第三方统计</td>
+<td>GA4、Clarity、Umami</td>
+<td>来了多少人、从哪来、在页面上怎么操作的</td>
+</tr>
+<tr>
+<td>第二层：自己库里的业务事件</td>
+<td>数据库里的一张事件表</td>
+<td>每个用户走到了哪一步、在哪一步卡住了</td>
+</tr>
+<tr>
+<td>第三层：首触归因</td>
+<td>数据库里的一张归因表</td>
+<td>这个注册、这笔付款，最开始是从哪个渠道来的</td>
+</tr>
+</tbody>
+</table>
 <p>整套东西有一个总原则：<strong>服务端已经有的数据，就不要再埋点；浏览器只上报服务端看不到的事情。</strong></p>
 <p>注册、生成、发起结账、付款，业务表里本来就有记录，直接查表比埋点准得多。前端埋点会被广告拦截插件挡掉，网络不好也会丢，数据库里的订单不会丢。只有“用户点了下载”“某个弹窗展示了”这类只发生在页面上的事，才需要浏览器上报。</p>
 <h3>第一层：三个统计工具，业务代码只认一个函数</h3>
@@ -154,14 +176,44 @@ window.fixAiReferrer = function (type, payload) {
 <p>11 月 7 日我第一次盘数据：当天 17 个真实注册，0 付费。事件表里有不少“积分不够”的提示记录，我第一反应是用户撞到付费墙，嫌贵没买。</p>
 <p>但细看时间不对：这些提示大多发生在注册后一两分钟，免费积分几乎没动过。也就是说，他们不是积分花完了，而是一上来勾的选项太多，超出了额度。</p>
 <p>看到提示之后他们有没有点购买、有没有看价格？不知道，因为我当时只埋了“提示出现”这一个事件。于是 11 月 8 日，我把付费墙周围的事件一口气补齐：</p>
-<p>| 事件 | 含义 |<br />
-| credit_shortfall_shown | “积分不够”提示出现； subject 区分 over（选多了）和 short（真不够） |<br />
-| credit_shortfall_buy_click | 在提示里点了购买 |<br />
-| credit_shortfall_more_click | 在提示里点了“获取更多积分” |<br />
-| credit_pack_dialog_open | 积分包弹窗打开 |<br />
-| credit_pack_buy_click | 点了某个积分包； subject 带入口和包型 |<br />
-| billing_view | 打开了付费页 |<br />
-| upsell_shown | 导出成功后的加购提示展示 |</p>
+<table>
+<thead>
+<tr>
+<th>事件</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>credit_shortfall_shown</td>
+<td>“积分不够”提示出现； subject 区分 over（选多了）和 short（真不够）</td>
+</tr>
+<tr>
+<td>credit_shortfall_buy_click</td>
+<td>在提示里点了购买</td>
+</tr>
+<tr>
+<td>credit_shortfall_more_click</td>
+<td>在提示里点了“获取更多积分”</td>
+</tr>
+<tr>
+<td>credit_pack_dialog_open</td>
+<td>积分包弹窗打开</td>
+</tr>
+<tr>
+<td>credit_pack_buy_click</td>
+<td>点了某个积分包； subject 带入口和包型</td>
+</tr>
+<tr>
+<td>billing_view</td>
+<td>打开了付费页</td>
+</tr>
+<tr>
+<td>upsell_shown</td>
+<td>导出成功后的加购提示展示</td>
+</tr>
+</tbody>
+</table>
 <p>补完再查，11 月 6 日到 8 日的 41 个真实注册里：</p>
 <ul>
 <li>14 人碰到“积分不够”；</li>

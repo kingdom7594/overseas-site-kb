@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>我把电脑里 1.7 万张家庭照片和 5 年微信交给本地 AI，一下午做出了 7 本可打印过塑的相册和证件专册 · 网站出海知识库</title>
 <meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 02 / 100 篇（1.7 万张家庭照与 5 年微信离线做相册）查看专栏总目录 →本地 AI 生活实录 · 100% 离线零隐私外泄 · 文末附一键复制 Agent SOP">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -44,15 +44,57 @@
 <p>这 96 秒里，本机神经引擎一口气给每张照片打齐了五层标签：第一层，调 macOS 15 内置的 <code>CalculateImageAestheticsScoresRequest</code> 美学评分，一刀自动剔除 <strong>1,100 多张</strong>模糊废片、聊天截图、收据和误拍黑屏；第二层，用 <code>VNDetectFaceRectanglesRequest</code> 算出每张图里所有人脸的位置框和质心，映射成 CSS 的 <code>object-position</code> 并刻意往上多留 15% 额头余量——最后做出来的 <strong>328 页画册里，一张切头的都没有</strong>；第三层，做语义分类，把婴儿期、大宝成长、双宝同框、婚纱礼服、户外风景和文档证件彻底分流；第四层，用 64 位 <code>dHash</code> 感知哈希给同一天的连拍去重，一秒咔嚓十张只留最清晰好看的那 1 张；第五层，校验 EXIF 相机字段，把早年做业务存在旧文件夹里、没有真实相机信息的网图素材全筛干净。</p>
 <h3>三、联网扒了一圈开源相册方案和 Skill，最终怎么选的？</h3>
 <p>图片选干净了，接下来就是最决定颜值的排版。之前排版丑，是因为瞎塞格子、没有版式设计哲学。这次我专门让 Agent 联网把 GitHub 上口碑最好的开源相册排版项目和设计类 Skill 全扒了一遍对比：</p>
-<p>| 开源项目 / Skill | 技术栈 | 实测特点与选型建议 |<br />
-| EddyXorb/fotobuch | Rust + Typst + MIP | 很惊艳的开源相册引擎，内置混合整数规划解算每页放几张图，编译毫秒级、直出 300 DPI 商用印刷 PDF；偏欧式摄影集，中文多字体手账定制稍重。 |<br />
-| Kubimeter/Photo-Book-Binder | JS / WASM + Typst | 支持浏览器端排页与骑马钉拼版（Imposition），适合自己折页装订小册子。 |<br />
-| wsnoble/google-photo-book | Python + WeasyPrint | 专为相册导出自动分页，代码轻；但对现代 CSS Grid、拍立得倾斜阴影与人脸局部定位不如 Chromium。 |<br />
-| Paged.js &amp; Paper CSS | CSS Paged Media | W3C 印刷分页规范与实体纸张容器标准，是网页转物理毫米印刷 PDF 的基石。 |<br />
-| flynx/photobook / phototex | LaTeX / Rust | 极客向经典方案，按 EXIF 自动按时间编排成册，但中文混排和杂志视觉迭代门槛偏高。 |<br />
-| billerbook &amp; recto-studio | macOS / Rust+TS | 开源桌面出版与画册工具，适合偏好 GUI 鼠标拖拽微调的用户。 |<br />
-| anthropics/skills + 350-layout-compositions | Agent 设计规范 Skill | 决定成片“土不土”的灵魂——把瑞士网格、留白比例与字号层级写进约束。 |<br />
-| 我的最终主力方案 | Swift Vision + Playwright @page | 原生调用 macOS 宋体/圆体/手札体/苹方字体，100% 支持人脸防切头与 6 套杂志视觉，6 本 300+ 页画册 1 分钟出完。 |</p>
+<table>
+<thead>
+<tr>
+<th>开源项目 / Skill</th>
+<th>技术栈</th>
+<th>实测特点与选型建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EddyXorb/fotobuch</td>
+<td>Rust + Typst + MIP</td>
+<td>很惊艳的开源相册引擎，内置混合整数规划解算每页放几张图，编译毫秒级、直出 300 DPI 商用印刷 PDF；偏欧式摄影集，中文多字体手账定制稍重。</td>
+</tr>
+<tr>
+<td>Kubimeter/Photo-Book-Binder</td>
+<td>JS / WASM + Typst</td>
+<td>支持浏览器端排页与骑马钉拼版（Imposition），适合自己折页装订小册子。</td>
+</tr>
+<tr>
+<td>wsnoble/google-photo-book</td>
+<td>Python + WeasyPrint</td>
+<td>专为相册导出自动分页，代码轻；但对现代 CSS Grid、拍立得倾斜阴影与人脸局部定位不如 Chromium。</td>
+</tr>
+<tr>
+<td>Paged.js &amp; Paper CSS</td>
+<td>CSS Paged Media</td>
+<td>W3C 印刷分页规范与实体纸张容器标准，是网页转物理毫米印刷 PDF 的基石。</td>
+</tr>
+<tr>
+<td>flynx/photobook / phototex</td>
+<td>LaTeX / Rust</td>
+<td>极客向经典方案，按 EXIF 自动按时间编排成册，但中文混排和杂志视觉迭代门槛偏高。</td>
+</tr>
+<tr>
+<td>billerbook &amp; recto-studio</td>
+<td>macOS / Rust+TS</td>
+<td>开源桌面出版与画册工具，适合偏好 GUI 鼠标拖拽微调的用户。</td>
+</tr>
+<tr>
+<td>anthropics/skills + 350-layout-compositions</td>
+<td>Agent 设计规范 Skill</td>
+<td>决定成片“土不土”的灵魂——把瑞士网格、留白比例与字号层级写进约束。</td>
+</tr>
+<tr>
+<td>我的最终主力方案</td>
+<td>Swift Vision + Playwright @page</td>
+<td>原生调用 macOS 宋体/圆体/手札体/苹方字体，100% 支持人脸防切头与 6 套杂志视觉，6 本 300+ 页画册 1 分钟出完。</td>
+</tr>
+</tbody>
+</table>
 <p>编排逻辑上我加了一条硬规矩：<strong>横图只进横框、竖图只进竖框</strong>，每页在「全出血大片 / 黄金分割 3 图 / 双人画廊 / 4 图网格 / 6 图胶片连拍 / 拍立得手账」之间自动交替节奏，四周统一预留 <strong>11mm 过塑封边安全留白</strong>。最后一口气做出 <strong>7 本完全不同视觉语言的 PDF</strong>：瑞士档案风《家庭核心证件专册》（19 页）、Kinfolk 复古纪实风《伴侣 5 年时光纪念册》（51 页）、210×210mm 方形拍立得手账风《大宝成长绘本》（54 页，含幼儿园六大主题）、极简画廊风《小宝与双宝萌趣集》（48 页）、黑金美术馆风《婚纱与浪漫典藏》（47 页）、以及瑞士 12 栏网格配日式《BRUTUS》胶片风的《全家时光大画册上/下卷》（109 页）。</p>
 <p>这里一定要提一个<strong>救了大命的小动作——让 AI 自己「亲眼验图」</strong>。第一版渲染完后，我没急着发飞书，而是让 AI 用 <code>pdftoppm</code> 把每本 PDF 抽页转成图片直接打开找茬。就这一步，它当场揪出了 4 个肉眼瑕疵：拍立得三图页右下角轻微裁边、两本封面撞了同一张图、2020 年旧文件夹里混进一张无 EXIF 的早期网图、还有一张靠镜头太近的误拍自拍。四行规则一改，一分钟重跑第二版，手机飞书点开翻的那一刻，真的像捧着书店买回来的精装画册。</p>
 <p>输出上我也做了<strong>双轨分流</strong>：电脑本地永久留存 <strong>280+ DPI 打印过塑母版</strong>（发打印店印铜版纸，或相纸打印后用 80–100 mic 哑光膜过塑）；同时自动压出一份 <strong>10–21MB 的清晰手机版</strong>，走个人飞书 CLI 直接推到手机里随时翻看。</p>

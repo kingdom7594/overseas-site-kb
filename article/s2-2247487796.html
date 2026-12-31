@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲 · 网站出海知识库</title>
 <meta name="description" content="我当时回了一句“行，那就明天吧”，今天兑现。 昨天那篇首单复盘里的漏斗、转化率、各渠道出了几单，这些数字都是从今天要讲的这套东西里跑出来的。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -34,10 +34,32 @@
 <p>我一开始也以为，埋点就是把 GA4 的代码贴上去，然后等着看报表。</p>
 <p>真跑起来才发现，GA4 默认的报表只能告诉你“来了多少人”，很难告诉你“这个人卡在了哪一步”，更对不上“这一单是谁、从哪来的”。</p>
 <p>所以我现在是三层一起用：</p>
-<p>| 层 | 用什么 | 回答什么问题 |<br />
-| 第一层：第三方统计 | GA4、Clarity、Umami | 来了多少人、从哪来、在页面上怎么操作的 |<br />
-| 第二层：自己库里的业务事件 | 数据库里的一张事件表 | 每个用户走到了哪一步、在哪一步卡住了 |<br />
-| 第三层：首触归因 | 数据库里的一张归因表 | 这个注册、这笔付款，最开始是从哪个渠道来的 |</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>用什么</th>
+<th>回答什么问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一层：第三方统计</td>
+<td>GA4、Clarity、Umami</td>
+<td>来了多少人、从哪来、在页面上怎么操作的</td>
+</tr>
+<tr>
+<td>第二层：自己库里的业务事件</td>
+<td>数据库里的一张事件表</td>
+<td>每个用户走到了哪一步、在哪一步卡住了</td>
+</tr>
+<tr>
+<td>第三层：首触归因</td>
+<td>数据库里的一张归因表</td>
+<td>这个注册、这笔付款，最开始是从哪个渠道来的</td>
+</tr>
+</tbody>
+</table>
 <p>整套东西有一个总原则：</p>
 <p><strong>服务端已经有的数据，就不要再埋点；浏览器只上报服务端看不到的事情。</strong></p>
 <p>注册、生成、发起结账、付款，这些在业务表里本来就有记录，直接查表就行，比埋点准多了。</p>
@@ -169,14 +191,44 @@
 <p>不知道。</p>
 <p>因为当时我只埋了“提示出现”这一个事件，后面的动作一个都没埋。</p>
 <p>于是 11 月 8 号，我把付费墙周围的事件一口气补齐了：</p>
-<p>| 事件 | 含义 |<br />
-| credit_shortfall_shown | “积分不够”的提示出现了。 subject 里区分两种情况：over 是选多了，short 是真不够 |<br />
-| credit_shortfall_buy_click | 在提示里点了购买 |<br />
-| credit_shortfall_more_click | 在提示里点了“获取更多积分” |<br />
-| credit_pack_dialog_open | 积分包弹窗打开了 |<br />
-| credit_pack_buy_click | 点了某个积分包。 subject 里带入口和包型 |<br />
-| billing_view | 打开了付费页 |<br />
-| upsell_shown | 导出成功之后的加购提示展示了 |</p>
+<table>
+<thead>
+<tr>
+<th>事件</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>credit_shortfall_shown</td>
+<td>“积分不够”的提示出现了。 subject 里区分两种情况：over 是选多了，short 是真不够</td>
+</tr>
+<tr>
+<td>credit_shortfall_buy_click</td>
+<td>在提示里点了购买</td>
+</tr>
+<tr>
+<td>credit_shortfall_more_click</td>
+<td>在提示里点了“获取更多积分”</td>
+</tr>
+<tr>
+<td>credit_pack_dialog_open</td>
+<td>积分包弹窗打开了</td>
+</tr>
+<tr>
+<td>credit_pack_buy_click</td>
+<td>点了某个积分包。 subject 里带入口和包型</td>
+</tr>
+<tr>
+<td>billing_view</td>
+<td>打开了付费页</td>
+</tr>
+<tr>
+<td>upsell_shown</td>
+<td>导出成功之后的加购提示展示了</td>
+</tr>
+</tbody>
+</table>
 <p>补完再复查，这次是 11 月 6 号到 8 号的 41 个真实注册：</p>
 <ul>
 <li>14 个人碰到了“积分不够”；</li>

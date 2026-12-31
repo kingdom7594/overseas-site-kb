@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>GitHub Issue Template: How to Get More Contributions and Build Community · 网站出海知识库</title>
 <meta name="description" content="GitHub Issue 模板：如何获得更多贡献和社区——用 Issue 模板降低参与门槛、获得更多贡献者的做法。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -19,11 +19,29 @@
 <div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>用 Issue 模板降低参与门槛、获得更多贡献者的做法。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>什么是 GitHub 问题模板？</strong> GitHub 问题模板可指导贡献者完成错误报告或功能请求。 Markdown 模板提供可编辑的文本。 YAML 问题表单支持必填字段、下拉列表和复选框。</p>
 <p>&gt; 想要 YAML 问题表单而不是复制 Markdown？使用免费的 GitHub 问题生成器选择表单类型，预览有效的 YAML，并在 GitHub 中打开正确的文件路径。</p>
 <h3>为什么 GitHub 显示链接而不是我的错误报告表单？</h3>
-<p>想象一下，您添加了支持链接和错误报告，但<strong>新问题</strong>仅提供支持。检查存储库默认分支上的文件。</p>
-<p>| .github/ISSUE_TEMPLATE/ 下的文件 |它有什么作用 |<br />
-| bug_report.yml |定义错误报告表单及其字段 |<br />
-|配置.yml |控制空白问题和外部联系链接 |<br />
-| bug_report.md |提供带有可编辑文本的 Markdown 模板 |</p>
+<p>想象一下，您添加了支持链接和错误报告，但<strong>新问题</strong>仅提供支持。检查仓库默认分支上的文件。</p>
+<table>
+<thead>
+<tr>
+<th>.github/ISSUE_TEMPLATE/ 下的文件</th>
+<th>它有什么作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bug_report.yml</td>
+<td>定义错误报告表单及其字段</td>
+</tr>
+<tr>
+<td>配置.yml</td>
+<td>控制空白问题和外部联系链接</td>
+</tr>
+<tr>
+<td>bug_report.md</td>
+<td>提供带有可编辑文本的 Markdown 模板</td>
+</tr>
+</tbody>
+</table>
 <p>在 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-issue-generator/">GitHub 问题生成器</a> 中生成错误报告。将表格与现有的 <code>config.yml</code> 一起保存在 <code>bug_report.yml</code> 中。将支持链接保留在配置文件中。如果您已经有 Markdown bug 模板，请决定是否保留这两个选择。</p>
 <p>合并后，打开<strong>问题 → 新问题</strong>。选择错误报告并检查是否出现复制字段。返回选择器并验证支持链接是否仍打开预期目的地。您可以检查这两个路径而无需提交问题。</p>
 <p><a target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository">GitHub问题模板配置指南</a></p>
@@ -124,7 +142,7 @@ contact_links:
 </code></pre>
 <h3>专业提示</h3>
 <h4>使模板易于发现</h4>
-<p>在存储库根目录的<code>CONTRIBUTING.md</code>添加一条简短的注释：</p>
+<p>在仓库根目录的<code>CONTRIBUTING.md</code>添加一条简短的注释：</p>
 <p>```</p>
 <h1>Contributing</h1>
 <p>在打开问题之前：</p>
@@ -136,13 +154,40 @@ contact_links:
 ````</li>
 </ul>
 <h4>有策略地使用标签</h4>
-<p>|标签|何时使用 |<br />
-|错误|有东西坏了 |<br />
-|增强 |新功能请求 |<br />
-|第一期好 |新贡献者轻松获胜 |<br />
-|文档 |文档改进 |<br />
-|问题|用户提问 |<br />
-|无法修复|不会解决，解释原因 |</p>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>何时使用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>错误</td>
+<td>有东西坏了</td>
+</tr>
+<tr>
+<td>增强</td>
+<td>新功能请求</td>
+</tr>
+<tr>
+<td>第一期好</td>
+<td>新贡献者轻松获胜</td>
+</tr>
+<tr>
+<td>文档</td>
+<td>文档改进</td>
+</tr>
+<tr>
+<td>问题</td>
+<td>用户提问</td>
+</tr>
+<tr>
+<td>无法修复</td>
+<td>不会解决，解释原因</td>
+</tr>
+</tbody>
+</table>
 <h4>快速响应问题</h4>
 <ul>
 <li>48 小时内首次回复 → 获得捐款的可能性提高 3 倍</li>
@@ -172,7 +217,7 @@ contact_links:
 <h4>📚 阅读完整系列</h4>
 <p>本文是 <strong>如何获得更多 GitHub Stars：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
 <ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub Star成长战术</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 最佳实践</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
 </ul>
@@ -184,10 +229,28 @@ contact_links:
 <p>&gt; Want a YAML issue form instead of copying Markdown? Use the free GitHub Issue Generator to choose a form type, preview valid YAML, and open the correct file path in GitHub.</p>
 <h3>Why does GitHub show a link instead of my bug report form?</h3>
 <p>Imagine you added a support link and a bug report, but <strong>New issue</strong> only offers support. Check the files on the repository’s default branch.</p>
-<p>| File under .github/ISSUE_TEMPLATE/ | What it does |<br />
-| bug_report.yml | Defines the bug report form and its fields |<br />
-| config.yml | Controls blank issues and external contact links |<br />
-| bug_report.md | Provides a Markdown template with editable text |</p>
+<table>
+<thead>
+<tr>
+<th>File under .github/ISSUE_TEMPLATE/</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bug_report.yml</td>
+<td>Defines the bug report form and its fields</td>
+</tr>
+<tr>
+<td>config.yml</td>
+<td>Controls blank issues and external contact links</td>
+</tr>
+<tr>
+<td>bug_report.md</td>
+<td>Provides a Markdown template with editable text</td>
+</tr>
+</tbody>
+</table>
 <p>Generate a bug report in the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-issue-generator/">GitHub Issue Generator</a>. Save the form in <code>bug_report.yml</code> alongside your existing <code>config.yml</code>. Keep your support link in the configuration file. If you already have a Markdown bug template, decide whether to keep both choices.</p>
 <p>After merging, open <strong>Issues → New issue</strong>. Select the bug report and check that a reproduction field appears. Return to the chooser and verify the support link still opens the intended destination. You can check both paths without submitting an issue.</p>
 <p><a target="_blank" rel="noopener noreferrer" href="https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository">GitHub’s guide to configuring issue templates</a></p>
@@ -297,13 +360,40 @@ Before opening an issue:
 - ✨ For features: use the Feature Request template
 </code></pre>
 <h4>Use Labels Strategically</h4>
-<p>| Label | When to Use |<br />
-| bug | Something is broken |<br />
-| enhancement | New feature request |<br />
-| good first issue | Easy wins for new contributors |<br />
-| documentation | Docs improvements |<br />
-| question | User questions |<br />
-| wontfix | Won’t address, explain why |</p>
+<table>
+<thead>
+<tr>
+<th>Label</th>
+<th>When to Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bug</td>
+<td>Something is broken</td>
+</tr>
+<tr>
+<td>enhancement</td>
+<td>New feature request</td>
+</tr>
+<tr>
+<td>good first issue</td>
+<td>Easy wins for new contributors</td>
+</tr>
+<tr>
+<td>documentation</td>
+<td>Docs improvements</td>
+</tr>
+<tr>
+<td>question</td>
+<td>User questions</td>
+</tr>
+<tr>
+<td>wontfix</td>
+<td>Won’t address, explain why</td>
+</tr>
+</tbody>
+</table>
 <h4>Respond to Issues Fast</h4>
 <ul>
 <li>First response within 48 hours → 3x more likely to get contributions</li>
@@ -340,7 +430,7 @@ Before opening an issue:
 <p><em>Find all 90+ playbooks at gingiris.tools .</em></p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/02/github-issue-template-guide/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s17-the-growth-tactics-that-defined-2026.html"><span>The growth tactics that defined 2026</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s8-best-social-media-listening-tools-startups-2026.html">← 27 Social Listening Tools Compared (Free → $100/mo) [2026]</a><a href="s8-github-pr-template-guide.html" style="text-align:right">GitHub PR Template: How to Write PR Descriptions That Get Merged Faster →</a></div>
 </div></div>
 <div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>

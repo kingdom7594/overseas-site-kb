@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped · 网站出海知识库</title>
 <meta name="description" content="200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug——给 SaaS 接入远程 MCP server 的实现过程与踩坑。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -21,14 +21,44 @@
 <p>但卷曲是 405-ing。在接下来的 47 分钟内，它的状态为 405。</p>
 <p>这篇文章是我实际发布的内容——架构、我们仅因为对每个更改进行独立代码审查而发现的 3 个无声故障，以及最终投入生产的 200 行代码。</p>
 <h3>关键统计数据</h3>
-<p>|公制|价值|<br />
-| MCP 代码行 | 280 ( 模块/mcp_app.py ) |<br />
-|工具暴露 | 5（analyze_competitor、get_report_status、get_report、get_report_markdown、list_my_reports）|<br />
-|流量 |可流式 HTTP（MCP 协议 2026-04 / 2024-11-05）|<br />
-|部署前发现的关键错误 | 3（评论发现）|<br />
-|部署后发现的严重错误 | 1（铁路环境变量尾随空格）|<br />
-|从“完成”到实际工作的时间|约 6 小时 |<br />
-|已在官方MCP注册表中列出 |是的 - io.github.Gingiris-1031/analook |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCP 代码行</td>
+<td>280 ( 模块/mcp_app.py )</td>
+</tr>
+<tr>
+<td>工具暴露</td>
+<td>5（analyze_competitor、get_report_status、get_report、get_report_markdown、list_my_reports）</td>
+</tr>
+<tr>
+<td>流量</td>
+<td>可流式 HTTP（MCP 协议 2026-04 / 2024-11-05）</td>
+</tr>
+<tr>
+<td>部署前发现的关键错误</td>
+<td>3（评论发现）</td>
+</tr>
+<tr>
+<td>部署后发现的严重错误</td>
+<td>1（铁路环境变量尾随空格）</td>
+</tr>
+<tr>
+<td>从“完成”到实际工作的时间</td>
+<td>约 6 小时</td>
+</tr>
+<tr>
+<td>已在官方MCP注册表中列出</td>
+<td>是的 - io.github.Gingiris-1031/analook</td>
+</tr>
+</tbody>
+</table>
 <h3>我们试图做什么</h3>
 <p><a target="_blank" rel="noopener noreferrer" href="https://www.anyrival.com/">AnyRival</a>（以前称为 Analook）是竞争对手分析SaaS。您粘贴一个 URL，我们从 15 个以上的来源（DataForSEO、TwitterAPI.io、Product Hunt、GitHub、Wayback Machine 等）提取数据，然后您会得到一份包含人工智能结论的结构化报告 — <em>杀手级举措</em>、<em>增长模式</em>、<em>可复制性</em>。</p>
 <p>问题是：每次有人想要在代理循环内使用它时，他们都必须手动调用我们的 REST API。发布<code>/api/analyze</code>，轮询<code>/api/v1/status/{id}</code>，获取<code>/api/v1/report/{id}</code>。三个往返，手动 JSON 解析，代理不知道我们有什么工具，除非你说清楚。</p>
@@ -134,14 +164,44 @@ while job_id in jobs:
 <p>But the curl was 405-ing. And it 405-ed for the next 47 minutes.</p>
 <p>This post is what I actually shipped — the architecture, the 3 silent failures we caught only because we ran independent code reviews on every change, and the 200 lines that ended up in production.</p>
 <h3>Key Stats</h3>
-<p>| Metric | Value |<br />
-| Lines of MCP code | 280 ( modules/mcp_app.py ) |<br />
-| Tools exposed | 5 ( analyze_competitor , get_report_status , get_report , get_report_markdown , list_my_reports ) |<br />
-| Transport | Streamable HTTP (MCP protocol 2026-04 / 2024-11-05) |<br />
-| Critical bugs caught pre-deploy | 3 (review-found) |<br />
-| Critical bugs caught post-deploy | 1 (Railway env var trailing space) |<br />
-| Time from “done” to actually working | ~6 hours |<br />
-| Listed on official MCP Registry | Yes — io.github.Gingiris-1031/analook |</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lines of MCP code</td>
+<td>280 ( modules/mcp_app.py )</td>
+</tr>
+<tr>
+<td>Tools exposed</td>
+<td>5 ( analyze_competitor , get_report_status , get_report , get_report_markdown , list_my_reports )</td>
+</tr>
+<tr>
+<td>Transport</td>
+<td>Streamable HTTP (MCP protocol 2026-04 / 2024-11-05)</td>
+</tr>
+<tr>
+<td>Critical bugs caught pre-deploy</td>
+<td>3 (review-found)</td>
+</tr>
+<tr>
+<td>Critical bugs caught post-deploy</td>
+<td>1 (Railway env var trailing space)</td>
+</tr>
+<tr>
+<td>Time from “done” to actually working</td>
+<td>~6 hours</td>
+</tr>
+<tr>
+<td>Listed on official MCP Registry</td>
+<td>Yes — io.github.Gingiris-1031/analook</td>
+</tr>
+</tbody>
+</table>
 <h3>What We Were Trying to Do</h3>
 <p><a target="_blank" rel="noopener noreferrer" href="https://www.anyrival.com/">AnyRival</a> (formerly Analook) is a competitor-analysis SaaS. You paste a URL, we pull data from 15+ sources (DataForSEO, TwitterAPI.io, Product Hunt, GitHub, Wayback Machine, etc.), and you get back a structured report with an AI verdict — <em>killer move</em>, <em>growth pattern</em>, <em>replicability</em>.</p>
 <p>The problem: every time someone wanted to use it inside an agent loop, they had to call our REST API by hand. POST <code>/api/analyze</code>, poll <code>/api/v1/status/{id}</code>, fetch <code>/api/v1/report/{id}</code>. Three round-trips, manual JSON parsing, and the agent doesn’t know what tools we have unless you spell it out.</p>

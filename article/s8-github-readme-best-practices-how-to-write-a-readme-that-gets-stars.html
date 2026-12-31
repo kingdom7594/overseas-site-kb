@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>GitHub README Best Practices: 8-Point Checklist (2026) · 网站出海知识库</title>
 <meta name="description" content="GitHub README 最佳实践：8 点检查清单——让 README 更易被转发、收藏和转化的 8 个要点。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -16,21 +16,69 @@
 <div class="meta"><time>2026-03-29</time><span>·</span><a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">GitHub 增长</span></div>
 <div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
-<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>让 README 更易被转发、收藏和转化的 8 个要点。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>GitHubREADME最佳实践是帮助开发人员快速理解、信任和尝试存储库的八个选择：</strong>以特定的价值主张为主导，展示产品，提供简短的快速入门，仅使用有意义的徽章，解释核心功能，诚实地比较替代方案，记录贡献路径，并保持每个示例最新。本指南将这些规则应用于 AFFiNE 项目中使用的 README 结构；它的Star 数只是背景，并不能证明README单独导致了增长。</p>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>让 README 更易被转发、收藏和转化的 8 个要点。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p><strong>GitHubREADME最佳实践是帮助开发人员快速理解、信任和尝试仓库的八个选择：</strong>以特定的价值主张为主导，展示产品，提供简短的快速入门，仅使用有意义的徽章，解释核心功能，诚实地比较替代方案，记录贡献路径，并保持每个示例最新。本指南将这些规则应用于 AFFiNE 项目中使用的 README 结构；它的Star计数只是背景，并不能证明README单独导致了增长。</p>
 <p>&gt; 从这里开始：复制下面的清单，然后询问一位从未见过该项目的开发人员来解释它的作用并运行快速启动。记录他们犹豫的地方。 README 质量应该通过理解和成功的设置来判断，而不是仅仅通过Star 数量来判断。</p>
 <p>已经知道您需要的结构了吗？使用 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-readme-generator/">GitHub README 生成器</a> 创建初稿，然后使用此清单来审查价值主张、视觉证明、快速启动和贡献路径。需要特定项目类型（npm、Python、CLI、API、AI 代理/MCP 服务器、配置文件）的起始文件？复制 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">12 个 GitHub README 模板</a> 之一。</p>
-<p>| README决定|推荐标准|为什么这很重要 |<br />
-|前两行 |产品+受众+结果|在滚动之前建立相关性 |<br />
-|视觉证明|屏幕截图或 15-30 秒 GIF |展示产品而不是描述它 |<br />
-|快速入门 |五个或更少命令的工作结果 |减少评估摩擦 |<br />
-|文档深度 |大多数应用程序为 500–1,500 字 |保持 README 有用，无需替换 /docs |<br />
-|保养|验证每个版本的命令和屏幕截图 |防止损坏的示例侵蚀信任 |</p>
+<table>
+<thead>
+<tr>
+<th>README决定</th>
+<th>推荐标准</th>
+<th>为什么这很重要</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前两行</td>
+<td>产品+受众+结果</td>
+<td>在滚动之前建立相关性</td>
+</tr>
+<tr>
+<td>视觉证明</td>
+<td>屏幕截图或 15-30 秒 GIF</td>
+<td>展示产品而不是描述产品</td>
+</tr>
+<tr>
+<td>快速启动</td>
+<td>五个命令或更少的工作结果</td>
+<td>减少评估摩擦</td>
+</tr>
+<tr>
+<td>文档深度</td>
+<td>大多数应用程序为 500–1,500 字</td>
+<td>保持 README 有用，无需替换 /docs</td>
+</tr>
+<tr>
+<td>维护保养</td>
+<td>验证每个版本的命令和屏幕截图</td>
+<td>防止损坏的示例侵蚀信任</td>
+</tr>
+</tbody>
+</table>
 <h3>为什么你的README很重要</h3>
 <p>您的README是您项目的登陆页面。这通常是某人为您的代码库加注星标或在 3 秒内跳出的区别。</p>
 <p>我是 Iris，<a target="_blank" rel="noopener noreferrer" href="https://github.com/toeverything/AFFiNE">AFFiNE</a> 的前联合创始人兼首席运营官（33K GitHub Stars）。在帮助发展多个开源项目后，我了解到 <strong>README 质量与Star 成长直接相关</strong>。</p>
-<p>|项目|Star| README 质量 |<br />
-| AFFiNE | 33K |优化 |<br />
-|平均 OSS | &lt;100 |最小 |</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>Star</th>
+<th>README 品质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AFFiNE</td>
+<td>33K</td>
+<td>优化</td>
+</tr>
+<tr>
+<td>平均OSS</td>
+<td>&lt;100</td>
+<td>最小</td>
+</tr>
+</tbody>
+</table>
 <h3>GitHub README 最佳实践</h3>
 <h4>1. 从明确的价值主张开始</h4>
 <p>前两行应该回答：<strong>这是什么？我为什么要关心？</strong></p>
@@ -59,11 +107,12 @@
 
 仅包含建立信任的徽章：
 
-|徽章类型 |为什么包括 |
-|Star|社会证明|
-|许可证|法律明确性|
-|构建状态 |质量信号|
-|最后一次提交 |主动维护|
+| 徽章类型 | 为什么包括 |
+| --- | --- |
+| Star | 社会证明 |
+| 许可证 | 法律明确性 |
+| 构建状态 | 质量信号 |
+| 最后一次提交 | 主动维护 |
 
 跳过：下载计数、覆盖率 % 和虚荣指标。
 
@@ -84,118 +133,161 @@ your-package init
 ```markdown
 ## Features
 
-|特色|描述 |
-|:--------|:------------|
-|实时同步 |立即与您的团队协作 |
-|离线模式 |无需互联网即可工作 |
-|自托管 |您的数据，您的服务器 |
-````
-
-#### 6.“为什么”部分
-
-解释你正在解决的问题。这建立了情感联系：
+| 特点 | 描述 |
+| :-------- | :------------ |
+| 实时同步 | 立即与您的团队协作 |
+| 离线模式 | 无需互联网即可工作 |
+| 自托管 | 您的数据，您的服务器 |
 
 </code></pre>
-<h2>Why ProjectName?</h2>
-<p>现有工具有：<br />
-- 对于独立开发者来说太贵了<br />
-- 对于简单的用例来说太复杂<br />
-- 不开源</p>
-<p>我们建立 ProjectName 是因为 [个人故事]。</p>
-<pre><code>
+<h4>6.“为什么”部分</h4>
+<p>解释你正在解决的问题。这建立了情感联系：</p>
+<pre><code>## Why ProjectName?
+
+现有工具有：
+- 对于独立开发者来说太贵了
+- 对于简单的用例来说太复杂
+- 不开源
+
+我们建立 ProjectName 是因为 [个人故事]。
+````
+
 #### 7. 清除文档链接
 
 不要将所有东西都扔进README。链接出来：
 
-```
-## Documentation
-
-- [入门](docs/getting-started.md)
-- [API参考](docs/api.md)
-- [贡献](CONTRIBUTING.md)
-- [变更日志](CHANGELOG.md)
 </code></pre>
-<h4>8. 投稿邀请</h4>
-<p>让它变得受欢迎：</p>
-<pre><code>## Contributing
+<h2>Documentation</h2>
+<ul>
+<li>入门</li>
+<li>API参考</li>
+<li>贡献</li>
+<li>变更日志</li>
+</ul>
+<pre><code>
+#### 8. 投稿邀请
+
+让它变得受欢迎：
+
+```
+## Contributing
 
 我们热爱贡献！请参阅我们的[贡献指南](CONTRIBUTING.md) 来开始。
 
 不知道从哪里开始？检查标记为 `good first issue` 的问题。
+</code></pre>
+<h3>README 模板</h3>
+<p>这是一个经过实战考验的模板：</p>
+<pre><code>&lt;div align=&quot;center&quot;&gt;
+  &lt;img src=&quot;logo.png&quot; width=&quot;120&quot; /&gt;
+  &lt;h1&gt;Project Name&lt;/h1&gt;
+  &lt;p&gt;One-line value proposition&lt;/p&gt;
+
+  &lt;!-- 徽章 --&gt;
+  [](link)
+  [](link)
+&lt;/div&gt;
+
+&lt;div对齐=“中心”&gt;
+  &lt;img src=&quot;demo.gif&quot; width=&quot;600&quot; /&gt;
+&lt;/div&gt;
+
+## 快速入门
+[30秒设置]
+
+## 特点
+[表格格式]
+
+## 为什么选择这个项目？
+[问题+故事]
+
+## 文档
+[友情链接]
+
+## 贡献
+[邀请]
+
+## 许可证
+[麻省理工学院/阿帕奇/等]
 ````
 
-### README 模板
+### 常见问题解答：GitHub README
 
-这是一个经过实战考验的模板：
+#### README 应该多长？
+
+将长度与项目复杂性相匹配。小型库可能只需要简短的解释和工作示例；完整的应用程序可能需要设置、屏幕截图、部署和贡献指南。将参考资料放入`/docs`，并让README专注于评估和首次成功。
+
+#### 我应该包括每个平台的安装吗？
+
+否。包括最常用的方法（通常是 npm/pip/brew），然后链接到详细的安装文档。
+
+#### 图像的最佳格式是什么？
+
+- **GIF** 用于演示 (&amp;lt; 5MB)
+- **PNG** 用于屏幕截图
+- **SVG** 用于图表和徽标
+
+将图像托管在仓库的 `/assets` 文件夹中或使用 CDN。
+
+#### 我应该翻译我的README吗？
+
+对于全球影响力来说，是的。使用顶部的语言链接：
 
 </code></pre>
-<div align="center">
-  <img src="logo.png" width="120" />
-  <h1>Project Name</h1>
-  <p>One-line value proposition</p>
+<p><strong>English | 中文 | 日本語</strong></p>
+<pre><code>
+### 常见README错误
 
-  <!-- 徽章 -->
-  [](link)
-  [](link)
-</div>
+| 错误 | 修复 |
+| --- | --- |
+| 文字墙 | 使用标题、表格和空格 |
+| 没有视觉效果 | 添加 GIF 演示或屏幕截图 |
+| 复杂的设置 | 简化为 2-3 个命令 |
+| 缺少“为什么” | 添加动机部分 |
+| 过时的信息 | 设置 CI 检查链接 |
+| 无贡献指南 | 添加 CONTRIBUTING.md |
 
-<p><div对齐=“中心”><br />
-  <img src="demo.gif" width="600" /><br />
-</div></p>
-<h2>快速入门</h2>
-<p>[30秒设置]</p>
-<h2>特点</h2>
-<p>[表格格式]</p>
-<h2>为什么选择这个项目？</h2>
-<p>[问题+故事]</p>
-<h2>文档</h2>
-<p>[友情链接]</p>
-<h2>贡献</h2>
-<p>[邀请]</p>
-<h2>许可证</h2>
-<p>[麻省理工学院/阿帕奇/等]<br />
-````</p>
-<h3>常见问题解答：GitHub README</h3>
-<h4>README 应该多长？</h4>
-<p>将长度与项目复杂性相匹配。小型库可能只需要简短的解释和工作示例；完整的应用程序可能需要设置、屏幕截图、部署和贡献指南。将参考资料放入<code>/docs</code>，并让README专注于评估和首次成功。</p>
-<h4>我应该包括每个平台的安装吗？</h4>
-<p>否。包括最常用的方法（通常是 npm/pip/brew），然后链接到详细的安装文档。</p>
-<h4>图像的最佳格式是什么？</h4>
-<ul>
-<li><strong>GIF</strong> 用于演示 (&lt; 5MB)</li>
-<li><strong>PNG</strong> 用于屏幕截图</li>
-<li><strong>SVG</strong> 用于图表和徽标</li>
-</ul>
-<p>将图像托管在存储库的 <code>/assets</code> 文件夹中或使用 CDN。</p>
-<h4>我应该翻译我的README吗？</h4>
-<p>对于全球影响力来说，是的。使用顶部的语言链接：</p>
-<pre><code>**[English](README.md) | [中文](README-zh.md) | [日本語](README-ja.md)**
+### README 清单
+
 </code></pre>
-<h3>常见README错误</h3>
-<p>|错误|修复|<br />
-|文字墙|使用标题、表格和空格 |<br />
-|没有视觉效果 |添加 GIF 演示或屏幕截图 |<br />
-|复杂的设置 |简化为 2-3 个命令 |<br />
-|缺少“为什么” |添加动机部分 |<br />
-|过时的信息 |设置 CI 检查链接 |<br />
-|暂无贡献指南 |添加 CONTRIBUTING.md |</p>
-<h3>README 清单</h3>
-<pre><code>□ Clear one-line description
-□ Visual demo (GIF/screenshot)
-□ Essential badges only
-□ Quick start (&lt; 30 seconds)
-□ Features table
-□ &quot;Why&quot; section with story
-□ Documentation links
-□ Contributing invitation
-□ License
-</code></pre>
+<p>□ Clear one-line description<br />
+□ Visual demo (GIF/screenshot)<br />
+□ Essential badges only<br />
+□ Quick start (&lt; 30 seconds)<br />
+□ Features table<br />
+□ "Why" section with story<br />
+□ Documentation links<br />
+□ Contributing invitation<br />
+□ License<br />
+```</p>
 <h3>真实例子</h3>
 <p>具有优秀自述文件的项目：</p>
-<p>|项目|Star|为什么它有效？<br />
-| AFFiNE | 33K |清晰的价值道具、视觉演示、功能表 |<br />
-|苏帕巴斯| 70k+ |即时演示，比较表 |<br />
-| Excalidraw| 80k+ |交互式演示链接，最少的文字 |</p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>Star</th>
+<th>为什么它有效</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AFFiNE</td>
+<td>33K</td>
+<td>清晰的价值道具、视觉演示、功能表</td>
+</tr>
+<tr>
+<td>苏帕贝斯</td>
+<td>7万+</td>
+<td>即时演示、对比表</td>
+</tr>
+<tr>
+<td>Excalidraw</td>
+<td>8万+</td>
+<td>交互式演示链接，最少的文本</td>
+</tr>
+</tbody>
+</table>
 <h3>总结</h3>
 <p>您的README是您项目的第一印象。投入时间：</p>
 <ul>
@@ -205,7 +297,7 @@ your-package init
 <li><strong>可扫描的结构</strong> - 项目符号列表上的表格</li>
 <li><strong>情感联系</strong> — 告诉你的“为什么”</li>
 </ul>
-<p>伟大的 README 不只是记录——它还可以销售。</p>
+<p>出色的 README 不仅能记录，还能销售。</p>
 <h3>免费资源</h3>
 <ul>
 <li>📚 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/skills/github-star-growth/">GitHub Stars成长手册</a> — README 转换后做什么</li>
@@ -215,18 +307,39 @@ your-package init
 <p><strong>有问题吗？</strong> 发表评论或联系 <a target="_blank" rel="noopener noreferrer" href="https://x.com/WeiYipei">Twitter @WeiYipei</a>。</p>
 <p><em>本指南是 GitHub Stars成长手册的一部分 — 来自 33K GitHub Stars的经过实战考验的策略。</em></p>
 <h3>📚 相关阅读</h3>
-<p>|类别 |文章|<br />
-| 📖 |如何获得 GitHub Stars |<br />
-| 📖 |开发者营销手册 |<br />
-| 📖 | 10 个经过验证的GitHub Stars成长策略 |<br />
-| 📖 | 9 GitHub Stars成长杠杆 (2026) |</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>文章</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>📖</td>
+<td>如何获得GitHub Stars</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>开发者营销手册</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>10 个经过验证的 GitHub Stars成长策略</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>9 GitHub Stars成长杠杆 (2026)</td>
+</tr>
+</tbody>
+</table>
 <p><em>更多工具→成长工具目录</em></p>
 <p>gingiris-集群-v1</p>
 <h4>📚 阅读完整系列</h4>
 <p>本文是 <strong>如何获得更多 GitHub Stars：权威指南</strong> 系列的一部分。集群中的其他指南：</p>
 <ul>
-<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/12/08/github-seo/">GitHub SEO：在 Google 和 GitHub 搜索中对您的存储库进行排名</a></li>
-<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub星成长战术</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/12/08/github-seo/">GitHub SEO：在 Google 和 GitHub 搜索中对您的仓库进行排名</a></li>
+<li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/03/25/how-to-get-more-github-stars-the-definitive-guide-33k-stars-case-study/">GitHub Star成长战术</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">GitHub README 模板：12 个复制粘贴示例</a></li>
 <li><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/07/developer-community-directory-where-to-find-your-first-1000-users/">开发者社区名录</a></li>
 </ul>
@@ -237,18 +350,66 @@ your-package init
 <div class="box"><h2>全文（English）</h2><div class="md"><p><strong>GitHub README best practices are the eight choices that help a developer quickly understand, trust, and try a repository:</strong> lead with a specific value proposition, show the product, provide a short quick start, use only meaningful badges, explain core features, compare alternatives honestly, document contribution paths, and keep every example current. This guide applies those rules to the README structure used in the AFFiNE project; its star count is context, not proof that a README alone caused growth.</p>
 <p>&gt; Start here: copy the checklist below, then ask one developer who has never seen the project to explain what it does and run the quick start. Record where they hesitate. README quality should be judged by comprehension and successful setup—not by star count alone.</p>
 <p>Already know the structure you need? Create a first draft with the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-readme-generator/">GitHub README Generator</a>, then use this checklist to review the value proposition, visual proof, quick start, and contribution path. Need a starting file for a specific project type (npm, Python, CLI, API, AI agent/MCP server, profile)? Copy one of the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/02/github-readme-template-guide/">12 GitHub README templates</a>.</p>
-<p>| README decision | Recommended standard | Why it matters |<br />
-| First two lines | Product + audience + outcome | Establishes relevance before scrolling |<br />
-| Visual proof | Screenshot or 15–30 second GIF | Shows the product instead of describing it |<br />
-| Quick start | Working result in five commands or fewer | Reduces evaluation friction |<br />
-| Documentation depth | 500–1,500 words for most applications | Keeps the README useful without replacing /docs |<br />
-| Maintenance | Verify commands and screenshots every release | Prevents broken examples from eroding trust |</p>
+<table>
+<thead>
+<tr>
+<th>README decision</th>
+<th>Recommended standard</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First two lines</td>
+<td>Product + audience + outcome</td>
+<td>Establishes relevance before scrolling</td>
+</tr>
+<tr>
+<td>Visual proof</td>
+<td>Screenshot or 15–30 second GIF</td>
+<td>Shows the product instead of describing it</td>
+</tr>
+<tr>
+<td>Quick start</td>
+<td>Working result in five commands or fewer</td>
+<td>Reduces evaluation friction</td>
+</tr>
+<tr>
+<td>Documentation depth</td>
+<td>500–1,500 words for most applications</td>
+<td>Keeps the README useful without replacing /docs</td>
+</tr>
+<tr>
+<td>Maintenance</td>
+<td>Verify commands and screenshots every release</td>
+<td>Prevents broken examples from eroding trust</td>
+</tr>
+</tbody>
+</table>
 <h3>Why Your README Matters</h3>
 <p>Your README is your project’s landing page. It’s often the difference between someone starring your repo or bouncing in 3 seconds.</p>
 <p>I’m Iris, former cofounder &amp; COO of <a target="_blank" rel="noopener noreferrer" href="https://github.com/toeverything/AFFiNE">AFFiNE</a> (33K GitHub stars). After helping grow multiple open source projects, I’ve learned that <strong>README quality directly correlates with star growth</strong>.</p>
-<p>| Project | Stars | README Quality |<br />
-| AFFiNE | 33K | Optimized |<br />
-| Average OSS | &lt;100 | Minimal |</p>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Stars</th>
+<th>README Quality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AFFiNE</td>
+<td>33K</td>
+<td>Optimized</td>
+</tr>
+<tr>
+<td>Average OSS</td>
+<td>&lt;100</td>
+<td>Minimal</td>
+</tr>
+</tbody>
+</table>
 <h3>GitHub README Best Practices</h3>
 <h4>1. Start With a Clear Value Proposition</h4>
 <p>The first 2 lines should answer: <strong>What is this? Why should I care?</strong></p>
@@ -270,11 +431,32 @@ your-package init
 </code></pre>
 <h4>3. Badges That Matter</h4>
 <p>Only include badges that build trust:</p>
-<p>| Badge Type | Why Include |<br />
-| Stars | Social proof |<br />
-| License | Legal clarity |<br />
-| Build status | Quality signal |<br />
-| Last commit | Active maintenance |</p>
+<table>
+<thead>
+<tr>
+<th>Badge Type</th>
+<th>Why Include</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stars</td>
+<td>Social proof</td>
+</tr>
+<tr>
+<td>License</td>
+<td>Legal clarity</td>
+</tr>
+<tr>
+<td>Build status</td>
+<td>Quality signal</td>
+</tr>
+<tr>
+<td>Last commit</td>
+<td>Active maintenance</td>
+</tr>
+</tbody>
+</table>
 <p>Skip: Download counts, coverage %, and vanity metrics.</p>
 <h4>4. Quick Start in 30 Seconds</h4>
 <p>Users want to try before they commit. Make it copy-paste simple:</p>
@@ -377,13 +559,40 @@ Not sure where to start? Check issues labeled `good first issue`.
 <pre><code>**[English](README.md) | [中文](README-zh.md) | [日本語](README-ja.md)**
 </code></pre>
 <h3>Common README Mistakes</h3>
-<p>| Mistake | Fix |<br />
-| Wall of text | Use headers, tables, and whitespace |<br />
-| No visuals | Add GIF demo or screenshot |<br />
-| Complex setup | Simplify to 2-3 commands |<br />
-| Missing “why” | Add motivation section |<br />
-| Outdated info | Set up CI to check links |<br />
-| No contribution guide | Add CONTRIBUTING.md |</p>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wall of text</td>
+<td>Use headers, tables, and whitespace</td>
+</tr>
+<tr>
+<td>No visuals</td>
+<td>Add GIF demo or screenshot</td>
+</tr>
+<tr>
+<td>Complex setup</td>
+<td>Simplify to 2-3 commands</td>
+</tr>
+<tr>
+<td>Missing “why”</td>
+<td>Add motivation section</td>
+</tr>
+<tr>
+<td>Outdated info</td>
+<td>Set up CI to check links</td>
+</tr>
+<tr>
+<td>No contribution guide</td>
+<td>Add CONTRIBUTING.md</td>
+</tr>
+</tbody>
+</table>
 <h3>README Checklist</h3>
 <pre><code>□ Clear one-line description
 □ Visual demo (GIF/screenshot)
@@ -397,10 +606,32 @@ Not sure where to start? Check issues labeled `good first issue`.
 </code></pre>
 <h3>Real Examples</h3>
 <p>Projects with excellent READMEs:</p>
-<p>| Project | Stars | Why It Works |<br />
-| AFFiNE | 33K | Clear value prop, visual demo, feature table |<br />
-| Supabase | 70k+ | Instant demo, comparison table |<br />
-| Excalidraw | 80k+ | Interactive demo link, minimal text |</p>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Stars</th>
+<th>Why It Works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AFFiNE</td>
+<td>33K</td>
+<td>Clear value prop, visual demo, feature table</td>
+</tr>
+<tr>
+<td>Supabase</td>
+<td>70k+</td>
+<td>Instant demo, comparison table</td>
+</tr>
+<tr>
+<td>Excalidraw</td>
+<td>80k+</td>
+<td>Interactive demo link, minimal text</td>
+</tr>
+</tbody>
+</table>
 <h3>Summary</h3>
 <p>Your README is your project’s first impression. Invest time in:</p>
 <ul>
@@ -420,11 +651,32 @@ Not sure where to start? Check issues labeled `good first issue`.
 <p><strong>Questions?</strong> Drop a comment or reach out on <a target="_blank" rel="noopener noreferrer" href="https://x.com/WeiYipei">Twitter @WeiYipei</a>.</p>
 <p><em>This guide is part of the GitHub stars growth playbook — battle-tested strategies from 33K GitHub stars.</em></p>
 <h3>📚 Related Reading</h3>
-<p>| Category | Article |<br />
-| 📖 | How to Get GitHub Stars |<br />
-| 📖 | Developer Marketing Playbook |<br />
-| 📖 | 10 Proven GitHub Star Growth Tactics |<br />
-| 📖 | 9 GitHub Star Growth Levers (2026) |</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Article</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>📖</td>
+<td>How to Get GitHub Stars</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>Developer Marketing Playbook</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>10 Proven GitHub Star Growth Tactics</td>
+</tr>
+<tr>
+<td>📖</td>
+<td>9 GitHub Star Growth Levers (2026)</td>
+</tr>
+</tbody>
+</table>
 <p><em>More tools → Growth Tools Directory</em></p>
 <p>gingiris-cluster-v1</p>
 <h4>📚 Read the full series</h4>

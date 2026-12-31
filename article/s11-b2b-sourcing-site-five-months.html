@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>藏工厂还是公开工厂：一个 B2B 采购服务站的五个月 · 网站出海知识库</title>
 <meta name="description" content="这是一个 B2B 采购服务站的复盘，从 2026 年 5 月的第一份架构决策记录（ADR，Architecture Decision Record，记下「为什么这样决定」的短文档）写到 10 月 29 日技术上线。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -45,13 +45,40 @@
 <h3>和编码代理协作：每类事实只有一个来源</h3>
 <p>项目从五月起就按和编码代理协作来组织，编码代理指 Claude Code 这类在终端里读写代码的 AI 工具。ADR-0009 定了用 AGENTS.md 作为跨工具共享的代理上下文。这种协作最常见的问题不是代码写错，而是代理读到了过时的事实。工作区入口文件里记着一个例子：8 月 16 日，两台机器上的入口文件副本同时停在「Astro 5、ADR-0015 未决」这类旧状态，全是错的。之后入口文件改成只放本机路径和指向仓内文档的指针。</p>
 <p>10 月 26 日做了一次整理，规则是每类事实只有一个来源：</p>
-<p>| 事实 | 唯一来源 |<br />
-| 为什么这样决定 | ADR |<br />
-| 当前状态、排期、待决事项 | ROADMAP |<br />
-| 领域术语 | CONTEXT |<br />
-| 协作规则与检查闸门 | CONTRIBUTING |<br />
-| 资产在哪里、能否公开 | 资产登记表 |<br />
-| 原始资料（产品册、实拍、合同） | 飞书云空间，不进 Git |</p>
+<table>
+<thead>
+<tr>
+<th>事实</th>
+<th>唯一来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>为什么这样决定</td>
+<td>ADR</td>
+</tr>
+<tr>
+<td>当前状态、排期、待决事项</td>
+<td>ROADMAP</td>
+</tr>
+<tr>
+<td>领域术语</td>
+<td>CONTEXT</td>
+</tr>
+<tr>
+<td>协作规则与检查闸门</td>
+<td>CONTRIBUTING</td>
+</tr>
+<tr>
+<td>资产在哪里、能否公开</td>
+<td>资产登记表</td>
+</tr>
+<tr>
+<td>原始资料（产品册、实拍、合同）</td>
+<td>飞书云空间，不进 Git</td>
+</tr>
+</tbody>
+</table>
 <p>被新来源取代的旧文档直接删除，在 CHANGELOG 里记下删除前的提交号，需要时从 Git 历史找回。</p>
 <p>飞书和 Git 的分工在 8 月的 ADR-0015 里定下：调研长文迁到飞书知识库，因为它们需要评论，读者也包括不写代码的合作方；规则、状态和决定留在 Git，因为要能 diff，代理在终端里也能直接读到。10 月把工厂的原始资料迁进飞书云空间时，130 个实拍文件逐个核对，产品册的本机副本与飞书原件 SHA-256 一致。</p>
 <p>光有来源表不够，还得保证代理真的去读，改了也守规矩。项目在三个时点设了闸门，部署那天又碰上了第四道：</p>

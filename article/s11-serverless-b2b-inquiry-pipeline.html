@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>不用服务器的 B2B 询盘链路：Workers、D1 与飞书 · 网站出海知识库</title>
 <meta name="description" content="这是一个 B2B 采购服务站的询盘链路：页面全部静态输出，只有提交表单时才运行一段 Cloudflare Worker 代码，询盘存进 D1（Cloudflare 托管的 SQLite 数据库），通知发到飞书内部群。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -115,14 +115,52 @@ rm -f &quot;$TMPDIR/worker-secrets.env&quot;
 </code></pre>
 <p>部署输出把这三项列在「Environment Variable」一栏，看起来像明文变量。用 <code>wrangler secret list</code> 确认，三项的类型都是 <code>secret_text</code>，也就是加密存储的密钥。</p>
 <h3>验证了什么，没验证什么</h3>
-<p>| 检查 | 方法 | 结果 |<br />
-| 页面可访问、不被收录 | 逐个请求主要页面 | 均为 200，含 noindex, nofollow ； robots.txt 为 Disallow: / |<br />
-| 404 与默认地址 | 请求不存在的路径和 workers.dev 地址 | 404 页正常；workers.dev 返回 404 |<br />
-| 接口方法 | GET /api/inquiry | 405 |<br />
-| 人机验证 | 字段齐全、带伪造令牌的 POST | 303 跳回表单， error=verification |<br />
-| 飞书通知 | 按同一签名算法直接发一条测试消息 | code 0 ，群里收到 |<br />
-| 密钥存储 | wrangler secret list | 三项均为 secret_text |<br />
-| 生产数据库写入 | — | 未测 |</p>
+<table>
+<thead>
+<tr>
+<th>检查</th>
+<th>方法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>页面可访问、不被收录</td>
+<td>逐个请求主要页面</td>
+<td>均为 200，含 noindex, nofollow ； robots.txt 为 Disallow: /</td>
+</tr>
+<tr>
+<td>404 与默认地址</td>
+<td>请求不存在的路径和 workers.dev 地址</td>
+<td>404 页正常；workers.dev 返回 404</td>
+</tr>
+<tr>
+<td>接口方法</td>
+<td>GET /api/inquiry</td>
+<td>405</td>
+</tr>
+<tr>
+<td>人机验证</td>
+<td>字段齐全、带伪造令牌的 POST</td>
+<td>303 跳回表单， error=verification</td>
+</tr>
+<tr>
+<td>飞书通知</td>
+<td>按同一签名算法直接发一条测试消息</td>
+<td>code 0 ，群里收到</td>
+</tr>
+<tr>
+<td>密钥存储</td>
+<td>wrangler secret list</td>
+<td>三项均为 secret_text</td>
+</tr>
+<tr>
+<td>生产数据库写入</td>
+<td>—</td>
+<td>未测</td>
+</tr>
+</tbody>
+</table>
 <p>最后一项没测。要在生产环境走通「验证通过 → 写库 → 通知」，需要一个能通过 Turnstile 的令牌。最省事的办法，是把生产密钥临时换成 Cloudflare 公布的「总是通过」测试密钥，发一条测试询盘，再换回来。负责部署的编码代理尝试这么做时，被它自己的权限层以「削弱安全设置」为由拦下，这一步就没有绕过。已经确认的部分包括：链路代码在本地用测试密钥和本地 D1 跑过端到端测试；生产环境的数据库绑定和表结构已核对；伪造令牌会被拒绝；通知签名正确。剩下的写库环节，等开放表单时用浏览器真实提交一次，那正是买家实际会走的路径。</p>
 <h3>费用</h3>
 <p>这条链路用到的服务都在免费额度里：Workers 免费套餐每天 10 万次请求，D1 免费套餐有 5 GB 存储，Turnstile 和 Email Routing 都不收费。固定支出只有域名续费，Registrar 按成本价收费；控制台的通知写明，.com 从 2026 年 11 月 1 日起由 10.46 美元调到 11.17 美元。</p>

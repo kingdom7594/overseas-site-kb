@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>第 10 章 Technical SEO：真实踩坑与修复思路 · 网站出海知识库</title>
 <meta name="description" content="Post Container 第 8 章讲的是新站应该从第一天搭好哪些 SEO 基建。 这一章换个角度，直接看网站上线后最常见的错误。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -106,12 +106,36 @@
 <h3>四、状态码与重定向用错</h3>
 <p>状态码看起来是开发问题，但它会直接影响 Google 怎么处理 URL。</p>
 <p>最常见的几种情况如下：</p>
-<p>| 页面情况 | 应该怎么处理 |<br />
-| 页面正常存在 | 返回 200 |<br />
-| 页面永久迁移 | 301 或 308 到最相关的新 URL |<br />
-| 页面临时迁移 | 302 或 307 |<br />
-| 页面永久删除，且没有替代内容 | 返回 404 或 410 |<br />
-| 服务暂时异常 | 返回正确的 5xx ，修复后恢复 200 |</p>
+<table>
+<thead>
+<tr>
+<th>页面情况</th>
+<th>应该怎么处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>页面正常存在</td>
+<td>返回 200</td>
+</tr>
+<tr>
+<td>页面永久迁移</td>
+<td>301 或 308 到最相关的新 URL</td>
+</tr>
+<tr>
+<td>页面临时迁移</td>
+<td>302 或 307</td>
+</tr>
+<tr>
+<td>页面永久删除，且没有替代内容</td>
+<td>返回 404 或 410</td>
+</tr>
+<tr>
+<td>服务暂时异常</td>
+<td>返回正确的 5xx ，修复后恢复 200</td>
+</tr>
+</tbody>
+</table>
 <h4>1. Soft 404</h4>
 <p>页面明明不存在，却返回 <code>200</code>，或者把所有失效 URL 都跳转到首页。</p>
 <p>这就是常见的 Soft 404。</p>

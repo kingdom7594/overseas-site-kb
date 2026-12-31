@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>第 11 章 页面体验与 Core Web Vitals · 网站出海知识库</title>
 <meta name="description" content="Post Container 页面性能不只是一个 SEO 分数。 用户打开 Tool 页面，首屏半天出不来；刚准备点击生成按钮，页面突然跳动；输入 Prompt 后，按钮按了两秒才响应。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -33,10 +33,36 @@
 </ul>
 <p><strong>先让用户正常打开、看清和操作，再谈 PageSpeed 分数。</strong></p>
 <h3>一、LCP、CLS、INP 分别在看什么</h3>
-<p>| 指标 | 大白话理解 | 良好标准 | AI 工具站常见问题 |<br />
-| LCP | 首屏最重要的内容多久出现 | 不高于 2.5 秒 | Hero 大图、视频、字体或服务端响应太慢 |<br />
-| CLS | 页面加载时会不会突然移位 | 不高于 0.1 | 图片没预留尺寸、弹窗和字体把内容顶开 |<br />
-| INP | 点击、输入后多久看到响应 | 不高于 200 毫秒 | JavaScript 太重、主线程被占用、第三方脚本太多 |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>大白话理解</th>
+<th>良好标准</th>
+<th>AI 工具站常见问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LCP</td>
+<td>首屏最重要的内容多久出现</td>
+<td>不高于 2.5 秒</td>
+<td>Hero 大图、视频、字体或服务端响应太慢</td>
+</tr>
+<tr>
+<td>CLS</td>
+<td>页面加载时会不会突然移位</td>
+<td>不高于 0.1</td>
+<td>图片没预留尺寸、弹窗和字体把内容顶开</td>
+</tr>
+<tr>
+<td>INP</td>
+<td>点击、输入后多久看到响应</td>
+<td>不高于 200 毫秒</td>
+<td>JavaScript 太重、主线程被占用、第三方脚本太多</td>
+</tr>
+</tbody>
+</table>
 <p>这些标准不是只测一次首页。</p>
 <p>Google 看的是一组真实用户访问数据，通常以第 75 百分位判断移动端和桌面端表现。</p>
 <p>大白话讲，就是不能只保证网速最快的那批用户体验正常。</p>

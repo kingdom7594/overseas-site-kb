@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>每周三/周五「晴骑雨羽」运动局：我怎么让 AI 自动排期、盯天气切场、同步官网与 Luma · 网站出海知识库</title>
 <meta name="description" content="📚 所属专栏：《我用 AI 做的 100 件事》 · 第 03 / 100 篇查看专栏总目录 →🚲🏸 叙事体实战复盘 · 文末附一键复制给 AI Agent 的完整 SOP">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -54,11 +54,42 @@
 <p>解法非常轻巧：在 Cloudflare Pages 上挂了两个轻量级 Functions + 免费 D1 表（<code>/api/cycling-state</code> 与 <code>/api/cycling-rsvp</code>）。前端打开官网时会异步拉取 D1 实时覆盖状态；一旦变天，我直接手机打开 <code>/cycling/admin/</code>，收个邮箱 OTP 验证码点一下<strong>「切立桥城 3F 室内羽毛球」</strong>，15 秒内中英文官网顶部横幅和集合指引全部同步切换。站内还留了选填留联表单（微信号/手机号/邮箱全选填），提交后直接走 Cloudflare Email Sending 给我发邮件通知。</p>
 <h4>第 3 环：两个 0 Token 守护哨兵——提前 30 天避撞期 + 免费 met.no 气象熔断</h4>
 <p>整套系统最省心的，是挂在 Mac LaunchAgent 上、几乎零大模型 Token 消耗的两个确定性 Python 哨兵：</p>
-<p>| 自动化节奏 | 触发时间 | 负责动作（核心机制） | Token / 费用 |<br />
-| 节奏 0 · 冲突哨兵 | 每日 08:45 &amp; 19:30 | 把未来 4 期排期同步进个人日程库，交叉扫描异地出差 T-1 缓冲 × 圣诞/元旦节假日 × Luma 与公众号就绪，提前 14–30 天邮件建议切周三（72h 指纹防轰炸） | 0 Token / $0 |<br />
-| 节奏 A · 滚动上新 | 每周一 09:30 | 归档上期至 past_events ，用 Ego Lite 克隆保底未来至少 2 期 Luma 活动，重编官网 6 件套并推送上线 + 发周报邮件 | 极低 / $0 |<br />
-| 节奏 B · 赛前预警 | 赛前 22 小时（周四/周二 18:00） | 只读同步 Luma 报名人数，调 api.met.no 拉深圳前海（ 22.52°N, 113.89°E ）13:00–19:00 逐时降雨/风速 + NOAA 天文日落公式，给出绿/黄/红切场建议 | 0 Token / $0 |<br />
-| 节奏 C · 当日定稿 | 活动当天 10:00 | 确定性最终天气复核（如降水概率 ≥50% / 降水量 ≥3mm / 阵风 ≥38 km/h 直接红灯切 3F 羽毛球），自动落邮件确认 | 0 Token / $0 |</p>
+<table>
+<thead>
+<tr>
+<th>自动化节奏</th>
+<th>触发时间</th>
+<th>负责动作（核心机制）</th>
+<th>Token / 费用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>节奏 0 · 冲突哨兵</td>
+<td>每日 08:45 &amp; 19:30</td>
+<td>把未来 4 期排期同步进个人日程库，交叉扫描异地出差 T-1 缓冲 × 圣诞/元旦节假日 × Luma 与公众号就绪，提前 14–30 天邮件建议切周三（72h 指纹防轰炸）</td>
+<td>0 Token / $0</td>
+</tr>
+<tr>
+<td>节奏 A · 滚动上新</td>
+<td>每周一 09:30</td>
+<td>归档上期至 past_events ，用 Ego Lite 克隆保底未来至少 2 期 Luma 活动，重编官网 6 件套并推送上线 + 发周报邮件</td>
+<td>极低 / $0</td>
+</tr>
+<tr>
+<td>节奏 B · 赛前预警</td>
+<td>赛前 22 小时（周四/周二 18:00）</td>
+<td>只读同步 Luma 报名人数，调 api.met.no 拉深圳前海（ 22.52°N, 113.89°E ）13:00–19:00 逐时降雨/风速 + NOAA 天文日落公式，给出绿/黄/红切场建议</td>
+<td>0 Token / $0</td>
+</tr>
+<tr>
+<td>节奏 C · 当日定稿</td>
+<td>活动当天 10:00</td>
+<td>确定性最终天气复核（如降水概率 ≥50% / 降水量 ≥3mm / 阵风 ≥38 km/h 直接红灯切 3F 羽毛球），自动落邮件确认</td>
+<td>0 Token / $0</td>
+</tr>
+</tbody>
+</table>
 <p>这里特别提一个我很喜欢的小细节：脚本里顺手写了一段 <strong>NOAA 天文日落公式</strong>（误差 ±2 分钟），自动算出深圳活动当天几点天黑。比如 12 月冬天 17:40 左右天就暗了，这就倒逼着我们 15:00–17:00 骑行刚好在天黑前安全收尾，不会骑到一半摸黑找路。</p>
 <h4>第 4 环：Ego Lite 滚动克隆 Luma，不花冤枉钱买高价 API 套餐</h4>
 <p>很多人以为对接 Luma 非得升级昂贵套餐开官方 API，其实对个人小局来说完全没必要。我直接让 AI 通过 <strong>Ego Lite 浏览器</strong>复用我自己已登录的 Luma 账号态，每周滚动克隆补齐未来至少 2 期活动（自带 <code>1080×1080</code> 海报、10 人软上限 + Waitlist、中英双语晴骑雨羽说明），全程不碰明文密码，顺带把报名人数同步回来写进赛前邮件。</p>

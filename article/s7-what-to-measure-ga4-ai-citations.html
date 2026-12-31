@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>网站数据该统计什么：从 GA4 到 AI 引用的完整数据链 · 网站出海知识库</title>
 <meta name="description" content="做网站现在该统计的不只是 PV 和 UV，而是一条完整的数据链：流量、事件、用户行为、产品行为、性能、搜索，再到 AI 引用。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -69,13 +69,47 @@
 <p>这意味着以后除了研究“我的关键词排第几”，还要研究：AI 有没有提到我、哪些页面被引用、哪些问题会出现我的内容、AI 带来了多少用户。</p>
 <h3>完整数据链：从流量到 AI 引用</h3>
 <p>以前网站数据只有 PV 和 UV，现在可以拆成这样一条链，对应的工具如下：</p>
-<p>| 数据层 | 回答的问题 | 对应工具 |<br />
-| 流量与事件 | 谁来了、从哪里来、做了什么 | GA4 |<br />
-| 用户行为 | 用户为什么这么做 | Clarity |<br />
-| 产品行为 | 有没有真正使用产品、在哪一步流失 | PostHog |<br />
-| 性能 | 网站对真实用户快不快 | RUM（如 Cloudflare Web Analytics） |<br />
-| 搜索 | Google 为什么给我流量 | Search Console |<br />
-| AI | AI 有没有带流量、引用内容 | AI Performance / AI 流量统计 |</p>
+<table>
+<thead>
+<tr>
+<th>数据层</th>
+<th>回答的问题</th>
+<th>对应工具</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>流量与事件</td>
+<td>谁来了、从哪里来、做了什么</td>
+<td>GA4</td>
+</tr>
+<tr>
+<td>用户行为</td>
+<td>用户为什么这么做</td>
+<td>Clarity</td>
+</tr>
+<tr>
+<td>产品行为</td>
+<td>有没有真正使用产品、在哪一步流失</td>
+<td>PostHog</td>
+</tr>
+<tr>
+<td>性能</td>
+<td>网站对真实用户快不快</td>
+<td>RUM（如 Cloudflare Web Analytics）</td>
+</tr>
+<tr>
+<td>搜索</td>
+<td>Google 为什么给我流量</td>
+<td>Search Console</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>AI 有没有带流量、引用内容</td>
+<td>AI Performance / AI 流量统计</td>
+</tr>
+</tbody>
+</table>
 <h3>别全装：按业务阶段选择工具组合</h3>
 <p>当然不用把所有工具都装上。如果看到这么多工具就 GA4、Clarity、PostHog、Amplitude、Mixpanel 全装一遍，最后后台每天几十个图表，一个都看不懂。可以按阶段来：</p>
 <ul>

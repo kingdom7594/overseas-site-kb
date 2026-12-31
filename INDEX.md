@@ -3720,7 +3720,7 @@
 
 ## 支付与收款（76 篇）
 
-- 2026-12-30 · [Web 出海之 Waffo 收款迎来大升级！](https://kingdom7594.github.io/overseas-site-kb/article/s13-982.html.html)（独元殇） — 如果你平时工作时，电脑操作很多，比较熟悉电脑的话，并且愿意接受新事物，可以去研究一种叫做 Web 出海的副业。  
+- 2026-12-30 · [Web 出海之 Waffo 收款迎来大升级！](https://kingdom7594.github.io/overseas-site-kb/article/s13-982.html.html)（独元殇） — 独元殇记录 Waffo Pancake 收款平台 12 月大升级：新增支付宝、微信、Google Pay、Apple Pay、日本 Paidy、韩国 KakaoPay、巴西 Pix 等本地支付，界面/币种切换与语言（13→20 种）升级，支持一键迁移 Stripe/Creem/Dodo/Lemon Squeezy 商品数据；并对比 Stripe 在税务合规、提现与 AIGC 审核上的差异（含作者推广链接，非中立评测）。  
   归档：`articles/5137-Web-出海之-Waffo-收款迎来大升级-html.md` · 原文：https://www.ccgxk.com/codeother/982.html
 - 2026-12-30 · [3 封从「死」线索中印钞的营销邮件](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-marketing-emails-that-print-money-from-dead-leads.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 3 Marketing Emails That Print Money From "Dead" Leads  
   归档：`articles/4400-3-封从-死-线索中印钞的营销邮件-eads.md` · 原文：https://liangchenmei.com/growth/maxed/3-marketing-emails-that-print-money-from-dead-leads/
@@ -3875,7 +3875,7 @@
 
 ## 产品与定价（462 篇）
 
-- 2026-12-30 · [The growth tactics that defined 2026](https://kingdom7594.github.io/overseas-site-kb/article/s17-the-growth-tactics-that-defined-2026.html)（Growth Unhinged） — 定义2026年的增长战术——Growth Unhinged回顾2026年增长战术：完成研究、读者调查与千余人虚拟活动，并接入Claude和ChatGPT，全年获410万浏览量。  
+- 2026-12-30 · [The growth tactics that defined 2026](https://kingdom7594.github.io/overseas-site-kb/article/s17-the-growth-tactics-that-defined-2026.html)（Growth Unhinged） — Growth Unhinged 盘点定义 2026 年的 8 条增长战术：定位一致性（找 product-messaging fit 并处处统一说法）、AI 搜索中漏斗内容、让定价可被 AI 读取、围绕精准买家重构付费广告、把创作者与内部专家变成渠道、结合一方与三方数据、把关系之外的环节自动化、从每次发布与老客户中挖掘增量；并展望 2027 年（营销给 AI Agent、MCP/CLI 内收费、自驱 GTM 工作流等）。  
   归档：`articles/5138-The-growth-tactics-that-defined-2026-2026.md` · 原文：https://www.growthunhinged.com/p/the-growth-tactics-that-defined-2026
 - 2026-12-30 · [一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 $100k MRR and 25M Push-Ups with a mobile app (Complete Guide)  
   归档：`articles/4383-一个移动应用做到-10-万美元-MRR-和-2500-万个俯卧撑-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide/
@@ -6570,7 +6570,7 @@
   归档：`articles/5141-第-61-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-3ae64d67-kettletone/
 - 2026-12-31 · [第 62 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,447，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,447（较 3 个月前 +168%），MRR $5,673，累计实收 $45,270。  
   归档：`articles/5142-第-62-期-一人公司做的-MenuVox-2026-年-11-月实收-6-44-uvox.md` · 原文：https://mszmj.com/s/b-3ae64d67-menuvox/
-- 2026-12-31 · [破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247488063.html)（浅滩小虾米） — 一转眼，12 月走完了，整个 2026 年也画上句号咯。 今天按例进行 12 月度总结，这篇文章也会开启赞赏。  
+- 2026-12-31 · [破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247488063.html)（浅滩小虾米） — 浅滩小虾米 2026 年 12 月月度总结（当月 27 篇）：出海站累计破 10 单、首笔 20 刀大单复盘（925 个自然注册中 14 人付费、建过 API Key 的 7 人中 5 人付费）；自动化外链 2.0 从 7,288 条渠道筛掉约 73%；Vercel + Supabase 自建 Umami（含 ChatGPT 归因）、新站拿 ChatGPT 流量的 6 步实操、6 站新手工作台与月入 100 刀复盘。  
   归档：`articles/5139-破-10-单-月入百刀-外链-2-0-完工-12-月出海实战与年度收官精选合集-8063.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247488063&idx=1&sn=4faa86d6e2cc2725432463bb76a291ba&chksm=f03534b9c742bdaff561b43d089fc6412a16f973577730debdf759a09d0369505a90f42b735d#rd
 - 2026-12-30 · [第 59 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,447，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,447（较 3 个月前 +188%），MRR $17,113，累计实收 $136,270。  
   归档：`articles/4371-第-59-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-3ae64d67-pigeonfax/
@@ -6578,7 +6578,7 @@
   归档：`articles/4372-第-60-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-3ae64d67-snoresplit/
 - 2026-12-30 · [第 58 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,247，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,247（较 3 个月前 +312%），MRR $9,897，累计实收 $78,870。  
   归档：`articles/4373-第-58-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-3ae64d67-turtlechart/
-- 2026-12-30 · [独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-172.html)（独立开发变现周刊） — 产品：LaunchDirectories 是一款面向创业团队和 SaaS 发布者的产品收录导航站，汇总 100+ 个创业目录、发布平台及高权威网站，帮助用户选择发布渠道。  
+- 2026-12-30 · [独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-172.html)（独立开发变现周刊） — 独立开发变现周刊第 172 期：主打 WowKeywords——面向 App Store/Google Play 的 ASO 关键词工具（完整买断促销价 $99、原价 $199，覆盖 2 台设备，营收接近 3 万美元）；另收录 LaunchDirectories、MacPip、ServerOS（$2,000 MRR、1,400+ GitHub Stars）、Social Parse、budgetSEO（$839 MRR）、Swipefast、Who Will Fund Me 等 10 个独立开发案例。  
   归档：`articles/4374-独立开发变现周刊-第172期-一款关键词工具-收入接近3万美元--172.md` · 原文：https://www.ezindie.com/weekly/issue-172
 - 2026-12-30 · [$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建](https://kingdom7594.github.io/overseas-site-kb/article/s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html)（良辰美） — 增长案例库社媒与有机增长 在 GTA6 发售前 12 周用 7 个 Grok 代理搭内容桌面，用四渠道把注意力变收入，窗口在发售时关闭。  
   归档：`articles/4384-10-万赚自一个我永远不会玩的游戏-七个-Grok-代理-十二周完整搭建-uild.md` · 原文：https://liangchenmei.com/growth/cases/100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build/

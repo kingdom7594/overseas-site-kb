@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Takuya Matsuyama 与 Inkdrop 深度分析报告 · 网站出海知识库</title>
 <meta name="description" content="增长案例库独立开发 在独立开发者（Indie Hacker）社区中，Takuya Matsuyama（松山卓也）是一个传奇般的存在。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -56,12 +56,42 @@
 <p><strong>6. 高级功能</strong> - 双因素认证（TOTP） - 网页剪藏功能 - 笔记本/标签组织系统 - 全文搜索</p>
 <h4>2.3 技术架构选择</h4>
 <p>Takuya 的技术栈选择体现了独立开发者的智慧：</p>
-<p>| 组件 | 技术选择 | 选择理由 |<br />
-| 桌面端 | Electron + React | 跨平台、可复用代码 |<br />
-| 移动端 | React Native | 与桌面端共享大量代码 |<br />
-| 数据库 | PouchDB + CouchDB | 内置同步、离线优先 |<br />
-| UI 组件 | Semantic UI / NativeBase | 美观的主题支持 |<br />
-| 编辑器 | CodeMirror | 成熟的 Markdown 编辑器基础 |</p>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>技术选择</th>
+<th>选择理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>桌面端</td>
+<td>Electron + React</td>
+<td>跨平台、可复用代码</td>
+</tr>
+<tr>
+<td>移动端</td>
+<td>React Native</td>
+<td>与桌面端共享大量代码</td>
+</tr>
+<tr>
+<td>数据库</td>
+<td>PouchDB + CouchDB</td>
+<td>内置同步、离线优先</td>
+</tr>
+<tr>
+<td>UI 组件</td>
+<td>Semantic UI / NativeBase</td>
+<td>美观的主题支持</td>
+</tr>
+<tr>
+<td>编辑器</td>
+<td>CodeMirror</td>
+<td>成熟的 Markdown 编辑器基础</td>
+</tr>
+</tbody>
+</table>
 <p>这套技术栈的核心优势在于代码复用率极高，一个人可以维护五个平台的应用。</p>
 <h3>模块三：商业模式设计</h3>
 <h4>3.1 定价策略演变</h4>
@@ -134,10 +164,36 @@
 <h3>模块五：Hacker News 病毒式传播策略</h3>
 <h4>5.1 成功的 HN 帖子</h4>
 <p>Takuya 在 Hacker News 上获得了多次病毒式传播：</p>
-<p>| 帖子标题 | 积分 | 评论 | 日期 |<br />
-| How I've Attracted the First 500 Paid Users for My SaaS | 925 | 135 | 2018.10.15 |<br />
-| I've been building a Markdown note-taking app for 3 years | 533 | 269 | 2019.6.5 |<br />
-| Inkdrop — Notebook app for Hackers | 51 | 57 | 2016.6.6 |</p>
+<table>
+<thead>
+<tr>
+<th>帖子标题</th>
+<th>积分</th>
+<th>评论</th>
+<th>日期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How I've Attracted the First 500 Paid Users for My SaaS</td>
+<td>925</td>
+<td>135</td>
+<td>2018.10.15</td>
+</tr>
+<tr>
+<td>I've been building a Markdown note-taking app for 3 years</td>
+<td>533</td>
+<td>269</td>
+<td>2019.6.5</td>
+</tr>
+<tr>
+<td>Inkdrop — Notebook app for Hackers</td>
+<td>51</td>
+<td>57</td>
+<td>2016.6.6</td>
+</tr>
+</tbody>
+</table>
 <p>值得注意的是，获得最高流量的第二篇帖子并非他本人发布，而是其他用户分享的。</p>
 <h4>5.2 HN 成功的关键原则</h4>
 <ul>
@@ -164,11 +220,42 @@
 <p>他选择服务于付费用户，不在免费用户身上浪费时间。这种策略虽然限制了用户基数，但保证了用户质量和可持续性。</p>
 <h3>模块七：竞争格局与差异化策略</h3>
 <h4>7.1 主要竞争对手</h4>
-<p>| 产品 | 定位 | 优势 | 劣势 |<br />
-| Obsidian | 本地文件知识库 | 免费、快速、本地存储 | 同步需付费 |<br />
-| Notion | 全能工作空间 | 功能全面、团队协作 | 速度慢、学习曲线陡 |<br />
-| Evernote | 通用笔记 | 品牌知名度高 | 开发者体验差 |<br />
-| Joplin | 开源笔记 | 免费、开源 | UI/UX 较弱 |</p>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>定位</th>
+<th>优势</th>
+<th>劣势</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Obsidian</td>
+<td>本地文件知识库</td>
+<td>免费、快速、本地存储</td>
+<td>同步需付费</td>
+</tr>
+<tr>
+<td>Notion</td>
+<td>全能工作空间</td>
+<td>功能全面、团队协作</td>
+<td>速度慢、学习曲线陡</td>
+</tr>
+<tr>
+<td>Evernote</td>
+<td>通用笔记</td>
+<td>品牌知名度高</td>
+<td>开发者体验差</td>
+</tr>
+<tr>
+<td>Joplin</td>
+<td>开源笔记</td>
+<td>免费、开源</td>
+<td>UI/UX 较弱</td>
+</tr>
+</tbody>
+</table>
 <h4>7.2 Inkdrop 的差异化</h4>
 <ul>
 <li><strong>专注开发者</strong>：唯一专为开发者设计的付费笔记应用</li>
@@ -278,10 +365,32 @@
 <p><strong>4. 品牌忠诚度</strong> - 用户不仅喜欢产品，也喜欢创始人 - YouTube 建立的情感连接转化为产品忠诚 - 有用户表示"即使不是程序员，也因为喜欢 Takuya 的构建方式而使用 Inkdrop"</p>
 <h3>四、Revenue（收入）</h3>
 <h4>4.1 定价模型</h4>
-<p>| 方案 | 价格 | 特点 |<br />
-| 月付 | $9.98/月 | 灵活，无长期承诺 |<br />
-| 年付 | $99.80/年 | 约17%折扣 |<br />
-| 教育折扣 | 优惠价 | 学生和教育工作者 |</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>价格</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>月付</td>
+<td>$9.98/月</td>
+<td>灵活，无长期承诺</td>
+</tr>
+<tr>
+<td>年付</td>
+<td>$99.80/年</td>
+<td>约17%折扣</td>
+</tr>
+<tr>
+<td>教育折扣</td>
+<td>优惠价</td>
+<td>学生和教育工作者</td>
+</tr>
+</tbody>
+</table>
 <h4>4.2 涨价案例研究</h4>
 <p>2024年1月的涨价是 Inkdrop 历史上最重大的商业决策：</p>
 <p><strong>涨价决定</strong> - 从 $4.90/月涨到 $9.98/月（翻倍） - 从 $49.90/年涨到 $99.80/年</p>
@@ -331,11 +440,32 @@
 <h3>三、增长战略</h3>
 <h4>3.1 有机增长 vs. 付费增长</h4>
 <p>Inkdrop 完全依赖有机增长：</p>
-<p>| 增长类型 | Inkdrop 策略 |<br />
-| 内容营销 | YouTube + 博客 |<br />
-| 社区营销 | HN + Discord |<br />
-| 付费广告 | 无 |<br />
-| 联盟营销 | 无正式计划 |</p>
+<table>
+<thead>
+<tr>
+<th>增长类型</th>
+<th>Inkdrop 策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内容营销</td>
+<td>YouTube + 博客</td>
+</tr>
+<tr>
+<td>社区营销</td>
+<td>HN + Discord</td>
+</tr>
+<tr>
+<td>付费广告</td>
+<td>无</td>
+</tr>
+<tr>
+<td>联盟营销</td>
+<td>无正式计划</td>
+</tr>
+</tbody>
+</table>
 <h4>3.2 可持续增长模型</h4>
 <p>Takuya 的增长哲学是可持续性优先：</p>
 <p>&gt; "我对追求火箭式增长不感兴趣。凭借低流失率，我可以安心地专注于改进应用。可持续性是独立开发的关键。"</p>

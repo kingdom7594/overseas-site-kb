@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>从 0 到 1 构建一个复杂 Agent Skill？一张表就够了 · 网站出海知识库</title>
 <meta name="description" content="Post Container 最近写了个几个复杂 Agent Skill，还在细细打磨中，除了 SEO Audit Agent Skill">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -36,22 +36,90 @@
 <p>先记住两句话：</p>
 <p><strong>模型擅长的</strong>：理解自然语言、归纳总结、写通顺的文字、判断异常、应对边界情况。</p>
 <p><strong>模型搞不定的</strong>：精确计算、格式一致性、公司品牌规范、结构化数据查询、图表样式。这些模型会<strong>幻觉。</strong>它猜一个觉得合理的答案，但那个答案不对。</p>
-<p>| 场景 | 模型做 | 脚本做 |<br />
-| 写一段报告分析文字 | ✅ 能做，而且做得不错 | 没必要 |<br />
-| 从数据库拉上个月销售数据 | ❌ 可能编数据、编字段名 | ✅ 一行 SQL，100% 准确 |<br />
-| 生成一张带公司 logo 和品牌色的图表 | ❌ 颜色、字体、布局几乎必错 | ✅ matplotlib/ECharts 模板，次次一致 |<br />
-| 判断数据有没有异常波动 | ⚠️ 能做但不稳定 | ✅ 阈值规则，可复现 |</p>
+<table>
+<thead>
+<tr>
+<th>场景</th>
+<th>模型做</th>
+<th>脚本做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>写一段报告分析文字</td>
+<td>✅ 能做，而且做得不错</td>
+<td>没必要</td>
+</tr>
+<tr>
+<td>从数据库拉上个月销售数据</td>
+<td>❌ 可能编数据、编字段名</td>
+<td>✅ 一行 SQL，100% 准确</td>
+</tr>
+<tr>
+<td>生成一张带公司 logo 和品牌色的图表</td>
+<td>❌ 颜色、字体、布局几乎必错</td>
+<td>✅ matplotlib/ECharts 模板，次次一致</td>
+</tr>
+<tr>
+<td>判断数据有没有异常波动</td>
+<td>⚠️ 能做但不稳定</td>
+<td>✅ 阈值规则，可复现</td>
+</tr>
+</tbody>
+</table>
 <p><strong>核心判断标准：</strong></p>
 <p><strong>凡是看了不满意会让你重做的东西，用脚本锁死。凡是换一种说法也行的东西，交给模型</strong></p>
 <p><strong>别老想着让模型什么都能干，真不现实</strong></p>
 <h3>二、一张表格，拆清楚</h3>
 <p>以「生成符合公司规范的月度经营分析报告」为例，拆五步。每一步标清楚：谁做、要求什么、有什么 Know-how。</p>
-<p>| 步骤 | 执行方式 | 要求 | Know-how &amp; 规则 | 产出物 |<br />
-| 1. 拉取原始数据 | 纯脚本 | 接口地址、字段名、时间范围精确到不能出错；数据量大做分页；出错得报明确错误码 | SQL/API 脚本放 scripts/ ；连接配置从环境变量读，别写死在脚本里 | 结构化数据文件 |<br />
-| 2. 指标计算与异常检测 | 模型 + 脚本 | 脚本干所有算数活——环比、同比、达成率；模型只读结果，找值得关注的波动，用自然语言解释 | 计算逻辑写死在脚本里，别让模型推公式；阈值规则放 references/thresholds.md ；模型出解读，不出原始数据 | 指标结果表 + 异常清单 |<br />
-| 3. 图表生成 | 纯脚本 | 品牌色、字体、logo 位置、图表类型全锁死；标题格式、坐标轴刻度、数据标签全固定 | 图表模板放 assets/ ；品牌规范放 references/brand-guide.md ；一张图表一个脚本，方便单独调 | PNG/SVG |<br />
-| 4. 报告撰写与排版 | 模型 + 脚本 | 模型写文字——语气、结构、结论；脚本套模板、插图表、统一格式 | 报告模板放 assets/report-template.docx ；写作规范放 references/writing-guide.md ； 脚本管渲染，不管内容 | 完整报告 |<br />
-| 5. 质量审核 | 纯模型 | 通读报告，检查数字是否前后一致、图表和文字对不对应、有没有空白或格式错乱、结论能不能站住 | 检查清单放 references/qc-checklist.md ，逐项核对；发现问题标到审核记录里，别改报告源文件 | 审核记录 + 修订建议 |</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>执行方式</th>
+<th>要求</th>
+<th>Know-how &amp; 规则</th>
+<th>产出物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 拉取原始数据</td>
+<td>纯脚本</td>
+<td>接口地址、字段名、时间范围精确到不能出错；数据量大做分页；出错得报明确错误码</td>
+<td>SQL/API 脚本放 scripts/ ；连接配置从环境变量读，别写死在脚本里</td>
+<td>结构化数据文件</td>
+</tr>
+<tr>
+<td>2. 指标计算与异常检测</td>
+<td>模型 + 脚本</td>
+<td>脚本干所有算数活——环比、同比、达成率；模型只读结果，找值得关注的波动，用自然语言解释</td>
+<td>计算逻辑写死在脚本里，别让模型推公式；阈值规则放 references/thresholds.md ；模型出解读，不出原始数据</td>
+<td>指标结果表 + 异常清单</td>
+</tr>
+<tr>
+<td>3. 图表生成</td>
+<td>纯脚本</td>
+<td>品牌色、字体、logo 位置、图表类型全锁死；标题格式、坐标轴刻度、数据标签全固定</td>
+<td>图表模板放 assets/ ；品牌规范放 references/brand-guide.md ；一张图表一个脚本，方便单独调</td>
+<td>PNG/SVG</td>
+</tr>
+<tr>
+<td>4. 报告撰写与排版</td>
+<td>模型 + 脚本</td>
+<td>模型写文字——语气、结构、结论；脚本套模板、插图表、统一格式</td>
+<td>报告模板放 assets/report-template.docx ；写作规范放 references/writing-guide.md ； 脚本管渲染，不管内容</td>
+<td>完整报告</td>
+</tr>
+<tr>
+<td>5. 质量审核</td>
+<td>纯模型</td>
+<td>通读报告，检查数字是否前后一致、图表和文字对不对应、有没有空白或格式错乱、结论能不能站住</td>
+<td>检查清单放 references/qc-checklist.md ，逐项核对；发现问题标到审核记录里，别改报告源文件</td>
+<td>审核记录 + 修订建议</td>
+</tr>
+</tbody>
+</table>
 <p>你就是个蒸馏员：</p>
 <h3>三、第五步为什么全交给模型</h3>
 <p>这一步别搞脚本。模型的强项就是读东西、挑毛病。</p>

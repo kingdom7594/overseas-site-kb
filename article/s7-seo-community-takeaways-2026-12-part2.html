@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>出海站长社群讨论精华（下）：选题、变现与 SEO 误区 · 网站出海知识库</title>
 <meta name="description" content="这是一个出海独立开发者和 SEO 站长社群 12 月讨论精华的下篇，覆盖 12 月 9 日到 22 日。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -99,15 +99,48 @@
 <h3>变现与商业模式</h3>
 <h4>外贸独立站拆解：Unice.com 的流量结构</h4>
 <p>哥飞用公开数据拆解过一个卖假发的外贸电商独立站 Unice.com，截至 2026 年 12 月：</p>
-<p>| 渠道 | 占比 |<br />
-| 直接访问 | 21% |<br />
-| 付费搜索 | 18% |<br />
-| 展示广告 | 16.89% |<br />
-| 自然搜索（以品牌词为主） | 11% |<br />
-| 联盟推广（Affiliate） | 9% |<br />
-| 社媒达人 | 9% |<br />
-| 外链引荐 | 7% |<br />
-| 邮件营销 | 5.8% |</p>
+<table>
+<thead>
+<tr>
+<th>渠道</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接访问</td>
+<td>21%</td>
+</tr>
+<tr>
+<td>付费搜索</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>展示广告</td>
+<td>16.89%</td>
+</tr>
+<tr>
+<td>自然搜索（以品牌词为主）</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>联盟推广（Affiliate）</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>社媒达人</td>
+<td>9%</td>
+</tr>
+<tr>
+<td>外链引荐</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>邮件营销</td>
+<td>5.8%</td>
+</tr>
+</tbody>
+</table>
 <p>Similarweb 显示它月访问量约 195 万；历史上有过 2.69 万个外链域名，目前只剩约 3500 个。一个做了十多年的站，外链自然流失是常态。流量来源这么分散，说明这是公司化运营、各渠道都在花钱买流量的站，自然搜索只占一成左右。</p>
 <p>哥飞的类比是：外贸电商独立站和 AI 工具站要做的事一样，只是对象不同。</p>
 <ul>
@@ -144,10 +177,32 @@
 </ul>
 <p>两个踩坑提醒：静态生成的站点，一次用户互动操作就可能影响很多页面的排序，强交互页面应该走 SSR 或动态加载；AI 默认生成的多语言配置可能埋下影响全站的大坑。</p>
 <h4>云服务怎么选</h4>
-<p>| 方案 | 优点 | 风险 |<br />
-| GCP 等 serverless | 小流量几乎免费 | 后付费，被攻击一次账单可能很吓人 |<br />
-| VPS / VM | 费用固定 | 端口和后台路径天天被机器人扫描 |<br />
-| Cloudflare 免费版 | 每天 10 万次 Workers 请求，超额直接拒绝 | 额度有限 |</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>优点</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GCP 等 serverless</td>
+<td>小流量几乎免费</td>
+<td>后付费，被攻击一次账单可能很吓人</td>
+</tr>
+<tr>
+<td>VPS / VM</td>
+<td>费用固定</td>
+<td>端口和后台路径天天被机器人扫描</td>
+</tr>
+<tr>
+<td>Cloudflare 免费版</td>
+<td>每天 10 万次 Workers 请求，超额直接拒绝</td>
+<td>额度有限</td>
+</tr>
+</tbody>
+</table>
 <p>有站长的折中方案是：页面放 Cloudflare，API 放 Google Cloud。整理者补充：用后付费的 serverless 一定要设预算告警和用量上限，云厂商默认不会自动熔断。K8S 不适合大多数独立开发者，“基础设施是慢慢长出来的”。</p>
 <h3>合规补充</h3>
 <ul>

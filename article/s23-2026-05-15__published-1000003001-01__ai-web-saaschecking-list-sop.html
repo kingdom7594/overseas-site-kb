@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>ai web saas网站上线模块检查checking list sop · 网站出海知识库</title>
 <meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-15T00:17:36+08:00">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -29,19 +29,77 @@
 <p>AI SaaS 上线检查不是为了求完美，是为了挡住四种灾难：钱收不到、数据漏出去、模型乱执行、事故没人发现。</p>
 <p>下面按 2026 年的 AI Web SaaS 实战标准来写，默认你的产品是：有官网、有登录、有订阅或积分、有 AI 调用、有用户数据、有后台管理、有上线收款目标。</p>
 <h3>TL;DR Cheatsheet</h3>
-<p>| 模块 | 上线前必须通过 | 一票否决红线 |<br />
-| 定位与转化 | 首屏一句话说清楚谁用、解决什么、为什么现在付钱；CTA 可点击；Pricing 可理解 | 用户看 5 秒不知道你卖什么 |<br />
-| 生产环境 | 域名、DNS、HTTPS、CDN、环境变量、生产数据库、日志、备份全部分离 | 还在用测试 key、测试数据库、测试 webhook |<br />
-| 登录与账号 | 注册、登录、找回密码、OAuth、会话过期、RBAC、租户隔离验证完成 | 任意用户能访问别人的数据或后台 |<br />
-| 支付与订阅 | Stripe live mode、产品价格、webhook、发票、退款、升级降级、失败支付处理完成 | 付款成功但用户权益不开通，或重复扣款 |<br />
-| AI 功能 | Prompt injection、越权工具调用、敏感信息泄露、成本爆炸、幻觉误导全部测试 | AI 能访问不该访问的数据，或能执行高风险动作 |<br />
-| 安全 | OWASP ASVS 基础控制、鉴权、输入校验、CSRF/XSS/SQL 注入、密钥管理、CSP/HSTS | API key 泄露、管理员接口裸奔、权限靠前端判断 |<br />
-| 隐私合规 | Privacy Policy、Terms、Cookie、数据删除、数据导出、第三方处理方清单 | 收集 PII 但没有告知、没有删除机制 |<br />
-| 性能与 SEO | Core Web Vitals、移动端、404/500、robots、sitemap、canonical、Search Console | robots 把正式站屏蔽，或 noindex 没删 |<br />
-| 可访问性 | 键盘可用、表单 label、颜色对比、错误提示、语义 HTML | 支付、注册、核心 AI 操作无法被辅助技术使用 |<br />
-| 监控与恢复 | uptime、错误率、AI latency、token 成本、支付失败、告警、rollback、备份恢复演练 | 出事故没人知道，或者知道了也回滚不了 |<br />
-| 运营与支持 | 欢迎邮件、额度说明、客服入口、退款规则、状态页、FAQ、工单流程 | 用户付费后不知道怎么开始，也找不到你 |<br />
-| 上线节奏 | 灰度、冷启动流量、限流、熔断、应急联系人、T+1 复盘 | 一次性全量发布，无监控无回滚 |</p>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>上线前必须通过</th>
+<th>一票否决红线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定位与转化</td>
+<td>首屏一句话说清楚谁用、解决什么、为什么现在付钱；CTA 可点击；Pricing 可理解</td>
+<td>用户看 5 秒不知道你卖什么</td>
+</tr>
+<tr>
+<td>生产环境</td>
+<td>域名、DNS、HTTPS、CDN、环境变量、生产数据库、日志、备份全部分离</td>
+<td>还在用测试 key、测试数据库、测试 webhook</td>
+</tr>
+<tr>
+<td>登录与账号</td>
+<td>注册、登录、找回密码、OAuth、会话过期、RBAC、租户隔离验证完成</td>
+<td>任意用户能访问别人的数据或后台</td>
+</tr>
+<tr>
+<td>支付与订阅</td>
+<td>Stripe live mode、产品价格、webhook、发票、退款、升级降级、失败支付处理完成</td>
+<td>付款成功但用户权益不开通，或重复扣款</td>
+</tr>
+<tr>
+<td>AI 功能</td>
+<td>Prompt injection、越权工具调用、敏感信息泄露、成本爆炸、幻觉误导全部测试</td>
+<td>AI 能访问不该访问的数据，或能执行高风险动作</td>
+</tr>
+<tr>
+<td>安全</td>
+<td>OWASP ASVS 基础控制、鉴权、输入校验、CSRF/XSS/SQL 注入、密钥管理、CSP/HSTS</td>
+<td>API key 泄露、管理员接口裸奔、权限靠前端判断</td>
+</tr>
+<tr>
+<td>隐私合规</td>
+<td>Privacy Policy、Terms、Cookie、数据删除、数据导出、第三方处理方清单</td>
+<td>收集 PII 但没有告知、没有删除机制</td>
+</tr>
+<tr>
+<td>性能与 SEO</td>
+<td>Core Web Vitals、移动端、404/500、robots、sitemap、canonical、Search Console</td>
+<td>robots 把正式站屏蔽，或 noindex 没删</td>
+</tr>
+<tr>
+<td>可访问性</td>
+<td>键盘可用、表单 label、颜色对比、错误提示、语义 HTML</td>
+<td>支付、注册、核心 AI 操作无法被辅助技术使用</td>
+</tr>
+<tr>
+<td>监控与恢复</td>
+<td>uptime、错误率、AI latency、token 成本、支付失败、告警、rollback、备份恢复演练</td>
+<td>出事故没人知道，或者知道了也回滚不了</td>
+</tr>
+<tr>
+<td>运营与支持</td>
+<td>欢迎邮件、额度说明、客服入口、退款规则、状态页、FAQ、工单流程</td>
+<td>用户付费后不知道怎么开始，也找不到你</td>
+</tr>
+<tr>
+<td>上线节奏</td>
+<td>灰度、冷启动流量、限流、熔断、应急联系人、T+1 复盘</td>
+<td>一次性全量发布，无监控无回滚</td>
+</tr>
+</tbody>
+</table>
 <p>几个权威依据你先记住：Web 安全可以用 OWASP ASVS 当验收框架，ASVS 的目的就是给 Web 应用安全控制提供测试和验证标准。 AI SaaS 要额外防 prompt injection、敏感信息泄露、供应链、过度代理、向量/嵌入弱点、无限消耗等 LLM 风险，OWASP LLM Top 10 已经把这些列成 2025 版核心风险。 性能别拍脑袋，Google 的 Core Web Vitals 看的是真实用户体验，包括加载、交互和视觉稳定性。</p>
 <h3>一、真正的上线定义</h3>
 <p>很多独立开发者上线时只检查三件事：页面能不能打开、按钮能不能点、支付能不能跳转。</p>

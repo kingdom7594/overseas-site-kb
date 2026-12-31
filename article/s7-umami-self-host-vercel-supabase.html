@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Umami 自建教程：Vercel + Supabase 免费部署与踩坑 · 网站出海知识库</title>
 <meta name="description" content="Umami 可以只用 Vercel Hobby 加 Supabase 免费档自建，我从 2026 年 3 月用到现在，一个实例下挂了十几个站。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -30,11 +30,37 @@
 <p><strong>第三，一个后台看所有站。</strong> 十几个站挂在同一个实例下，切下拉框就能挨个看实时流量。</p>
 <h4>免费档够用吗</h4>
 <p>2026 年 10 月底，我看过 Vercel 免费档（Hobby）近 30 天的用量，十几个站加起来是这样：</p>
-<p>| 资源项 | 30 天用量 | 免费上限 |<br />
-| Function 调用 | 52K | 1M |<br />
-| Active CPU | 1 小时 2 分钟 | 4 小时 |<br />
-| 内存消耗 | 22.7 GB-hr | 360 GB-hr |<br />
-| Fast Origin 流量 | 84 MB | 10 GB |</p>
+<table>
+<thead>
+<tr>
+<th>资源项</th>
+<th>30 天用量</th>
+<th>免费上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Function 调用</td>
+<td>52K</td>
+<td>1M</td>
+</tr>
+<tr>
+<td>Active CPU</td>
+<td>1 小时 2 分钟</td>
+<td>4 小时</td>
+</tr>
+<tr>
+<td>内存消耗</td>
+<td>22.7 GB-hr</td>
+<td>360 GB-hr</td>
+</tr>
+<tr>
+<td>Fast Origin 流量</td>
+<td>84 MB</td>
+<td>10 GB</td>
+</tr>
+</tbody>
+</table>
 <p>别的都很宽裕，最先可能吃紧的是 Active CPU，用掉了四分之一。所以起步阶段用 Vercel Hobby 加 Supabase 免费档就够了，不用花服务器的钱，也不用折腾备案。</p>
 <p>需要说清楚的是：<strong>Vercel Hobby 的条款只允许个人和非商业用途。</strong> 自己折腾、早期验证没问题；站点开始收费或流量起来后，要升级套餐，或者买台海外 VPS，用 Docker Compose 迁过去。</p>
 <h3>怎么部署 Umami：Vercel + Supabase</h3>

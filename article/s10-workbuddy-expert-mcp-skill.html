@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>把 MCP 做成 WorkBuddy 专家：结构、授权与打包实践 · 网站出海知识库</title>
 <meta name="description" content="继上一篇 ChatGPT 插件实践 之后，我又把支持企业钉钉登录的 MCP 服务接进了 WorkBuddy。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -28,23 +28,79 @@
 <p>制作之前，我先把四件事分开：用户看到什么、AI 按什么流程工作、工具如何调用、业务权限在哪里校验。</p>
 <p>结构示意：专家包定义角色、流程与连接方式，服务端负责认证、权限和业务执行。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 层次 | 负责什么 | 本例中的位置 |<br />
-| 专家清单 | 名称、头像、介绍、推荐问题，以及依赖关系 | .codebuddy-plugin/plugin.json |<br />
-| Agent | 角色、任务边界、结果表达方式 | agents/relay-assistant.md |<br />
-| Skill | 工具选择、操作步骤、幂等重试和失败处理 | skills/relay-workspace/SKILL.md |<br />
-| MCP | 工具定义、输入输出、认证与业务调用 | 远程 Worker 的 /mcp |<br />
-| 业务与存储 | 企业成员核验、数据隔离、实际读写 | Worker、钉钉接口、SQLite Durable Object |</p>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>负责什么</th>
+<th>本例中的位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>专家清单</td>
+<td>名称、头像、介绍、推荐问题，以及依赖关系</td>
+<td>.codebuddy-plugin/plugin.json</td>
+</tr>
+<tr>
+<td>Agent</td>
+<td>角色、任务边界、结果表达方式</td>
+<td>agents/relay-assistant.md</td>
+</tr>
+<tr>
+<td>Skill</td>
+<td>工具选择、操作步骤、幂等重试和失败处理</td>
+<td>skills/relay-workspace/SKILL.md</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>工具定义、输入输出、认证与业务调用</td>
+<td>远程 Worker 的 /mcp</td>
+</tr>
+<tr>
+<td>业务与存储</td>
+<td>企业成员核验、数据隔离、实际读写</td>
+<td>Worker、钉钉接口、SQLite Durable Object</td>
+</tr>
+</tbody>
+</table>
 <p>WorkBuddy 负责运行专家和调用模型。这个示例的 Worker 提供工具与授权服务，所以用户安装专家时，不需要再填写 OpenAI API Key。</p>
 <p><strong>Skill 是一份可以随包维护的操作说明。</strong> 它不会自动从 MCP 中长出来。MCP 告诉模型「有哪些工具、参数是什么」，Skill 补充「什么场景用哪个工具、调用失败怎么处理、怎样确认操作完成」。</p>
 <p>简单的写作或分析专家，可以只包含 Agent。需要调用外部业务时，再加入 MCP；存在稳定的业务操作流程时，再加入 Skill。本例同时需要这两项。</p>
 <h3>第一步：把第一版能力收窄</h3>
 <p>我给第一版只放了四个工具：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 工具 | 用途 | 权限 |<br />
-| get_profile | 查看当前授权成员的工作台资料 | demo.read |<br />
-| list_connections | 查看演示应用连接 | demo.read |<br />
-| list_tasks | 查看个人模拟任务 | demo.read |<br />
-| create_task | 创建个人模拟任务 | demo.write |</p>
+<table>
+<thead>
+<tr>
+<th>工具</th>
+<th>用途</th>
+<th>权限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>get_profile</td>
+<td>查看当前授权成员的工作台资料</td>
+<td>demo.read</td>
+</tr>
+<tr>
+<td>list_connections</td>
+<td>查看演示应用连接</td>
+<td>demo.read</td>
+</tr>
+<tr>
+<td>list_tasks</td>
+<td>查看个人模拟任务</td>
+<td>demo.read</td>
+</tr>
+<tr>
+<td>create_task</td>
+<td>创建个人模拟任务</td>
+<td>demo.write</td>
+</tr>
+</tbody>
+</table>
 <p>这样可以完整验证「连接 → 认证 → 查询 → 写入 → 核对」的流程，出错时也容易判断是哪一层的问题。</p>
 <p>如果已有 REST API，可以在 MCP 工具实现中调用这些接口，做参数和返回值映射。本例直接在 Worker 中实现模拟任务，并将数据存入 Durable Object。两种方式都应在服务端根据已验证的身份确定数据范围。</p>
 <p>例如，<code>list_tasks</code> 不接收一个任意的 <code>userId</code> 来决定查询谁的任务，而是从当前访问令牌解析出工作台用户，再查询该用户的数据。Agent 和 Skill 中的文字约束，不能代替这项服务端校验。</p>
@@ -68,10 +124,32 @@
 <p>第二，本例显式使用 <code>dependencies.mcpServers</code> 引用根目录的 <strong>.mcp.json</strong>。这个文件描述专家运行时要连接的远程服务。</p>
 <p>第三，专家与正式 Connector 是两种交付：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 交付对象 | 核心配置 | 适合的目标 |<br />
-| 专家 | .codebuddy-plugin/plugin.json 、Agent，可带 .mcp.json 和 Skill | 交付有角色和业务流程的助手 |<br />
-| Connector | connector-meta.json 、 mcp.json 或 cli.json ，可带 Skill | 将服务作为通用连接器提供 |<br />
-| 独立 Skill | 独立技能目录中的 SKILL.md 及相关资源 | 单独安装和复用操作流程 |</p>
+<table>
+<thead>
+<tr>
+<th>交付对象</th>
+<th>核心配置</th>
+<th>适合的目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>专家</td>
+<td>.codebuddy-plugin/plugin.json 、Agent，可带 .mcp.json 和 Skill</td>
+<td>交付有角色和业务流程的助手</td>
+</tr>
+<tr>
+<td>Connector</td>
+<td>connector-meta.json 、 mcp.json 或 cli.json ，可带 Skill</td>
+<td>将服务作为通用连接器提供</td>
+</tr>
+<tr>
+<td>独立 Skill</td>
+<td>独立技能目录中的 SKILL.md 及相关资源</td>
+<td>单独安装和复用操作流程</td>
+</tr>
+</tbody>
+</table>
 <p>专家内置 MCP 使用的 <code>x-workbuddy.auth</code>，与正式 Connector 的 <code>auth_mode</code>、<code>server_auth</code> 属于不同配置规范。配置文件应按自己的交付类型编写。</p>
 <h3>第三步：写好专家清单</h3>
 <p>下面是一份完整示例。它保留了本次项目的关键字段，地址和邮箱使用占位值。</p>
@@ -248,10 +326,32 @@
 <p>按官方专家规范，用户召唤专家时，WorkBuddy 会在进入对话前引导完成依赖连接；已经连接的依赖无需每次重新授权。内置 MCP 连接后，在「连接器 → 自定义连接器」中管理。</p>
 <h4>图标要按展示位置分别配置</h4>
 <p>左右滑动查看完整表格。</p>
-<p>| 展示位置 | 配置来源 | 本例处理 |<br />
-| 专家市场和详情 | plugin.json.avatar | avatars/relay.png ，512×512 PNG |<br />
-| MCP 连接引导卡片 | .mcp.json 的 x-workbuddy.icon | 显式引用同一张头像 |<br />
-| 额外 Skill 兼容展示 | 对应宿主支持的 Skill 元数据 | 按需保留，不依赖它设置专家头像 |</p>
+<table>
+<thead>
+<tr>
+<th>展示位置</th>
+<th>配置来源</th>
+<th>本例处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>专家市场和详情</td>
+<td>plugin.json.avatar</td>
+<td>avatars/relay.png ，512×512 PNG</td>
+</tr>
+<tr>
+<td>MCP 连接引导卡片</td>
+<td>.mcp.json 的 x-workbuddy.icon</td>
+<td>显式引用同一张头像</td>
+</tr>
+<tr>
+<td>额外 Skill 兼容展示</td>
+<td>对应宿主支持的 Skill 元数据</td>
+<td>按需保留，不依赖它设置专家头像</td>
+</tr>
+</tbody>
+</table>
 <p>官方专家头像要求 PNG 或 JPG，512×512，不超过 500KB。MCP 卡片图标的相对路径基于 <strong>MCP 声明文件所在目录</strong> 解析。本例 <code>.mcp.json</code> 在专家根目录，所以 <code>./avatars/relay.png</code> 能找到对应图片。</p>
 <p>这也是「包里有图片，界面仍显示默认图标」的常见原因：需要检查具体展示位置读取哪个字段，以及该路径在解压后是否真的存在。</p>
 <h3>第六步：把两段授权流程接完整</h3>
@@ -260,14 +360,44 @@
 <p><strong>钉钉登录成功，只说明身份认证完成。</strong> 用户还要在 Relay 的权限页确认是否允许这次 MCP 连接读取资料、查询或创建任务。</p>
 <p>服务端使用的关键接口包括：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 接口 | 职责 |<br />
-| /.well-known/oauth-protected-resource/mcp | 告诉客户端 /mcp 使用哪个授权服务 |<br />
-| /.well-known/oauth-authorization-server | 公布授权端点、令牌端点、PKCE 等能力 |<br />
-| /oauth/register | 本例用于动态注册 MCP 客户端 |<br />
-| /oauth/authorize | 发起连接和处理用户同意授权 |<br />
-| /oauth/token | 授权码换令牌、刷新令牌 |<br />
-| /oauth/dingtalk/callback | 接收钉钉身份认证回调 |<br />
-| /mcp | 处理经过认证的工具调用 |</p>
+<table>
+<thead>
+<tr>
+<th>接口</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/.well-known/oauth-protected-resource/mcp</td>
+<td>告诉客户端 /mcp 使用哪个授权服务</td>
+</tr>
+<tr>
+<td>/.well-known/oauth-authorization-server</td>
+<td>公布授权端点、令牌端点、PKCE 等能力</td>
+</tr>
+<tr>
+<td>/oauth/register</td>
+<td>本例用于动态注册 MCP 客户端</td>
+</tr>
+<tr>
+<td>/oauth/authorize</td>
+<td>发起连接和处理用户同意授权</td>
+</tr>
+<tr>
+<td>/oauth/token</td>
+<td>授权码换令牌、刷新令牌</td>
+</tr>
+<tr>
+<td>/oauth/dingtalk/callback</td>
+<td>接收钉钉身份认证回调</td>
+</tr>
+<tr>
+<td>/mcp</td>
+<td>处理经过认证的工具调用</td>
+</tr>
+</tbody>
+</table>
 <p>这是本例的授权设计。实际实现还要校验 <code>state</code>、浏览器事务、PKCE S256、目标资源、scope 和回调地址；授权码只能消费一次，刷新令牌需要安全轮换。可以复用成熟授权组件，或使用覆盖这些协议行为的实现。</p>
 <h4>两种回调地址要分开管理</h4>
 <p>钉钉开发者后台配置的是 Worker 的 HTTPS 回调：</p>
@@ -293,10 +423,28 @@
 <p>我会优先使用文件白名单，而不是压缩整个项目目录。白名单中只放专家清单、MCP 连接配置、Agent、Skill、头像和 README。应用密钥、运行日志、用户令牌、个人资料库和 <code>node_modules</code> 都不属于专家包。</p>
 <p>本次生成的产物分别用于不同流程：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 产物 | 用途 |<br />
-| relay-workbuddy-expert-0.2.0.zip | 主专家包，有单个顶层目录，用于专家提交 |<br />
-| relay-workbuddy-skill-0.2.0.zip | 独立 Skill 调试，需要另外连接 MCP |<br />
-| relay-workbuddy-marketplace-0.2.0.zip | CLI 开发市场源，用于开发调试 |</p>
+<table>
+<thead>
+<tr>
+<th>产物</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>relay-workbuddy-expert-0.2.0.zip</td>
+<td>主专家包，有单个顶层目录，用于专家提交</td>
+</tr>
+<tr>
+<td>relay-workbuddy-skill-0.2.0.zip</td>
+<td>独立 Skill 调试，需要另外连接 MCP</td>
+</tr>
+<tr>
+<td>relay-workbuddy-marketplace-0.2.0.zip</td>
+<td>CLI 开发市场源，用于开发调试</td>
+</tr>
+</tbody>
+</table>
 <p>构建成功后，还要解压 <strong>实际生成的主 ZIP</strong>，核对目录层级和文件引用。尤其要确认 <code>.codebuddy-plugin/</code>、<code>.mcp.json</code> 这类隐藏路径没有被压缩工具漏掉，头像和 Skill 资源没有缺失。</p>
 <p>可以直接使用项目已有的构建与验证命令：</p>
 <pre><code>1npm.cmd run workbuddy:build
@@ -307,10 +455,28 @@
 <h3>第八步：分层验证，再走发布流程</h3>
 <p>我会把验证拆成三层，每层确认不同的事情：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 层次 | 至少确认什么 |<br />
-| 服务端 | HTTPS 可达，未认证调用被拒绝，身份和 scope 生效，重复写入可控，数据持久化 |<br />
-| 专家包 | 清单可解析，Agent 与 Skill 引用一致，头像可读取，ZIP 不含凭据和运行数据 |<br />
-| WorkBuddy 客户端 | 专家可召唤，依赖卡片可连接，授权返回正常，真实工具调用与结果核对通过 |</p>
+<table>
+<thead>
+<tr>
+<th>层次</th>
+<th>至少确认什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>服务端</td>
+<td>HTTPS 可达，未认证调用被拒绝，身份和 scope 生效，重复写入可控，数据持久化</td>
+</tr>
+<tr>
+<td>专家包</td>
+<td>清单可解析，Agent 与 Skill 引用一致，头像可读取，ZIP 不含凭据和运行数据</td>
+</tr>
+<tr>
+<td>WorkBuddy 客户端</td>
+<td>专家可召唤，依赖卡片可连接，授权返回正常，真实工具调用与结果核对通过</td>
+</tr>
+</tbody>
+</table>
 <p>实际验收时，我会使用下面这组操作：</p>
 <ul>
 <li>首次召唤专家，完成连接卡片、钉钉登录和 Relay 权限确认。</li>
@@ -333,25 +499,79 @@
 <p>第一版优先提供「列出任务」「创建任务」这类参数清楚、结果可核对的工具。读写分别声明 scope 和工具属性，写操作返回稳定 ID，方便重试和验证。</p>
 <h4>分开维护服务端版本和专家包版本</h4>
 <p>左右滑动查看完整表格。</p>
-<p>| 改动 | 通常需要的动作 |<br />
-| 修复接口内部逻辑，输入输出兼容 | 测试并部署 Worker |<br />
-| 修改名称、头像、推荐问题、Agent 或 Skill | 提升专家包版本，重新构建并按分发渠道更新 |<br />
-| 修改 MCP 地址或认证方式 | 更新依赖配置，并验证现有连接是否需要重新授权 |<br />
-| 新增写权限或改变工具参数 | 同步更新服务、Skill 与包说明，验证权限同意和旧客户端兼容性 |</p>
+<table>
+<thead>
+<tr>
+<th>改动</th>
+<th>通常需要的动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>修复接口内部逻辑，输入输出兼容</td>
+<td>测试并部署 Worker</td>
+</tr>
+<tr>
+<td>修改名称、头像、推荐问题、Agent 或 Skill</td>
+<td>提升专家包版本，重新构建并按分发渠道更新</td>
+</tr>
+<tr>
+<td>修改 MCP 地址或认证方式</td>
+<td>更新依赖配置，并验证现有连接是否需要重新授权</td>
+</tr>
+<tr>
+<td>新增写权限或改变工具参数</td>
+<td>同步更新服务、Skill 与包说明，验证权限同意和旧客户端兼容性</td>
+</tr>
+</tbody>
+</table>
 <p>如果改变数据状态所绑定的域名、企业或应用标识，还要设计状态迁移。本例 Durable Object 的状态标识与这些配置绑定，仅修改配置并不会自动迁移原有用户数据。</p>
 <h4>用同一份来源生成配置和下载包</h4>
 <p>源码目录是配置的维护入口。构建脚本读取源码生成 ZIP 和 Worker 下载内容，避免手工编辑线上 JSON、ZIP 与本地清单，最后出现三套不同版本。</p>
 <h4>把失败当作流程的一部分</h4>
 <p>左右滑动查看完整表格。</p>
-<p>| 现象 | 优先检查 |<br />
-| 提交后解析失败 | ZIP 层级、隐藏目录、必填字段、名称和相对路径 |<br />
-| 专家能显示，连接卡片未出现 | dependencies.mcpServers 引用和 .mcp.json 结构 |<br />
-| 授权完成后回不到客户端 | 区分钉钉回调和客户端回调，检查动态端口与路径 |<br />
-| 提示授权事务过期或浏览器校验失败 | 从客户端重新发起连接，在同一浏览器完成有效事务 |<br />
-| 登录成功，工具仍拒绝访问 | 是否完成 Relay 权限同意、令牌是否面向当前资源、scope 是否足够 |<br />
-| 图标显示默认占位 | 当前界面读取的图标字段、相对路径和实际图片格式 |<br />
-| 登录成功但没有手机号 | 企业应用的手机号权限、通讯录范围，以及响应是否仅有掩码或缺失值 |<br />
-| 服务已经更新，专家介绍仍是旧内容 | 专家包版本与客户端更新状态 |</p>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>优先检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>提交后解析失败</td>
+<td>ZIP 层级、隐藏目录、必填字段、名称和相对路径</td>
+</tr>
+<tr>
+<td>专家能显示，连接卡片未出现</td>
+<td>dependencies.mcpServers 引用和 .mcp.json 结构</td>
+</tr>
+<tr>
+<td>授权完成后回不到客户端</td>
+<td>区分钉钉回调和客户端回调，检查动态端口与路径</td>
+</tr>
+<tr>
+<td>提示授权事务过期或浏览器校验失败</td>
+<td>从客户端重新发起连接，在同一浏览器完成有效事务</td>
+</tr>
+<tr>
+<td>登录成功，工具仍拒绝访问</td>
+<td>是否完成 Relay 权限同意、令牌是否面向当前资源、scope 是否足够</td>
+</tr>
+<tr>
+<td>图标显示默认占位</td>
+<td>当前界面读取的图标字段、相对路径和实际图片格式</td>
+</tr>
+<tr>
+<td>登录成功但没有手机号</td>
+<td>企业应用的手机号权限、通讯录范围，以及响应是否仅有掩码或缺失值</td>
+</tr>
+<tr>
+<td>服务已经更新，专家介绍仍是旧内容</td>
+<td>专家包版本与客户端更新状态</td>
+</tr>
+</tbody>
+</table>
 <p>这一版的能力虽然很小，但每个部分都有明确职责：专家提供入口，Agent 定义角色，Skill 固化流程，MCP 连接工具，服务端执行认证和业务规则。以后增加真实待办、文档查询或审批能力时，就可以沿着这些位置逐项扩展。</p>
 <h3>参考</h3>
 <ul>

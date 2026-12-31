@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>AI自动化做网站：从域名注册到低成本上线全流程和技术栈及必备条件 · 网站出海知识库</title>
 <meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-13T16:07:19+08:00">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -25,17 +25,67 @@
 <p><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/site-building/">建站 / Site Building</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/methodology/">方法论 / Methodology</a><a target="_blank" rel="noopener noreferrer" href="https://liangchenmei.com/weofficial/catalog/tools/">工具 / Tools</a></p>
 <h3>TLDR Cheatsheet</h3>
 <p>辰美，先把话说硬一点：你真正要搭的不是网站，也不是 SaaS，而是一台上站机器。Cloudflare、GitHub、Spaceship 只是零件。机器的目标是：一个想法进来，10 分钟后变成可访问、可收费、可追踪、可迭代的产品</p>
-<p>| 主题 | 最务实选择 | 关键提醒 |<br />
-| 简单 HTML / Landing / 文档站 | Cloudflare Pages | 手工少量项目用 Git 集成；批量站点工厂更适合 Direct Upload + Wrangler + GitHub Actions |<br />
-| 复杂 SaaS / API / AI 工具 | Cloudflare Workers | Workers + D1 + R2 + Durable Objects + Workflows，按需组合 |<br />
-| 域名 | 最省事统一 Cloudflare Registrar；继续 Spaceship 也可以 | Spaceship 最好只当注册商，把 nameserver 指向 Cloudflare，DNS 和部署统一在 Cloudflare |<br />
-| 代码 | GitHub 模板仓库 + GitHub Actions | 每种业务一个模板，不要每次从零写 |<br />
-| 权限 | GitHub Secrets 里放 Cloudflare Token、Account ID、必要的 Spaceship Key/Secret | 不要用 Global API Key，不要把 token 写进代码 |<br />
-| 部署 | Pages 用 wrangler pages deploy ；Workers 用 wrangler deploy | Pages 如果一开始用 Git 集成创建，官方说不能再切到 Direct Upload，所以建项目前先想清楚 |<br />
-| 自定义域名 | Pages/Workers 都可以绑定域名 | Pages 根域名 apex 基本要求该域在 Cloudflare Zone 里并使用 Cloudflare nameserver；Workers Custom Domain 需要 active Cloudflare zone |<br />
-| 自动化机会 | 不是卖部署，是卖速度、卖垂直场景、卖客户结果 | 自动上站只是武器，赚钱靠可复制的业务闭环 |<br />
-| 流量策略 | 不要只押 SEO | 搜索点击正在被 AI 摘要、零点击、平台内流量挤压，要做工具、线索、嵌入式、合作渠道、agent-ready |<br />
-| 商业模式 | Productized service + 微 SaaS + API/数据 + Lead-gen + Managed service | 先收钱服务化，再把重复动作 SaaS 化 |</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>最务实选择</th>
+<th>关键提醒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>简单 HTML / Landing / 文档站</td>
+<td>Cloudflare Pages</td>
+<td>手工少量项目用 Git 集成；批量站点工厂更适合 Direct Upload + Wrangler + GitHub Actions</td>
+</tr>
+<tr>
+<td>复杂 SaaS / API / AI 工具</td>
+<td>Cloudflare Workers</td>
+<td>Workers + D1 + R2 + Durable Objects + Workflows，按需组合</td>
+</tr>
+<tr>
+<td>域名</td>
+<td>最省事统一 Cloudflare Registrar；继续 Spaceship 也可以</td>
+<td>Spaceship 最好只当注册商，把 nameserver 指向 Cloudflare，DNS 和部署统一在 Cloudflare</td>
+</tr>
+<tr>
+<td>代码</td>
+<td>GitHub 模板仓库 + GitHub Actions</td>
+<td>每种业务一个模板，不要每次从零写</td>
+</tr>
+<tr>
+<td>权限</td>
+<td>GitHub Secrets 里放 Cloudflare Token、Account ID、必要的 Spaceship Key/Secret</td>
+<td>不要用 Global API Key，不要把 token 写进代码</td>
+</tr>
+<tr>
+<td>部署</td>
+<td>Pages 用 wrangler pages deploy ；Workers 用 wrangler deploy</td>
+<td>Pages 如果一开始用 Git 集成创建，官方说不能再切到 Direct Upload，所以建项目前先想清楚</td>
+</tr>
+<tr>
+<td>自定义域名</td>
+<td>Pages/Workers 都可以绑定域名</td>
+<td>Pages 根域名 apex 基本要求该域在 Cloudflare Zone 里并使用 Cloudflare nameserver；Workers Custom Domain 需要 active Cloudflare zone</td>
+</tr>
+<tr>
+<td>自动化机会</td>
+<td>不是卖部署，是卖速度、卖垂直场景、卖客户结果</td>
+<td>自动上站只是武器，赚钱靠可复制的业务闭环</td>
+</tr>
+<tr>
+<td>流量策略</td>
+<td>不要只押 SEO</td>
+<td>搜索点击正在被 AI 摘要、零点击、平台内流量挤压，要做工具、线索、嵌入式、合作渠道、agent-ready</td>
+</tr>
+<tr>
+<td>商业模式</td>
+<td>Productized service + 微 SaaS + API/数据 + Lead-gen + Managed service</td>
+<td>先收钱服务化，再把重复动作 SaaS 化</td>
+</tr>
+</tbody>
+</table>
 <p>Cloudflare Pages 的 Git 集成可以连接 GitHub/GitLab，push 后自动部署，并生成预览部署；但官方文档也明确说，用 Git 集成创建的 Pages 项目不能再切换成 Direct Upload。批量自动化上站时，这个坑很要命。</p>
 <h3>0. 先给你一个判断：你现在不要追求会部署，你要追求会复制</h3>
 <p>你现在的问题表面上是：</p>
@@ -215,19 +265,64 @@
 <h3>3.1 你要先做一个总控：Site Factory</h3>
 <p>这个总控可以先很简单，甚至一开始只是一个 Node.js 脚本或 Workers 后台。</p>
 <p>它维护一张表：</p>
-<p>| 字段 | 含义 |<br />
-| site_slug | 项目标识，比如 ai-invoice-checker |<br />
-| site_type | page 或 worker_saas |<br />
-| domain | 主域名 |<br />
-| registrar | cloudflare 或 spaceship |<br />
-| template_repo | 用哪个模板 |<br />
-| github_repo | 生成后的 GitHub repo |<br />
-| cloudflare_project | Pages 项目名或 Worker 名 |<br />
-| zone_id | Cloudflare Zone |<br />
-| status | created / deployed / domain_bound / launched |<br />
-| monetization | affiliate / subscription / lead-gen / service / API |<br />
-| owner | 内部负责人 |<br />
-| created_at | 创建时间 |</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>site_slug</td>
+<td>项目标识，比如 ai-invoice-checker</td>
+</tr>
+<tr>
+<td>site_type</td>
+<td>page 或 worker_saas</td>
+</tr>
+<tr>
+<td>domain</td>
+<td>主域名</td>
+</tr>
+<tr>
+<td>registrar</td>
+<td>cloudflare 或 spaceship</td>
+</tr>
+<tr>
+<td>template_repo</td>
+<td>用哪个模板</td>
+</tr>
+<tr>
+<td>github_repo</td>
+<td>生成后的 GitHub repo</td>
+</tr>
+<tr>
+<td>cloudflare_project</td>
+<td>Pages 项目名或 Worker 名</td>
+</tr>
+<tr>
+<td>zone_id</td>
+<td>Cloudflare Zone</td>
+</tr>
+<tr>
+<td>status</td>
+<td>created / deployed / domain_bound / launched</td>
+</tr>
+<tr>
+<td>monetization</td>
+<td>affiliate / subscription / lead-gen / service / API</td>
+</tr>
+<tr>
+<td>owner</td>
+<td>内部负责人</td>
+</tr>
+<tr>
+<td>created_at</td>
+<td>创建时间</td>
+</tr>
+</tbody>
+</table>
 <p>然后每次上站执行同一条流水线：</p>
 <p>想法录入</p>
 <p>域名查询</p>

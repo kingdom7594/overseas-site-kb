@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>群友追问“怎么让 GPT 抬一手”？新站拿 ChatGPT 流量的 6 步实操手册 · 网站出海知识库</title>
 <meta name="description" content="昨天我去 2 群催同志们提交外链，顺手把文章也转了进去。 这个心情我太懂了。 做老词新站，谷歌沙盒期动不动三五个月不起量，每天打开 GSC 都是一排大光蛋，换谁心态都得崩。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -36,10 +36,36 @@
 <p>很多老哥新站一上线，就天天跑去问 ChatGPT“认不认识我”。</p>
 <p>结果一翻日志，人家爬虫压根就没进来过 Orz。</p>
 <p>先说第一个容易搞混的地方：AI 公司的爬虫不是一种，大致分三类。</p>
-<p>| 爬虫类型 | 常见 UA 标识 | 干啥用的 | 怎么处理 |<br />
-| 搜索建索引 | OAI-SearchBot 、 PerplexityBot 、 Claude-SearchBot 、 bingbot 、 Googlebot | 抓页面进搜索索引，决定 AI 回答里能不能推荐你 | 必须放行 |<br />
-| 实时打开页面 | ChatGPT-User 、 Perplexity-User 、 Claude-User | 用户提问时，AI 替用户实时去读你的网页 | 建议放行 |<br />
-| 模型训练 | GPTBot 、 ClaudeBot 、 CCBot | 抓回去训练大模型 | 看自己意愿，OpenAI 和 Anthropic 官方都说明训练和搜索是分开设置的 |</p>
+<table>
+<thead>
+<tr>
+<th>爬虫类型</th>
+<th>常见 UA 标识</th>
+<th>干啥用的</th>
+<th>怎么处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>搜索建索引</td>
+<td>OAI-SearchBot 、 PerplexityBot 、 Claude-SearchBot 、 bingbot 、 Googlebot</td>
+<td>抓页面进搜索索引，决定 AI 回答里能不能推荐你</td>
+<td>必须放行</td>
+</tr>
+<tr>
+<td>实时打开页面</td>
+<td>ChatGPT-User 、 Perplexity-User 、 Claude-User</td>
+<td>用户提问时，AI 替用户实时去读你的网页</td>
+<td>建议放行</td>
+</tr>
+<tr>
+<td>模型训练</td>
+<td>GPTBot 、 ClaudeBot 、 CCBot</td>
+<td>抓回去训练大模型</td>
+<td>看自己意愿，OpenAI 和 Anthropic 官方都说明训练和搜索是分开设置的</td>
+</tr>
+</tbody>
+</table>
 <p>← 左右滑动查看完整表格 →</p>
 <p><strong>ChatGPT 搜索能不能收录你，看的是 OAI-SearchBot 。</strong> 它被挡了，基本就别想上推荐位了。</p>
 <p><code>ChatGPT-User</code> 不管收录，但用户在对话里让 ChatGPT 打开你网页时，靠的就是它。挡了它，AI 就读不到你实时的正文和价格。</p>
@@ -133,11 +159,37 @@
 </ul>
 <h4>07 一张表带走</h4>
 <p>步骤有点长，我压成了一张节奏表，上线照着打勾就行：</p>
-<p>| 阶段 | 做什么 | 怎么算过关 |<br />
-| 上线当天 | robots.txt 放行搜索和实时爬虫；查 Cloudflare/WAF 有没有误杀；核心页和定价页预渲染；放上 /llms.txt ；接好首次来源归因（含 utm_source=chatgpt.com ） | curl 冒充各家爬虫全部返回 200 ，原始 HTML 里正文完整、价格可见 |<br />
-| 第 1 周 | 交 GSC、Bing Webmaster 和 IndexNow；上线首批 3–5 个答案页、对比页或免费小工具页；跑第一轮 5 道诊断题 | IndexNow 推送返回 200 ；日志里开始出现 OAI-SearchBot ；诊断指出的“读不到”“口径不一致”都处理完 |<br />
-| 第 2–4 周 | 按诊断缺口补长尾场景页和实测教程；交免费目录、挂竞品替代位；提 GitHub Awesome PR；发 2–3 篇技术博客 | 品牌题能答对功能和价格；第三方引用破零；日志里出现 ChatGPT-User |<br />
-| 满月以后 | 每两周复跑一次长尾题；记下 AI 引用的网站反推外链；按渠道复盘“注册 → 体验 → 结账 → 付费” | 有真实成交；把转化好的路径反哺回产品页和新的长尾页 |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>做什么</th>
+<th>怎么算过关</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上线当天</td>
+<td>robots.txt 放行搜索和实时爬虫；查 Cloudflare/WAF 有没有误杀；核心页和定价页预渲染；放上 /llms.txt ；接好首次来源归因（含 utm_source=chatgpt.com ）</td>
+<td>curl 冒充各家爬虫全部返回 200 ，原始 HTML 里正文完整、价格可见</td>
+</tr>
+<tr>
+<td>第 1 周</td>
+<td>交 GSC、Bing Webmaster 和 IndexNow；上线首批 3–5 个答案页、对比页或免费小工具页；跑第一轮 5 道诊断题</td>
+<td>IndexNow 推送返回 200 ；日志里开始出现 OAI-SearchBot ；诊断指出的“读不到”“口径不一致”都处理完</td>
+</tr>
+<tr>
+<td>第 2–4 周</td>
+<td>按诊断缺口补长尾场景页和实测教程；交免费目录、挂竞品替代位；提 GitHub Awesome PR；发 2–3 篇技术博客</td>
+<td>品牌题能答对功能和价格；第三方引用破零；日志里出现 ChatGPT-User</td>
+</tr>
+<tr>
+<td>满月以后</td>
+<td>每两周复跑一次长尾题；记下 AI 引用的网站反推外链；按渠道复盘“注册 → 体验 → 结账 → 付费”</td>
+<td>有真实成交；把转化好的路径反哺回产品页和新的长尾页</td>
+</tr>
+</tbody>
+</table>
 <p>写到这里，同志们应该也看出来了。</p>
 <p><strong>所谓 GEO，跟把 SEO、把产品做好，底层就是一回事。</strong></p>
 <p>没啥见不得人的骚操作，就四句大白话：让机器抓得到你，让外面有人替你作证，把用户最具体的问题答透，再把进来的人稳稳接住。</p>

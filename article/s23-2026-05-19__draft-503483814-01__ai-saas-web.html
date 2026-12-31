@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Ai 产品saas web的上线动作日志 · 网站出海知识库</title>
 <meta name="description" content="返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2026-05-19T20:17:02+08:00">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -27,13 +27,61 @@
 <p>最关键的一句话：</p>
 <p><strong>动作日志记录因，指标系统记录果，中间必须有时间窗口、对象范围、控制组、版本号。否则几周后数据变了，你根本不知道是你做对了，还是市场风向、SEO 波动、数据延迟、季节性、广告、竞品、Google 算法一起在演你。</strong></p>
 <p>你的 AI SaaS Web 上线指标系统可以先按这张 cheatsheet 做：</p>
-<p>| 模块 | 你要记录的动作 | 你要看的指标 | 多久看一次 | 常见误判 |<br />
-| API / AI 模型 | 新模型、新 prompt、新 fallback、新接口、新限流 | p95/p99 延迟、错误率、成功率、token 成本、首 token 时间、用户重试率、输出采纳率 | 5 分钟、1 小时、24 小时 | API 变快了，但输出变差，CVR 反而跌 |<br />
-| GSC / SEO | 新页面、标题改写、description、结构化数据、内链、sitemap、canonical、内容更新 | impressions、clicks、CTR、average position、query cluster、indexed/canonical 状态 | 24 小时仅监控，2 到 8 周判断 | 第 3 天没涨就乱改，是菜鸟行为 |<br />
-| UI / UX | 首页 hero、CTA、导航、pricing、onboarding、表单、demo flow | 点击率、滚动深度、signup start、signup complete、activation、rage click、session replay | 当天到 7 天 | 只看按钮 CTR，不看后面的注册/付费 |<br />
-| CVR / 激活 | 免费试用、支付页、额度策略、模板推荐、AI 结果页 | signup CVR、trial activation、paid CVR、D1/D7 留存、refund、support ticket | 1 到 28 天 | 转化率涨了，但低质量用户也进来了 |<br />
-| 内容 / SEO 长线 | 新 landing page、use case、comparison、template、programmatic SEO | 非品牌点击、query 覆盖、页面组点击、lead、key event | 2 到 12 周 | 把 SEO 当广告，想今天投明天收 |<br />
-| 归因分析 | action_id、release_id、page_id、feature_id、query_cluster_id | action 前后变化、控制组差异、A/B 实验、CausalImpact | 每周复盘 | 没有控制组，靠感觉说“这个动作有效” |</p>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>你要记录的动作</th>
+<th>你要看的指标</th>
+<th>多久看一次</th>
+<th>常见误判</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>API / AI 模型</td>
+<td>新模型、新 prompt、新 fallback、新接口、新限流</td>
+<td>p95/p99 延迟、错误率、成功率、token 成本、首 token 时间、用户重试率、输出采纳率</td>
+<td>5 分钟、1 小时、24 小时</td>
+<td>API 变快了，但输出变差，CVR 反而跌</td>
+</tr>
+<tr>
+<td>GSC / SEO</td>
+<td>新页面、标题改写、description、结构化数据、内链、sitemap、canonical、内容更新</td>
+<td>impressions、clicks、CTR、average position、query cluster、indexed/canonical 状态</td>
+<td>24 小时仅监控，2 到 8 周判断</td>
+<td>第 3 天没涨就乱改，是菜鸟行为</td>
+</tr>
+<tr>
+<td>UI / UX</td>
+<td>首页 hero、CTA、导航、pricing、onboarding、表单、demo flow</td>
+<td>点击率、滚动深度、signup start、signup complete、activation、rage click、session replay</td>
+<td>当天到 7 天</td>
+<td>只看按钮 CTR，不看后面的注册/付费</td>
+</tr>
+<tr>
+<td>CVR / 激活</td>
+<td>免费试用、支付页、额度策略、模板推荐、AI 结果页</td>
+<td>signup CVR、trial activation、paid CVR、D1/D7 留存、refund、support ticket</td>
+<td>1 到 28 天</td>
+<td>转化率涨了，但低质量用户也进来了</td>
+</tr>
+<tr>
+<td>内容 / SEO 长线</td>
+<td>新 landing page、use case、comparison、template、programmatic SEO</td>
+<td>非品牌点击、query 覆盖、页面组点击、lead、key event</td>
+<td>2 到 12 周</td>
+<td>把 SEO 当广告，想今天投明天收</td>
+</tr>
+<tr>
+<td>归因分析</td>
+<td>action_id、release_id、page_id、feature_id、query_cluster_id</td>
+<td>action 前后变化、控制组差异、A/B 实验、CausalImpact</td>
+<td>每周复盘</td>
+<td>没有控制组，靠感觉说“这个动作有效”</td>
+</tr>
+</tbody>
+</table>
 <p>GSC 的 Performance report 里核心指标就是 clicks、impressions、CTR、average position，其中 CTR 是 clicks / impressions；GA4 里“key event”是你标记为对业务重要的事件，比如注册、购买、表单提交、订阅开始。Search Console 更偏“用户到达你网站之前发生了什么”，GA4 更偏“用户进入你网站之后做了什么”，这两个东西必须拼起来看。(Google 支持)</p>
 <h3>先讲一个小故事：为什么你现在觉得日志重要，其实说明你快到增长第二阶段了</h3>
 <p>一个 AI SaaS 创始人做了一个“PDF 转商业计划书”的网站。</p>
@@ -75,30 +123,132 @@
 <h3>动作日志表应该长什么样</h3>
 <p>先建一张表，名字叫 <code>action_log</code>。</p>
 <p>字段这样设计：</p>
-<p>| 字段 | 解释 | 示例 |<br />
-| action_id | 每个动作唯一 ID | ACT-20260518-001 |<br />
-| action_date | 上线时间，统一时区 | 2026-05-18 10:30 PT |<br />
-| action_type | 动作类型 | seo_title_change / ui_hero_copy / api_model_change / pricing_change |<br />
-| surface | 影响区域 | homepage / pricing / onboarding / api_generate_plan |<br />
-| target_entity | 具体对象 | /ai-business-plan-generator |<br />
-| release_id | 代码版本 / commit / deploy ID | deploy_9fd23a |<br />
-| flag_key | feature flag | new_homepage_hero_v2 |<br />
-| variant | 版本 | control / treatment |<br />
-| traffic_allocation | 流量比例 | 20% users |<br />
-| owner | 负责人 | founder |<br />
-| hypothesis | 假设 | 更具体的 H1 会提升 SEO CTR 和 CTA click |<br />
-| primary_metric | 主指标 | GSC CTR by page + hero_cta_click_rate |<br />
-| guardrail_metrics | 护栏指标 | signup CVR、API error、bounce、paid CVR |<br />
-| expected_lag | 预计滞后 | UI 1-3 天；SEO 2-6 周 |<br />
-| baseline_window | 基线窗口 | 上线前 28 天 |<br />
-| analysis_window | 分析窗口 | 上线后 7/14/28 天 |<br />
-| measurement_method | 判断方法 | A/B / before-after / diff-in-diff / causal impact |<br />
-| control_group | 控制组 | similar pages: /ai-proposal-generator |<br />
-| data_sources | 数据源 | GA4、GSC、PostHog、API logs |<br />
-| rollback_plan | 回滚条件 | signup CVR 跌超 15% 且 error 正常 |<br />
-| decision_date | 复盘日期 | 2026-06-15 |<br />
-| decision | 保留/回滚/迭代/不确定 | keep |<br />
-| learning | 学到什么 | CTR 涨，但激活没涨，说明吸引的是浅层用户 |</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>解释</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>action_id</td>
+<td>每个动作唯一 ID</td>
+<td>ACT-20260518-001</td>
+</tr>
+<tr>
+<td>action_date</td>
+<td>上线时间，统一时区</td>
+<td>2026-05-18 10:30 PT</td>
+</tr>
+<tr>
+<td>action_type</td>
+<td>动作类型</td>
+<td>seo_title_change / ui_hero_copy / api_model_change / pricing_change</td>
+</tr>
+<tr>
+<td>surface</td>
+<td>影响区域</td>
+<td>homepage / pricing / onboarding / api_generate_plan</td>
+</tr>
+<tr>
+<td>target_entity</td>
+<td>具体对象</td>
+<td>/ai-business-plan-generator</td>
+</tr>
+<tr>
+<td>release_id</td>
+<td>代码版本 / commit / deploy ID</td>
+<td>deploy_9fd23a</td>
+</tr>
+<tr>
+<td>flag_key</td>
+<td>feature flag</td>
+<td>new_homepage_hero_v2</td>
+</tr>
+<tr>
+<td>variant</td>
+<td>版本</td>
+<td>control / treatment</td>
+</tr>
+<tr>
+<td>traffic_allocation</td>
+<td>流量比例</td>
+<td>20% users</td>
+</tr>
+<tr>
+<td>owner</td>
+<td>负责人</td>
+<td>founder</td>
+</tr>
+<tr>
+<td>hypothesis</td>
+<td>假设</td>
+<td>更具体的 H1 会提升 SEO CTR 和 CTA click</td>
+</tr>
+<tr>
+<td>primary_metric</td>
+<td>主指标</td>
+<td>GSC CTR by page + hero_cta_click_rate</td>
+</tr>
+<tr>
+<td>guardrail_metrics</td>
+<td>护栏指标</td>
+<td>signup CVR、API error、bounce、paid CVR</td>
+</tr>
+<tr>
+<td>expected_lag</td>
+<td>预计滞后</td>
+<td>UI 1-3 天；SEO 2-6 周</td>
+</tr>
+<tr>
+<td>baseline_window</td>
+<td>基线窗口</td>
+<td>上线前 28 天</td>
+</tr>
+<tr>
+<td>analysis_window</td>
+<td>分析窗口</td>
+<td>上线后 7/14/28 天</td>
+</tr>
+<tr>
+<td>measurement_method</td>
+<td>判断方法</td>
+<td>A/B / before-after / diff-in-diff / causal impact</td>
+</tr>
+<tr>
+<td>control_group</td>
+<td>控制组</td>
+<td>similar pages: /ai-proposal-generator</td>
+</tr>
+<tr>
+<td>data_sources</td>
+<td>数据源</td>
+<td>GA4、GSC、PostHog、API logs</td>
+</tr>
+<tr>
+<td>rollback_plan</td>
+<td>回滚条件</td>
+<td>signup CVR 跌超 15% 且 error 正常</td>
+</tr>
+<tr>
+<td>decision_date</td>
+<td>复盘日期</td>
+<td>2026-06-15</td>
+</tr>
+<tr>
+<td>decision</td>
+<td>保留/回滚/迭代/不确定</td>
+<td>keep</td>
+</tr>
+<tr>
+<td>learning</td>
+<td>学到什么</td>
+<td>CTR 涨，但激活没涨，说明吸引的是浅层用户</td>
+</tr>
+</tbody>
+</table>
 <p>这里面最重要的是 <code>hypothesis</code>、<code>primary_metric</code>、<code>guardrail_metrics</code>、<code>expected_lag</code>、<code>control_group</code>。</p>
 <p>没有这几个字段，你后面就会变成“我觉得这个动作好像有效”。</p>
 <h3>第二张表：指标字典 Metric Registry</h3>
@@ -110,17 +260,56 @@
 trial 到付费？<br />
 Google organic landing page 到 key event？</p>
 <p>所以你必须建第二张表，叫 <code>metric_registry</code>。</p>
-<p>| 字段 | 示例 |<br />
-| metric_id | signup_cvr |<br />
-| metric_name | 访问到注册转化率 |<br />
-| formula | signup_completed_users / landing_page_sessions |<br />
-| source | GA4 + product DB |<br />
-| grain | daily / page / channel |<br />
-| owner | growth |<br />
-| freshness_lag | D+3 |<br />
-| caveat | GA4 session 和 GSC click 不能直接一一对应 |<br />
-| primary_dimension | page_id、channel、device |<br />
-| used_for | homepage、SEO landing page、pricing |</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>metric_id</td>
+<td>signup_cvr</td>
+</tr>
+<tr>
+<td>metric_name</td>
+<td>访问到注册转化率</td>
+</tr>
+<tr>
+<td>formula</td>
+<td>signup_completed_users / landing_page_sessions</td>
+</tr>
+<tr>
+<td>source</td>
+<td>GA4 + product DB</td>
+</tr>
+<tr>
+<td>grain</td>
+<td>daily / page / channel</td>
+</tr>
+<tr>
+<td>owner</td>
+<td>growth</td>
+</tr>
+<tr>
+<td>freshness_lag</td>
+<td>D+3</td>
+</tr>
+<tr>
+<td>caveat</td>
+<td>GA4 session 和 GSC click 不能直接一一对应</td>
+</tr>
+<tr>
+<td>primary_dimension</td>
+<td>page_id、channel、device</td>
+</tr>
+<tr>
+<td>used_for</td>
+<td>homepage、SEO landing page、pricing</td>
+</tr>
+</tbody>
+</table>
 <p>尤其要注意，Search Console 的 clicks 和 GA4 的 sessions 不会完全一致。官方也明确说两者计算方式不同，趋势更重要；差异可能来自 tracking、cookie consent、timezone、attribution、canonical URL、非 HTML 页面、bot traffic 等因素。(Google for Developers)</p>
 <p>小故事来了。</p>
 <p>有个创始人看到 GSC clicks 是 1000，GA4 organic sessions 是 620。他第一反应是：GA4 坏了。</p>
@@ -129,29 +318,122 @@ Google organic landing page 到 key event？</p>
 <h3>第三张表：实体映射表 Entity Map</h3>
 <p>你要把所有数据源串起来，必须有统一的 ID。</p>
 <p>最小版本需要这些 ID：</p>
-<p>| ID | 用途 |<br />
-| page_id | 把 URL、canonical URL、GSC page、GA landing page 对齐 |<br />
-| query_cluster_id | 把相似搜索词聚成组，比如 ai resume writer、ai cv generator |<br />
-| feature_id | 把产品功能统一，比如 ai_generate、template_library、export_pdf |<br />
-| api_endpoint_id | 把接口统一，比如 POST /api/generate |<br />
-| prompt_template_id | 把 AI prompt 版本统一 |<br />
-| release_id | 把代码部署统一 |<br />
-| flag_key | 把功能开关统一 |<br />
-| experiment_id | 把 A/B 测试统一 |<br />
-| user_segment_id | free、trial、paid、new_user、returning_user |<br />
-| action_id | 把动作和结果连起来 |</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>page_id</td>
+<td>把 URL、canonical URL、GSC page、GA landing page 对齐</td>
+</tr>
+<tr>
+<td>query_cluster_id</td>
+<td>把相似搜索词聚成组，比如 ai resume writer、ai cv generator</td>
+</tr>
+<tr>
+<td>feature_id</td>
+<td>把产品功能统一，比如 ai_generate、template_library、export_pdf</td>
+</tr>
+<tr>
+<td>api_endpoint_id</td>
+<td>把接口统一，比如 POST /api/generate</td>
+</tr>
+<tr>
+<td>prompt_template_id</td>
+<td>把 AI prompt 版本统一</td>
+</tr>
+<tr>
+<td>release_id</td>
+<td>把代码部署统一</td>
+</tr>
+<tr>
+<td>flag_key</td>
+<td>把功能开关统一</td>
+</tr>
+<tr>
+<td>experiment_id</td>
+<td>把 A/B 测试统一</td>
+</tr>
+<tr>
+<td>user_segment_id</td>
+<td>free、trial、paid、new_user、returning_user</td>
+</tr>
+<tr>
+<td>action_id</td>
+<td>把动作和结果连起来</td>
+</tr>
+</tbody>
+</table>
 <p>为什么 <code>page_id</code> 很重要？</p>
 <p>因为 Search Console 会把页面各种变体的数据归到 Google 选择的 canonical URL 上；如果你用 GA4 里的原始 landing page URL 去拼 GSC，很容易错。(Google 支持)</p>
 <h3>第四张表：每日指标事实表 Daily Metric Fact</h3>
 <p>你最终要让所有指标都变成统一粒度：</p>
 <p><strong>date + entity + segment + metric</strong></p>
 <p>比如：</p>
-<p>| date | entity_type | entity_id | segment | metric_id | value | source |<br />
-| 2026-05-18 | page | homepage | mobile_us | gsc_clicks | 120 | GSC |<br />
-| 2026-05-18 | page | homepage | mobile_us | gsc_ctr | 0.041 | GSC |<br />
-| 2026-05-18 | page | homepage | mobile_us | signup_cvr | 0.032 | GA4 |<br />
-| 2026-05-18 | api | generate_plan | all | p95_latency_ms | 1800 | API logs |<br />
-| 2026-05-18 | prompt | plan_v7 | trial_users | output_acceptance_rate | 0.62 | product DB |</p>
+<table>
+<thead>
+<tr>
+<th>date</th>
+<th>entity_type</th>
+<th>entity_id</th>
+<th>segment</th>
+<th>metric_id</th>
+<th>value</th>
+<th>source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-05-18</td>
+<td>page</td>
+<td>homepage</td>
+<td>mobile_us</td>
+<td>gsc_clicks</td>
+<td>120</td>
+<td>GSC</td>
+</tr>
+<tr>
+<td>2026-05-18</td>
+<td>page</td>
+<td>homepage</td>
+<td>mobile_us</td>
+<td>gsc_ctr</td>
+<td>0.041</td>
+<td>GSC</td>
+</tr>
+<tr>
+<td>2026-05-18</td>
+<td>page</td>
+<td>homepage</td>
+<td>mobile_us</td>
+<td>signup_cvr</td>
+<td>0.032</td>
+<td>GA4</td>
+</tr>
+<tr>
+<td>2026-05-18</td>
+<td>api</td>
+<td>generate_plan</td>
+<td>all</td>
+<td>p95_latency_ms</td>
+<td>1800</td>
+<td>API logs</td>
+</tr>
+<tr>
+<td>2026-05-18</td>
+<td>prompt</td>
+<td>plan_v7</td>
+<td>trial_users</td>
+<td>output_acceptance_rate</td>
+<td>0.62</td>
+<td>product DB</td>
+</tr>
+</tbody>
+</table>
 <p>这张表的价值是：你可以在 dashboard 上画一条时间线，然后把 action_id 作为竖线插进去。</p>
 <p>你会看到：</p>
 <p>5 月 18 日改了首页 H1；<br />
@@ -189,23 +471,80 @@ Alert：API error、CVR 下跌、SEO 大跌、token 成本异常</p>
 <h3>AI 产品要额外记录什么</h3>
 <p>普通 SaaS 看点击、转化、留存。AI SaaS 还要看模型这一层。</p>
 <p>你要记录：</p>
-<p>| 指标 | 为什么重要 |<br />
-| model_provider | 不同模型质量、成本、延迟不同 |<br />
-| model_name | 版本切换会影响输出 |<br />
-| prompt_template_id | prompt 改动就是产品改动 |<br />
-| input_tokens | 成本和延迟来源 |<br />
-| output_tokens | 成本和用户体验来源 |<br />
-| total_cost | 每次生成成本 |<br />
-| time_to_first_token | 流式体验的关键 |<br />
-| total_generation_time | 完整等待时间 |<br />
-| retry_count | 用户不满意的信号 |<br />
-| regenerate_count | 输出质量信号 |<br />
-| edit_after_generation | 输出可用性信号 |<br />
-| export/download/copy | 输出被采纳信号 |<br />
-| user_rating | 显性质量反馈 |<br />
-| eval_score | 自动评估质量 |<br />
-| safety_refusal_rate | 安全和可用性平衡 |<br />
-| hallucination_reported | AI 产品特有风险 |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>为什么重要</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>model_provider</td>
+<td>不同模型质量、成本、延迟不同</td>
+</tr>
+<tr>
+<td>model_name</td>
+<td>版本切换会影响输出</td>
+</tr>
+<tr>
+<td>prompt_template_id</td>
+<td>prompt 改动就是产品改动</td>
+</tr>
+<tr>
+<td>input_tokens</td>
+<td>成本和延迟来源</td>
+</tr>
+<tr>
+<td>output_tokens</td>
+<td>成本和用户体验来源</td>
+</tr>
+<tr>
+<td>total_cost</td>
+<td>每次生成成本</td>
+</tr>
+<tr>
+<td>time_to_first_token</td>
+<td>流式体验的关键</td>
+</tr>
+<tr>
+<td>total_generation_time</td>
+<td>完整等待时间</td>
+</tr>
+<tr>
+<td>retry_count</td>
+<td>用户不满意的信号</td>
+</tr>
+<tr>
+<td>regenerate_count</td>
+<td>输出质量信号</td>
+</tr>
+<tr>
+<td>edit_after_generation</td>
+<td>输出可用性信号</td>
+</tr>
+<tr>
+<td>export/download/copy</td>
+<td>输出被采纳信号</td>
+</tr>
+<tr>
+<td>user_rating</td>
+<td>显性质量反馈</td>
+</tr>
+<tr>
+<td>eval_score</td>
+<td>自动评估质量</td>
+</tr>
+<tr>
+<td>safety_refusal_rate</td>
+<td>安全和可用性平衡</td>
+</tr>
+<tr>
+<td>hallucination_reported</td>
+<td>AI 产品特有风险</td>
+</tr>
+</tbody>
+</table>
 <p>OpenTelemetry 已经有 GenAI 相关语义约定，包括 token usage、operation duration、time to first token 等指标；Phoenix 文档也把 AI 输出评估定义为衡量准确性、groundedness、安全性、相关性等质量维度的方式，因为 LLM 输出不像传统软件那样只靠简单断言测试。(OpenTelemetry)</p>
 <p>小故事。</p>
 <p>一个 AI 简历生成器把模型从便宜模型换到高级模型。创始人只看到了用户满意度涨了，以为赚了。一个月后账单来了，毛利率被吃掉一半。</p>
@@ -231,20 +570,82 @@ expected lag：quality 1-3 天，paid 7-14 天，margin 30 天</p>
 第二天回来<br />
 第七天还在用</p>
 <p>然后事件就这么埋：</p>
-<p>| 阶段 | 事件名 | 关键属性 |<br />
-| 访问 | page_viewed | page_id、channel、device、utm |<br />
-| 意图 | cta_clicked | page_id、cta_id、copy_version |<br />
-| 注册 | signup_started | source、page_id |<br />
-| 注册完成 | signup_completed | auth_method、plan_intent |<br />
-| AI 生成 | generation_started | feature_id、prompt_template_id、model |<br />
-| AI 成功 | generation_completed | latency、tokens、cost、output_type |<br />
-| AI 失败 | generation_failed | error_type、model、fallback_used |<br />
-| 输出采纳 | output_accepted | action: copy/export/download |<br />
-| 重试 | generation_regenerated | reason、attempt_number |<br />
-| 激活 | user_activated | activation_rule_version |<br />
-| 付费 | checkout_started | plan、price_version |<br />
-| 支付 | subscription_started | plan、coupon、billing_period |<br />
-| 留存 | user_returned | days_since_signup |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>事件名</th>
+<th>关键属性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>访问</td>
+<td>page_viewed</td>
+<td>page_id、channel、device、utm</td>
+</tr>
+<tr>
+<td>意图</td>
+<td>cta_clicked</td>
+<td>page_id、cta_id、copy_version</td>
+</tr>
+<tr>
+<td>注册</td>
+<td>signup_started</td>
+<td>source、page_id</td>
+</tr>
+<tr>
+<td>注册完成</td>
+<td>signup_completed</td>
+<td>auth_method、plan_intent</td>
+</tr>
+<tr>
+<td>AI 生成</td>
+<td>generation_started</td>
+<td>feature_id、prompt_template_id、model</td>
+</tr>
+<tr>
+<td>AI 成功</td>
+<td>generation_completed</td>
+<td>latency、tokens、cost、output_type</td>
+</tr>
+<tr>
+<td>AI 失败</td>
+<td>generation_failed</td>
+<td>error_type、model、fallback_used</td>
+</tr>
+<tr>
+<td>输出采纳</td>
+<td>output_accepted</td>
+<td>action: copy/export/download</td>
+</tr>
+<tr>
+<td>重试</td>
+<td>generation_regenerated</td>
+<td>reason、attempt_number</td>
+</tr>
+<tr>
+<td>激活</td>
+<td>user_activated</td>
+<td>activation_rule_version</td>
+</tr>
+<tr>
+<td>付费</td>
+<td>checkout_started</td>
+<td>plan、price_version</td>
+</tr>
+<tr>
+<td>支付</td>
+<td>subscription_started</td>
+<td>plan、coupon、billing_period</td>
+</tr>
+<tr>
+<td>留存</td>
+<td>user_returned</td>
+<td>days_since_signup</td>
+</tr>
+</tbody>
+</table>
 <p>这里重点不是事件多，而是每个事件都能回答一个增长问题。</p>
 <p><code>generation_started</code> 到 <code>generation_completed</code> 掉了，说明 API 或模型问题。<br />
 <code>generation_completed</code> 到 <code>output_accepted</code> 掉了，说明 AI 输出质量问题。<br />
@@ -257,22 +658,81 @@ expected lag：quality 1-3 天，paid 7-14 天，margin 30 天</p>
 <p>比如一条 SEO 页面：</p>
 <p><code>/ai-business-plan-generator</code></p>
 <p>你要看：</p>
-<p>| 层级 | 指标 |<br />
-| SERP 曝光 | impressions |<br />
-| SERP 吸引力 | CTR |<br />
-| SERP 位置 | average position |<br />
-| 到站质量 | engagement rate / bounce / scroll |<br />
-| 意图质量 | CTA click |<br />
-| 注册 | signup CVR |<br />
-| 产品价值 | first_generation_success |<br />
-| 商业结果 | paid CVR |</p>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>指标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SERP 曝光</td>
+<td>impressions</td>
+</tr>
+<tr>
+<td>SERP 吸引力</td>
+<td>CTR</td>
+</tr>
+<tr>
+<td>SERP 位置</td>
+<td>average position</td>
+</tr>
+<tr>
+<td>到站质量</td>
+<td>engagement rate / bounce / scroll</td>
+</tr>
+<tr>
+<td>意图质量</td>
+<td>CTA click</td>
+</tr>
+<tr>
+<td>注册</td>
+<td>signup CVR</td>
+</tr>
+<tr>
+<td>产品价值</td>
+<td>first_generation_success</td>
+</tr>
+<tr>
+<td>商业结果</td>
+<td>paid CVR</td>
+</tr>
+</tbody>
+</table>
 <p>Google 官方也建议把 Search Console 和 GA 一起看，因为前者解释用户如何在 Google Search 发现你，后者解释用户进入网站后如何互动；如果要最详细地减少差异，官方建议通过 Search Console bulk export 和 GA4 BigQuery export 在 BigQuery 合并。(Google for Developers)</p>
 <p>你还可以做一个 SEO 四象限：</p>
-<p>| 情况 | 意味着什么 | 动作 |<br />
-| 高 impressions，低 CTR | 页面有曝光，但标题/描述不吸引或意图不准 | 改 title、meta、rich snippet |<br />
-| 高 CTR，低 signup | 搜索结果吸引人，但 landing page 承接差 | 改 hero、demo、CTA |<br />
-| 高 signup，低 activation | 用户被吸引注册，但产品第一步失败 | 改 onboarding、模板、AI 输出 |<br />
-| 高 activation，低 paid | 用户有价值感，但商业转化卡住 | 改 pricing、额度、付费触发点 |</p>
+<table>
+<thead>
+<tr>
+<th>情况</th>
+<th>意味着什么</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>高 impressions，低 CTR</td>
+<td>页面有曝光，但标题/描述不吸引或意图不准</td>
+<td>改 title、meta、rich snippet</td>
+</tr>
+<tr>
+<td>高 CTR，低 signup</td>
+<td>搜索结果吸引人，但 landing page 承接差</td>
+<td>改 hero、demo、CTA</td>
+</tr>
+<tr>
+<td>高 signup，低 activation</td>
+<td>用户被吸引注册，但产品第一步失败</td>
+<td>改 onboarding、模板、AI 输出</td>
+</tr>
+<tr>
+<td>高 activation，低 paid</td>
+<td>用户有价值感，但商业转化卡住</td>
+<td>改 pricing、额度、付费触发点</td>
+</tr>
+</tbody>
+</table>
 <p>Search Console 的 bubble chart 思路也类似：用多个指标和维度一起看 query 表现，而不是只盯一个排名数字。(Google for Developers)</p>
 <h3>具体观察窗口：别把 SEO 当实时指标</h3>
 <p>你可以用这个节奏：</p>
@@ -803,14 +1263,52 @@ Action Review</p>
 <li>做最终 decision：keep / rollback / iterate / inconclusive</li>
 </ul>
 <h3>5W2H</h3>
-<p>| 维度 | 你要问的问题 | 标准答案 |<br />
-| Why | 为什么做这个动作？ | 因为某个指标或用户路径存在明确瓶颈，不是因为创始人突然手痒 |<br />
-| What | 到底改了什么？ | 一个可描述、可定位、可回滚的具体干预，比如首页 H1、pricing CTA、prompt v7 |<br />
-| Who | 影响谁？ | 哪类用户、哪类流量、哪个国家、哪个设备、哪个 plan、哪个 cohort |<br />
-| When | 什么时候上线，什么时候看？ | 上线时间、数据成熟时间、短期窗口、长期窗口全部写清楚 |<br />
-| Where | 影响哪个位置？ | 页面、接口、prompt、funnel step、SEO query cluster、feature flag |<br />
-| How | 怎么判断有没有效果？ | A/B 优先；不能 A/B 就控制组；不能控制就时间序列；都没有就低置信度 before-after |<br />
-| How much | 成本和收益是多少？ | 不只看 CVR，也看 token 成本、毛利、退款、客服、留存、长期 SEO 收益 |</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>你要问的问题</th>
+<th>标准答案</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Why</td>
+<td>为什么做这个动作？</td>
+<td>因为某个指标或用户路径存在明确瓶颈，不是因为创始人突然手痒</td>
+</tr>
+<tr>
+<td>What</td>
+<td>到底改了什么？</td>
+<td>一个可描述、可定位、可回滚的具体干预，比如首页 H1、pricing CTA、prompt v7</td>
+</tr>
+<tr>
+<td>Who</td>
+<td>影响谁？</td>
+<td>哪类用户、哪类流量、哪个国家、哪个设备、哪个 plan、哪个 cohort</td>
+</tr>
+<tr>
+<td>When</td>
+<td>什么时候上线，什么时候看？</td>
+<td>上线时间、数据成熟时间、短期窗口、长期窗口全部写清楚</td>
+</tr>
+<tr>
+<td>Where</td>
+<td>影响哪个位置？</td>
+<td>页面、接口、prompt、funnel step、SEO query cluster、feature flag</td>
+</tr>
+<tr>
+<td>How</td>
+<td>怎么判断有没有效果？</td>
+<td>A/B 优先；不能 A/B 就控制组；不能控制就时间序列；都没有就低置信度 before-after</td>
+</tr>
+<tr>
+<td>How much</td>
+<td>成本和收益是多少？</td>
+<td>不只看 CVR，也看 token 成本、毛利、退款、客服、留存、长期 SEO 收益</td>
+</tr>
+</tbody>
+</table>
 <p>最终标准只有一个：</p>
 <p><strong>每次上线之后，团队必须能在 2 到 8 周后回答：这次动作是否有效，证据是什么，副作用是什么，下一次怎么复用。</strong></p></div></div>
 </div>

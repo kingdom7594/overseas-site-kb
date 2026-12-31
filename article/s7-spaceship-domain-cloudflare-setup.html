@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Spaceship 买域名并绑定 Cloudflare：新手保姆级步骤 · 网站出海知识库</title>
 <meta name="description" content="买好域名之后怎么绑定到 Cloudflare，是不少新手遇到的第一道门槛。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -62,12 +62,42 @@ bob.ns.cloudflare.com
 <h3>绑定之后：部署网站</h3>
 <p>接下来就是写代码开发的时间。把工程部署到 Cloudflare Pages，设置好自定义域名，指向你刚刚绑定的这个域名，网站就在互联网上上线了。</p>
 <h3>流程速查表</h3>
-<p>| 阶段 | 平台 | 要做的事 |<br />
-| 买域名 | Spaceship | 购买域名，可用国内 Visa 信用卡支付 |<br />
-| 添加域名 | Cloudflare | Add a domain，选 Free 套餐，确认 DNS 记录 |<br />
-| 获取地址 | Cloudflare | 复制分配的两个 Name Server |<br />
-| 移交权限 | Spaceship | Name Servers 改为 Custom DNS，粘贴并保存 |<br />
-| 上线 | Cloudflare Pages | 部署工程并设置自定义域名 |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>平台</th>
+<th>要做的事</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买域名</td>
+<td>Spaceship</td>
+<td>购买域名，可用国内 Visa 信用卡支付</td>
+</tr>
+<tr>
+<td>添加域名</td>
+<td>Cloudflare</td>
+<td>Add a domain，选 Free 套餐，确认 DNS 记录</td>
+</tr>
+<tr>
+<td>获取地址</td>
+<td>Cloudflare</td>
+<td>复制分配的两个 Name Server</td>
+</tr>
+<tr>
+<td>移交权限</td>
+<td>Spaceship</td>
+<td>Name Servers 改为 Custom DNS，粘贴并保存</td>
+</tr>
+<tr>
+<td>上线</td>
+<td>Cloudflare Pages</td>
+<td>部署工程并设置自定义域名</td>
+</tr>
+</tbody>
+</table>
 <h3>小结</h3>
 <p>从 Spaceship 买域名到绑定 Cloudflare，关键就是在 Cloudflare 拿到两个 Name Server，并在 Spaceship 改成 Custom DNS。这是目前出海最主流的一条路径，但不是唯一的，你也可以根据自己的技术栈绑定到 Vercel 等平台。我的所有站点基本都靠 Cloudflare 免费托管和 CDN 加速，以上做法是我自己的实操流程，可以作为参考，再根据自己的需求灵活调整。</p></div></div>
 </div>

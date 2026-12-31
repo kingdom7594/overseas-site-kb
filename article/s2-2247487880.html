@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>被问最多的 Umami 自建指南：Vercel + Supabase 免费挂十几个站，附 ChatGPT 归因 · 网站出海知识库</title>
 <meta name="description" content="昨天刚从朋友那边回到家。 前几天病了一场，积压的事情得一件件捡起来了。 先从这几天被问得最多的一个问题开始。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -44,11 +44,37 @@
 <p>十几个站都挂在同一个实例下，切下拉框就能挨个看实时流量，不用像 GA4 那样切来切去。</p>
 <p>再说钱。</p>
 <p>我 10 月底看过一次 Vercel 免费档（Hobby）近 30 天的用量，十几个站加起来是这样的：</p>
-<p>| 资源项 | 30 天用量 | 免费上限 |<br />
-| Function 调用 | 52K | 1M |<br />
-| Active CPU | 1 小时 2 分钟 | 4 小时 |<br />
-| 内存消耗 | 22.7 GB-hr | 360 GB-hr |<br />
-| Fast Origin 流量 | 84 MB | 10 GB |</p>
+<table>
+<thead>
+<tr>
+<th>资源项</th>
+<th>30 天用量</th>
+<th>免费上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Function 调用</td>
+<td>52K</td>
+<td>1M</td>
+</tr>
+<tr>
+<td>Active CPU</td>
+<td>1 小时 2 分钟</td>
+<td>4 小时</td>
+</tr>
+<tr>
+<td>内存消耗</td>
+<td>22.7 GB-hr</td>
+<td>360 GB-hr</td>
+</tr>
+<tr>
+<td>Fast Origin 流量</td>
+<td>84 MB</td>
+<td>10 GB</td>
+</tr>
+</tbody>
+</table>
 <p>别的都很宽裕，最先可能吃紧的是 Active CPU，用掉了四分之一。</p>
 <p>所以起步阶段用 Vercel Hobby 加 Supabase 免费档就够了，不用花服务器的钱，也不用折腾备案。</p>
 <p>但有一点要说清楚：<strong>Vercel Hobby 的条款只允许个人和非商业用途。</strong></p>

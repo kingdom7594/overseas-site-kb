@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Google 搜索与 SEO：原理、AI 搜索和效果衡量 · 网站出海知识库</title>
 <meta name="description" content="这篇按 Google 官方文档，把网页从被抓取到出现在搜索结果里的过程、2026 年 AI 搜索带来的变化，以及怎样衡量 SEO 对询盘的影响串成一条线。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -29,13 +29,47 @@
 <h3>二、Google 怎样找到并挑选网页</h3>
 <p>Google 不会等你按下回车才去访问整个互联网。它持续发现和读取网页，整理成索引；搜索发生时，再从索引里挑出结果。<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/fundamentals/how-search-works">官方文档</a>把这个过程分成抓取、编入索引、呈现搜索结果三段。</p>
 <p>排查问题时三段不够细，可以拆成六步，每一步单独验证：</p>
-<p>| 阶段 | 做什么 | 怎么验证 |<br />
-| 发现 | 知道网址存在 | 有无内链、是否在站点地图 |<br />
-| 抓取 | 拿到网页 | 状态码、robots.txt |<br />
-| 渲染 | 执行脚本，读出内容 | 网址检查的实时测试截图 |<br />
-| 索引 | 收录，选定代表网址 | 网址检查的索引状态 |<br />
-| 排名 | 针对查询挑选结果 | 真实搜索结果 |<br />
-| 呈现 | 决定展示形式 | 链接、图片或 AI 回答来源 |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>做什么</th>
+<th>怎么验证</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发现</td>
+<td>知道网址存在</td>
+<td>有无内链、是否在站点地图</td>
+</tr>
+<tr>
+<td>抓取</td>
+<td>拿到网页</td>
+<td>状态码、robots.txt</td>
+</tr>
+<tr>
+<td>渲染</td>
+<td>执行脚本，读出内容</td>
+<td>网址检查的实时测试截图</td>
+</tr>
+<tr>
+<td>索引</td>
+<td>收录，选定代表网址</td>
+<td>网址检查的索引状态</td>
+</tr>
+<tr>
+<td>排名</td>
+<td>针对查询挑选结果</td>
+<td>真实搜索结果</td>
+</tr>
+<tr>
+<td>呈现</td>
+<td>决定展示形式</td>
+<td>链接、图片或 AI 回答来源</td>
+</tr>
+</tbody>
+</table>
 <p>每一步都可能失败：提交站点地图不等于会被抓取，抓取不等于会被索引，索引也不等于会有曝光。页面没有流量时，先找出断在哪一步，再决定做什么。网页还没被索引，讨论它的点击率就没有意义。</p>
 <h4>为什么是这个网页</h4>
 <p>图里的三个页面是虚构示例。对搜「316 stainless steel flange supplier」的采购员，只写「高品质、价格优惠」的 A 和反复堆产品名的 B 都帮不上忙；C 给了尺寸、材质、检测、交期和询价入口，能让他往下走。</p>
@@ -47,13 +81,47 @@
 <p>这七层是一个工作顺序框架，不对应 Google 的排名因素：下层没做好，上层的投入多半白费。站内每一层都有更详细的文章，这里只讲要点和最常见的坑。</p>
 <h4>1. 从真实需求出发</h4>
 <p>关键词是需求留下的线索。同一种产品，搜索的说法不同，想做的事也不同（虚构示例，不是实测搜索量）：</p>
-<p>| 搜索表达 | 想做什么 | 适合的页面 |<br />
-| what is a flange | 认识产品 | 知识介绍 |<br />
-| 304 vs 316 flange | 比较材质 | 选型指南 |<br />
-| flange dimensions chart | 查尺寸 | 参数表 |<br />
-| ANSI B16.5 flange | 确认标准 | 标准与产品页 |<br />
-| flange manufacturer | 找厂家 | 企业与系列页 |<br />
-| custom flange supplier | 找定制 | 定制服务页 |</p>
+<table>
+<thead>
+<tr>
+<th>搜索表达</th>
+<th>想做什么</th>
+<th>适合的页面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what is a flange</td>
+<td>认识产品</td>
+<td>知识介绍</td>
+</tr>
+<tr>
+<td>304 vs 316 flange</td>
+<td>比较材质</td>
+<td>选型指南</td>
+</tr>
+<tr>
+<td>flange dimensions chart</td>
+<td>查尺寸</td>
+<td>参数表</td>
+</tr>
+<tr>
+<td>ANSI B16.5 flange</td>
+<td>确认标准</td>
+<td>标准与产品页</td>
+</tr>
+<tr>
+<td>flange manufacturer</td>
+<td>找厂家</td>
+<td>企业与系列页</td>
+</tr>
+<tr>
+<td>custom flange supplier</td>
+<td>找定制</td>
+<td>定制服务页</td>
+</tr>
+</tbody>
+</table>
 <p>实际选题从销售反复被问到的问题开始，再用 Search Console 里的搜索词、目标市场和真实搜索结果核对。含义相近的查询由一个页面覆盖即可，不必一词一页。</p>
 <h4>2. 让网页进得了索引</h4>
 <p>技术 SEO 处理网页进入搜索系统的障碍：状态码、robots.txt、noindex、站点地图、规范网址（canonical）、要靠脚本才显示的内容、内部链接和移动端可用性。</p>
@@ -114,13 +182,47 @@
 <p>四套数据各管一段。<a target="_blank" rel="noopener noreferrer" href="https://search.google.com/search-console/">Search Console</a> 回答 Google 怎样发现、展示这个网站，用户点了什么；<a target="_blank" rel="noopener noreferrer" href="https://analytics.google.com/">Google Analytics</a> 回答访客到站后做了什么；<a target="_blank" rel="noopener noreferrer" href="https://trends.google.com/">Google Trends</a> 回答市场的搜索兴趣怎样变化，它给的是相对值，不是搜索量；CRM 或业务记录回答询盘是否真实、有效、最后有没有成交。</p>
 <p>Search Console 的点击数和 GA4 的会话数本来就对不上：两者的计数方式、时区、数据处理和归因都不一样，<a target="_blank" rel="noopener noreferrer" href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console">Google 有专门的说明</a>。</p>
 <p>常用指标和最容易看错的地方：</p>
-<p>| 指标 | 怎么算 | 容易看错的地方 |<br />
-| 重要页面收录率 | 已收录 ÷ 应收录 | 分母只算该索引的业务页 |<br />
-| CTR | 点击 ÷ 曝光 | 新词排名低时会拉低 |<br />
-| 平均位置 | 有曝光时的平均 | 不是固定名次，要分维度看 |<br />
-| 非品牌搜索 | 去掉品牌词的表现 | 品牌分类不是人人可用 |<br />
-| AI 搜索展示 | GSC 生成式 AI 报告 | 已含在总体报告里 |<br />
-| 有效询盘率 | 有效 ÷ 收到的询盘 | 「有效」先和销售定口径 |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>怎么算</th>
+<th>容易看错的地方</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>重要页面收录率</td>
+<td>已收录 ÷ 应收录</td>
+<td>分母只算该索引的业务页</td>
+</tr>
+<tr>
+<td>CTR</td>
+<td>点击 ÷ 曝光</td>
+<td>新词排名低时会拉低</td>
+</tr>
+<tr>
+<td>平均位置</td>
+<td>有曝光时的平均</td>
+<td>不是固定名次，要分维度看</td>
+</tr>
+<tr>
+<td>非品牌搜索</td>
+<td>去掉品牌词的表现</td>
+<td>品牌分类不是人人可用</td>
+</tr>
+<tr>
+<td>AI 搜索展示</td>
+<td>GSC 生成式 AI 报告</td>
+<td>已含在总体报告里</td>
+</tr>
+<tr>
+<td>有效询盘率</td>
+<td>有效 ÷ 收到的询盘</td>
+<td>「有效」先和销售定口径</td>
+</tr>
+</tbody>
+</table>
 <p>平均位置为什么会骗人，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/search-console-one-impression-ranking/">排名第 3，却只有 1 次曝光</a>；哪些数字值得进月报，见<a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-monthly-report-metric-cuts/">SEO 月报砍指标</a>。</p>
 <h4>自己调一下增长模型</h4>
 <p>SEO 业务增长模拟器 · 虚构参数</p>
@@ -136,26 +238,85 @@
 <p>模型假设一次点击就是一次访问，忽略重复访问、跨月成交和归因损失。真实分析要用实际的访问和销售数据。</p>
 <h3>七、数据变了，先查哪里</h3>
 <p>四组曲线是虚构的教学示意，形状只提示排查方向，不能单凭形状认定原因。</p>
-<p>| 现象 | 可能原因 | 下一步 |<br />
-| 曝光升、点击不变 | 新词位置低、意图或结果样式变化 | 分页面、查询、设备查 CTR，看实际结果页 |<br />
-| 曝光和点击都降 | 网站故障、索引、需求或竞争变化 | 查技术状态、改动记录、市场趋势 |<br />
-| 访问升、询盘不变 | 来的人不对、信任不足或表单问题 | 分落地页和来源，完整走一遍询价 |<br />
-| 访问降、有效询盘升 | 流量构成变化或统计口径变动 | 先核实有效询盘口径，再评估投入 |</p>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>可能原因</th>
+<th>下一步</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>曝光升、点击不变</td>
+<td>新词位置低、意图或结果样式变化</td>
+<td>分页面、查询、设备查 CTR，看实际结果页</td>
+</tr>
+<tr>
+<td>曝光和点击都降</td>
+<td>网站故障、索引、需求或竞争变化</td>
+<td>查技术状态、改动记录、市场趋势</td>
+</tr>
+<tr>
+<td>访问升、询盘不变</td>
+<td>来的人不对、信任不足或表单问题</td>
+<td>分落地页和来源，完整走一遍询价</td>
+</tr>
+<tr>
+<td>访问降、有效询盘升</td>
+<td>流量构成变化或统计口径变动</td>
+<td>先核实有效询盘口径，再评估投入</td>
+</tr>
+</tbody>
+</table>
 <p>不要只看全站平均。按产品系列和查询意图分组看长期变化；有条件时对照去年同期或没改动过的页面，排除季节、市场和算法更新的干扰。</p>
 <p>核心更新推出完毕后，Google 建议至少等满一周再分析，拿更新后的一周和更新开始前的一周比。小幅排名波动不值得为此改写全站；网站故障则要马上查，不必等。完整的排查顺序见 <a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/seo-foundations-diagnosis-framework/">SEO 基础：从抓取、索引到转化的诊断框架</a>，询盘这一端见 <a target="_blank" rel="noopener noreferrer" href="https://eigentime.org/zh/blog/b2b-inquiry-four-layer-diagnosis/">B2B 外贸站询盘少，应该先查哪一层？</a></p>
 <h3>八、虚构案例：一个法兰系列的增长实验</h3>
 <p>一家虚构的工业品企业，选不锈钢法兰系列做第一轮优化。下面的数字都是虚构示例，不能用来评价行业水平。</p>
 <h4>基线</h4>
 <p>先记下目标产品系列过去 28 天的数据：</p>
-<p>| 指标 | 虚构基线 |<br />
-| 目标产品页 | 12 |<br />
-| 已收录产品页 | 9 |<br />
-| 搜索曝光 | 12,000 |<br />
-| 搜索点击 | 240 |<br />
-| CTR | 2% |<br />
-| 自然搜索访问 | 220 |<br />
-| 真实询盘 | 4 |<br />
-| 有效询盘 | 2 |</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>虚构基线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>目标产品页</td>
+<td>12</td>
+</tr>
+<tr>
+<td>已收录产品页</td>
+<td>9</td>
+</tr>
+<tr>
+<td>搜索曝光</td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>搜索点击</td>
+<td>240</td>
+</tr>
+<tr>
+<td>CTR</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>自然搜索访问</td>
+<td>220</td>
+</tr>
+<tr>
+<td>真实询盘</td>
+<td>4</td>
+</tr>
+<tr>
+<td>有效询盘</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
 <h4>假设</h4>
 <p>现有产品页可能缺少材质、尺寸、压力等级和应用资料，搜索需求覆盖不全，采购员也难以选型。补上经过核实的产品信息，同时修好重要页面的发现和索引问题，再看相关曝光、访问和有效询盘有没有改善。动手前先看现有页面、真实搜索结果和业务数据，确认这个假设站得住。</p>
 <h4>实施清单</h4>
@@ -172,28 +333,102 @@
 <p>完成阶段复盘，确定下一轮优化</p>
 <p>不需要每天发文章。每次改动记下网址、改动前后、原因、日期和验证证据。</p>
 <h4>追踪真实询盘</h4>
-<p>| 事件名 | 触发条件 | 来源 |<br />
-| click_email | 点击企业邮箱 | 自定义 |<br />
-| click_phone | 点击电话号码 | 自定义 |<br />
-| click_whatsapp | 点击即时通讯 | 自定义 |<br />
-| quote_form_start | 开始填写询价 | 自定义 |<br />
-| generate_lead | 系统收到真实询盘 | GA4 推荐 |<br />
-| qualify_lead | 销售确认有效 | GA4 推荐 |<br />
-| close_convert_lead | 商机成交 | GA4 推荐 |</p>
+<table>
+<thead>
+<tr>
+<th>事件名</th>
+<th>触发条件</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>click_email</td>
+<td>点击企业邮箱</td>
+<td>自定义</td>
+</tr>
+<tr>
+<td>click_phone</td>
+<td>点击电话号码</td>
+<td>自定义</td>
+</tr>
+<tr>
+<td>click_whatsapp</td>
+<td>点击即时通讯</td>
+<td>自定义</td>
+</tr>
+<tr>
+<td>quote_form_start</td>
+<td>开始填写询价</td>
+<td>自定义</td>
+</tr>
+<tr>
+<td>generate_lead</td>
+<td>系统收到真实询盘</td>
+<td>GA4 推荐</td>
+</tr>
+<tr>
+<td>qualify_lead</td>
+<td>销售确认有效</td>
+<td>GA4 推荐</td>
+</tr>
+<tr>
+<td>close_convert_lead</td>
+<td>商机成交</td>
+<td>GA4 推荐</td>
+</tr>
+</tbody>
+</table>
 <p>这些事件都要自己配置才会有。上线前真实提交一次表单，确认服务器收到、邮件送达、分析事件只触发一次。邮箱和电话的点击不算询盘。去重尽量用 CRM 里的线索编号，不要把邮箱、电话这类能识别个人的信息传进分析平台。</p>
 <h4>观察节奏</h4>
 <p>第 0 天定基线、目标和追踪；第 1 周实施，确认改动已生效；第 2 周看抓取和索引；第 3–4 周看相关曝光、点击和访问；第 2–3 个月评估有效询盘，决定要不要继续投入。这是建议的观察节奏，不是 Google 的抓取周期，也不是 SEO 见效的时限。样本少就延长观察，不拿一次波动证明因果；条件允许时选一个相似但没改动的系列做对照，并记下同期的其他营销活动和网站改动。</p>
 <h3>九、可以放下的说法</h3>
-<p>| 常见说法 | 更合理的理解 |<br />
-| 每篇必须 2,000 字 | 长度取决于需求 |<br />
-| 关键词密度有固定比例 | 自然、准确地表达 |<br />
-| 每天更新就能排名 | 信息变了才值得更新 |<br />
-| 老域名一定有优势 | 不保证 |<br />
-| 性能满分就排第一 | 速度只是体验的一部分 |<br />
-| 提交站点地图就会收录 | 只是帮助发现 |<br />
-| AI 写的内容一定受罚 | 看质量和是否滥用 |<br />
-| E-E-A-T 有独立评分 | 它是理解质量的框架 |<br />
-| GEO 会取代 SEO | 在 Google 搜索里两者是同一套基础 |</p>
+<table>
+<thead>
+<tr>
+<th>常见说法</th>
+<th>更合理的理解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每篇必须 2,000 字</td>
+<td>长度取决于需求</td>
+</tr>
+<tr>
+<td>关键词密度有固定比例</td>
+<td>自然、准确地表达</td>
+</tr>
+<tr>
+<td>每天更新就能排名</td>
+<td>信息变了才值得更新</td>
+</tr>
+<tr>
+<td>老域名一定有优势</td>
+<td>不保证</td>
+</tr>
+<tr>
+<td>性能满分就排第一</td>
+<td>速度只是体验的一部分</td>
+</tr>
+<tr>
+<td>提交站点地图就会收录</td>
+<td>只是帮助发现</td>
+</tr>
+<tr>
+<td>AI 写的内容一定受罚</td>
+<td>看质量和是否滥用</td>
+</tr>
+<tr>
+<td>E-E-A-T 有独立评分</td>
+<td>它是理解质量的框架</td>
+</tr>
+<tr>
+<td>GEO 会取代 SEO</td>
+<td>在 Google 搜索里两者是同一套基础</td>
+</tr>
+</tbody>
+</table>
 <h3>边界</h3>
 <ul>
 <li>流程图和七层模型是根据公开资料做的归纳，不是 Google 的内部实现或排名公式。</li>

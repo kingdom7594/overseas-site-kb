@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>别人卖$299的AI建站模板，我今天免费开源了 · 网站出海知识库</title>
 <meta name="description" content="前几天我推了自己做的网站统计工具 A7s Analytics（a7s.ai），今天轮到它的另一半正式登场了：A7s Builder。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -70,8 +70,20 @@
 <p>一个是权限和成本。上云授权时，Cloudflare 浏览器默认页一次勾了 477 项权限，连账单和 DNS 改动全在里面。Codex 扫了一眼立刻叫停，改走官方 cf CLI 重新发起最小范围申请，把权限硬压成了只要 5 项。接通大模型后，他实测跑完一手牌的 AI 深度拆解，真实成本只有 0.001041 美元，差不多七厘人民币，同一手牌重看直接命中缓存不扣二次分。</p>
 <p>另一个是很多人最担心的“模板感”。临江仙半小时跑完第一版本地预览时，他自己也嫌首页显得廉价，而且把三个免费工具全摆在首屏，淹没了真正收费的 AI 拆解卖点。</p>
 <p>他没动主线代码，直接让 Codex 出了三版高保真静态 HTML 挑方向，几轮微调之后，把首屏改成了下面右边这个深墨绿配黑卡的扑克质感。两张图并排看，谁能看出来底子是同一套开源模板？</p>
-<p>|  |  |<br />
-| Muckless 第一版本地预览（初稿） | 爆改后正式上线首屏（muckless.com） |</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muckless 第一版本地预览（初稿）</td>
+<td>爆改后正式上线首屏（muckless.com）</td>
+</tr>
+</tbody>
+</table>
 <p>上线同步私有仓库前，他顺手跑完了一轮全量验收：277 项本地自动化测试、84 项正式站检查、74 项 SEO 网址检查全部通过，Cloudflare 生产流量 100% 承接。</p>
 <p>更让我惊喜的，是仓库里自己长出来的社区活力。</p>
 <p>临江仙在测大模型时撞过一个线上小坑：Cloudflare Worker 默认缺一个 redirect 兼容开关。他刚记进问题清单，转头就发现开源仓已经修好了。</p>

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>命令说成功，目标没变：六次假成功复盘 · 网站出海知识库</title>
 <meta name="description" content="这个博客是 Astro 生成的静态站，部署在 Cloudflare Workers Static Assets 上，少数动态路径交给 Worker，发布和定时任务跑在 GitHub Actions 里。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -51,13 +51,54 @@
 <p>修法是先暂存再查索引：<code>git add -A -- &lt;paths&gt;</code>，再 <code>git diff --cached --quiet -- &lt;paths&gt;</code>。另一个同步工作流用的也是旧写法，只是它监视的文件一直是已跟踪的，所以没出事，一并改了。新增的 <code>check-workflows.mjs</code> 进了 <code>npm run check</code>，两个方向都拦：<code>git diff --quiet</code> 没带 <code>--cached</code> 报错；带了 <code>--cached</code> 但前面没有 <code>git add</code> 也报错，因为空索引永远报告「没有改动」。</p>
 <p>写这个守卫时还出了一个小插曲。第一次跑，它正确报出了另一个工作流的问题，读到的退出码却是 0。重新验证后确认脚本的 <code>process.exit(1)</code> 一直是对的，0 来自上一条命令里 <code>$?</code> 取值的位置。<code>$?</code> 是 shell 上一条命令的属性，不是被测脚本的属性。验收动作本身也会产生假成功。</p>
 <h3>六个例子的共同形状</h3>
-<p>| 例子 | 命令给的成功信号 | 目标的真实状态 | 只有目标能产生的信号 |<br />
-| 错账号密钥 | Success! Uploaded secret | 密钥在另一个账号的空 Worker 里 | 生产 Worker 在正确账号下列出这个密钥 |<br />
-| 锁文件空转 | Updated … 64 published entries | 文件未变 | 文件的 diff 非空，或脚本逐条列出变化 |<br />
-| 缓存构建 | build Complete! | 产物是旧插件的输出 | 产物 HTML 里出现新插件才会生成的结构 |<br />
-| 1970 令牌 | pass 76 | 过期令牌能解锁 | 用过期令牌请求时被拒 |<br />
-| 未进路由的 Worker | 构建、单测通过 | 生产回 404 | 对生产 curl 得到 410 |<br />
-| WIRE 空转 | 工作流绿、12 秒 | 草稿随 runner 销毁 | 仓库里出现新提交和新文件 |</p>
+<table>
+<thead>
+<tr>
+<th>例子</th>
+<th>命令给的成功信号</th>
+<th>目标的真实状态</th>
+<th>只有目标能产生的信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>错账号密钥</td>
+<td>Success! Uploaded secret</td>
+<td>密钥在另一个账号的空 Worker 里</td>
+<td>生产 Worker 在正确账号下列出这个密钥</td>
+</tr>
+<tr>
+<td>锁文件空转</td>
+<td>Updated … 64 published entries</td>
+<td>文件未变</td>
+<td>文件的 diff 非空，或脚本逐条列出变化</td>
+</tr>
+<tr>
+<td>缓存构建</td>
+<td>build Complete!</td>
+<td>产物是旧插件的输出</td>
+<td>产物 HTML 里出现新插件才会生成的结构</td>
+</tr>
+<tr>
+<td>1970 令牌</td>
+<td>pass 76</td>
+<td>过期令牌能解锁</td>
+<td>用过期令牌请求时被拒</td>
+</tr>
+<tr>
+<td>未进路由的 Worker</td>
+<td>构建、单测通过</td>
+<td>生产回 404</td>
+<td>对生产 curl 得到 410</td>
+</tr>
+<tr>
+<td>WIRE 空转</td>
+<td>工作流绿、12 秒</td>
+<td>草稿随 runner 销毁</td>
+<td>仓库里出现新提交和新文件</td>
+</tr>
+</tbody>
+</table>
 <p>每一行里，成功信号都由命令自己产生：命令判断的是「我这一步执行完了」，没有判断「目标变成了我要的样子」。两者在大多数时候一致，所以平时察觉不到它们是两件事。</p>
 <p>检验一个信号是否可靠，最实用的问法是：如果这条命令什么都没做，我看到的输出会不会一样？第二、三、六例的答案都是「一样」。</p>
 <p>还有一个细化的例子。为了确认某个路径的响应是否由 Worker 生成，起初看的是 <code>cf-cache-status</code> 头，结果产生过一次假警报。后来改看 <code>cache-control</code>：只有 Worker 会发 <code>private, no-store</code>，静态资产发的是 <code>public, max-age=0, must-revalidate</code>，两者能区分出是谁回的话。选验收信号之前，先问还有什么也能产生这个信号。</p>

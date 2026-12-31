@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>AdSense 广告时有时无怎么查：同意流程、GPC 与 Auto Ads 清单 · 网站出海知识库</title>
 <meta name="description" content="如果你开通 AdSense 后只做了“开自动广告、贴代码”，可能漏掉了展示规则和隐私同意设置。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -29,13 +29,40 @@
 <p>两个站点的现象是：无痕刷新时广告时有时无，Clarity 的数据也很稀疏。我问 AI 的问题是：广告和分析能不能在同意流程完成前先加载？</p>
 <p>这个问题表面是速度，实际同时牵涉同意、地区、运行时、竞价、填充、布局和账户归因。我们采用的顺序是：现象、假设、约束、证据、一类变更、验证。这个顺序能压住“看到一个慢请求就立刻改代码”的冲动。</p>
 <h4>先把假设列完整</h4>
-<p>| 假设 | 要回答的问题 |<br />
-| Consent、地区、GPC | 默认状态和用户选择是否按地区正确传递？ |<br />
-| 第一方运行时 | 首屏或页面恢复是否重复走生命周期和授权刷新？ |<br />
-| Google 脚本、竞价、库存、填充 | 延迟来自站点，还是来自外部竞价和库存变化？ |<br />
-| DOM、几何、CLS | 广告晚到时，容器是否推动正文或改变首屏？ |<br />
-| 分析与 Clarity 依赖 | 分析是否被广告资格无谓阻塞？ |<br />
-| 账户归因 | 站点、主机、报表和观察窗口是否对应同一口径？ |</p>
+<table>
+<thead>
+<tr>
+<th>假设</th>
+<th>要回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consent、地区、GPC</td>
+<td>默认状态和用户选择是否按地区正确传递？</td>
+</tr>
+<tr>
+<td>第一方运行时</td>
+<td>首屏或页面恢复是否重复走生命周期和授权刷新？</td>
+</tr>
+<tr>
+<td>Google 脚本、竞价、库存、填充</td>
+<td>延迟来自站点，还是来自外部竞价和库存变化？</td>
+</tr>
+<tr>
+<td>DOM、几何、CLS</td>
+<td>广告晚到时，容器是否推动正文或改变首屏？</td>
+</tr>
+<tr>
+<td>分析与 Clarity 依赖</td>
+<td>分析是否被广告资格无谓阻塞？</td>
+</tr>
+<tr>
+<td>账户归因</td>
+<td>站点、主机、报表和观察窗口是否对应同一口径？</td>
+</tr>
+</tbody>
+</table>
 <p>随后补充约束：同意流程按实际政策执行，Auto Ads 先保持，广告点击保持为零，一次只改一类变量，任何线上或后台写入都在单独确认后进行。约束的作用是让后面的结果还能解释。</p>
 <h4>取证的先后次序</h4>
 <ul>
@@ -45,11 +72,37 @@
 <li>最后才看账户报表，把真实 impression 和 revenue 放在最终位置。</li>
 </ul>
 <h3>广告状态要分开记录</h3>
-<p>| 状态 | 代表事实 | 结论边界 |<br />
-| 请求 / HTTP | 请求发出、响应返回 | 只说明通信完成 |<br />
-| DOM 容器 | ins 、iframe、wrapper 和尺寸出现 | 只说明容器生成 |<br />
-| Filled | data-ad-status=filled 且创意稳定可见 | 只说明该次 slot 填充 |<br />
-| Impression / revenue | 账户报表出现展示、收益 | 作为账户主口径 |</p>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>代表事实</th>
+<th>结论边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>请求 / HTTP</td>
+<td>请求发出、响应返回</td>
+<td>只说明通信完成</td>
+</tr>
+<tr>
+<td>DOM 容器</td>
+<td>ins 、iframe、wrapper 和尺寸出现</td>
+<td>只说明容器生成</td>
+</tr>
+<tr>
+<td>Filled</td>
+<td>data-ad-status=filled 且创意稳定可见</td>
+<td>只说明该次 slot 填充</td>
+</tr>
+<tr>
+<td>Impression / revenue</td>
+<td>账户报表出现展示、收益</td>
+<td>作为账户主口径</td>
+</tr>
+</tbody>
+</table>
 <p>iframe、HTTP 200 和 headless 样本只代表请求或容器事实，不等于收益证据。自动化样本可以用来复现请求顺序，真实的 coverage、CTR 和 revenue 仍以账户与生产数据为准。</p>
 <h3>站点 A：先修第一方运行时</h3>
 <p>站点 A 的关键发现是：首屏初始化可能重复触发生命周期和授权刷新。另一个连带问题是，分析与 Clarity 在等待广告资格返回，广告链路于是变成了分析链路的前置条件。</p>
@@ -114,7 +167,7 @@ Auto Ads 先保持，一次只提出一类局部变更，并给出验收、停�
 <p>这次经验最值得复用的不是某个开关，而是判断顺序：先把状态拆开，再把归因拆开；先修确定的重复，再做可解释的实验。只开自动广告、贴代码的做法，可能让地区与隐私同意的展示门槛被忽略。广告优化的第一步是减少不确定性，剩下的交给完整的账户窗口和真实用户数据。</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://qianshuixia.org/blog/adsense-privacy-consent-revenue/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html"><span>手游 offer 月入 40 万美元，背后的 TikTok 广告系统</span><time>2026-12-30</time></a><a class="rel" href="s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html"><span>投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单</span><time>2026-12-30</time></a><a class="rel" href="s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html"><span>6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆</span><time>2026-12-30</time></a><a class="rel" href="s23-6m-views-in-30-days-for-a-brand-new-app-full-breakdown.html"><span>全新应用 30 天获得 600 万观看（完整拆解）</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 广告投放</h2><a class="rel" href="s17-the-growth-tactics-that-defined-2026.html"><span>The growth tactics that defined 2026</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html"><span>我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）</span><time>2026-12-30</time></a><a class="rel" href="s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html"><span>手游 offer 月入 40 万美元，背后的 TikTok 广告系统</span><time>2026-12-30</time></a><a class="rel" href="s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html"><span>投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单</span><time>2026-12-30</time></a><a class="rel" href="s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html"><span>6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="2247486112.html">← 通过 API 分析Bing 数据</a><a href="s23-17-skills-i-would-install-on-a-fresh-hermes-setup-10x-powerful-hack.html" style="text-align:right">全新 Hermes 配置上我会安装的 17 个技能（10 倍威力技巧） →</a></div>
 </div></div>
 <div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>

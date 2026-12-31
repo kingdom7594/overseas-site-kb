@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>出海 GEO 实战：AI 怎么搜、怎么拆问题，又为什么推荐竞品 · 网站出海知识库</title>
 <meta name="description" content="问四个 AI「哪款视频工具适合做带运镜的产品广告」，四个都提到 Higgsfield。 ChatGPT 把它放在第一档，Claude 列在第二位，Gemini 放进「其他选项」，Perplexity 排到第六。">
-<link rel="stylesheet" href="../style.css?v=202612310835">
+<link rel="stylesheet" href="../style.css?v=202612310953">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -30,12 +30,42 @@
 <p>这里同时有三层条件：用户在选<strong>视频工具</strong>，场景是<strong>产品广告</strong>，关键能力是<strong>运镜控制</strong>。再加上视频后半段给出的两人女装独立站例子，约束就具体了：没有专业摄影师，需要推拉镜头和 9:16 竖屏，每月预算 50 美元以内。</p>
 <p>模型可以结合预训练获得的知识回答。启用联网检索时，系统还可以从搜索结果取回当前资料，再结合这些资料组织答案。检索增强生成（RAG）说的是这个过程。查询扩展（query fan-out）发生在取资料时，系统可能把一题拆成多条相关查询。拆几条、搜哪些词会随问题、模型和产品入口变化。表格前两行来自 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1763s">29:23 的实际结果画面</a>，第三行来自 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=384s">06:24 的示意图</a>，最后两行是我补的。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 要解决的问题 | 可以怎么搜 | 找什么证据 |<br />
-| 哪些工具适合广告 | best AI video generator camera motion control product ads 2026 | 同场景下能做哪些镜头，样片用了哪个模型 |<br />
-| Higgsfield 有哪些控制 | Higgsfield Seedance camera presets site:higgsfield.ai | 官网具体功能，适用版本和限制 |<br />
-| 怎样做环绕镜头 | product ad orbit shot AI | 从商品图开始的录屏，确认运镜方向和效果 |<br />
-| 能否交付竖屏成片 | AI video generator 9:16 export watermark | 能否直接生成 9:16、清晰度、水印和后期裁切 |<br />
-| 50 美元够用吗 | AI video generator under $50 per month for product ads | 套餐价格、每条消耗的点数、失败重试的成本 |</p>
+<table>
+<thead>
+<tr>
+<th>要解决的问题</th>
+<th>可以怎么搜</th>
+<th>找什么证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>哪些工具适合广告</td>
+<td>best AI video generator camera motion control product ads 2026</td>
+<td>同场景下能做哪些镜头，样片用了哪个模型</td>
+</tr>
+<tr>
+<td>Higgsfield 有哪些控制</td>
+<td>Higgsfield Seedance camera presets site:higgsfield.ai</td>
+<td>官网具体功能，适用版本和限制</td>
+</tr>
+<tr>
+<td>怎样做环绕镜头</td>
+<td>product ad orbit shot AI</td>
+<td>从商品图开始的录屏，确认运镜方向和效果</td>
+</tr>
+<tr>
+<td>能否交付竖屏成片</td>
+<td>AI video generator 9:16 export watermark</td>
+<td>能否直接生成 9:16、清晰度、水印和后期裁切</td>
+</tr>
+<tr>
+<td>50 美元够用吗</td>
+<td>AI video generator under $50 per month for product ads</td>
+<td>套餐价格、每条消耗的点数、失败重试的成本</td>
+</tr>
+</tbody>
+</table>
 <p>我会把这些问题归到「运镜、竖屏交付、成本」三个主题。功能页放能证明运镜的实际样片，规格页交代生成与导出的限制，对比页把同一场景的成本摆在一张表里。答案有缺口时，往往能落到一个明确的事实，例如「能不能直接出 9:16」，也能找到一页适合补它。</p>
 <p>视频还对比了五个入口的引用倾向。从课程展示的样本看，Google AI 概览会混用专业站点、讨论帖和视频，Gemini 值得多看 YouTube 和问答社区，ChatGPT 要留意媒体和评测榜单，Perplexity 可以对照 Google 自然结果，Claude 可以检查官方文档和开源仓库。实际做一条题时，我会按该题的引用清单决定先查哪里。</p>
 <h3>怎么搜到值得追踪的题</h3>
@@ -58,22 +88,82 @@
 <p><a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=779s">12:59 进入诊断</a>，<a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=1025s">17:05 跑模型</a>。先写品牌实体表：主品牌 Higgsfield、产品 Cinema Studio 和 Ads Studio、功能 Genjutsu 和 Higgsfield MCP。然后列出希望被准确关联的能力和可核对的官网 URL。运镜数量、4K、可用套餐这些事实要按产品、模型版本和日期核对。</p>
 <p>在 <strong>Prompt Explorer</strong> 粘贴原题，在 <strong>Highlight brand</strong> 填 <code>Higgsfield</code>。勾选四个模型，打开 <strong>Allow web search</strong>，地区选美国，点 <strong>Run</strong>。品牌放在高亮字段，原题保持中性。地区选项对支持它的模型生效。课程在这一轮展示的结果如下。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 模型 | 课程画面里的位置 | 值得复核的细节 |<br />
-| ChatGPT | 放在运镜控制的第一档 | 把 Seedance / Cinema Studio 和 30 多种运镜预设联系起来，核对它说的是哪个版本 |<br />
-| Claude | 列在 Runway 之后，第二位 | 提到 70 多种预设，追查这个数字对应哪个产品和来源 |<br />
-| Gemini | 优先推荐 TensorShots、Runway 等，Higgsfield 在其他选项中 | 对比前排工具得到的推荐理由，检查「可预测的镜头控制」有没有具体演示 |<br />
-| Perplexity | Kling 4.0 第一，Higgsfield 第六 | 把 Higgsfield 概括为竖屏社媒广告预设工具，核对是否漏掉广告制作和运镜控制 |</p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>课程画面里的位置</th>
+<th>值得复核的细节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>放在运镜控制的第一档</td>
+<td>把 Seedance / Cinema Studio 和 30 多种运镜预设联系起来，核对它说的是哪个版本</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>列在 Runway 之后，第二位</td>
+<td>提到 70 多种预设，追查这个数字对应哪个产品和来源</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>优先推荐 TensorShots、Runway 等，Higgsfield 在其他选项中</td>
+<td>对比前排工具得到的推荐理由，检查「可预测的镜头控制」有没有具体演示</td>
+</tr>
+<tr>
+<td>Perplexity</td>
+<td>Kling 4.0 第一，Higgsfield 第六</td>
+<td>把 Higgsfield 概括为竖屏社媒广告预设工具，核对是否漏掉广告制作和运镜控制</td>
+</tr>
+</tbody>
+</table>
 <p>这四行记录的是视频当时的一轮答案。<strong>画面里出现的 30+ 和 70+ 是模型的描述。</strong> 我要点开 <strong>Cited Sources</strong>，找到支持该句的原文和日期。课程中 Claude 引用的有 <em>Best AI Video Generator for Marketing and Ads in 2026</em> 等第三方横评。再往下的 <strong>Related queries the model considered</strong> 可以看到工具返回的检索线索。记下「哪一题 → 哪段回答 → 哪条查询或引用 → 支持哪条事实」，下次才知道应该改官网、补样片，还是请评测站更新。</p>
 <p>留档时，我会逐行记录问题原文、引擎和入口、日期、地区、是否成功、有无提及、有无官网引用、推荐理由和原始来源。<strong>Prompt Explorer</strong> 用 API 做单次比较。<strong>Prompt Tracking</strong> 负责保存主题、题目和定期趋势，部分引擎采集消费者界面，Claude 与 Perplexity 在 Tracking 也走 API。挑关键题到对应产品界面复问，保存入口。固定设置后按题复测。工具没有返回答案时记「失败」，与成功回答中未提及分开。</p>
 <p>课程给了六种诊断结果，我会直接对应到工作项：</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 缺口 | 如何发现 | 先做什么 |<br />
-| 可见度 | 无品牌选型题反复提竞品 | 查前排竞品和引用源，挑一条自己有证据支撑的题 |<br />
-| 定位 | 有品牌名，推荐理由还停留在旧功能 | 补适用人群、功能和限制，核对旧评测来源 |<br />
-| 主题 | 有核心功能，回答运镜题时却漏掉 | 在已有功能页补可独立引用的说明和样片 |<br />
-| 内容形态 | 引用集中在比较表和录屏 | 给比较页加同口径实测，或录一条能复现的教程 |<br />
-| 站外提及 | 同一篇第三方评测多次提竞品 | 核对收录条件，提供试用和具体测试材料 |<br />
-| 品牌搜索 | GSC 中品牌加核心功能的查询很少 | 结合自家曝光和站外来源观察，给功能命名保持一致 |</p>
+<table>
+<thead>
+<tr>
+<th>缺口</th>
+<th>如何发现</th>
+<th>先做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可见度</td>
+<td>无品牌选型题反复提竞品</td>
+<td>查前排竞品和引用源，挑一条自己有证据支撑的题</td>
+</tr>
+<tr>
+<td>定位</td>
+<td>有品牌名，推荐理由还停留在旧功能</td>
+<td>补适用人群、功能和限制，核对旧评测来源</td>
+</tr>
+<tr>
+<td>主题</td>
+<td>有核心功能，回答运镜题时却漏掉</td>
+<td>在已有功能页补可独立引用的说明和样片</td>
+</tr>
+<tr>
+<td>内容形态</td>
+<td>引用集中在比较表和录屏</td>
+<td>给比较页加同口径实测，或录一条能复现的教程</td>
+</tr>
+<tr>
+<td>站外提及</td>
+<td>同一篇第三方评测多次提竞品</td>
+<td>核对收录条件，提供试用和具体测试材料</td>
+</tr>
+<tr>
+<td>品牌搜索</td>
+<td>GSC 中品牌加核心功能的查询很少</td>
+<td>结合自家曝光和站外来源观察，给功能命名保持一致</td>
+</tr>
+</tbody>
+</table>
 <p>站内选旧页时，打开 <strong>GSC Insights → Striking distance</strong>，按曝光查看约在第 5–20 名、与问题匹配的页面。站外看 <strong>Prompt Tracking → Citations</strong> 的 Pages 和 Domains，优先读多个回答反复引用的同一篇。要看竞品是否稳定被提到，用 <strong>Competitors</strong> 对照同一组题。视频在 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=3737s">62:17</a> 还演示了另一个项目 Skillry，15 道非品牌题得到答案，品牌提及和官网引用均为 0/15，GitHub 和 Skills.sh 等来源频繁出现。这份报告已经能指出该去查哪些目录和第三方页面。</p>
 <p>在 Claude Code 或 Codex 里，可以连接 OpenSEO MCP，再安装 <strong>AI Prompt Research</strong> 和 <strong>AI Visibility Audit</strong> 技能，按客户端文档调用 <code>/ai-prompt-research</code> 和 <code>/ai-visibility-audit</code>。前者找候选问题，后者读取追踪结果、引用和官网证据。托管版 Research 和 Explorer 有套餐与用量要求，Tracking 发起前会给出消耗预估。手动做时，把同一句发到各产品的联网搜索入口，用记录表保存回答即可。</p>
 <h3>站内、站外和 YouTube 怎么改</h3>
@@ -113,12 +203,42 @@
 <h3>怎么看结果和算投入</h3>
 <p>从 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=Jt5m5C1K0lA&amp;t=3319s">55:19</a> 开始，课程用几组数据分别回答「出现了吗」「有人点吗」「点完做了什么」。</p>
 <p>左右滑动查看完整表格。</p>
-<p>| 想知道什么 | 去哪里看 | 怎么读 |<br />
-| 被哪些模型推荐、链接指向哪里 | OpenSEO → Prompt Tracking，查看 Prompts、Competitors、Citations | 按引擎和样本数记录提及率、官网引用率和介绍准确度 |<br />
-| Google 的 AI 功能带来多少曝光和点击 | Search Console → Generative AI performance | 有报告的站点可以看 AI Overviews 和 AI Mode 的点击与曝光，按页面、地区或设备查差异 |<br />
-| 哪些 AI 来源带来注册或付费 | GA4 → 流量获取、落地页、关键事件 | 看会话来源和实际入口，绑定注册、试用和付费 |<br />
-| 搜索爬虫是否访问过核心页 | Cloudflare → AI Crawl Control，按爬虫、路径和状态筛 | 请求数表示抓取活动。观察 403、404 和核心页覆盖 |<br />
-| 哪些用户看到推荐后自己找来 | 注册或支付完成页的简短问卷 | 问「你是怎么知道我们的？」并保留 AI 工具和其他选项，和可识别会话去重 |</p>
+<table>
+<thead>
+<tr>
+<th>想知道什么</th>
+<th>去哪里看</th>
+<th>怎么读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>被哪些模型推荐、链接指向哪里</td>
+<td>OpenSEO → Prompt Tracking，查看 Prompts、Competitors、Citations</td>
+<td>按引擎和样本数记录提及率、官网引用率和介绍准确度</td>
+</tr>
+<tr>
+<td>Google 的 AI 功能带来多少曝光和点击</td>
+<td>Search Console → Generative AI performance</td>
+<td>有报告的站点可以看 AI Overviews 和 AI Mode 的点击与曝光，按页面、地区或设备查差异</td>
+</tr>
+<tr>
+<td>哪些 AI 来源带来注册或付费</td>
+<td>GA4 → 流量获取、落地页、关键事件</td>
+<td>看会话来源和实际入口，绑定注册、试用和付费</td>
+</tr>
+<tr>
+<td>搜索爬虫是否访问过核心页</td>
+<td>Cloudflare → AI Crawl Control，按爬虫、路径和状态筛</td>
+<td>请求数表示抓取活动。观察 403、404 和核心页覆盖</td>
+</tr>
+<tr>
+<td>哪些用户看到推荐后自己找来</td>
+<td>注册或支付完成页的简短问卷</td>
+<td>问「你是怎么知道我们的？」并保留 AI 工具和其他选项，和可识别会话去重</td>
+</tr>
+</tbody>
+</table>
 <p>GA4 已有默认 <strong>AI Assistant</strong> 渠道。如果需要自己的分组，在 <strong>管理 → 数据显示 → 渠道组</strong> 复制一个组，新建 <strong>AI Traffic</strong>，按实际的会话来源匹配 <code>chatgpt.com</code>、<code>claude.ai</code>、<code>perplexity.ai</code> 等，把它放到 <strong>Referral</strong> 前。保存后在「流量获取」选择该组，和会话来源、落地页一起核对。App 或用户自行搜品牌带来的访问可能归到 Direct 或 Organic Search。Cloudflare 的 <strong>Markdown for Agents</strong> 可以为请求 <code>Accept: text/markdown</code> 的客户端提供 Markdown 表示，先检查站点套餐与实测响应。</p>
 <p>我会用 <strong>成功回答数</strong>做提及率和官网引用率的分母，同时报告成功覆盖。比如 20 道题有 18 道返回，其中 6 道提及，就记「6/18，覆盖 18/20」。复测比较同一批题、同一引擎和入口。财务上只给可识别且去重的付费客户做收入或毛利归因，再减去内容、外联和工具成本。曝光单独记。Ahrefs 的 30 天个案中，AI 搜索贡献 0.5% 的流量和 12.1% 的注册，注册转化率约为传统自然搜索的 23 倍。换成自己的站，验证环节还要走到实际付费。</p>
 <h3>第一轮怎么开始</h3>
@@ -147,7 +267,7 @@
 </ul></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。 文中价格/费率/平台政策为发文时信息，可能已变化，请以各官网最新说明为准。</span><a class="btn" href="https://otoo.me/geo-ai-search-breakdown/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s17-the-growth-tactics-that-defined-2026.html"><span>The growth tactics that defined 2026</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s9-autoclip.dev.html">← 第 33 期，Autoclip，2026 年 11 月真实收款 1.8 万美元，比 3 个月前涨了 136%</a><a href="s10-overseas-site-four-essentials.html" style="text-align:right">先放下 9 万字干货：出海做站的四个本质 →</a></div>
 </div></div>
 <div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>
