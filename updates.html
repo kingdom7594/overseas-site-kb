@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>更新日志 · 网站出海知识库</title>
 <meta name="description" content="知识库每日更新与质检日志">
-<link rel="stylesheet" href="style.css?v=202612310953">
+<link rel="stylesheet" href="style.css?v=202612310957">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -121,9 +121,9 @@
 </ul>
 <h3>修复轮次发布状态（BUS-382 第 1 轮）</h3>
 <ul>
-<li>归档仓库修复提交：待补充（fix: 修复 BUS-382 ...）</li>
-<li>公开站点修复同步：待补充</li>
-<li>skill：随修复重建重新导入（待补充 updated_at）</li>
+<li>归档仓库修复提交：<code>f03b1e6</code>（fix: 修复 BUS-382 s8 译文错译与表格错乱（第 1 轮）），含 <code>translate_s8.py</code>/<code>polish_s8_terms.py</code>/<code>validate.py</code>/<code>gen_site.py</code>/<code>build_kb.py</code>、76 篇 s8_zh 重译/polish、<code>data/editorial_notes.json</code>、<code>curated/best-practices.json</code>、<code>QUALITY.md</code>、本报告。</li>
+<li>公开站点修复同步：<code>07d6ef49</code>（site: fix BUS-382 s8 译文与表格修复同步 2026-12-31），<code>article/s8-github-star-growth-benchmark-138-developer-tool-repos-2026.html</code> 中文面板表格已修复为 3 张 HTML 表格、禁用词 0；<code>best.html</code> 已含 GitHub 基准引用；<code>updates.html</code> 含本修复记录。</li>
+<li>skill：<code>site-overseas-kb</code> 已重新导入（revision 32，updated_at 2026-12-31T01:56:24Z）。</li>
 </ul></div></details><details class="raw"><summary>查看当日质检报告（BLOCK）</summary><div class="md"><h1>知识库质检报告 2026-12-31</h1>
 <p>结论：BLOCK</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>0c498f3</code>「docs: 补充 2026-12-31 发布状态」；当日数据 commit <code>d4eb74f</code>「daily: 知识库更新 2026-12-31」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更：新增 22 篇（s2 1、s8 1、s9 17、s12 1、s13 1、s17 1）、更新 4 篇（s8 工具替代文正文刷新）、下架 0、失败 25（全部为 s26 旧链接 <code>no_js_content</code>）、工具库无变化；构建层新增 <code>CATS_OVERRIDES</code>/<code>POINTS_OVERRIDES</code>（s14）、s9 摘要模板、s9 要点清理、<code>TAG_RULES</code> 词边界匹配、<code>validate.py</code> 关键词标签依据/日期粘连/points 截断校验；精选层 <code>curated/best-practices.json</code>「Stripe / PayPal 个人收款与防封」第 5、6 步末尾补「以 Stripe 官网/后台为准」口径。已在本地完整重跑 <code>build_kb.py &amp;&amp; gen_site.py &amp;&amp; validate.py</code>：<code>validate_rc=0</code>、<code>errors=0</code>、<code>warnings=8</code>（与仓库一致，仅时间戳不同）。<strong>发现 P0 硬伤：今日新增 s8 文章 <code>s8-github-star-growth-benchmark-138-developer-tool-repos-2026</code> 的中文全文译文严重错译且表格单元格重复错乱（repo→「回购协议」、stars→「恒星」、forks→「叉子」、p25→「第 25 页」），线上中文面板已渲染；已创建打回 issue <code>BUS-382</code>（<code>01a2c9a6-0a13-748e-8edf-3a082c843070</code>）。</strong></p>
