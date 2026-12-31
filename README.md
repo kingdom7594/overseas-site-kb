@@ -1,24 +1,24 @@
 # 网站出海知识库
 
-全库共 5120 篇（文章发布日期 2015-12-06 ~ 2026-12-30；数据最近更新 2026-12-30 08:07，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
+全库共 5142 篇（文章发布日期 2015-12-06 ~ 2026-12-31；数据最近更新 2026-12-31 08:24，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
 
 - 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记）
-- 「浅滩小虾米」（42 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
+- 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
 - 「stackzeng」（单篇精选，流量分析与市场情报工具）
 - 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户）
 - 「技术刘出海记」（单篇精选：Raphael AI 流量拆解）
 - 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘）
 - 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版）
-- 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，75 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等）
-- 「闷声赚美金」（mszmj.com，34 篇：海外小产品真实收款数据库与每日案例拆解）
+- 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等）
+- 「闷声赚美金」（mszmj.com，51 篇：海外小产品真实收款数据库与每日案例拆解）
 - 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记）
 - 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文）
-- 「独立开发变现周刊」（ezindie.com，13 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解）
-- 「独元殇 Web 出海」（ccgxk.com，12 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记）
+- 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解）
+- 「独元殇 Web 出海」（ccgxk.com，13 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记）
 - 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告）
 - 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究）
 - 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析）
-- 「Growth Unhinged」（growthunhinged.com，15 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解）
+- 「Growth Unhinged」（growthunhinged.com，16 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解）
 - 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS）
 - 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析）
 - 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践）
@@ -33,7 +33,7 @@
 - 进阶路线：https://kingdom7594.github.io/overseas-site-kb/advanced.html
 - 最佳实战（SOP 清单）：https://kingdom7594.github.io/overseas-site-kb/best.html
 - 出海增长工具库（201 个工具，整理自 Gingiris）：https://kingdom7594.github.io/overseas-site-kb/tools.html
-- 出海增长博客（Gingiris 出海增长 Blog 75 篇英文长文，中英文双语浏览；文章页默认中文译文，可切 English 原文）：https://kingdom7594.github.io/overseas-site-kb/blog.html
+- 出海增长博客（Gingiris 出海增长 Blog 76 篇英文长文，中英文双语浏览；文章页默认中文译文，可切 English 原文）：https://kingdom7594.github.io/overseas-site-kb/blog.html
 - Agent 使用说明：https://kingdom7594.github.io/overseas-site-kb/agent-guide.md
 - 全量目录：https://kingdom7594.github.io/overseas-site-kb/INDEX.md
 

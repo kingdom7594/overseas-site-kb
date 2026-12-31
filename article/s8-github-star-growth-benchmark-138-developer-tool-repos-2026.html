@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>GitHub Star Growth Benchmark: 138 Developer Tool Repos (2026) · 网站出海知识库</title>
+<meta name="description" content="GitHub Star 增长基准：138 个开发者工具仓库（2026）——对 138 个开发者工具仓库的 star 增长基准分析：中位数仓库首年 34.1% 的 star 来自最佳 7 天；9/138 在 7 天内破千星，117 个破千仓库的中位用时 160 天。">
+<link rel="stylesheet" href="../style.css?v=202612310832">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/traffic.html">流量与社媒</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>GitHub Star Growth Benchmark: 138 Developer Tool Repos (2026)</h1>
+<p class="zh-title">GitHub Star 增长基准：138 个开发者工具仓库（2026）</p>
+<div class="meta"><time>2026-12-30</time><span>·</span><a href="../topic/traffic.html">流量与社媒</a> / <a href="../topic/build.html">建站与开发</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+<div class="tags"><span class="tag">流量与社媒</span><span class="tag">英文</span><span class="tag">GitHub 增长</span><span class="tag">增长/案例</span><span class="tag">工具推荐</span></div>
+<div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
+<div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>对 138 个开发者工具仓库的 star 增长基准分析：中位数仓库首年 34.1% 的 star 来自最佳 7 天；9/138 在 7 天内破千星，117 个破千仓库的中位用时 160 天。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>在这 138 个项目样本中，回购协议的中位数在最好的 7 天内获得了其第一年记录星级的 34.1%。 138 颗恒星中的 9 颗在 7 天内达到了 1,000 颗记录恒星，25 颗在 30 天内达到了这一记录。在达到 1,000 的 117 家中，中位时间为 160 天。在第 13 至 18 个月，平均每月增加 24.5 颗记录的Star。这是一个基准，而不是发布预测。</p>
+<p>将图表嵌入 GitHub README</p>
+<pre><code>[](https://tools.gingiris.com/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/)
+</code></pre>
+<h3>示例和方法</h3>
+<p>起始集包含标记为 <code>developer-tools</code>、<code>devtools</code> 或 <code>cli</code> 的存储库的 227 个 GitHub 搜索结果，创建时间为 2023 年 1 月 1 日到 2025 年 6 月 30 日，收集时有超过 1,000 颗星。确定的样本筛选到了 138 个：</p>
+<p>|筛选步骤|存储库 |<br />
+|初始GitHub搜索结果| 227 | 227<br />
+|排除：叉子| 0 |<br />
+|排除：不是开发人员工具（列表、教程或食谱）| 5 |<br />
+|排除：GH Archive 事件覆盖率低于当前Star的 50.0% 或高于 130.0% | 78 | 78<br />
+|排除：从第一个记录的恒星到截止时间不到 18 个月 | 6 |<br />
+|包含 | 138 | 138</p>
+<p>Star 事件源是<a target="_blank" rel="noopener noreferrer" href="https://www.gharchive.org/">GH Archive</a>，从ClickHouse的公共<code>github_events</code>表中查询。事件类型为<code>WatchEvent</code>，记录截至2026年12月28日。该基准将第一个记录的Star日视为启动代理；它不一定是项目的实际启动日期。</p>
+<p>事件覆盖率中位数是每个存储库当前 GitHub 星数的 78.6%。这使得记录的天数变得保守：一些事件丢失了。第一年的份额衡量标准是记录事件中的比率，因此总体低估不会改变这些份额。后面的 unstars 不会被减去。</p>
+<p>对于<code>top7_share_y1</code>，“最佳7天”是指前365天内记录事件最多的7个单独日历日；它们不必是连续的。 <code>first_week_share_y1</code> 是第一个记录的恒星日之后的前连续 7 天。</p>
+<h3>样本结果</h3>
+<p>百分比是记录事件的份额。 <code>n</code> 是具有该指标值的存储库的数量。</p>
+<p>|公制| n |第 25 页 |中位数 | p75 | p75 |<br />
+|收藏中的当前Star | 138 | 138 1,403 | 1,403 2,325 | 2,325 5,823 | 5,823<br />
+|前 365 天内记录的Star | 138 | 138 834 | 834 1,287 | 1,287 2,857 | 2,857<br />
+|第一年连续前 7 天的份额 | 138 | 138 0.5% | 3.1% | 13.5% |<br />
+|第一年的前 30 天 | 138 | 138 4.9% | 16.9% | 47.2% |<br />
+|第一年最高单日份额 | 138 | 138 5.7% | 9.6% | 15.4% |<br />
+|第一年中成交量最高的 7 天 | 138 | 138 23.3% | 34.1% | 46.3% |<br />
+|天数达到 1,000 颗记录Star | 117 | 117 44 | 44 160 | 160 343 | 343<br />
+|天数达到 10,000 颗记录Star | 18 | 18 130 | 130 219 | 219 375 | 375<br />
+|每月记录的Star中位数，13-18 个月 | 138 | 138 8.5 | 24.5 | 24.5 63 | 63<br />
+| GH Archive 当前Star的活动报道 | 138 | 138 66.3% | 78.6% | 91.5% |</p>
+<p>25 个存储库在 30 天内达到了 1,000 个记录的恒星，其中 9 个存储库在前 7 天内达到了 1,000 个记录。 18 个存储库单日记录的恒星数量占一年级记录恒星数量的 20.0% 以上。这些计数来自同一 138 个存储库样本，而不是单独的群组。</p>
+<h3>CSV 中的十个示例</h3>
+<p>前五行是观测到的到达 1,000 颗记录恒星的最快路径。接下来的 5 行是最接近 160 天样本中位数的 CSV 行。值是从每个存储库的 CSV 复制的；最佳 7 天股票以百分比显示，四舍五入到小数点后一位。</p>
+<p>|选择|存储库 |当前Star |距离 1,000 天 |第一年最佳 7 天份额 |<br />
+|最快|谷歌-gemini/gemini-cli | 110,376 | 0 | 51.0% |<br />
+|最快|代托纳约/代托纳 | 71,036 | 1 | 25.8% |<br />
+|最快|微软/inshellisense | 10,823 | 10,823 1 | 70.8% |<br />
+|最快| ynqa/jnv | 6,150 | 6,150 1 | 62.3% |<br />
+|最快| npiv/chatblade | 2,575 | 2,575 2 | 61.6% |<br />
+|中位数附近 |佩佐实验室/佩佐 | 3,292 | 3,292 160 | 160 17.1% |<br />
+|中位数附近 |里约实验室/里约| 3,653 | 3,653 157 | 157 35.4% |<br />
+|中位数附近 | qpoint-io/qtap | 1,472 | 1,472 155 | 155 58.4% |<br />
+|中位数附近 | HelixDB/helix-db | 6,413 | 6,413 153 | 153 37.0% |<br />
+|中位数附近 |毕达哥拉-io/毕达哥拉| 1,814 | 1,814 153 | 153 27.5% |</p>
+<p>从每个存储库的第一个记录的Star开始计算到 1,000 天，因此在发布之前私有的存储库可以显示 0-2 天。</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/assets/data/github-star-growth-benchmark-2026.csv">下载每个存储库的 CSV（138 个存储库）</a>。它包含用于此报告的已确定示例字段和度量。不包括收集和分析脚本。</p>
+<h3>该模式对于发布意味着什么</h3>
+<p>恒星活动不均匀。存储库第一年中最繁忙的 7 天所占份额中位数为 34.1%，而连续第一周的中位数份额为 3.1%。通过清晰的演示、帮助访客启动的README以及回答问题的地方来规划启动高峰；不要假设发布一周就能维持发现。 <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/playbooks/product-hunt-launch-guide/">Product Hunt启动手册</a>和<a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/">Product Hunt之后保持动力的七种方法</a>涵盖了启动准备和后续工作。</p>
+<p>13-18 月份的平均速度为每月 24.5 颗记录的Star。第二年基线较慢是保持重复渠道的一个原因：有用的版本、社区支持、文档和重复分发。对于工作项目，<a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/show-hn-checker/">Show HN 检查器</a> 有助于审核提交； <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-star-tracker/">GitHub星追踪器</a>显示每日历史； <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-readme-generator/">GitHub README 生成器</a> 可以帮助起草起始结构。这些工具都不能保证星级。</p>
+<h3>限制</h3>
+<ul>
+<li>这是经过筛选的存储库样本，其中包含选定的主题和 1,000 多个当前Star，而不是每个开发人员工具的代表性样本或新存储库的可能性估计。</li>
+<li>第一个记录的恒星日是发布的代表。档案可能不包含所有事件； 78.6% 是事件对当前Star覆盖率的中位数。</li>
+<li><code>WatchEvent</code>行是记录的事件，而不是网络Star。不减去非星号。</li>
+<li>基准描述的是时间和浓度，而不是原因。它不会将任何存储库的增长归因于特定的发布、渠道、人员或策略。</li>
+<li>存储库可以更改名称或所有权，并且示例的覆盖范围屏幕可以排除事件历史记录不完整或与当前Star不一致的项目。</li>
+</ul>
+<h3>常见问题解答</h3>
+<h4>这个 GitHub Stars增长基准中有哪些存储库？</h4>
+<p>该样本包含 138 个标记为开发者工具、devtools 或 cli 的公共开发者工具存储库，创建时间为 2023 年 1 月 1 日至 2025 年 6 月 30 日，收集时当前有超过 1,000 颗星。它从 227 个GitHub 搜索结果开始，排除了 5 个非工具、78 个事件覆盖范围超出可接受范围的结果以及 6 个对于观察窗口来说太新的结果。</p>
+<h4>34.1% 这个数字是否意味着大多数Star是连续一周到达的？</h4>
+<p>不会。34.1% 的中位数是每个存储库的七个最高量单日中第一年记录的恒星所占的比例；这些日子不必是连续的。第一个被记录的Star后的第一个连续 7 天的中位份额为 3.1%。</p>
+<h4>这些存储库花了多长时间才达到 1,000 星？</h4>
+<p>在达到 1,000 个记录Star的 117 个存储库中，距离第一个记录Star日的中位数为 160 天。 138 人中有 9 人在 7 天内达到了门槛，25 人在 30 天内达到了门槛。</p>
+<h4>GitHub WatchEvent 数量与净新星数量相同吗？</h4>
+<p>不会。此基准测试对 GH 存档中记录的 WatchEvent 行进行计数，并且不会减去后来的取消星号。中位事件覆盖率为当前 GitHub 星级数的 78.6%，因此阈值天数是保守的，记录的总数可能不完整。</p>
+<h4>我可以使用此基准来预测我的存储库的启动吗？</h4>
+<p>将其用作比较范围，而不是预测。该示例仅包含通过主题、年龄、Star计数和事件覆盖屏幕的存储库。它无法识别哪个启动渠道导致了存储库的Star或代表了每个新的开发人员工具。</p></div><p style="margin-top:10px;font-size:12.5px;color:var(--muted)">中文全文由机器翻译（Google 翻译）生成，品牌与工具名保留英文，仅供快速阅读参考；准确表述以 English 原文为准。</p></div></div>
+<div class="artpanel" data-panel="en" style="display:none">
+<div class="box"><h2>英文摘要</h2><p>GitHub Star 增长基准：138 个开发者工具仓库（2026）——对 138 个开发者工具仓库的 star 增长基准分析：中位数仓库首年 34.1% 的 star 来自最佳 7 天；9/138 在 7 天内破千星，117 个破千仓库的中位用时 160 天。</p></div>
+<div class="box"><h2>要点</h2><ul><li>This is a screened sample of repositories with selected topics and more than 1,000 current stars, not a representative s…</li><li>First recorded star day is a proxy for launch. The archive may not contain every event; 78.6% is the median event-to-cur…</li><li>WatchEvent rows are recorded events, not net stars. Unstars are not subtracted.</li><li>The benchmark describes timing and concentration, not causes. It does not attribute any repository’s growth to a particu…</li><li>A repository can change names or ownership, and the sample’s coverage screen can exclude projects whose event history is…</li></ul></div>
+<div class="box"><h2>全文（English）</h2><div class="md"><p>The median repo in this 138-project sample earned 34.1% of its first-year recorded stars during its best seven days. Nine of 138 reached 1,000 recorded stars within 7 days, and 25 did so within 30 days. Among the 117 that reached 1,000, median time was 160 days. In months 13–18, the median added 24.5 recorded stars per month. This is a benchmark, not a launch forecast.</p>
+<p>Embed the chart in a GitHub README</p>
+<pre><code>[](https://tools.gingiris.com/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/)
+</code></pre>
+<h3>The sample and method</h3>
+<p>The starting set contained 227 GitHub search results for repositories tagged <code>developer-tools</code>, <code>devtools</code> or <code>cli</code>, created from 2023-01-01 through 2025-06-30, with more than 1,000 stars at collection time. The settled sample screened those down to 138:</p>
+<p>| Screening step | Repositories |<br />
+| Initial GitHub search results | 227 |<br />
+| Excluded: forks | 0 |<br />
+| Excluded: not developer tools (lists, tutorials or cookbook) | 5 |<br />
+| Excluded: GH Archive event coverage below 50.0% or above 130.0% of current stars | 78 |<br />
+| Excluded: fewer than 18 months from first recorded star to cutoff | 6 |<br />
+| Included | 138 |</p>
+<p>The star-event source is <a target="_blank" rel="noopener noreferrer" href="https://www.gharchive.org/">GH Archive</a>, queried from ClickHouse’s public <code>github_events</code> table. The event type was <code>WatchEvent</code>, with records through 2026-12-28. The benchmark treats the first recorded star day as a launch proxy; it is not necessarily the project’s actual launch date.</p>
+<p>The median event coverage was 78.6% of each repository’s current GitHub star count. That makes recorded day counts conservative: some events are missing. The first-year share measures are ratios within the recorded events, so this overall undercount does not change those shares. Later unstars are not subtracted.</p>
+<p>For <code>top7_share_y1</code>, “best seven days” means the seven individual calendar days with the most recorded events in the first 365 days; they need not be consecutive. <code>first_week_share_y1</code> is the first seven consecutive days after the first recorded star day.</p>
+<h3>Results across the sample</h3>
+<p>Percentages are shares of recorded events. <code>n</code> is the number of repositories with a value for that metric.</p>
+<p>| Metric | n | p25 | Median | p75 |<br />
+| Current stars at collection | 138 | 1,403 | 2,325 | 5,823 |<br />
+| Recorded stars in first 365 days | 138 | 834 | 1,287 | 2,857 |<br />
+| First 7 consecutive days as share of year 1 | 138 | 0.5% | 3.1% | 13.5% |<br />
+| First 30 days as share of year 1 | 138 | 4.9% | 16.9% | 47.2% |<br />
+| Highest single day as share of year 1 | 138 | 5.7% | 9.6% | 15.4% |<br />
+| Seven highest-volume days as share of year 1 | 138 | 23.3% | 34.1% | 46.3% |<br />
+| Days to 1,000 recorded stars | 117 | 44 | 160 | 343 |<br />
+| Days to 10,000 recorded stars | 18 | 130 | 219 | 375 |<br />
+| Median monthly recorded stars, months 13–18 | 138 | 8.5 | 24.5 | 63 |<br />
+| GH Archive event coverage of current stars | 138 | 66.3% | 78.6% | 91.5% |</p>
+<p>Twenty-five repositories reached 1,000 recorded stars within 30 days, including 9 within the first 7 days. Eighteen repositories had a single day account for more than 20.0% of first-year recorded stars. These are counts from the same 138-repository sample, not separate cohorts.</p>
+<h3>Ten examples from the CSV</h3>
+<p>The first five rows are the fastest observed paths to 1,000 recorded stars. The next five are the CSV rows closest to the sample median of 160 days. Values are copied from the per-repository CSV; the best-seven-days shares are shown as percentages rounded to one decimal place.</p>
+<p>| Selection | Repository | Current stars | Days to 1,000 | Best 7 days’ share of year 1 |<br />
+| Fastest | google-gemini/gemini-cli | 110,376 | 0 | 51.0% |<br />
+| Fastest | daytonaio/daytona | 71,036 | 1 | 25.8% |<br />
+| Fastest | microsoft/inshellisense | 10,823 | 1 | 70.8% |<br />
+| Fastest | ynqa/jnv | 6,150 | 1 | 62.3% |<br />
+| Fastest | npiv/chatblade | 2,575 | 2 | 61.6% |<br />
+| Around median | pezzolabs/pezzo | 3,292 | 160 | 17.1% |<br />
+| Around median | rio-labs/rio | 3,653 | 157 | 35.4% |<br />
+| Around median | qpoint-io/qtap | 1,472 | 155 | 58.4% |<br />
+| Around median | HelixDB/helix-db | 6,413 | 153 | 37.0% |<br />
+| Around median | Pythagora-io/pythagora | 1,814 | 153 | 27.5% |</p>
+<p>Days to 1,000 counts from each repository’s first recorded star, so a repo that was private before launch can show 0–2 days.</p>
+<p><a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/assets/data/github-star-growth-benchmark-2026.csv">Download the per-repository CSV (138 repositories)</a>. It contains the settled sample fields and measures used for this report. The collection and analysis scripts are not included.</p>
+<h3>What the pattern means for a launch</h3>
+<p>Star activity is uneven. The seven busiest days in a repository’s first year account for a 34.1% median share, while the median first consecutive week accounts for 3.1%. Plan a launch spike with a clear demo, a README that helps visitors start, and a place to answer questions; do not assume one launch week will sustain discovery. The <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/playbooks/product-hunt-launch-guide/">Product Hunt launch playbook</a> and <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/blog/2026/04/06/after-product-hunt-launch-7-ways-to-keep-momentum/">seven ways to keep momentum after Product Hunt</a> cover launch preparation and follow-through.</p>
+<p>The median months 13–18 pace is 24.5 recorded stars per month. That slower second-year baseline is a reason to keep recurring channels: useful releases, community support, documentation, and repeated distribution. For a working project, the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/show-hn-checker/">Show HN checker</a> helps review a submission; the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-star-tracker/">GitHub Star Tracker</a> shows daily history; and the <a target="_blank" rel="noopener noreferrer" href="https://tools.gingiris.com/tools/github-readme-generator/">GitHub README generator</a> can help draft a starting structure. None of these tools guarantees stars.</p>
+<h3>Limitations</h3>
+<ul>
+<li>This is a screened sample of repositories with selected topics and more than 1,000 current stars, not a representative sample of every developer tool or an estimate of the odds for a new repository.</li>
+<li>First recorded star day is a proxy for launch. The archive may not contain every event; 78.6% is the median event-to-current-star coverage.</li>
+<li><code>WatchEvent</code> rows are recorded events, not net stars. Unstars are not subtracted.</li>
+<li>The benchmark describes timing and concentration, not causes. It does not attribute any repository’s growth to a particular launch, channel, person, or tactic.</li>
+<li>A repository can change names or ownership, and the sample’s coverage screen can exclude projects whose event history is incomplete or inconsistent with current stars.</li>
+</ul>
+<h3>FAQ</h3>
+<h4>What repositories are in this GitHub star growth benchmark?</h4>
+<p>The sample contains 138 public developer-tool repositories tagged developer-tools, devtools or cli, created from January 1, 2023 through June 30, 2025, and with more than 1,000 current stars when collected. It began with 227 GitHub search results and excluded 5 non-tools, 78 with event coverage outside the accepted range and 6 too new for the observation window.</p>
+<h4>Does the 34.1% figure mean most stars arrived in one consecutive week?</h4>
+<p>No. The 34.1% median is the share of first-year recorded stars on each repository’s seven highest-volume individual days; those days do not have to be consecutive. The median share in the first consecutive seven days after the first recorded star was 3.1%.</p>
+<h4>How long did these repositories take to reach 1,000 stars?</h4>
+<p>Among the 117 repositories that reached 1,000 recorded stars, the median was 160 days from the first recorded star day. Nine of the 138 reached the threshold within 7 days, and 25 did so within 30 days.</p>
+<h4>Are GitHub WatchEvent counts the same as net new stars?</h4>
+<p>No. This benchmark counts recorded WatchEvent rows in GH Archive and does not subtract later unstars. The median event coverage was 78.6% of the current GitHub star count, so threshold day counts are conservative and recorded totals can be incomplete.</p>
+<h4>Can I use this benchmark to predict my repository’s launch?</h4>
+<p>Use it as a comparison range, not a forecast. The sample includes only repositories that passed the topic, age, star-count and event-coverage screens. It does not identify which launch channel caused a repository’s stars or represent every new developer tool.</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 流量与社媒</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html"><span>我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载</span><time>2026-12-30</time></a><a class="rel" href="s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html"><span>只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元</span><time>2026-12-30</time></a><a class="rel" href="s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html"><span>我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入</span><time>2026-12-30</time></a><a class="rel" href="s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html"><span>本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s22-s-Em21TYXA9m0BROhdRkA-5Q.html">← 新词靠快，老词靠产品：做老词一年半，不晚怎么拆对手、找词和提转化</a><a href="s9-b-3ae64d67-pigeonfax.html" style="text-align:right">第 59 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,447，比 3 个月前涨了 188% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2026-12-31 08:24</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2026-12-31 · <a href="../updates.html">查看更新日志</a></div>
+<script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
+</body>
+</html>
