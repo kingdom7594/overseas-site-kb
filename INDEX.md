@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，51 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，13 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，16 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践） + 「哥飞·养网站防老」（公众号合集，254 篇：SEO、建站、找词、案例与出海复盘） + 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇） + 「良辰美知识库」（liangchenmei.com，4064 篇：独立开发出海公众号归档、原创深文与增长案例） + 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操） + 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章），共 5142 篇；文章发布日期 2015-12-06 ~ 2026-12-31；数据最近更新 2026-12-31 08:24（Asia/Shanghai）。
+来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，68 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，14 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，16 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践） + 「哥飞·养网站防老」（公众号合集，255 篇：SEO、建站、找词、案例与出海复盘） + 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇） + 「良辰美知识库」（liangchenmei.com，4064 篇：独立开发出海公众号归档、原创深文与增长案例） + 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操） + 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章），共 5161 篇；文章发布日期 2015-12-06 ~ 2027-01-01；数据最近更新 2027-01-01 08:30（Asia/Shanghai）。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -16,7 +16,7 @@
 ## 主题导航
 
 - **需求与选品**（562 篇）— 找需求、找词、找竞品、判断一个词或一个产品值不值得做。 → `topics/demand.md` · https://kingdom7594.github.io/overseas-site-kb/topic/demand.html
-- **SEO**（514 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
+- **SEO**（515 篇）— 关键词布局、收录与排名、站内优化、GSC、内容与多语言、图片 SEO。 → `topics/seo.md` · https://kingdom7594.github.io/overseas-site-kb/topic/seo.html
 - **外链**（203 篇）— 外链获取、客座博客、DR/权威度、外链质量判断与检测工具。 → `topics/backlink.md` · https://kingdom7594.github.io/overseas-site-kb/topic/backlink.html
 - **流量与社媒**（464 篇）— Twitter/X、Reddit、YouTube、Discord、Newsletter、GEO 与 AI 流量。 → `topics/traffic.md` · https://kingdom7594.github.io/overseas-site-kb/topic/traffic.html
 - **广告投放**（95 篇）— Google Ads、Reddit 广告、投流基础、目标设置与投放实操。 → `topics/ads.md` · https://kingdom7594.github.io/overseas-site-kb/topic/ads.html
@@ -24,67 +24,67 @@
 - **产品与定价**（462 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
 - **建站与开发**（830 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（48 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
-- **案例与复盘**（1207 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
-- **工具·心态·公告**（681 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
+- **案例与复盘**（1224 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
+- **工具·心态·公告**（682 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
 
 ## 需求与选品（562 篇）
 
 - 2026-12-30 · [你经常犯的 11 个愚蠢的 B2B 销售错误](https://kingdom7594.github.io/overseas-site-kb/article/s23-11-braindead-b2b-sales-mistakes-you-constantly-make.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客综合 11 braindead B2B sales mistakes YOU constantly make  
-  归档：`articles/4385-你经常犯的-11-个愚蠢的-B2B-销售错误-make.md` · 原文：https://liangchenmei.com/growth/maxed/11-braindead-b2b-sales-mistakes-you-constantly-make/
+  归档：`articles/4396-你经常犯的-11-个愚蠢的-B2B-销售错误-make.md` · 原文：https://liangchenmei.com/growth/maxed/11-braindead-b2b-sales-mistakes-you-constantly-make/
 - 2026-12-30 · [人们评判你的 11 件事](https://kingdom7594.github.io/overseas-site-kb/article/s23-11-things-people-judge-you-for.html)（良辰美） — 增长案例库Maxed 归档综合 11 THINGS PEOPLE JUDGE YOU FOR  
-  归档：`articles/4386-人们评判你的-11-件事--for.md` · 原文：https://liangchenmei.com/growth/maxed/11-things-people-judge-you-for/
+  归档：`articles/4397-人们评判你的-11-件事--for.md` · 原文：https://liangchenmei.com/growth/maxed/11-things-people-judge-you-for/
 - 2026-12-30 · [最快变现的 2 个 YouTube 自动化细分赛道（直接照抄）](https://kingdom7594.github.io/overseas-site-kb/article/s23-2-easiest-youtube-automation-niches-to-get-monetized-fast-just-copy-these.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 2 Easiest YouTube Automation Niches To Get Monetized Fast (Just Copy These)  
-  归档：`articles/4395-最快变现的-2-个-YouTube-自动化细分赛道-直接照抄-hese.md` · 原文：https://liangchenmei.com/growth/maxed/2-easiest-youtube-automation-niches-to-get-monetized-fast-just-copy-these/
+  归档：`articles/4406-最快变现的-2-个-YouTube-自动化细分赛道-直接照抄-hese.md` · 原文：https://liangchenmei.com/growth/maxed/2-easiest-youtube-automation-niches-to-get-monetized-fast-just-copy-these/
 - 2026-12-30 · [找到百万美元创业点子的 38 种方式](https://kingdom7594.github.io/overseas-site-kb/article/s23-38-ways-to-find-1m-startup-ideas.html)（良辰美） — 增长案例库Maxed 归档独立开发产品增长与裂变 中文译文 · 4k 字 一句话摘要 提供 38 种挖掘百万级创业点子的方法。  
-  归档：`articles/4405-找到百万美元创业点子的-38-种方式-deas.md` · 原文：https://liangchenmei.com/growth/maxed/38-ways-to-find-1m-startup-ideas/
+  归档：`articles/4416-找到百万美元创业点子的-38-种方式-deas.md` · 原文：https://liangchenmei.com/growth/maxed/38-ways-to-find-1m-startup-ideas/
 - 2026-12-30 · [一个 Claude 智能体能找到加盟店忽略的 3 万美元邮编市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-claude-agent-can-find-the-30k-zip-code-a-franchise-is-ignoring.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 A CLAUDE AGENT CAN FIND THE $30K ZIP CODE A FRANCHISE IS IGNORING  
-  归档：`articles/4454-一个-Claude-智能体能找到加盟店忽略的-3-万美元邮编市场-ring.md` · 原文：https://liangchenmei.com/growth/maxed/a-claude-agent-can-find-the-30k-zip-code-a-franchise-is-ignoring/
+  归档：`articles/4465-一个-Claude-智能体能找到加盟店忽略的-3-万美元邮编市场-ring.md` · 原文：https://liangchenmei.com/growth/maxed/a-claude-agent-can-find-the-30k-zip-code-a-franchise-is-ignoring/
 - 2026-12-30 · [品牌为一个不存在的 25 岁网红的一条帖子付 3.4 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-brands-pay-34-000-for-one-post-from-a-25-year-old-who-does-not-exist.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 Brands pay $34,000 for one post from a 25-year-old who does not exist.  
-  归档：`articles/4474-品牌为一个不存在的-25-岁网红的一条帖子付-3-4-万美元-xist.md` · 原文：https://liangchenmei.com/growth/maxed/brands-pay-34-000-for-one-post-from-a-25-year-old-who-does-not-exist/
+  归档：`articles/4485-品牌为一个不存在的-25-岁网红的一条帖子付-3-4-万美元-xist.md` · 原文：https://liangchenmei.com/growth/maxed/brands-pay-34-000-for-one-post-from-a-25-year-old-who-does-not-exist/
 - 2026-12-30 · [四个 Grok 机器人一台机器：3 天内打造不烧配额的自主团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-four-grok-bots-one-machine-how-to-build-an-autonomous-crew-without-burning-your-quota-in-3-days.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Four Grok Bots, One Machine: How to Build an Autonomous Crew Without Burning Your Quota in 3…  
-  归档：`articles/4533-四个-Grok-机器人一台机器-3-天内打造不烧配额的自主团队-days.md` · 原文：https://liangchenmei.com/growth/maxed/four-grok-bots-one-machine-how-to-build-an-autonomous-crew-without-burning-your-quota-in-3-days/
+  归档：`articles/4544-四个-Grok-机器人一台机器-3-天内打造不烧配额的自主团队-days.md` · 原文：https://liangchenmei.com/growth/maxed/four-grok-bots-one-machine-how-to-build-an-autonomous-crew-without-burning-your-quota-in-3-days/
 - 2026-12-30 · [（免费提示词）如何用 AI 写出抓心的故事钩子](https://kingdom7594.github.io/overseas-site-kb/article/s23-free-prompt-how-to-write-mind-grabbing-story-hooks-with-ai.html)（良辰美） — 增长案例库Maxed 归档内容营销AI搜索优化 (Free Prompt) How To Write Mind-Grabbing Story Hooks With AI  
-  归档：`articles/4534-免费提示词-如何用-AI-写出抓心的故事钩子-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/free-prompt-how-to-write-mind-grabbing-story-hooks-with-ai/
+  归档：`articles/4545-免费提示词-如何用-AI-写出抓心的故事钩子-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/free-prompt-how-to-write-mind-grabbing-story-hooks-with-ai/
 - 2026-12-30 · [Grok Bot + Kimi K3：打造 300 个 Agent 自主运行系统的完整指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-kimi-k3-the-complete-guide-to-a-300-agent-setup-that-runs-itself.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Grok Bot + Kimi K3: The Complete Guide to a 300-Agent Setup That Runs Itself  
-  归档：`articles/4561-Grok-Bot-Kimi-K3-打造-300-个-Agent-自主运行系统的完-self.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-kimi-k3-the-complete-guide-to-a-300-agent-setup-that-runs-itself/
+  归档：`articles/4572-Grok-Bot-Kimi-K3-打造-300-个-Agent-自主运行系统的完-self.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-kimi-k3-the-complete-guide-to-a-300-agent-setup-that-runs-itself/
 - 2026-12-30 · [1 亿美元品牌如何写榜单体文章](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-100m-brands-write-listicles.html)（良辰美） — 增长案例库Maxed 归档内容营销个人品牌 How $100M brands write listicles  
-  归档：`articles/4574-1-亿美元品牌如何写榜单体文章-cles.md` · 原文：https://liangchenmei.com/growth/maxed/how-100m-brands-write-listicles/
+  归档：`articles/4585-1-亿美元品牌如何写榜单体文章-cles.md` · 原文：https://liangchenmei.com/growth/maxed/how-100m-brands-write-listicles/
 - 2026-12-30 · [量化交易者如何用 AI 构建自适应市场状态策略（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-quants-use-ai-to-build-regime-adaptive-trading-strategies-complete-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价数据与实验 How Quants Use AI to Build Regime-Adaptive Trading Strategies (Complete Guide)  
-  归档：`articles/4632-量化交易者如何用-AI-构建自适应市场状态策略-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-use-ai-to-build-regime-adaptive-trading-strategies-complete-guide/
+  归档：`articles/4643-量化交易者如何用-AI-构建自适应市场状态策略-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-use-ai-to-build-regime-adaptive-trading-strategies-complete-guide/
 - 2026-12-30 · [如何用 Fable 5 + Fireflies MCP 分析 B2B 销售电话](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-analyze-b2b-sales-calls-with-fable-5-fireflies-mcp.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 how to analyze B2B sales calls with fable 5 + fireflies MCP  
-  归档：`articles/4645-如何用-Fable-5-Fireflies-MCP-分析-B2B-销售电话--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-analyze-b2b-sales-calls-with-fable-5-fireflies-mcp/
+  归档：`articles/4656-如何用-Fable-5-Fireflies-MCP-分析-B2B-销售电话--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-analyze-b2b-sales-calls-with-fable-5-fireflies-mcp/
 - 2026-12-30 · [如何不靠假装变成全新的自己](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-someone-new-without-faking-it.html)（良辰美） — 增长案例库Maxed 归档综合 How to become someone new (without faking it)  
-  归档：`articles/4656-如何不靠假装变成全新的自己-g-it.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-someone-new-without-faking-it/
+  归档：`articles/4667-如何不靠假装变成全新的自己-g-it.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-someone-new-without-faking-it/
 - 2026-12-30 · [用 Kimi K3 搭建公司操作系统（Builder 指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-company-os-using-kimi-k3-builder-s-guide.html)（良辰美） — 增长案例库AI自动化 用 Kimi K3 逐条生成公司 OS 的九个要素：类型词汇、种子世界、单一数据源、心跳、记忆到审批门。  
-  归档：`articles/4671-用-Kimi-K3-搭建公司操作系统-Builder-指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-a-company-os-using-kimi-k3-builder-s-guide/
+  归档：`articles/4682-用-Kimi-K3-搭建公司操作系统-Builder-指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-a-company-os-using-kimi-k3-builder-s-guide/
 - 2026-12-30 · [如何用 AI UGC 达到 100 万（Fable 5 版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-hit-1m-with-ai-ugc-fable-5-edition.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销变现与定价 How to hit $1M with AI UGC (Fable 5 edition)  
-  归档：`articles/4750-如何用-AI-UGC-达到-100-万-Fable-5-版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-hit-1m-with-ai-ugc-fable-5-edition/
+  归档：`articles/4761-如何用-AI-UGC-达到-100-万-Fable-5-版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-hit-1m-with-ai-ugc-fable-5-edition/
 - 2026-12-30 · [17 步精通 Grok Bot：从写提示词到委托工作](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-master-grok-bot-in-17-steps.html)（良辰美） — 增长案例库AI自动化 把 Grok Bot 从聊天工具变成数字团队：建立角色、教技能、设权限边界、用 routine 排程。  
-  归档：`articles/4771-17-步精通-Grok-Bot-从写提示词到委托工作-teps.md` · 原文：https://liangchenmei.com/growth/cases/how-to-master-grok-bot-in-17-steps/
+  归档：`articles/4782-17-步精通-Grok-Bot-从写提示词到委托工作-teps.md` · 原文：https://liangchenmei.com/growth/cases/how-to-master-grok-bot-in-17-steps/
 - 2026-12-30 · [如何在预测市场上做跨市场统计套利（完整量化路线图）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-trade-cross-market-statistical-arbitrage-on-prediction-markets-complete-quant-roadmap.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How To Trade Cross-Market Statistical Arbitrage On Prediction Markets (Complete Quant Roadmap)  
-  归档：`articles/4798-如何在预测市场上做跨市场统计套利-完整量化路线图-dmap.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-trade-cross-market-statistical-arbitrage-on-prediction-markets-complete-quant-roadmap/
+  归档：`articles/4809-如何在预测市场上做跨市场统计套利-完整量化路线图-dmap.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-trade-cross-market-statistical-arbitrage-on-prediction-markets-complete-quant-roadmap/
 - 2026-12-30 · [如何把 Nexlev MCP + Opus 5 变成 7×24 小时的 YouTube 视频分析师](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-nexlev-mcp-opus-5-into-a-24-7-youtube-video-analyst.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 How to Turn Nexlev MCP + Opus 5 into a 24/7 YouTube Video Analyst  
-  归档：`articles/4805-如何把-Nexlev-MCP-Opus-5-变成-7-24-小时的-YouTub-lyst.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-nexlev-mcp-opus-5-into-a-24-7-youtube-video-analyst/
+  归档：`articles/4816-如何把-Nexlev-MCP-Opus-5-变成-7-24-小时的-YouTub-lyst.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-nexlev-mcp-opus-5-into-a-24-7-youtube-video-analyst/
 - 2026-12-30 · [用 Fable 5 + NexLev MCP 找到月入 1 万美元的无人 YouTube 细分市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-fable-5-nexlev-mcp-to-find-10k-mo-faceless-youtube-niches.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How to Use Fable 5 + NexLev MCP to Find $10k/Mo Faceless YouTube Niches  
-  归档：`articles/4809-用-Fable-5-NexLev-MCP-找到月入-1-万美元的无人-YouTu-ches.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-fable-5-nexlev-mcp-to-find-10k-mo-faceless-youtube-niches/
+  归档：`articles/4820-用-Fable-5-NexLev-MCP-找到月入-1-万美元的无人-YouTu-ches.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-fable-5-nexlev-mcp-to-find-10k-mo-faceless-youtube-niches/
 - 2026-12-30 · [如何用 AI 15 分钟写出一个月的内容，还完全不像 AI](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-write-a-months-worth-of-content-in-15-minutes-with-ai-while-sounding-nothing-like-ai.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化 How To Write A Months Worth of Content in 15 Minutes With AI (while sounding nothing like AI)  
-  归档：`articles/4815-如何用-AI-15-分钟写出一个月的内容-还完全不像-AI-e-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-write-a-months-worth-of-content-in-15-minutes-with-ai-while-sounding-nothing-like-ai/
+  归档：`articles/4826-如何用-AI-15-分钟写出一个月的内容-还完全不像-AI-e-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-write-a-months-worth-of-content-in-15-minutes-with-ai-while-sounding-nothing-like-ai/
 - 2026-12-30 · [我把 9 个手动步骤合成 1 个提示词，每月省 5000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-saved-5-000-a-month-by-turning-9-manual-steps-into-1-prompt.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 I Saved $5,000 a Month by Turning 9 Manual Steps Into 1 Prompt  
-  归档：`articles/4855-我把-9-个手动步骤合成-1-个提示词-每月省-5000-美元-ompt.md` · 原文：https://liangchenmei.com/growth/maxed/i-saved-5-000-a-month-by-turning-9-manual-steps-into-1-prompt/
+  归档：`articles/4866-我把-9-个手动步骤合成-1-个提示词-每月省-5000-美元-ompt.md` · 原文：https://liangchenmei.com/growth/maxed/i-saved-5-000-a-month-by-turning-9-manual-steps-into-1-prompt/
 - 2026-12-30 · [Feedback Panda：细分到『在线少儿英语老师』的七位数退出](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-feedback-panda.html)（良辰美） — 增长案例库产品增长与裂变 专门服务在线少儿英语教师的小工具，邮件营销 + 内容 + 口碑做到 $5 万 MRR，卖给 SureSwift 七位数退出，写成《Zero to Sold》。  
-  归档：`articles/4884-Feedback-Panda-细分到-在线少儿英语老师-的七位数退出-anda.md` · 原文：https://liangchenmei.com/growth/cases/ih-feedback-panda/
+  归档：`articles/4895-Feedback-Panda-细分到-在线少儿英语老师-的七位数退出-anda.md` · 原文：https://liangchenmei.com/growth/cases/ih-feedback-panda/
 - 2026-12-30 · [市场说 1%，现实只有 0.43%——造一个真正懂差距的机器人](https://kingdom7594.github.io/overseas-site-kb/article/s23-market-says-1-reality-delivers-0-43-build-the-bot-that-actually-knows-the-difference.html)（良辰美） — 增长案例库Maxed 归档AI自动化数据与实验 Market Says 1%. Reality Delivers 0.43%. Build the Bot That Actually Knows the Difference  
-  归档：`articles/4919-市场说-1-现实只有-0-43-造一个真正懂差距的机器人-ence.md` · 原文：https://liangchenmei.com/growth/maxed/market-says-1-reality-delivers-0-43-build-the-bot-that-actually-knows-the-difference/
+  归档：`articles/4930-市场说-1-现实只有-0-43-造一个真正懂差距的机器人-ence.md` · 原文：https://liangchenmei.com/growth/maxed/market-says-1-reality-delivers-0-43-build-the-bot-that-actually-knows-the-difference/
 - 2026-12-30 · [偷走这个简单写作练习：写出更好的小说故事（并把它变成 AI 提示词）](https://kingdom7594.github.io/overseas-site-kb/article/s23-steal-my-simple-writing-exercise-to-write-better-fiction-stories.html)（良辰美） — 增长案例库内容营销 把「写小说」拆成子技能，用一句话种子模板做刻意练习，再把练习沉淀成 AI 提示词与训练数据放大产出  
-  归档：`articles/4972-偷走这个简单写作练习-写出更好的小说故事-并把它变成-AI-提示词-ries.md` · 原文：https://liangchenmei.com/growth/cases/steal-my-simple-writing-exercise-to-write-better-fiction-stories/
+  归档：`articles/4983-偷走这个简单写作练习-写出更好的小说故事-并把它变成-AI-提示词-ries.md` · 原文：https://liangchenmei.com/growth/cases/steal-my-simple-writing-exercise-to-write-better-fiction-stories/
 - 2026-12-30 · [AI 房源美化工厂：靠房产与 Airbnb 软装月入 1.29 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ai-listing-glow-up-factory-12-900-a-month-staging-real-estate-and-airbnb-homes.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 The AI Listing Glow-Up Factory: $12,900 a Month Staging Real Estate and Airbnb Homes.  
-  归档：`articles/5006-AI-房源美化工厂-靠房产与-Airbnb-软装月入-1-29-万-omes.md` · 原文：https://liangchenmei.com/growth/maxed/the-ai-listing-glow-up-factory-12-900-a-month-staging-real-estate-and-airbnb-homes/
+  归档：`articles/5017-AI-房源美化工厂-靠房产与-Airbnb-软装月入-1-29-万-omes.md` · 原文：https://liangchenmei.com/growth/maxed/the-ai-listing-glow-up-factory-12-900-a-month-staging-real-estate-and-airbnb-homes/
 - 2026-12-30 · [市场覆盖工程完整指南：90 天覆盖整个市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-complete-guide-to-market-coverage-engineering.html)（良辰美） — 增长案例库冷邮件与获客 定义边界→建全市场地图→按痛点分段→算数量投放→按段读回馈→再切边界，90 天循环覆盖全市场。  
-  归档：`articles/5017-市场覆盖工程完整指南-90-天覆盖整个市场-ring.md` · 原文：https://liangchenmei.com/growth/cases/the-complete-guide-to-market-coverage-engineering/
+  归档：`articles/5028-市场覆盖工程完整指南-90-天覆盖整个市场-ring.md` · 原文：https://liangchenmei.com/growth/cases/the-complete-guide-to-market-coverage-engineering/
 - 2026-12-30 · [沉睡的巨人：为什么 Grok Bot 即将吞掉整个 AI Agent 市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-sleeping-giant-why-grok-bot-is-about-to-eat-the-entire-ai-agent-market.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 The Sleeping Giant: Why Grok Bot is About to Eat the Entire AI Agent Market  
-  归档：`articles/5064-沉睡的巨人-为什么-Grok-Bot-即将吞掉整个-AI-Agent-市场-rket.md` · 原文：https://liangchenmei.com/growth/maxed/the-sleeping-giant-why-grok-bot-is-about-to-eat-the-entire-ai-agent-market/
+  归档：`articles/5075-沉睡的巨人-为什么-Grok-Bot-即将吞掉整个-AI-Agent-市场-rket.md` · 原文：https://liangchenmei.com/growth/maxed/the-sleeping-giant-why-grok-bot-is-about-to-eat-the-entire-ai-agent-market/
 - 2026-12-30 · [你的「原创」应用点子正是你贫穷的原因](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-original-app-idea-is-why-you-re-broke.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 Your original app idea is why you're broke  
-  归档：`articles/5134-你的-原创-应用点子正是你贫穷的原因-roke.md` · 原文：https://liangchenmei.com/growth/maxed/your-original-app-idea-is-why-you-re-broke/
+  归档：`articles/5145-你的-原创-应用点子正是你贫穷的原因-roke.md` · 原文：https://liangchenmei.com/growth/maxed/your-original-app-idea-is-why-you-re-broke/
 - 2026-12-26 · [红海的是需求，蓝海的是说法](https://kingdom7594.github.io/overseas-site-kb/article/s10-red-ocean-is-demand-blue-ocean-is-phrasing.html)（Otoo） — 这是我按哥飞 2026 年 7 月那场线下分享整理的笔记。 原题是《AI SaaS 出海：如何从最赚钱的红海市场中找到蓝海突破口》，一共 28 页。  
   归档：`articles/4338-红海的是需求-蓝海的是说法-sing.md` · 原文：https://otoo.me/red-ocean-is-demand-blue-ocean-is-phrasing/
 - 2026-12-23 · [从月入万刀跌到归零又做回去：Sunday拆解找词、选词和看站](https://kingdom7594.github.io/overseas-site-kb/article/s22-s-WHJhumCMiGxHvkMmuvxe6A.html)（哥飞） — 封面：Sunday，一年上了 100 多个站，两次月入万刀 我是哥飞。 一个人加 AI，一年上了 100 多个出海网站。  
@@ -1154,120 +1154,122 @@
 - 2016-03-14 · [既已出发 何必回头](https://kingdom7594.github.io/overseas-site-kb/article/s23-2016-03-14__published-403008264-01__untitled.html)（良辰美） — 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2016-03-14T00:01:35+08:00  
   归档：`articles/004-既已出发-何必回头-tled.md` · 原文：https://liangchenmei.com/weofficial/articles/published/2016/03/2016-03-14__published-403008264-01__untitled
 
-## SEO（514 篇）
+## SEO（515 篇）
 
+- 2026-12-31 · [告别 2026：别等，去做，2027 我们大干一场](https://kingdom7594.github.io/overseas-site-kb/article/s21-2650095828.html)（哥飞） — 哥飞 2026 年终总结与 2027 展望：社群超 3,600 名新老群友续费；复盘先用新词新站练手、再转向长期需求（老词）的成长路径，强调用更好体验与用户行为数据挑战老站；2027 年重点探索少花钱甚至不花钱的裂变增长。  
+  归档：`articles/5157-告别-2026-别等-去做-2027-我们大干一场-5828.md` · 原文：http://mp.weixin.qq.com/s?__biz=MjM5OTIzMzYyMA==&mid=2650095828&idx=1&sn=050483f65f3ee180d7b0ad011acdd2b4&chksm=bf3f71ef8848f8f9c91cdd2c8ed641953ef46dbcdb6c983112c76c3e9cae6f71341144af5288#rd
 - 2026-12-30 · [18 个月的笔记让我的 Obsidian 库发现了我从未察觉的自己](https://kingdom7594.github.io/overseas-site-kb/article/s23-18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 18 Months of Notes Taught My Obsidian Vault Something About Me I Never Noticed.  
-  归档：`articles/4393-18-个月的笔记让我的-Obsidian-库发现了我从未察觉的自己-iced.md` · 原文：https://liangchenmei.com/growth/maxed/18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed/
+  归档：`articles/4404-18-个月的笔记让我的-Obsidian-库发现了我从未察觉的自己-iced.md` · 原文：https://liangchenmei.com/growth/maxed/18-months-of-notes-taught-my-obsidian-vault-something-about-me-i-never-noticed/
 - 2026-12-30 · [我们在 Demand Gen 上放量的 3 个原生广告角度（跨行业通用）](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals.html)（良辰美） — 增长案例库Maxed 归档付费投放 3 native ad angles we’re using to scale on Demand Gen (work across verticals)  
-  归档：`articles/4401-我们在-Demand-Gen-上放量的-3-个原生广告角度-跨行业通用-cals.md` · 原文：https://liangchenmei.com/growth/maxed/3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals/
+  归档：`articles/4412-我们在-Demand-Gen-上放量的-3-个原生广告角度-跨行业通用-cals.md` · 原文：https://liangchenmei.com/growth/maxed/3-native-ad-angles-we-re-using-to-scale-on-demand-gen-work-across-verticals/
 - 2026-12-30 · [2 个月 3.1 万次 AI 提及：Claude（现 Opus 5）如何成为我们的 SEO 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-31k-mentions-by-ai-in-2-months-how-claude-now-opus-5-became-our-seo-agent.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 31K Mentions by AI in 2 Months: How Claude (Now Opus 5) Became Our SEO Agent  
-  归档：`articles/4404-2-个月-3-1-万次-AI-提及-Claude-现-Opus-5-如何成为我们-gent.md` · 原文：https://liangchenmei.com/growth/maxed/31k-mentions-by-ai-in-2-months-how-claude-now-opus-5-became-our-seo-agent/
+  归档：`articles/4415-2-个月-3-1-万次-AI-提及-Claude-现-Opus-5-如何成为我们-gent.md` · 原文：https://liangchenmei.com/growth/maxed/31k-mentions-by-ai-in-2-months-how-claude-now-opus-5-became-our-seo-agent/
 - 2026-12-30 · [Indie Hackers 深度增长拆解：创始人采访内容SEO矩阵的完整剖析](https://kingdom7594.github.io/overseas-site-kb/article/s23-Indie_Hackers_.html)（良辰美） — 增长案例库独立开发 Indie Hackers 是一个面向独立创业者的知识分享社区，由 Courtland Allen 于 2016 年 8 月创立，9 个月后被 Stripe 收购。  
-  归档：`articles/4436-Indie-Hackers-深度增长拆解-创始人采访内容SEO矩阵的完整剖析-ers_.md` · 原文：https://liangchenmei.com/growth/cases/Indie_Hackers_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
+  归档：`articles/4447-Indie-Hackers-深度增长拆解-创始人采访内容SEO矩阵的完整剖析-ers_.md` · 原文：https://liangchenmei.com/growth/cases/Indie_Hackers_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Jasper AI 增长拆解深度分析：从0到$120M ARR的AI写作工具霸主之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-Jasper_AI_.html)（良辰美） — 结论： Jasper主要卡在Retention 增长案例库产品增长与裂变 What 是什么  
-  归档：`articles/4437-Jasper-AI-增长拆解深度分析-从0到-120M-ARR的AI写作工具霸主-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/Jasper_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4448-Jasper-AI-增长拆解深度分析-从0到-120M-ARR的AI写作工具霸主-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/Jasper_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Later 增长拆解：26+ Landing Page 门控资产策略深度分析](https://kingdom7594.github.io/overseas-site-kb/article/s23-Later----SEO.html)（良辰美） — 增长案例库SEO增长 - 产品定位：Later 是面向创作者和中小企业的社交媒体排期管理工具，以 Instagram 视觉优先设计起家，通过 Linkin.bio 和内容营销建立差异化  
-  归档：`articles/4438-Later-增长拆解-26-Landing-Page-门控资产策略深度分析--SEO.md` · 原文：https://liangchenmei.com/growth/cases/Later-%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3-%E9%97%A8%E6%8E%A7%E8%B5%84%E4%BA%A7SEO%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4449-Later-增长拆解-26-Landing-Page-门控资产策略深度分析--SEO.md` · 原文：https://liangchenmei.com/growth/cases/Later-%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3-%E9%97%A8%E6%8E%A7%E8%B5%84%E4%BA%A7SEO%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Planable 增长拆解：176%流量增长的内容聚类策略深度分析](https://kingdom7594.github.io/overseas-site-kb/article/s23-Planable--176.html)（良辰美） — 增长案例库SEO增长 Planable 是一家来自摩尔多瓦/罗马尼亚的社交媒体协作工具，通过内容聚类策略实现了 6个月内有机流量增长176%、内容产出从每季度3篇跃升至30篇（10倍增长）。  
-  归档：`articles/4444-Planable-增长拆解-176-流量增长的内容聚类策略深度分析--176.md` · 原文：https://liangchenmei.com/growth/cases/Planable%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3-176%25%E6%B5%81%E9%87%8F%E5%A2%9E%E9%95%BF%E5%86%85%E5%AE%B9%E8%81%9A%E7%B1%BB%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4455-Planable-增长拆解-176-流量增长的内容聚类策略深度分析--176.md` · 原文：https://liangchenmei.com/growth/cases/Planable%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3-176%25%E6%B5%81%E9%87%8F%E5%A2%9E%E9%95%BF%E5%86%85%E5%AE%B9%E8%81%9A%E7%B1%BB%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Removal.AI 增长拆解：6个月60万月访客的AI工具SEO增长密码](https://kingdom7594.github.io/overseas-site-kb/article/s23-Removal_AI_.html)（良辰美） — 增长案例库产品增长与裂变 Removal.AI 是一款面向电商卖家和内容创作者的AI自动抠图工具，通过程序化SEO、长尾关键词矩阵和Freemium模式，在6个月内实现60万月访客突破，目前月访问量已达217万+。  
-  归档：`articles/4445-Removal-AI-增长拆解-6个月60万月访客的AI工具SEO增长密码-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/Removal_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
+  归档：`articles/4456-Removal-AI-增长拆解-6个月60万月访客的AI工具SEO增长密码-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/Removal_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Meta 拍卖机制简明指南：获客成本上限、LTV 以及为什么你的钩子不重要](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-simple-guide-to-the-meta-auction-cac-ceilings-ltv-and-why-your-hook-doesn-t-matter.html)（良辰美） — 增长案例库Maxed 归档付费投放 A Simple Guide to the Meta Auction: CAC Ceilings, LTV, and Why Your Hook Doesn't Matter  
-  归档：`articles/4457-Meta-拍卖机制简明指南-获客成本上限-LTV-以及为什么你的钩子不重要-tter.md` · 原文：https://liangchenmei.com/growth/maxed/a-simple-guide-to-the-meta-auction-cac-ceilings-ltv-and-why-your-hook-doesn-t-matter/
+  归档：`articles/4468-Meta-拍卖机制简明指南-获客成本上限-LTV-以及为什么你的钩子不重要-tter.md` · 原文：https://liangchenmei.com/growth/maxed/a-simple-guide-to-the-meta-auction-cac-ceilings-ltv-and-why-your-hook-doesn-t-matter/
 - 2026-12-30 · [12 步搭建研究智能体：搜索循环、来源排序、事实把关](https://kingdom7594.github.io/overseas-site-kb/article/s23-build-a-research-agent-in-12-steps-search-loops-source-ranking-fact-gates.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Build a research agent in 12 steps: search loops, source ranking, fact gates  
-  归档：`articles/4475-12-步搭建研究智能体-搜索循环-来源排序-事实把关-ates.md` · 原文：https://liangchenmei.com/growth/maxed/build-a-research-agent-in-12-steps-search-loops-source-ranking-fact-gates/
+  归档：`articles/4486-12-步搭建研究智能体-搜索循环-来源排序-事实把关-ates.md` · 原文：https://liangchenmei.com/growth/maxed/build-a-research-agent-in-12-steps-search-loops-source-ranking-fact-gates/
 - 2026-12-30 · [Claude 帮我用 Instagram Reels 拿到 58.8 万观看（9 步玩法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-helped-me-get-588-000-views-with-instagram-reels-ai-can-cite-9-step-playbook.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 Claude Helped me get 588,000 Views With Instagram Reels AI Can Cite (9-Step Playbook)  
-  归档：`articles/4495-Claude-帮我用-Instagram-Reels-拿到-58-8-万观看-9-book.md` · 原文：https://liangchenmei.com/growth/maxed/claude-helped-me-get-588-000-views-with-instagram-reels-ai-can-cite-9-step-playbook/
+  归档：`articles/4506-Claude-帮我用-Instagram-Reels-拿到-58-8-万观看-9-book.md` · 原文：https://liangchenmei.com/growth/maxed/claude-helped-me-get-588-000-views-with-instagram-reels-ai-can-cite-9-step-playbook/
 - 2026-12-30 · [一篇文章讲清每个成功的 Meta 广告漏斗](https://kingdom7594.github.io/overseas-site-kb/article/s23-every-winning-meta-ad-funnel-explained-in-1-article.html)（良辰美） — 增长案例库Maxed 归档付费投放数据与实验 every winning meta ad funnel explained in 1 article  
-  归档：`articles/4515-一篇文章讲清每个成功的-Meta-广告漏斗-icle.md` · 原文：https://liangchenmei.com/growth/maxed/every-winning-meta-ad-funnel-explained-in-1-article/
+  归档：`articles/4526-一篇文章讲清每个成功的-Meta-广告漏斗-icle.md` · 原文：https://liangchenmei.com/growth/maxed/every-winning-meta-ad-funnel-explained-in-1-article/
 - 2026-12-30 · [Fable 5 的 LLM SEO 大师课（完整 B2B 打法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-fable-5-masterclass-for-llm-seo-full-b2b-playbook.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化SEO增长 Fable 5 Masterclass for LLM SEO (full B2B playbook)  
-  归档：`articles/4520-Fable-5-的-LLM-SEO-大师课-完整-B2B-打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/fable-5-masterclass-for-llm-seo-full-b2b-playbook/
+  归档：`articles/4531-Fable-5-的-LLM-SEO-大师课-完整-B2B-打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/fable-5-masterclass-for-llm-seo-full-b2b-playbook/
 - 2026-12-30 · [Grok Bot 太强了，我建了完整代理机构，不再付中间商佣金](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-is-insane-i-built-a-full-agency-and-stopped-paying-middlemen-for-offers.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Grok Bot is insane - I built a full agency and stopped paying middlemen for offers.  
-  归档：`articles/4558-Grok-Bot-太强了-我建了完整代理机构-不再付中间商佣金-fers.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-is-insane-i-built-a-full-agency-and-stopped-paying-middlemen-for-offers/
+  归档：`articles/4569-Grok-Bot-太强了-我建了完整代理机构-不再付中间商佣金-fers.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-is-insane-i-built-a-full-agency-and-stopped-paying-middlemen-for-offers/
 - 2026-12-30 · [我如何搭建 SEO/AEO 博客引擎](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-an-seo-aeo-blog-engine.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化AI自动化 how i built an SEO/AEO blog engine  
-  归档：`articles/4593-我如何搭建-SEO-AEO-博客引擎-gine.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-an-seo-aeo-blog-engine/
+  归档：`articles/4604-我如何搭建-SEO-AEO-博客引擎-gine.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-an-seo-aeo-blog-engine/
 - 2026-12-30 · [我只靠 ASO 赚到第一个 1000 美元（终极指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-reached-my-first-1k-with-only-aso-ultimate-guide-for-non-lazymaxxers.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 How I reached my first $1k with only ASO (Ultimate guide for non-lazymaxxers)  
-  归档：`articles/4610-我只靠-ASO-赚到第一个-1000-美元-终极指南-xers.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-reached-my-first-1k-with-only-aso-ultimate-guide-for-non-lazymaxxers/
+  归档：`articles/4621-我只靠-ASO-赚到第一个-1000-美元-终极指南-xers.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-reached-my-first-1k-with-only-aso-ultimate-guide-for-non-lazymaxxers/
 - 2026-12-30 · [我如何用 Grok 机器人让品牌出现在 AI 答案里（感觉像违规）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal-2.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 How I use Grok Bots to rank brands on AI answers that it feels illegal  
-  归档：`articles/4622-我如何用-Grok-机器人让品牌出现在-AI-答案里-感觉像违规-al-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal/
+  归档：`articles/4633-我如何用-Grok-机器人让品牌出现在-AI-答案里-感觉像违规-al-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal/
 - 2026-12-30 · [大语言模型究竟如何运作](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-large-language-models-actually-work.html)（良辰美） — 增长案例库Maxed 归档综合 How Large Language Models Actually Work  
-  归档：`articles/4625-大语言模型究竟如何运作-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-large-language-models-actually-work/
+  归档：`articles/4636-大语言模型究竟如何运作-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-large-language-models-actually-work/
 - 2026-12-30 · [这个 Fable 5 SEO 智能体如何给 42 个 SaaS 带来 130 万自然点击](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-this-fable-5-seo-agent-got-1-3m-organic-clicks-to-42-saas.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 How this Fable 5 SEO Agent got 1.3M Organic Clicks to 42 SaaS  
-  归档：`articles/4637-这个-Fable-5-SEO-智能体如何给-42-个-SaaS-带来-130-万-saas.md` · 原文：https://liangchenmei.com/growth/maxed/how-this-fable-5-seo-agent-got-1-3m-organic-clicks-to-42-saas/
+  归档：`articles/4648-这个-Fable-5-SEO-智能体如何给-42-个-SaaS-带来-130-万-saas.md` · 原文：https://liangchenmei.com/growth/maxed/how-this-fable-5-seo-agent-got-1-3m-organic-clicks-to-42-saas/
 - 2026-12-30 · [如何用 Google 搜索打造 100 万美元的 B2B 线索清单](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-1m-b2b-lead-lists-with-google-search.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客SEO增长 how to build $1M B2B lead lists with google search...  
-  归档：`articles/4659-如何用-Google-搜索打造-100-万美元的-B2B-线索清单-arch.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-1m-b2b-lead-lists-with-google-search/
+  归档：`articles/4670-如何用-Google-搜索打造-100-万美元的-B2B-线索清单-arch.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-1m-b2b-lead-lists-with-google-search/
 - 2026-12-30 · [如何用 Grok Bot 打造一人代理公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-one-person-agency-using-grok-bot.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 How to build a one-person agency using Grok Bot  
-  归档：`articles/4675-如何用-Grok-Bot-打造一人代理公司--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-agency-using-grok-bot/
+  归档：`articles/4686-如何用-Grok-Bot-打造一人代理公司--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-agency-using-grok-bot/
 - 2026-12-30 · [如何绕过 LinkedIn Sales Navigator 限制，每次搜索抓取 5 万线索](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-bypass-linkedin-sales-navigator-s-limit-and-scrape-50k-leads-per-search.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 how to BYPASS linkedin sales navigator's limit and scrape 50k leads per search...  
-  归档：`articles/4707-如何绕过-LinkedIn-Sales-Navigator-限制-每次搜索抓取--arch.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-bypass-linkedin-sales-navigator-s-limit-and-scrape-50k-leads-per-search/
+  归档：`articles/4718-如何绕过-LinkedIn-Sales-Navigator-限制-每次搜索抓取--arch.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-bypass-linkedin-sales-navigator-s-limit-and-scrape-50k-leads-per-search/
 - 2026-12-30 · [如何重新对生活感到兴奋](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-feel-excited-about-life-again.html)（良辰美） — 增长案例库Maxed 归档综合 How to feel excited about life again  
-  归档：`articles/4731-如何重新对生活感到兴奋-gain.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-feel-excited-about-life-again/
+  归档：`articles/4742-如何重新对生活感到兴奋-gain.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-feel-excited-about-life-again/
 - 2026-12-30 · [男性如何改善低性欲](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-fix-your-low-libido-as-a-man.html)（良辰美） — 增长案例库Maxed 归档综合 How to fix your low libido as a man.  
-  归档：`articles/4734-男性如何改善低性欲--man.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-fix-your-low-libido-as-a-man/
+  归档：`articles/4745-男性如何改善低性欲--man.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-fix-your-low-libido-as-a-man/
 - 2026-12-30 · [如何阻止 AI 产出垃圾内容](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-stop-ai-from-making-slop.html)（良辰美） — 增长案例库Maxed 归档内容营销AI搜索优化 How to stop AI from making slop  
-  归档：`articles/4795-如何阻止-AI-产出垃圾内容-slop.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-stop-ai-from-making-slop/
+  归档：`articles/4806-如何阻止-AI-产出垃圾内容-slop.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-stop-ai-from-making-slop/
 - 2026-12-30 · [如何像月入 1 万的 SEO 代理公司一样用 Claude Cowork](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-claude-cowork-like-a-10k-month-seo-agency.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 How to Use Claude Cowork Like a $10k/Month SEO Agency  
-  归档：`articles/4808-如何像月入-1-万的-SEO-代理公司一样用-Claude-Cowork-ency.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-claude-cowork-like-a-10k-month-seo-agency/
+  归档：`articles/4819-如何像月入-1-万的-SEO-代理公司一样用-Claude-Cowork-ency.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-claude-cowork-like-a-10k-month-seo-agency/
 - 2026-12-30 · [2026 年我们如何用程序化 SEO 获得数百万自然点击](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-generate-millions-of-organic-clicks-with-programmatic-seo-in-2026.html)（良辰美） — 增长案例库Maxed 归档SEO增长 How we generate millions of organic clicks with programmatic SEO in 2026  
-  归档：`articles/4817-2026-年我们如何用程序化-SEO-获得数百万自然点击-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generate-millions-of-organic-clicks-with-programmatic-seo-in-2026/
+  归档：`articles/4828-2026-年我们如何用程序化-SEO-获得数百万自然点击-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generate-millions-of-organic-clicks-with-programmatic-seo-in-2026/
 - 2026-12-30 · [我们如何用购买意图的程序化 SEO Claude 智能体获得 2030 万点击](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-generated-20-3-million-clicks-with-a-buy-intent-programmatic-seo-claude-agent.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化AI自动化 How we generated 20.3 million clicks with a buy-intent programmatic SEO Claude agent  
-  归档：`articles/4818-我们如何用购买意图的程序化-SEO-Claude-智能体获得-2030-万点击-gent.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generated-20-3-million-clicks-with-a-buy-intent-programmatic-seo-claude-agent/
+  归档：`articles/4829-我们如何用购买意图的程序化-SEO-Claude-智能体获得-2030-万点击-gent.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generated-20-3-million-clicks-with-a-buy-intent-programmatic-seo-claude-agent/
 - 2026-12-30 · [我们如何用 Claude 剪辑的 AI 虚拟人短视频获得 47200 次浏览](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-got-47-200-views-from-an-ai-avatar-reel-edited-with-claude.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 How we got 47,200 views from an AI Avatar Reel edited with Claude  
-  归档：`articles/4821-我们如何用-Claude-剪辑的-AI-虚拟人短视频获得-47200-次浏览-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-got-47-200-views-from-an-ai-avatar-reel-edited-with-claude/
+  归档：`articles/4832-我们如何用-Claude-剪辑的-AI-虚拟人短视频获得-47200-次浏览-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-got-47-200-views-from-an-ai-avatar-reel-edited-with-claude/
 - 2026-12-30 · [我让 Grok Bot 做 SEO，它带来 2.7 万 MRR（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-told-grok-bot-to-do-our-seo-it-got-us-27k-mrr-full-guide.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化AI自动化 I told Grok Bot to do our SEO. It got us $27k MRR (full guide)  
-  归档：`articles/4866-我让-Grok-Bot-做-SEO-它带来-2-7-万-MRR-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-told-grok-bot-to-do-our-seo-it-got-us-27k-mrr-full-guide/
+  归档：`articles/4877-我让-Grok-Bot-做-SEO-它带来-2-7-万-MRR-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-told-grok-bot-to-do-our-seo-it-got-us-27k-mrr-full-guide/
 - 2026-12-30 · [如果明天破产，我会这样用 Grok Bot + SEO 回到月入 10 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-if-i-woke-up-bankrupt-tomorrow-this-is-how-i-d-get-to-100k-month-with-grok-bot-seo.html)（良辰美） — 增长案例库Maxed 归档变现与定价SEO增长AI自动化 If I woke up bankrupt tomorrow, this is how I’d get to $100k/month with Grok Bot + SEO.  
-  归档：`articles/4877-如果明天破产-我会这样用-Grok-Bot-SEO-回到月入-10-万--seo.md` · 原文：https://liangchenmei.com/growth/maxed/if-i-woke-up-bankrupt-tomorrow-this-is-how-i-d-get-to-100k-month-with-grok-bot-seo/
+  归档：`articles/4888-如果明天破产-我会这样用-Grok-Bot-SEO-回到月入-10-万--seo.md` · 原文：https://liangchenmei.com/growth/maxed/if-i-woke-up-bankrupt-tomorrow-this-is-how-i-d-get-to-100k-month-with-grok-bot-seo/
 - 2026-12-30 · [泄露：Google 意外揭示了 AI 搜索系统究竟如何运作](https://kingdom7594.github.io/overseas-site-kb/article/s23-leaked-google-just-accidentally-revealed-how-ai-search-systems-actually-work.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化SEO增长 LEAKED: Google just accidentally revealed how AI search systems actually work.  
-  归档：`articles/4906-泄露-Google-意外揭示了-AI-搜索系统究竟如何运作-work.md` · 原文：https://liangchenmei.com/growth/maxed/leaked-google-just-accidentally-revealed-how-ai-search-systems-actually-work/
+  归档：`articles/4917-泄露-Google-意外揭示了-AI-搜索系统究竟如何运作-work.md` · 原文：https://liangchenmei.com/growth/maxed/leaked-google-just-accidentally-revealed-how-ai-search-systems-actually-work/
 - 2026-12-30 · [我的 SEO 主管：Claude Cowork Fable 5](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-chief-of-seo-claude-cowork-fable-5-2.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 My chief of SEO, Claude Cowork Fable 5  
-  归档：`articles/4927-我的-SEO-主管-Claude-Cowork-Fable-5--5-2.md` · 原文：https://liangchenmei.com/growth/maxed/my-chief-of-seo-claude-cowork-fable-5/
+  归档：`articles/4938-我的-SEO-主管-Claude-Cowork-Fable-5--5-2.md` · 原文：https://liangchenmei.com/growth/maxed/my-chief-of-seo-claude-cowork-fable-5/
 - 2026-12-30 · [把 Claude Cowork 变成你的 SEO 总监：20 条本地 SEO 审计提示词](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-chief-of-seo-claude-cowork-fable-5.html)（良辰美） — 增长案例库SEO增长 用 Claude Cowork 跑一套 20 条提示词系统，自动审计并优化你的 Google 本地搜索排名。  
-  归档：`articles/4928-把-Claude-Cowork-变成你的-SEO-总监-20-条本地-SEO-审-le-5.md` · 原文：https://liangchenmei.com/growth/cases/my-chief-of-seo-claude-cowork-fable-5/
+  归档：`articles/4939-把-Claude-Cowork-变成你的-SEO-总监-20-条本地-SEO-审-le-5.md` · 原文：https://liangchenmei.com/growth/cases/my-chief-of-seo-claude-cowork-fable-5/
 - 2026-12-30 · [我的 SEO 主管，Claude Fable 5](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-chief-of-seo-claude-fable-5.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI自动化 My Chief of SEO, Claude Fable 5  
-  归档：`articles/4929-我的-SEO-主管-Claude-Fable-5-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/my-chief-of-seo-claude-fable-5/
+  归档：`articles/4940-我的-SEO-主管-Claude-Fable-5-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/my-chief-of-seo-claude-fable-5/
 - 2026-12-30 · [我的 Grok Bot 刚刚赚回了自己的工资](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-grok-bot-just-paid-its-own-salary.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 My Grok Bot Just Paid Its Own Salary  
-  归档：`articles/4930-我的-Grok-Bot-刚刚赚回了自己的工资-lary.md` · 原文：https://liangchenmei.com/growth/maxed/my-grok-bot-just-paid-its-own-salary/
+  归档：`articles/4941-我的-Grok-Bot-刚刚赚回了自己的工资-lary.md` · 原文：https://liangchenmei.com/growth/maxed/my-grok-bot-just-paid-its-own-salary/
 - 2026-12-30 · [pgContext：内置于 Postgres 的完整 AI 搜索引擎（开源）](https://kingdom7594.github.io/overseas-site-kb/article/s23-pgcontext-full-ai-search-engine-inside-postgres-open-source.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 pgContext: Full AI search engine inside Postgres (Open Source)  
-  归档：`articles/4948-pgContext-内置于-Postgres-的完整-AI-搜索引擎-开源-urce.md` · 原文：https://liangchenmei.com/growth/maxed/pgcontext-full-ai-search-engine-inside-postgres-open-source/
+  归档：`articles/4959-pgContext-内置于-Postgres-的完整-AI-搜索引擎-开源-urce.md` · 原文：https://liangchenmei.com/growth/maxed/pgcontext-full-ai-search-engine-inside-postgres-open-source/
 - 2026-12-30 · [Queue（queue.video / YC-backed esports video feedback）增长拆解](https://kingdom7594.github.io/overseas-site-kb/article/s23-queue.html)（良辰美） — 增长案例库产品增长与裂变 TLDR：Queue 是一款面向电竞教练与玩家的「视频上传-专家点评」平台，靠高意图长尾 SEO（游戏名+rank review/coach/feedback）、KOL/职业选手背书与社区裂变快速起量，后期通…  
-  归档：`articles/4953-Queue-queue-video-YC-backed-esports-vide-ueue.md` · 原文：https://liangchenmei.com/growth/cases/queue/
+  归档：`articles/4964-Queue-queue-video-YC-backed-esports-vide-ueue.md` · 原文：https://liangchenmei.com/growth/cases/queue/
 - 2026-12-30 · [给所有用于制作 AI UGC 的视频模型排名](https://kingdom7594.github.io/overseas-site-kb/article/s23-ranking-every-ai-video-model-for-creating-ai-ugc.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化内容营销 ranking every AI video model for creating AI UGC...  
-  归档：`articles/4954-给所有用于制作-AI-UGC-的视频模型排名--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/ranking-every-ai-video-model-for-creating-ai-ugc/
+  归档：`articles/4965-给所有用于制作-AI-UGC-的视频模型排名--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/ranking-every-ai-video-model-for-creating-ai-ugc/
 - 2026-12-30 · [给所有冷外联脚本从优到劣排名](https://kingdom7594.github.io/overseas-site-kb/article/s23-ranking-every-cold-outreach-script-from-best-to-worst.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 ranking EVERY cold outreach script from best to worst  
-  归档：`articles/4955-给所有冷外联脚本从优到劣排名-orst.md` · 原文：https://liangchenmei.com/growth/maxed/ranking-every-cold-outreach-script-from-best-to-worst/
+  归档：`articles/4966-给所有冷外联脚本从优到劣排名-orst.md` · 原文：https://liangchenmei.com/growth/maxed/ranking-every-cold-outreach-script-from-best-to-worst/
 - 2026-12-30 · [召回 vs 反思：搜索你的 Agent 记忆，还是直接问它](https://kingdom7594.github.io/overseas-site-kb/article/s23-recall-vs-reflect-search-your-agent-s-memory-or-ask-it.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 recall vs reflect: Search Your Agent's Memory, or Ask It  
-  归档：`articles/4957-召回-vs-反思-搜索你的-Agent-记忆-还是直接问它-k-it.md` · 原文：https://liangchenmei.com/growth/maxed/recall-vs-reflect-search-your-agent-s-memory-or-ask-it/
+  归档：`articles/4968-召回-vs-反思-搜索你的-Agent-记忆-还是直接问它-k-it.md` · 原文：https://liangchenmei.com/growth/maxed/recall-vs-reflect-search-your-agent-s-memory-or-ask-it/
 - 2026-12-30 · [价值 100 万美元的「YouTube + Bing + Google」机会](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-1-000-000-youtube-bing-google-opportunity.html)（良辰美） — 增长案例库Maxed 归档变现与定价SEO增长 the $1,000,000 "youtube + bing + google" opportunity  
-  归档：`articles/4985-价值-100-万美元的-YouTube-Bing-Google-机会-nity.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-000-youtube-bing-google-opportunity/
+  归档：`articles/4996-价值-100-万美元的-YouTube-Bing-Google-机会-nity.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-000-youtube-bing-google-opportunity/
 - 2026-12-30 · [一种能在服用兴奋剂时保护多巴胺的化合物，圈内没人用](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-compound-that-protects-your-dopamine-on-stims-nobody-in-this-space-runs-it.html)（良辰美） — 增长案例库Maxed 归档综合 the compound that protects your dopamine on stims. nobody in this space runs it.  
-  归档：`articles/5018-一种能在服用兴奋剂时保护多巴胺的化合物-圈内没人用-s-it.md` · 原文：https://liangchenmei.com/growth/maxed/the-compound-that-protects-your-dopamine-on-stims-nobody-in-this-space-runs-it/
+  归档：`articles/5029-一种能在服用兴奋剂时保护多巴胺的化合物-圈内没人用-s-it.md` · 原文：https://liangchenmei.com/growth/maxed/the-compound-that-protects-your-dopamine-on-stims-nobody-in-this-space-runs-it/
 - 2026-12-30 · [用 Claude 自动化统治本地 SEO 的指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-guide-to-dominate-local-seo-automated-with-claude.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI自动化 The Guide to Dominate Local SEO (Automated with Claude)  
-  归档：`articles/5034-用-Claude-自动化统治本地-SEO-的指南-aude.md` · 原文：https://liangchenmei.com/growth/maxed/the-guide-to-dominate-local-seo-automated-with-claude/
+  归档：`articles/5045-用-Claude-自动化统治本地-SEO-的指南-aude.md` · 原文：https://liangchenmei.com/growth/maxed/the-guide-to-dominate-local-seo-automated-with-claude/
 - 2026-12-30 · [双应用组合：靠 Midjourney 和 Pinterest 月入 6850 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-two-app-stack-6-850-a-month-from-midjourney-and-pinterest.html)（良辰美） — 增长案例库Maxed 归档变现与定价社媒与有机增长 The Two-App Stack: $6,850 a Month from Midjourney and Pinterest  
-  归档：`articles/5069-双应用组合-靠-Midjourney-和-Pinterest-月入-6850-美-rest.md` · 原文：https://liangchenmei.com/growth/maxed/the-two-app-stack-6-850-a-month-from-midjourney-and-pinterest/
+  归档：`articles/5080-双应用组合-靠-Midjourney-和-Pinterest-月入-6850-美-rest.md` · 原文：https://liangchenmei.com/growth/maxed/the-two-app-stack-6-850-a-month-from-midjourney-and-pinterest/
 - 2026-12-30 · [20 个 Claude SEO 提示词——你唯一需要的组合](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need-2.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 Top 20 Claude Prompts For SEO - The Only Stack You'll Ever Need.  
-  归档：`articles/5085-20-个-Claude-SEO-提示词-你唯一需要的组合-ed-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need/
+  归档：`articles/5096-20-个-Claude-SEO-提示词-你唯一需要的组合-ed-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need/
 - 2026-12-30 · [20 条 Claude SEO 提示词：本地 SEO 唯一需要的工具箱](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need.html)（良辰美） — 增长案例库SEO增长 14 年本地 SEO 老手公开 20 条 Claude Cowork 提示词，覆盖 GBP、网站、外链与报表全链路。  
-  归档：`articles/5086-20-条-Claude-SEO-提示词-本地-SEO-唯一需要的工具箱-need.md` · 原文：https://liangchenmei.com/growth/cases/top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need/
+  归档：`articles/5097-20-条-Claude-SEO-提示词-本地-SEO-唯一需要的工具箱-need.md` · 原文：https://liangchenmei.com/growth/cases/top-20-claude-prompts-for-seo-the-only-stack-you-ll-ever-need/
 - 2026-12-30 · [20 个 Grok Bot SEO 提示词——你唯一需要的组合](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need-2.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 Top 20 Grok Bot Prompts For SEO - The Only Stack You'll Ever Need.  
-  归档：`articles/5087-20-个-Grok-Bot-SEO-提示词-你唯一需要的组合-ed-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need/
+  归档：`articles/5098-20-个-Grok-Bot-SEO-提示词-你唯一需要的组合-ed-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need/
 - 2026-12-30 · [20 条 Grok Bot SEO 提示词：本地 SEO 唯一需要的工具箱](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need.html)（良辰美） — 增长案例库SEO增长 把 20 步本地 SEO 审计提示词搬到 Grok Bot 上，让多 Agent 自动跑完 GBP、网站、外链与报表。  
-  归档：`articles/5088-20-条-Grok-Bot-SEO-提示词-本地-SEO-唯一需要的工具箱-need.md` · 原文：https://liangchenmei.com/growth/cases/top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need/
+  归档：`articles/5099-20-条-Grok-Bot-SEO-提示词-本地-SEO-唯一需要的工具箱-need.md` · 原文：https://liangchenmei.com/growth/cases/top-20-grok-bot-prompts-for-seo-the-only-stack-you-ll-ever-need/
 - 2026-12-30 · [让 Claude 强大 100 倍的 20 个 SEO 提示词（全套）](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack-2.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 Top 20 SEO Prompts that make your Claude 100x more powerful (full Stack)  
-  归档：`articles/5089-让-Claude-强大-100-倍的-20-个-SEO-提示词-全套-ck-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack/
+  归档：`articles/5100-让-Claude-强大-100-倍的-20-个-SEO-提示词-全套-ck-2.md` · 原文：https://liangchenmei.com/growth/maxed/top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack/
 - 2026-12-30 · [让 Claude 强大 100 倍的 20 条 SEO 提示词（全栈版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack.html)（良辰美） — 增长案例库SEO增长 同一套 20 步本地 SEO 提示词的全栈版，覆盖 GBP、网站、外链、实体与月度报表四大板块。  
-  归档：`articles/5090-让-Claude-强大-100-倍的-20-条-SEO-提示词-全栈版-tack.md` · 原文：https://liangchenmei.com/growth/cases/top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack/
+  归档：`articles/5101-让-Claude-强大-100-倍的-20-条-SEO-提示词-全栈版-tack.md` · 原文：https://liangchenmei.com/growth/cases/top-20-seo-prompts-that-make-your-claude-100x-more-powerful-full-stack/
 - 2026-12-30 · [我们做了一个只负责抓取职位描述找线索的 Claude Agent](https://kingdom7594.github.io/overseas-site-kb/article/s23-we-built-a-claude-agent-who-s-only-job-is-to-scrape-job-descriptions-for-leads.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 we built a claude agent who's ONLY job is to scrape job descriptions for leads...  
-  归档：`articles/5100-我们做了一个只负责抓取职位描述找线索的-Claude-Agent-eads.md` · 原文：https://liangchenmei.com/growth/maxed/we-built-a-claude-agent-who-s-only-job-is-to-scrape-job-descriptions-for-leads/
+  归档：`articles/5111-我们做了一个只负责抓取职位描述找线索的-Claude-Agent-eads.md` · 原文：https://liangchenmei.com/growth/maxed/we-built-a-claude-agent-who-s-only-job-is-to-scrape-job-descriptions-for-leads/
 - 2026-12-30 · [我们闷声打造了地球上最快的搜索引擎](https://kingdom7594.github.io/overseas-site-kb/article/s23-we-stayed-quiet-and-built-the-fastest-search-on-earth.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变综合 We stayed quiet and built the FASTEST search on Earth  
-  归档：`articles/5102-我们闷声打造了地球上最快的搜索引擎-arth.md` · 原文：https://liangchenmei.com/growth/maxed/we-stayed-quiet-and-built-the-fastest-search-on-earth/
+  归档：`articles/5113-我们闷声打造了地球上最快的搜索引擎-arth.md` · 原文：https://liangchenmei.com/growth/maxed/we-stayed-quiet-and-built-the-fastest-search-on-earth/
 - 2026-12-30 · [你不是懒，你是变得越来越容易被打断](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-re-not-lazy-you-re-becoming-easy-to-interrupt.html)（良辰美） — 增长案例库Maxed 归档综合 You’re not lazy. You’re becoming easy to interrupt.  
-  归档：`articles/5121-你不是懒-你是变得越来越容易被打断-rupt.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-not-lazy-you-re-becoming-easy-to-interrupt/
+  归档：`articles/5132-你不是懒-你是变得越来越容易被打断-rupt.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-not-lazy-you-re-becoming-easy-to-interrupt/
 - 2026-12-29 · [Thank you, 2026! (With extra confetti and rubber chickens!)](https://kingdom7594.github.io/overseas-site-kb/article/s14-thank-you-2026.html)（Google Search Central） — 感谢 2026！（附赠彩带和橡胶鸡！）——年末 Search Central 回顾 2026 年搜索与 SEO 变化，聚焦 AI 功能、新术语和网站动态。  
-  归档：`articles/4368-Thank-you-2026-With-extra-confetti-and-r-2026.md` · 原文：https://developers.google.com/search/blog/2026/12/thank-you-2026
+  归档：`articles/4376-Thank-you-2026-With-extra-confetti-and-r-2026.md` · 原文：https://developers.google.com/search/blog/2026/12/thank-you-2026
 - 2026-12-28 · [6 examples of AEO tactics that work](https://kingdom7594.github.io/overseas-site-kb/article/s16-6-examples-of-aeo-tactics-that-work.html)（Growth Memo） — 6 个奏效的 AEO 战术案例——本期 Growth Memo 分享 6 个奏效的 AEO 战术，聚焦比较页、文档和定价页等可落地做法，并提醒 Premium 年费将在 1 月 15 日后从 150 美元涨至 200 美元。  
-  归档：`articles/4359-6-examples-of-AEO-tactics-that-work-work.md` · 原文：https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work
+  归档：`articles/4364-6-examples-of-AEO-tactics-that-work-work.md` · 原文：https://www.growth-memo.com/p/6-examples-of-aeo-tactics-that-work
 - 2026-12-27 · [免费：做 SEO 有关键词挖掘，做 GEO 的 Prompt Research 呢？我做了一个，马上开源 ～](https://kingdom7594.github.io/overseas-site-kb/article/s24-geo-prompt-research-tool.html)（子木） — Post Container 我是子木。 最近做 GEO，一直有个问题困扰我。 用户到底在 ChatGPT、Gemini 里问什么？  
   归档：`articles/4340-免费-做-SEO-有关键词挖掘-做-GEO-的-Prompt-Research--tool.md` · 原文：https://bysocket.com/geo-prompt-research-tool/
 - 2026-12-26 · [Web出海之善用变体词和GPT](https://kingdom7594.github.io/overseas-site-kb/article/s13-979.html.html)（独元殇） — 未来10年的风口，不是Web 3 ，是AI Web 出海。 因为在 AI 没有爆发之前，Web ，也就是做网站，在海外就是一个不错的生意。  
@@ -2188,15 +2190,15 @@
 ## 外链（203 篇）
 
 - 2026-12-30 · [用 Claude 获取免费 .gov 外链并冲击 AI 排名的 6 步](https://kingdom7594.github.io/overseas-site-kb/article/s23-6-steps-to-get-free-gov-backlinks-and-rank-in-ai-with-claude.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 6 Steps to get Free .gov Backlinks and Rank in AI (With Claude)  
-  归档：`articles/4418-用-Claude-获取免费-gov-外链并冲击-AI-排名的-6-步-aude.md` · 原文：https://liangchenmei.com/growth/maxed/6-steps-to-get-free-gov-backlinks-and-rank-in-ai-with-claude/
+  归档：`articles/4429-用-Claude-获取免费-gov-外链并冲击-AI-排名的-6-步-aude.md` · 原文：https://liangchenmei.com/growth/maxed/6-steps-to-get-free-gov-backlinks-and-rank-in-ai-with-claude/
 - 2026-12-30 · [用 Claude 自动化的 8 个 SEO 外链建设策略](https://kingdom7594.github.io/overseas-site-kb/article/s23-8-seo-link-building-tactics-automated-with-claude.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI自动化 8 SEO Link-Building Tactics Automated With Claude  
-  归档：`articles/4429-用-Claude-自动化的-8-个-SEO-外链建设策略-aude.md` · 原文：https://liangchenmei.com/growth/maxed/8-seo-link-building-tactics-automated-with-claude/
+  归档：`articles/4440-用-Claude-自动化的-8-个-SEO-外链建设策略-aude.md` · 原文：https://liangchenmei.com/growth/maxed/8-seo-link-building-tactics-automated-with-claude/
 - 2026-12-30 · [我如何在 4 周获得 43 条高质量外链提升 SEO（逐步）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-got-43-high-quality-backlinks-in-4-weeks-to-boost-my-seo-step-by-step.html)（良辰美） — 增长案例库Maxed 归档SEO增长 How I got 43 high-quality backlinks in 4 weeks to boost my SEO (Step-by-Step)  
-  归档：`articles/4605-我如何在-4-周获得-43-条高质量外链提升-SEO-逐步-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-43-high-quality-backlinks-in-4-weeks-to-boost-my-seo-step-by-step/
+  归档：`articles/4616-我如何在-4-周获得-43-条高质量外链提升-SEO-逐步-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-43-high-quality-backlinks-in-4-weeks-to-boost-my-seo-step-by-step/
 - 2026-12-30 · [如何两周内就在 X 上谈成 1 万美元以上的 B2B 订单](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-close-10k-b2b-deals-on-x-in-less-than-2-weeks.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 how to close $10k+ B2B deals on X in less than 2 weeks  
-  归档：`articles/4708-如何两周内就在-X-上谈成-1-万美元以上的-B2B-订单-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-close-10k-b2b-deals-on-x-in-less-than-2-weeks/
+  归档：`articles/4719-如何两周内就在-X-上谈成-1-万美元以上的-B2B-订单-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-close-10k-b2b-deals-on-x-in-less-than-2-weeks/
 - 2026-12-27 · [半年后再看 eigentime，还是个博客吗？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-six-months.html)（eigentime） — 5 月 31 日写《关于这个博客》，前两段里用了两次「半年后」。 头一次是说以前写东西的地方太散。  
-  归档：`articles/4351-半年后再看-eigentime-还是个博客吗-nths.md` · 原文：https://eigentime.org/zh/blog/eigentime-six-months/
+  归档：`articles/4353-半年后再看-eigentime-还是个博客吗-nths.md` · 原文：https://eigentime.org/zh/blog/eigentime-six-months/
 - 2026-12-13 · [给新站找免费外链，我会先查这五个地方](https://kingdom7594.github.io/overseas-site-kb/article/s10-five-free-backlink-sources.html)（Otoo） — 假如我刚上线一个在浏览器里批量把 HEIC 转成 JPG 的工具，今天只有一小时找外链。 我会先找几篇正在教人处理 iPhone 照片的文章，看看哪一篇的读者还卡在转换这一步。  
   归档：`articles/4236-给新站找免费外链-我会先查这五个地方-rces.md` · 原文：https://otoo.me/five-free-backlink-sources/
 - 2026-11-30 · [一条搜索框命令挖一批外链：我会用 Google 指令先找这三类页面](https://kingdom7594.github.io/overseas-site-kb/article/s10-google-search-operators-backlinks.html)（Otoo） — 外链最难的不是发，而是找到合适的页面。 这条 Google 搜索指令把「找页面」变成了一件可以重复的事：用 inurl: 限定网址里的词，用引号匹配页面上的固定文案，再拼上自己的主题词，一次就能挖出一批可参与的博客、资源页和投稿入口。  
@@ -2597,267 +2599,267 @@
 ## 流量与社媒（464 篇）
 
 - 2026-12-30 · [我们用 11 种爆款 AI UGC 格式刷出 1.5 亿次应用下载](https://kingdom7594.github.io/overseas-site-kb/article/s23-11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 11 VIRAL AI UGC formats we abused to engineer 150M+ app downloads  
-  归档：`articles/4387-我们用-11-种爆款-AI-UGC-格式刷出-1-5-亿次应用下载-oads.md` · 原文：https://liangchenmei.com/growth/maxed/11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads/
+  归档：`articles/4398-我们用-11-种爆款-AI-UGC-格式刷出-1-5-亿次应用下载-oads.md` · 原文：https://liangchenmei.com/growth/maxed/11-viral-ai-ugc-formats-we-abused-to-engineer-150m-app-downloads/
 - 2026-12-30 · [只用 Claude 和 20 美元，从 YouTube + TikTok + Instagram 赚到 15400 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-15-400-from-youtube-tiktok-instagram-using-only-claude-20.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 $15,400 from YouTube + TikTok + Instagram Using Only Claude & $20  
-  归档：`articles/4389-只用-Claude-和-20-美元-从-YouTube-TikTok-Insta-e-20.md` · 原文：https://liangchenmei.com/growth/maxed/15-400-from-youtube-tiktok-instagram-using-only-claude-20/
+  归档：`articles/4400-只用-Claude-和-20-美元-从-YouTube-TikTok-Insta-e-20.md` · 原文：https://liangchenmei.com/growth/maxed/15-400-from-youtube-tiktok-instagram-using-only-claude-20/
 - 2026-12-30 · [本周 TikTok 仅 5 个趋势就产生 1.72 亿观看，聪明应用如何蹭上](https://kingdom7594.github.io/overseas-site-kb/article/s23-172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 172M views happened on TikTok this week from just 5 trends. here's how smart apps are hijacking…  
-  归档：`articles/4391-本周-TikTok-仅-5-个趋势就产生-1-72-亿观看-聪明应用如何蹭上-them.md` · 原文：https://liangchenmei.com/growth/maxed/172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them/
+  归档：`articles/4402-本周-TikTok-仅-5-个趋势就产生-1-72-亿观看-聪明应用如何蹭上-them.md` · 原文：https://liangchenmei.com/growth/maxed/172m-views-happened-on-tiktok-this-week-from-just-5-trends-here-s-how-smart-apps-are-hijacking-them/
 - 2026-12-30 · [向 Clavicular 粉丝卖睾酮月入 31211 美元，6 个 Claude 提示词取代 5 千美元/月团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-31-211-month-selling-testosterone-to-clavicular-s-fans-6-claude-prompts-replaced-a-5k-month-team.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 $31,211/month selling testosterone to Clavicular's fans. 6 Claude prompts replaced a $5K/mont…  
-  归档：`articles/4403-向-Clavicular-粉丝卖睾酮月入-31211-美元-6-个-Claude-team.md` · 原文：https://liangchenmei.com/growth/maxed/31-211-month-selling-testosterone-to-clavicular-s-fans-6-claude-prompts-replaced-a-5k-month-team/
+  归档：`articles/4414-向-Clavicular-粉丝卖睾酮月入-31211-美元-6-个-Claude-team.md` · 原文：https://liangchenmei.com/growth/maxed/31-211-month-selling-testosterone-to-clavicular-s-fans-6-claude-prompts-replaced-a-5k-month-team/
 - 2026-12-30 · [手游 offer 月入 40 万美元，背后的 TikTok 广告系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 $400k/month From Mobile Game Offers. The TikTok Ads System Behind It...  
-  归档：`articles/4409-手游-offer-月入-40-万美元-背后的-TikTok-广告系统-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it/
+  归档：`articles/4420-手游-offer-月入-40-万美元-背后的-TikTok-广告系统-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/400k-month-from-mobile-game-offers-the-tiktok-ads-system-behind-it/
 - 2026-12-30 · [分析 500 万条 ChatGPT 提示词，这是 GEO 的关键](https://kingdom7594.github.io/overseas-site-kb/article/s23-5m-chatgpt-prompts-analyzed-here-s-what-matters-for-geo.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化数据与实验 中文译文 · 4k 字 一句话摘要 从 500 万条提示词中总结生成式引擎优化的关键因素。  
-  归档：`articles/4414-分析-500-万条-ChatGPT-提示词-这是-GEO-的关键--geo.md` · 原文：https://liangchenmei.com/growth/maxed/5m-chatgpt-prompts-analyzed-here-s-what-matters-for-geo/
+  归档：`articles/4425-分析-500-万条-ChatGPT-提示词-这是-GEO-的关键--geo.md` · 原文：https://liangchenmei.com/growth/maxed/5m-chatgpt-prompts-analyzed-here-s-what-matters-for-geo/
 - 2026-12-30 · [7 步 AI 可见度指南：3 个月 5.8 万次提及（分析 4231 条引用）](https://kingdom7594.github.io/overseas-site-kb/article/s23-7-step-ai-visibility-guide-behind-58k-mentions-in-3-months-4-231-citations-analyzed.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化SEO增长 7 Step AI Visibility Guide Behind 58k Mentions in 3 Months (4,231 citations Analyzed)  
-  归档：`articles/4425-7-步-AI-可见度指南-3-个月-5-8-万次提及-分析-4231-条引用-yzed.md` · 原文：https://liangchenmei.com/growth/maxed/7-step-ai-visibility-guide-behind-58k-mentions-in-3-months-4-231-citations-analyzed/
+  归档：`articles/4436-7-步-AI-可见度指南-3-个月-5-8-万次提及-分析-4231-条引用-yzed.md` · 原文：https://liangchenmei.com/growth/maxed/7-step-ai-visibility-guide-behind-58k-mentions-in-3-months-4-231-citations-analyzed/
 - 2026-12-30 · [RoboResponseAI 增长拆解：900+ Upvotes 背后的社区预热策略全解析](https://kingdom7594.github.io/overseas-site-kb/article/s23-RoboResponseAI.html)（良辰美） — 增长案例库产品增长与裂变 TLDR: RoboResponseAI 是一款基于 OpenAI GPT 技术的无代码 AI 聊天机器人 SaaS，2023 年 8 月 22 日在 Product Hunt 发布，获得 900+ upvo…  
-  归档：`articles/4446-RoboResponseAI-增长拆解-900-Upvotes-背后的社区预热策-seAI.md` · 原文：https://liangchenmei.com/growth/cases/RoboResponseAI-%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
+  归档：`articles/4457-RoboResponseAI-增长拆解-900-Upvotes-背后的社区预热策-seAI.md` · 原文：https://liangchenmei.com/growth/cases/RoboResponseAI-%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
 - 2026-12-30 · [AI 内容现在比人工内容更贵了](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-content-is-now-more-expensive-than-human-content.html)（良辰美） — 增长案例库Maxed 归档内容营销AI搜索优化 AI Content Is Now MORE Expensive Than Human Content...  
-  归档：`articles/4463-AI-内容现在比人工内容更贵了-tent.md` · 原文：https://liangchenmei.com/growth/maxed/ai-content-is-now-more-expensive-than-human-content/
+  归档：`articles/4474-AI-内容现在比人工内容更贵了-tent.md` · 原文：https://liangchenmei.com/growth/maxed/ai-content-is-now-more-expensive-than-human-content/
 - 2026-12-30 · [ChatGPT 帮我做的假烹饪视频拿到 280 万观看和 2500 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-chatgpt-got-me-a-fake-cooking-video-worth-2-8m-views-and-2-5k-at-tiktok-s-rate.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 ChatGPT got me a fake cooking video worth 2.8M views and $2.5K at TikTok's rate  
-  归档：`articles/4482-ChatGPT-帮我做的假烹饪视频拿到-280-万观看和-2500-美元-rate.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-got-me-a-fake-cooking-video-worth-2-8m-views-and-2-5k-at-tiktok-s-rate/
+  归档：`articles/4493-ChatGPT-帮我做的假烹饪视频拿到-280-万观看和-2500-美元-rate.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-got-me-a-fake-cooking-video-worth-2-8m-views-and-2-5k-at-tiktok-s-rate/
 - 2026-12-30 · [ChatGPT 语音对我而言是 AGI 时刻，这是掌握它的方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-chatgpt-voice-is-an-agi-moment-for-me-here-s-how-to-master-it.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 ChatGPT Voice is an AGI moment for me. Here’s how to master it.  
-  归档：`articles/4483-ChatGPT-语音对我而言是-AGI-时刻-这是掌握它的方法-r-it.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-voice-is-an-agi-moment-for-me-here-s-how-to-master-it/
+  归档：`articles/4494-ChatGPT-语音对我而言是-AGI-时刻-这是掌握它的方法-r-it.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-voice-is-an-agi-moment-for-me-here-s-how-to-master-it/
 - 2026-12-30 · [Clay 的完整 LinkedIn GTM 打法手册（31 亿美元估值）](https://kingdom7594.github.io/overseas-site-kb/article/s23-clay-s-full-linkedin-gtm-playbook-3-1b-valuation.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客产品增长与裂变 Clay's Full LinkedIn GTM Playbook ($3.1B Valuation)  
-  归档：`articles/4500-Clay-的完整-LinkedIn-GTM-打法手册-31-亿美元估值-tion.md` · 原文：https://liangchenmei.com/growth/maxed/clay-s-full-linkedin-gtm-playbook-3-1b-valuation/
+  归档：`articles/4511-Clay-的完整-LinkedIn-GTM-打法手册-31-亿美元估值-tion.md` · 原文：https://liangchenmei.com/growth/maxed/clay-s-full-linkedin-gtm-playbook-3-1b-valuation/
 - 2026-12-30 · [ConvertKit (Kit) 深度案例分析：Build In Public 策略的经典范本](https://kingdom7594.github.io/overseas-site-kb/article/s23-convertkit.html)（良辰美） — 增长案例库内容营销 - 第一部分：10大核心模块 - 第二部分：AARRR增长系统分析 - 第三部分：市场战略分析 - 第四部分：决策洞察  
-  归档：`articles/4502-ConvertKit-Kit-深度案例分析-Build-In-Public-策略-tkit.md` · 原文：https://liangchenmei.com/growth/cases/convertkit/
+  归档：`articles/4513-ConvertKit-Kit-深度案例分析-Build-In-Public-策略-tkit.md` · 原文：https://liangchenmei.com/growth/cases/convertkit/
 - 2026-12-30 · [用 GEO 摧毁你的竞争对手（6 步）](https://kingdom7594.github.io/overseas-site-kb/article/s23-destroy-your-competition-with-geo-6-steps.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化SEO增长 Destroy Your Competition With GEO (6 Steps)  
-  归档：`articles/4506-用-GEO-摧毁你的竞争对手-6-步-teps.md` · 原文：https://liangchenmei.com/growth/maxed/destroy-your-competition-with-geo-6-steps/
+  归档：`articles/4517-用-GEO-摧毁你的竞争对手-6-步-teps.md` · 原文：https://liangchenmei.com/growth/maxed/destroy-your-competition-with-geo-6-steps/
 - 2026-12-30 · [分销入门：如何销售你的产品](https://kingdom7594.github.io/overseas-site-kb/article/s23-distribution-101-how-to-sell-your-products-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 distribution 101: how to sell your products  
-  归档：`articles/4507-分销入门-如何销售你的产品-ts-2.md` · 原文：https://liangchenmei.com/growth/maxed/distribution-101-how-to-sell-your-products/
+  归档：`articles/4518-分销入门-如何销售你的产品-ts-2.md` · 原文：https://liangchenmei.com/growth/maxed/distribution-101-how-to-sell-your-products/
 - 2026-12-30 · [分销 101：如何卖出你的产品（X + YouTube + 短视频）](https://kingdom7594.github.io/overseas-site-kb/article/s23-distribution-101-how-to-sell-your-products.html)（良辰美） — 增长案例库社媒与有机增长 X、YouTube、短视频三条分销渠道的实操打法：选利基、吃透算法、做高意图内容与四支柱爆款。  
-  归档：`articles/4508-分销-101-如何卖出你的产品-X-YouTube-短视频-ucts.md` · 原文：https://liangchenmei.com/growth/cases/distribution-101-how-to-sell-your-products/
+  归档：`articles/4519-分销-101-如何卖出你的产品-X-YouTube-短视频-ucts.md` · 原文：https://liangchenmei.com/growth/cases/distribution-101-how-to-sell-your-products/
 - 2026-12-30 · [大家都想复杂了，这个无人出镜方法简单到离谱](https://kingdom7594.github.io/overseas-site-kb/article/s23-everyone-s-overcomplicating-it-this-faceless-method-is-stupidly-simple.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 everyone's overcomplicating it. this faceless method is stupidly simple.  
-  归档：`articles/4518-大家都想复杂了-这个无人出镜方法简单到离谱-mple.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-s-overcomplicating-it-this-faceless-method-is-stupidly-simple/
+  归档：`articles/4529-大家都想复杂了-这个无人出镜方法简单到离谱-mple.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-s-overcomplicating-it-this-faceless-method-is-stupidly-simple/
 - 2026-12-30 · [假的 24 岁博主在 Instagram 卖护肤品月入 1.8 万美元，不靠擦边](https://kingdom7594.github.io/overseas-site-kb/article/s23-fake-24-year-old-makes-18k-mo-selling-skincare-on-instagram-no-thirst-traps.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 FAKE 24-YEAR-OLD MAKES $18K/MO SELLING SKINCARE ON INSTAGRAM—NO THIRST TRAPS.  
-  归档：`articles/4522-假的-24-岁博主在-Instagram-卖护肤品月入-1-8-万美元-不靠擦边-raps.md` · 原文：https://liangchenmei.com/growth/maxed/fake-24-year-old-makes-18k-mo-selling-skincare-on-instagram-no-thirst-traps/
+  归档：`articles/4533-假的-24-岁博主在-Instagram-卖护肤品月入-1-8-万美元-不靠擦边-raps.md` · 原文：https://liangchenmei.com/growth/maxed/fake-24-year-old-makes-18k-mo-selling-skincare-on-instagram-no-thirst-traps/
 - 2026-12-30 · [包月 AI 是个坑：我用每百万 token 3 美元跑 5 个 Worker，具体配置](https://kingdom7594.github.io/overseas-site-kb/article/s23-flat-rate-ai-is-a-trap-i-run-5-workers-for-3-million-tokens-the-exact-setup.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 Flat-Rate AI Is a Trap. I Run 5 Workers for $3/Million Tokens: The Exact Setup  
-  归档：`articles/4529-包月-AI-是个坑-我用每百万-token-3-美元跑-5-个-Worker-具-etup.md` · 原文：https://liangchenmei.com/growth/maxed/flat-rate-ai-is-a-trap-i-run-5-workers-for-3-million-tokens-the-exact-setup/
+  归档：`articles/4540-包月-AI-是个坑-我用每百万-token-3-美元跑-5-个-Worker-具-etup.md` · 原文：https://liangchenmei.com/growth/maxed/flat-rate-ai-is-a-trap-i-run-5-workers-for-3-million-tokens-the-exact-setup/
 - 2026-12-30 · [用 Google Omni Flash 编辑视频且无 AI 味的完整指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-full-guide-to-editing-videos-with-google-omni-flash-without-ai-slop.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化 Full guide to editing videos with Google Omni flash without AI slop  
-  归档：`articles/4540-用-Google-Omni-Flash-编辑视频且无-AI-味的完整指南-slop.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-to-editing-videos-with-google-omni-flash-without-ai-slop/
+  归档：`articles/4551-用-Google-Omni-Flash-编辑视频且无-AI-味的完整指南-slop.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-to-editing-videos-with-google-omni-flash-without-ai-slop/
 - 2026-12-30 · [用 Google Omni Flow 零广告费扩展品牌的完整指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-full-guide-to-scaling-your-brand-with-google-omni-flow-no-ad-spend-no-slop.html)（良辰美） — 增长案例库Maxed 归档个人品牌变现与定价 Full guide to scaling your brand with Google Omni Flow (no ad spend, no slop)  
-  归档：`articles/4541-用-Google-Omni-Flow-零广告费扩展品牌的完整指南-slop.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-to-scaling-your-brand-with-google-omni-flow-no-ad-spend-no-slop/
+  归档：`articles/4552-用-Google-Omni-Flow-零广告费扩展品牌的完整指南-slop.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-to-scaling-your-brand-with-google-omni-flow-no-ad-spend-no-slop/
 - 2026-12-30 · [Grok Bot，帮我全平台同步并把视频转成 X 文章](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-cross-post-everything-for-me-and-turn-my-videos-into-x-articles.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 Grok Bot, cross-post everything for me and turn my videos into X articles 🤖  
-  归档：`articles/4556-Grok-Bot-帮我全平台同步并把视频转成-X-文章-cles.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-cross-post-everything-for-me-and-turn-my-videos-into-x-articles/
+  归档：`articles/4567-Grok-Bot-帮我全平台同步并把视频转成-X-文章-cles.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-cross-post-everything-for-me-and-turn-my-videos-into-x-articles/
 - 2026-12-30 · [你好，一份 TikTok 广告指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-hello-a-guide-on-tiktok-ads.html)（良辰美） — 增长案例库Maxed 归档付费投放社媒与有机增长 A guide on TikTok ads  
-  归档：`articles/4571-你好-一份-TikTok-广告指南--ads.md` · 原文：https://liangchenmei.com/growth/maxed/hello-a-guide-on-tiktok-ads/
+  归档：`articles/4582-你好-一份-TikTok-广告指南--ads.md` · 原文：https://liangchenmei.com/growth/maxed/hello-a-guide-on-tiktok-ads/
 - 2026-12-30 · [这是用 OMNI MOTION CONTROL 克隆视频的方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-here-s-how-to-clone-videos-w-omni-motion-control.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化 here's how to clone videos w/ OMNI MOTION CONTROL  
-  归档：`articles/4572-这是用-OMNI-MOTION-CONTROL-克隆视频的方法-trol.md` · 原文：https://liangchenmei.com/growth/maxed/here-s-how-to-clone-videos-w-omni-motion-control/
+  归档：`articles/4583-这是用-OMNI-MOTION-CONTROL-克隆视频的方法-trol.md` · 原文：https://liangchenmei.com/growth/maxed/here-s-how-to-clone-videos-w-omni-motion-control/
 - 2026-12-30 · [教育科技应用如何靠自然 UGC 增加数百万用户](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-edtech-apps-are-adding-millions-of-users-with-organic-ugc-2.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变社媒与有机增长 How EdTech Apps Are Adding Millions of Users With Organic UGC  
-  归档：`articles/4578-教育科技应用如何靠自然-UGC-增加数百万用户-gc-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-edtech-apps-are-adding-millions-of-users-with-organic-ugc/
+  归档：`articles/4589-教育科技应用如何靠自然-UGC-增加数百万用户-gc-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-edtech-apps-are-adding-millions-of-users-with-organic-ugc/
 - 2026-12-30 · [Grok Bot 如何做出月入 21534 美元的无人出镜 YouTube 频道](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-grok-bot-built-a-21-534-month-faceless-youtube-channel.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How Grok Bot Built a $21,534/month faceless YouTube channel.  
-  归档：`articles/4580-Grok-Bot-如何做出月入-21534-美元的无人出镜-YouTube-频道-nnel.md` · 原文：https://liangchenmei.com/growth/maxed/how-grok-bot-built-a-21-534-month-faceless-youtube-channel/
+  归档：`articles/4591-Grok-Bot-如何做出月入-21534-美元的无人出镜-YouTube-频道-nnel.md` · 原文：https://liangchenmei.com/growth/maxed/how-grok-bot-built-a-21-534-month-faceless-youtube-channel/
 - 2026-12-30 · [我如何以外来者身份赢下美国 TikTok 市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-beat-the-us-tiktok-market-as-an-outsider.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 How I beat the US TikTok market as an outsider  
-  归档：`articles/4584-我如何以外来者身份赢下美国-TikTok-市场-ider.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-beat-the-us-tiktok-market-as-an-outsider/
+  归档：`articles/4595-我如何以外来者身份赢下美国-TikTok-市场-ider.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-beat-the-us-tiktok-market-as-an-outsider/
 - 2026-12-30 · [我如何用 Claude 做无人出镜 YouTube 频道月入 4.1 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-faceless-youtube-channel-to-41k-a-month-with-claude.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How I Built a Faceless YouTube Channel to $41k a Month With Claude  
-  归档：`articles/4585-我如何用-Claude-做无人出镜-YouTube-频道月入-4-1-万美元-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-faceless-youtube-channel-to-41k-a-month-with-claude/
+  归档：`articles/4596-我如何用-Claude-做无人出镜-YouTube-频道月入-4-1-万美元-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-faceless-youtube-channel-to-41k-a-month-with-claude/
 - 2026-12-30 · [我如何搭建每天研究格式并产出的美国 TikTok 幻灯片工厂](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-us-tiktok-slideshow-factory-that-researches-formats-and-produces-every-day.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化内容营销 How I Built a US TikTok Slideshow Factory That Researches Formats and Produces Every Day  
-  归档：`articles/4589-我如何搭建每天研究格式并产出的美国-TikTok-幻灯片工厂--day.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-us-tiktok-slideshow-factory-that-researches-formats-and-produces-every-day/
+  归档：`articles/4600-我如何搭建每天研究格式并产出的美国-TikTok-幻灯片工厂--day.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-us-tiktok-slideshow-factory-that-researches-formats-and-produces-every-day/
 - 2026-12-30 · [我会如何用 Claude AI 在 30 天内启动一人公司和个人品牌](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-d-start-a-1-person-business-personal-brand-with-claude-ai-in-30-days.html)（良辰美） — 增长案例库Maxed 归档独立开发个人品牌 How I'd Start a 1-Person Business + Personal Brand With Claude AI in 30 Days  
-  归档：`articles/4600-我会如何用-Claude-AI-在-30-天内启动一人公司和个人品牌-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-start-a-1-person-business-personal-brand-with-claude-ai-in-30-days/
+  归档：`articles/4611-我会如何用-Claude-AI-在-30-天内启动一人公司和个人品牌-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-start-a-1-person-business-personal-brand-with-claude-ai-in-30-days/
 - 2026-12-30 · [我如何用 Sonnet 5 找到无限的无人出镜 YouTube 脚本创意](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-find-unlimited-faceless-youtube-script-ideas-with-sonnet-5.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 how i find unlimited faceless youtube script ideas with sonnet 5  
-  归档：`articles/4602-我如何用-Sonnet-5-找到无限的无人出镜-YouTube-脚本创意-et-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-find-unlimited-faceless-youtube-script-ideas-with-sonnet-5/
+  归档：`articles/4613-我如何用-Sonnet-5-找到无限的无人出镜-YouTube-脚本创意-et-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-find-unlimited-faceless-youtube-script-ideas-with-sonnet-5/
 - 2026-12-30 · [我如何用 Claude 和 AI UGC 运营无人出镜的 TikTok 内容机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-m-running-a-faceless-tiktok-content-machine-with-claude-and-ai-ugc.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How I'm Running a Faceless TikTok Content Machine With Claude and AI UGC  
-  归档：`articles/4606-我如何用-Claude-和-AI-UGC-运营无人出镜的-TikTok-内容机器--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-m-running-a-faceless-tiktok-content-machine-with-claude-and-ai-ugc/
+  归档：`articles/4617-我如何用-Claude-和-AI-UGC-运营无人出镜的-TikTok-内容机器--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-m-running-a-faceless-tiktok-content-machine-with-claude-and-ai-ugc/
 - 2026-12-30 · [我如何用 Instagram 试玩 Reels 推广我的应用](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-promote-my-app-with-trial-reels-instagram.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 How I promote my app with trial reels (Instagram)  
-  归档：`articles/4609-我如何用-Instagram-试玩-Reels-推广我的应用-gram.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-promote-my-app-with-trial-reels-instagram/
+  归档：`articles/4620-我如何用-Instagram-试玩-Reels-推广我的应用-gram.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-promote-my-app-with-trial-reels-instagram/
 - 2026-12-30 · [我如何用 AI 每条 UGC 反应视频省 15 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-save-15-per-ugc-react-video-with-ai.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变AI自动化 how i save $15 per UGC react video with AI  
-  归档：`articles/4612-我如何用-AI-每条-UGC-反应视频省-15-美元-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-save-15-per-ugc-react-video-with-ai/
+  归档：`articles/4623-我如何用-AI-每条-UGC-反应视频省-15-美元-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-save-15-per-ugc-react-video-with-ai/
 - 2026-12-30 · [我用 Grok Bot 让品牌霸占 AI 答案（感觉像作弊）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal.html)（良辰美） — 增长案例库AI搜索优化 AI 引擎排名=被它引用的页面常提你；6 个 Grok Bot 自动找被引页面、找编辑、写外联、盯结果，把品牌 4% 提到 40%  
-  归档：`articles/4623-我用-Grok-Bot-让品牌霸占-AI-答案-感觉像作弊-egal.md` · 原文：https://liangchenmei.com/growth/cases/how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal/
+  归档：`articles/4634-我用-Grok-Bot-让品牌霸占-AI-答案-感觉像作弊-egal.md` · 原文：https://liangchenmei.com/growth/cases/how-i-use-grok-bots-to-rank-brands-on-ai-answers-that-it-feels-illegal/
 - 2026-12-30 · [Meowdoku 如何靠爆款 TikTok 脑腐内容 60 天做到月入 600 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-meowdoku-hit-6m-mo-in-60-days-with-viral-tiktok-brainrot.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How Meowdoku Hit $6m/mo In 60 Days With Viral TikTok Brainrot  
-  归档：`articles/4627-Meowdoku-如何靠爆款-TikTok-脑腐内容-60-天做到月入-600--nrot.md` · 原文：https://liangchenmei.com/growth/maxed/how-meowdoku-hit-6m-mo-in-60-days-with-viral-tiktok-brainrot/
+  归档：`articles/4638-Meowdoku-如何靠爆款-TikTok-脑腐内容-60-天做到月入-600--nrot.md` · 原文：https://liangchenmei.com/growth/maxed/how-meowdoku-hit-6m-mo-in-60-days-with-viral-tiktok-brainrot/
 - 2026-12-30 · [我们的 AI Agent 如何让 TikTok 一周获得 6 万观看（全指南 + 100% 自动化）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How our AI agent got 60,000 views on a TikTok in 1 week (FULL GUIDE + 100% AUTOMATED)  
-  归档：`articles/4629-我们的-AI-Agent-如何让-TikTok-一周获得-6-万观看-全指南-1-ated.md` · 原文：https://liangchenmei.com/growth/maxed/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/
+  归档：`articles/4640-我们的-AI-Agent-如何让-TikTok-一周获得-6-万观看-全指南-1-ated.md` · 原文：https://liangchenmei.com/growth/maxed/how-our-ai-agent-got-60-000-views-on-a-tiktok-in-1-week-full-guide-100-automated/
 - 2026-12-30 · [Playkit 如何用科技 UGC 带来 1200 万应用下载（拿走这套打法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-playkit-drove-12m-app-downloads-with-tech-ugc-steal-this-playbook.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 How Playkit Drove 12M App Downloads With Tech UGC (Steal This Playbook)  
-  归档：`articles/4630-Playkit-如何用科技-UGC-带来-1200-万应用下载-拿走这套打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-playkit-drove-12m-app-downloads-with-tech-ugc-steal-this-playbook/
+  归档：`articles/4641-Playkit-如何用科技-UGC-带来-1200-万应用下载-拿走这套打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-playkit-drove-12m-app-downloads-with-tech-ugc-steal-this-playbook/
 - 2026-12-30 · [青少年如何用 AI 取代年薪 20 万的工作](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-teenagers-are-replacing-200k-year-jobs-with-ai.html)（良辰美） — 增长案例库Maxed 归档综合 How Teenagers Are Replacing $200K/Year Jobs With AI  
-  归档：`articles/4635-青少年如何用-AI-取代年薪-20-万的工作-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-teenagers-are-replacing-200k-year-jobs-with-ai/
+  归档：`articles/4646-青少年如何用-AI-取代年薪-20-万的工作-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-teenagers-are-replacing-200k-year-jobs-with-ai/
 - 2026-12-30 · [0.0001% 顶尖人群如何战胜恐惧](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-the-0-0001-kill-fear.html)（良辰美） — 增长案例库Maxed 归档综合 how the 0.0001% KILL fear 中文译文 · 2k 字  
-  归档：`articles/4636-0-0001-顶尖人群如何战胜恐惧-fear.md` · 原文：https://liangchenmei.com/growth/maxed/how-the-0-0001-kill-fear/
+  归档：`articles/4647-0-0001-顶尖人群如何战胜恐惧-fear.md` · 原文：https://liangchenmei.com/growth/maxed/how-the-0-0001-kill-fear/
 - 2026-12-30 · [如何做到永不停歇](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-be-relentless.html)（良辰美） — 增长案例库Maxed 归档综合 how to be RELENTLESS 中文译文 · 3k 字  
-  归档：`articles/4648-如何做到永不停歇-less.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-be-relentless/
+  归档：`articles/4659-如何做到永不停歇-less.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-be-relentless/
 - 2026-12-30 · [如何靠 AI 网红成为百万富翁](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-a-millionaire-with-ai-influencers.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How to become a millionaire with AI influencers  
-  归档：`articles/4649-如何靠-AI-网红成为百万富翁-cers.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-a-millionaire-with-ai-influencers/
+  归档：`articles/4660-如何靠-AI-网红成为百万富翁-cers.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-a-millionaire-with-ai-influencers/
 - 2026-12-30 · [如何用 Grok Bot 打造 24/7 的电商扩张机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-24-7-ecom-scaling-machine-with-grok-bot.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How To Build a 24/7 Ecom Scaling Machine with Grok Bot  
-  归档：`articles/4663-如何用-Grok-Bot-打造-24-7-的电商扩张机器--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-ecom-scaling-machine-with-grok-bot/
+  归档：`articles/4674-如何用-Grok-Bot-打造-24-7-的电商扩张机器--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-ecom-scaling-machine-with-grok-bot/
 - 2026-12-30 · [如何用 Hermes 机器人打造一人媒体公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-one-person-media-company-with-hermes-bots.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化独立开发 How to Build a One-Person Media Company With Hermes Bots  
-  归档：`articles/4677-如何用-Hermes-机器人打造一人媒体公司-bots.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-media-company-with-hermes-bots/
+  归档：`articles/4688-如何用-Hermes-机器人打造一人媒体公司-bots.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-media-company-with-hermes-bots/
 - 2026-12-30 · [如何搭建 Reddit 销售系统（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-reddit-sales-system-full-guide.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 how to build a reddit sales system (FULL GUIDE)  
-  归档：`articles/4680-如何搭建-Reddit-销售系统-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-reddit-sales-system-full-guide/
+  归档：`articles/4691-如何搭建-Reddit-销售系统-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-reddit-sales-system-full-guide/
 - 2026-12-30 · [如何搭建永不缺灵感的 AI 内容机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas-2.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化 How To Build an AI Content Machine That Never Runs Out of Ideas  
-  归档：`articles/4689-如何搭建永不缺灵感的-AI-内容机器-as-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas/
+  归档：`articles/4700-如何搭建永不缺灵感的-AI-内容机器-as-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas/
 - 2026-12-30 · [打造一台永不缺灵感的 AI 内容机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas.html)（良辰美） — 增长案例库AI自动化 用 ScrapeCreators 抓爆款、Claude 提模式、内容大脑存记忆、Kie 生成图文视频、Postiz 排期并回灌数据，内容越做越准  
-  归档：`articles/4690-打造一台永不缺灵感的-AI-内容机器-deas.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas/
+  归档：`articles/4701-打造一台永不缺灵感的-AI-内容机器-deas.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-an-ai-content-machine-that-never-runs-out-of-ideas/
 - 2026-12-30 · [如何为电商品牌规模化搭建 AI 网红内容引擎（分步教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-influencer-content-engine-for-e-commerce-brands-at-scale-step-by-step.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销变现与定价 How to Build an AI Influencer Content Engine for E-Commerce Brands at Scale (Step-by-St…  
-  归档：`articles/4692-如何为电商品牌规模化搭建-AI-网红内容引擎-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-influencer-content-engine-for-e-commerce-brands-at-scale-step-by-step/
+  归档：`articles/4703-如何为电商品牌规模化搭建-AI-网红内容引擎-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-influencer-content-engine-for-e-commerce-brands-at-scale-step-by-step/
 - 2026-12-30 · [如何打造 AI UGC 反应内容机器来推广你的应用](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-ugc-reaction-content-machine-to-promote-your-app.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 How to Build an AI UGC Reaction Content Machine to Promote Your App  
-  归档：`articles/4695-如何打造-AI-UGC-反应内容机器来推广你的应用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-ugc-reaction-content-machine-to-promote-your-app/
+  归档：`articles/4706-如何打造-AI-UGC-反应内容机器来推广你的应用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-ugc-reaction-content-machine-to-promote-your-app/
 - 2026-12-30 · [如何做一个美国 Instagram 自动发帖服务（傻瓜版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-a-us-instagram-automatic-posting-service-for-dummies.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How to create a US Instagram automatic posting service for dummies  
-  归档：`articles/4713-如何做一个美国-Instagram-自动发帖服务-傻瓜版-mies.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-a-us-instagram-automatic-posting-service-for-dummies/
+  归档：`articles/4724-如何做一个美国-Instagram-自动发帖服务-傻瓜版-mies.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-a-us-instagram-automatic-posting-service-for-dummies/
 - 2026-12-30 · [如何打造为你的应用带来 730 万观看的 AI 网红（分步教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-ai-influencers-that-get-7-3m-views-for-your-app-step-by-step.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 how to create AI influencers that get 7.3M views for your app (step by step)  
-  归档：`articles/4715-如何打造为你的应用带来-730-万观看的-AI-网红-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-ai-influencers-that-get-7-3m-views-for-your-app-step-by-step/
+  归档：`articles/4726-如何打造为你的应用带来-730-万观看的-AI-网红-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-ai-influencers-that-get-7-3m-views-for-your-app-step-by-step/
 - 2026-12-30 · [如何大规模制作 AI 网红内容（逐步 - P2 最简单方式）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-massive-ai-influencer-content-at-scale-step-by-step-p2-simplest-way.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How to Create Massive AI Influencer Content at Scale (Step by step - P2 simplest way)  
-  归档：`articles/4718-如何大规模制作-AI-网红内容-逐步-P2-最简单方式--way.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-massive-ai-influencer-content-at-scale-step-by-step-p2-simplest-way/
+  归档：`articles/4729-如何大规模制作-AI-网红内容-逐步-P2-最简单方式--way.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-massive-ai-influencer-content-at-scale-step-by-step-p2-simplest-way/
 - 2026-12-30 · [2026 年如何用 Claude AI 赚钱（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-earn-money-with-claude-ai-in-2026-full-guide-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How to Earn Money with Claude AI in 2026 (Full Guide)  
-  归档：`articles/4726-2026-年如何用-Claude-AI-赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-earn-money-with-claude-ai-in-2026-full-guide/
+  归档：`articles/4737-2026-年如何用-Claude-AI-赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-earn-money-with-claude-ai-in-2026-full-guide/
 - 2026-12-30 · [如何逃离无人 YouTube 的 0 观看困境（且永不重蹈）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-escape-the-0-view-jail-on-faceless-youtube-and-never-go-back.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 How to Escape the 0 View Jail on Faceless YouTube (And Never Go Back)  
-  归档：`articles/4729-如何逃离无人-YouTube-的-0-观看困境-且永不重蹈-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-escape-the-0-view-jail-on-faceless-youtube-and-never-go-back/
+  归档：`articles/4740-如何逃离无人-YouTube-的-0-观看困境-且永不重蹈-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-escape-the-0-view-jail-on-faceless-youtube-and-never-go-back/
 - 2026-12-30 · [如何逼 Sonnet 5 给你爆款 AI 短视频创意](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-force-sonnet-5-to-give-you-viral-ai-short-form-vid-ideas.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 how to FORCE sonnet 5 to give you viral AI short-form vid ideas  
-  归档：`articles/4735-如何逼-Sonnet-5-给你爆款-AI-短视频创意-deas.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-force-sonnet-5-to-give-you-viral-ai-short-form-vid-ideas/
+  归档：`articles/4746-如何逼-Sonnet-5-给你爆款-AI-短视频创意-deas.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-force-sonnet-5-to-give-you-viral-ai-short-form-vid-ideas/
 - 2026-12-30 · [如何 30 天内为应用获得 3 亿浏览](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-300-million-views-for-your-app-in-30-days.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 how to get 300 million views for your app in 30 days  
-  归档：`articles/4737-如何-30-天内为应用获得-3-亿浏览-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-300-million-views-for-your-app-in-30-days/
+  归档：`articles/4748-如何-30-天内为应用获得-3-亿浏览-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-300-million-views-for-your-app-in-30-days/
 - 2026-12-30 · [如何让 AI Overview 和 AI Mode 推荐你的产品（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-ai-overview-ai-mode-to-recommend-your-products-a-complete-guide.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化SEO增长 How to get AI Overview & AI Mode to recommend your products | A Complete Guide  
-  归档：`articles/4738-如何让-AI-Overview-和-AI-Mode-推荐你的产品-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-ai-overview-ai-mode-to-recommend-your-products-a-complete-guide/
+  归档：`articles/4749-如何让-AI-Overview-和-AI-Mode-推荐你的产品-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-ai-overview-ai-mode-to-recommend-your-products-a-complete-guide/
 - 2026-12-30 · [如何为你的应用获取数十亿观看](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-billions-of-views-for-your-app.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 How To Get Billions Of Views For Your App  
-  归档：`articles/4739-如何为你的应用获取数十亿观看--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-billions-of-views-for-your-app/
+  归档：`articles/4750-如何为你的应用获取数十亿观看--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-billions-of-views-for-your-app/
 - 2026-12-30 · [如何进入心流状态](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-into-flow.html)（良辰美） — 增长案例库Maxed 归档综合 How to get into flow 中文译文 · 1k 字  
-  归档：`articles/4740-如何进入心流状态-flow.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-into-flow/
+  归档：`articles/4751-如何进入心流状态-flow.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-into-flow/
 - 2026-12-30 · [如何从 Reddit 获取首批 100 个客户而不被封号](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-your-first-100-customers-from-reddit-without-getting-banned.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 How to get your first 100 customers from reddit without getting banned  
-  归档：`articles/4743-如何从-Reddit-获取首批-100-个客户而不被封号-nned.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-first-100-customers-from-reddit-without-getting-banned/
+  归档：`articles/4754-如何从-Reddit-获取首批-100-个客户而不被封号-nned.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-first-100-customers-from-reddit-without-getting-banned/
 - 2026-12-30 · [如何靠自动化营销月入 1 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-10k-month-from-automated-marketing.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 How to make $10k/month from automated marketing  
-  归档：`articles/4755-如何靠自动化营销月入-1-万美元-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-10k-month-from-automated-marketing/
+  归档：`articles/4766-如何靠自动化营销月入-1-万美元-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-10k-month-from-automated-marketing/
 - 2026-12-30 · [如何为你的应用做高转化 TikTok 幻灯片（简单模式）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-highly-converting-tiktok-slideshows-for-your-app-easy-mode.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长付费投放 How To Make Highly Converting TikTok Slideshows For Your App ( EASY MODE)  
-  归档：`articles/4762-如何为你的应用做高转化-TikTok-幻灯片-简单模式-mode.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-highly-converting-tiktok-slideshows-for-your-app-easy-mode/
+  归档：`articles/4773-如何为你的应用做高转化-TikTok-幻灯片-简单模式-mode.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-highly-converting-tiktok-slideshows-for-your-app-easy-mode/
 - 2026-12-30 · [如何免费无限创建美国 TikTok 账号](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-unlimited-usa-tiktok-accounts-for-free.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How to Make Unlimited USA TikTok Accounts (For Free)  
-  归档：`articles/4764-如何免费无限创建美国-TikTok-账号-free.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-unlimited-usa-tiktok-accounts-for-free/
+  归档：`articles/4775-如何免费无限创建美国-TikTok-账号-free.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-unlimited-usa-tiktok-accounts-for-free/
 - 2026-12-30 · [如何在 30 分钟内最大化全社交平台的内容产出](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-maximize-your-content-output-across-all-social-platforms-in-less-than-30-minutes.html)（良辰美） — 增长案例库Maxed 归档内容营销社媒与有机增长AI自动化 How To Maximize Your Content Output Across All Social Platforms (In Less Than 30 Minute…  
-  归档：`articles/4772-如何在-30-分钟内最大化全社交平台的内容产出-utes.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-maximize-your-content-output-across-all-social-platforms-in-less-than-30-minutes/
+  归档：`articles/4783-如何在-30-分钟内最大化全社交平台的内容产出-utes.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-maximize-your-content-output-across-all-social-platforms-in-less-than-30-minutes/
 - 2026-12-30 · [如何靠引战视频加爆款 AI UGC 把应用做到月入 10 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-ragebait-your-way-into-a-100k-mo-app-with-viral-ai-ugc.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 how to RAGEBAIT your way into a $100k+/mo app (with viral ai ugc)  
-  归档：`articles/4776-如何靠引战视频加爆款-AI-UGC-把应用做到月入-10-万美元--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-ragebait-your-way-into-a-100k-mo-app-with-viral-ai-ugc/
+  归档：`articles/4787-如何靠引战视频加爆款-AI-UGC-把应用做到月入-10-万美元--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-ragebait-your-way-into-a-100k-mo-app-with-viral-ai-ugc/
 - 2026-12-30 · [如何在不戒手机的情况下减少 iPhone 屏幕时间](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-reduce-screen-time-on-iphone-without-quitting-your-phone.html)（良辰美） — 增长案例库Maxed 归档综合 How to Reduce Screen Time on iPhone Without Quitting Your Phone  
-  归档：`articles/4778-如何在不戒手机的情况下减少-iPhone-屏幕时间-hone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-reduce-screen-time-on-iphone-without-quitting-your-phone/
+  归档：`articles/4789-如何在不戒手机的情况下减少-iPhone-屏幕时间-hone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-reduce-screen-time-on-iphone-without-quitting-your-phone/
 - 2026-12-30 · [如何在任何地方运营真实美国 TikTok 账号（完整设置，逐步）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-run-a-real-us-tiktok-account-from-anywhere-the-full-setup-step-by-step.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How to Run a Real US TikTok Account From Anywhere (The Full Setup, Step by Step)  
-  归档：`articles/4784-如何在任何地方运营真实美国-TikTok-账号-完整设置-逐步-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-real-us-tiktok-account-from-anywhere-the-full-setup-step-by-step/
+  归档：`articles/4795-如何在任何地方运营真实美国-TikTok-账号-完整设置-逐步-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-real-us-tiktok-account-from-anywhere-the-full-setup-step-by-step/
 - 2026-12-30 · [如何用 AI UGC 把移动应用从 0 做到 10 亿浏览](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-scale-a-mobile-app-using-ai-ugc-from-zero-to-1b-views.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变变现与定价 How to scale a mobile app using AI UGC from Zero to 1B+ views  
-  归档：`articles/4786-如何用-AI-UGC-把移动应用从-0-做到-10-亿浏览-iews.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-a-mobile-app-using-ai-ugc-from-zero-to-1b-views/
+  归档：`articles/4797-如何用-AI-UGC-把移动应用从-0-做到-10-亿浏览-iews.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-a-mobile-app-using-ai-ugc-from-zero-to-1b-views/
 - 2026-12-30 · [如何靠自然分销把应用做到六位数 MRR](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-scale-an-app-to-six-figures-mrr-with-organic-distribution.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 How to scale an app to six figures MRR with organic distribution  
-  归档：`articles/4787-如何靠自然分销把应用做到六位数-MRR-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-an-app-to-six-figures-mrr-with-organic-distribution/
+  归档：`articles/4798-如何靠自然分销把应用做到六位数-MRR-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-an-app-to-six-figures-mrr-with-organic-distribution/
 - 2026-12-30 · [如何用 Fable 5 做的假女性外联账号突破月入 10 万美元+](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-scale-past-100k-mo-via-fake-female-outreach-accounts-made-w-fable-5.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客变现与定价 how to scale past $100k+/mo via fake female outreach accounts (made w/ fable 5)  
-  归档：`articles/4788-如何用-Fable-5-做的假女性外联账号突破月入-10-万美元-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-past-100k-mo-via-fake-female-outreach-accounts-made-w-fable-5/
+  归档：`articles/4799-如何用-Fable-5-做的假女性外联账号突破月入-10-万美元-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-past-100k-mo-via-fake-female-outreach-accounts-made-w-fable-5/
 - 2026-12-30 · [如何用 YC 创业目录 + LinkedIn 卖进这个 1 万亿美元市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-sell-to-this-1t-market-using-the-yc-startup-directory-linkedin.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客社媒与有机增长 how to sell to this $1T market using the YC startup directory + linkedin  
-  归档：`articles/4791-如何用-YC-创业目录-LinkedIn-卖进这个-1-万亿美元市场-edin.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-sell-to-this-1t-market-using-the-yc-startup-directory-linkedin/
+  归档：`articles/4802-如何用-YC-创业目录-LinkedIn-卖进这个-1-万亿美元市场-edin.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-sell-to-this-1t-market-using-the-yc-startup-directory-linkedin/
 - 2026-12-30 · [如何偷爆款格式并让它为你的应用所用](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-steal-viral-formats-and-make-them-work-for-your-app.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 how to steal viral formats and make them work for your app  
-  归档：`articles/4794-如何偷爆款格式并让它为你的应用所用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-steal-viral-formats-and-make-them-work-for-your-app/
+  归档：`articles/4805-如何偷爆款格式并让它为你的应用所用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-steal-viral-formats-and-make-them-work-for-your-app/
 - 2026-12-30 · [如何用 AI UGC 在 Facebook 上触达 40 岁以上人群](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-target-40-yo-people-with-ai-ugc-on-facebook.html)（良辰美） — 增长案例库Maxed 归档付费投放社媒与有机增长 How to Target 40+/yo People With AI UGC on Facebook  
-  归档：`articles/4797-如何用-AI-UGC-在-Facebook-上触达-40-岁以上人群-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-target-40-yo-people-with-ai-ugc-on-facebook/
+  归档：`articles/4808-如何用-AI-UGC-在-Facebook-上触达-40-岁以上人群-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-target-40-yo-people-with-ai-ugc-on-facebook/
 - 2026-12-30 · [如何用一个吉祥物把无聊应用变成 1000 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-a-boring-app-into-10m-with-one-mascot.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How to turn a boring app into $10M with one mascot  
-  归档：`articles/4800-如何用一个吉祥物把无聊应用变成-1000-万美元-scot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-boring-app-into-10m-with-one-mascot/
+  归档：`articles/4811-如何用一个吉祥物把无聊应用变成-1000-万美元-scot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-boring-app-into-10m-with-one-mascot/
 - 2026-12-30 · [如何把一个 TikTok 视频变成全球收入来源](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-one-tiktok-video-into-a-global-income-stream.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How to Turn One TikTok Video Into a Global Income Stream  
-  归档：`articles/4806-如何把一个-TikTok-视频变成全球收入来源-ream.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-one-tiktok-video-into-a-global-income-stream/
+  归档：`articles/4817-如何把一个-TikTok-视频变成全球收入来源-ream.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-one-tiktok-video-into-a-global-income-stream/
 - 2026-12-30 · [如何在 2026 年赢下搜索（Google、AI 及其他所有渠道）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-win-search-in-2026-google-ai-everywhere-else.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI搜索优化 How to win search in 2026 (Google, AI & everywhere else)  
-  归档：`articles/4813-如何在-2026-年赢下搜索-Google-AI-及其他所有渠道-else.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-win-search-in-2026-google-ai-everywhere-else/
+  归档：`articles/4824-如何在-2026-年赢下搜索-Google-AI-及其他所有渠道-else.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-win-search-in-2026-google-ai-everywhere-else/
 - 2026-12-30 · [我们如何做到月 1 亿次观看（你也可以照做）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-get-100m-views-month-and-how-you-can-copy-us.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 How We Get 100M Views/Month (and how you can copy us)  
-  归档：`articles/4820-我们如何做到月-1-亿次观看-你也可以照做-y-us.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-get-100m-views-month-and-how-you-can-copy-us/
+  归档：`articles/4831-我们如何做到月-1-亿次观看-你也可以照做-y-us.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-get-100m-views-month-and-how-you-can-copy-us/
 - 2026-12-30 · [我们如何把 Okara 从 0 做到月访客 30 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-grew-okara-from-0-to-300k-monthly-visitors.html)（良辰美） — 增长案例库Maxed 归档SEO增长产品增长与裂变 How we grew Okara from 0 to 300k monthly visitors  
-  归档：`articles/4822-我们如何把-Okara-从-0-做到月访客-30-万-tors.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-grew-okara-from-0-to-300k-monthly-visitors/
+  归档：`articles/4833-我们如何把-Okara-从-0-做到月访客-30-万-tors.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-grew-okara-from-0-to-300k-monthly-visitors/
 - 2026-12-30 · [我们如何靠 5.96 亿次观看在 2 个月内把应用做到 30 万美元 MRR](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-scaled-an-app-to-300k-mrr-in-just-2-months-w-596m-views.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 how we scaled an app to 300k/mrr in just 2 months w/ 596m views  
-  归档：`articles/4824-我们如何靠-5-96-亿次观看在-2-个月内把应用做到-30-万美元-MRR-iews.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-scaled-an-app-to-300k-mrr-in-just-2-months-w-596m-views/
+  归档：`articles/4835-我们如何靠-5-96-亿次观看在-2-个月内把应用做到-30-万美元-MRR-iews.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-scaled-an-app-to-300k-mrr-in-just-2-months-w-596m-views/
 - 2026-12-30 · [我们如何养 LinkedIn 账号发数百万私信且零封号](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-warm-linkedin-accounts-to-send-millions-of-dms-zero-bans.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客社媒与有机增长 how we warm linkedin accounts to send MILLIONS of DMs (zero bans)  
-  归档：`articles/4828-我们如何养-LinkedIn-账号发数百万私信且零封号-bans.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-warm-linkedin-accounts-to-send-millions-of-dms-zero-bans/
+  归档：`articles/4839-我们如何养-LinkedIn-账号发数百万私信且零封号-bans.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-warm-linkedin-accounts-to-send-millions-of-dms-zero-bans/
 - 2026-12-30 · [如何打造你自己的 AI 网红大军来推广应用](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-you-can-build-your-own-army-of-ai-influencers-to-promote-your-app.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 How You Can Build Your Own Army of AI Influencers to Promote Your App  
-  归档：`articles/4830-如何打造你自己的-AI-网红大军来推广应用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-you-can-build-your-own-army-of-ai-influencers-to-promote-your-app/
+  归档：`articles/4841-如何打造你自己的-AI-网红大军来推广应用--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-you-can-build-your-own-army-of-ai-influencers-to-promote-your-app/
 - 2026-12-30 · [我分析了 27 个不花一分广告费就从零做到数百万观看的应用](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a-2.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变社媒与有机增长 i analyzed 27 apps that went from zero to millions of views without spending a dollar on…  
-  归档：`articles/4831-我分析了-27-个不花一分广告费就从零做到数百万观看的应用--a-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a/
+  归档：`articles/4842-我分析了-27-个不花一分广告费就从零做到数百万观看的应用--a-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a/
 - 2026-12-30 · [我打造了一个能制作爆款视频的 AI Agent](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-ai-agent-that-makes-viral-videos.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 I Built an AI Agent That Makes Viral Videos  
-  归档：`articles/4836-我打造了一个能制作爆款视频的-AI-Agent-deos.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-agent-that-makes-viral-videos/
+  归档：`articles/4847-我打造了一个能制作爆款视频的-AI-Agent-deos.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-agent-that-makes-viral-videos/
 - 2026-12-30 · [我零成本造了个 AI 网红，第一周就开始变现](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-ai-influencer-for-0-and-started-monetizing-her-in-the-first-week.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 I Built an AI Influencer for $0 and Started Monetizing Her in the First Week.  
-  归档：`articles/4838-我零成本造了个-AI-网红-第一周就开始变现-week.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-for-0-and-started-monetizing-her-in-the-first-week/
+  归档：`articles/4849-我零成本造了个-AI-网红-第一周就开始变现-week.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-for-0-and-started-monetizing-her-in-the-first-week/
 - 2026-12-30 · [我从零打造 AI 网红，5 周做到 1.2 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-ai-influencer-from-scratch-it-hit-12k-in-5-weeks.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 I Built an AI Influencer From Scratch. It Hit $12k in 5 Weeks.  
-  归档：`articles/4839-我从零打造-AI-网红-5-周做到-1-2-万-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-from-scratch-it-hit-12k-in-5-weeks/
+  归档：`articles/4850-我从零打造-AI-网红-5-周做到-1-2-万-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-from-scratch-it-hit-12k-in-5-weeks/
 - 2026-12-30 · [我花 3 美元 9 分钟造了个 AI 网红，第一周就变现（含提示词）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-ai-influencer-in-9-minutes-for-3-she-was-monetized-in-her-first-week-prompts-included.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 I Built an AI Influencer in 9 Minutes for $3. She was Monetized in Her First Week Prompts I…  
-  归档：`articles/4840-我花-3-美元-9-分钟造了个-AI-网红-第一周就变现-含提示词-uded.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-in-9-minutes-for-3-she-was-monetized-in-her-first-week-prompts-included/
+  归档：`articles/4851-我花-3-美元-9-分钟造了个-AI-网红-第一周就变现-含提示词-uded.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-influencer-in-9-minutes-for-3-she-was-monetized-in-her-first-week-prompts-included/
 - 2026-12-30 · [我在 TikTok 广告烧了 6000 美元，现在日赚 400 欧元+、CPA 6.51 欧元，这是精确设置](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-burned-6k-on-tiktok-ads-now-i-m-at-400-day-with-a-6-51-cpa-here-s-the-exact-setup.html)（良辰美） — 增长案例库Maxed 归档付费投放 I Burned $6k on TikTok Ads. Now I'm at €400+/Day With a €6.51 CPA. Here's the Exact Setup.  
-  归档：`articles/4842-我在-TikTok-广告烧了-6000-美元-现在日赚-400-欧元-CPA-6-etup.md` · 原文：https://liangchenmei.com/growth/maxed/i-burned-6k-on-tiktok-ads-now-i-m-at-400-day-with-a-6-51-cpa-here-s-the-exact-setup/
+  归档：`articles/4853-我在-TikTok-广告烧了-6000-美元-现在日赚-400-欧元-CPA-6-etup.md` · 原文：https://liangchenmei.com/growth/maxed/i-burned-6k-on-tiktok-ads-now-i-m-at-400-day-with-a-6-51-cpa-here-s-the-exact-setup/
 - 2026-12-30 · [我在 YouTube 每个赛道都做了同一个视频（结果）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-made-the-same-video-for-every-niche-on-youtube-results.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 I Made the Same Video For Every Niche on YouTube (Results)  
-  归档：`articles/4849-我在-YouTube-每个赛道都做了同一个视频-结果-ults.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-the-same-video-for-every-niche-on-youtube-results/
+  归档：`articles/4860-我在-YouTube-每个赛道都做了同一个视频-结果-ults.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-the-same-video-for-every-niche-on-youtube-results/
 - 2026-12-30 · [无脸 YouTube 频道多年实战全攻略（免费全流程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free.html)（良辰美） — 增长案例库内容营销 从零到规模化的无脸 YouTube 全攻略：研究、暖号、选利基、AI 脚本、RPM 杠杆与电商/联盟变现。  
-  归档：`articles/4851-无脸-YouTube-频道多年实战全攻略-免费全流程-free.md` · 原文：https://liangchenmei.com/growth/cases/i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free/
+  归档：`articles/4862-无脸-YouTube-频道多年实战全攻略-免费全流程-free.md` · 原文：https://liangchenmei.com/growth/cases/i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free/
 - 2026-12-30 · [我 2 个月把应用做到月入 1.5 万（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-scaled-my-app-to-15k-month-in-2-months-full-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 I scaled My App to 15K/Month in 2 Months (FULL GUIDE)  
-  归档：`articles/4856-我-2-个月把应用做到月入-1-5-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-scaled-my-app-to-15k-month-in-2-months-full-guide/
+  归档：`articles/4867-我-2-个月把应用做到月入-1-5-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-scaled-my-app-to-15k-month-in-2-months-full-guide/
 - 2026-12-30 · [我花了 3 周搞懂如何做 AI 网红，这里是你需要知道的一切](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-spent-3-weeks-figuring-out-how-to-make-ai-influencers-here-s-everything-you-need-to-know.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 I spent 3 weeks figuring out how to make AI influencers. Here's everything you need to kno…  
-  归档：`articles/4857-我花了-3-周搞懂如何做-AI-网红-这里是你需要知道的一切-know.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-3-weeks-figuring-out-how-to-make-ai-influencers-here-s-everything-you-need-to-know/
+  归档：`articles/4868-我花了-3-周搞懂如何做-AI-网红-这里是你需要知道的一切-know.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-3-weeks-figuring-out-how-to-make-ai-influencers-here-s-everything-you-need-to-know/
 - 2026-12-30 · [我从皮克斯偷学了 13 个讲故事的秘诀用于文案](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-stole-13-storytelling-secrets-from-pixar-for-copywriting.html)（良辰美） — 增长案例库Maxed 归档内容营销 I Stole 13 Storytelling Secrets From Pixar For Copywriting  
-  归档：`articles/4860-我从皮克斯偷学了-13-个讲故事的秘诀用于文案-ting.md` · 原文：https://liangchenmei.com/growth/maxed/i-stole-13-storytelling-secrets-from-pixar-for-copywriting/
+  归档：`articles/4871-我从皮克斯偷学了-13-个讲故事的秘诀用于文案-ting.md` · 原文：https://liangchenmei.com/growth/maxed/i-stole-13-storytelling-secrets-from-pixar-for-copywriting/
 - 2026-12-30 · [我研究了 60 个带来 100 亿观看的应用，7 个模式区分赢家与失败者](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-studied-60-apps-that-generated-10b-views-7-patterns-separate-the-winners-from-the-ones-that-die.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变数据与实验 I studied 60 apps that generated 10B+ views. 7 patterns separate the winners from the ones…  
-  归档：`articles/4864-我研究了-60-个带来-100-亿观看的应用-7-个模式区分赢家与失败者--die.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-60-apps-that-generated-10b-views-7-patterns-separate-the-winners-from-the-ones-that-die/
+  归档：`articles/4875-我研究了-60-个带来-100-亿观看的应用-7-个模式区分赢家与失败者--die.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-60-apps-that-generated-10b-views-7-patterns-separate-the-winners-from-the-ones-that-die/
 - 2026-12-30 · [我追踪了 1800 个应用找出真正爆款的视频，这 7 种格式一直赢](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-tracked-1-800-apps-to-find-which-videos-actually-go-viral-these-7-formats-keep-winning.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长数据与实验 i tracked 1,800 apps to find which videos actually go viral. these 7 formats keep winning.  
-  归档：`articles/4867-我追踪了-1800-个应用找出真正爆款的视频-这-7-种格式一直赢-ning.md` · 原文：https://liangchenmei.com/growth/maxed/i-tracked-1-800-apps-to-find-which-videos-actually-go-viral-these-7-formats-keep-winning/
+  归档：`articles/4878-我追踪了-1800-个应用找出真正爆款的视频-这-7-种格式一直赢-ning.md` · 原文：https://liangchenmei.com/growth/maxed/i-tracked-1-800-apps-to-find-which-videos-actually-go-viral-these-7-formats-keep-winning/
 - 2026-12-30 · [我在 LinkedIn 连续两年每天发帖，结果如下](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-tried-posting-every-day-on-linkedin-for-2-years-here-s-the-results.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长个人品牌 i tried posting every day on linkedin for 2 years (here's the results)  
-  归档：`articles/4868-我在-LinkedIn-连续两年每天发帖-结果如下-ults.md` · 原文：https://liangchenmei.com/growth/maxed/i-tried-posting-every-day-on-linkedin-for-2-years-here-s-the-results/
+  归档：`articles/4879-我在-LinkedIn-连续两年每天发帖-结果如下-ults.md` · 原文：https://liangchenmei.com/growth/maxed/i-tried-posting-every-day-on-linkedin-for-2-years-here-s-the-results/
 - 2026-12-30 · [我观察 Ansem 两周搭建 $ANSEM 注意力机器，这是全部数据](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-watched-ansem-build-the-ansem-attention-machine-for-two-weeks-here-s-every-number.html)（良辰美） — 增长案例库Maxed 归档数据与实验综合 I Watched Ansem Build the $ANSEM Attention Machine for Two Weeks, Here's Every Number  
-  归档：`articles/4873-我观察-Ansem-两周搭建-ANSEM-注意力机器-这是全部数据-mber.md` · 原文：https://liangchenmei.com/growth/maxed/i-watched-ansem-build-the-ansem-attention-machine-for-two-weeks-here-s-every-number/
+  归档：`articles/4884-我观察-Ansem-两周搭建-ANSEM-注意力机器-这是全部数据-mber.md` · 原文：https://liangchenmei.com/growth/maxed/i-watched-ansem-build-the-ansem-attention-machine-for-two-weeks-here-s-every-number/
 - 2026-12-30 · [我不花一分钱广告费从 0 做到 1 万（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-went-from-0-to-10k-without-spending-a-cent-on-ads-full-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 I went from $0 to $10K+ without spending a cent on ads (full guide)  
-  归档：`articles/4874-我不花一分钱广告费从-0-做到-1-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-went-from-0-to-10k-without-spending-a-cent-on-ads-full-guide/
+  归档：`articles/4885-我不花一分钱广告费从-0-做到-1-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-went-from-0-to-10k-without-spending-a-cent-on-ads-full-guide/
 - 2026-12-30 · [Black Magic：蹭平台风口的 Twitter 工具，$14K MRR 退出](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-black-magic.html)（良辰美） — 增长案例库社媒与有机增长 Twitter 主页美化等强社交传播工具快速起量；API 涨价前及时套现退出（曾拒 $50 万报价）。  
-  归档：`articles/4881-Black-Magic-蹭平台风口的-Twitter-工具-14K-MRR-退出-agic.md` · 原文：https://liangchenmei.com/growth/cases/ih-black-magic/
+  归档：`articles/4892-Black-Magic-蹭平台风口的-Twitter-工具-14K-MRR-退出-agic.md` · 原文：https://liangchenmei.com/growth/cases/ih-black-magic/
 - 2026-12-30 · [Lemlist：冷邮件生意的冷邮件获客，lempire 集团 ARR $50M+](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-lemlist.html)（良辰美） — 增长案例库冷邮件与获客 全公司用自家冷邮件工具获客；创始人 LinkedIn 内容 + 邮件营销，扩展成 lempire 多产品集团。  
-  归档：`articles/4890-Lemlist-冷邮件生意的冷邮件获客-lempire-集团-ARR-50M-list.md` · 原文：https://liangchenmei.com/growth/cases/ih-lemlist/
+  归档：`articles/4901-Lemlist-冷邮件生意的冷邮件获客-lempire-集团-ARR-50M-list.md` · 原文：https://liangchenmei.com/growth/cases/ih-lemlist/
 - 2026-12-30 · [Nomad List：一个人用 Google 表格起家的数字游民社区](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-nomad-list.html)（良辰美） — 增长案例库社群与平台 从一张 Google 表格起步的数字游民城市评分社区，公开开发 + 会员制 + 程序化 SEO，成为独立开发者标杆。  
-  归档：`articles/4891-Nomad-List-一个人用-Google-表格起家的数字游民社区-list.md` · 原文：https://liangchenmei.com/growth/cases/ih-nomad-list/
+  归档：`articles/4902-Nomad-List-一个人用-Google-表格起家的数字游民社区-list.md` · 原文：https://liangchenmei.com/growth/cases/ih-nomad-list/
 - 2026-12-30 · [Taplio & Tweet Hunter：LinkedIn 增长工具 $5M ARR 被收购](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-taplio.html)（良辰美） — 增长案例库个人品牌 LinkedIn/Twitter 内容增长工具，被 lempire 收购后与 Tweet Hunter 整合，个人品牌业务 $5M ARR。  
-  归档：`articles/4896-Taplio-Tweet-Hunter-LinkedIn-增长工具-5M-ARR-plio.md` · 原文：https://liangchenmei.com/growth/cases/ih-taplio/
+  归档：`articles/4907-Taplio-Tweet-Hunter-LinkedIn-增长工具-5M-ARR-plio.md` · 原文：https://liangchenmei.com/growth/cases/ih-taplio/
 - 2026-12-30 · [显化并不灵验](https://kingdom7594.github.io/overseas-site-kb/article/s23-manifestation-doesn-t-manifest.html)（良辰美） — 增长案例库Maxed 归档综合 Manifestation doesn't manifest  
-  归档：`articles/4918-显化并不灵验-fest.md` · 原文：https://liangchenmei.com/growth/maxed/manifestation-doesn-t-manifest/
+  归档：`articles/4929-显化并不灵验-fest.md` · 原文：https://liangchenmei.com/growth/maxed/manifestation-doesn-t-manifest/
 - 2026-12-30 · [我的 AI 分身运营 17 万订阅 YouTube 频道一个月，没人察觉（完整系统）](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-ai-clone-ran-my-170-000-subscriber-youtube-channel-for-a-month-nobody-noticed-full-system.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 My AI Clone Ran My 170,000 Subscriber YouTube Channel for a Month. Nobody Noticed. (Full Sy…  
-  归档：`articles/4926-我的-AI-分身运营-17-万订阅-YouTube-频道一个月-没人察觉-完整系-stem.md` · 原文：https://liangchenmei.com/growth/maxed/my-ai-clone-ran-my-170-000-subscriber-youtube-channel-for-a-month-nobody-noticed-full-system/
+  归档：`articles/4937-我的-AI-分身运营-17-万订阅-YouTube-频道一个月-没人察觉-完整系-stem.md` · 原文：https://liangchenmei.com/growth/maxed/my-ai-clone-ran-my-170-000-subscriber-youtube-channel-for-a-month-nobody-noticed-full-system/
 - 2026-12-30 · [我们的假公司在 X 上走红了，方法如下](https://kingdom7594.github.io/overseas-site-kb/article/s23-our-fake-company-went-viral-on-x-here-s-how.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 Our Fake Company Went Viral on X. Here’s How.  
-  归档：`articles/4947-我们的假公司在-X-上走红了-方法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/our-fake-company-went-viral-on-x-here-s-how/
+  归档：`articles/4958-我们的假公司在-X-上走红了-方法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/our-fake-company-went-viral-on-x-here-s-how/
 - 2026-12-30 · [2 个用客户原话写钩子的 Claude 提示词（下方直接抄）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-2-claude-prompts-that-write-your-hooks-in-your-customers-exact-words-steal-them-below.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化内容营销 The 2 Claude Prompts That Write Your Hooks In Your Customers' Exact Words (Steal Them Below)  
-  归档：`articles/4992-2-个用客户原话写钩子的-Claude-提示词-下方直接抄-elow.md` · 原文：https://liangchenmei.com/growth/maxed/the-2-claude-prompts-that-write-your-hooks-in-your-customers-exact-words-steal-them-below/
+  归档：`articles/5003-2-个用客户原话写钩子的-Claude-提示词-下方直接抄-elow.md` · 原文：https://liangchenmei.com/growth/maxed/the-2-claude-prompts-that-write-your-hooks-in-your-customers-exact-words-steal-them-below/
 - 2026-12-30 · [YouTube 的 42 条潜规则](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-42-unwritten-rules-of-youtube.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 The 42 (Unwritten) Rules Of YouTube  
-  归档：`articles/4996-YouTube-的-42-条潜规则-tube.md` · 原文：https://liangchenmei.com/growth/maxed/the-42-unwritten-rules-of-youtube/
+  归档：`articles/5007-YouTube-的-42-条潜规则-tube.md` · 原文：https://liangchenmei.com/growth/maxed/the-42-unwritten-rules-of-youtube/
 - 2026-12-30 · [扩张你的应用的 7 种方式](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-7-ways-to-scale-your-app.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 The 7 ways to scale your app  
-  归档：`articles/5002-扩张你的应用的-7-种方式--app.md` · 原文：https://liangchenmei.com/growth/maxed/the-7-ways-to-scale-your-app/
+  归档：`articles/5013-扩张你的应用的-7-种方式--app.md` · 原文：https://liangchenmei.com/growth/maxed/the-7-ways-to-scale-your-app/
 - 2026-12-30 · [百万级 B2B 公司冷外呼的解剖](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-anatomy-of-running-cold-outbound-as-a-1m-b2b-company.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 the anatomy of running cold outbound as a $1M+ B2B company  
-  归档：`articles/5008-百万级-B2B-公司冷外呼的解剖-pany.md` · 原文：https://liangchenmei.com/growth/maxed/the-anatomy-of-running-cold-outbound-as-a-1m-b2b-company/
+  归档：`articles/5019-百万级-B2B-公司冷外呼的解剖-pany.md` · 原文：https://liangchenmei.com/growth/maxed/the-anatomy-of-running-cold-outbound-as-a-1m-b2b-company/
 - 2026-12-30 · [比特币联盟](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-bitcoin-alliance.html)（良辰美） — 增长案例库Maxed 归档综合 The Bitcoin Alliance 中文译文 · 22k 字  
-  归档：`articles/5013-比特币联盟-ance.md` · 原文：https://liangchenmei.com/growth/maxed/the-bitcoin-alliance/
+  归档：`articles/5024-比特币联盟-ance.md` · 原文：https://liangchenmei.com/growth/maxed/the-bitcoin-alliance/
 - 2026-12-30 · [0.0001% 顶尖人群的专注](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-focus-of-the-0-0001.html)（良辰美） — 增长案例库Maxed 归档综合 the focus of the 0.0001% 中文译文 · 2k 字  
-  归档：`articles/5025-0-0001-顶尖人群的专注-0001.md` · 原文：https://liangchenmei.com/growth/maxed/the-focus-of-the-0-0001/
+  归档：`articles/5036-0-0001-顶尖人群的专注-0001.md` · 原文：https://liangchenmei.com/growth/maxed/the-focus-of-the-0-0001/
 - 2026-12-30 · [完整的分销路线图](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-full-distribution-roadmap.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变综合 the full distribution roadmap.  
-  归档：`articles/5027-完整的分销路线图-dmap.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-distribution-roadmap/
+  归档：`articles/5038-完整的分销路线图-dmap.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-distribution-roadmap/
 - 2026-12-30 · [让你变富的完整流量获取指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-full-traffic-generation-guide-that-ll-make-you-rich.html)（良辰美） — 增长案例库Maxed 归档综合 The Full Traffic Generation Guide That'll Make You RICH  
-  归档：`articles/5028-让你变富的完整流量获取指南-rich.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-traffic-generation-guide-that-ll-make-you-rich/
+  归档：`articles/5039-让你变富的完整流量获取指南-rich.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-traffic-generation-guide-that-ll-make-you-rich/
 - 2026-12-30 · [语言套利：把爆款视频配音到无人触及的市场](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-language-arbitrage-dubbing-viral-videos-into-markets-nobody-else-has-touched.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 The Language Arbitrage: Dubbing Viral Videos Into Markets Nobody Else Has Touched  
-  归档：`articles/5036-语言套利-把爆款视频配音到无人触及的市场-ched.md` · 原文：https://liangchenmei.com/growth/maxed/the-language-arbitrage-dubbing-viral-videos-into-markets-nobody-else-has-touched/
+  归档：`articles/5047-语言套利-把爆款视频配音到无人触及的市场-ched.md` · 原文：https://liangchenmei.com/growth/maxed/the-language-arbitrage-dubbing-viral-videos-into-markets-nobody-else-has-touched/
 - 2026-12-30 · [LinkedIn + 冷邮件外呼系统（完全解析）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-linkedin-cold-email-outbound-system-fully-explained.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客社媒与有机增长 the linkedin + cold email outbound system... (fully explained)  
-  归档：`articles/5039-LinkedIn-冷邮件外呼系统-完全解析-ined.md` · 原文：https://liangchenmei.com/growth/maxed/the-linkedin-cold-email-outbound-system-fully-explained/
+  归档：`articles/5050-LinkedIn-冷邮件外呼系统-完全解析-ined.md` · 原文：https://liangchenmei.com/growth/maxed/the-linkedin-cold-email-outbound-system-fully-explained/
 - 2026-12-30 · [B2B 冷外呼中「走量」的崛起](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-rise-of-volume-in-b2b-cold-outbound-outreach.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 the rise of "volume" in B2B cold outbound/outreach  
-  归档：`articles/5056-B2B-冷外呼中-走量-的崛起-each.md` · 原文：https://liangchenmei.com/growth/maxed/the-rise-of-volume-in-b2b-cold-outbound-outreach/
+  归档：`articles/5067-B2B-冷外呼中-走量-的崛起-each.md` · 原文：https://liangchenmei.com/growth/maxed/the-rise-of-volume-in-b2b-cold-outbound-outreach/
 - 2026-12-30 · [2026 年最聪明的赚钱操作：30 分钟造出她，每条爆款赚 1500（系统内含）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-smartest-money-move-of-2026-build-her-in-30-min-earn-1-500-per-viral-system-inside.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 The smartest money-move of 2026: build her in 30 min, earn $1,500 per viral. System inside.  
-  归档：`articles/5065-2026-年最聪明的赚钱操作-30-分钟造出她-每条爆款赚-1500-系统内含-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-smartest-money-move-of-2026-build-her-in-30-min-earn-1-500-per-viral-system-inside/
+  归档：`articles/5076-2026-年最聪明的赚钱操作-30-分钟造出她-每条爆款赚-1500-系统内含-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-smartest-money-move-of-2026-build-her-in-30-min-earn-1-500-per-viral-system-inside/
 - 2026-12-30 · [真正能印钱的 TikTok 广告设置——我花了 6 个月才调好（别再走弯路）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-tiktok-ads-setup-to-actually-print-money-it-took-me-6-months-to-get-right-skip-the-pain.html)（良辰美） — 增长案例库Maxed 归档付费投放 The TikTok Ads Setup to Actually Print Money - It Took Me 6 Months to Get Right (Skip the Pain)  
-  归档：`articles/5067-真正能印钱的-TikTok-广告设置-我花了-6-个月才调好-别再走弯路-pain.md` · 原文：https://liangchenmei.com/growth/maxed/the-tiktok-ads-setup-to-actually-print-money-it-took-me-6-months-to-get-right-skip-the-pain/
+  归档：`articles/5078-真正能印钱的-TikTok-广告设置-我花了-6-个月才调好-别再走弯路-pain.md` · 原文：https://liangchenmei.com/growth/maxed/the-tiktok-ads-setup-to-actually-print-money-it-took-me-6-months-to-get-right-skip-the-pain/
 - 2026-12-30 · [ChatGPT Image 2.0 + Seedance 2.0 终极指南（2026）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ultimate-chatgpt-image-2-0-seedance-2-0-guide-2026.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 THE ULTIMATE ChatGPT IMAGE 2.0 + SEEDANCE 2.0 GUIDE (2026)  
-  归档：`articles/5070-ChatGPT-Image-2-0-Seedance-2-0-终极指南-2026-2026.md` · 原文：https://liangchenmei.com/growth/maxed/the-ultimate-chatgpt-image-2-0-seedance-2-0-guide-2026/
+  归档：`articles/5081-ChatGPT-Image-2-0-Seedance-2-0-终极指南-2026-2026.md` · 原文：https://liangchenmei.com/growth/maxed/the-ultimate-chatgpt-image-2-0-seedance-2-0-guide-2026/
 - 2026-12-30 · [应用创始人终极自然增长营销指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ultimate-organic-marketing-guide-for-app-founders.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 The ULTIMATE Organic Marketing Guide for App Founders...  
-  归档：`articles/5071-应用创始人终极自然增长营销指南-ders.md` · 原文：https://liangchenmei.com/growth/maxed/the-ultimate-organic-marketing-guide-for-app-founders/
+  归档：`articles/5082-应用创始人终极自然增长营销指南-ders.md` · 原文：https://liangchenmei.com/growth/maxed/the-ultimate-organic-marketing-guide-for-app-founders/
 - 2026-12-30 · [这个「上瘾」的 YouTube 策略改变了我的人生](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-addictive-youtube-strategy-changed-my-life.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 this 'addictive' youtube strategy changed my life  
-  归档：`articles/5076-这个-上瘾-的-YouTube-策略改变了我的人生-life.md` · 原文：https://liangchenmei.com/growth/maxed/this-addictive-youtube-strategy-changed-my-life/
+  归档：`articles/5087-这个-上瘾-的-YouTube-策略改变了我的人生-life.md` · 原文：https://liangchenmei.com/growth/maxed/this-addictive-youtube-strategy-changed-my-life/
 - 2026-12-30 · [通过聪明分销把 AI 产品变现](https://kingdom7594.github.io/overseas-site-kb/article/s23-turn-your-ai-products-into-cash-through-smart-distribution.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 turn your AI products into cash through smart distribution.  
-  归档：`articles/5093-通过聪明分销把-AI-产品变现-tion.md` · 原文：https://liangchenmei.com/growth/maxed/turn-your-ai-products-into-cash-through-smart-distribution/
+  归档：`articles/5104-通过聪明分销把-AI-产品变现-tion.md` · 原文：https://liangchenmei.com/growth/maxed/turn-your-ai-products-into-cash-through-smart-distribution/
 - 2026-12-30 · [我们创造过 1500 亿+观看，这是方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-we-ve-generated-150b-views-here-s-how.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 We've Generated 150B+ Views. Here's How  
-  归档：`articles/5103-我们创造过-1500-亿-观看-这是方法--how.md` · 原文：https://liangchenmei.com/growth/maxed/we-ve-generated-150b-views-here-s-how/
+  归档：`articles/5114-我们创造过-1500-亿-观看-这是方法--how.md` · 原文：https://liangchenmei.com/growth/maxed/we-ve-generated-150b-views-here-s-how/
 - 2026-12-30 · [为什么大多数 AI 内容千篇一律，以及如何脱颖而出](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-most-ai-content-looks-the-same-and-how-to-stand-out.html)（良辰美） — 增长案例库Maxed 归档内容营销AI搜索优化 Why Most AI Content Looks the Same (And How to Stand Out)  
-  归档：`articles/5110-为什么大多数-AI-内容千篇一律-以及如何脱颖而出--out.md` · 原文：https://liangchenmei.com/growth/maxed/why-most-ai-content-looks-the-same-and-how-to-stand-out/
+  归档：`articles/5121-为什么大多数-AI-内容千篇一律-以及如何脱颖而出--out.md` · 原文：https://liangchenmei.com/growth/maxed/why-most-ai-content-looks-the-same-and-how-to-stand-out/
 - 2026-12-30 · [为什么你的 AI UGC 账号总是死掉（以及如何做不死的账号）](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-your-ai-ugc-accounts-keep-dying-and-how-to-build-ones-that-don-t.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 Why Your AI UGC Accounts Keep Dying (and How to Build Ones That Don't)  
-  归档：`articles/5116-为什么你的-AI-UGC-账号总是死掉-以及如何做不死的账号-on-t.md` · 原文：https://liangchenmei.com/growth/maxed/why-your-ai-ugc-accounts-keep-dying-and-how-to-build-ones-that-don-t/
+  归档：`articles/5127-为什么你的-AI-UGC-账号总是死掉-以及如何做不死的账号-on-t.md` · 原文：https://liangchenmei.com/growth/maxed/why-your-ai-ugc-accounts-keep-dying-and-how-to-build-ones-that-don-t/
 - 2026-12-30 · [你管它叫 AI 垃圾，他们管它叫月入 4.7 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-called-it-ai-slop-they-called-it-47-000-month.html)（良辰美） — 增长案例库Maxed 归档变现与定价 you called it AI slop > they called it $47,000/month  
-  归档：`articles/5118-你管它叫-AI-垃圾-他们管它叫月入-4-7-万美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/you-called-it-ai-slop-they-called-it-47-000-month/
+  归档：`articles/5129-你管它叫-AI-垃圾-他们管它叫月入-4-7-万美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/you-called-it-ai-slop-they-called-it-47-000-month/
 - 2026-12-30 · [你 + 免费 AI 工具 = 你自己的 AI 网红](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-free-ai-tools-your-own-ai-influencer.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 you + free ai tools = your own ai influencer  
-  归档：`articles/5120-你-免费-AI-工具-你自己的-AI-网红-ncer.md` · 原文：https://liangchenmei.com/growth/maxed/you-free-ai-tools-your-own-ai-influencer/
+  归档：`articles/5131-你-免费-AI-工具-你自己的-AI-网红-ncer.md` · 原文：https://liangchenmei.com/growth/maxed/you-free-ai-tools-your-own-ai-influencer/
 - 2026-12-30 · [你的大脑衰退得比应有的快，用 1 个信号就能修复](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-brain-is-declining-faster-than-it-should-it-can-be-fixed-using-1-signal.html)（良辰美） — 增长案例库Maxed 归档综合 your brain is declining faster than it should, it can be fixed using 1 signal  
-  归档：`articles/5130-你的大脑衰退得比应有的快-用-1-个信号就能修复-gnal.md` · 原文：https://liangchenmei.com/growth/maxed/your-brain-is-declining-faster-than-it-should-it-can-be-fixed-using-1-signal/
+  归档：`articles/5141-你的大脑衰退得比应有的快-用-1-个信号就能修复-gnal.md` · 原文：https://liangchenmei.com/growth/maxed/your-brain-is-declining-faster-than-it-should-it-can-be-fixed-using-1-signal/
 - 2026-12-30 · [你的个人品牌比简历更有用，这是打造方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-personal-brand-is-better-than-a-resume-here-s-how-to-build-one.html)（良辰美） — 增长案例库Maxed 归档个人品牌 Your Personal Brand is Better Than a Resume. Here’s How to Build One.  
-  归档：`articles/5135-你的个人品牌比简历更有用-这是打造方法--one.md` · 原文：https://liangchenmei.com/growth/maxed/your-personal-brand-is-better-than-a-resume-here-s-how-to-build-one/
+  归档：`articles/5146-你的个人品牌比简历更有用-这是打造方法--one.md` · 原文：https://liangchenmei.com/growth/maxed/your-personal-brand-is-better-than-a-resume-here-s-how-to-build-one/
 - 2026-12-30 · [GitHub Star Growth Benchmark: 138 Developer Tool Repos (2026)](https://kingdom7594.github.io/overseas-site-kb/article/s8-github-star-growth-benchmark-138-developer-tool-repos-2026.html)（Gingiris Blog） — GitHub Star 增长基准：138 个开发者工具仓库（2026）——对 138 个开发者工具仓库的 star 增长基准分析：中位数仓库首年 34.1% 的 star 来自最佳 7 天；9/138 在 7 天内破千星，117 个破千仓库的中位用时 160 天。  
-  归档：`articles/4370-GitHub-Star-Growth-Benchmark-138-Develop-2026.md` · 原文：https://tools.gingiris.com/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/
+  归档：`articles/4378-GitHub-Star-Growth-Benchmark-138-Develop-2026.md` · 原文：https://tools.gingiris.com/blog/2026/12/30/github-star-growth-benchmark-138-developer-tool-repos-2026/
 - 2026-12-28 · [Debug email with webhooks and AI](https://kingdom7594.github.io/overseas-site-kb/article/s20-debug-email-with-webhooks-and-ai.html)（Postmark Blog） — 用 Webhook 和 AI 排查邮件投递问题——邮件 API 返回 200 只代表请求被接收，后续投递需靠 Webhook 回传；文章介绍用 Webhook 和 AI 调试邮件问题。  
-  归档：`articles/4364-Debug-email-with-webhooks-and-AI-d-ai.md` · 原文：https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
+  归档：`articles/4369-Debug-email-with-webhooks-and-AI-d-ai.md` · 原文：https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai
 - 2026-12-27 · [让 AI 教我维护博客，为什么又让它代做？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-ai-apprentice.html)（eigentime） — 第二步已经提交了。 那天是 9 月 12 日，有一篇文章要发，另外还整理了十几个文件，改了 AI 在这个仓库里干活要守的规矩。  
-  归档：`articles/4348-让-AI-教我维护博客-为什么又让它代做-tice.md` · 原文：https://eigentime.org/zh/blog/eigentime-ai-apprentice/
+  归档：`articles/4350-让-AI-教我维护博客-为什么又让它代做-tice.md` · 原文：https://eigentime.org/zh/blog/eigentime-ai-apprentice/
 - 2026-12-25 · [把TikTok当谷歌来做pSEO：Scarlett 嘉哥拆解社媒搜索的找词与埋词](https://kingdom7594.github.io/overseas-site-kb/article/s22-s-WuFrOxac29HPMrEZWjKYJA.html)（哥飞） — 封面：Scarlett 嘉哥，15.7 万播放的玩梗帖带来 0 个注册 我是哥飞。  
   归档：`articles/4329-把TikTok当谷歌来做pSEO-Scarlett-嘉哥拆解社媒搜索的找词与埋词-KYJA.md` · 原文：https://mp.weixin.qq.com/s/WuFrOxac29HPMrEZWjKYJA
 - 2026-12-24 · [写榜单把自己排第一，AI只引用竞品：大罗拆解GEO实操做法](https://kingdom7594.github.io/overseas-site-kb/article/s22-s-kGZLW77nOvQkKqxsUB9McA.html)（哥飞） — 封面：大罗 Roger，第一句就给答案，大罗团队测试被 ChatGPT 引用比例提高 3.3 倍  
@@ -3528,73 +3530,73 @@
 ## 广告投放（95 篇）
 
 - 2026-12-30 · [自动生成 3D 医学动画视频广告（完整教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-create-3d-medical-animation-video-ads-automatically-full-tutorial.html)（良辰美） — 增长案例库Maxed 归档付费投放AI自动化 Create 3D medical animation video ads automatically (full tutorial)  
-  归档：`articles/4504-自动生成-3D-医学动画视频广告-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/create-3d-medical-animation-video-ads-automatically-full-tutorial/
+  归档：`articles/4515-自动生成-3D-医学动画视频广告-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/create-3d-medical-animation-video-ads-automatically-full-tutorial/
 - 2026-12-30 · [分发是唯一的护城河](https://kingdom7594.github.io/overseas-site-kb/article/s23-distribution-is-the-only-moat.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 distribution is the ONLY moat...  
-  归档：`articles/4509-分发是唯一的护城河-moat.md` · 原文：https://liangchenmei.com/growth/maxed/distribution-is-the-only-moat/
+  归档：`articles/4520-分发是唯一的护城河-moat.md` · 原文：https://liangchenmei.com/growth/maxed/distribution-is-the-only-moat/
 - 2026-12-30 · [靠原生广告变富](https://kingdom7594.github.io/overseas-site-kb/article/s23-get-rich-with-native-ads.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 get rich with native ads  
-  归档：`articles/4546-靠原生广告变富--ads.md` · 原文：https://liangchenmei.com/growth/maxed/get-rich-with-native-ads/
+  归档：`articles/4557-靠原生广告变富--ads.md` · 原文：https://liangchenmei.com/growth/maxed/get-rich-with-native-ads/
 - 2026-12-30 · [我如何用 Google Ads 把珠宝品牌做到 8 位数规模](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-co-scaled-a-jewelry-brand-to-8-figures-with-google-ads.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 how i co-scaled a jewelry brand to 8 figures with google ads  
-  归档：`articles/4595-我如何用-Google-Ads-把珠宝品牌做到-8-位数规模--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-co-scaled-a-jewelry-brand-to-8-figures-with-google-ads/
+  归档：`articles/4606-我如何用-Google-Ads-把珠宝品牌做到-8-位数规模--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-co-scaled-a-jewelry-brand-to-8-figures-with-google-ads/
 - 2026-12-30 · [我如何用 Sonnet 5 做出 1 亿美元级别的 Meta 广告 offer](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-cook-100m-meta-ads-offers-with-sonnet-5.html)（良辰美） — 增长案例库Maxed 归档付费投放 how i cook $100M+ meta ads offers with sonnet 5  
-  归档：`articles/4596-我如何用-Sonnet-5-做出-1-亿美元级别的-Meta-广告-offer-et-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-cook-100m-meta-ads-offers-with-sonnet-5/
+  归档：`articles/4607-我如何用-Sonnet-5-做出-1-亿美元级别的-Meta-广告-offer-et-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-cook-100m-meta-ads-offers-with-sonnet-5/
 - 2026-12-30 · [我如何用 Manus AI 做爆款 Google Ads 问卷漏斗](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-cook-winning-google-ads-quiz-funnels-with-manus-ai.html)（良辰美） — 增长案例库Maxed 归档付费投放AI搜索优化 how i cook winning google ads quiz funnels with manus AI  
-  归档：`articles/4597-我如何用-Manus-AI-做爆款-Google-Ads-问卷漏斗-s-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-cook-winning-google-ads-quiz-funnels-with-manus-ai/
+  归档：`articles/4608-我如何用-Manus-AI-做爆款-Google-Ads-问卷漏斗-s-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-cook-winning-google-ads-quiz-funnels-with-manus-ai/
 - 2026-12-30 · [我如何用付费广告把两款 App 做到 $240,000/年](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-scaled-two-apps-to-240-000-yr-with-paid-ads.html)（良辰美） — 增长案例库付费投放 验证过的 App 想法 + 快速搭建 + 付费广告系统（暖号、ABO 测创意、CBO 放量），两款 App 各做到月入约 $20K  
-  归档：`articles/4614-我如何用付费广告把两款-App-做到-240-000-年--ads.md` · 原文：https://liangchenmei.com/growth/cases/how-i-scaled-two-apps-to-240-000-yr-with-paid-ads/
+  归档：`articles/4625-我如何用付费广告把两款-App-做到-240-000-年--ads.md` · 原文：https://liangchenmei.com/growth/cases/how-i-scaled-two-apps-to-240-000-yr-with-paid-ads/
 - 2026-12-30 · [我如何把 Fable 5 变成全职 Meta 广告投手](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-turned-fable-5-into-my-full-time-meta-ads-media-buyer.html)（良辰美） — 增长案例库Maxed 归档付费投放AI搜索优化 how i turned fable 5 into my full-time meta ads media buyer  
-  归档：`articles/4617-我如何把-Fable-5-变成全职-Meta-广告投手-uyer.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-turned-fable-5-into-my-full-time-meta-ads-media-buyer/
+  归档：`articles/4628-我如何把-Fable-5-变成全职-Meta-广告投手-uyer.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-turned-fable-5-into-my-full-time-meta-ads-media-buyer/
 - 2026-12-30 · [我如何用 Claude 为 200 多个客户制作爆款代理广告](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-claude-to-create-winning-agency-ads-200-clients.html)（良辰美） — 增长案例库Maxed 归档付费投放AI搜索优化 How I Use Claude to Create Winning Agency Ads (200+ Clients)  
-  归档：`articles/4619-我如何用-Claude-为-200-多个客户制作爆款代理广告-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-to-create-winning-agency-ads-200-clients/
+  归档：`articles/4630-我如何用-Claude-为-200-多个客户制作爆款代理广告-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-to-create-winning-agency-ads-200-clients/
 - 2026-12-30 · [零额外工作让 Meta 广告利润翻倍（YouTube 广告漏洞）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-2x-meta-ads-profitability-with-0-extra-work-youtube-ads-loophole.html)（良辰美） — 增长案例库Maxed 归档付费投放 how to 2x meta ads profitability with 0 extra work (youtube ads loophole)  
-  归档：`articles/4638-零额外工作让-Meta-广告利润翻倍-YouTube-广告漏洞-hole.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-2x-meta-ads-profitability-with-0-extra-work-youtube-ads-loophole/
+  归档：`articles/4649-零额外工作让-Meta-广告利润翻倍-YouTube-广告漏洞-hole.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-2x-meta-ads-profitability-with-0-extra-work-youtube-ads-loophole/
 - 2026-12-30 · [不写一句提示词就做出完整 Vox 风格动画广告（完整教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-full-vox-style-animated-ad-without-writing-a-single-prompt-full-tutorial.html)（良辰美） — 增长案例库Maxed 归档付费投放AI自动化 How to build a full Vox-style animated ad without writing a single prompt (Full tutorial)  
-  归档：`articles/4672-不写一句提示词就做出完整-Vox-风格动画广告-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-full-vox-style-animated-ad-without-writing-a-single-prompt-full-tutorial/
+  归档：`articles/4683-不写一句提示词就做出完整-Vox-风格动画广告-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-full-vox-style-animated-ad-without-writing-a-single-prompt-full-tutorial/
 - 2026-12-30 · [如何打造为品牌月创收 43.5 万美元的 Google Ads 机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-google-ads-machine-that-generates-435k-month-for-your-brand.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 How to Build a Google Ads Machine That Generates $435K/Month for Your Brand  
-  归档：`articles/4673-如何打造为品牌月创收-43-5-万美元的-Google-Ads-机器-rand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-google-ads-machine-that-generates-435k-month-for-your-brand/
+  归档：`articles/4684-如何打造为品牌月创收-43-5-万美元的-Google-Ads-机器-rand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-google-ads-machine-that-generates-435k-month-for-your-brand/
 - 2026-12-30 · [7 步破解 Meta 广告 Andromeda 算法](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-crack-the-meta-ads-andromeda-algorithm-in-7-steps.html)（良辰美） — 增长案例库Maxed 归档付费投放 how to crack the meta ads andromeda algorithm in 7 steps  
-  归档：`articles/4712-7-步破解-Meta-广告-Andromeda-算法-teps.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-crack-the-meta-ads-andromeda-algorithm-in-7-steps/
+  归档：`articles/4723-7-步破解-Meta-广告-Andromeda-算法-teps.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-crack-the-meta-ads-andromeda-algorithm-in-7-steps/
 - 2026-12-30 · [如何打造爆款广告机器（服务 7 位数营收品牌）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-a-winning-ad-machine-for-7-figure-brands.html)（良辰美） — 增长案例库Maxed 归档付费投放 How to create a winning-ad machine (for 7-figure brands)  
-  归档：`articles/4714-如何打造爆款广告机器-服务-7-位数营收品牌-ands.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-a-winning-ad-machine-for-7-figure-brands/
+  归档：`articles/4725-如何打造爆款广告机器-服务-7-位数营收品牌-ands.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-a-winning-ad-machine-for-7-figure-brands/
 - 2026-12-30 · [如何制作真正卖出应用的 AI UGC 广告](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-ai-ugc-ads-that-actually-sell-your-app.html)（良辰美） — 增长案例库Maxed 归档付费投放产品增长与裂变 How to Create AI UGC Ads That Actually Sell Your App  
-  归档：`articles/4716-如何制作真正卖出应用的-AI-UGC-广告--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-ai-ugc-ads-that-actually-sell-your-app/
+  归档：`articles/4727-如何制作真正卖出应用的-AI-UGC-广告--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-ai-ugc-ads-that-actually-sell-your-app/
 - 2026-12-30 · [如何不碰广告就让你的应用获得 1 亿次观看](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-100-million-views-for-your-app-without-touching-ads.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 how to get 100 million views for your app without touching ads  
-  归档：`articles/4736-如何不碰广告就让你的应用获得-1-亿次观看--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-100-million-views-for-your-app-without-touching-ads/
+  归档：`articles/4747-如何不碰广告就让你的应用获得-1-亿次观看--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-100-million-views-for-your-app-without-touching-ads/
 - 2026-12-30 · [如何靠抢竞争对手流量月赚 10 万美元+](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-100k-m-stealing-your-competitors-traffic.html)（良辰美） — 增长案例库Maxed 归档SEO增长变现与定价 How to make $100k/m+ stealing your Competitors Traffic  
-  归档：`articles/4754-如何靠抢竞争对手流量月赚-10-万美元-ffic.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-100k-m-stealing-your-competitors-traffic/
+  归档：`articles/4765-如何靠抢竞争对手流量月赚-10-万美元-ffic.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-100k-m-stealing-your-competitors-traffic/
 - 2026-12-30 · [如何靠卖多肽再多赚几百万（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-a-few-more-million-dollars-selling-peptides-the-complete-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How to make a few more million dollars selling peptides (The Complete Guide)  
-  归档：`articles/4758-如何靠卖多肽再多赚几百万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-a-few-more-million-dollars-selling-peptides-the-complete-guide/
+  归档：`articles/4769-如何靠卖多肽再多赚几百万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-a-few-more-million-dollars-selling-peptides-the-complete-guide/
 - 2026-12-30 · [如何让广告相关性提升 10 倍](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-your-ads-10x-more-relevant.html)（良辰美） — 增长案例库Maxed 归档付费投放 How to make your ads 10x more relevant  
-  归档：`articles/4765-如何让广告相关性提升-10-倍-vant.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-ads-10x-more-relevant/
+  归档：`articles/4776-如何让广告相关性提升-10-倍-vant.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-ads-10x-more-relevant/
 - 2026-12-30 · [如何写出稳定超 45% 停留率的钩子（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-write-hooks-that-consistently-hit-above-45-hook-rate-full-guide.html)（良辰美） — 增长案例库Maxed 归档内容营销社媒与有机增长 how to write hooks that consistently hit above 45% hook rate (full guide)  
-  归档：`articles/4816-如何写出稳定超-45-停留率的钩子-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-write-hooks-that-consistently-hit-above-45-hook-rate-full-guide/
+  归档：`articles/4827-如何写出稳定超-45-停留率的钩子-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-write-hooks-that-consistently-hit-above-45-hook-rate-full-guide/
 - 2026-12-30 · [我们如何用 Meta 广告软文漏斗 90 天赚 5.5 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-generated-55k-in-90-days-with-a-meta-ads-advertorial-funnel.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 how we generated $55k in 90 days with a meta ads advertorial funnel  
-  归档：`articles/4819-我们如何用-Meta-广告软文漏斗-90-天赚-5-5-万美元-nnel.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generated-55k-in-90-days-with-a-meta-ads-advertorial-funnel/
+  归档：`articles/4830-我们如何用-Meta-广告软文漏斗-90-天赚-5-5-万美元-nnel.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-generated-55k-in-90-days-with-a-meta-ads-advertorial-funnel/
 - 2026-12-30 · [我们如何用 Fable 5 打造杀手级 Google Ads 漏斗](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-re-engineering-killer-google-ads-funnels-with-fable-5.html)（良辰美） — 增长案例库Maxed 归档付费投放 how we're engineering KILLER google ads funnels with fable 5  
-  归档：`articles/4823-我们如何用-Fable-5-打造杀手级-Google-Ads-漏斗-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-re-engineering-killer-google-ads-funnels-with-fable-5/
+  归档：`articles/4834-我们如何用-Fable-5-打造杀手级-Google-Ads-漏斗-le-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-re-engineering-killer-google-ads-funnels-with-fable-5/
 - 2026-12-30 · [我分析了 27 个从 0 到百万观看的 App：不花一分广告费的 3 套打法](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a.html)（良辰美） — 增长案例库社媒与有机增长 1800+ App 中所有破圈的都用 3 套打法之一：无脸账号矩阵、单一格式创作者军、创始人分发机器。  
-  归档：`articles/4832-我分析了-27-个从-0-到百万观看的-App-不花一分广告费的-3-套打法-ey-a.md` · 原文：https://liangchenmei.com/growth/cases/i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a/
+  归档：`articles/4843-我分析了-27-个从-0-到百万观看的-App-不花一分广告费的-3-套打法-ey-a.md` · 原文：https://liangchenmei.com/growth/cases/i-analyzed-27-apps-that-went-from-zero-to-millions-of-views-without-spending-a-dollar-on-ads-they-a/
 - 2026-12-30 · [Meta 广告投放系统解析（以及如何利用它）](https://kingdom7594.github.io/overseas-site-kb/article/s23-meta-s-ad-delivery-system-explained-and-how-to-exploit-it.html)（良辰美） — 增长案例库Maxed 归档付费投放 Meta's ad delivery system explained (and how to exploit it)  
-  归档：`articles/4922-Meta-广告投放系统解析-以及如何利用它-t-it.md` · 原文：https://liangchenmei.com/growth/maxed/meta-s-ad-delivery-system-explained-and-how-to-exploit-it/
+  归档：`articles/4933-Meta-广告投放系统解析-以及如何利用它-t-it.md` · 原文：https://liangchenmei.com/growth/maxed/meta-s-ad-delivery-system-explained-and-how-to-exploit-it/
 - 2026-12-30 · [用 GPT Images 2 + Claude 做原生广告（完整打法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-native-ads-with-gpt-images-2-claude-full-playbook.html)（良辰美） — 增长案例库Maxed 归档付费投放内容营销 Native ads with GPT Images 2 + Claude (Full Playbook)  
-  归档：`articles/4933-用-GPT-Images-2-Claude-做原生广告-完整打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/native-ads-with-gpt-images-2-claude-full-playbook/
+  归档：`articles/4944-用-GPT-Images-2-Claude-做原生广告-完整打法-book.md` · 原文：https://liangchenmei.com/growth/maxed/native-ads-with-gpt-images-2-claude-full-playbook/
 - 2026-12-30 · [即将消失的 1 亿美元 AI UGC 广告机会](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-100-000-000-ai-ugc-ad-opportunity-that-ll-disappear-soon.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 the $100,000,000 AI UGC ad opportunity (that'll disappear soon)  
-  归档：`articles/4988-即将消失的-1-亿美元-AI-UGC-广告机会-soon.md` · 原文：https://liangchenmei.com/growth/maxed/the-100-000-000-ai-ugc-ad-opportunity-that-ll-disappear-soon/
+  归档：`articles/4999-即将消失的-1-亿美元-AI-UGC-广告机会-soon.md` · 原文：https://liangchenmei.com/growth/maxed/the-100-000-000-ai-ugc-ad-opportunity-that-ll-disappear-soon/
 - 2026-12-30 · [爆款 Meta 广告漏斗的 48 条法则](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-48-laws-of-winning-meta-ads-funnels.html)（良辰美） — 增长案例库Maxed 归档付费投放 the 48 laws of winning meta ads funnels  
-  归档：`articles/4998-爆款-Meta-广告漏斗的-48-条法则-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-48-laws-of-winning-meta-ads-funnels/
+  归档：`articles/5009-爆款-Meta-广告漏斗的-48-条法则-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-48-laws-of-winning-meta-ads-funnels/
 - 2026-12-30 · [我们广告工厂里的 AI 不被允许自己写提示词](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ai-in-our-ad-factory-is-not-allowed-to-write-its-own-prompts.html)（良辰美） — 增长案例库Maxed 归档付费投放AI搜索优化 The AI in our ad factory is not allowed to write its own prompts  
-  归档：`articles/5005-我们广告工厂里的-AI-不被允许自己写提示词-mpts.md` · 原文：https://liangchenmei.com/growth/maxed/the-ai-in-our-ad-factory-is-not-allowed-to-write-its-own-prompts/
+  归档：`articles/5016-我们广告工厂里的-AI-不被允许自己写提示词-mpts.md` · 原文：https://liangchenmei.com/growth/maxed/the-ai-in-our-ad-factory-is-not-allowed-to-write-its-own-prompts/
 - 2026-12-30 · [2026 年最佳 Meta 广告账户结构](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-best-meta-ad-account-structure-in-2026.html)（良辰美） — 增长案例库Maxed 归档付费投放 The Best Meta Ad Account Structure in 2026  
-  归档：`articles/5012-2026-年最佳-Meta-广告账户结构-2026.md` · 原文：https://liangchenmei.com/growth/maxed/the-best-meta-ad-account-structure-in-2026/
+  归档：`articles/5023-2026-年最佳-Meta-广告账户结构-2026.md` · 原文：https://liangchenmei.com/growth/maxed/the-best-meta-ad-account-structure-in-2026/
 - 2026-12-30 · [爆款 Google Ads 漏斗背后的黑暗心理学](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-dark-psychology-behind-winning-google-ads-funnels.html)（良辰美） — 增长案例库Maxed 归档付费投放 the dark psychology behind winning google ads funnels  
-  归档：`articles/5021-爆款-Google-Ads-漏斗背后的黑暗心理学-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-dark-psychology-behind-winning-google-ads-funnels/
+  归档：`articles/5032-爆款-Google-Ads-漏斗背后的黑暗心理学-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-dark-psychology-behind-winning-google-ads-funnels/
 - 2026-12-30 · [AI Meta 广告素材完整蓝图（Fable 5 + Meta API + Higgsfield MCP）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-full-ai-meta-ads-creative-blueprint-fable-5-meta-api-higgsfield-mcp.html)（良辰美） — 增长案例库Maxed 归档付费投放AI搜索优化 the full AI meta ads creative blueprint (fable 5 + meta API + higgsfield MCP)  
-  归档：`articles/5026-AI-Meta-广告素材完整蓝图-Fable-5-Meta-API-Higgsf--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-ai-meta-ads-creative-blueprint-fable-5-meta-api-higgsfield-mcp/
+  归档：`articles/5037-AI-Meta-广告素材完整蓝图-Fable-5-Meta-API-Higgsf--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/the-full-ai-meta-ads-creative-blueprint-fable-5-meta-api-higgsfield-mcp/
 - 2026-12-30 · [以 21 倍 ROAS 闪电扩张 Google 广告的新方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-new-way-to-blitzscale-google-ads-at-21x-roas.html)（良辰美） — 增长案例库Maxed 归档付费投放 the new way to blitzscale google ads (at 21x ROAS)  
-  归档：`articles/5046-以-21-倍-ROAS-闪电扩张-Google-广告的新方法-roas.md` · 原文：https://liangchenmei.com/growth/maxed/the-new-way-to-blitzscale-google-ads-at-21x-roas/
+  归档：`articles/5057-以-21-倍-ROAS-闪电扩张-Google-广告的新方法-roas.md` · 原文：https://liangchenmei.com/growth/maxed/the-new-way-to-blitzscale-google-ads-at-21x-roas/
 - 2026-12-30 · [「不像广告的广告」背后的科学](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-science-behind-ads-that-don-t-look-like-ads.html)（良辰美） — 增长案例库Maxed 归档付费投放内容营销 The science behind ads that don't look like ads.  
-  归档：`articles/5059-不像广告的广告-背后的科学--ads.md` · 原文：https://liangchenmei.com/growth/maxed/the-science-behind-ads-that-don-t-look-like-ads/
+  归档：`articles/5070-不像广告的广告-背后的科学--ads.md` · 原文：https://liangchenmei.com/growth/maxed/the-science-behind-ads-that-don-t-look-like-ads/
 - 2026-12-30 · [这一个点子能让你的广告账户效果翻 10 倍](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-one-idea-will-10x-your-ad-account.html)（良辰美） — 增长案例库Maxed 归档付费投放 this one idea will 10x your ad account  
-  归档：`articles/5081-这一个点子能让你的广告账户效果翻-10-倍-ount.md` · 原文：https://liangchenmei.com/growth/maxed/this-one-idea-will-10x-your-ad-account/
+  归档：`articles/5092-这一个点子能让你的广告账户效果翻-10-倍-ount.md` · 原文：https://liangchenmei.com/growth/maxed/this-one-idea-will-10x-your-ad-account/
 - 2026-12-25 · [Web 出海之只搞 Adsense 也能出成就！](https://kingdom7594.github.io/overseas-site-kb/article/s13-977.html.html)（独元殇） — 个人在家，靠一台电脑也可以出海。 我一直是在搞 Web 出海。 然后我在本平台，隔三差五的就找一些相关的话题，聊上那么几段话，就像现在我在做的事一样。  
   归档：`articles/4321-Web-出海之只搞-Adsense-也能出成就-html.md` · 原文：https://www.ccgxk.com/codeother/977.html
 - 2026-11-15 · [做小游戏站，我想先算清广告这笔账](https://kingdom7594.github.io/overseas-site-kb/article/s10-game-site-ad-monetization.html)（Otoo） — 小游戏站的变现方式里，我最想先研究的是广告：让用户免费玩，通过广告获得收入。 AdSense、激励广告、游戏分发平台分成都有各自的用处，但真正动手前，我想先算清楚，流量怎样变成收入，增加广告又会让体验付出什么代价。  
@@ -3721,11 +3723,11 @@
 ## 支付与收款（76 篇）
 
 - 2026-12-30 · [Web 出海之 Waffo 收款迎来大升级！](https://kingdom7594.github.io/overseas-site-kb/article/s13-982.html.html)（独元殇） — 独元殇记录 Waffo Pancake 收款平台 12 月大升级：新增支付宝、微信、Google Pay、Apple Pay、日本 Paidy、韩国 KakaoPay、巴西 Pix 等本地支付，界面/币种切换与语言（13→20 种）升级，支持一键迁移 Stripe/Creem/Dodo/Lemon Squeezy 商品数据；并对比 Stripe 在税务合规、提现与 AIGC 审核上的差异（含作者推广链接，非中立评测）。  
-  归档：`articles/5137-Web-出海之-Waffo-收款迎来大升级-html.md` · 原文：https://www.ccgxk.com/codeother/982.html
+  归档：`articles/5148-Web-出海之-Waffo-收款迎来大升级-html.md` · 原文：https://www.ccgxk.com/codeother/982.html
 - 2026-12-30 · [3 封从「死」线索中印钞的营销邮件](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-marketing-emails-that-print-money-from-dead-leads.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 3 Marketing Emails That Print Money From "Dead" Leads  
-  归档：`articles/4400-3-封从-死-线索中印钞的营销邮件-eads.md` · 原文：https://liangchenmei.com/growth/maxed/3-marketing-emails-that-print-money-from-dead-leads/
+  归档：`articles/4411-3-封从-死-线索中印钞的营销邮件-eads.md` · 原文：https://liangchenmei.com/growth/maxed/3-marketing-emails-that-print-money-from-dead-leads/
 - 2026-12-30 · [Polymarket 从 A 到 Z：完整新手入门指南（2026）](https://kingdom7594.github.io/overseas-site-kb/article/s23-polymarket-from-a-to-z-the-complete-beginner-s-guide-2026.html)（良辰美） — 增长案例库Maxed 归档综合 Polymarket from A to Z: The Complete Beginner's Guide (2026)  
-  归档：`articles/4950-Polymarket-从-A-到-Z-完整新手入门指南-2026-2026.md` · 原文：https://liangchenmei.com/growth/maxed/polymarket-from-a-to-z-the-complete-beginner-s-guide-2026/
+  归档：`articles/4961-Polymarket-从-A-到-Z-完整新手入门指南-2026-2026.md` · 原文：https://liangchenmei.com/growth/maxed/polymarket-from-a-to-z-the-complete-beginner-s-guide-2026/
 - 2026-10-19 · [用 Wise 港卡注册 Stripe 收款：个人开户逐项填写笔记](https://kingdom7594.github.io/overseas-site-kb/article/s7-wise-hk-card-stripe-setup.html)（浅滩小虾米博客） — 我为新站开通 Stripe 收款时用的是 Wise 香港卡，整个流程可以按“商家类型、个人详情、身份验证、商家信息、产品类目、公开详情、对账单描述、提现账户、欺诈防护”九步完成。  
   归档：`articles/4096-用-Wise-港卡注册-Stripe-收款-个人开户逐项填写笔记-etup.md` · 原文：https://qianshuixia.org/blog/wise-hk-card-stripe-setup/
 - 2026-10-19 · [Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487509.html)（浅滩小虾米） — 昨天为我的新站开通了 Stripe 支付，以后新站优先使用 Stripe 收款。 至于 Waffo 等其他收款平台，我也会逐个加进来。  
@@ -3876,151 +3878,151 @@
 ## 产品与定价（462 篇）
 
 - 2026-12-30 · [The growth tactics that defined 2026](https://kingdom7594.github.io/overseas-site-kb/article/s17-the-growth-tactics-that-defined-2026.html)（Growth Unhinged） — Growth Unhinged 盘点定义 2026 年的 8 条增长战术：定位一致性（找 product-messaging fit 并处处统一说法）、AI 搜索中漏斗内容、让定价可被 AI 读取、围绕精准买家重构付费广告、把创作者与内部专家变成渠道、结合一方与三方数据、把关系之外的环节自动化、从每次发布与老客户中挖掘增量；并展望 2027 年（营销给 AI Agent、MCP/CLI 内收费、自驱 GTM 工作流等）。  
-  归档：`articles/5138-The-growth-tactics-that-defined-2026-2026.md` · 原文：https://www.growthunhinged.com/p/the-growth-tactics-that-defined-2026
+  归档：`articles/5149-The-growth-tactics-that-defined-2026-2026.md` · 原文：https://www.growthunhinged.com/p/the-growth-tactics-that-defined-2026
 - 2026-12-30 · [一个移动应用做到 10 万美元 MRR 和 2500 万个俯卧撑（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 $100k MRR and 25M Push-Ups with a mobile app (Complete Guide)  
-  归档：`articles/4383-一个移动应用做到-10-万美元-MRR-和-2500-万个俯卧撑-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide/
+  归档：`articles/4394-一个移动应用做到-10-万美元-MRR-和-2500-万个俯卧撑-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/100k-mrr-and-25m-push-ups-with-a-mobile-app-complete-guide/
 - 2026-12-30 · [10 亿美元复古套利：清算低多边形风格的获客成本](https://kingdom7594.github.io/overseas-site-kb/article/s23-1b-retro-arbitrage-liquidating-low-poly-cac.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 $1B Retro Arbitrage: Liquidating Low-Poly CAC  
-  归档：`articles/4394-10-亿美元复古套利-清算低多边形风格的获客成本--cac.md` · 原文：https://liangchenmei.com/growth/maxed/1b-retro-arbitrage-liquidating-low-poly-cac/
+  归档：`articles/4405-10-亿美元复古套利-清算低多边形风格的获客成本--cac.md` · 原文：https://liangchenmei.com/growth/maxed/1b-retro-arbitrage-liquidating-low-poly-cac/
 - 2026-12-30 · [Grok Bot 的 21 种打法：第一个月到底该做什么](https://kingdom7594.github.io/overseas-site-kb/article/s23-21-plays-for-grok-bot-what-to-actually-build-in-your-first-month.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 21 plays for Grok Bot: what to actually build in your first month  
-  归档：`articles/4397-Grok-Bot-的-21-种打法-第一个月到底该做什么-onth.md` · 原文：https://liangchenmei.com/growth/maxed/21-plays-for-grok-bot-what-to-actually-build-in-your-first-month/
+  归档：`articles/4408-Grok-Bot-的-21-种打法-第一个月到底该做什么-onth.md` · 原文：https://liangchenmei.com/growth/maxed/21-plays-for-grok-bot-what-to-actually-build-in-your-first-month/
 - 2026-12-30 · [每月 68 美元的 AI 工具，上个月卖 AI 渲染图给真实客户赚 6400](https://kingdom7594.github.io/overseas-site-kb/article/s23-68-month-in-ai-tools-6-400-last-month-selling-ai-renders-to-real-clients.html)（良辰美） — 增长案例库Maxed 归档变现与定价 $68/Month in AI Tools. $6,400 Last Month Selling AI Renders to Real Clients.  
-  归档：`articles/4421-每月-68-美元的-AI-工具-上个月卖-AI-渲染图给真实客户赚-6400-ents.md` · 原文：https://liangchenmei.com/growth/maxed/68-month-in-ai-tools-6-400-last-month-selling-ai-renders-to-real-clients/
+  归档：`articles/4432-每月-68-美元的-AI-工具-上个月卖-AI-渲染图给真实客户赚-6400-ents.md` · 原文：https://liangchenmei.com/growth/maxed/68-month-in-ai-tools-6-400-last-month-selling-ai-renders-to-real-clients/
 - 2026-12-30 · [全新应用 30 天获得 600 万观看（完整拆解）](https://kingdom7594.github.io/overseas-site-kb/article/s23-6m-views-in-30-days-for-a-brand-new-app-full-breakdown.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 6M views in 30 days for a brand new app (full breakdown)  
-  归档：`articles/4422-全新应用-30-天获得-600-万观看-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/6m-views-in-30-days-for-a-brand-new-app-full-breakdown/
+  归档：`articles/4433-全新应用-30-天获得-600-万观看-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/6m-views-in-30-days-for-a-brand-new-app-full-breakdown/
 - 2026-12-30 · [在第一个客户前杀死你 AI 初创公司的 9 个错误](https://kingdom7594.github.io/overseas-site-kb/article/s23-9-mistakes-that-kill-your-ai-startup-before-the-first-customer.html)（良辰美） — 增长案例库Maxed 归档独立开发综合 9 mistakes that kill your AI startup before the first customer  
-  归档：`articles/4430-在第一个客户前杀死你-AI-初创公司的-9-个错误-omer.md` · 原文：https://liangchenmei.com/growth/maxed/9-mistakes-that-kill-your-ai-startup-before-the-first-customer/
+  归档：`articles/4441-在第一个客户前杀死你-AI-初创公司的-9-个错误-omer.md` · 原文：https://liangchenmei.com/growth/maxed/9-mistakes-that-kill-your-ai-startup-before-the-first-customer/
 - 2026-12-30 · [Frevvo 增长拆解：346%流量增长背后的链接建设策略深度剖析](https://kingdom7594.github.io/overseas-site-kb/article/s23-Frevvo--346.html)（良辰美） — 增长案例库SEO增长 Frevvo 是一家成立于2007年的工作流自动化SaaS公司，通过与uSERP合作实施数字公关+高质量链接建设策略，实现了346%的有机流量增长，域名权重（DR）提升至63+，获得138个#1排名位置。  
-  归档：`articles/4434-Frevvo-增长拆解-346-流量增长背后的链接建设策略深度剖析--346.md` · 原文：https://liangchenmei.com/growth/cases/Frevvo%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90-346%25%E6%B5%81%E9%87%8F%E5%A2%9E%E9%95%BF%E9%93%BE%E6%8E%A5%E5%BB%BA%E8%AE%BE%E7%AD%96%E7%95%A5/
+  归档：`articles/4445-Frevvo-增长拆解-346-流量增长背后的链接建设策略深度剖析--346.md` · 原文：https://liangchenmei.com/growth/cases/Frevvo%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90-346%25%E6%B5%81%E9%87%8F%E5%A2%9E%E9%95%BF%E9%93%BE%E6%8E%A5%E5%BB%BA%E8%AE%BE%E7%AD%96%E7%95%A5/
 - 2026-12-30 · [Grammarly 增长拆解：写作相关长尾词覆盖策略如何撑起 $700M ARR](https://kingdom7594.github.io/overseas-site-kb/article/s23-Grammarly-SEO.html)（良辰美） — 增长案例库SEO增长 Grammarly 是全球最成功的写作辅助工具，通过程序化 SEO + 痛点内容策略实现每月 2700 万自然流量，覆盖 100 万个关键词。  
-  归档：`articles/4435-Grammarly-增长拆解-写作相关长尾词覆盖策略如何撑起-700M-ARR--SEO.md` · 原文：https://liangchenmei.com/growth/cases/Grammarly-SEO%E5%A2%9E%E9%95%BF%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
+  归档：`articles/4446-Grammarly-增长拆解-写作相关长尾词覆盖策略如何撑起-700M-ARR--SEO.md` · 原文：https://liangchenmei.com/growth/cases/Grammarly-SEO%E5%A2%9E%E9%95%BF%E7%AD%96%E7%95%A5%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [MODA AI 增长拆解：Product Hunt #2 背后的 AI 时尚摄影工具深度解析](https://kingdom7594.github.io/overseas-site-kb/article/s23-MODA_AI_.html)（良辰美） — 增长案例库产品增长与裂变 MODA AI 是一款专为 Shopify 电商设计的 AI 时尚摄影工具，能将简单的服装照片转化为 10 张多角度模特照片 + 10 秒产品视频。  
-  归档：`articles/4440-MODA-AI-增长拆解-Product-Hunt-2-背后的-AI-时尚摄影工-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/MODA_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
+  归档：`articles/4451-MODA-AI-增长拆解-Product-Hunt-2-背后的-AI-时尚摄影工-_AI_.md` · 原文：https://liangchenmei.com/growth/cases/MODA_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Midjourney 增长拆解：从 Discord 社区到 $500M ARR 的 AI 图像帝国](https://kingdom7594.github.io/overseas-site-kb/article/s23-Midjourney.html)（良辰美） — 结论：Midjourney 在传播和留存上领先 增长案例库产品增长与裂变 - 产品定位：面向创意工作者的 AI 图像生成平台，通过 Discord 社区驱动增长，强调艺术质量与用户体验  
-  归档：`articles/4441-Midjourney-增长拆解-从-Discord-社区到-500M-ARR-的-rney.md` · 原文：https://liangchenmei.com/growth/cases/Midjourney%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4452-Midjourney-增长拆解-从-Discord-社区到-500M-ARR-的-rney.md` · 原文：https://liangchenmei.com/growth/cases/Midjourney%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Notion 产品增长深度拆解：从濒死到 $110 亿估值的 SEO 与 PLG 增长密码](https://kingdom7594.github.io/overseas-site-kb/article/s23-Notion.html)（良辰美） — 结论： 主要卡点在 Activation（首次成功率） 增长案例库产品增长与裂变 Notion 是面向知识工作者的一体化协作平台，从 2015 年濒临倒闭到 2025 年突破 $6 亿 ARR、1 亿用户，核心增长引擎是「产品即增长…  
-  归档：`articles/4442-Notion-产品增长深度拆解-从濒死到-110-亿估值的-SEO-与-PLG--tion.md` · 原文：https://liangchenmei.com/growth/cases/Notion%E4%BA%A7%E5%93%81%E5%A2%9E%E9%95%BF%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
+  归档：`articles/4453-Notion-产品增长深度拆解-从濒死到-110-亿估值的-SEO-与-PLG--tion.md` · 原文：https://liangchenmei.com/growth/cases/Notion%E4%BA%A7%E5%93%81%E5%A2%9E%E9%95%BF%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [Peaka 增长拆解：B2B SaaS 的 Product Hunt 精准 ICP 触达策略](https://kingdom7594.github.io/overseas-site-kb/article/s23-Peaka-B2B-SaaS.html)（良辰美） — 增长案例库产品增长与裂变 Peaka 是一家从 B2C 无代码平台成功转型为 B2B 零 ETL 数据集成平台的初创公司，通过精准的 Product Hunt 发布策略、SaaStock 行业会议深耕、以及内容 SEO 驱动获客，在竞…  
-  归档：`articles/4443-Peaka-增长拆解-B2B-SaaS-的-Product-Hunt-精准-IC-SaaS.md` · 原文：https://liangchenmei.com/growth/cases/Peaka-B2B-SaaS%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
+  归档：`articles/4454-Peaka-增长拆解-B2B-SaaS-的-Product-Hunt-精准-IC-SaaS.md` · 原文：https://liangchenmei.com/growth/cases/Peaka-B2B-SaaS%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [Screaming Frog：SEO工具的SEO策略深度拆解](https://kingdom7594.github.io/overseas-site-kb/article/s23-Screaming_Frog_SEO.html)（良辰美） — 增长案例库SEO增长 Screaming Frog 是一款由英国SEO从业者开发的桌面端网站爬虫工具，自2010年发布以来，仅凭口碑传播和内容营销，在零融资的情况下实现了估计590万美元年收入。  
-  归档：`articles/4447-Screaming-Frog-SEO工具的SEO策略深度拆解-_SEO.md` · 原文：https://liangchenmei.com/growth/cases/Screaming_Frog_SEO%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
+  归档：`articles/4458-Screaming-Frog-SEO工具的SEO策略深度拆解-_SEO.md` · 原文：https://liangchenmei.com/growth/cases/Screaming_Frog_SEO%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [TinyPNG 深度增长拆解：工具类产品的 SEO 策略典范](https://kingdom7594.github.io/overseas-site-kb/article/s23-TinyPNG-SEO.html)（良辰美） — 增长案例库SEO增长 TLDR: TinyPNG 是一个成立于 2013 年的荷兰图片压缩工具，凭借单页工具站的极简产品形态，通过 SEO 驱动增长策略，实现年收入 $660K、月访问量 280 万的商业成功。  
-  归档：`articles/4450-TinyPNG-深度增长拆解-工具类产品的-SEO-策略典范--SEO.md` · 原文：https://liangchenmei.com/growth/cases/TinyPNG-SEO%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%A1%88%E4%BE%8B/
+  归档：`articles/4461-TinyPNG-深度增长拆解-工具类产品的-SEO-策略典范--SEO.md` · 原文：https://liangchenmei.com/growth/cases/TinyPNG-SEO%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%A1%88%E4%BE%8B/
 - 2026-12-30 · [Rashid Khasanov (Angel Match) 深度案例分析](https://kingdom7594.github.io/overseas-site-kb/article/s23-angelmatch.html)（良辰美） — 增长案例库产品增长与裂变 | 维度 | 详情 | |------|------| | 创始人 | Rashid Khasanov（联合创始人：Daria Ree） | | 主产品 | Angel Match - 投资人数据库平台 |…  
-  归档：`articles/4469-Rashid-Khasanov-Angel-Match-深度案例分析-atch.md` · 原文：https://liangchenmei.com/growth/cases/angelmatch/
+  归档：`articles/4480-Rashid-Khasanov-Angel-Match-深度案例分析-atch.md` · 原文：https://liangchenmei.com/growth/cases/angelmatch/
 - 2026-12-30 · [Apollo.io 深度增长案例拆解：数据+序列一体化增长的典范](https://kingdom7594.github.io/overseas-site-kb/article/s23-apollo.html)（良辰美） — 增长案例库冷邮件与获客 在B2B销售智能领域，Apollo.io的增长故事堪称SaaS行业的经典案例。  
-  归档：`articles/4471-Apollo-io-深度增长案例拆解-数据-序列一体化增长的典范-ollo.md` · 原文：https://liangchenmei.com/growth/cases/apollo/
+  归档：`articles/4482-Apollo-io-深度增长案例拆解-数据-序列一体化增长的典范-ollo.md` · 原文：https://liangchenmei.com/growth/cases/apollo/
 - 2026-12-30 · [Jon Yongfook与Bannerbear：独立开发者如何用透明策略打造百万美元SaaS](https://kingdom7594.github.io/overseas-site-kb/article/s23-bannerbear.html)（良辰美） — 增长案例库产品增长与裂变 在SaaS创业的世界里，Jon Yongfook的故事是一个独特的存在。  
-  归档：`articles/4473-Jon-Yongfook与Bannerbear-独立开发者如何用透明策略打造百万-bear.md` · 原文：https://liangchenmei.com/growth/cases/bannerbear/
+  归档：`articles/4484-Jon-Yongfook与Bannerbear-独立开发者如何用透明策略打造百万-bear.md` · 原文：https://liangchenmei.com/growth/cases/bannerbear/
 - 2026-12-30 · [Centori SEO 深度分析报告：从 SaaS 失败到 $14K+ MRR 服务化转型的增长故事](https://kingdom7594.github.io/overseas-site-kb/article/s23-centori-seo.html)（良辰美） — 增长案例库SEO增长 在竞争激烈的 SEO 工具市场中，Centori 的故事是一个关于"倾听客户声音"的经典案例。  
-  归档：`articles/4481-Centori-SEO-深度分析报告-从-SaaS-失败到-14K-MRR-服务--seo.md` · 原文：https://liangchenmei.com/growth/cases/centori-seo/
+  归档：`articles/4492-Centori-SEO-深度分析报告-从-SaaS-失败到-14K-MRR-服务--seo.md` · 原文：https://liangchenmei.com/growth/cases/centori-seo/
 - 2026-12-30 · [Claude 做研究、Grok 做漏斗：月入 2.2 万美元的信息产品工厂](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-for-research-grok-for-funnels-22k-m-info-beast.html)（良辰美） — 增长案例库内容营销 用 Claude 做深度研究造独家 IP、用 Grok 做转化漏斗，双 AI 分工把课程月入做到 2.2 万美元。  
-  归档：`articles/4493-Claude-做研究-Grok-做漏斗-月入-2-2-万美元的信息产品工厂-east.md` · 原文：https://liangchenmei.com/growth/cases/claude-for-research-grok-for-funnels-22k-m-info-beast/
+  归档：`articles/4504-Claude-做研究-Grok-做漏斗-月入-2-2-万美元的信息产品工厂-east.md` · 原文：https://liangchenmei.com/growth/cases/claude-for-research-grok-for-funnels-22k-m-info-beast/
 - 2026-12-30 · [Dropbox 病毒式增长深度案例研究：15个月3900%增长的完整解析](https://kingdom7594.github.io/overseas-site-kb/article/s23-dropbox.html)（良辰美） — 增长案例库产品增长与裂变 2007年，MIT学生Drew Houston在波士顿前往纽约的巴士上，因为忘带USB闪存盘而无法工作，这个痛点促使他萌生了创建云端文件同步服务的想法。  
-  归档：`articles/4510-Dropbox-病毒式增长深度案例研究-15个月3900-增长的完整解析-pbox.md` · 原文：https://liangchenmei.com/growth/cases/dropbox/
+  归档：`articles/4521-Dropbox-病毒式增长深度案例研究-15个月3900-增长的完整解析-pbox.md` · 原文：https://liangchenmei.com/growth/cases/dropbox/
 - 2026-12-30 · [炒掉你的视频剪辑师](https://kingdom7594.github.io/overseas-site-kb/article/s23-fire-your-video-editor.html)（良辰美） — 增长案例库Maxed 归档AI自动化内容营销 Fire your video editor.  
-  归档：`articles/4525-炒掉你的视频剪辑师-itor.md` · 原文：https://liangchenmei.com/growth/maxed/fire-your-video-editor/
+  归档：`articles/4536-炒掉你的视频剪辑师-itor.md` · 原文：https://liangchenmei.com/growth/maxed/fire-your-video-editor/
 - 2026-12-30 · [用一个我不会写代码的产品 30 天从 0 到 3.8 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-from-0-to-38k-in-30-days-with-a-product-i-could-not-code.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 from $0 to $38K in 30 days with a product I could not code  
-  归档：`articles/4535-用一个我不会写代码的产品-30-天从-0-到-3-8-万美元-code.md` · 原文：https://liangchenmei.com/growth/maxed/from-0-to-38k-in-30-days-with-a-product-i-could-not-code/
+  归档：`articles/4546-用一个我不会写代码的产品-30-天从-0-到-3-8-万美元-code.md` · 原文：https://liangchenmei.com/growth/maxed/from-0-to-38k-in-30-days-with-a-product-i-could-not-code/
 - 2026-12-30 · [给我 7 分钟，教你如何创建一家 6 位数营收的营销公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-give-me-7-minutes-and-i-ll-show-u-how-to-create-a-6-figure-marketing-agency.html)（良辰美） — 增长案例库Maxed 归档付费投放 give me 7 minutes and i'll show u how to create a 6 figure marketing agency  
-  归档：`articles/4548-给我-7-分钟-教你如何创建一家-6-位数营收的营销公司-ency.md` · 原文：https://liangchenmei.com/growth/maxed/give-me-7-minutes-and-i-ll-show-u-how-to-create-a-6-figure-marketing-agency/
+  归档：`articles/4559-给我-7-分钟-教你如何创建一家-6-位数营收的营销公司-ency.md` · 原文：https://liangchenmei.com/growth/maxed/give-me-7-minutes-and-i-ll-show-u-how-to-create-a-6-figure-marketing-agency/
 - 2026-12-30 · [教育类 App 如何靠自然 UGC 增加数百万用户](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-edtech-apps-are-adding-millions-of-users-with-organic-ugc.html)（良辰美） — 增长案例库社媒与有机增长 学生痛点极易可视化，让产品成为内容解决方案而非广告，用 7 种病毒格式放大已验证格式获取用户。  
-  归档：`articles/4579-教育类-App-如何靠自然-UGC-增加数百万用户--ugc.md` · 原文：https://liangchenmei.com/growth/cases/how-edtech-apps-are-adding-millions-of-users-with-organic-ugc/
+  归档：`articles/4590-教育类-App-如何靠自然-UGC-增加数百万用户--ugc.md` · 原文：https://liangchenmei.com/growth/cases/how-edtech-apps-are-adding-millions-of-users-with-organic-ugc/
 - 2026-12-30 · [我如何 0 营销预算 3 周获得 2.1 万+用户](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-got-21k-users-in-3-weeks-with-0-spent-on-marketing.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变社媒与有机增长 How I Got 21k+ Users in 3 Weeks with $0 Spent on Marketing  
-  归档：`articles/4604-我如何-0-营销预算-3-周获得-2-1-万-用户-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-21k-users-in-3-weeks-with-0-spent-on-marketing/
+  归档：`articles/4615-我如何-0-营销预算-3-周获得-2-1-万-用户-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-21k-users-in-3-weeks-with-0-spent-on-marketing/
 - 2026-12-30 · [我如何靠付费广告把两个应用做到年入 24 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-scaled-two-apps-to-240-000-yr-with-paid-ads-2.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 How I scaled two apps to $240,000/yr with paid ads  
-  归档：`articles/4613-我如何靠付费广告把两个应用做到年入-24-万-ds-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-scaled-two-apps-to-240-000-yr-with-paid-ads/
+  归档：`articles/4624-我如何靠付费广告把两个应用做到年入-24-万-ds-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-scaled-two-apps-to-240-000-yr-with-paid-ads/
 - 2026-12-30 · [如何在 X 上做病毒式发布](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-do-a-viral-launch-on-x.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 How to do a viral launch on X  
-  归档：`articles/4724-如何在-X-上做病毒式发布-on-x.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-do-a-viral-launch-on-x/
+  归档：`articles/4735-如何在-X-上做病毒式发布-on-x.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-do-a-viral-launch-on-x/
 - 2026-12-30 · [如何用 Claude 逆向拆解任何月入 10 万到 100 万电商店的策略](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-exploit-claude-to-reverse-engineer-any-100k-1m-mo-ecom-store-s-strategy.html)（良辰美） — 增长案例库Maxed 归档变现与定价数据与实验 How to exploit Claude to reverse engineer any $100K-$1M/mo ecom store's strategy  
-  归档：`articles/4730-如何用-Claude-逆向拆解任何月入-10-万到-100-万电商店的策略-tegy.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-exploit-claude-to-reverse-engineer-any-100k-1m-mo-ecom-store-s-strategy/
+  归档：`articles/4741-如何用-Claude-逆向拆解任何月入-10-万到-100-万电商店的策略-tegy.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-exploit-claude-to-reverse-engineer-any-100k-1m-mo-ecom-store-s-strategy/
 - 2026-12-30 · [如何让你的产品发布登上 X 热搜（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-your-launch-trending-on-x-full-guide.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长 How To Get Your Launch Trending On X (Full Guide)  
-  归档：`articles/4744-如何让你的产品发布登上-X-热搜-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-launch-trending-on-x-full-guide/
+  归档：`articles/4755-如何让你的产品发布登上-X-热搜-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-launch-trending-on-x-full-guide/
 - 2026-12-30 · [如何在 42 天内从 0 做到月入 5 万（我做到过 4 次）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How to go from 0-50k/month in 42 days (I did this 4 times)  
-  归档：`articles/4748-如何在-42-天内从-0-做到月入-5-万-我做到过-4-次-es-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times/
+  归档：`articles/4759-如何在-42-天内从-0-做到月入-5-万-我做到过-4-次-es-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times/
 - 2026-12-30 · [42 天内从 0 做到月入 5 万美元：Shipper 做 App 全流程](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times.html)（良辰美） — 增长案例库付费投放 用 Shipper 无代码做 App、靠匹配创作者与数据漏斗优化，42 天冲到月入 5 万美元的完整打法。  
-  归档：`articles/4749-42-天内从-0-做到月入-5-万美元-Shipper-做-App-全流程-imes.md` · 原文：https://liangchenmei.com/growth/cases/how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times/
+  归档：`articles/4760-42-天内从-0-做到月入-5-万美元-Shipper-做-App-全流程-imes.md` · 原文：https://liangchenmei.com/growth/cases/how-to-go-from-0-50k-month-in-42-days-i-did-this-4-times/
 - 2026-12-30 · [如何利用自恋促成 1 万美元以上的大单](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-leverage-narcisism-to-close-10k-deals.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客综合 how to leverage narcisism to close $10k+ deals  
-  归档：`articles/4753-如何利用自恋促成-1-万美元以上的大单-eals.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-leverage-narcisism-to-close-10k-deals/
+  归档：`articles/4764-如何利用自恋促成-1-万美元以上的大单-eals.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-leverage-narcisism-to-close-10k-deals/
 - 2026-12-30 · [每周制作 500 多个低成本真人 UGC 视频（分步教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-500-low-cost-human-ugc-videos-weekly-step-by-step.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长付费投放 How to Make 500+ LOW-COST Human UGC Videos Weekly (Step-by-Step)  
-  归档：`articles/4756-每周制作-500-多个低成本真人-UGC-视频-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-500-low-cost-human-ugc-videos-weekly-step-by-step/
+  归档：`articles/4767-每周制作-500-多个低成本真人-UGC-视频-分步教程-step.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-500-low-cost-human-ugc-videos-weekly-step-by-step/
 - 2026-12-30 · [如何做一个非常成功的移动应用（45 天从 0 到 3000 美元）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-a-highly-successful-mobile-app-0-to-3k-in-45-days.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 How to Make a Highly Successful Mobile App ($0 to $3k in 45 days)  
-  归档：`articles/4759-如何做一个非常成功的移动应用-45-天从-0-到-3000-美元-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-a-highly-successful-mobile-app-0-to-3k-in-45-days/
+  归档：`articles/4770-如何做一个非常成功的移动应用-45-天从-0-到-3000-美元-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-a-highly-successful-mobile-app-0-to-3k-in-45-days/
 - 2026-12-30 · [为应用制作高转化 App Store 截图的 7 条原则](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-high-converting-app-store-screenshots-for-your-app-7-principles.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变付费投放 How To Make High-Converting App Store Screenshots For Your App (7 Principles)  
-  归档：`articles/4761-为应用制作高转化-App-Store-截图的-7-条原则-ples.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-high-converting-app-store-screenshots-for-your-app-7-principles/
+  归档：`articles/4772-为应用制作高转化-App-Store-截图的-7-条原则-ples.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-high-converting-app-store-screenshots-for-your-app-7-principles/
 - 2026-12-30 · [让应用观感好 10 倍（照抄这些速查表）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-your-app-look-feel-10x-better-copy-these-cheatsheet.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How to Make Your App Look & Feel 10x Better (Copy these Cheatsheet)  
-  归档：`articles/4767-让应用观感好-10-倍-照抄这些速查表-heet.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-app-look-feel-10x-better-copy-these-cheatsheet/
+  归档：`articles/4778-让应用观感好-10-倍-照抄这些速查表-heet.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-app-look-feel-10x-better-copy-these-cheatsheet/
 - 2026-12-30 · [让新手引导好 10 倍的 7 个实用技巧](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-your-onboarding-10x-better-7-practical-tips.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How to make your Onboarding 10x better (7 Practical Tips)  
-  归档：`articles/4769-让新手引导好-10-倍的-7-个实用技巧-tips.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-onboarding-10x-better-7-practical-tips/
+  归档：`articles/4780-让新手引导好-10-倍的-7-个实用技巧-tips.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-onboarding-10x-better-7-practical-tips/
 - 2026-12-30 · [如何一次性做出高转化率的应用引导流程](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-one-shot-a-high-cvr-onboarding-for-your-app.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变数据与实验 HOW TO ONE-SHOT A HIGH CVR ONBOARDING FOR YOUR APP  
-  归档：`articles/4774-如何一次性做出高转化率的应用引导流程--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-one-shot-a-high-cvr-onboarding-for-your-app/
+  归档：`articles/4785-如何一次性做出高转化率的应用引导流程--app.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-one-shot-a-high-cvr-onboarding-for-your-app/
 - 2026-12-30 · [如何把注意力转化为不流失的消费应用客户](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-attention-into-consumer-app-customers-who-don-t-churn-2.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How to turn attention into consumer-app customers who don’t churn  
-  归档：`articles/4802-如何把注意力转化为不流失的消费应用客户-rn-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-attention-into-consumer-app-customers-who-don-t-churn/
+  归档：`articles/4813-如何把注意力转化为不流失的消费应用客户-rn-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-attention-into-consumer-app-customers-who-don-t-churn/
 - 2026-12-30 · [如何把注意力变成不流失的消费类 App 用户](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-attention-into-consumer-app-customers-who-don-t-churn.html)（良辰美） — 增长案例库产品增长与裂变 消费 App 增长是 8 层栈：造需求→抓意图→承诺一致→魔法时刻→接入模型→结算→留存→反馈环，坏一层全崩。  
-  归档：`articles/4803-如何把注意力变成不流失的消费类-App-用户-hurn.md` · 原文：https://liangchenmei.com/growth/cases/how-to-turn-attention-into-consumer-app-customers-who-don-t-churn/
+  归档：`articles/4814-如何把注意力变成不流失的消费类-App-用户-hurn.md` · 原文：https://liangchenmei.com/growth/cases/how-to-turn-attention-into-consumer-app-customers-who-don-t-churn/
 - 2026-12-30 · [我们如何让男士补剂品牌 3 个月从日销 1 万美元做到 2.7 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-took-a-men-s-supplement-brand-from-10k-days-to-27k-days-in-3-months.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 How we took a men's supplement brand from $10k days to $27k days in 3 months  
-  归档：`articles/4827-我们如何让男士补剂品牌-3-个月从日销-1-万美元做到-2-7-万美元-nths.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-took-a-men-s-supplement-brand-from-10k-days-to-27k-days-in-3-months/
+  归档：`articles/4838-我们如何让男士补剂品牌-3-个月从日销-1-万美元做到-2-7-万美元-nths.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-took-a-men-s-supplement-brand-from-10k-days-to-27k-days-in-3-months/
 - 2026-12-30 · [我花了 6 个月研究业内最顶尖的营销人](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-spent-6-months-studying-the-best-marketers-in-the-game.html)（良辰美） — 增长案例库Maxed 归档综合 i spent 6 months studying the best marketers in the game  
-  归档：`articles/4858-我花了-6-个月研究业内最顶尖的营销人-game.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-6-months-studying-the-best-marketers-in-the-game/
+  归档：`articles/4869-我花了-6-个月研究业内最顶尖的营销人-game.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-6-months-studying-the-best-marketers-in-the-game/
 - 2026-12-30 · [我研究了 200 多个应用引导流程，这是我的心得](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-studied-more-than-200-app-onboardings-flows-here-s-what-i-learned.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 I studied more than 200 app onboardings flows. Here's what I learned  
-  归档：`articles/4865-我研究了-200-多个应用引导流程-这是我的心得-rned.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-more-than-200-app-onboardings-flows-here-s-what-i-learned/
+  归档：`articles/4876-我研究了-200-多个应用引导流程-这是我的心得-rned.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-more-than-200-app-onboardings-flows-here-s-what-i-learned/
 - 2026-12-30 · [Carrd：把功能做窄，零营销做到 $2M ARR](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-carrd.html)（良辰美） — 增长案例库产品增长与裂变 刻意只做单页网站、拒绝堆功能、几乎不做营销，靠口碑与长尾 SEO做到 200 万美元 ARR。  
-  归档：`articles/4882-Carrd-把功能做窄-零营销做到-2M-ARR-arrd.md` · 原文：https://liangchenmei.com/growth/cases/ih-carrd/
+  归档：`articles/4893-Carrd-把功能做窄-零营销做到-2M-ARR-arrd.md` · 原文：https://liangchenmei.com/growth/cases/ih-carrd/
 - 2026-12-30 · [Podia：创作者一站式平台，第三方便宜做利润](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-podia.html)（良辰美） — 增长案例库产品增长与裂变 课程 + 数字产品 + 邮件营销一个平台搞定，免费试用 + 细分定位，长期盈利。  
-  归档：`articles/4893-Podia-创作者一站式平台-第三方便宜做利润-odia.md` · 原文：https://liangchenmei.com/growth/cases/ih-podia/
+  归档：`articles/4904-Podia-创作者一站式平台-第三方便宜做利润-odia.md` · 原文：https://liangchenmei.com/growth/cases/ih-podia/
 - 2026-12-30 · [Intercom "Powered By" 增长策略深度分析：Messenger Widget 如何实现病毒式传播](https://kingdom7594.github.io/overseas-site-kb/article/s23-intercom.html)（良辰美） — 结论：Intercom 增长策略的核心启示 增长案例库内容营销 在 SaaS 行业的增长史上，Intercom 的故事堪称教科书级别的案例。  
-  归档：`articles/4903-Intercom-Powered-By-增长策略深度分析-Messenger-W-rcom.md` · 原文：https://liangchenmei.com/growth/cases/intercom/
+  归档：`articles/4914-Intercom-Powered-By-增长策略深度分析-Messenger-W-rcom.md` · 原文：https://liangchenmei.com/growth/cases/intercom/
 - 2026-12-30 · [iOS 应用：懒人极致玩家的 1 万美元 MRR 指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-ios-apps-the-lazymaxxers-guide-to-10k-mrr.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 iOS Apps: The Lazymaxxers Guide to $10K MRR  
-  归档：`articles/4904-iOS-应用-懒人极致玩家的-1-万美元-MRR-指南--mrr.md` · 原文：https://liangchenmei.com/growth/maxed/ios-apps-the-lazymaxxers-guide-to-10k-mrr/
+  归档：`articles/4915-iOS-应用-懒人极致玩家的-1-万美元-MRR-指南--mrr.md` · 原文：https://liangchenmei.com/growth/maxed/ios-apps-the-lazymaxxers-guide-to-10k-mrr/
 - 2026-12-30 · [Lemlist 深度案例拆解：冷邮件工具如何用冷邮件策略实现 0 到 4000 万美元 ARR 的增长奇迹](https://kingdom7594.github.io/overseas-site-kb/article/s23-lemlist.html)（良辰美） — 结论：不接受，保持独立。 增长案例库冷邮件与获客 在 SaaS 行业，"自己吃自己的狗粮"（Eating Your Own Dog Food）是检验产品价值的终极标准。  
-  归档：`articles/4907-Lemlist-深度案例拆解-冷邮件工具如何用冷邮件策略实现-0-到-4000--list.md` · 原文：https://liangchenmei.com/growth/cases/lemlist/
+  归档：`articles/4918-Lemlist-深度案例拆解-冷邮件工具如何用冷邮件策略实现-0-到-4000--list.md` · 原文：https://liangchenmei.com/growth/cases/lemlist/
 - 2026-12-30 · [6 周内用 Grok Bot 赚钱（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-make-money-with-grok-bot-in-6-weeks-full-guide-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 make money with grok bot in 6 weeks (FULL GUIDE)  
-  归档：`articles/4913-6-周内用-Grok-Bot-赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/make-money-with-grok-bot-in-6-weeks-full-guide/
+  归档：`articles/4924-6-周内用-Grok-Bot-赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/make-money-with-grok-bot-in-6-weeks-full-guide/
 - 2026-12-30 · [一氧化氮会让你衰老更快并钙化松果体](https://kingdom7594.github.io/overseas-site-kb/article/s23-nitric-oxide-ages-you-faster-and-calcifies-your-pineal-gland.html)（良辰美） — 增长案例库Maxed 归档综合 Nitric oxide ages you faster and calcifies your pineal gland.  
-  归档：`articles/4934-一氧化氮会让你衰老更快并钙化松果体-land.md` · 原文：https://liangchenmei.com/growth/maxed/nitric-oxide-ages-you-faster-and-calcifies-your-pineal-gland/
+  归档：`articles/4945-一氧化氮会让你衰老更快并钙化松果体-land.md` · 原文：https://liangchenmei.com/growth/maxed/nitric-oxide-ages-you-faster-and-calcifies-your-pineal-gland/
 - 2026-12-30 · [一家 Shopify 店把 Claude 当运营而非写手，月入 91340](https://kingdom7594.github.io/overseas-site-kb/article/s23-one-shopify-store-hit-91-340-month-by-using-claude-as-the-operator-not-the-writer.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 One Shopify store hit $91,340/month by using Claude as the operator, not the writer.  
-  归档：`articles/4943-一家-Shopify-店把-Claude-当运营而非写手-月入-91340-iter.md` · 原文：https://liangchenmei.com/growth/maxed/one-shopify-store-hit-91-340-month-by-using-claude-as-the-operator-not-the-writer/
+  归档：`articles/4954-一家-Shopify-店把-Claude-当运营而非写手-月入-91340-iter.md` · 原文：https://liangchenmei.com/growth/maxed/one-shopify-store-hit-91-340-month-by-using-claude-as-the-operator-not-the-writer/
 - 2026-12-30 · [优化付费广告：花一分钱之前先 0 成本测试创意](https://kingdom7594.github.io/overseas-site-kb/article/s23-optimaxxing-paid-ads-test-your-creative-for-0-before-you-spend-a-dollar.html)（良辰美） — 增长案例库Maxed 归档付费投放数据与实验 Optimaxxing Paid Ads: Test Your Creative for $0 Before You Spend a Dollar  
-  归档：`articles/4946-优化付费广告-花一分钱之前先-0-成本测试创意-llar.md` · 原文：https://liangchenmei.com/growth/maxed/optimaxxing-paid-ads-test-your-creative-for-0-before-you-spend-a-dollar/
+  归档：`articles/4957-优化付费广告-花一分钱之前先-0-成本测试创意-llar.md` · 原文：https://liangchenmei.com/growth/maxed/optimaxxing-paid-ads-test-your-creative-for-0-before-you-spend-a-dollar/
 - 2026-12-30 · [Pointerpro（指向式互动评估工具）增长拆解](https://kingdom7594.github.io/overseas-site-kb/article/s23-pointerpro.html)（良辰美） — 增长案例库产品增长与裂变 TLDR：Pointerpro（原 SurveyAnyplace）是一款面向咨询顾问与营销团队的互动评估/测验+自动化报告工具。  
-  归档：`articles/4949-Pointerpro-指向式互动评估工具-增长拆解-rpro.md` · 原文：https://liangchenmei.com/growth/cases/pointerpro/
+  归档：`articles/4960-Pointerpro-指向式互动评估工具-增长拆解-rpro.md` · 原文：https://liangchenmei.com/growth/cases/pointerpro/
 - 2026-12-30 · [RefineBase深度案例拆解：从零到$15K MRR的AI图像编辑服务化之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-refinebase.html)（良辰美） — 增长案例库独立开发 在SaaS创业者普遍追求"下一个独角兽"的时代，RefineBase的创始人选择了一条看似传统却极具智慧的道路——产品化服务（Productized Service）。  
-  归档：`articles/4958-RefineBase深度案例拆解-从零到-15K-MRR的AI图像编辑服务化之路-base.md` · 原文：https://liangchenmei.com/growth/cases/refinebase/
+  归档：`articles/4969-RefineBase深度案例拆解-从零到-15K-MRR的AI图像编辑服务化之路-base.md` · 原文：https://liangchenmei.com/growth/cases/refinebase/
 - 2026-12-30 · [Regpack 深度案例拆解：Fulbright学者如何将博士研究变成年营收$10M的注册管理SaaS帝国](https://kingdom7594.github.io/overseas-site-kb/article/s23-regpack.html)（良辰美） — 增长案例库产品增长与裂变 在SaaS创业的世界里，有一类创业者特别引人注目——他们来自学术界，带着深厚的理论研究背景，却成功地将抽象的学术成果转化为商业价值。  
-  归档：`articles/4959-Regpack-深度案例拆解-Fulbright学者如何将博士研究变成年营收-1-pack.md` · 原文：https://liangchenmei.com/growth/cases/regpack/
+  归档：`articles/4970-Regpack-深度案例拆解-Fulbright学者如何将博士研究变成年营收-1-pack.md` · 原文：https://liangchenmei.com/growth/cases/regpack/
 - 2026-12-30 · [服务即新软件（6 个月后）：AI 原生服务公司的问责制护城河](https://kingdom7594.github.io/overseas-site-kb/article/s23-services-the-new-software-6-months-later.html)（良辰美） — 增长案例库变现与定价 AI 原生服务公司赢在问责：专家拥有结果、AI 吸收判断力，服务卖出软件 10 倍价，专家劳动力不再随收入线性扩张。  
-  归档：`articles/4964-服务即新软件-6-个月后-AI-原生服务公司的问责制护城河-ater.md` · 原文：https://liangchenmei.com/growth/cases/services-the-new-software-6-months-later/
+  归档：`articles/4975-服务即新软件-6-个月后-AI-原生服务公司的问责制护城河-ater.md` · 原文：https://liangchenmei.com/growth/cases/services-the-new-software-6-months-later/
 - 2026-12-30 · [Setter AI 深度分析报告：从绝望到 $10K MRR 的 B2B 销售自动化传奇](https://kingdom7594.github.io/overseas-site-kb/article/s23-setter-ai.html)（良辰美） — 增长案例库产品增长与裂变 在当今竞争激烈的 SaaS 市场中，Setter AI 的成功故事堪称独立开发者（Indie Hacker）创业的典范。  
-  归档：`articles/4965-Setter-AI-深度分析报告-从绝望到-10K-MRR-的-B2B-销售自动-r-ai.md` · 原文：https://liangchenmei.com/growth/cases/setter-ai/
+  归档：`articles/4976-Setter-AI-深度分析报告-从绝望到-10K-MRR-的-B2B-销售自动-r-ai.md` · 原文：https://liangchenmei.com/growth/cases/setter-ai/
 - 2026-12-30 · [Taplio & Tweet Hunter 深度案例拆解：从0到350万美元ARR的创始人品牌增长之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-taplio-tweethunter.html)（良辰美） — 增长案例库个人品牌 在SaaS创业的世界里，很少有故事能像Taplio和Tweet Hunter这样令人振奋。  
-  归档：`articles/4982-Taplio-Tweet-Hunter-深度案例拆解-从0到350万美元ARR的-nter.md` · 原文：https://liangchenmei.com/growth/cases/taplio-tweethunter/
+  归档：`articles/4993-Taplio-Tweet-Hunter-深度案例拆解-从0到350万美元ARR的-nter.md` · 原文：https://liangchenmei.com/growth/cases/taplio-tweethunter/
 - 2026-12-30 · [科技 UGC：1 个创作者做到 10 万美元 MRR](https://kingdom7594.github.io/overseas-site-kb/article/s23-tech-ugc-1-creator-100k-mrr.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 Tech UGC: 1 Creator → $100K MRR  
-  归档：`articles/4983-科技-UGC-1-个创作者做到-10-万美元-MRR--mrr.md` · 原文：https://liangchenmei.com/growth/maxed/tech-ugc-1-creator-100k-mrr/
+  归档：`articles/4994-科技-UGC-1-个创作者做到-10-万美元-MRR--mrr.md` · 原文：https://liangchenmei.com/growth/maxed/tech-ugc-1-creator-100k-mrr/
 - 2026-12-30 · [迟迟不切换到 Kimi 的 100 万美元代价](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-1-000-000-cost-of-waiting-to-switch-to-kimi.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化变现与定价 The $1,000,000 Cost Of Waiting To Switch To Kimi  
-  归档：`articles/4984-迟迟不切换到-Kimi-的-100-万美元代价-kimi.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-000-cost-of-waiting-to-switch-to-kimi/
+  归档：`articles/4995-迟迟不切换到-Kimi-的-100-万美元代价-kimi.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-000-cost-of-waiting-to-switch-to-kimi/
 - 2026-12-30 · [硬付费墙应用的新手引导神级指南（月经常收入 30 万美元）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-goated-onboarding-guide-for-hard-paywall-300k-mrr-app.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 the goated onboarding guide for hard paywall. $300k MRR app  
-  归档：`articles/5030-硬付费墙应用的新手引导神级指南-月经常收入-30-万美元--app.md` · 原文：https://liangchenmei.com/growth/maxed/the-goated-onboarding-guide-for-hard-paywall-300k-mrr-app/
+  归档：`articles/5041-硬付费墙应用的新手引导神级指南-月经常收入-30-万美元--app.md` · 原文：https://liangchenmei.com/growth/maxed/the-goated-onboarding-guide-for-hard-paywall-300k-mrr-app/
 - 2026-12-30 · [用移动应用轻松月入 1 万的懒人法（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价独立开发 The Lazy Way to Make $10K+/Month With Mobile Apps (The Complete Guide)  
-  归档：`articles/5037-用移动应用轻松月入-1-万的懒人法-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide/
+  归档：`articles/5048-用移动应用轻松月入-1-万的懒人法-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide/
 - 2026-12-30 · [能印钞的付费墙结构（及其背后的定价心理学）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-paywall-structure-that-prints-and-the-pricing-psychology-behind-it.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 The Paywall Structure That Prints $$$ (And the Pricing Psychology Behind It)  
-  归档：`articles/5048-能印钞的付费墙结构-及其背后的定价心理学-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/the-paywall-structure-that-prints-and-the-pricing-psychology-behind-it/
+  归档：`articles/5059-能印钞的付费墙结构-及其背后的定价心理学-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/the-paywall-structure-that-prints-and-the-pricing-psychology-behind-it/
 - 2026-12-30 · [PS1 套利：用低多边形风格武器化转化](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ps1-arbitrage-weaponizing-low-poly-for-conversions.html)（良辰美） — 增长案例库Maxed 归档付费投放 The PS1 Arbitrage: Weaponizing Low-Poly for Conversions  
-  归档：`articles/5051-PS1-套利-用低多边形风格武器化转化-ions.md` · 原文：https://liangchenmei.com/growth/maxed/the-ps1-arbitrage-weaponizing-low-poly-for-conversions/
+  归档：`articles/5062-PS1-套利-用低多边形风格武器化转化-ions.md` · 原文：https://liangchenmei.com/growth/maxed/the-ps1-arbitrage-weaponizing-low-poly-for-conversions/
 - 2026-12-30 · [测验漏斗的心理学](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-psychology-of-quiz-funnels.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变数据与实验 The Psychology of Quiz Funnels  
-  归档：`articles/5052-测验漏斗的心理学-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-psychology-of-quiz-funnels/
+  归档：`articles/5063-测验漏斗的心理学-nels.md` · 原文：https://liangchenmei.com/growth/maxed/the-psychology-of-quiz-funnels/
 - 2026-12-30 · [我如何把移动应用做到月入 2.5 万（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-is-how-i-scaled-my-mobile-app-to-25k-month-the-complete-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 This is how I scaled my mobile app to $25k+/month (The Complete Guide)  
-  归档：`articles/5078-我如何把移动应用做到月入-2-5-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-i-scaled-my-mobile-app-to-25k-month-the-complete-guide/
+  归档：`articles/5089-我如何把移动应用做到月入-2-5-万-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-i-scaled-my-mobile-app-to-25k-month-the-complete-guide/
 - 2026-12-30 · [TrueProfile.io 增长案例深度拆解：$5 推荐奖励如何撬动 5818 次转化](https://kingdom7594.github.io/overseas-site-kb/article/s23-trueprofile.html)（良辰美） — 增长案例库产品增长与裂变 在 SaaS 增长领域，我们常常听到 Dropbox、Slack、HubSpot 等经典案例。  
-  归档：`articles/5092-TrueProfile-io-增长案例深度拆解-5-推荐奖励如何撬动-5818--file.md` · 原文：https://liangchenmei.com/growth/cases/trueprofile/
+  归档：`articles/5103-TrueProfile-io-增长案例深度拆解-5-推荐奖励如何撬动-5818--file.md` · 原文：https://liangchenmei.com/growth/cases/trueprofile/
 - 2026-12-30 · [Viima（viima.com | 芬兰创新管理SaaS）增长拆解](https://kingdom7594.github.io/overseas-site-kb/article/s23-viima.html)（良辰美） — 增长案例库产品增长与裂变 TLDR：Viima 是一款面向企业的“创意收集-优先级-执行”协作工具，通过免费计划＋公开模板库（use cases/industry templates）做 SEO 长尾获客，辅以内容营销与客户成功驱动续…  
-  归档：`articles/5098-Viima-viima-com-芬兰创新管理SaaS-增长拆解-iima.md` · 原文：https://liangchenmei.com/growth/cases/viima/
+  归档：`articles/5109-Viima-viima-com-芬兰创新管理SaaS-增长拆解-iima.md` · 原文：https://liangchenmei.com/growth/cases/viima/
 - 2026-12-30 · [当一切都不奏效时，这样做到日入 1000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-when-nothing-is-working-this-is-how-you-get-to-1k-day.html)（良辰美） — 增长案例库Maxed 归档变现与定价 When Nothing Is Working, This Is How You Get To $1k/Day  
-  归档：`articles/5104-当一切都不奏效时-这样做到日入-1000-美元--day.md` · 原文：https://liangchenmei.com/growth/maxed/when-nothing-is-working-this-is-how-you-get-to-1k-day/
+  归档：`articles/5115-当一切都不奏效时-这样做到日入-1000-美元--day.md` · 原文：https://liangchenmei.com/growth/maxed/when-nothing-is-working-this-is-how-you-get-to-1k-day/
 - 2026-12-30 · [为什么一些 AI 公司 6 个月就做到 1000 万美元 ARR？](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-are-some-ai-companies-hitting-10m-arr-in-six-months.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化变现与定价 Why are some AI companies hitting $10M ARR* in six months?  
-  归档：`articles/5107-为什么一些-AI-公司-6-个月就做到-1000-万美元-ARR-nths.md` · 原文：https://liangchenmei.com/growth/maxed/why-are-some-ai-companies-hitting-10m-arr-in-six-months/
+  归档：`articles/5118-为什么一些-AI-公司-6-个月就做到-1000-万美元-ARR-nths.md` · 原文：https://liangchenmei.com/growth/maxed/why-are-some-ai-companies-hitting-10m-arr-in-six-months/
 - 2026-12-30 · [你并不算太小而无法获得真实用户反馈：无受众 Beta 测试手册](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-re-not-too-small-to-get-real-user-feedback-my-no-audience-beta-playbook.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 You're Not Too Small to Get Real User Feedback: My No-Audience Beta Playbook  
-  归档：`articles/5122-你并不算太小而无法获得真实用户反馈-无受众-Beta-测试手册-book.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-not-too-small-to-get-real-user-feedback-my-no-audience-beta-playbook/
+  归档：`articles/5133-你并不算太小而无法获得真实用户反馈-无受众-Beta-测试手册-book.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-not-too-small-to-get-real-user-feedback-my-no-audience-beta-playbook/
 - 2026-12-29 · [新词靠快，老词靠产品：做老词一年半，不晚怎么拆对手、找词和提转化](https://kingdom7594.github.io/overseas-site-kb/article/s22-s-Em21TYXA9m0BROhdRkA-5Q.html)（哥飞） — 封面：不晚，新词靠快，老词靠产品 我是哥飞。 新词拼的是速度，有钱砸外链就能出结果；老词拼的是产品，是对业务有多深的理解，急不来。  
-  归档：`articles/4369-新词靠快-老词靠产品-做老词一年半-不晚怎么拆对手-找词和提转化-A-5Q.md` · 原文：https://mp.weixin.qq.com/s/Em21TYXA9m0BROhdRkA-5Q
+  归档：`articles/4377-新词靠快-老词靠产品-做老词一年半-不晚怎么拆对手-找词和提转化-A-5Q.md` · 原文：https://mp.weixin.qq.com/s/Em21TYXA9m0BROhdRkA-5Q
 - 2026-12-23 · [How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-microsoft-fixed-copilot-and-why.html)（Lenny's Newsletter） — Microsoft 如何修复 Copilot：为什么上下文比更聪明模型更重要 | Jacob Andreou——Jacob Andreou 讲述 Copilot 改进路径，强调工作场景中上下文比模型智能更关键，并介绍 Copilot Code。  
   归档：`articles/4315-How-Microsoft-fixed-Copilot-and-why-cont--why.md` · 原文：https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why
 - 2026-12-22 · [Why AI is creating a boom of new artists | Inside the next creator economy](https://kingdom7594.github.io/overseas-site-kb/article/s18-why-ai-is-creating-a-boom-of-new.html)（Lenny's Newsletter） — AI 为何催生新艺术家热潮｜下一代创作者经济内部观察——Suno CPO Jack Brody 谈 AI 如何催生新艺术家，并颠覆他在 Snap 十年积累的产品经验，揭示创作者经济的新机会。  
@@ -4803,543 +4805,543 @@
 ## 建站与开发（830 篇）
 
 - 2026-12-30 · [1 台 Mac Mini，每月 3 美元，0 个员工](https://kingdom7594.github.io/overseas-site-kb/article/s23-1-mac-mini-3-month-0-employees.html)（良辰美） — 增长案例库Maxed 归档AI自动化独立开发 1 Mac Mini. $3/month. 0 Employees.  
-  归档：`articles/4375-1-台-Mac-Mini-每月-3-美元-0-个员工-yees.md` · 原文：https://liangchenmei.com/growth/maxed/1-mac-mini-3-month-0-employees/
+  归档：`articles/4386-1-台-Mac-Mini-每月-3-美元-0-个员工-yees.md` · 原文：https://liangchenmei.com/growth/maxed/1-mac-mini-3-month-0-employees/
 - 2026-12-30 · [月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-000-a-month-sits-between-using-claude-and-running-it.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 $10,000 a month sits between using Claude and running it  
-  归档：`articles/4376-月入-1-万美元-就在-使用-Claude-和-驾驭-Claude-之间-g-it.md` · 原文：https://liangchenmei.com/growth/maxed/10-000-a-month-sits-between-using-claude-and-running-it/
+  归档：`articles/4387-月入-1-万美元-就在-使用-Claude-和-驾驭-Claude-之间-g-it.md` · 原文：https://liangchenmei.com/growth/maxed/10-000-a-month-sits-between-using-claude-and-running-it/
 - 2026-12-30 · [10 个用于冷外呼的 AI Agent（附构建方法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 10 AI agents to build for cold outbound... (+ how to build them)  
-  归档：`articles/4377-10-个用于冷外呼的-AI-Agent-附构建方法-them.md` · 原文：https://liangchenmei.com/growth/maxed/10-ai-agents-to-build-for-cold-outbound-how-to-build-them/
+  归档：`articles/4388-10-个用于冷外呼的-AI-Agent-附构建方法-them.md` · 原文：https://liangchenmei.com/growth/maxed/10-ai-agents-to-build-for-cold-outbound-how-to-build-them/
 - 2026-12-30 · [10 个强大到像违法一样的 AI 技能（现在就装）](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 10 AI Skills So Powerful They Feel Illegal (install now)  
-  归档：`articles/4378-10-个强大到像违法一样的-AI-技能-现在就装--now.md` · 原文：https://liangchenmei.com/growth/maxed/10-ai-skills-so-powerful-they-feel-illegal-install-now/
+  归档：`articles/4389-10-个强大到像违法一样的-AI-技能-现在就装--now.md` · 原文：https://liangchenmei.com/growth/maxed/10-ai-skills-so-powerful-they-feel-illegal-install-now/
 - 2026-12-30 · [10 个 Claude 技能：完整地图](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-claude-skills-the-complete-map.html)（良辰美） — 增长案例库Maxed 归档AI自动化 10 Claude Skills. The Complete Map.  
-  归档：`articles/4379-10-个-Claude-技能-完整地图--map.md` · 原文：https://liangchenmei.com/growth/maxed/10-claude-skills-the-complete-map/
+  归档：`articles/4390-10-个-Claude-技能-完整地图--map.md` · 原文：https://liangchenmei.com/growth/maxed/10-claude-skills-the-complete-map/
 - 2026-12-30 · [10 个装满了 Claude 最佳技能的文件夹](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-folders-with-the-best-skills-for-claude.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 10 folders with the best skills for Claude  
-  归档：`articles/4380-10-个装满了-Claude-最佳技能的文件夹-aude.md` · 原文：https://liangchenmei.com/growth/maxed/10-folders-with-the-best-skills-for-claude/
+  归档：`articles/4391-10-个装满了-Claude-最佳技能的文件夹-aude.md` · 原文：https://liangchenmei.com/growth/maxed/10-folders-with-the-best-skills-for-claude/
 - 2026-12-30 · [10 个 SEO 外链 Claude 自动化，3 个月换来 6.1 万次 AI 提及](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months-2.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI自动化 10 SEO backlink Claude automations for 61k AI mentions in 3 months  
-  归档：`articles/4381-10-个-SEO-外链-Claude-自动化-3-个月换来-6-1-万次-AI--hs-2.md` · 原文：https://liangchenmei.com/growth/maxed/10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months/
+  归档：`articles/4392-10-个-SEO-外链-Claude-自动化-3-个月换来-6-1-万次-AI--hs-2.md` · 原文：https://liangchenmei.com/growth/maxed/10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months/
 - 2026-12-30 · [10 个 SEO 外链 Claude 自动化：3 个月 6.1 万 AI 提及](https://kingdom7594.github.io/overseas-site-kb/article/s23-10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months.html)（良辰美） — 增长案例库SEO增长 10 个外链打法都从对方已有动机切入：补漏、替换死链、给记者数据，再用 Claude 自动化研究到外联全流程。  
-  归档：`articles/4382-10-个-SEO-外链-Claude-自动化-3-个月-6-1-万-AI-提及-nths.md` · 原文：https://liangchenmei.com/growth/cases/10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months/
+  归档：`articles/4393-10-个-SEO-外链-Claude-自动化-3-个月-6-1-万-AI-提及-nths.md` · 原文：https://liangchenmei.com/growth/cases/10-seo-backlink-claude-automations-for-61k-ai-mentions-in-3-months/
 - 2026-12-30 · [花 100 多个小时写成的 12 篇 Hermes 文章](https://kingdom7594.github.io/overseas-site-kb/article/s23-12-hermes-articles-from-100-of-hours-spent.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 12 Hermes Articles from 100+ of Hours Spent  
-  归档：`articles/4388-花-100-多个小时写成的-12-篇-Hermes-文章-pent.md` · 原文：https://liangchenmei.com/growth/maxed/12-hermes-articles-from-100-of-hours-spent/
+  归档：`articles/4399-花-100-多个小时写成的-12-篇-Hermes-文章-pent.md` · 原文：https://liangchenmei.com/growth/maxed/12-hermes-articles-from-100-of-hours-spent/
 - 2026-12-30 · [每周只用 5 小时、月入 2 万美元的 YouTube 自动化系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-20-000-mo-youtube-automation-system-i-d-use-if-i-had-only-5-hours-a-week.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 $20,000/mo YouTube Automation System I'd Use If I Had Only 5 Hours A Week  
-  归档：`articles/4396-每周只用-5-小时-月入-2-万美元的-YouTube-自动化系统-week.md` · 原文：https://liangchenmei.com/growth/maxed/20-000-mo-youtube-automation-system-i-d-use-if-i-had-only-5-hours-a-week/
+  归档：`articles/4407-每周只用-5-小时-月入-2-万美元的-YouTube-自动化系统-week.md` · 原文：https://liangchenmei.com/growth/maxed/20-000-mo-youtube-automation-system-i-d-use-if-i-had-only-5-hours-a-week/
 - 2026-12-30 · [3 个 AI 女友 + Claude Code = 31 天 4.7 万，没有一个是真的——5 文件系统运行一切](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-ai-girlfriends-claude-code-47-000-in-31-days-none-of-them-are-real-the-5-file-system-runs-a.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价AI自动化 3 AI Girlfriends + Claude Code = $47,000 in 31 days. None of them are real. The 5-file…  
-  归档：`articles/4398-3-个-AI-女友-Claude-Code-31-天-4-7-万-没有一个是真的-ns-a.md` · 原文：https://liangchenmei.com/growth/maxed/3-ai-girlfriends-claude-code-47-000-in-31-days-none-of-them-are-real-the-5-file-system-runs-a/
+  归档：`articles/4409-3-个-AI-女友-Claude-Code-31-天-4-7-万-没有一个是真的-ns-a.md` · 原文：https://liangchenmei.com/growth/maxed/3-ai-girlfriends-claude-code-47-000-in-31-days-none-of-them-are-real-the-5-file-system-runs-a/
 - 2026-12-30 · [3 个 AI 女友 + Claude + Flux = 28 天赚 62400 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-ai-girlfriends-claude-flux-62-400-in-28-days.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 3 AI Girlfriends + Claude + Flux = $62,400 in 28 days.  
-  归档：`articles/4399-3-个-AI-女友-Claude-Flux-28-天赚-62400-美元-days.md` · 原文：https://liangchenmei.com/growth/maxed/3-ai-girlfriends-claude-flux-62-400-in-28-days/
+  归档：`articles/4410-3-个-AI-女友-Claude-Flux-28-天赚-62400-美元-days.md` · 原文：https://liangchenmei.com/growth/maxed/3-ai-girlfriends-claude-flux-62-400-in-28-days/
 - 2026-12-30 · [4000 条死笔记，用 Claude 熬一夜，第二天变成第二大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-4-000-dead-notes-one-night-with-claude-a-second-brain-by-morning.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 4,000 Dead Notes. One Night With Claude. A Second Brain By Morning.  
-  归档：`articles/4407-4000-条死笔记-用-Claude-熬一夜-第二天变成第二大脑-ning.md` · 原文：https://liangchenmei.com/growth/maxed/4-000-dead-notes-one-night-with-claude-a-second-brain-by-morning/
+  归档：`articles/4418-4000-条死笔记-用-Claude-熬一夜-第二天变成第二大脑-ning.md` · 原文：https://liangchenmei.com/growth/maxed/4-000-dead-notes-one-night-with-claude-a-second-brain-by-morning/
 - 2026-12-30 · [5 个立即提升 AI 第二大脑的诀窍](https://kingdom7594.github.io/overseas-site-kb/article/s23-5-hacks-to-instantly-level-up-your-ai-second-brain.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 5 Hacks to Instantly Level Up Your AI Second Brain  
-  归档：`articles/4410-5-个立即提升-AI-第二大脑的诀窍-rain.md` · 原文：https://liangchenmei.com/growth/maxed/5-hacks-to-instantly-level-up-your-ai-second-brain/
+  归档：`articles/4421-5-个立即提升-AI-第二大脑的诀窍-rain.md` · 原文：https://liangchenmei.com/growth/maxed/5-hacks-to-instantly-level-up-your-ai-second-brain/
 - 2026-12-30 · [5 个陌生人偶然发现了同一个 Grok Bot 漏洞](https://kingdom7594.github.io/overseas-site-kb/article/s23-5-random-people-accidentally-discovered-the-same-grok-bot-loophole.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 5 Random People Accidentally Discovered the Same Grok Bot Loophole  
-  归档：`articles/4411-5-个陌生人偶然发现了同一个-Grok-Bot-漏洞-hole.md` · 原文：https://liangchenmei.com/growth/maxed/5-random-people-accidentally-discovered-the-same-grok-bot-loophole/
+  归档：`articles/4422-5-个陌生人偶然发现了同一个-Grok-Bot-漏洞-hole.md` · 原文：https://liangchenmei.com/growth/maxed/5-random-people-accidentally-discovered-the-same-grok-bot-loophole/
 - 2026-12-30 · [2026 年帮你省下数千美元并带来 AI 现金流的 50 个 GitHub 仓库](https://kingdom7594.github.io/overseas-site-kb/article/s23-50-github-repos-save-thousands-ai-cashflow-2026.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 50 GitHub Repos Save Thousands AI Cashflow 2026  
-  归档：`articles/4413-2026-年帮你省下数千美元并带来-AI-现金流的-50-个-GitHub-仓库-2026.md` · 原文：https://liangchenmei.com/growth/maxed/50-github-repos-save-thousands-ai-cashflow-2026/
+  归档：`articles/4424-2026-年帮你省下数千美元并带来-AI-现金流的-50-个-GitHub-仓库-2026.md` · 原文：https://liangchenmei.com/growth/maxed/50-github-repos-save-thousands-ai-cashflow-2026/
 - 2026-12-30 · [1 台共享云电脑跑 6 个 Grok Bot 智能体，月花 200 美元就是一家完整公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-6-grok-bot-agents-on-1-shared-cloud-computer-is-a-full-company-for-200-a-month.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 6 Grok Bot agents on 1 shared cloud computer is a full company for $200 a month.  
-  归档：`articles/4415-1-台共享云电脑跑-6-个-Grok-Bot-智能体-月花-200-美元就是一家-onth.md` · 原文：https://liangchenmei.com/growth/maxed/6-grok-bot-agents-on-1-shared-cloud-computer-is-a-full-company-for-200-a-month/
+  归档：`articles/4426-1-台共享云电脑跑-6-个-Grok-Bot-智能体-月花-200-美元就是一家-onth.md` · 原文：https://liangchenmei.com/growth/maxed/6-grok-bot-agents-on-1-shared-cloud-computer-is-a-full-company-for-200-a-month/
 - 2026-12-30 · [6 个不用标题党、5 秒抓住读者的方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-6-proven-ways-to-hook-your-reader-in-the-first-5-seconds-without-using-clickbait.html)（良辰美） — 增长案例库Maxed 归档内容营销 6 Proven Ways To Hook Your Reader In The First 5 Seconds (Without Using Clickbait)  
-  归档：`articles/4417-6-个不用标题党-5-秒抓住读者的方法-bait.md` · 原文：https://liangchenmei.com/growth/maxed/6-proven-ways-to-hook-your-reader-in-the-first-5-seconds-without-using-clickbait/
+  归档：`articles/4428-6-个不用标题党-5-秒抓住读者的方法-bait.md` · 原文：https://liangchenmei.com/growth/maxed/6-proven-ways-to-hook-your-reader-in-the-first-5-seconds-without-using-clickbait/
 - 2026-12-30 · [67+ 个订阅服务 0 元享，只需学生身份](https://kingdom7594.github.io/overseas-site-kb/article/s23-67-subscriptions-for-0-all-you-need-is-student-status.html)（良辰美） — 增长案例库Maxed 归档综合 67+ subscriptions for $0 -> all you need is student status!  
-  归档：`articles/4420-67-个订阅服务-0-元享-只需学生身份-atus.md` · 原文：https://liangchenmei.com/growth/maxed/67-subscriptions-for-0-all-you-need-is-student-status/
+  归档：`articles/4431-67-个订阅服务-0-元享-只需学生身份-atus.md` · 原文：https://liangchenmei.com/growth/maxed/67-subscriptions-for-0-all-you-need-is-student-status/
 - 2026-12-30 · [7 份让你把 Claude 用得炉火纯青的指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-7-guides-to-become-ridiculously-good-at-claude.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 中文译文 · 7k 字 一句话摘要 汇总 7 份帮你精通 Claude 使用技巧的指南。  
-  归档：`articles/4424-7-份让你把-Claude-用得炉火纯青的指南-aude.md` · 原文：https://liangchenmei.com/growth/maxed/7-guides-to-become-ridiculously-good-at-claude/
+  归档：`articles/4435-7-份让你把-Claude-用得炉火纯青的指南-aude.md` · 原文：https://liangchenmei.com/growth/maxed/7-guides-to-become-ridiculously-good-at-claude/
 - 2026-12-30 · [7 步把 Grok 变成在你睡觉时干活的员工](https://kingdom7594.github.io/overseas-site-kb/article/s23-7-steps-to-turn-grok-into-an-employee-that-works-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化 7 Steps to Turn Grok Into an Employee That Works While You Sleep  
-  归档：`articles/4426-7-步把-Grok-变成在你睡觉时干活的员工-leep.md` · 原文：https://liangchenmei.com/growth/maxed/7-steps-to-turn-grok-into-an-employee-that-works-while-you-sleep/
+  归档：`articles/4437-7-步把-Grok-变成在你睡觉时干活的员工-leep.md` · 原文：https://liangchenmei.com/growth/maxed/7-steps-to-turn-grok-into-an-employee-that-works-while-you-sleep/
 - 2026-12-30 · [GTA Online 消费了 86 亿美元，我在上线前找到了自己的一杯羹](https://kingdom7594.github.io/overseas-site-kb/article/s23-8-600-000-000-was-spent-in-gta-online-i-found-my-share-before-launch.html)（良辰美） — 增长案例库Maxed 归档变现与定价 $8,600,000,000 Was Spent in GTA Online. I Found My Share Before Launch  
-  归档：`articles/4428-GTA-Online-消费了-86-亿美元-我在上线前找到了自己的一杯羹-unch.md` · 原文：https://liangchenmei.com/growth/maxed/8-600-000-000-was-spent-in-gta-online-i-found-my-share-before-launch/
+  归档：`articles/4439-GTA-Online-消费了-86-亿美元-我在上线前找到了自己的一杯羹-unch.md` · 原文：https://liangchenmei.com/growth/maxed/8-600-000-000-was-spent-in-gta-online-i-found-my-share-before-launch/
 - 2026-12-30 · [ChatWebby AI 增长拆解：从 Product Hunt #2 到 20 万用户的 AI 聊天机器人 SaaS 深度案例分析](https://kingdom7594.github.io/overseas-site-kb/article/s23-ChatWebby_AI_.html)（良辰美） — 增长案例库产品增长与裂变 ChatWebby AI 是一款面向中小企业的无代码 AI 聊天机器人构建工具，通过 Product Hunt 发布获得 652+ upvotes、#2 Product of Day，首日带来 2000 访客…  
-  归档：`articles/4432-ChatWebby-AI-增长拆解-从-Product-Hunt-2-到-20--_AI_.md` · 原文：https://liangchenmei.com/growth/cases/ChatWebby_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4443-ChatWebby-AI-增长拆解-从-Product-Hunt-2-到-20--_AI_.md` · 原文：https://liangchenmei.com/growth/cases/ChatWebby_AI_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Tiledesk Design Studio 增长拆解：开源聊天机器人如何在 Product Hunt 斩获 1000+ Upvotes](https://kingdom7594.github.io/overseas-site-kb/article/s23-Tiledesk_Design_Studio_.html)（良辰美） — 增长案例库产品增长与裂变 Tiledesk Design Studio 是一款开源、无代码的 AI 聊天机器人构建平台，于2023年10月在 Product Hunt 发布后获得 1000+ upvotes，荣登 #2 Product…  
-  归档：`articles/4449-Tiledesk-Design-Studio-增长拆解-开源聊天机器人如何在-P-dio_.md` · 原文：https://liangchenmei.com/growth/cases/Tiledesk_Design_Studio_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
+  归档：`articles/4460-Tiledesk-Design-Studio-增长拆解-开源聊天机器人如何在-P-dio_.md` · 原文：https://liangchenmei.com/growth/cases/Tiledesk_Design_Studio_%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [16 岁少年 3 天做出《Grow a Garden》，首月赚 1200 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month-2.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 A 16-year-old built Grow a Garden in 3 days. It made $12M in its first month.  
-  归档：`articles/4451-16-岁少年-3-天做出-Grow-a-Garden-首月赚-1200-万-th-2.md` · 原文：https://liangchenmei.com/growth/maxed/a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month/
+  归档：`articles/4462-16-岁少年-3-天做出-Grow-a-Garden-首月赚-1200-万-th-2.md` · 原文：https://liangchenmei.com/growth/maxed/a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month/
 - 2026-12-30 · [22 岁青年 YouTube 月入 37.2 万，这是完整指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-22-year-old-makes-372-000-month-on-youtube-here-s-the-complete-guide.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 A 22-year-old makes $372,000/month on YouTube. Here's the complete guide.  
-  归档：`articles/4453-22-岁青年-YouTube-月入-37-2-万-这是完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/a-22-year-old-makes-372-000-month-on-youtube-here-s-the-complete-guide/
+  归档：`articles/4464-22-岁青年-YouTube-月入-37-2-万-这是完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/a-22-year-old-makes-372-000-month-on-youtube-here-s-the-complete-guide/
 - 2026-12-30 · [现在 10 美元就能做一个完整小游戏，这里是完整指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-complete-mini-game-now-costs-10-to-build-here-s-the-whole-guide.html)（良辰美） — 增长案例库Maxed 归档独立开发 A complete mini-game now costs $10 to build. Here's the whole guide:  
-  归档：`articles/4455-现在-10-美元就能做一个完整小游戏-这里是完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/a-complete-mini-game-now-costs-10-to-build-here-s-the-whole-guide/
+  归档：`articles/4466-现在-10-美元就能做一个完整小游戏-这里是完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/a-complete-mini-game-now-costs-10-to-build-here-s-the-whole-guide/
 - 2026-12-30 · [前沿 AI 的框架与新时代的黎明](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-framework-for-frontier-ai-and-the-dawning-of-a-new-age.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 A Framework for Frontier AI and the Dawning of a New Age  
-  归档：`articles/4456-前沿-AI-的框架与新时代的黎明--age.md` · 原文：https://liangchenmei.com/growth/maxed/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/
+  归档：`articles/4467-前沿-AI-的框架与新时代的黎明--age.md` · 原文：https://liangchenmei.com/growth/maxed/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/
 - 2026-12-30 · [在 Claude Code 里泡了 1000 小时后，我只用这 10 个功能](https://kingdom7594.github.io/overseas-site-kb/article/s23-after-1-000-hours-in-claude-code-i-only-use-these-10-things.html)（良辰美） — 增长案例库Maxed 归档AI自动化 After 1,000 Hours In Claude Code, I Only Use These 10 Things  
-  归档：`articles/4458-在-Claude-Code-里泡了-1000-小时后-我只用这-10-个功能-ings.md` · 原文：https://liangchenmei.com/growth/maxed/after-1-000-hours-in-claude-code-i-only-use-these-10-things/
+  归档：`articles/4469-在-Claude-Code-里泡了-1000-小时后-我只用这-10-个功能-ings.md` · 原文：https://liangchenmei.com/growth/maxed/after-1-000-hours-in-claude-code-i-only-use-these-10-things/
 - 2026-12-30 · [智能体 Harness 工程 vs 循环工程 vs 图工程](https://kingdom7594.github.io/overseas-site-kb/article/s23-agent-harness-engineering-vs-loop-engineering-vs-graph-engineering.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Agent Harness Engineering vs. Loop Engineering vs. Graph Engineering  
-  归档：`articles/4459-智能体-Harness-工程-vs-循环工程-vs-图工程-ring.md` · 原文：https://liangchenmei.com/growth/maxed/agent-harness-engineering-vs-loop-engineering-vs-graph-engineering/
+  归档：`articles/4470-智能体-Harness-工程-vs-循环工程-vs-图工程-ring.md` · 原文：https://liangchenmei.com/growth/maxed/agent-harness-engineering-vs-loop-engineering-vs-graph-engineering/
 - 2026-12-30 · [智能体 AI 架构详解：从 LLM 到自主智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-agentic-ai-architecture-explained-from-llms-to-autonomous-agents.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Agentic AI Architecture Explained: From LLMs to Autonomous Agents  
-  归档：`articles/4460-智能体-AI-架构详解-从-LLM-到自主智能体-ents.md` · 原文：https://liangchenmei.com/growth/maxed/agentic-ai-architecture-explained-from-llms-to-autonomous-agents/
+  归档：`articles/4471-智能体-AI-架构详解-从-LLM-到自主智能体-ents.md` · 原文：https://liangchenmei.com/growth/maxed/agentic-ai-architecture-explained-from-llms-to-autonomous-agents/
 - 2026-12-30 · [智能体 AI：区块链和加密的杀手级用例](https://kingdom7594.github.io/overseas-site-kb/article/s23-agentic-ai-the-killer-use-case-for-blockchain-and-crypto.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Agentic AI—The Killer Use Case for Blockchain and Crypto  
-  归档：`articles/4461-智能体-AI-区块链和加密的杀手级用例-ypto.md` · 原文：https://liangchenmei.com/growth/maxed/agentic-ai-the-killer-use-case-for-blockchain-and-crypto/
+  归档：`articles/4472-智能体-AI-区块链和加密的杀手级用例-ypto.md` · 原文：https://liangchenmei.com/growth/maxed/agentic-ai-the-killer-use-case-for-blockchain-and-crypto/
 - 2026-12-30 · [AI 智能体：它们是什么、如何一步步搭建你自己的](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-agents-what-they-are-and-how-to-build-your-own-step-by-step.html)（良辰美） — 增长案例库Maxed 归档AI自动化 AI Agents. What they are and how to Build Your Own Step by Step.  
-  归档：`articles/4462-AI-智能体-它们是什么-如何一步步搭建你自己的-step.md` · 原文：https://liangchenmei.com/growth/maxed/ai-agents-what-they-are-and-how-to-build-your-own-step-by-step/
+  归档：`articles/4473-AI-智能体-它们是什么-如何一步步搭建你自己的-step.md` · 原文：https://liangchenmei.com/growth/maxed/ai-agents-what-they-are-and-how-to-build-your-own-step-by-step/
 - 2026-12-30 · [AI 女友 + Claude Code = 31 天赚 4.1 万美元：她不是真的，5 个文件系统自动运行](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-girlfriend-claude-code-41-000-in-31-days-she-isn-t-real-the-5-file-system-runs-alone.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 AI Girlfriend + Claude Code = $41,000 in 31 days. She isn't real. The 5-file system runs alo…  
-  归档：`articles/4464-AI-女友-Claude-Code-31-天赚-4-1-万美元-她不是真的-5--lone.md` · 原文：https://liangchenmei.com/growth/maxed/ai-girlfriend-claude-code-41-000-in-31-days-she-isn-t-real-the-5-file-system-runs-alone/
+  归档：`articles/4475-AI-女友-Claude-Code-31-天赚-4-1-万美元-她不是真的-5--lone.md` · 原文：https://liangchenmei.com/growth/maxed/ai-girlfriend-claude-code-41-000-in-31-days-she-isn-t-real-the-5-file-system-runs-alone/
 - 2026-12-30 · [AI 总产出千篇一律的界面，这是解药](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-keeps-shipping-the-same-generic-ui-here-s-the-cure.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变AI搜索优化 AI keeps shipping the same generic UI, here's the cure  
-  归档：`articles/4465-AI-总产出千篇一律的界面-这是解药-cure.md` · 原文：https://liangchenmei.com/growth/maxed/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/
+  归档：`articles/4476-AI-总产出千篇一律的界面-这是解药-cure.md` · 原文：https://liangchenmei.com/growth/maxed/ai-keeps-shipping-the-same-generic-ui-here-s-the-cure/
 - 2026-12-30 · [真正能改变你人生（和银行账户）的 AI 工具——20 分钟里你唯一需要的指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 AI Tools That Will Actually Change Your Life (And Your Bank Account) - The Only Guide You Need i…  
-  归档：`articles/4466-真正能改变你人生-和银行账户-的-AI-工具-20-分钟里你唯一需要的指南-20-2.md` · 原文：https://liangchenmei.com/growth/maxed/ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20/
+  归档：`articles/4477-真正能改变你人生-和银行账户-的-AI-工具-20-分钟里你唯一需要的指南-20-2.md` · 原文：https://liangchenmei.com/growth/maxed/ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20/
 - 2026-12-30 · [2026 年真正改变生活与收入的 AI 工具完整指南（免费优先）](https://kingdom7594.github.io/overseas-site-kb/article/s23-ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20.html)（良辰美） — 增长案例库AI自动化 逐类对比生活与业务 AI 工具，告诉你免费版何时胜过付费版，并给出无代码自动化搭建步骤。  
-  归档：`articles/4467-2026-年真正改变生活与收入的-AI-工具完整指南-免费优先-n-20.md` · 原文：https://liangchenmei.com/growth/cases/ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20/
+  归档：`articles/4478-2026-年真正改变生活与收入的-AI-工具完整指南-免费优先-n-20.md` · 原文：https://liangchenmei.com/growth/cases/ai-tools-that-will-actually-change-your-life-and-your-bank-account-the-only-guide-you-need-in-20/
 - 2026-12-30 · [用 ADB + FFmpeg 搭 Android 设备农场：10 到 50 台设备的自动化 UI 测试](https://kingdom7594.github.io/overseas-site-kb/article/s23-an-android-device-farm-with-adb-ffmpeg-automated-ui-testing-across-10-50-devices.html)（良辰美） — 增长案例库Maxed 归档AI自动化 An Android Device Farm with ADB + FFmpeg: Automated UI Testing Across 10–50 Devices  
-  归档：`articles/4468-用-ADB-FFmpeg-搭-Android-设备农场-10-到-50-台设备的-ices.md` · 原文：https://liangchenmei.com/growth/maxed/an-android-device-farm-with-adb-ffmpeg-automated-ui-testing-across-10-50-devices/
+  归档：`articles/4479-用-ADB-FFmpeg-搭-Android-设备农场-10-到-50-台设备的-ices.md` · 原文：https://liangchenmei.com/growth/maxed/an-android-device-farm-with-adb-ffmpeg-automated-ui-testing-across-10-50-devices/
 - 2026-12-30 · [Anthropic 工程师 8 倍产出——背后的上下文工程系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-anthropic-engineers-8x-output-here-s-the-context-engineering-system-behind-it.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Anthropic engineers 8x output. Here's the context engineering system behind it.  
-  归档：`articles/4470-Anthropic-工程师-8-倍产出-背后的上下文工程系统-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/anthropic-engineers-8x-output-here-s-the-context-engineering-system-behind-it/
+  归档：`articles/4481-Anthropic-工程师-8-倍产出-背后的上下文工程系统-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/anthropic-engineers-8x-output-here-s-the-context-engineering-system-behind-it/
 - 2026-12-30 · [用 Claude Code 打造代理商品质的价值 1 万美元网站](https://kingdom7594.github.io/overseas-site-kb/article/s23-build-agency-quality-10k-websites-with-claude-code.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 Build Agency-Quality $10K Websites With Claude Code  
-  归档：`articles/4476-用-Claude-Code-打造代理商品质的价值-1-万美元网站-code.md` · 原文：https://liangchenmei.com/growth/maxed/build-agency-quality-10k-websites-with-claude-code/
+  归档：`articles/4487-用-Claude-Code-打造代理商品质的价值-1-万美元网站-code.md` · 原文：https://liangchenmei.com/growth/maxed/build-agency-quality-10k-websites-with-claude-code/
 - 2026-12-30 · [打造一个永不遗忘的 AI 第二大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-build-an-ai-second-brain-that-never-forgets.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Build an AI Second Brain That Never Forgets  
-  归档：`articles/4477-打造一个永不遗忘的-AI-第二大脑-gets.md` · 原文：https://liangchenmei.com/growth/maxed/build-an-ai-second-brain-that-never-forgets/
+  归档：`articles/4488-打造一个永不遗忘的-AI-第二大脑-gets.md` · 原文：https://liangchenmei.com/growth/maxed/build-an-ai-second-brain-that-never-forgets/
 - 2026-12-30 · [用 Claude Code 构建量化交易策略（GARCH 方法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-building-a-quant-trading-strategy-with-claude-code-garch-method.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Building A Quant Trading Strategy With Claude Code (GARCH Method)  
-  归档：`articles/4478-用-Claude-Code-构建量化交易策略-GARCH-方法-thod.md` · 原文：https://liangchenmei.com/growth/maxed/building-a-quant-trading-strategy-with-claude-code-garch-method/
+  归档：`articles/4489-用-Claude-Code-构建量化交易策略-GARCH-方法-thod.md` · 原文：https://liangchenmei.com/growth/maxed/building-a-quant-trading-strategy-with-claude-code-garch-method/
 - 2026-12-30 · [用 Claude Code 打造 AI 建筑工作室](https://kingdom7594.github.io/overseas-site-kb/article/s23-building-an-ai-architecture-studio-with-claude-code.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 Building an AI Architecture Studio With Claude Code  
-  归档：`articles/4479-用-Claude-Code-打造-AI-建筑工作室-code.md` · 原文：https://liangchenmei.com/growth/maxed/building-an-ai-architecture-studio-with-claude-code/
+  归档：`articles/4490-用-Claude-Code-打造-AI-建筑工作室-code.md` · 原文：https://liangchenmei.com/growth/maxed/building-an-ai-architecture-studio-with-claude-code/
 - 2026-12-30 · [ChatGPT vs Claude：哪一个真正让你赚钱](https://kingdom7594.github.io/overseas-site-kb/article/s23-chatgpt-vs-claude-which-one-actually-makes-you-money.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化变现与定价 ChatGPT vs Claude: Which One Actually Makes You Money  
-  归档：`articles/4484-ChatGPT-vs-Claude-哪一个真正让你赚钱-oney.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-vs-claude-which-one-actually-makes-you-money/
+  归档：`articles/4495-ChatGPT-vs-Claude-哪一个真正让你赚钱-oney.md` · 原文：https://liangchenmei.com/growth/maxed/chatgpt-vs-claude-which-one-actually-makes-you-money/
 - 2026-12-30 · [Claude Agent 即服务：月入 $20,000 向小企业卖 AI 自动化](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-agents-as-a-service-20-000-month-selling-ai-automation-to-small-businesses-business-model.html)（良辰美） — 增长案例库AI自动化 用 Claude+n8n 给小企业做五类自动化 agent（线索/客服/开票/会议/竞品），按 setup+retainer 收费，8 客户=月入 $20K  
-  归档：`articles/4485-Claude-Agent-即服务-月入-20-000-向小企业卖-AI-自动化-odel.md` · 原文：https://liangchenmei.com/growth/cases/claude-agents-as-a-service-20-000-month-selling-ai-automation-to-small-businesses-business-model/
+  归档：`articles/4496-Claude-Agent-即服务-月入-20-000-向小企业卖-AI-自动化-odel.md` · 原文：https://liangchenmei.com/growth/cases/claude-agents-as-a-service-20-000-month-selling-ai-automation-to-small-businesses-business-model/
 - 2026-12-30 · [Claude 能做到所有这些，大多数人却不知道](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-can-do-all-of-this-most-people-have-no-idea.html)（良辰美） — 增长案例库Maxed 归档综合 Claude Can Do All of This. Most People Have No Idea.  
-  归档：`articles/4486-Claude-能做到所有这些-大多数人却不知道-idea.md` · 原文：https://liangchenmei.com/growth/maxed/claude-can-do-all-of-this-most-people-have-no-idea/
+  归档：`articles/4497-Claude-能做到所有这些-大多数人却不知道-idea.md` · 原文：https://liangchenmei.com/growth/maxed/claude-can-do-all-of-this-most-people-have-no-idea/
 - 2026-12-30 · [Claude + Canva：零设计基础 40 分钟赚 600 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-canva-600-in-40-minutes-with-zero-design-skills.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 Claude + Canva: $600 in 40 Minutes With Zero Design Skills  
-  归档：`articles/4487-Claude-Canva-零设计基础-40-分钟赚-600-美元-ills.md` · 原文：https://liangchenmei.com/growth/maxed/claude-canva-600-in-40-minutes-with-zero-design-skills/
+  归档：`articles/4498-Claude-Canva-零设计基础-40-分钟赚-600-美元-ills.md` · 原文：https://liangchenmei.com/growth/maxed/claude-canva-600-in-40-minutes-with-zero-design-skills/
 - 2026-12-30 · [Claude Code 现在能在你睡觉时替你运营创意团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-code-can-now-run-your-creative-team-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 Claude Code Can Now Run Your Creative Team While You Sleep  
-  归档：`articles/4488-Claude-Code-现在能在你睡觉时替你运营创意团队-leep.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-can-now-run-your-creative-team-while-you-sleep/
+  归档：`articles/4499-Claude-Code-现在能在你睡觉时替你运营创意团队-leep.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-can-now-run-your-creative-team-while-you-sleep/
 - 2026-12-30 · [Claude Code + Codex：如何做一个月入 1.5 万美元的应用](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-code-codex-how-to-build-an-app-that-makes-15-000-month.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化独立开发 Claude Code + Codex: How to Build an App That Makes 15,000$/Month  
-  归档：`articles/4489-Claude-Code-Codex-如何做一个月入-1-5-万美元的应用-onth.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-codex-how-to-build-an-app-that-makes-15-000-month/
+  归档：`articles/4500-Claude-Code-Codex-如何做一个月入-1-5-万美元的应用-onth.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-codex-how-to-build-an-app-that-makes-15-000-month/
 - 2026-12-30 · [Claude Code + 微型 SaaS：独立创始人的捷径](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-code-micro-saas-the-solo-founder-s-shortcut.html)（良辰美） — 增长案例库Maxed 归档独立开发AI搜索优化 Claude Code + Micro-SaaS: The Solo Founder's Shortcut  
-  归档：`articles/4490-Claude-Code-微型-SaaS-独立创始人的捷径-tcut.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-micro-saas-the-solo-founder-s-shortcut/
+  归档：`articles/4501-Claude-Code-微型-SaaS-独立创始人的捷径-tcut.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-micro-saas-the-solo-founder-s-shortcut/
 - 2026-12-30 · [Claude Code + NotebookLM + Obsidian：越用越聪明的调研怪兽](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-code-notebooklm-obsidian-research-monster-that-gets-smarter-every-time-you-use-it.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 Claude Code + NotebookLM + Obsidian: Research Monster That Gets Smarter Every Time You Use It  
-  归档：`articles/4491-Claude-Code-NotebookLM-Obsidian-越用越聪明的调研-e-it.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-notebooklm-obsidian-research-monster-that-gets-smarter-every-time-you-use-it/
+  归档：`articles/4502-Claude-Code-NotebookLM-Obsidian-越用越聪明的调研-e-it.md` · 原文：https://liangchenmei.com/growth/maxed/claude-code-notebooklm-obsidian-research-monster-that-gets-smarter-every-time-you-use-it/
 - 2026-12-30 · [Claude 做研究、Grok 做漏斗 = 月入 2.2 万的信息机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-for-research-grok-for-funnels-22k-m-info-beast-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 claude for research, grok for funnels = $22k/m info beast  
-  归档：`articles/4492-Claude-做研究-Grok-做漏斗-月入-2-2-万的信息机器-st-2.md` · 原文：https://liangchenmei.com/growth/maxed/claude-for-research-grok-for-funnels-22k-m-info-beast/
+  归档：`articles/4503-Claude-做研究-Grok-做漏斗-月入-2-2-万的信息机器-st-2.md` · 原文：https://liangchenmei.com/growth/maxed/claude-for-research-grok-for-funnels-22k-m-info-beast/
 - 2026-12-30 · [Claude + GPT Image 2 + Seedance 2.0：制作广告等爆款视频的终极指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-gpt-image-2-seedance-2-0-the-ultimate-guide-to-creating-viral-videos-for-ads-and-more.html)（良辰美） — 增长案例库Maxed 归档内容营销付费投放 Claude + GPT Image 2 + Seedance 2.0: The Ultimate Guide to Creating Viral Videos for Ads and Mo…  
-  归档：`articles/4494-Claude-GPT-Image-2-Seedance-2-0-制作广告等爆款视-more.md` · 原文：https://liangchenmei.com/growth/maxed/claude-gpt-image-2-seedance-2-0-the-ultimate-guide-to-creating-viral-videos-for-ads-and-more/
+  归档：`articles/4505-Claude-GPT-Image-2-Seedance-2-0-制作广告等爆款视-more.md` · 原文：https://liangchenmei.com/growth/maxed/claude-gpt-image-2-seedance-2-0-the-ultimate-guide-to-creating-viral-videos-for-ads-and-more/
 - 2026-12-30 · [Claude 不是你最好的模型，而是你最好的经理](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-isn-t-your-best-model-it-s-your-best-manager.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Claude isn't your best model, It's your best manager.  
-  归档：`articles/4496-Claude-不是你最好的模型-而是你最好的经理-ager.md` · 原文：https://liangchenmei.com/growth/maxed/claude-isn-t-your-best-model-it-s-your-best-manager/
+  归档：`articles/4507-Claude-不是你最好的模型-而是你最好的经理-ager.md` · 原文：https://liangchenmei.com/growth/maxed/claude-isn-t-your-best-model-it-s-your-best-manager/
 - 2026-12-30 · [Claude 刚取代了月薪 5000 美元的执行助理：一台 Mac mini、零配置、全语音](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-just-replaced-a-5-000-month-executive-assistant-one-mac-mini-0-setup-all-voice.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Claude just replaced a $5,000/month executive assistant. One Mac mini, $0 setup, all voice.  
-  归档：`articles/4497-Claude-刚取代了月薪-5000-美元的执行助理-一台-Mac-mini-零-oice.md` · 原文：https://liangchenmei.com/growth/maxed/claude-just-replaced-a-5-000-month-executive-assistant-one-mac-mini-0-setup-all-voice/
+  归档：`articles/4508-Claude-刚取代了月薪-5000-美元的执行助理-一台-Mac-mini-零-oice.md` · 原文：https://liangchenmei.com/growth/maxed/claude-just-replaced-a-5-000-month-executive-assistant-one-mac-mini-0-setup-all-voice/
 - 2026-12-30 · [Claude Opus 5 发布，我问它推荐什么，它却推荐了竞争对手](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-opus-5-launched-i-asked-what-it-recommends-in-my-category-it-named-a-competitor.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 Claude Opus 5 launched. I asked what it recommends in my category. It named a competitor.  
-  归档：`articles/4498-Claude-Opus-5-发布-我问它推荐什么-它却推荐了竞争对手-itor.md` · 原文：https://liangchenmei.com/growth/maxed/claude-opus-5-launched-i-asked-what-it-recommends-in-my-category-it-named-a-competitor/
+  归档：`articles/4509-Claude-Opus-5-发布-我问它推荐什么-它却推荐了竞争对手-itor.md` · 原文：https://liangchenmei.com/growth/maxed/claude-opus-5-launched-i-asked-what-it-recommends-in-my-category-it-named-a-competitor/
 - 2026-12-30 · [Designpop 深度案例拆解：从SaaS失败到$8K MRR的产品化服务转型之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-designpop.html)（良辰美） — 增长案例库产品增长与裂变 在独立开发者（Indie Hacker）的世界里，失败是常态，成功是例外。  
-  归档：`articles/4505-Designpop-深度案例拆解-从SaaS失败到-8K-MRR的产品化服务转型-npop.md` · 原文：https://liangchenmei.com/growth/cases/designpop/
+  归档：`articles/4516-Designpop-深度案例拆解-从SaaS失败到-8K-MRR的产品化服务转型-npop.md` · 原文：https://liangchenmei.com/growth/cases/designpop/
 - 2026-12-30 · [所有砍掉你每月 200 美元 AI 账单的设备，一篇文章讲全](https://kingdom7594.github.io/overseas-site-kb/article/s23-every-device-that-kills-your-200-month-ai-bill-all-in-one-article.html)（良辰美） — 增长案例库Maxed 归档综合AI自动化 EVERY DEVICE THAT KILLS YOUR $200/MONTH AI BILL. ALL IN ONE ARTICLE  
-  归档：`articles/4512-所有砍掉你每月-200-美元-AI-账单的设备-一篇文章讲全-icle.md` · 原文：https://liangchenmei.com/growth/maxed/every-device-that-kills-your-200-month-ai-bill-all-in-one-article/
+  归档：`articles/4523-所有砍掉你每月-200-美元-AI-账单的设备-一篇文章讲全-icle.md` · 原文：https://liangchenmei.com/growth/maxed/every-device-that-kills-your-200-month-ai-bill-all-in-one-article/
 - 2026-12-30 · [我掌握的所有 Grok Bot 技巧（2026 年 8 月版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-every-grok-bot-hack-i-know-aug-2026.html)（良辰美） — 增长案例库AI自动化 21 条 Grok Bot 实战技巧：先计划、给收件箱、委派、沉默机制、文件记忆，把你的 bot 编成一支队伍。  
-  归档：`articles/4513-我掌握的所有-Grok-Bot-技巧-2026-年-8-月版-2026.md` · 原文：https://liangchenmei.com/growth/cases/every-grok-bot-hack-i-know-aug-2026/
+  归档：`articles/4524-我掌握的所有-Grok-Bot-技巧-2026-年-8-月版-2026.md` · 原文：https://liangchenmei.com/growth/cases/every-grok-bot-hack-i-know-aug-2026/
 - 2026-12-30 · [每天早晨我都重新教 Claude 一遍，中午它就忘了；一个文件终结了这个循环](https://kingdom7594.github.io/overseas-site-kb/article/s23-every-morning-i-re-taught-claude-my-whole-life-it-forgot-by-lunch-one-file-ended-the-loop.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Every Morning I Re-Taught Claude My Whole Life. It Forgot by Lunch. One File Ended the Loop  
-  归档：`articles/4514-每天早晨我都重新教-Claude-一遍-中午它就忘了-一个文件终结了这个循环-loop.md` · 原文：https://liangchenmei.com/growth/maxed/every-morning-i-re-taught-claude-my-whole-life-it-forgot-by-lunch-one-file-ended-the-loop/
+  归档：`articles/4525-每天早晨我都重新教-Claude-一遍-中午它就忘了-一个文件终结了这个循环-loop.md` · 原文：https://liangchenmei.com/growth/maxed/every-morning-i-re-taught-claude-my-whole-life-it-forgot-by-lunch-one-file-ended-the-loop/
 - 2026-12-30 · [大家都在争论 Kimi K3 跑分，我花 48 小时找到它的真正用途（快收藏）](https://kingdom7594.github.io/overseas-site-kb/article/s23-everyone-s-debating-kimi-k3-benchmarks-i-spent-48-hours-finding-what-it-s-useful-for-save-this.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 Everyone's debating Kimi K3 benchmarks. I spent 48 hours finding what it's useful for. Save thi…  
-  归档：`articles/4517-大家都在争论-Kimi-K3-跑分-我花-48-小时找到它的真正用途-快收藏-this.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-s-debating-kimi-k3-benchmarks-i-spent-48-hours-finding-what-it-s-useful-for-save-this/
+  归档：`articles/4528-大家都在争论-Kimi-K3-跑分-我花-48-小时找到它的真正用途-快收藏-this.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-s-debating-kimi-k3-benchmarks-i-spent-48-hours-finding-what-it-s-useful-for-save-this/
 - 2026-12-30 · [FDE：年薪 100 万美元的 AI 岗位解析](https://kingdom7594.github.io/overseas-site-kb/article/s23-fde-the-1m-year-ai-job-explained.html)（良辰美） — 增长案例库Maxed 归档综合AI搜索优化 FDE: The $1M/Year AI Job Explained  
-  归档：`articles/4524-FDE-年薪-100-万美元的-AI-岗位解析-ined.md` · 原文：https://liangchenmei.com/growth/maxed/fde-the-1m-year-ai-job-explained/
+  归档：`articles/4535-FDE-年薪-100-万美元的-AI-岗位解析-ined.md` · 原文：https://liangchenmei.com/growth/maxed/fde-the-1m-year-ai-job-explained/
 - 2026-12-30 · [Fireworks AI 创始人林峤：Token 成本降 10 倍带来 100 倍用量](https://kingdom7594.github.io/overseas-site-kb/article/s23-fireworks-ai-ceo-lin-qiao-a-10x-token-cost-drop-drives-100x-usage.html)（良辰美） — 增长案例库Maxed 归档综合 Fireworks AI CEO Lin Qiao: A 10x Token-Cost Drop Drives 100x Usage  
-  归档：`articles/4526-Fireworks-AI-创始人林峤-Token-成本降-10-倍带来-100--sage.md` · 原文：https://liangchenmei.com/growth/maxed/fireworks-ai-ceo-lin-qiao-a-10x-token-cost-drop-drives-100x-usage/
+  归档：`articles/4537-Fireworks-AI-创始人林峤-Token-成本降-10-倍带来-100--sage.md` · 原文：https://liangchenmei.com/growth/maxed/fireworks-ai-ceo-lin-qiao-a-10x-token-cost-drop-drives-100x-usage/
 - 2026-12-30 · [B2C 应用史上第一次竞争环境被完全拉平（别迟到）](https://kingdom7594.github.io/overseas-site-kb/article/s23-for-the-1st-time-in-b2c-apps-history-the-playing-field-is-completely-leveled-out-don-t-be-late.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 For the 1st time in B2C Apps history the playing field is completely leveled out ( don't be late…  
-  归档：`articles/4531-B2C-应用史上第一次竞争环境被完全拉平-别迟到-late.md` · 原文：https://liangchenmei.com/growth/maxed/for-the-1st-time-in-b2c-apps-history-the-playing-field-is-completely-leveled-out-don-t-be-late/
+  归档：`articles/4542-B2C-应用史上第一次竞争环境被完全拉平-别迟到-late.md` · 原文：https://liangchenmei.com/growth/maxed/for-the-1st-time-in-b2c-apps-history-the-playing-field-is-completely-leveled-out-don-t-be-late/
 - 2026-12-30 · [从 300 美元订阅到一个自动运转的公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-from-a-300-subscription-to-a-company-that-runs-itself.html)（良辰美） — 增长案例库Maxed 归档AI自动化独立开发 From a $300 Subscription to a Company That Runs Itself  
-  归档：`articles/4536-从-300-美元订阅到一个自动运转的公司-self.md` · 原文：https://liangchenmei.com/growth/maxed/from-a-300-subscription-to-a-company-that-runs-itself/
+  归档：`articles/4547-从-300-美元订阅到一个自动运转的公司-self.md` · 原文：https://liangchenmei.com/growth/maxed/from-a-300-subscription-to-a-company-that-runs-itself/
 - 2026-12-30 · [从循环到图：如何真正运营一支 AI 智能体团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-from-loops-to-graphs-how-to-run-a-real-team-of-ai-agents.html)（良辰美） — 增长案例库Maxed 归档AI自动化 From Loops to Graphs: How to Run a Real Team of AI Agents  
-  归档：`articles/4538-从循环到图-如何真正运营一支-AI-智能体团队-ents.md` · 原文：https://liangchenmei.com/growth/maxed/from-loops-to-graphs-how-to-run-a-real-team-of-ai-agents/
+  归档：`articles/4549-从循环到图-如何真正运营一支-AI-智能体团队-ents.md` · 原文：https://liangchenmei.com/growth/maxed/from-loops-to-graphs-how-to-run-a-real-team-of-ai-agents/
 - 2026-12-30 · [完整指南：把 Hermes Agent 变成你的私人助理](https://kingdom7594.github.io/overseas-site-kb/article/s23-full-guide-turn-hermes-agent-into-your-personal-assistant.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Full Guide: Turn Hermes Agent Into Your Personal Assistant  
-  归档：`articles/4542-完整指南-把-Hermes-Agent-变成你的私人助理-tant.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-turn-hermes-agent-into-your-personal-assistant/
+  归档：`articles/4553-完整指南-把-Hermes-Agent-变成你的私人助理-tant.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-turn-hermes-agent-into-your-personal-assistant/
 - 2026-12-30 · [Grok Agents 完整教程指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-full-tutorial-guide-grok-agents.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Full Tutorial Guide: Grok AGENTS  
-  归档：`articles/4543-Grok-Agents-完整教程指南-ents.md` · 原文：https://liangchenmei.com/growth/maxed/full-tutorial-guide-grok-agents/
+  归档：`articles/4554-Grok-Agents-完整教程指南-ents.md` · 原文：https://liangchenmei.com/growth/maxed/full-tutorial-guide-grok-agents/
 - 2026-12-30 · [博弈论：如何以输掉战役来赢得战争](https://kingdom7594.github.io/overseas-site-kb/article/s23-game-theory-how-to-win-the-war-by-losing-the-battle.html)（良辰美） — 增长案例库Maxed 归档综合 Game Theory: How to Win the War by Losing the Battle  
-  归档：`articles/4545-博弈论-如何以输掉战役来赢得战争-ttle.md` · 原文：https://liangchenmei.com/growth/maxed/game-theory-how-to-win-the-war-by-losing-the-battle/
+  归档：`articles/4556-博弈论-如何以输掉战役来赢得战争-ttle.md` · 原文：https://liangchenmei.com/growth/maxed/game-theory-how-to-win-the-war-by-losing-the-battle/
 - 2026-12-30 · [GLM-5.2：悄悄追上 GPT-5.5 的开源权重模型](https://kingdom7594.github.io/overseas-site-kb/article/s23-glm-5-2-the-open-weight-model-that-quietly-caught-up-to-gpt-5-5.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 GLM-5.2: The Open-Weight Model That Quietly Caught Up to GPT-5.5  
-  归档：`articles/4549-GLM-5-2-悄悄追上-GPT-5-5-的开源权重模型--5-5.md` · 原文：https://liangchenmei.com/growth/maxed/glm-5-2-the-open-weight-model-that-quietly-caught-up-to-gpt-5-5/
+  归档：`articles/4560-GLM-5-2-悄悄追上-GPT-5-5-的开源权重模型--5-5.md` · 原文：https://liangchenmei.com/growth/maxed/glm-5-2-the-open-weight-model-that-quietly-caught-up-to-gpt-5-5/
 - 2026-12-30 · [图工程详解：是什么、何时用、何时不用](https://kingdom7594.github.io/overseas-site-kb/article/s23-graph-engineering-explained-what-it-is-when-to-use-it-and-when-not-to.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Graph Engineering explained: what it is, when to use it and when not to  
-  归档：`articles/4550-图工程详解-是什么-何时用-何时不用-t-to.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-explained-what-it-is-when-to-use-it-and-when-not-to/
+  归档：`articles/4561-图工程详解-是什么-何时用-何时不用-t-to.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-explained-what-it-is-when-to-use-it-and-when-not-to/
 - 2026-12-30 · [图工程：从记笔记到建图谱的 12 步路线图](https://kingdom7594.github.io/overseas-site-kb/article/s23-graph-engineering-the-12-step-roadmap-from-note-taker-to-graph-builder.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 Graph engineering: the 12-step roadmap from note-taker to graph builder.  
-  归档：`articles/4551-图工程-从记笔记到建图谱的-12-步路线图-lder.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-the-12-step-roadmap-from-note-taker-to-graph-builder/
+  归档：`articles/4562-图工程-从记笔记到建图谱的-12-步路线图-lder.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-the-12-step-roadmap-from-note-taker-to-graph-builder/
 - 2026-12-30 · [用 Claude 做图工程：从 0 到图架构师的 14 步路线图（完整课程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-graph-engineering-with-claude-14-step-roadmap-from-0-to-graph-architect-full-course.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Graph Engineering with Claude: 14-Step roadmap from 0 to graph architect (Full Course)  
-  归档：`articles/4552-用-Claude-做图工程-从-0-到图架构师的-14-步路线图-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-with-claude-14-step-roadmap-from-0-to-graph-architect-full-course/
+  归档：`articles/4563-用-Claude-做图工程-从-0-到图架构师的-14-步路线图-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-with-claude-14-step-roadmap-from-0-to-graph-architect-full-course/
 - 2026-12-30 · [用 Claude 做图工程：从循环到图架构师的 11 步路线图](https://kingdom7594.github.io/overseas-site-kb/article/s23-graph-engineering-with-claude-the-11-step-roadmap-from-loops-to-graph-architect.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Graph Engineering with Claude: the 11-Step Roadmap From Loops to Graph Architect  
-  归档：`articles/4553-用-Claude-做图工程-从循环到图架构师的-11-步路线图-tect.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-with-claude-the-11-step-roadmap-from-loops-to-graph-architect/
+  归档：`articles/4564-用-Claude-做图工程-从循环到图架构师的-11-步路线图-tect.md` · 原文：https://liangchenmei.com/growth/maxed/graph-engineering-with-claude-the-11-step-roadmap-from-loops-to-graph-architect/
 - 2026-12-30 · [Grok Bot：一条真正能盈利的路](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-a-real-way-to-make-a-profit.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 Grok Bot: a real way to make a profit  
-  归档：`articles/4554-Grok-Bot-一条真正能盈利的路-ofit.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-a-real-way-to-make-a-profit/
+  归档：`articles/4565-Grok-Bot-一条真正能盈利的路-ofit.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-a-real-way-to-make-a-profit/
 - 2026-12-30 · [Grok Bot 最佳实践](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-best-practices.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 Grok Bot Best Practices 中文译文 · 11k 字  
-  归档：`articles/4555-Grok-Bot-最佳实践-ices.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-best-practices/
+  归档：`articles/4566-Grok-Bot-最佳实践-ices.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-best-practices/
 - 2026-12-30 · [Grok Bot：10 步把日常事务交给机器人](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-how-to-hand-your-routine-to-a-bot-in-10-steps.html)（良辰美） — 增长案例库Maxed 归档AI自动化 GROK BOT: HOW TO HAND YOUR ROUTINE TO A BOT IN 10 STEPS  
-  归档：`articles/4557-Grok-Bot-10-步把日常事务交给机器人-teps.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-how-to-hand-your-routine-to-a-bot-in-10-steps/
+  归档：`articles/4568-Grok-Bot-10-步把日常事务交给机器人-teps.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-how-to-hand-your-routine-to-a-bot-in-10-steps/
 - 2026-12-30 · [Grok Bot 正把一个人变成整个 AI 团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-is-turning-one-person-into-an-entire-ai-team.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Grok Bot Is Turning One Person Into an Entire AI Team  
-  归档：`articles/4559-Grok-Bot-正把一个人变成整个-AI-团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-is-turning-one-person-into-an-entire-ai-team/
+  归档：`articles/4570-Grok-Bot-正把一个人变成整个-AI-团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-is-turning-one-person-into-an-entire-ai-team/
 - 2026-12-30 · [Grok Bot + Kimi K3：如何搭建月入 10 万的 AI 团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-kimi-k3-here-s-how-to-build-an-ai-team-that-generates-100k-month.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Grok Bot + Kimi K3. Here’s how to build an AI team that generates $100k/month.  
-  归档：`articles/4560-Grok-Bot-Kimi-K3-如何搭建月入-10-万的-AI-团队-onth.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-kimi-k3-here-s-how-to-build-an-ai-team-that-generates-100k-month/
+  归档：`articles/4571-Grok-Bot-Kimi-K3-如何搭建月入-10-万的-AI-团队-onth.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-kimi-k3-here-s-how-to-build-an-ai-team-that-generates-100k-month/
 - 2026-12-30 · [Grok Bot 不是聊天，而是有自己电脑的员工——A 到 Z 拆解](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-not-a-chat-but-an-employee-with-its-own-computer-the-a-to-z-breakdown.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Grok Bot: Not a Chat, but an Employee With Its Own Computer. The A-to-Z Breakdown  
-  归档：`articles/4562-Grok-Bot-不是聊天-而是有自己电脑的员工-A-到-Z-拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-not-a-chat-but-an-employee-with-its-own-computer-the-a-to-z-breakdown/
+  归档：`articles/4573-Grok-Bot-不是聊天-而是有自己电脑的员工-A-到-Z-拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-not-a-chat-but-an-employee-with-its-own-computer-the-a-to-z-breakdown/
 - 2026-12-30 · [Grok Bot 完整设置与使用指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-the-complete-setup-and-usage-guide.html)（良辰美） — 增长案例库AI自动化 把 Grok Bot 从聊天机器人变成一支团队：招聘式描述、可逆性授权、登录交接、技能与 routine 编排。  
-  归档：`articles/4563-Grok-Bot-完整设置与使用指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/grok-bot-the-complete-setup-and-usage-guide/
+  归档：`articles/4574-Grok-Bot-完整设置与使用指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/grok-bot-the-complete-setup-and-usage-guide/
 - 2026-12-30 · [Grok Bot 交易台：10 步运营 8 智能体加密交易桌（完整教程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-trading-floor-how-to-run-an-8-agent-crypto-desk-in-10-steps-full-tutorial.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Grok Bot Trading Floor: how to run an 8-agent crypto desk in 10 Steps (Full-tutorial)  
-  归档：`articles/4564-Grok-Bot-交易台-10-步运营-8-智能体加密交易桌-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-trading-floor-how-to-run-an-8-agent-crypto-desk-in-10-steps-full-tutorial/
+  归档：`articles/4575-Grok-Bot-交易台-10-步运营-8-智能体加密交易桌-完整教程-rial.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-trading-floor-how-to-run-an-8-agent-crypto-desk-in-10-steps-full-tutorial/
 - 2026-12-30 · [Grok Bot + Kimi K3：胜过雇佣任何人的完整 A-Z 搭建指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-grok-bot-with-kimi-k3-complete-a-z-guide-to-the-setup-that-beats-hiring-anyone.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Grok Bot with Kimi K3: Complete A–Z Guide to the Setup That Beats Hiring Anyone  
-  归档：`articles/4565-Grok-Bot-Kimi-K3-胜过雇佣任何人的完整-A-Z-搭建指南-yone.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-with-kimi-k3-complete-a-z-guide-to-the-setup-that-beats-hiring-anyone/
+  归档：`articles/4576-Grok-Bot-Kimi-K3-胜过雇佣任何人的完整-A-Z-搭建指南-yone.md` · 原文：https://liangchenmei.com/growth/maxed/grok-bot-with-kimi-k3-complete-a-z-guide-to-the-setup-that-beats-hiring-anyone/
 - 2026-12-30 · [Grokbot 101：你需要知道的一切](https://kingdom7594.github.io/overseas-site-kb/article/s23-grokbot-101-everything-you-need-to-know.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 Grokbot 101: Everything you need to know  
-  归档：`articles/4566-Grokbot-101-你需要知道的一切-know.md` · 原文：https://liangchenmei.com/growth/maxed/grokbot-101-everything-you-need-to-know/
+  归档：`articles/4577-Grokbot-101-你需要知道的一切-know.md` · 原文：https://liangchenmei.com/growth/maxed/grokbot-101-everything-you-need-to-know/
 - 2026-12-30 · [距 GTA 6 发售还有 117 天——一个人用 MiniMax M3 就能搭建整个周边经济](https://kingdom7594.github.io/overseas-site-kb/article/s23-gta-6-drops-in-117-days-one-person-with-minimax-m3-can-build-the-entire-economy-around-it.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 GTA 6 drops in 117 days. one person with MiniMax M3 can build the entire economy around it  
-  归档：`articles/4568-距-GTA-6-发售还有-117-天-一个人用-MiniMax-M3-就能搭建整-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/gta-6-drops-in-117-days-one-person-with-minimax-m3-can-build-the-entire-economy-around-it/
+  归档：`articles/4579-距-GTA-6-发售还有-117-天-一个人用-MiniMax-M3-就能搭建整-d-it.md` · 原文：https://liangchenmei.com/growth/maxed/gta-6-drops-in-117-days-one-person-with-minimax-m3-can-build-the-entire-economy-around-it/
 - 2026-12-30 · [他一晚上做好网站再卖 2000 到 5000 美元，一行代码都不用写](https://kingdom7594.github.io/overseas-site-kb/article/s23-he-builds-websites-in-one-evening-and-sells-them-for-2-5k-without-writing-a-single-line-of-code.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 He builds websites in one evening and sells them for $2–5K. Without writing a single line of c…  
-  归档：`articles/4570-他一晚上做好网站再卖-2000-到-5000-美元-一行代码都不用写-code.md` · 原文：https://liangchenmei.com/growth/maxed/he-builds-websites-in-one-evening-and-sells-them-for-2-5k-without-writing-a-single-line-of-code/
+  归档：`articles/4581-他一晚上做好网站再卖-2000-到-5000-美元-一行代码都不用写-code.md` · 原文：https://liangchenmei.com/growth/maxed/he-builds-websites-in-one-evening-and-sells-them-for-2-5k-without-writing-a-single-line-of-code/
 - 2026-12-30 · [Hermes 智能体完整指南：架构、搭建与自我进化循环](https://kingdom7594.github.io/overseas-site-kb/article/s23-hermes-agent-full-guide-architecture-setup-and-the-self-improving-loop.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Hermes Agent FULL GUIDE: Architecture, Setup, and the Self-Improving Loop  
-  归档：`articles/4573-Hermes-智能体完整指南-架构-搭建与自我进化循环-loop.md` · 原文：https://liangchenmei.com/growth/maxed/hermes-agent-full-guide-architecture-setup-and-the-self-improving-loop/
+  归档：`articles/4584-Hermes-智能体完整指南-架构-搭建与自我进化循环-loop.md` · 原文：https://liangchenmei.com/growth/maxed/hermes-agent-full-guide-architecture-setup-and-the-self-improving-loop/
 - 2026-12-30 · [如何让 Claude 成为记得计划为何变更的队友](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-claude-becomes-the-teammate-who-remembers-why-the-plan-changed.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 How Claude becomes the teammate who remembers why the plan changed  
-  归档：`articles/4575-如何让-Claude-成为记得计划为何变更的队友-nged.md` · 原文：https://liangchenmei.com/growth/maxed/how-claude-becomes-the-teammate-who-remembers-why-the-plan-changed/
+  归档：`articles/4586-如何让-Claude-成为记得计划为何变更的队友-nged.md` · 原文：https://liangchenmei.com/growth/maxed/how-claude-becomes-the-teammate-who-remembers-why-the-plan-changed/
 - 2026-12-30 · [GTA 6 与 Claude Code 如何在 2026 年让你成为百万富翁](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-gta-6-and-claude-code-will-make-you-a-millionaire-in-2026.html)（良辰美） — 增长案例库变现与定价 GTA 6 带来创作者经济，Claude Code 把 Lua/3D 门槛清零，可做服务器、卖脚本、卖资产、做活 NPC 四路变现  
-  归档：`articles/4581-GTA-6-与-Claude-Code-如何在-2026-年让你成为百万富翁-2026.md` · 原文：https://liangchenmei.com/growth/cases/how-gta-6-and-claude-code-will-make-you-a-millionaire-in-2026/
+  归档：`articles/4592-GTA-6-与-Claude-Code-如何在-2026-年让你成为百万富翁-2026.md` · 原文：https://liangchenmei.com/growth/cases/how-gta-6-and-claude-code-will-make-you-a-millionaire-in-2026/
 - 2026-12-30 · [我用 Claude AI 把无人出镜 YouTube 频道做到月入 4.1 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-faceless-youtube-channel-to-41k-month-using-claude-ai.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 HOW I BUILT A FACELESS YOUTUBE CHANNEL TO $41k/MONTH USING CLAUDE AI  
-  归档：`articles/4586-我用-Claude-AI-把无人出镜-YouTube-频道做到月入-4-1-万美-e-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-faceless-youtube-channel-to-41k-month-using-claude-ai/
+  归档：`articles/4597-我用-Claude-AI-把无人出镜-YouTube-频道做到月入-4-1-万美-e-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-faceless-youtube-channel-to-41k-month-using-claude-ai/
 - 2026-12-30 · [我如何搭建用最短诚实循环教授任何技能的 Grok Bot 系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-grok-bot-system-that-teaches-any-skill-in-the-shortest-honest-loop.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How I Built a Grok Bot System That Teaches Any Skill in the Shortest Honest Loop  
-  归档：`articles/4588-我如何搭建用最短诚实循环教授任何技能的-Grok-Bot-系统-loop.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-grok-bot-system-that-teaches-any-skill-in-the-shortest-honest-loop/
+  归档：`articles/4599-我如何搭建用最短诚实循环教授任何技能的-Grok-Bot-系统-loop.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-grok-bot-system-that-teaches-any-skill-in-the-shortest-honest-loop/
 - 2026-12-30 · [我如何用 Higgsfield MCP 打造我的 AI 视频机器](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-my-ai-video-machine-with-higgsfield-mcp.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 How I Built My AI Video Machine with Higgsfield MCP  
-  归档：`articles/4594-我如何用-Higgsfield-MCP-打造我的-AI-视频机器--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-my-ai-video-machine-with-higgsfield-mcp/
+  归档：`articles/4605-我如何用-Higgsfield-MCP-打造我的-AI-视频机器--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-my-ai-video-machine-with-higgsfield-mcp/
 - 2026-12-30 · [我如何用 AI 做设计](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-design-with-ai.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变AI搜索优化 How I Design with AI.  
-  归档：`articles/4601-我如何用-AI-做设计-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-design-with-ai/
+  归档：`articles/4612-我如何用-AI-做设计-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-design-with-ai/
 - 2026-12-30 · [我如何把 Claude Code + Opus 4.8 变成团队里最好的工程师](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-turned-claude-code-opus-4-8-into-the-best-engineer-on-my-team.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How I Turned Claude Code + Opus 4.8 into the Best Engineer on My Team  
-  归档：`articles/4616-我如何把-Claude-Code-Opus-4-8-变成团队里最好的工程师-team.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-turned-claude-code-opus-4-8-into-the-best-engineer-on-my-team/
+  归档：`articles/4627-我如何把-Claude-Code-Opus-4-8-变成团队里最好的工程师-team.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-turned-claude-code-opus-4-8-into-the-best-engineer-on-my-team/
 - 2026-12-30 · [我如何用 Claude Fable 5 打造月入 1 万美元的无人出镜 AI 故事频道](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-claude-fable-5-to-build-10k-mo-faceless-ai-story-channels.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How I Use Claude Fable 5 to Build $10k/Mo Faceless AI Story Channels  
-  归档：`articles/4618-我如何用-Claude-Fable-5-打造月入-1-万美元的无人出镜-AI-故-nels.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-fable-5-to-build-10k-mo-faceless-ai-story-channels/
+  归档：`articles/4629-我如何用-Claude-Fable-5-打造月入-1-万美元的无人出镜-AI-故-nels.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-fable-5-to-build-10k-mo-faceless-ai-story-channels/
 - 2026-12-30 · [我如何用 Claude 月赚 20 万美元（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-claude-to-make-200-000-mo-full-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How I use claude to make $200,000/mo ( FULL GUIDE )  
-  归档：`articles/4620-我如何用-Claude-月赚-20-万美元-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-to-make-200-000-mo-full-guide/
+  归档：`articles/4631-我如何用-Claude-月赚-20-万美元-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-claude-to-make-200-000-mo-full-guide/
 - 2026-12-30 · [我如何用 Grok Bot 做营销，你也可以](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-use-grok-bot-to-run-marketing-and-how-you-can-too.html)（良辰美） — 增长案例库Maxed 归档AI自动化产品增长与裂变 How I Use Grok Bot to Run Marketing (and how you can too)  
-  归档：`articles/4621-我如何用-Grok-Bot-做营销-你也可以--too.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-grok-bot-to-run-marketing-and-how-you-can-too/
+  归档：`articles/4632-我如何用-Grok-Bot-做营销-你也可以--too.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-use-grok-bot-to-run-marketing-and-how-you-can-too/
 - 2026-12-30 · [我如何从月入 600 到 1.4 万：Elon 的 Grok + Kimi 的大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-went-from-600-month-to-14-elon-s-grok-kimi-s-brain.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 HOW I WENT FROM $600/MONTH TO $14. ELON'S GROK + KIMI'S BRAIN  
-  归档：`articles/4624-我如何从月入-600-到-1-4-万-Elon-的-Grok-Kimi-的大脑-rain.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-went-from-600-month-to-14-elon-s-grok-kimi-s-brain/
+  归档：`articles/4635-我如何从月入-600-到-1-4-万-Elon-的-Grok-Kimi-的大脑-rain.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-went-from-600-month-to-14-elon-s-grok-kimi-s-brain/
 - 2026-12-30 · [Obsidian + Claude 如何让我生产力提升 10 倍](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-obsidian-claude-made-me-10x-more-productive.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How Obsidian + Claude Made Me 10x More Productive  
-  归档：`articles/4628-Obsidian-Claude-如何让我生产力提升-10-倍-tive.md` · 原文：https://liangchenmei.com/growth/maxed/how-obsidian-claude-made-me-10x-more-productive/
+  归档：`articles/4639-Obsidian-Claude-如何让我生产力提升-10-倍-tive.md` · 原文：https://liangchenmei.com/growth/maxed/how-obsidian-claude-made-me-10x-more-productive/
 - 2026-12-30 · [量化交易员如何构建自我进化的交易 Agent（完整框架）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-quants-build-trading-agents-that-improve-themselves-full-framework.html)（良辰美） — 增长案例库Maxed 归档AI自动化数据与实验 How Quants Build Trading Agents That Improve Themselves (Full Framework)  
-  归档：`articles/4631-量化交易员如何构建自我进化的交易-Agent-完整框架-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-build-trading-agents-that-improve-themselves-full-framework/
+  归档：`articles/4642-量化交易员如何构建自我进化的交易-Agent-完整框架-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-build-trading-agents-that-improve-themselves-full-framework/
 - 2026-12-30 · [量化交易员如何用图工程保护超额收益（完整框架）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-quants-use-graph-engineering-to-protect-alpha-full-framework.html)（良辰美） — 增长案例库Maxed 归档AI自动化数据与实验 How Quants Use Graph Engineering to Protect Alpha (Full Framework)  
-  归档：`articles/4633-量化交易员如何用图工程保护超额收益-完整框架-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-use-graph-engineering-to-protect-alpha-full-framework/
+  归档：`articles/4644-量化交易员如何用图工程保护超额收益-完整框架-work.md` · 原文：https://liangchenmei.com/growth/maxed/how-quants-use-graph-engineering-to-protect-alpha-full-framework/
 - 2026-12-30 · [如何真正设置 Claude Projects（大多数人不知道的完整课程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-actually-set-up-claude-projects-that-most-users-don-t-know-full-course.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Actually Set Up Claude Projects That Most Users Don't Know - Full course  
-  归档：`articles/4643-如何真正设置-Claude-Projects-大多数人不知道的完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-set-up-claude-projects-that-most-users-don-t-know-full-course/
+  归档：`articles/4654-如何真正设置-Claude-Projects-大多数人不知道的完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-set-up-claude-projects-that-most-users-don-t-know-full-course/
 - 2026-12-30 · [真正用好 Claude：6 个解锁剩下 90% 能力的工作流](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-actually-use-claude-6-workflows-that-unlock-the-other-90.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Actually Use Claude: 6 Workflows That Unlock the Other 90%  
-  归档：`articles/4644-真正用好-Claude-6-个解锁剩下-90-能力的工作流-r-90.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-use-claude-6-workflows-that-unlock-the-other-90/
+  归档：`articles/4655-真正用好-Claude-6-个解锁剩下-90-能力的工作流-r-90.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-use-claude-6-workflows-that-unlock-the-other-90/
 - 2026-12-30 · [如何用 Claude 自动化一个月入 8000 美元的 YouTube 频道](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-automate-a-8-000-month-youtube-channel-with-claude.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How to Automate a $8,000/Month YouTube Channel With Claude  
-  归档：`articles/4646-如何用-Claude-自动化一个月入-8000-美元的-YouTube-频道-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-automate-a-8-000-month-youtube-channel-with-claude/
+  归档：`articles/4657-如何用-Claude-自动化一个月入-8000-美元的-YouTube-频道-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-automate-a-8-000-month-youtube-channel-with-claude/
 - 2026-12-30 · [如何为应用营销自动化你的 AI UGC 工作流](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-automate-your-ai-ugc-workflow-for-app-marketing.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 How to Automate Your AI UGC Workflow for App Marketing  
-  归档：`articles/4647-如何为应用营销自动化你的-AI-UGC-工作流-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-automate-your-ai-ugc-workflow-for-app-marketing/
+  归档：`articles/4658-如何为应用营销自动化你的-AI-UGC-工作流-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-automate-your-ai-ugc-workflow-for-app-marketing/
 - 2026-12-30 · [如何成为 AI 原生](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-ai-native.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化综合 HOW TO BECOME AI NATIVE?  
-  归档：`articles/4651-如何成为-AI-原生-tive.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-ai-native/
+  归档：`articles/4662-如何成为-AI-原生-tive.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-ai-native/
 - 2026-12-30 · [如何在 6 个月内成为智能体 AI 工程师](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-an-agentic-ai-engineer-in-6-months.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 How To Become an Agentic AI Engineer in 6 Months  
-  归档：`articles/4652-如何在-6-个月内成为智能体-AI-工程师-nths.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-an-agentic-ai-engineer-in-6-months/
+  归档：`articles/4663-如何在-6-个月内成为智能体-AI-工程师-nths.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-an-agentic-ai-engineer-in-6-months/
 - 2026-12-30 · [2026 年如何不靠计算机学位成为 AI 工程师](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-an-ai-engineer-in-2026-without-a-cs-degree.html)（良辰美） — 增长案例库Maxed 归档综合 How To Become An AI Engineer in 2026 (Without a CS Degree)  
-  归档：`articles/4653-2026-年如何不靠计算机学位成为-AI-工程师-gree.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-an-ai-engineer-in-2026-without-a-cs-degree/
+  归档：`articles/4664-2026-年如何不靠计算机学位成为-AI-工程师-gree.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-an-ai-engineer-in-2026-without-a-cs-degree/
 - 2026-12-30 · [用 AI 打造 $1B 一人公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-1b-1-person-company-using-ai.html)（良辰美） — 增长案例库AI自动化 把 Claude Project 变成懂你业务的大脑：四份档案+每周简报+角色分工+流程文件，AI 干活，你只留决策位  
-  归档：`articles/4658-用-AI-打造-1B-一人公司-g-ai.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-1b-1-person-company-using-ai/
+  归档：`articles/4669-用-AI-打造-1B-一人公司-g-ai.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-1b-1-person-company-using-ai/
 - 2026-12-30 · [如何用免费 AI 工具打造价值 1 万美元的网站（无需代码与设计）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-10-000-website-with-free-ai-tools-no-code-no-design-skills.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 How to Build a $10,000 Website With Free AI Tools (No Code, No Design Skills)  
-  归档：`articles/4660-如何用免费-AI-工具打造价值-1-万美元的网站-无需代码与设计-ills.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-10-000-website-with-free-ai-tools-no-code-no-design-skills/
+  归档：`articles/4671-如何用免费-AI-工具打造价值-1-万美元的网站-无需代码与设计-ills.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-10-000-website-with-free-ai-tools-no-code-no-design-skills/
 - 2026-12-30 · [如何用 Grok 4.6 + Whop 从一个终端搭建月入 1 万的 AI 业务](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-10k-mo-ai-business-with-grok-4-6-whop-from-one-terminal.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How to Build a $10K/mo AI Business With Grok 4.6 + Whop From One Terminal  
-  归档：`articles/4661-如何用-Grok-4-6-Whop-从一个终端搭建月入-1-万的-AI-业务-inal.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-10k-mo-ai-business-with-grok-4-6-whop-from-one-terminal/
+  归档：`articles/4672-如何用-Grok-4-6-Whop-从一个终端搭建月入-1-万的-AI-业务-inal.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-10k-mo-ai-business-with-grok-4-6-whop-from-one-terminal/
 - 2026-12-30 · [如何用 Hermes 搭建 7x24 AI 智能体团队：从 5 美元 VPS 到五智能体流水线的 16 步](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-24-7-ai-agent-team-with-hermes-16-steps-from-a-5-vps-to-a-five-agent-pipeline.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to build a 24/7 AI agent team with Hermes: 16 steps from a $5 VPS to a five-agent pipeline  
-  归档：`articles/4662-如何用-Hermes-搭建-7x24-AI-智能体团队-从-5-美元-VPS-到-line.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-ai-agent-team-with-hermes-16-steps-from-a-5-vps-to-a-five-agent-pipeline/
+  归档：`articles/4673-如何用-Hermes-搭建-7x24-AI-智能体团队-从-5-美元-VPS-到-line.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-ai-agent-team-with-hermes-16-steps-from-a-5-vps-to-a-five-agent-pipeline/
 - 2026-12-30 · [如何用 Grok Bot 搭建 7x24 做市台（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide-2.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 How to Build a 24/7 Market Making Desk on Grok Bot (Complete Guide)  
-  归档：`articles/4664-如何用-Grok-Bot-搭建-7x24-做市台-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide/
+  归档：`articles/4675-如何用-Grok-Bot-搭建-7x24-做市台-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide/
 - 2026-12-30 · [如何搭建把未接电话变成 4000 美元支票的 Claude 系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-claude-system-that-turns-missed-calls-into-4-000-checks.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 How to Build a Claude System That Turns Missed Calls Into $4,000 Checks  
-  归档：`articles/4667-如何搭建把未接电话变成-4000-美元支票的-Claude-系统-ecks.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-claude-system-that-turns-missed-calls-into-4-000-checks/
+  归档：`articles/4678-如何搭建把未接电话变成-4000-美元支票的-Claude-系统-ecks.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-claude-system-that-turns-missed-calls-into-4-000-checks/
 - 2026-12-30 · [如何打造一个永远不会忘记你的 Claude](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-claude-that-never-forgets-you.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Build a Claude That Never Forgets You  
-  归档：`articles/4668-如何打造一个永远不会忘记你的-Claude--you.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-claude-that-never-forgets-you/
+  归档：`articles/4679-如何打造一个永远不会忘记你的-Claude--you.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-claude-that-never-forgets-you/
 - 2026-12-30 · [如何用 Hermes Agent 做每月产出 400 万观看的切片页（分步指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-clipping-page-that-prints-4m-views-a-month-with-hermes-agent-step-by-step-guide.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI自动化 How To Build A Clipping Page That Prints 4M Views A Month With Hermes Agent (Step-by-step g…  
-  归档：`articles/4669-如何用-Hermes-Agent-做每月产出-400-万观看的切片页-分步指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-clipping-page-that-prints-4m-views-a-month-with-hermes-agent-step-by-step-guide/
+  归档：`articles/4680-如何用-Hermes-Agent-做每月产出-400-万观看的切片页-分步指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-clipping-page-that-prints-4m-views-a-month-with-hermes-agent-step-by-step-guide/
 - 2026-12-30 · [如何用 Kimi K3 搭建公司操作系统（构建者指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-company-os-using-kimi-k3-builder-s-guide-2.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Build a Company OS using Kimi K3 (Builder's Guide)  
-  归档：`articles/4670-如何用-Kimi-K3-搭建公司操作系统-构建者指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-company-os-using-kimi-k3-builder-s-guide/
+  归档：`articles/4681-如何用-Kimi-K3-搭建公司操作系统-构建者指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-company-os-using-kimi-k3-builder-s-guide/
 - 2026-12-30 · [2026 年如何组建多模型 AI 团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-multi-model-ai-team-in-2026.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 How To Build a Multi-Model AI Team in 2026  
-  归档：`articles/4674-2026-年如何组建多模型-AI-团队-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-multi-model-ai-team-in-2026/
+  归档：`articles/4685-2026-年如何组建多模型-AI-团队-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-multi-model-ai-team-in-2026/
 - 2026-12-30 · [如何用 Grok Bot 打造一人公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-one-person-company-using-grok-bot.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 How To Build a One-Person Company Using Grok Bot  
-  归档：`articles/4676-如何用-Grok-Bot-打造一人公司--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-company-using-grok-bot/
+  归档：`articles/4687-如何用-Grok-Bot-打造一人公司--bot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-one-person-company-using-grok-bot/
 - 2026-12-30 · [如何用 Claude 搭建 RAG 系统：让 AI 跑在你自己的数据上（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-rag-system-using-claude-an-ai-that-runs-on-your-own-data-full-guide.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Build A RAG System Using Claude: An AI That Runs on Your Own Data (Full Guide)  
-  归档：`articles/4679-如何用-Claude-搭建-RAG-系统-让-AI-跑在你自己的数据上-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-rag-system-using-claude-an-ai-that-runs-on-your-own-data-full-guide/
+  归档：`articles/4690-如何用-Claude-搭建-RAG-系统-让-AI-跑在你自己的数据上-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-rag-system-using-claude-an-ai-that-runs-on-your-own-data-full-guide/
 - 2026-12-30 · [如何打造一群在你睡觉时交付生产代码的 AI Agent](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-swarm-of-ai-agents-that-ships-production-code-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Build a Swarm of AI Agents That Ships Production Code While You Sleep  
-  归档：`articles/4681-如何打造一群在你睡觉时交付生产代码的-AI-Agent-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-swarm-of-ai-agents-that-ships-production-code-while-you-sleep/
+  归档：`articles/4692-如何打造一群在你睡觉时交付生产代码的-AI-Agent-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-swarm-of-ai-agents-that-ships-production-code-while-you-sleep/
 - 2026-12-30 · [如何在 Claude Code 里打造零人头的营收团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-zero-headcount-revenue-team-in-claude-code.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 How to Build a Zero-Headcount Revenue Team in Claude Code  
-  归档：`articles/4682-如何在-Claude-Code-里打造零人头的营收团队-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-zero-headcount-revenue-team-in-claude-code/
+  归档：`articles/4693-如何在-Claude-Code-里打造零人头的营收团队-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-zero-headcount-revenue-team-in-claude-code/
 - 2026-12-30 · [如何构建真正能交付的 AI 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-ai-agents-that-actually-ship.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How To Build AI Agents That Actually Ship  
-  归档：`articles/4683-如何构建真正能交付的-AI-智能体-ship.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-ai-agents-that-actually-ship/
+  归档：`articles/4694-如何构建真正能交付的-AI-智能体-ship.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-ai-agents-that-actually-ship/
 - 2026-12-30 · [如何构建在你睡觉时寻找商机的智能体图](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-agent-graph-that-finds-business-opportunities-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化产品增长与裂变 How to Build an Agent Graph That Finds Business Opportunities While You Sleep.  
-  归档：`articles/4685-如何构建在你睡觉时寻找商机的智能体图-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agent-graph-that-finds-business-opportunities-while-you-sleep/
+  归档：`articles/4696-如何构建在你睡觉时寻找商机的智能体图-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agent-graph-that-finds-business-opportunities-while-you-sleep/
 - 2026-12-30 · [用 Kimi K3 构建 Agentic OS（构建者指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-agentic-os-using-kimi-k3-builder-s-guide.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Build an Agentic OS Using Kimi K3 ( Builder's Guide )  
-  归档：`articles/4686-用-Kimi-K3-构建-Agentic-OS-构建者指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agentic-os-using-kimi-k3-builder-s-guide/
+  归档：`articles/4697-用-Kimi-K3-构建-Agentic-OS-构建者指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agentic-os-using-kimi-k3-builder-s-guide/
 - 2026-12-30 · [用 Fable 5 构建 Agentic OS 的构建者指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Build an Agentic OS with Fable 5 – The Builder’s Guide  
-  归档：`articles/4687-用-Fable-5-构建-Agentic-OS-的构建者指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/
+  归档：`articles/4698-用-Fable-5-构建-Agentic-OS-的构建者指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-agentic-os-with-fable-5-the-builder-s-guide/
 - 2026-12-30 · [如何打造 AI 原生公司：招聘、标准与节奏](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-native-company-hiring-standards-and-cadence.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化产品增长与裂变 How to Build an AI-Native Company: Hiring, Standards, and Cadence  
-  归档：`articles/4693-如何打造-AI-原生公司-招聘-标准与节奏-ence.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-native-company-hiring-standards-and-cadence/
+  归档：`articles/4704-如何打造-AI-原生公司-招聘-标准与节奏-ence.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-native-company-hiring-standards-and-cadence/
 - 2026-12-30 · [用 Claude 和 Obsidian 打造每天都在变聪明的 AI 第二大脑（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-second-brain-with-claude-and-obsidian-that-gets-smarter-every-day-full-guide.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 How to Build an AI Second Brain With Claude and Obsidian That Gets Smarter Every Day (Full G…  
-  归档：`articles/4694-用-Claude-和-Obsidian-打造每天都在变聪明的-AI-第二大脑-完-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-second-brain-with-claude-and-obsidian-that-gets-smarter-every-day-full-guide/
+  归档：`articles/4705-用-Claude-和-Obsidian-打造每天都在变聪明的-AI-第二大脑-完-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-second-brain-with-claude-and-obsidian-that-gets-smarter-every-day-full-guide/
 - 2026-12-30 · [如何在 Claude Code 里搭建 AI 视频工作室](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-video-studio-in-claude-code.html)（良辰美） — 增长案例库Maxed 归档内容营销AI自动化 中文译文 · 16k 字 一句话摘要 用 Claude Code 搭建 AI 视频工作室  
-  归档：`articles/4696-如何在-Claude-Code-里搭建-AI-视频工作室-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-video-studio-in-claude-code/
+  归档：`articles/4707-如何在-Claude-Code-里搭建-AI-视频工作室-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-video-studio-in-claude-code/
 - 2026-12-30 · [如何做 iOS 应用：从想法到月入 3 万美元（新手指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ios-app-from-idea-to-30-000-month-a-guide-for-noobs.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 How to Build an iOS App: From Idea to $30,000/Month (A Guide for NOOBS)  
-  归档：`articles/4697-如何做-iOS-应用-从想法到月入-3-万美元-新手指南-oobs.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ios-app-from-idea-to-30-000-month-a-guide-for-noobs/
+  归档：`articles/4708-如何做-iOS-应用-从想法到月入-3-万美元-新手指南-oobs.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ios-app-from-idea-to-30-000-month-a-guide-for-noobs/
 - 2026-12-30 · [如何构建并销售月入 1 万美元的 AI 语音代理](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-and-sell-ai-voice-agents-that-generate-10k-month.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 How To Build and Sell AI Voice Agents That Generate $10K/Month  
-  归档：`articles/4698-如何构建并销售月入-1-万美元的-AI-语音代理-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-and-sell-ai-voice-agents-that-generate-10k-month/
+  归档：`articles/4709-如何构建并销售月入-1-万美元的-AI-语音代理-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-and-sell-ai-voice-agents-that-generate-10k-month/
 - 2026-12-30 · [如何用 Claude Code 开发应用并赚 26436 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-apps-with-claude-code-and-make-26-436.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 How to Build Apps with Claude Code and Make $26,436  
-  归档：`articles/4699-如何用-Claude-Code-开发应用并赚-26436-美元--436.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-apps-with-claude-code-and-make-26-436/
+  归档：`articles/4710-如何用-Claude-Code-开发应用并赚-26436-美元--436.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-apps-with-claude-code-and-make-26-436/
 - 2026-12-30 · [如何用 Grok Bot 搭建收入系统（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-revenue-systems-with-grok-bot-full-guide-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 how to build revenue systems with grok bot (FULL GUIDE)  
-  归档：`articles/4700-如何用-Grok-Bot-搭建收入系统-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-revenue-systems-with-grok-bot-full-guide/
+  归档：`articles/4711-如何用-Grok-Bot-搭建收入系统-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-revenue-systems-with-grok-bot-full-guide/
 - 2026-12-30 · [如何用 Claude 和 Obsidian 打造第二 AI 大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-second-ai-brain-with-claude-and-obsidian.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 How to build second Ai-Brain With Claude and Obsidian  
-  归档：`articles/4702-如何用-Claude-和-Obsidian-打造第二-AI-大脑-dian.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-second-ai-brain-with-claude-and-obsidian/
+  归档：`articles/4713-如何用-Claude-和-Obsidian-打造第二-AI-大脑-dian.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-second-ai-brain-with-claude-and-obsidian/
 - 2026-12-30 · [如何用 Kimi K3 构建你的第一个 AI Agent 循环（含精确配置）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-your-first-ai-agent-loop-with-kimi-k3-exact-setup-inside.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Build Your First AI Agent Loop With Kimi K3 (Exact Setup Inside)  
-  归档：`articles/4703-如何用-Kimi-K3-构建你的第一个-AI-Agent-循环-含精确配置-side.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-first-ai-agent-loop-with-kimi-k3-exact-setup-inside/
+  归档：`articles/4714-如何用-Kimi-K3-构建你的第一个-AI-Agent-循环-含精确配置-side.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-first-ai-agent-loop-with-kimi-k3-exact-setup-inside/
 - 2026-12-30 · [如何搭建你的第一个智能体团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-your-first-team-of-agents.html)（良辰美） — 增长案例库Maxed 归档AI自动化 中文译文 · 14k 字 一句话摘要 搭建首个 AI 智能体团队  
-  归档：`articles/4704-如何搭建你的第一个智能体团队-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-first-team-of-agents/
+  归档：`articles/4715-如何搭建你的第一个智能体团队-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-first-team-of-agents/
 - 2026-12-30 · [如何建立你自己的 100 万条线索数据库](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-your-own-1-million-lead-database.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 how to build your own 1 million lead database  
-  归档：`articles/4705-如何建立你自己的-100-万条线索数据库-base.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-own-1-million-lead-database/
+  归档：`articles/4716-如何建立你自己的-100-万条线索数据库-base.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-own-1-million-lead-database/
 - 2026-12-30 · [如何打造你自己的 JARVIS：个人 AI 操作系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-your-own-jarvis-a-personal-ai-operating-sistem.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 HOW TO BUILD YOUR OWN JARVIS: A PERSONAL AI OPERATING SISTEM  
-  归档：`articles/4706-如何打造你自己的-JARVIS-个人-AI-操作系统-stem.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-own-jarvis-a-personal-ai-operating-sistem/
+  归档：`articles/4717-如何打造你自己的-JARVIS-个人-AI-操作系统-stem.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-your-own-jarvis-a-personal-ai-operating-sistem/
 - 2026-12-30 · [如何用 AI 征服所有人（完整课程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-conquer-everyone-with-ai-full-course.html)（良辰美） — 增长案例库Maxed 归档综合 How to conquer everyone with AI (FULL Course)  
-  归档：`articles/4709-如何用-AI-征服所有人-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-conquer-everyone-with-ai-full-course/
+  归档：`articles/4720-如何用-AI-征服所有人-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-conquer-everyone-with-ai-full-course/
 - 2026-12-30 · [如何用 Sonnet 5 + Higgsfield MCP 做爆款 AI 视频](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-cook-viral-ai-videos-with-sonnet-5-higgsfield-mcp.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 how to cook VIRAL AI videos with sonnet 5 + higgsfield MCP  
-  归档：`articles/4711-如何用-Sonnet-5-Higgsfield-MCP-做爆款-AI-视频--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-cook-viral-ai-videos-with-sonnet-5-higgsfield-mcp/
+  归档：`articles/4722-如何用-Sonnet-5-Higgsfield-MCP-做爆款-AI-视频--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-cook-viral-ai-videos-with-sonnet-5-higgsfield-mcp/
 - 2026-12-30 · [如何用 Claude 创建循环](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-create-loops-with-claude.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Create Loops with Claude  
-  归档：`articles/4717-如何用-Claude-创建循环-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-loops-with-claude/
+  归档：`articles/4728-如何用-Claude-创建循环-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-create-loops-with-claude/
 - 2026-12-30 · [如何按任务类型在 Kimi K3 / Claude Fable 5 / GPT-5.6 之间做选择](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-decide-between-kimi-k3-claude-fable-5-and-gpt-5-6-for-every-type-of-task.html)（良辰美） — 增长案例库综合 没有最强模型，只有最对的路由：前端用 K3、难后端与长时任务用 Fable 5、调试用 Sol、高量低价用开源，省 3 倍成本  
-  归档：`articles/4719-如何按任务类型在-Kimi-K3-Claude-Fable-5-GPT-5-6--task.md` · 原文：https://liangchenmei.com/growth/cases/how-to-decide-between-kimi-k3-claude-fable-5-and-gpt-5-6-for-every-type-of-task/
+  归档：`articles/4730-如何按任务类型在-Kimi-K3-Claude-Fable-5-GPT-5-6--task.md` · 原文：https://liangchenmei.com/growth/cases/how-to-decide-between-kimi-k3-claude-fable-5-and-gpt-5-6-for-every-type-of-task/
 - 2026-12-30 · [本周如何部署一个 Cerebras 风格的知识库](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-deploy-a-cerebras-style-knowledge-base-this-week.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to deploy a Cerebras-style Knowledge Base this week  
-  归档：`articles/4720-本周如何部署一个-Cerebras-风格的知识库-week.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-deploy-a-cerebras-style-knowledge-base-this-week/
+  归档：`articles/4731-本周如何部署一个-Cerebras-风格的知识库-week.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-deploy-a-cerebras-style-knowledge-base-this-week/
 - 2026-12-30 · [如何设计智能体 Harness：把模型变成可放养员工的六个决策](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-design-an-agent-harness-six-decisions-that-turn-a-model-into-a-worker-you-can-leave-alone.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Design an Agent Harness: six decisions that turn a model into a worker you can leave alone  
-  归档：`articles/4721-如何设计智能体-Harness-把模型变成可放养员工的六个决策-lone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-an-agent-harness-six-decisions-that-turn-a-model-into-a-worker-you-can-leave-alone/
+  归档：`articles/4732-如何设计智能体-Harness-把模型变成可放养员工的六个决策-lone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-an-agent-harness-six-decisions-that-turn-a-model-into-a-worker-you-can-leave-alone/
 - 2026-12-30 · [如何设计一个 AI 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-design-an-ai-agent.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to design an AI agent 中文译文 · 20k 字  
-  归档：`articles/4722-如何设计一个-AI-智能体-gent.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-an-ai-agent/
+  归档：`articles/4733-如何设计一个-AI-智能体-gent.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-an-ai-agent/
 - 2026-12-30 · [如何用 AI 做设计而不撞出千篇一律的界面](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-design-with-ai-without-getting-the-same-screen-twice.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 How to Design with AI Without Getting the Same Screen Twice  
-  归档：`articles/4723-如何用-AI-做设计而不撞出千篇一律的界面-wice.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-with-ai-without-getting-the-same-screen-twice/
+  归档：`articles/4734-如何用-AI-做设计而不撞出千篇一律的界面-wice.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-design-with-ai-without-getting-the-same-screen-twice/
 - 2026-12-30 · [用浏览器游戏赚 $15,000：Claude Fable 5 + Claude Code + Poki/CrazyGames](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-earn-15-000-from-browser-games-claude-fable-5-claude-code-poki-crazygames.html)（良辰美） — 增长案例库变现与定价 用 Claude Fable 5 生成 HTML5 小游戏，上架 Poki/CrazyGames 靠玩家看广告分成，约需数百万次会话  
-  归档：`articles/4725-用浏览器游戏赚-15-000-Claude-Fable-5-Claude-Cod-ames.md` · 原文：https://liangchenmei.com/growth/cases/how-to-earn-15-000-from-browser-games-claude-fable-5-claude-code-poki-crazygames/
+  归档：`articles/4736-用浏览器游戏赚-15-000-Claude-Fable-5-Claude-Cod-ames.md` · 原文：https://liangchenmei.com/growth/cases/how-to-earn-15-000-from-browser-games-claude-fable-5-claude-code-poki-crazygames/
 - 2026-12-30 · [2026 年用 Claude AI 赚钱（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-earn-money-with-claude-ai-in-2026-full-guide.html)（良辰美） — 增长案例库变现与定价 一个利基里三招合一：Etsy 卖 AI 定制行程、Pinterest 引流博客赚广告、免费 PDF 漏斗养邮件列表，再打包成代理品牌  
-  归档：`articles/4727-2026-年用-Claude-AI-赚钱-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-earn-money-with-claude-ai-in-2026-full-guide/
+  归档：`articles/4738-2026-年用-Claude-AI-赚钱-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-earn-money-with-claude-ai-in-2026-full-guide/
 - 2026-12-30 · [30 天内从 0 做到月入 1 万美元：AI 无代码做 App 的完整打法](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times.html)（良辰美） — 增长案例库付费投放 19 岁开发者公开用 AI 无代码做 App、靠 Instagram 网红分销冲到月入 1 万的全流程打法。  
-  归档：`articles/4747-30-天内从-0-做到月入-1-万美元-AI-无代码做-App-的完整打法-imes.md` · 原文：https://liangchenmei.com/growth/cases/how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times/
+  归档：`articles/4758-30-天内从-0-做到月入-1-万美元-AI-无代码做-App-的完整打法-imes.md` · 原文：https://liangchenmei.com/growth/cases/how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times/
 - 2026-12-30 · [如何在 20 分钟内掌握 Claude Cowork 的 80%](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-learn-80-of-claude-cowork-in-20-minutes.html)（良辰美） — 增长案例库Maxed 归档AI自动化 中文译文 · 28k 字 一句话摘要 20 分钟快速上手 Claude Cowork  
-  归档：`articles/4752-如何在-20-分钟内掌握-Claude-Cowork-的-80-utes.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-learn-80-of-claude-cowork-in-20-minutes/
+  归档：`articles/4763-如何在-20-分钟内掌握-Claude-Cowork-的-80-utes.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-learn-80-of-claude-cowork-in-20-minutes/
 - 2026-12-30 · [如何让你的 AI 智能体聪明 100 倍](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-your-ai-agents-100x-smarter.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 how to make your AI agents 100x smarter...  
-  归档：`articles/4766-如何让你的-AI-智能体聪明-100-倍-rter.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-ai-agents-100x-smarter/
+  归档：`articles/4777-如何让你的-AI-智能体聪明-100-倍-rter.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-ai-agents-100x-smarter/
 - 2026-12-30 · [17 步精通 Grok Bot](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-master-grok-bot-in-17-steps-2.html)（良辰美） — 增长案例库Maxed 归档AI自动化 How to Master Grok Bot in 17 Steps  
-  归档：`articles/4770-17-步精通-Grok-Bot-ps-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-master-grok-bot-in-17-steps/
+  归档：`articles/4781-17-步精通-Grok-Bot-ps-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-master-grok-bot-in-17-steps/
 - 2026-12-30 · [如何用 Fable 5 + Higgsfield 印钱（内容机器）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-print-money-with-fable-5-higgsfield-content-machine.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 How To Print Money With Fable 5 + Higgsfield (content machine)  
-  归档：`articles/4775-如何用-Fable-5-Higgsfield-印钱-内容机器-hine.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-print-money-with-fable-5-higgsfield-content-machine/
+  归档：`articles/4786-如何用-Fable-5-Higgsfield-印钱-内容机器-hine.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-print-money-with-fable-5-higgsfield-content-machine/
 - 2026-12-30 · [如何记住你读过的所有东西（别再硬记了）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-remember-everything-you-read-stop-trying.html)（良辰美） — 增长案例库Maxed 归档综合 How to remember everything you read (stop trying)  
-  归档：`articles/4779-如何记住你读过的所有东西-别再硬记了-ying.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-remember-everything-you-read-stop-trying/
+  归档：`articles/4790-如何记住你读过的所有东西-别再硬记了-ying.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-remember-everything-you-read-stop-trying/
 - 2026-12-30 · [如何免费替换 Instantly.ai（而且更好）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-replace-instantly-ai-but-better-for-free.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 how to replace instantly.ai (but better) for FREE...  
-  归档：`articles/4780-如何免费替换-Instantly-ai-而且更好-free.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-replace-instantly-ai-but-better-for-free/
+  归档：`articles/4791-如何免费替换-Instantly-ai-而且更好-free.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-replace-instantly-ai-but-better-for-free/
 - 2026-12-30 · [如何用 Fable 5 + Higgsfield 一人运营月入 3.5 万美元的网页设计公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-run-a-35k-month-web-design-agency-solo-with-fable-5-higgsfield.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化变现与定价 How to Run a $35K/Month Web-Design Agency Solo With Fable 5 + Higgsfield  
-  归档：`articles/4781-如何用-Fable-5-Higgsfield-一人运营月入-3-5-万美元的网页-ield.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-35k-month-web-design-agency-solo-with-fable-5-higgsfield/
+  归档：`articles/4792-如何用-Fable-5-Higgsfield-一人运营月入-3-5-万美元的网页-ield.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-35k-month-web-design-agency-solo-with-fable-5-higgsfield/
 - 2026-12-30 · [如何用 Claude Code + Higgsfield MCP 一人运营设计工作室](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-run-a-design-studio-solo-with-claude-code-higgsfield-mcp.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化独立开发 How to Run a Design Studio Solo with Claude Code + Higgsfield MCP  
-  归档：`articles/4782-如何用-Claude-Code-Higgsfield-MCP-一人运营设计工作室--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-design-studio-solo-with-claude-code-higgsfield-mcp/
+  归档：`articles/4793-如何用-Claude-Code-Higgsfield-MCP-一人运营设计工作室--mcp.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-design-studio-solo-with-claude-code-higgsfield-mcp/
 - 2026-12-30 · [如何用四个 AI Agent、零员工运营一个量化交易台](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-run-a-quant-desk-with-four-ai-agents-and-zero-people.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 How to run a quant desk with four AI agents and zero people  
-  归档：`articles/4783-如何用四个-AI-Agent-零员工运营一个量化交易台-ople.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-quant-desk-with-four-ai-agents-and-zero-people/
+  归档：`articles/4794-如何用四个-AI-Agent-零员工运营一个量化交易台-ople.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-a-quant-desk-with-four-ai-agents-and-zero-people/
 - 2026-12-30 · [如何用一条 Claude Code 命令运行你的整个外呼流程](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-run-your-entire-outbound-from-one-claude-code-command.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 How to Run Your Entire Outbound From One Claude Code Command  
-  归档：`articles/4785-如何用一条-Claude-Code-命令运行你的整个外呼流程-mand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-your-entire-outbound-from-one-claude-code-command/
+  归档：`articles/4796-如何用一条-Claude-Code-命令运行你的整个外呼流程-mand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-run-your-entire-outbound-from-one-claude-code-command/
 - 2026-12-30 · [如何把 Grok Bot 变成印钞机（含提示词与技能）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-grok-bot-into-a-money-printer-prompts-skills-included.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How to turn Grok Bot into a money printer (prompts + skills included)  
-  归档：`articles/4804-如何把-Grok-Bot-变成印钞机-含提示词与技能-uded.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-grok-bot-into-a-money-printer-prompts-skills-included/
+  归档：`articles/4815-如何把-Grok-Bot-变成印钞机-含提示词与技能-uded.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-grok-bot-into-a-money-printer-prompts-skills-included/
 - 2026-12-30 · [如何用 AI 智能体在 Robinhood 上交易（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-ai-agents-to-trade-on-robinhood-full-guide.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 How To Use AI Agents To Trade on Robinhood (Full Guide)  
-  归档：`articles/4807-如何用-AI-智能体在-Robinhood-上交易-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-ai-agents-to-trade-on-robinhood-full-guide/
+  归档：`articles/4818-如何用-AI-智能体在-Robinhood-上交易-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-ai-agents-to-trade-on-robinhood-full-guide/
 - 2026-12-30 · [如何在「上帝模式」下使用 GPT 5.6（完整指南 + 福利）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-gpt-5-6-on-god-mode-full-guide-bonus.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 HOW TO USE GPT 5.6 ON GOD MODE (Full Guide + Bonus)  
-  归档：`articles/4810-如何在-上帝模式-下使用-GPT-5-6-完整指南-福利-onus.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-gpt-5-6-on-god-mode-full-guide-bonus/
+  归档：`articles/4821-如何在-上帝模式-下使用-GPT-5-6-完整指南-福利-onus.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-gpt-5-6-on-god-mode-full-guide-bonus/
 - 2026-12-30 · [如何用图工程构建多因子 Alpha 模型](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-graph-engineering-to-build-a-multi-factor-alpha-model.html)（良辰美） — 增长案例库Maxed 归档AI自动化数据与实验 How to Use Graph Engineering to Build a Multi-Factor Alpha Model  
-  归档：`articles/4811-如何用图工程构建多因子-Alpha-模型-odel.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-graph-engineering-to-build-a-multi-factor-alpha-model/
+  归档：`articles/4822-如何用图工程构建多因子-Alpha-模型-odel.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-graph-engineering-to-build-a-multi-factor-alpha-model/
 - 2026-12-30 · [如何在 Claude Code 里用 Kimi K3（Fable 级编程，便宜 5 倍）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-use-kimi-k3-inside-claude-code-fable-level-coding-5x-cheaper.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 How To Use Kimi K3 Inside Claude Code (Fable-level Coding, 5x Cheaper)  
-  归档：`articles/4812-如何在-Claude-Code-里用-Kimi-K3-Fable-级编程-便宜--aper.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-kimi-k3-inside-claude-code-fable-level-coding-5x-cheaper/
+  归档：`articles/4823-如何在-Claude-Code-里用-Kimi-K3-Fable-级编程-便宜--aper.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-use-kimi-k3-inside-claude-code-fable-level-coding-5x-cheaper/
 - 2026-12-30 · [我们如何用 Claude Code 找到从未被联系过的企业主](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-source-business-owners-nobody-has-contacted-before-entirely-in-claude-code.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 How We Source Business Owners Nobody Has Contacted Before (Entirely in Claude Code)  
-  归档：`articles/4826-我们如何用-Claude-Code-找到从未被联系过的企业主-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-source-business-owners-nobody-has-contacted-before-entirely-in-claude-code/
+  归档：`articles/4837-我们如何用-Claude-Code-找到从未被联系过的企业主-code.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-source-business-owners-nobody-has-contacted-before-entirely-in-claude-code/
 - 2026-12-30 · [你如何在 16 周内从零进入量化金融](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-you-can-break-into-quant-finance-from-zero-in-16-weeks.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 How You Can Break Into Quant Finance From Zero in 16 Weeks  
-  归档：`articles/4829-你如何在-16-周内从零进入量化金融-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/how-you-can-break-into-quant-finance-from-zero-in-16-weeks/
+  归档：`articles/4840-你如何在-16-周内从零进入量化金融-eeks.md` · 原文：https://liangchenmei.com/growth/maxed/how-you-can-break-into-quant-finance-from-zero-in-16-weeks/
 - 2026-12-30 · [我狠心改造了前端设计能力，现在我的 UI 不再有 AI 味](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-brutally-modified-my-front-end-design-skill-now-my-uis-don-t-look-like-ai-crap.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 I Brutally Modified My Front-End Design Skill ~ Now My UIs Don’t Look Like AI Crap  
-  归档：`articles/4833-我狠心改造了前端设计能力-现在我的-UI-不再有-AI-味-crap.md` · 原文：https://liangchenmei.com/growth/maxed/i-brutally-modified-my-front-end-design-skill-now-my-uis-don-t-look-like-ai-crap/
+  归档：`articles/4844-我狠心改造了前端设计能力-现在我的-UI-不再有-AI-味-crap.md` · 原文：https://liangchenmei.com/growth/maxed/i-brutally-modified-my-front-end-design-skill-now-my-uis-don-t-look-like-ai-crap/
 - 2026-12-30 · [我用 Claude Code 做了 40 款 App，月入 $36,000（精确 Playbook）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-40-apps-with-claude-code-and-now-make-36-000-month-exact-playbook.html)（良辰美） — 增长案例库产品增长与裂变 用 ASO 工具找低竞争高需求关键词，Claude Code 建 boilerplate 复用，40 款 App 各月入 $500-$3000 组合成 $36K/月  
-  归档：`articles/4834-我用-Claude-Code-做了-40-款-App-月入-36-000-精确--book.md` · 原文：https://liangchenmei.com/growth/cases/i-built-40-apps-with-claude-code-and-now-make-36-000-month-exact-playbook/
+  归档：`articles/4845-我用-Claude-Code-做了-40-款-App-月入-36-000-精确--book.md` · 原文：https://liangchenmei.com/growth/cases/i-built-40-apps-with-claude-code-and-now-make-36-000-month-exact-playbook/
 - 2026-12-30 · [我用免费的 Claude 技能组建了一支 AI 员工大军](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-ai-employee-army-from-free-claude-skills.html)（良辰美） — 增长案例库Maxed 归档AI自动化 I Built an AI Employee Army From Free Claude Skills  
-  归档：`articles/4837-我用免费的-Claude-技能组建了一支-AI-员工大军-ills.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-employee-army-from-free-claude-skills/
+  归档：`articles/4848-我用免费的-Claude-技能组建了一支-AI-员工大军-ills.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-ai-employee-army-from-free-claude-skills/
 - 2026-12-30 · [我花 47 美元做目标检测 AI，现在 6 家企业每月付我 1.1 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-an-object-detection-ai-for-47-now-6-businesses-pay-me-11-000-month.html)（良辰美） — 增长案例库Maxed 归档变现与定价独立开发 I Built an Object Detection AI for $47. Now 6 Businesses Pay Me $11,000/month.  
-  归档：`articles/4841-我花-47-美元做目标检测-AI-现在-6-家企业每月付我-1-1-万美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-object-detection-ai-for-47-now-6-businesses-pay-me-11-000-month/
+  归档：`articles/4852-我花-47-美元做目标检测-AI-现在-6-家企业每月付我-1-1-万美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-an-object-detection-ai-for-47-now-6-businesses-pay-me-11-000-month/
 - 2026-12-30 · [我用 Codex 克隆了一个 30 亿美元的应用，现在它永远免费](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-cloned-a-3-billion-app-with-codex-now-it-s-free-forever.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 I Cloned a $3 Billion App With Codex. Now it's Free Forever.  
-  归档：`articles/4843-我用-Codex-克隆了一个-30-亿美元的应用-现在它永远免费-ever.md` · 原文：https://liangchenmei.com/growth/maxed/i-cloned-a-3-billion-app-with-codex-now-it-s-free-forever/
+  归档：`articles/4854-我用-Codex-克隆了一个-30-亿美元的应用-现在它永远免费-ever.md` · 原文：https://liangchenmei.com/growth/maxed/i-cloned-a-3-billion-app-with-codex-now-it-s-free-forever/
 - 2026-12-30 · [我找到 30 多个有用 GitHub 仓库并不再遗忘（Claude + Obsidian 完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-found-30-useful-github-repos-and-stopped-losing-track-of-them-claude-obsidian-full-guide.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 I found 30+ useful GitHub repos and stopped losing track of them (Claude + Obsidian, Full Guide)  
-  归档：`articles/4844-我找到-30-多个有用-GitHub-仓库并不再遗忘-Claude-Obsidi-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-found-30-useful-github-repos-and-stopped-losing-track-of-them-claude-obsidian-full-guide/
+  归档：`articles/4855-我找到-30-多个有用-GitHub-仓库并不再遗忘-Claude-Obsidi-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-found-30-useful-github-repos-and-stopped-losing-track-of-them-claude-obsidian-full-guide/
 - 2026-12-30 · [我 21 岁，我的机器人今天盈利 2.1 万美元，99% 的人无法复制的做法](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-m-21-my-bot-hit-21k-pnl-today-here-s-how-i-built-what-99-can-t-repeat.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 I'm 21. My bot hit $21k PnL today. Here's how i built what 99% can't repeat.  
-  归档：`articles/4846-我-21-岁-我的机器人今天盈利-2-1-万美元-99-的人无法复制的做法-peat.md` · 原文：https://liangchenmei.com/growth/maxed/i-m-21-my-bot-hit-21k-pnl-today-here-s-how-i-built-what-99-can-t-repeat/
+  归档：`articles/4857-我-21-岁-我的机器人今天盈利-2-1-万美元-99-的人无法复制的做法-peat.md` · 原文：https://liangchenmei.com/growth/maxed/i-m-21-my-bot-hit-21k-pnl-today-here-s-how-i-built-what-99-can-t-repeat/
 - 2026-12-30 · [我用 Grok Bot 重建套利机器人，如今每周赚 1.2 万（完整指南+代码）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-rebuilt-my-arbitrage-bot-with-grok-bot-and-now-it-makes-12k-per-week-full-guide-code.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 I rebuilt my arbitrage bot with Grok Bot and now it makes $12k per week (full guide + code)  
-  归档：`articles/4852-我用-Grok-Bot-重建套利机器人-如今每周赚-1-2-万-完整指南-代码-code.md` · 原文：https://liangchenmei.com/growth/maxed/i-rebuilt-my-arbitrage-bot-with-grok-bot-and-now-it-makes-12k-per-week-full-guide-code/
+  归档：`articles/4863-我用-Grok-Bot-重建套利机器人-如今每周赚-1-2-万-完整指南-代码-code.md` · 原文：https://liangchenmei.com/growth/maxed/i-rebuilt-my-arbitrage-bot-with-grok-bot-and-now-it-makes-12k-per-week-full-guide-code/
 - 2026-12-30 · [我把整套 Claude Code 配置重建在了 Pi 里，方法如下](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-rebuilt-my-entire-claude-code-setup-inside-pi-here-s-how.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 I Rebuilt My Entire Claude Code Setup Inside Pi. Here's How  
-  归档：`articles/4853-我把整套-Claude-Code-配置重建在了-Pi-里-方法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/i-rebuilt-my-entire-claude-code-setup-inside-pi-here-s-how/
+  归档：`articles/4864-我把整套-Claude-Code-配置重建在了-Pi-里-方法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/i-rebuilt-my-entire-claude-code-setup-inside-pi-here-s-how/
 - 2026-12-30 · [我用这 50 个免费 GitHub 工具替代了每年 1000 美元的订阅](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-replaced-1000-year-in-subscriptions-with-these-50-free-github-tools.html)（良辰美） — 增长案例库Maxed 归档综合AI自动化 I replaced $1000+/year in subscriptions with these 50 free GitHub tools  
-  归档：`articles/4854-我用这-50-个免费-GitHub-工具替代了每年-1000-美元的订阅-ools.md` · 原文：https://liangchenmei.com/growth/maxed/i-replaced-1000-year-in-subscriptions-with-these-50-free-github-tools/
+  归档：`articles/4865-我用这-50-个免费-GitHub-工具替代了每年-1000-美元的订阅-ools.md` · 原文：https://liangchenmei.com/growth/maxed/i-replaced-1000-year-in-subscriptions-with-these-50-free-github-tools/
 - 2026-12-30 · [我花了 700 多个小时搭建 AI 循环，希望第一天就有人给我的 7 条原则](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-spent-700-hours-building-ai-loops-here-are-the-7-principles-i-wish-someone-handed-me-on-day-one.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 I SPENT 700+ HOURS BUILDING AI LOOPS. HERE ARE THE 7 PRINCIPLES I WISH SOMEONE HANDED ME ON…  
-  归档：`articles/4859-我花了-700-多个小时搭建-AI-循环-希望第一天就有人给我的-7-条原则--one.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-700-hours-building-ai-loops-here-are-the-7-principles-i-wish-someone-handed-me-on-day-one/
+  归档：`articles/4870-我花了-700-多个小时搭建-AI-循环-希望第一天就有人给我的-7-条原则--one.md` · 原文：https://liangchenmei.com/growth/maxed/i-spent-700-hours-building-ai-loops-here-are-the-7-principles-i-wish-someone-handed-me-on-day-one/
 - 2026-12-30 · [我把一个 AI 网红变成了 UGC 工厂——这里讲构建和钱在哪](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i-2.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销变现与定价 I Turned One AI Influencer Into a UGC Factory. Here's the Build and Where the Money I$.  
-  归档：`articles/4869-我把一个-AI-网红变成了-UGC-工厂-这里讲构建和钱在哪--i-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i/
+  归档：`articles/4880-我把一个-AI-网红变成了-UGC-工厂-这里讲构建和钱在哪--i-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i/
 - 2026-12-30 · [我把一个 AI 网红做成 UGC 工厂：构建方法与赚钱点](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i.html)（良辰美） — 增长案例库内容营销 把 AI 网红做成可编译的软件：JSON 身份卡锁定长相、Claude 技能封装六层提示词、故意注入缺陷显真，量产 UGC 卖品牌  
-  归档：`articles/4870-我把一个-AI-网红做成-UGC-工厂-构建方法与赚钱点-ey-i.md` · 原文：https://liangchenmei.com/growth/cases/i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i/
+  归档：`articles/4881-我把一个-AI-网红做成-UGC-工厂-构建方法与赚钱点-ey-i.md` · 原文：https://liangchenmei.com/growth/cases/i-turned-one-ai-influencer-into-a-ugc-factory-here-s-the-build-and-where-the-money-i/
 - 2026-12-30 · [我已上线 5 个 iOS 应用，这是每次用的精确清单（拿走不谢）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it.html)（良辰美） — 增长案例库Maxed 归档独立开发产品增长与裂变 I've Shipped 5 iOS Apps. Here's the Exact Checklist I Use Every Time (Steal It)  
-  归档：`articles/4871-我已上线-5-个-iOS-应用-这是每次用的精确清单-拿走不谢-l-it.md` · 原文：https://liangchenmei.com/growth/maxed/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/
+  归档：`articles/4882-我已上线-5-个-iOS-应用-这是每次用的精确清单-拿走不谢-l-it.md` · 原文：https://liangchenmei.com/growth/maxed/i-ve-shipped-5-ios-apps-here-s-the-exact-checklist-i-use-every-time-steal-it/
 - 2026-12-30 · [我测试了 8000 多个无真人出镜 YouTube 脚本，这 7 个带来 2 亿播放](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-ve-tested-8-000-faceless-youtube-scripts-these-7-got-200m-views.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 i've tested 8,000+ faceless youtube scripts... these 7 got 200M+ views  
-  归档：`articles/4872-我测试了-8000-多个无真人出镜-YouTube-脚本-这-7-个带来-2-亿-iews.md` · 原文：https://liangchenmei.com/growth/maxed/i-ve-tested-8-000-faceless-youtube-scripts-these-7-got-200m-views/
+  归档：`articles/4883-我测试了-8000-多个无真人出镜-YouTube-脚本-这-7-个带来-2-亿-iews.md` · 原文：https://liangchenmei.com/growth/maxed/i-ve-tested-8-000-faceless-youtube-scripts-these-7-got-200m-views/
 - 2026-12-30 · [Bannerbear：50/50 编码营销框架做到 $1M ARR](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-bannerbear.html)（良辰美） — 增长案例库独立开发 自动化图片/视频生成 API，零融资；一半时间写代码、一半时间做营销，靠 SEO 与内容到 $1M ARR。  
-  归档：`articles/4879-Bannerbear-50-50-编码营销框架做到-1M-ARR-bear.md` · 原文：https://liangchenmei.com/growth/cases/ih-bannerbear/
+  归档：`articles/4890-Bannerbear-50-50-编码营销框架做到-1M-ARR-bear.md` · 原文：https://liangchenmei.com/growth/cases/ih-bannerbear/
 - 2026-12-30 · [DevUtils：Mac 开发者工具箱稳定月入 ~$5K](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-devutils.html)（良辰美） — 增长案例库独立开发 几十个小工具打成包卖一次买断，App Store + 官网 SEO 自动运转。  
-  归档：`articles/4883-DevUtils-Mac-开发者工具箱稳定月入-5K-tils.md` · 原文：https://liangchenmei.com/growth/cases/ih-devutils/
+  归档：`articles/4894-DevUtils-Mac-开发者工具箱稳定月入-5K-tils.md` · 原文：https://liangchenmei.com/growth/cases/ih-devutils/
 - 2026-12-30 · [ShipFast：卖 Next.js 模板，累计营收超 $100 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-shipfast.html)（良辰美） — 增长案例库独立开发 把自己项目用着的脚手架包装成付费模板（$199–249），Product Hunt + Twitter 高调首发，5 个月 $25 万，累计 $100 万+。  
-  归档：`articles/4894-ShipFast-卖-Next-js-模板-累计营收超-100-万-fast.md` · 原文：https://liangchenmei.com/growth/cases/ih-shipfast/
+  归档：`articles/4905-ShipFast-卖-Next-js-模板-累计营收超-100-万-fast.md` · 原文：https://liangchenmei.com/growth/cases/ih-shipfast/
 - 2026-12-30 · [Inbox Zero 深度案例拆解：开源+细分市场策略如何实现 $10K+ MRR](https://kingdom7594.github.io/overseas-site-kb/article/s23-inbox-zero.html)（良辰美） — 增长案例库产品增长与裂变 在 AI 工具爆发的2024年，无数开发者涌入这个赛道，但真正能跑出商业化路径的产品寥寥无几。  
-  归档：`articles/4900-Inbox-Zero-深度案例拆解-开源-细分市场策略如何实现-10K-MRR-zero.md` · 原文：https://liangchenmei.com/growth/cases/inbox-zero/
+  归档：`articles/4911-Inbox-Zero-深度案例拆解-开源-细分市场策略如何实现-10K-MRR-zero.md` · 原文：https://liangchenmei.com/growth/cases/inbox-zero/
 - 2026-12-30 · [揭秘我们 7000 万美元冷邮件基础设施的搭建](https://kingdom7594.github.io/overseas-site-kb/article/s23-inside-our-70m-cold-email-infrastructure-setup-2.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客 Inside Our $70M Cold Email Infrastructure Setup  
-  归档：`articles/4901-揭秘我们-7000-万美元冷邮件基础设施的搭建-up-2.md` · 原文：https://liangchenmei.com/growth/maxed/inside-our-70m-cold-email-infrastructure-setup/
+  归档：`articles/4912-揭秘我们-7000-万美元冷邮件基础设施的搭建-up-2.md` · 原文：https://liangchenmei.com/growth/maxed/inside-our-70m-cold-email-infrastructure-setup/
 - 2026-12-30 · [揭秘我们的 $7000 万冷邮件基础设施配置](https://kingdom7594.github.io/overseas-site-kb/article/s23-inside-our-70m-cold-email-infrastructure-setup.html)（良辰美） — 增长案例库冷邮件与获客 投递率决定成败：167 个二级域名、500 邮箱、预热、双层验证、周度监控，让 1000 万+邮件真正进收件箱。  
-  归档：`articles/4902-揭秘我们的-7000-万冷邮件基础设施配置-etup.md` · 原文：https://liangchenmei.com/growth/cases/inside-our-70m-cold-email-infrastructure-setup/
+  归档：`articles/4913-揭秘我们的-7000-万冷邮件基础设施配置-etup.md` · 原文：https://liangchenmei.com/growth/cases/inside-our-70m-cold-email-infrastructure-setup/
 - 2026-12-30 · [Kimi K3，我的新 SEO 外联主管（死链建设版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-kimi-k3-my-new-head-of-seo-link-outreach-broken-link-building-edition.html)（良辰美） — 增长案例库Maxed 归档SEO增长AI自动化 Kimi k3, my new head of SEO Link-Outreach (Broken Link Building Edition)  
-  归档：`articles/4905-Kimi-K3-我的新-SEO-外联主管-死链建设版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/kimi-k3-my-new-head-of-seo-link-outreach-broken-link-building-edition/
+  归档：`articles/4916-Kimi-K3-我的新-SEO-外联主管-死链建设版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/kimi-k3-my-new-head-of-seo-link-outreach-broken-link-building-edition/
 - 2026-12-30 · [一步步构建 Claude Code 的 Harness](https://kingdom7594.github.io/overseas-site-kb/article/s23-let-s-build-claude-code-s-harness-step-by-step.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Let's build Claude Code's harness (step-by-step)  
-  归档：`articles/4908-一步步构建-Claude-Code-的-Harness-step.md` · 原文：https://liangchenmei.com/growth/maxed/let-s-build-claude-code-s-harness-step-by-step/
+  归档：`articles/4919-一步步构建-Claude-Code-的-Harness-step.md` · 原文：https://liangchenmei.com/growth/maxed/let-s-build-claude-code-s-harness-step-by-step/
 - 2026-12-30 · [闭关 3 个月成为 AI 工程师（下方有分步计划）](https://kingdom7594.github.io/overseas-site-kb/article/s23-lock-in-your-room-for-3-month-to-become-ai-engineer-step-by-step-plan-below.html)（良辰美） — 增长案例库Maxed 归档综合 Lock in your room for 3 month to become AI Engineer (step-by-step plan below)  
-  归档：`articles/4909-闭关-3-个月成为-AI-工程师-下方有分步计划-elow.md` · 原文：https://liangchenmei.com/growth/maxed/lock-in-your-room-for-3-month-to-become-ai-engineer-step-by-step-plan-below/
+  归档：`articles/4920-闭关-3-个月成为-AI-工程师-下方有分步计划-elow.md` · 原文：https://liangchenmei.com/growth/maxed/lock-in-your-room-for-3-month-to-become-ai-engineer-step-by-step-plan-below/
 - 2026-12-30 · [循环工程：从提示者到循环设计者的 20 步路线图](https://kingdom7594.github.io/overseas-site-kb/article/s23-loop-engineering-the-20-step-roadmap-from-prompter-to-loop-designer.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Loop Engineering: The 20-Step Roadmap From Prompter to Loop Designer  
-  归档：`articles/4911-循环工程-从提示者到循环设计者的-20-步路线图-gner.md` · 原文：https://liangchenmei.com/growth/maxed/loop-engineering-the-20-step-roadmap-from-prompter-to-loop-designer/
+  归档：`articles/4922-循环工程-从提示者到循环设计者的-20-步路线图-gner.md` · 原文：https://liangchenmei.com/growth/maxed/loop-engineering-the-20-step-roadmap-from-prompter-to-loop-designer/
 - 2026-12-30 · [循环工程：Anthropic 工程师构建 Claude Code 的习惯](https://kingdom7594.github.io/overseas-site-kb/article/s23-loop-engineering-the-habit-anthropic-engineers-build-claude-code-with.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Loop Engineering: The Habit Anthropic Engineers Build Claude Code With  
-  归档：`articles/4912-循环工程-Anthropic-工程师构建-Claude-Code-的习惯-with.md` · 原文：https://liangchenmei.com/growth/maxed/loop-engineering-the-habit-anthropic-engineers-build-claude-code-with/
+  归档：`articles/4923-循环工程-Anthropic-工程师构建-Claude-Code-的习惯-with.md` · 原文：https://liangchenmei.com/growth/maxed/loop-engineering-the-habit-anthropic-engineers-build-claude-code-with/
 - 2026-12-30 · [6 周内用 Grok Bot 赚钱（圣诞灯饰安装行业完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-make-money-with-grok-bot-in-6-weeks-full-guide.html)（良辰美） — 增长案例库AI自动化 用 Grok Bot 搭渲染管线给房主发定制明信片，5 套系统卖给圣诞灯饰安装商，6 周内抢旺季。  
-  归档：`articles/4914-6-周内用-Grok-Bot-赚钱-圣诞灯饰安装行业完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/make-money-with-grok-bot-in-6-weeks-full-guide/
+  归档：`articles/4925-6-周内用-Grok-Bot-赚钱-圣诞灯饰安装行业完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/make-money-with-grok-bot-in-6-weeks-full-guide/
 - 2026-12-30 · [用 Grok Bot 自动赚钱（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-make-money-with-grok-bot-on-autopilot-full-guide-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 make money with grok bot on autopilot (FULL GUIDE)  
-  归档：`articles/4915-用-Grok-Bot-自动赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/make-money-with-grok-bot-on-autopilot-full-guide/
+  归档：`articles/4926-用-Grok-Bot-自动赚钱-完整指南-de-2.md` · 原文：https://liangchenmei.com/growth/maxed/make-money-with-grok-bot-on-autopilot-full-guide/
 - 2026-12-30 · [用 Grok Bot 全自动赚钱完整指南（四个可并行的小生意）](https://kingdom7594.github.io/overseas-site-kb/article/s23-make-money-with-grok-bot-on-autopilot-full-guide.html)（良辰美） — 增长案例库AI自动化 用 Grok Bot 云端电脑与 Whop CLI 搭四个自动副业系统，全自动找客户、做产品、收款。  
-  归档：`articles/4916-用-Grok-Bot-全自动赚钱完整指南-四个可并行的小生意-uide.md` · 原文：https://liangchenmei.com/growth/cases/make-money-with-grok-bot-on-autopilot-full-guide/
+  归档：`articles/4927-用-Grok-Bot-全自动赚钱完整指南-四个可并行的小生意-uide.md` · 原文：https://liangchenmei.com/growth/cases/make-money-with-grok-bot-on-autopilot-full-guide/
 - 2026-12-30 · [MCP 是连接 Claude Code 和你的 Obsidian 库的缺失环节](https://kingdom7594.github.io/overseas-site-kb/article/s23-mcp-es-la-pieza-que-falta-entre-claude-code-y-tu-vault-de-obsidian.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 MCP es la pieza que falta entre Claude Code y tu vault de Obsidian  
-  归档：`articles/4921-MCP-是连接-Claude-Code-和你的-Obsidian-库的缺失环节-dian.md` · 原文：https://liangchenmei.com/growth/maxed/mcp-es-la-pieza-que-falta-entre-claude-code-y-tu-vault-de-obsidian/
+  归档：`articles/4932-MCP-是连接-Claude-Code-和你的-Obsidian-库的缺失环节-dian.md` · 原文：https://liangchenmei.com/growth/maxed/mcp-es-la-pieza-que-falta-entre-claude-code-y-tu-vault-de-obsidian/
 - 2026-12-30 · [大多数人把 Claude Code 当聊天机器人，它其实是 AI 智能体的完整操作系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-most-people-use-claude-code-like-a-chatbot-it-s-actually-a-full-operating-system-for-ai-agents.html)（良辰美） — 增长案例库Maxed 归档AI自动化 MOST PEOPLE USE CLAUDE CODE LIKE A CHATBOT. IT'S ACTUALLY A FULL OPERATING SYSTEM FOR AI AGENTS.  
-  归档：`articles/4925-大多数人把-Claude-Code-当聊天机器人-它其实是-AI-智能体的完整操-ents.md` · 原文：https://liangchenmei.com/growth/maxed/most-people-use-claude-code-like-a-chatbot-it-s-actually-a-full-operating-system-for-ai-agents/
+  归档：`articles/4936-大多数人把-Claude-Code-当聊天机器人-它其实是-AI-智能体的完整操-ents.md` · 原文：https://liangchenmei.com/growth/maxed/most-people-use-claude-code-like-a-chatbot-it-s-actually-a-full-operating-system-for-ai-agents/
 - 2026-12-30 · [我的本地 LLM 慢了 20 倍——这是真正起效的每个修复](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-local-llm-was-20-slower-than-it-should-have-been-here-s-every-fix-that-actually-mattered.html)（良辰美） — 增长案例库Maxed 归档综合AI自动化 MY LOCAL LLM WAS 20× SLOWER THAN IT SHOULD HAVE BEEN. HERE'S EVERY FIX THAT ACTUALLY MATTERED:  
-  归档：`articles/4931-我的本地-LLM-慢了-20-倍-这是真正起效的每个修复-ered.md` · 原文：https://liangchenmei.com/growth/maxed/my-local-llm-was-20-slower-than-it-should-have-been-here-s-every-fix-that-actually-mattered/
+  归档：`articles/4942-我的本地-LLM-慢了-20-倍-这是真正起效的每个修复-ered.md` · 原文：https://liangchenmei.com/growth/maxed/my-local-llm-was-20-slower-than-it-should-have-been-here-s-every-fix-that-actually-mattered/
 - 2026-12-30 · [我用了几个月后总结的终极 Claude Code 配置](https://kingdom7594.github.io/overseas-site-kb/article/s23-my-ultimate-claude-code-setup-after-months-of-daily-use.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 my ULTIMATE claude code setup (after months of daily use)  
-  归档：`articles/4932-我用了几个月后总结的终极-Claude-Code-配置--use.md` · 原文：https://liangchenmei.com/growth/maxed/my-ultimate-claude-code-setup-after-months-of-daily-use/
+  归档：`articles/4943-我用了几个月后总结的终极-Claude-Code-配置--use.md` · 原文：https://liangchenmei.com/growth/maxed/my-ultimate-claude-code-setup-after-months-of-daily-use/
 - 2026-12-30 · [规模化 AI UGC 的不废话指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-no-bs-guide-to-ai-ugc-at-scale.html)（良辰美） — 增长案例库Maxed 归档内容营销社媒与有机增长 No BS Guide to AI UGC at Scale  
-  归档：`articles/4935-规模化-AI-UGC-的不废话指南-cale.md` · 原文：https://liangchenmei.com/growth/maxed/no-bs-guide-to-ai-ugc-at-scale/
+  归档：`articles/4946-规模化-AI-UGC-的不废话指南-cale.md` · 原文：https://liangchenmei.com/growth/maxed/no-bs-guide-to-ai-ugc-at-scale/
 - 2026-12-30 · [Nomad List 深度案例拆解：Pieter Levels 的独立开发者增长神话](https://kingdom7594.github.io/overseas-site-kb/article/s23-nomadlist.html)（良辰美） — 增长案例库独立开发 作者按： 本文深入研究 Pieter Levels（网名 levelsio）创建 Nomad List 的完整创业历程，解析他著名的"12 Startups in 12 Months"（12个月12个创业项目）策略…  
-  归档：`articles/4937-Nomad-List-深度案例拆解-Pieter-Levels-的独立开发者增长-list.md` · 原文：https://liangchenmei.com/growth/cases/nomadlist/
+  归档：`articles/4948-Nomad-List-深度案例拆解-Pieter-Levels-的独立开发者增长-list.md` · 原文：https://liangchenmei.com/growth/cases/nomadlist/
 - 2026-12-30 · [不知道从哪开始用 Claude？从这里开始](https://kingdom7594.github.io/overseas-site-kb/article/s23-not-sure-where-to-start-with-claude-start-here.html)（良辰美） — 增长案例库Maxed 归档综合 Not sure where to start with Claude?  
-  归档：`articles/4938-不知道从哪开始用-Claude-从这里开始-here.md` · 原文：https://liangchenmei.com/growth/maxed/not-sure-where-to-start-with-claude-start-here/
+  归档：`articles/4949-不知道从哪开始用-Claude-从这里开始-here.md` · 原文：https://liangchenmei.com/growth/maxed/not-sure-where-to-start-with-claude-start-here/
 - 2026-12-30 · [Obsidian + Claude + n8n = 每月 8000 美元+的顾问费](https://kingdom7594.github.io/overseas-site-kb/article/s23-obsidian-claude-n8n-8-000-per-month-in-retainers.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Obsidian + Claude + n8n = $8,000+ per month in retainers.  
-  归档：`articles/4939-Obsidian-Claude-n8n-每月-8000-美元-的顾问费-ners.md` · 原文：https://liangchenmei.com/growth/maxed/obsidian-claude-n8n-8-000-per-month-in-retainers/
+  归档：`articles/4950-Obsidian-Claude-n8n-每月-8000-美元-的顾问费-ners.md` · 原文：https://liangchenmei.com/growth/maxed/obsidian-claude-n8n-8-000-per-month-in-retainers/
 - 2026-12-30 · [一个让 Claude 在每个 Cowork 项目中聪明 10 倍的文件](https://kingdom7594.github.io/overseas-site-kb/article/s23-one-file-that-makes-claude-10x-smarter-in-every-cowork-project.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 One File That Makes Claude 10x Smarter in Every Cowork Project  
-  归档：`articles/4940-一个让-Claude-在每个-Cowork-项目中聪明-10-倍的文件-ject.md` · 原文：https://liangchenmei.com/growth/maxed/one-file-that-makes-claude-10x-smarter-in-every-cowork-project/
+  归档：`articles/4951-一个让-Claude-在每个-Cowork-项目中聪明-10-倍的文件-ject.md` · 原文：https://liangchenmei.com/growth/maxed/one-file-that-makes-claude-10x-smarter-in-every-cowork-project/
 - 2026-12-30 · [一句提示、一个按钮，一套完整部署的系统——这就是 2026 年的 AI 工程](https://kingdom7594.github.io/overseas-site-kb/article/s23-one-prompt-one-button-a-fully-deployed-system-this-is-what-ai-engineering-looks-like-in-2026.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 One Prompt. One Button. A Fully Deployed System. This Is What AI Engineering Looks Like in 2026  
-  归档：`articles/4942-一句提示-一个按钮-一套完整部署的系统-这就是-2026-年的-AI-工程-2026.md` · 原文：https://liangchenmei.com/growth/maxed/one-prompt-one-button-a-fully-deployed-system-this-is-what-ai-engineering-looks-like-in-2026/
+  归档：`articles/4953-一句提示-一个按钮-一套完整部署的系统-这就是-2026-年的-AI-工程-2026.md` · 原文：https://liangchenmei.com/growth/maxed/one-prompt-one-button-a-fully-deployed-system-this-is-what-ai-engineering-looks-like-in-2026/
 - 2026-12-30 · [OnlyFans + Claude Code = 45 天赚 6.7 万美元，无需露脸和团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-onlyfans-claude-code-67-000-in-45-days-no-face-no-crew-just-persistence.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 OnlyFans + Claude Code = $67,000 in 45 days. No face. No crew. Just persistence.  
-  归档：`articles/4944-OnlyFans-Claude-Code-45-天赚-6-7-万美元-无需露脸和-ence.md` · 原文：https://liangchenmei.com/growth/maxed/onlyfans-claude-code-67-000-in-45-days-no-face-no-crew-just-persistence/
+  归档：`articles/4955-OnlyFans-Claude-Code-45-天赚-6-7-万美元-无需露脸和-ence.md` · 原文：https://liangchenmei.com/growth/maxed/onlyfans-claude-code-67-000-in-45-days-no-face-no-crew-just-persistence/
 - 2026-12-30 · [OpenClaw：1 月走红却没人教怎么设置的私人 AI 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-openclaw-the-personal-ai-agent-that-went-viral-in-january-and-nobody-explained-how-to-set-it-up.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 OpenClaw: The Personal AI Agent That Went Viral in January and Nobody Explained How to Set I…  
-  归档：`articles/4945-OpenClaw-1-月走红却没人教怎么设置的私人-AI-智能体-t-up.md` · 原文：https://liangchenmei.com/growth/maxed/openclaw-the-personal-ai-agent-that-went-viral-in-january-and-nobody-explained-how-to-set-it-up/
+  归档：`articles/4956-OpenClaw-1-月走红却没人教怎么设置的私人-AI-智能体-t-up.md` · 原文：https://liangchenmei.com/growth/maxed/openclaw-the-personal-ai-agent-that-went-viral-in-january-and-nobody-explained-how-to-set-it-up/
 - 2026-12-30 · [运营一支 AI 员工团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-run-a-team-of-ai-employees.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Run a team of AI Employees  
-  归档：`articles/4960-运营一支-AI-员工团队-yees.md` · 原文：https://liangchenmei.com/growth/maxed/run-a-team-of-ai-employees/
+  归档：`articles/4971-运营一支-AI-员工团队-yees.md` · 原文：https://liangchenmei.com/growth/maxed/run-a-team-of-ai-employees/
 - 2026-12-30 · [服务即新软件（6 个月后回看）](https://kingdom7594.github.io/overseas-site-kb/article/s23-services-the-new-software-6-months-later-2.html)（良辰美） — 增长案例库Maxed 归档独立开发综合 Services: The New Software (6 months later)  
-  归档：`articles/4963-服务即新软件-6-个月后回看-er-2.md` · 原文：https://liangchenmei.com/growth/maxed/services-the-new-software-6-months-later/
+  归档：`articles/4974-服务即新软件-6-个月后回看-er-2.md` · 原文：https://liangchenmei.com/growth/maxed/services-the-new-software-6-months-later/
 - 2026-12-30 · [斯坦福和 Anthropic 发现了一个比任何 AI 模型都强大的系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-stanford-and-anthropic-discovered-a-system-more-powerful-than-any-ai-model.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 Stanford and Anthropic discovered a system more powerful than any AI model.  
-  归档：`articles/4967-斯坦福和-Anthropic-发现了一个比任何-AI-模型都强大的系统-odel.md` · 原文：https://liangchenmei.com/growth/maxed/stanford-and-anthropic-discovered-a-system-more-powerful-than-any-ai-model/
+  归档：`articles/4978-斯坦福和-Anthropic-发现了一个比任何-AI-模型都强大的系统-odel.md` · 原文：https://liangchenmei.com/growth/maxed/stanford-and-anthropic-discovered-a-system-more-powerful-than-any-ai-model/
 - 2026-12-30 · [用 Claude 开启一人公司（完整课程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-start-a-1-person-business-with-claude-full-course-2.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化变现与定价 Start a 1-Person Business with Claude (FULL COURSE)  
-  归档：`articles/4968-用-Claude-开启一人公司-完整课程-se-2.md` · 原文：https://liangchenmei.com/growth/maxed/start-a-1-person-business-with-claude-full-course/
+  归档：`articles/4979-用-Claude-开启一人公司-完整课程-se-2.md` · 原文：https://liangchenmei.com/growth/maxed/start-a-1-person-business-with-claude-full-course/
 - 2026-12-30 · [用 Claude 做一人公司（完整课程）：0 员工月入 4 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-start-a-1-person-business-with-claude-full-course.html)（良辰美） — 增长案例库冷邮件与获客 用 Claude Code + 技能文件夹开 0 员工代理：个人品牌、冷邮件双客户机器加医生式销售，月入 4 万美元。  
-  归档：`articles/4969-用-Claude-做一人公司-完整课程-0-员工月入-4-万美元-urse.md` · 原文：https://liangchenmei.com/growth/cases/start-a-1-person-business-with-claude-full-course/
+  归档：`articles/4980-用-Claude-做一人公司-完整课程-0-员工月入-4-万美元-urse.md` · 原文：https://liangchenmei.com/growth/cases/start-a-1-person-business-with-claude-full-course/
 - 2026-12-30 · [别再做那个循环：让 Claude 在你睡觉时为你干活](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-being-the-loop-how-to-get-claude-working-for-you-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Stop Being the Loop. How to Get Claude Working for You While You Sleep  
-  归档：`articles/4973-别再做那个循环-让-Claude-在你睡觉时为你干活-leep.md` · 原文：https://liangchenmei.com/growth/maxed/stop-being-the-loop-how-to-get-claude-working-for-you-while-you-sleep/
+  归档：`articles/4984-别再做那个循环-让-Claude-在你睡觉时为你干活-leep.md` · 原文：https://liangchenmei.com/growth/maxed/stop-being-the-loop-how-to-get-claude-working-for-you-while-you-sleep/
 - 2026-12-30 · [别再烧 GPT-5.6 Sol，雇 5 个 AI Agent + 配路由，用 69 美元/月替代 3000 美元代理](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-burning-gpt-5-6-sol-hire-5-ai-agents-setup-router-and-replace-3000-agency-for-69-month.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Stop Burning GPT-5.6 Sol. Hire 5 AI Agents + Setup Router and Replace $3000 Agency for $69/Mo…  
-  归档：`articles/4974-别再烧-GPT-5-6-Sol-雇-5-个-AI-Agent-配路由-用-69--onth.md` · 原文：https://liangchenmei.com/growth/maxed/stop-burning-gpt-5-6-sol-hire-5-ai-agents-setup-router-and-replace-3000-agency-for-69-month/
+  归档：`articles/4985-别再烧-GPT-5-6-Sol-雇-5-个-AI-Agent-配路由-用-69--onth.md` · 原文：https://liangchenmei.com/growth/maxed/stop-burning-gpt-5-6-sol-hire-5-ai-agents-setup-router-and-replace-3000-agency-for-69-month/
 - 2026-12-30 · [别再追账单：如何在你睡觉时自动开票收款](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-chasing-invoices-how-to-automate-your-billing-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Stop Chasing Invoices: How to Automate Your Billing While You Sleep  
-  归档：`articles/4975-别再追账单-如何在你睡觉时自动开票收款-leep.md` · 原文：https://liangchenmei.com/growth/maxed/stop-chasing-invoices-how-to-automate-your-billing-while-you-sleep/
+  归档：`articles/4986-别再追账单-如何在你睡觉时自动开票收款-leep.md` · 原文：https://liangchenmei.com/growth/maxed/stop-chasing-invoices-how-to-automate-your-billing-while-you-sleep/
 - 2026-12-30 · [别装 SaaS 创始人了，开始靠交付赚钱](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-cosplaying-a-saas-founder-start-getting-paid-for-shipping.html)（良辰美） — 增长案例库Maxed 归档独立开发综合 Stop cosplaying a SaaS founder. Start getting paid for shipping  
-  归档：`articles/4976-别装-SaaS-创始人了-开始靠交付赚钱-ping.md` · 原文：https://liangchenmei.com/growth/maxed/stop-cosplaying-a-saas-founder-start-getting-paid-for-shipping/
+  归档：`articles/4987-别装-SaaS-创始人了-开始靠交付赚钱-ping.md` · 原文：https://liangchenmei.com/growth/maxed/stop-cosplaying-a-saas-founder-start-getting-paid-for-shipping/
 - 2026-12-30 · [别再堆应用了，为生活、事业和工作打造个人控制平面](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-stacking-apps-build-a-personal-control-plane-for-life-ventures-and-work.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 Stop stacking apps. Build a personal control plane for life, ventures, and work  
-  归档：`articles/4977-别再堆应用了-为生活-事业和工作打造个人控制平面-work.md` · 原文：https://liangchenmei.com/growth/maxed/stop-stacking-apps-build-a-personal-control-plane-for-life-ventures-and-work/
+  归档：`articles/4988-别再堆应用了-为生活-事业和工作打造个人控制平面-work.md` · 原文：https://liangchenmei.com/growth/maxed/stop-stacking-apps-build-a-personal-control-plane-for-life-ventures-and-work/
 - 2026-12-30 · [别把 Claude 当 Google 用，去构建第二大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-using-claude-like-google-build-a-second-brain-instead.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Stop using Claude like Google -build a Second Brain instead  
-  归档：`articles/4978-别把-Claude-当-Google-用-去构建第二大脑-tead.md` · 原文：https://liangchenmei.com/growth/maxed/stop-using-claude-like-google-build-a-second-brain-instead/
+  归档：`articles/4989-别把-Claude-当-Google-用-去构建第二大脑-tead.md` · 原文：https://liangchenmei.com/growth/maxed/stop-using-claude-like-google-build-a-second-brain-instead/
 - 2026-12-30 · [别把 Fable 5 当聊天机器人——如何搭建自我进化的智能体系统](https://kingdom7594.github.io/overseas-site-kb/article/s23-stop-using-fable-5-like-a-chatbot-how-to-build-an-agent-system-that-improves-itself.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Stop Using Fable 5 Like a Chatbot: How to Build an Agent System That Improves Itself  
-  归档：`articles/4979-别把-Fable-5-当聊天机器人-如何搭建自我进化的智能体系统-self.md` · 原文：https://liangchenmei.com/growth/maxed/stop-using-fable-5-like-a-chatbot-how-to-build-an-agent-system-that-improves-itself/
+  归档：`articles/4990-别把-Fable-5-当聊天机器人-如何搭建自我进化的智能体系统-self.md` · 原文：https://liangchenmei.com/growth/maxed/stop-using-fable-5-like-a-chatbot-how-to-build-an-agent-system-that-improves-itself/
 - 2026-12-30 · [Samuel Rondot 深度案例分析：从验光师到月入$35K的独立开发者之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-storyshort.html)（良辰美） — 增长案例库产品增长与裂变 What 是什么 How 怎么做 全文拆解见下文，含数据、时间线与执行清单。  
-  归档：`articles/4980-Samuel-Rondot-深度案例分析-从验光师到月入-35K的独立开发者之路-hort.md` · 原文：https://liangchenmei.com/growth/cases/storyshort/
+  归档：`articles/4991-Samuel-Rondot-深度案例分析-从验光师到月入-35K的独立开发者之路-hort.md` · 原文：https://liangchenmei.com/growth/cases/storyshort/
 - 2026-12-30 · [潜意识重编程：为什么大脑比你更相信重复](https://kingdom7594.github.io/overseas-site-kb/article/s23-subconscious-reprogramming-why-your-brain-trusts-repetition-more-than-you.html)（良辰美） — 增长案例库Maxed 归档综合 Subconscious Reprogramming: Why Your Brain Trusts Repetition More Than You  
-  归档：`articles/4981-潜意识重编程-为什么大脑比你更相信重复--you.md` · 原文：https://liangchenmei.com/growth/maxed/subconscious-reprogramming-why-your-brain-trusts-repetition-more-than-you/
+  归档：`articles/4992-潜意识重编程-为什么大脑比你更相信重复--you.md` · 原文：https://liangchenmei.com/growth/maxed/subconscious-reprogramming-why-your-brain-trusts-repetition-more-than-you/
 - 2026-12-30 · [时薪 1000 美元的一人 AI 生意（完整课程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-1-000-hour-solo-ai-business-full-course.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 The $1,000/hour Solo AI business (Full Course)  
-  归档：`articles/4986-时薪-1000-美元的一人-AI-生意-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-hour-solo-ai-business-full-course/
+  归档：`articles/4997-时薪-1000-美元的一人-AI-生意-完整课程-urse.md` · 原文：https://liangchenmei.com/growth/maxed/the-1-000-hour-solo-ai-business-full-course/
 - 2026-12-30 · [真正构建了量化金融的 12 个人：免费偷走他们的基础知识](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-12-people-who-actually-built-quantitative-finance-steal-their-fundamental-knowledge-for-0.html)（良辰美） — 增长案例库Maxed 归档综合 The 12 People Who Actually Built Quantitative Finance. Steal Their Fundamental Knowledge for $0  
-  归档：`articles/4990-真正构建了量化金融的-12-个人-免费偷走他们的基础知识-or-0.md` · 原文：https://liangchenmei.com/growth/maxed/the-12-people-who-actually-built-quantitative-finance-steal-their-fundamental-knowledge-for-0/
+  归档：`articles/5001-真正构建了量化金融的-12-个人-免费偷走他们的基础知识-or-0.md` · 原文：https://liangchenmei.com/growth/maxed/the-12-people-who-actually-built-quantitative-finance-steal-their-fundamental-knowledge-for-0/
 - 2026-12-30 · [3999 美元的盒子本地跑 2000 亿参数模型，9 个月省掉云租费](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-3-999-box-that-runs-200b-parameter-models-locally-and-kills-your-cloud-rental-in-9-months.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 The $3,999 box that runs 200B parameter models locally and kills your cloud rental in 9 months  
-  归档：`articles/4993-3999-美元的盒子本地跑-2000-亿参数模型-9-个月省掉云租费-nths.md` · 原文：https://liangchenmei.com/growth/maxed/the-3-999-box-that-runs-200b-parameter-models-locally-and-kills-your-cloud-rental-in-9-months/
+  归档：`articles/5004-3999-美元的盒子本地跑-2000-亿参数模型-9-个月省掉云租费-nths.md` · 原文：https://liangchenmei.com/growth/maxed/the-3-999-box-that-runs-200b-parameter-models-locally-and-kills-your-cloud-rental-in-9-months/
 - 2026-12-30 · [用 Higgsfield + Claude Code 打造价值 3.5 万美元动效网站的攻略](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-35k-motion-website-playbook-with-higgsfield-claude-code.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 The $35K Motion-Website Playbook with Higgsfield + Claude Code 👇  
-  归档：`articles/4994-用-Higgsfield-Claude-Code-打造价值-3-5-万美元动效网-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-35k-motion-website-playbook-with-higgsfield-claude-code/
+  归档：`articles/5005-用-Higgsfield-Claude-Code-打造价值-3-5-万美元动效网-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-35k-motion-website-playbook-with-higgsfield-claude-code/
 - 2026-12-30 · [成为我最高转化 TikTok 内容的 5 分钟幻灯片格式](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-5-minute-slideshow-format-that-became-my-best-converting-tiktok-content.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 The 5 minute slideshow format that became my best converting TikTok content  
-  归档：`articles/5000-成为我最高转化-TikTok-内容的-5-分钟幻灯片格式-tent.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-minute-slideshow-format-that-became-my-best-converting-tiktok-content/
+  归档：`articles/5011-成为我最高转化-TikTok-内容的-5-分钟幻灯片格式-tent.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-minute-slideshow-format-that-became-my-best-converting-tiktok-content/
 - 2026-12-30 · [你所用过的每个 LLM 背后的五阶段流水线（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-5-stage-pipeline-behind-every-llm-you-have-ever-used-full-guide.html)（良辰美） — 增长案例库Maxed 归档综合 THE 5-STAGE PIPELINE BEHIND EVERY LLM YOU HAVE EVER USED - Full Guide  
-  归档：`articles/5001-你所用过的每个-LLM-背后的五阶段流水线-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-stage-pipeline-behind-every-llm-you-have-ever-used-full-guide/
+  归档：`articles/5012-你所用过的每个-LLM-背后的五阶段流水线-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-stage-pipeline-behind-every-llm-you-have-ever-used-full-guide/
 - 2026-12-30 · [智能体经济还没有选出赢家](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-agent-economy-hasn-t-picked-a-winner-yet.html)（良辰美） — 增长案例库Maxed 归档综合AI自动化 The Agent Economy Hasn’t Picked a Winner Yet  
-  归档：`articles/5004-智能体经济还没有选出赢家--yet.md` · 原文：https://liangchenmei.com/growth/maxed/the-agent-economy-hasn-t-picked-a-winner-yet/
+  归档：`articles/5015-智能体经济还没有选出赢家--yet.md` · 原文：https://liangchenmei.com/growth/maxed/the-agent-economy-hasn-t-picked-a-winner-yet/
 - 2026-12-30 · [2026 年几乎没人教的 AI 技能：机械可解释性与特征操控](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ai-skill-of-2026-that-almost-nobody-is-teaching.html)（良辰美） — 增长案例库综合 打开模型黑箱、读内部概念并直接操控它们：SAE 与特征操控这个几乎没人教的 2026 核心技能。  
-  归档：`articles/5007-2026-年几乎没人教的-AI-技能-机械可解释性与特征操控-hing.md` · 原文：https://liangchenmei.com/growth/cases/the-ai-skill-of-2026-that-almost-nobody-is-teaching/
+  归档：`articles/5018-2026-年几乎没人教的-AI-技能-机械可解释性与特征操控-hing.md` · 原文：https://liangchenmei.com/growth/cases/the-ai-skill-of-2026-that-almost-nobody-is-teaching/
 - 2026-12-30 · [这个应用赚了 4 千美元，因为它取代了一张丑陋的表格；我用 Claude Code 自己做的](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-app-made-4-000-because-it-replaced-one-ugly-spreadsheet-i-made-my-own-app-with-claude-code.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 The App Made $4,000 Because It Replaced One Ugly Spreadsheet.I Made My Own App with Claude Cod…  
-  归档：`articles/5010-这个应用赚了-4-千美元-因为它取代了一张丑陋的表格-我用-Claude-Cod-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-app-made-4-000-because-it-replaced-one-ugly-spreadsheet-i-made-my-own-app-with-claude-code/
+  归档：`articles/5021-这个应用赚了-4-千美元-因为它取代了一张丑陋的表格-我用-Claude-Cod-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-app-made-4-000-because-it-replaced-one-ugly-spreadsheet-i-made-my-own-app-with-claude-code/
 - 2026-12-30 · [Claude Code 图工程完整打法手册](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-complete-graph-engineering-playbook-for-claude-code.html)（良辰美） — 增长案例库Maxed 归档AI自动化 The complete Graph Engineering playbook for Claude Code  
-  归档：`articles/5016-Claude-Code-图工程完整打法手册-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-complete-graph-engineering-playbook-for-claude-code/
+  归档：`articles/5027-Claude-Code-图工程完整打法手册-code.md` · 原文：https://liangchenmei.com/growth/maxed/the-complete-graph-engineering-playbook-for-claude-code/
 - 2026-12-30 · [提示词的终结，AI 循环的开始](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-end-of-prompting-the-beginning-of-ai-loops.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 The End of Prompting: The Beginning of AI Loops  
-  归档：`articles/5022-提示词的终结-AI-循环的开始-oops.md` · 原文：https://liangchenmei.com/growth/maxed/the-end-of-prompting-the-beginning-of-ai-loops/
+  归档：`articles/5033-提示词的终结-AI-循环的开始-oops.md` · 原文：https://liangchenmei.com/growth/maxed/the-end-of-prompting-the-beginning-of-ai-loops/
 - 2026-12-30 · [Fable 5 努力度旋钮：别再为平庸的活儿付顶配费率](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-fable-5-effort-dial-stop-paying-max-rates-for-medium-work.html)（良辰美） — 增长案例库Maxed 归档AI自动化 The Fable 5 effort dial: stop paying max rates for medium work  
-  归档：`articles/5023-Fable-5-努力度旋钮-别再为平庸的活儿付顶配费率-work.md` · 原文：https://liangchenmei.com/growth/maxed/the-fable-5-effort-dial-stop-paying-max-rates-for-medium-work/
+  归档：`articles/5034-Fable-5-努力度旋钮-别再为平庸的活儿付顶配费率-work.md` · 原文：https://liangchenmei.com/growth/maxed/the-fable-5-effort-dial-stop-paying-max-rates-for-medium-work/
 - 2026-12-30 · [GMKTEC EVO-X2 可以离线运行 Claude Code，一次 1800 美元，月费 0](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-gmktec-evo-x2-can-run-claude-code-without-the-internet-1-800-once-0-a-month.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 THE GMKTEC EVO-X2 CAN RUN CLAUDE CODE WITHOUT THE INTERNET. $1,800 ONCE, $0 A MONTH.  
-  归档：`articles/5029-GMKTEC-EVO-X2-可以离线运行-Claude-Code-一次-1800-onth.md` · 原文：https://liangchenmei.com/growth/maxed/the-gmktec-evo-x2-can-run-claude-code-without-the-internet-1-800-once-0-a-month/
+  归档：`articles/5040-GMKTEC-EVO-X2-可以离线运行-Claude-Code-一次-1800-onth.md` · 原文：https://liangchenmei.com/growth/maxed/the-gmktec-evo-x2-can-run-claude-code-without-the-internet-1-800-once-0-a-month/
 - 2026-12-30 · [Grok Bot 打法：一个人如何从笔记本上运营整个业务（含完整配置）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-grok-bot-playbook-how-one-person-can-run-a-whole-operation-from-a-laptop-full-setup-inside.html)（良辰美） — 增长案例库Maxed 归档AI自动化独立开发 The Grok Bot Playbook: How One Person Can Run a Whole Operation From a Laptop (Full Setup Insi…  
-  归档：`articles/5031-Grok-Bot-打法-一个人如何从笔记本上运营整个业务-含完整配置-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-grok-bot-playbook-how-one-person-can-run-a-whole-operation-from-a-laptop-full-setup-inside/
+  归档：`articles/5042-Grok-Bot-打法-一个人如何从笔记本上运营整个业务-含完整配置-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-grok-bot-playbook-how-one-person-can-run-a-whole-operation-from-a-laptop-full-setup-inside/
 - 2026-12-30 · [GTA 6 AI 视觉攻略：无需 Photoshop 和拍摄，已在印钞，含完整提示词](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-gta-6-ai-visual-playbook-no-photoshop-no-camera-already-printing-full-prompt-stack-inside.html)（良辰美） — 增长案例库Maxed 归档内容营销变现与定价 The GTA 6 AI visual playbook - no Photoshop, no camera, already printing. Full prompt stack in…  
-  归档：`articles/5032-GTA-6-AI-视觉攻略-无需-Photoshop-和拍摄-已在印钞-含完整提-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-gta-6-ai-visual-playbook-no-photoshop-no-camera-already-printing-full-prompt-stack-inside/
+  归档：`articles/5043-GTA-6-AI-视觉攻略-无需-Photoshop-和拍摄-已在印钞-含完整提-side.md` · 原文：https://liangchenmei.com/growth/maxed/the-gta-6-ai-visual-playbook-no-photoshop-no-camera-already-printing-full-prompt-stack-inside/
 - 2026-12-30 · [适用于公司每个阶段的 GTM 打法手册](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-gtm-playbook-for-every-stage-of-your-company.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变综合 The GTM Playbook for Every Stage of Your Company  
-  归档：`articles/5033-适用于公司每个阶段的-GTM-打法手册-pany.md` · 原文：https://liangchenmei.com/growth/maxed/the-gtm-playbook-for-every-stage-of-your-company/
+  归档：`articles/5044-适用于公司每个阶段的-GTM-打法手册-pany.md` · 原文：https://liangchenmei.com/growth/maxed/the-gtm-playbook-for-every-stage-of-your-company/
 - 2026-12-30 · [本地 AI 阶梯：从 0 到 4700 美元、砍掉 200 美元 AI 账单的 10 台设备](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-local-ai-ladder-10-boxes-that-kill-your-200-ai-bill-from-0-to-4-700.html)（良辰美） — 增长案例库Maxed 归档综合AI自动化 The Local AI Ladder: 10 Boxes That Kill Your $200 AI Bill (From $0 to $4,700)  
-  归档：`articles/5040-本地-AI-阶梯-从-0-到-4700-美元-砍掉-200-美元-AI-账单的---700.md` · 原文：https://liangchenmei.com/growth/maxed/the-local-ai-ladder-10-boxes-that-kill-your-200-ai-bill-from-0-to-4-700/
+  归档：`articles/5051-本地-AI-阶梯-从-0-到-4700-美元-砍掉-200-美元-AI-账单的---700.md` · 原文：https://liangchenmei.com/growth/maxed/the-local-ai-ladder-10-boxes-that-kill-your-200-ai-bill-from-0-to-4-700/
 - 2026-12-30 · [Claude 5 模型上下文工程的新规则](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-new-rules-of-context-engineering-for-claude-5-models.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 The new rules of context engineering for Claude 5 models  
-  归档：`articles/5045-Claude-5-模型上下文工程的新规则-dels.md` · 原文：https://liangchenmei.com/growth/maxed/the-new-rules-of-context-engineering-for-claude-5-models/
+  归档：`articles/5056-Claude-5-模型上下文工程的新规则-dels.md` · 原文：https://liangchenmei.com/growth/maxed/the-new-rules-of-context-engineering-for-claude-5-models/
 - 2026-12-30 · [一人公司蓝图：如何仅用 Grok Bot 运营整个业务](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-one-person-company-blueprint-how-to-run-an-entire-business-using-grok-bot-alone.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 The One-Person Company Blueprint: How to Run an Entire Business Using Grok Bot Alone  
-  归档：`articles/5047-一人公司蓝图-如何仅用-Grok-Bot-运营整个业务-lone.md` · 原文：https://liangchenmei.com/growth/maxed/the-one-person-company-blueprint-how-to-run-an-entire-business-using-grok-bot-alone/
+  归档：`articles/5058-一人公司蓝图-如何仅用-Grok-Bot-运营整个业务-lone.md` · 原文：https://liangchenmei.com/growth/maxed/the-one-person-company-blueprint-how-to-run-an-entire-business-using-grok-bot-alone/
 - 2026-12-30 · [独立开发者可用的生产级 AI 技术栈](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-production-ai-stack-for-solo-builders-2.html)（良辰美） — 增长案例库Maxed 归档独立开发AI自动化 The Production AI Stack for Solo Builders  
-  归档：`articles/5049-独立开发者可用的生产级-AI-技术栈-rs-2.md` · 原文：https://liangchenmei.com/growth/maxed/the-production-ai-stack-for-solo-builders/
+  归档：`articles/5060-独立开发者可用的生产级-AI-技术栈-rs-2.md` · 原文：https://liangchenmei.com/growth/maxed/the-production-ai-stack-for-solo-builders/
 - 2026-12-30 · [独立开发者的生产级 AI 技术栈：构建/防御/运营三层](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-production-ai-stack-for-solo-builders.html)（良辰美） — 增长案例库产品增长与裂变 一人公司像十人团队的关键：让模型无法撒谎的构建循环、七道防御门、跑在创始人睡觉时的运营层。  
-  归档：`articles/5050-独立开发者的生产级-AI-技术栈-构建-防御-运营三层-ders.md` · 原文：https://liangchenmei.com/growth/cases/the-production-ai-stack-for-solo-builders/
+  归档：`articles/5061-独立开发者的生产级-AI-技术栈-构建-防御-运营三层-ders.md` · 原文：https://liangchenmei.com/growth/cases/the-production-ai-stack-for-solo-builders/
 - 2026-12-30 · [自我写作库：让 Claude 接管 Obsidian 自动运行的 8 条规则](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-self-writing-vault-8-rules-for-pointing-claude-at-obsidian-and-letting-it-run-without-you.html)（良辰美） — 增长案例库Maxed 归档AI自动化 The Self-Writing Vault: 8 Rules for Pointing Claude at Obsidian and Letting It Run Without You  
-  归档：`articles/5060-自我写作库-让-Claude-接管-Obsidian-自动运行的-8-条规则--you.md` · 原文：https://liangchenmei.com/growth/maxed/the-self-writing-vault-8-rules-for-pointing-claude-at-obsidian-and-letting-it-run-without-you/
+  归档：`articles/5071-自我写作库-让-Claude-接管-Obsidian-自动运行的-8-条规则--you.md` · 原文：https://liangchenmei.com/growth/maxed/the-self-writing-vault-8-rules-for-pointing-claude-at-obsidian-and-letting-it-run-without-you/
 - 2026-12-30 · [悄然造就 AI 时代首批一人百万富翁的技能](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-skill-quietly-minting-the-first-solo-millionaires-of-the-ai-era.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 The Skill Quietly Minting The First Solo Millionaires Of The AI Era  
-  归档：`articles/5062-悄然造就-AI-时代首批一人百万富翁的技能--era.md` · 原文：https://liangchenmei.com/growth/maxed/the-skill-quietly-minting-the-first-solo-millionaires-of-the-ai-era/
+  归档：`articles/5073-悄然造就-AI-时代首批一人百万富翁的技能--era.md` · 原文：https://liangchenmei.com/growth/maxed/the-skill-quietly-minting-the-first-solo-millionaires-of-the-ai-era/
 - 2026-12-30 · [用 AI 制作信息图的分步指南](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-step-by-step-guide-to-making-infographics-with-ai.html)（良辰美） — 增长案例库Maxed 归档内容营销 中文译文 · 12k 字 一句话摘要 用 AI 制作信息图的方法  
-  归档：`articles/5066-用-AI-制作信息图的分步指南-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/the-step-by-step-guide-to-making-infographics-with-ai/
+  归档：`articles/5077-用-AI-制作信息图的分步指南-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/the-step-by-step-guide-to-making-infographics-with-ai/
 - 2026-12-30 · [独立开发者靠 AI 闷声年入 6 万美元的 3 种方式，其中两种无人提及](https://kingdom7594.github.io/overseas-site-kb/article/s23-there-are-3-ways-solo-devs-quietly-make-60k-year-with-ai-nobody-talks-about-two-of-them.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 There are 3 ways solo devs quietly make $60K+/year with AI. Nobody talks about two of them.  
-  归档：`articles/5073-独立开发者靠-AI-闷声年入-6-万美元的-3-种方式-其中两种无人提及-them.md` · 原文：https://liangchenmei.com/growth/maxed/there-are-3-ways-solo-devs-quietly-make-60k-year-with-ai-nobody-talks-about-two-of-them/
+  归档：`articles/5084-独立开发者靠-AI-闷声年入-6-万美元的-3-种方式-其中两种无人提及-them.md` · 原文：https://liangchenmei.com/growth/maxed/there-are-3-ways-solo-devs-quietly-make-60k-year-with-ai-nobody-talks-about-two-of-them/
 - 2026-12-30 · [这 10 个技能把 Claude Code 变成整个团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-these-10-skills-turn-claude-code-into-an-entire-team.html)（良辰美） — 增长案例库Maxed 归档AI自动化 These 10 Skills Turn Claude Code Into an ENTIRE Team.  
-  归档：`articles/5075-这-10-个技能把-Claude-Code-变成整个团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/these-10-skills-turn-claude-code-into-an-entire-team/
+  归档：`articles/5086-这-10-个技能把-Claude-Code-变成整个团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/these-10-skills-turn-claude-code-into-an-entire-team/
 - 2026-12-30 · [这个免费 n8n 模板把 Google 表格变成 YouTube 视频，每百万观看赚 4000-15000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-free-n8n-template-turns-a-google-sheet-into-youtube-videos-4-000-15-000-per-million-views.html)（良辰美） — 增长案例库Maxed 归档AI自动化社媒与有机增长 This FREE n8n template turns a Google Sheet into YouTube videos. $4,000-15,000 per million…  
-  归档：`articles/5077-这个免费-n8n-模板把-Google-表格变成-YouTube-视频-每百万观-iews.md` · 原文：https://liangchenmei.com/growth/maxed/this-free-n8n-template-turns-a-google-sheet-into-youtube-videos-4-000-15-000-per-million-views/
+  归档：`articles/5088-这个免费-n8n-模板把-Google-表格变成-YouTube-视频-每百万观-iews.md` · 原文：https://liangchenmei.com/growth/maxed/this-free-n8n-template-turns-a-google-sheet-into-youtube-videos-4-000-15-000-per-million-views/
 - 2026-12-30 · [这套系统会改变你的人生](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-system-will-change-your-life.html)（良辰美） — 增长案例库Maxed 归档综合 this system will change your life...  
-  归档：`articles/5083-这套系统会改变你的人生-life.md` · 原文：https://liangchenmei.com/growth/maxed/this-system-will-change-your-life/
+  归档：`articles/5094-这套系统会改变你的人生-life.md` · 原文：https://liangchenmei.com/growth/maxed/this-system-will-change-your-life/
 - 2026-12-30 · [把 Hermes + Slack 变成七位数线索清单](https://kingdom7594.github.io/overseas-site-kb/article/s23-turning-hermes-slack-into-7-figure-lead-lists.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客AI自动化 Turning Hermes + Slack Into 7 Figure Lead Lists  
-  归档：`articles/5094-把-Hermes-Slack-变成七位数线索清单-ists.md` · 原文：https://liangchenmei.com/growth/maxed/turning-hermes-slack-into-7-figure-lead-lists/
+  归档：`articles/5105-把-Hermes-Slack-变成七位数线索清单-ists.md` · 原文：https://liangchenmei.com/growth/maxed/turning-hermes-slack-into-7-figure-lead-lists/
 - 2026-12-30 · [Vibe 编程者正被起诉——这是精确的 30 分钟应对手册](https://kingdom7594.github.io/overseas-site-kb/article/s23-vibe-coders-are-getting-sued-here-s-the-exact-30-minute-playbook.html)（良辰美） — 增长案例库Maxed 归档综合独立开发 Vibe Coders Are Getting Sued. Here's the EXACT 30-Minute Playbook.  
-  归档：`articles/5097-Vibe-编程者正被起诉-这是精确的-30-分钟应对手册-book.md` · 原文：https://liangchenmei.com/growth/maxed/vibe-coders-are-getting-sued-here-s-the-exact-30-minute-playbook/
+  归档：`articles/5108-Vibe-编程者正被起诉-这是精确的-30-分钟应对手册-book.md` · 原文：https://liangchenmei.com/growth/maxed/vibe-coders-are-getting-sued-here-s-the-exact-30-minute-playbook/
 - 2026-12-30 · [我们开源了整套 AI 营销手册（2.1K stars）](https://kingdom7594.github.io/overseas-site-kb/article/s23-we-open-sourced-our-entire-ai-marketing-playbook-2-1k-stars.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化内容营销 We open sourced our ENTIRE AI marketing playbook (2.1K stars)  
-  归档：`articles/5101-我们开源了整套-AI-营销手册-2-1K-stars-tars.md` · 原文：https://liangchenmei.com/growth/maxed/we-open-sourced-our-entire-ai-marketing-playbook-2-1k-stars/
+  归档：`articles/5112-我们开源了整套-AI-营销手册-2-1K-stars-tars.md` · 原文：https://liangchenmei.com/growth/maxed/we-open-sourced-our-entire-ai-marketing-playbook-2-1k-stars/
 - 2026-12-30 · [为什么没有更多的代理（agent）？](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-aren-t-there-more-agents.html)（良辰美） — 增长案例库AI自动化 阻碍规模化用代理的是人不是模型：人类管理上限、不会拆工作单元、缺上下文、代理不够主动、环境不稳定。  
-  归档：`articles/5108-为什么没有更多的代理-agent-ents.md` · 原文：https://liangchenmei.com/growth/cases/why-aren-t-there-more-agents/
+  归档：`articles/5119-为什么没有更多的代理-agent-ents.md` · 原文：https://liangchenmei.com/growth/cases/why-aren-t-there-more-agents/
 - 2026-12-30 · [为什么软件工厂会失败](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-software-factories-fail.html)（良辰美） — 增长案例库Maxed 归档综合 Why Software Factories Fail 中文译文 · 21k 字  
-  归档：`articles/5112-为什么软件工厂会失败-fail.md` · 原文：https://liangchenmei.com/growth/maxed/why-software-factories-fail/
+  归档：`articles/5123-为什么软件工厂会失败-fail.md` · 原文：https://liangchenmei.com/growth/maxed/why-software-factories-fail/
 - 2026-12-30 · [为什么我们正炙手可热](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-we-re-buzzing.html)（良辰美） — 增长案例库Maxed 归档综合个人品牌 why we're buzzing 中文译文 · 3k 字  
-  归档：`articles/5113-为什么我们正炙手可热-zing.md` · 原文：https://liangchenmei.com/growth/maxed/why-we-re-buzzing/
+  归档：`articles/5124-为什么我们正炙手可热-zing.md` · 原文：https://liangchenmei.com/growth/maxed/why-we-re-buzzing/
 - 2026-12-30 · [为什么用 Ledger 你并不安全](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-you-re-not-safe-with-ledger.html)（良辰美） — 增长案例库Maxed 归档综合 why you're not safe with ledger  
-  归档：`articles/5114-为什么用-Ledger-你并不安全-dger.md` · 原文：https://liangchenmei.com/growth/maxed/why-you-re-not-safe-with-ledger/
+  归档：`articles/5125-为什么用-Ledger-你并不安全-dger.md` · 原文：https://liangchenmei.com/growth/maxed/why-you-re-not-safe-with-ledger/
 - 2026-12-30 · [你这个周末做了个手游，为什么不行以及如何用一个文件修复](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-built-a-mobile-game-this-weekend-here-s-why-and-how-to-fix-it-in-one-file-2.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 You Built a Mobile Game This Weekend. Here's Why - and How to Fix It in One File.  
-  归档：`articles/5117-你这个周末做了个手游-为什么不行以及如何用一个文件修复-le-2.md` · 原文：https://liangchenmei.com/growth/maxed/you-built-a-mobile-game-this-weekend-here-s-why-and-how-to-fix-it-in-one-file-2/
+  归档：`articles/5128-你这个周末做了个手游-为什么不行以及如何用一个文件修复-le-2.md` · 原文：https://liangchenmei.com/growth/maxed/you-built-a-mobile-game-this-weekend-here-s-why-and-how-to-fix-it-in-one-file-2/
 - 2026-12-30 · [你只用到了 Claude 技能 10% 的能力](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-re-using-10-of-what-claude-skills-can-do.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 You're using 10% of what Claude skills can do  
-  归档：`articles/5123-你只用到了-Claude-技能-10-的能力-n-do.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-using-10-of-what-claude-skills-can-do/
+  归档：`articles/5134-你只用到了-Claude-技能-10-的能力-n-do.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-using-10-of-what-claude-skills-can-do/
 - 2026-12-30 · [你每天往 Claude 里重复输入相同的东西——这是它们各自该在的地方](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-retype-the-same-things-into-claude-every-day-here-is-where-each-one-belongs.html)（良辰美） — 增长案例库Maxed 归档AI自动化 You Retype the Same Things Into Claude Every Day. Here Is Where Each One Belongs  
-  归档：`articles/5125-你每天往-Claude-里重复输入相同的东西-这是它们各自该在的地方-ongs.md` · 原文：https://liangchenmei.com/growth/maxed/you-retype-the-same-things-into-claude-every-day-here-is-where-each-one-belongs/
+  归档：`articles/5136-你每天往-Claude-里重复输入相同的东西-这是它们各自该在的地方-ongs.md` · 原文：https://liangchenmei.com/growth/maxed/you-retype-the-same-things-into-claude-every-day-here-is-where-each-one-belongs/
 - 2026-12-30 · [你才是那个循环——如何用 Claude Code 修复它](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-were-the-loop-here-s-how-to-fix-that-with-claude-code.html)（良辰美） — 增长案例库Maxed 归档AI自动化 You Were The Loop. Here's How To Fix That With Claude Code  
-  归档：`articles/5127-你才是那个循环-如何用-Claude-Code-修复它-code.md` · 原文：https://liangchenmei.com/growth/maxed/you-were-the-loop-here-s-how-to-fix-that-with-claude-code/
+  归档：`articles/5138-你才是那个循环-如何用-Claude-Code-修复它-code.md` · 原文：https://liangchenmei.com/growth/maxed/you-were-the-loop-here-s-how-to-fix-that-with-claude-code/
 - 2026-12-30 · [你的 Claude 智能体不笨，只是卡在了直线里](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-claude-agent-isn-t-dumb-it-s-just-stuck-in-a-straight-line.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Your Claude Agent Isn't Dumb. It's Just Stuck in a Straight Line  
-  归档：`articles/5131-你的-Claude-智能体不笨-只是卡在了直线里-line.md` · 原文：https://liangchenmei.com/growth/maxed/your-claude-agent-isn-t-dumb-it-s-just-stuck-in-a-straight-line/
+  归档：`articles/5142-你的-Claude-智能体不笨-只是卡在了直线里-line.md` · 原文：https://liangchenmei.com/growth/maxed/your-claude-agent-isn-t-dumb-it-s-just-stuck-in-a-straight-line/
 - 2026-12-30 · [客户的关键人物风险，Claude + Obsidian 解决它：2400 美元搭建，月入 9600](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-clients-have-a-key-person-problem-claude-obsidian-fixes-it-2-400-setup-9-600-month.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Your clients have a key-person problem. Claude + Obsidian fixes it. $2,400 setup. $9,600/mont…  
-  归档：`articles/5132-客户的关键人物风险-Claude-Obsidian-解决它-2400-美元搭建--onth.md` · 原文：https://liangchenmei.com/growth/maxed/your-clients-have-a-key-person-problem-claude-obsidian-fixes-it-2-400-setup-9-600-month/
+  归档：`articles/5143-客户的关键人物风险-Claude-Obsidian-解决它-2400-美元搭建--onth.md` · 原文：https://liangchenmei.com/growth/maxed/your-clients-have-a-key-person-problem-claude-obsidian-fixes-it-2-400-setup-9-600-month/
 - 2026-12-30 · [你的 LLM 在疯狂烧 token，Karpathy 找到了省 90% 的方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 Your LLM Is Burning Through Tokens - Karpathy Found a Way to Save 90%  
-  归档：`articles/5133-你的-LLM-在疯狂烧-token-Karpathy-找到了省-90-的方法-e-90.md` · 原文：https://liangchenmei.com/growth/maxed/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/
+  归档：`articles/5144-你的-LLM-在疯狂烧-token-Karpathy-找到了省-90-的方法-e-90.md` · 原文：https://liangchenmei.com/growth/maxed/your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90/
 - 2026-12-28 · [🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook](https://kingdom7594.github.io/overseas-site-kb/article/s18-how-i-ai-inside-microsofts-bet-on.html)（Lenny's Newsletter） — 🎙️ How I AI：微软押注 AI 同事 + Loom 的 AI 打法——微软 Copilot 负责人谈为何上下文比模型智能更关键，以及如何把 Office 接入 Copilot，并涉及 Loom 的 AI 实践。  
-  归档：`articles/4363-How-I-AI-Inside-Microsoft-s-bet-on-AI-co-t-on.md` · 原文：https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on
+  归档：`articles/4368-How-I-AI-Inside-Microsoft-s-bet-on-AI-co-t-on.md` · 原文：https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on
 - 2026-12-29 · [GEO 开源 Prompt Research：URL to Prompts](https://kingdom7594.github.io/overseas-site-kb/article/s24-geo-prompt-research-open-source.html)（子木） — Post Container GEO 的 Prompt Research 开源了。 V0.1 版我自己都嫌弃，当时装完 Skill，居然要我双击一个 .command 文件、手动填 API Key。  
-  归档：`articles/4362-GEO-开源-Prompt-Research-URL-to-Prompts-urce.md` · 原文：https://bysocket.com/geo-prompt-research-open-source/
+  归档：`articles/4367-GEO-开源-Prompt-Research-URL-to-Prompts-urce.md` · 原文：https://bysocket.com/geo-prompt-research-open-source/
 - 2026-12-28 · [Inside Loom’s AI playbook: Codex, Cursor, and tiny teams](https://kingdom7594.github.io/overseas-site-kb/article/s18-inside-looms-ai-playbook-codex-cursor.html)（Lenny's Newsletter） — Loom 的 AI 打法：Codex、Cursor 与小型团队——Loom 用 AI 在六周内重做 Mac 应用，设计师和产品经理也能直接交付代码，并分享 Codex、Cursor 与小型团队实践。  
-  归档：`articles/4360-Inside-Loom-s-AI-playbook-Codex-Cursor-a-rsor.md` · 原文：https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
+  归档：`articles/4365-Inside-Loom-s-AI-playbook-Codex-Cursor-a-rsor.md` · 原文：https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor
 - 2026-12-27 · [蓝牙7.0来了，终于迈入视频时代了](https://kingdom7594.github.io/overseas-site-kb/article/s13-980.html.html)（独元殇） — 作者点评蓝牙 7.0 将 LE 比特率从 2M 提升到 7.5M，可实时传输 720p 视频，并比较其与 WiFi 在功耗、延时和成本上的差异，展望蓝牙摄像头等新场景  
-  归档：`articles/4352-蓝牙7-0来了-终于迈入视频时代了-html.md` · 原文：https://www.ccgxk.com/980.html
+  归档：`articles/4354-蓝牙7-0来了-终于迈入视频时代了-html.md` · 原文：https://www.ccgxk.com/980.html
 - 2026-12-27 · [个人博客六天多了七次提交，谁在更新？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-autopilot.html)（eigentime） — 12 月 20 日，给两篇 Skydive 文章换了配音视频。 本地的 eigentime 就停在这里。  
-  归档：`articles/4349-个人博客六天多了七次提交-谁在更新-ilot.md` · 原文：https://eigentime.org/zh/blog/eigentime-autopilot/
+  归档：`articles/4351-个人博客六天多了七次提交-谁在更新-ilot.md` · 原文：https://eigentime.org/zh/blog/eigentime-autopilot/
 - 2026-12-27 · [AI 加功能很快，个人博客在哪里停手？](https://kingdom7594.github.io/overseas-site-kb/article/s11-eigentime-feature-decisions.html)（eigentime） — 演示一个列表标题的动效，鼠标移到第一个标题上，停一下，就看完了。 要看它在这个博客上为什么只留了一天，鼠标得接着往下走。  
-  归档：`articles/4350-AI-加功能很快-个人博客在哪里停手-ions.md` · 原文：https://eigentime.org/zh/blog/eigentime-feature-decisions/
+  归档：`articles/4352-AI-加功能很快-个人博客在哪里停手-ions.md` · 原文：https://eigentime.org/zh/blog/eigentime-feature-decisions/
 - 2026-12-26 · [AI 时代，版本号命名法已经不合理了！](https://kingdom7594.github.io/overseas-site-kb/article/s13-978.html.html)（独元殇） — 三个数字依次是 大版本（大改动）、小版本（增加功能） 、补丁号（小修复）。 比如 emlog 5.3.1  
   归档：`articles/4330-AI-时代-版本号命名法已经不合理了-html.md` · 原文：https://www.ccgxk.com/978.html
 - 2026-12-22 · [Web 出海之聊聊 AI 视频流行词站](https://kingdom7594.github.io/overseas-site-kb/article/s13-974.html.html)（独元殇） — 如果你的职业是一个对电脑还比较熟悉的职业，那么可以看一下 Web 出海。  
@@ -6466,15 +6468,15 @@
 ## 数据分析（48 篇）
 
 - 2026-12-30 · [五个 Grok Agent 跑 Pump.fun：永不睡觉的 Memecoin 流水线](https://kingdom7594.github.io/overseas-site-kb/article/s23-five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps.html)（良辰美） — 增长案例库AI自动化 用五个 Grok Agent 搭 24/7 监控、评分、对抗式否决并风控的 Pump.fun 买入流水线，含架构与代码。  
-  归档：`articles/4528-五个-Grok-Agent-跑-Pump-fun-永不睡觉的-Memecoin--eeps.md` · 原文：https://liangchenmei.com/growth/cases/five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps/
+  归档：`articles/4539-五个-Grok-Agent-跑-Pump-fun-永不睡觉的-Memecoin--eeps.md` · 原文：https://liangchenmei.com/growth/cases/five-grok-agents-on-pump-fun-the-memecoin-pipeline-that-never-sleeps/
 - 2026-12-30 · [忘掉循环工程，转向图工程——这是为什么](https://kingdom7594.github.io/overseas-site-kb/article/s23-forget-about-loop-engineering-think-about-graph-engineering-here-is-why.html)（良辰美） — 增长案例库Maxed 归档AI自动化 Forget About Loop Engineering, Think About Graph Engineering. Here Is Why.  
-  归档：`articles/4532-忘掉循环工程-转向图工程-这是为什么--why.md` · 原文：https://liangchenmei.com/growth/maxed/forget-about-loop-engineering-think-about-graph-engineering-here-is-why/
+  归档：`articles/4543-忘掉循环工程-转向图工程-这是为什么--why.md` · 原文：https://liangchenmei.com/growth/maxed/forget-about-loop-engineering-think-about-graph-engineering-here-is-why/
 - 2026-12-30 · [从循环工程到图工程？](https://kingdom7594.github.io/overseas-site-kb/article/s23-from-loop-engineering-to-graph-engineering.html)（良辰美） — 增长案例库Maxed 归档AI自动化 From Loop Engineering to Graph Engineering?  
-  归档：`articles/4537-从循环工程到图工程-ring.md` · 原文：https://liangchenmei.com/growth/maxed/from-loop-engineering-to-graph-engineering/
+  归档：`articles/4548-从循环工程到图工程-ring.md` · 原文：https://liangchenmei.com/growth/maxed/from-loop-engineering-to-graph-engineering/
 - 2026-12-30 · [我不再试图跟上加密新闻了](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-stopped-trying-to-keep-up-with-crypto-news.html)（良辰美） — 增长案例库Maxed 归档综合 I stopped trying to keep up with crypto news  
-  归档：`articles/4861-我不再试图跟上加密新闻了-news.md` · 原文：https://liangchenmei.com/growth/maxed/i-stopped-trying-to-keep-up-with-crypto-news/
+  归档：`articles/4872-我不再试图跟上加密新闻了-news.md` · 原文：https://liangchenmei.com/growth/maxed/i-stopped-trying-to-keep-up-with-crypto-news/
 - 2026-12-30 · [量化交易指南：驾驭随机性](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-quant-guide-to-trading-randomness.html)（良辰美） — 增长案例库Maxed 归档综合数据与实验 The Quant Guide To Trading Randomness  
-  归档：`articles/5053-量化交易指南-驾驭随机性-ness.md` · 原文：https://liangchenmei.com/growth/maxed/the-quant-guide-to-trading-randomness/
+  归档：`articles/5064-量化交易指南-驾驭随机性-ness.md` · 原文：https://liangchenmei.com/growth/maxed/the-quant-guide-to-trading-randomness/
 - 2026-11-22 · [独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案](https://kingdom7594.github.io/overseas-site-kb/article/s7-three-layer-analytics-tracking.html)（浅滩小虾米博客） — 我给独立站用的埋点是三层方案：第三方统计看流量，自己数据库里一张业务事件表看用户卡在哪一步，一张首触归因表回答每个注册和付款最初从哪来。  
   归档：`articles/4169-独立站数据埋点怎么做-GA4-业务事件表与首触归因三层方案-king.md` · 原文：https://qianshuixia.org/blog/three-layer-analytics-tracking/
 - 2026-11-22 · [群友问我数据埋点是怎么做的，我把首单背后这套“三层埋点”摊开讲讲](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247487796.html)（浅滩小虾米） — 我当时回了一句“行，那就明天吧”，今天兑现。 昨天那篇首单复盘里的漏斗、转化率、各渠道出了几单，这些数字都是从今天要讲的这套东西里跑出来的。  
@@ -6562,378 +6564,412 @@
 - 2016-11-04 · [SRF答辩](https://kingdom7594.github.io/overseas-site-kb/article/s23-2016-11-04__published-1000000031-01__srf.html)（良辰美） — 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2016-11-04T13:28:21+08:00  
   归档：`articles/045-SRF答辩-_srf.md` · 原文：https://liangchenmei.com/weofficial/articles/published/2016/11/2016-11-04__published-1000000031-01__srf
 
-## 案例与复盘（1207 篇）
+## 案例与复盘（1224 篇）
 
+- 2027-01-01 · [第 63 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,479，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,479（较 3 个月前 +188%），MRR $17,142，累计实收 $136,590。  
+  归档：`articles/5159-第-63-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-27358523-pigeonfax/
+- 2027-01-01 · [第 64 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,679，比 3 个月前涨了 295%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-snoresplit.html)（闷声赚美金） — 面向合租室友和拼房出差人群的睡眠分贝记录应用，按夜间打呼噜超标时长自动折算次日房费分摊比例：2026-11 实收 $13,679（较 3 个月前 +295%），MRR $12,038，累计实收 $95,990。  
+  归档：`articles/5160-第-64-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-27358523-snoresplit/
+- 2027-01-01 · [第 62 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,279，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,279（较 3 个月前 +312%），MRR $9,926，累计实收 $79,190。  
+  归档：`articles/5161-第-62-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-27358523-turtlechart/
+- 2026-12-31 · [第 60 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,979，比 3 个月前涨了 176%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-baguettetimer.html)（闷声赚美金） — 根据厨房实时室温、湿度和面粉灰分比例倒推酸种欧包每次折叠与冷发酵出炉闹钟的家庭烘焙计算器：2026-11 实收 $8,979（较 3 个月前 +176%），MRR $7,902，累计实收 $63,090。  
+  归档：`articles/5151-第-60-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-27358523-baguettetimer/
+- 2026-12-31 · [第 61 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,579，比 3 个月前涨了 227%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-lawngrid.html)（闷声赚美金） — 上传自家后院卫星截图就能自动规划美式草坪棋盘格与斜纹割草机推车转向路线的庭院排版小站：2026-11 实收 $24,579（较 3 个月前 +227%），MRR $21,630，累计实收 $172,290。  
+  归档：`articles/5152-第-61-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-27358523-lawngrid/
+- 2026-12-31 · [第 59 期，一人公司做的 SockPair，2026 年 11 月实收 $6,879，比 3 个月前涨了 241%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-sockpair.html)（闷声赚美金） — 对着洗衣篮里刚烘干的一堆黑灰色袜子拍张照，靠罗口织纹细微色差自动连线配对成双的手机相机工具：2026-11 实收 $6,879（较 3 个月前 +241%），MRR $6,054，累计实收 $48,390。  
+  归档：`articles/5153-第-59-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-27358523-sockpair/
 - 2026-12-31 · [第 63 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,847，比 3 个月前涨了 215%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-docketping.html)（闷声赚美金） — 盯着美国各州法院和商标局公开排期变动并给律师发短信提醒的监控服务，按绑定的案号数量按月扣费：2026-11 实收 $7,847（较 3 个月前 +215%），MRR $6,905，累计实收 $55,070。  
-  归档：`articles/5140-第-63-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-3ae64d67-docketping/
+  归档：`articles/5154-第-63-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-3ae64d67-docketping/
 - 2026-12-31 · [第 61 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,847，比 3 个月前涨了 264%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-kettletone.html)（闷声赚美金） — 用电脑麦克风识别烧水壶沸腾前的高频声波，到 85 度泡绿茶或 93 度手冲咖啡时自动弹窗提醒的桌面状态栏工具，单价 14 美元买断：2026-11 实收 $14,847（较 3 个月前 +264%），MRR $13,065，累计实收 $104,070。  
-  归档：`articles/5141-第-61-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-3ae64d67-kettletone/
+  归档：`articles/5155-第-61-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-3ae64d67-kettletone/
 - 2026-12-31 · [第 62 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,447，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,447（较 3 个月前 +168%），MRR $5,673，累计实收 $45,270。  
-  归档：`articles/5142-第-62-期-一人公司做的-MenuVox-2026-年-11-月实收-6-44-uvox.md` · 原文：https://mszmj.com/s/b-3ae64d67-menuvox/
+  归档：`articles/5156-第-62-期-一人公司做的-MenuVox-2026-年-11-月实收-6-44-uvox.md` · 原文：https://mszmj.com/s/b-3ae64d67-menuvox/
 - 2026-12-31 · [破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247488063.html)（浅滩小虾米） — 浅滩小虾米 2026 年 12 月月度总结（当月 27 篇）：出海站累计破 10 单、首笔 20 刀大单复盘（925 个自然注册中 14 人付费、建过 API Key 的 7 人中 5 人付费）；自动化外链 2.0 从 7,288 条渠道筛掉约 73%；Vercel + Supabase 自建 Umami（含 ChatGPT 归因）、新站拿 ChatGPT 流量的 6 步实操、6 站新手工作台与月入 100 刀复盘。  
-  归档：`articles/5139-破-10-单-月入百刀-外链-2-0-完工-12-月出海实战与年度收官精选合集-8063.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247488063&idx=1&sn=4faa86d6e2cc2725432463bb76a291ba&chksm=f03534b9c742bdaff561b43d089fc6412a16f973577730debdf759a09d0369505a90f42b735d#rd
+  归档：`articles/5150-破-10-单-月入百刀-外链-2-0-完工-12-月出海实战与年度收官精选合集-8063.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247488063&idx=1&sn=4faa86d6e2cc2725432463bb76a291ba&chksm=f03534b9c742bdaff561b43d089fc6412a16f973577730debdf759a09d0369505a90f42b735d#rd
+- 2026-12-30 · [第 58 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,379，比 3 个月前涨了 182%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-meetinggong.html)（闷声赚美金） — 挂在远程视频会议角落按参会人数与平均时薪实时跳表计费，会议预算超支自动敲响铜锣音效提醒收尾的团队插件：2026-11 实收 $21,379（较 3 个月前 +182%），MRR $18,814，累计实收 $149,890。  
+  归档：`articles/4379-第-58-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-27358523-meetinggong/
+- 2026-12-30 · [第 56 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,179，比 3 个月前涨了 163%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-porchchime.html)（闷声赚美金） — 贴在入户门框上的防水二维码门牌，外卖和快递员扫码即可看到住户实时切换的婴儿熟睡勿按门铃等多语种提示：2026-11 实收 $12,179（较 3 个月前 +163%），MRR $10,718，累计实收 $85,490。  
+  归档：`articles/4380-第-56-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-27358523-porchchime/
+- 2026-12-30 · [第 57 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,979，比 3 个月前涨了 208%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-receiptorigami.html)（闷声赚美金） — 帮市集手作木工和陶艺摊主用普通便携热敏打印机打出带复古插画边框与器物保养指南小票的蓝牙排版工具：2026-11 实收 $15,979（较 3 个月前 +208%），MRR $14,062，累计实收 $112,090。  
+  归档：`articles/4381-第-57-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-27358523-receiptorigami/
 - 2026-12-30 · [第 59 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,447，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,447（较 3 个月前 +188%），MRR $17,113，累计实收 $136,270。  
-  归档：`articles/4371-第-59-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-3ae64d67-pigeonfax/
+  归档：`articles/4382-第-59-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-3ae64d67-pigeonfax/
 - 2026-12-30 · [第 60 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,647，比 3 个月前涨了 295%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-snoresplit.html)（闷声赚美金） — 面向合租室友和拼房出差人群的睡眠分贝记录应用，按夜间打呼噜超标时长自动折算次日房费分摊比例：2026-11 实收 $13,647（较 3 个月前 +295%），MRR $12,009，累计实收 $95,670。  
-  归档：`articles/4372-第-60-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-3ae64d67-snoresplit/
+  归档：`articles/4383-第-60-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-3ae64d67-snoresplit/
 - 2026-12-30 · [第 58 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,247，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,247（较 3 个月前 +312%），MRR $9,897，累计实收 $78,870。  
-  归档：`articles/4373-第-58-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-3ae64d67-turtlechart/
+  归档：`articles/4384-第-58-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-3ae64d67-turtlechart/
 - 2026-12-30 · [独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-172.html)（独立开发变现周刊） — 独立开发变现周刊第 172 期：主打 WowKeywords——面向 App Store/Google Play 的 ASO 关键词工具（完整买断促销价 $99、原价 $199，覆盖 2 台设备，营收接近 3 万美元）；另收录 LaunchDirectories、MacPip、ServerOS（$2,000 MRR、1,400+ GitHub Stars）、Social Parse、budgetSEO（$839 MRR）、Swipefast、Who Will Fund Me 等 10 个独立开发案例。  
-  归档：`articles/4374-独立开发变现周刊-第172期-一款关键词工具-收入接近3万美元--172.md` · 原文：https://www.ezindie.com/weekly/issue-172
+  归档：`articles/4385-独立开发变现周刊-第172期-一款关键词工具-收入接近3万美元--172.md` · 原文：https://www.ezindie.com/weekly/issue-172
 - 2026-12-30 · [$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建](https://kingdom7594.github.io/overseas-site-kb/article/s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html)（良辰美） — 增长案例库社媒与有机增长 在 GTA6 发售前 12 周用 7 个 Grok 代理搭内容桌面，用四渠道把注意力变收入，窗口在发售时关闭。  
-  归档：`articles/4384-10-万赚自一个我永远不会玩的游戏-七个-Grok-代理-十二周完整搭建-uild.md` · 原文：https://liangchenmei.com/growth/cases/100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build/
+  归档：`articles/4395-10-万赚自一个我永远不会玩的游戏-七个-Grok-代理-十二周完整搭建-uild.md` · 原文：https://liangchenmei.com/growth/cases/100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build/
 - 2026-12-30 · [我用 17 个增长策略 5 个月做到 1 万付费客户和 1000 万美元年化收入](https://kingdom7594.github.io/overseas-site-kb/article/s23-17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 17 growth tactics I used to hit 10,000 paying customers and a $10M run rate in 5 months:  
-  归档：`articles/4390-我用-17-个增长策略-5-个月做到-1-万付费客户和-1000-万美元年化收入-nths.md` · 原文：https://liangchenmei.com/growth/maxed/17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months/
+  归档：`articles/4401-我用-17-个增长策略-5-个月做到-1-万付费客户和-1000-万美元年化收入-nths.md` · 原文：https://liangchenmei.com/growth/maxed/17-growth-tactics-i-used-to-hit-10-000-paying-customers-and-a-10m-run-rate-in-5-months/
 - 2026-12-30 · [18 个浏览器例程让 300 美元的 Grok Bot 席位每月多赚 1175 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 18 browser routines add $1,175 a month to a $300 Grok Bot seat.  
-  归档：`articles/4392-18-个浏览器例程让-300-美元的-Grok-Bot-席位每月多赚-1175--seat.md` · 原文：https://liangchenmei.com/growth/maxed/18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat/
+  归档：`articles/4403-18-个浏览器例程让-300-美元的-Grok-Bot-席位每月多赚-1175--seat.md` · 原文：https://liangchenmei.com/growth/maxed/18-browser-routines-add-1-175-a-month-to-a-300-grok-bot-seat/
 - 2026-12-30 · [2026 年用 YTA 赚「滚蛋钱」的 3 种方式](https://kingdom7594.github.io/overseas-site-kb/article/s23-3-ways-to-make-fk-you-money-with-yta-in-2026.html)（良辰美） — 增长案例库Maxed 归档变现与定价社媒与有机增长 3 Ways To Make FK You Money With YTA in 2026  
-  归档：`articles/4402-2026-年用-YTA-赚-滚蛋钱-的-3-种方式-2026.md` · 原文：https://liangchenmei.com/growth/maxed/3-ways-to-make-fk-you-money-with-yta-in-2026/
+  归档：`articles/4413-2026-年用-YTA-赚-滚蛋钱-的-3-种方式-2026.md` · 原文：https://liangchenmei.com/growth/maxed/3-ways-to-make-fk-you-money-with-yta-in-2026/
 - 2026-12-30 · [不用亲自写书的月入 4000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-4-000-a-month-from-books-nobody-had-to-write.html)（良辰美） — 增长案例库Maxed 归档变现与定价内容营销 $4,000 a Month From Books Nobody Had to Write  
-  归档：`articles/4406-不用亲自写书的月入-4000-美元-rite.md` · 原文：https://liangchenmei.com/growth/maxed/4-000-a-month-from-books-nobody-had-to-write/
+  归档：`articles/4417-不用亲自写书的月入-4000-美元-rite.md` · 原文：https://liangchenmei.com/growth/maxed/4-000-a-month-from-books-nobody-had-to-write/
 - 2026-12-30 · [写爆款钩子的 4 个步骤](https://kingdom7594.github.io/overseas-site-kb/article/s23-4-steps-to-writing-viral-hooks.html)（良辰美） — 增长案例库Maxed 归档内容营销社媒与有机增长 4 Steps To Writing Viral Hooks  
-  归档：`articles/4408-写爆款钩子的-4-个步骤-ooks.md` · 原文：https://liangchenmei.com/growth/maxed/4-steps-to-writing-viral-hooks/
+  归档：`articles/4419-写爆款钩子的-4-个步骤-ooks.md` · 原文：https://liangchenmei.com/growth/maxed/4-steps-to-writing-viral-hooks/
 - 2026-12-30 · [押注自己的 5 个理由](https://kingdom7594.github.io/overseas-site-kb/article/s23-5-reasons-to-bet-on-yourself.html)（良辰美） — 增长案例库Maxed 归档综合个人品牌 5 reasons to bet on yourself  
-  归档：`articles/4412-押注自己的-5-个理由-self.md` · 原文：https://liangchenmei.com/growth/maxed/5-reasons-to-bet-on-yourself/
+  归档：`articles/4423-押注自己的-5-个理由-self.md` · 原文：https://liangchenmei.com/growth/maxed/5-reasons-to-bet-on-yourself/
 - 2026-12-30 · [投 6 美元赚 150 美元，没人告诉你的 AI 广告套利竟这么简单](https://kingdom7594.github.io/overseas-site-kb/article/s23-6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 $6 In. $150 Out. AI Ad Arbitrage Nobody Is Telling You Is This Simple  
-  归档：`articles/4416-投-6-美元赚-150-美元-没人告诉你的-AI-广告套利竟这么简单-mple.md` · 原文：https://liangchenmei.com/growth/maxed/6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple/
+  归档：`articles/4427-投-6-美元赚-150-美元-没人告诉你的-AI-广告套利竟这么简单-mple.md` · 原文：https://liangchenmei.com/growth/maxed/6-in-150-out-ai-ad-arbitrage-nobody-is-telling-you-is-this-simple/
 - 2026-12-30 · [6000 亿美元广告业正被 0.50 美元 CPM 和零代理费彻底颠覆](https://kingdom7594.github.io/overseas-site-kb/article/s23-600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees.html)（良辰美） — 增长案例库Maxed 归档付费投放综合 $600 billion advertising industry getting absolutely cooked by $0.50 cpms and zero agency fees.  
-  归档：`articles/4419-6000-亿美元广告业正被-0-50-美元-CPM-和零代理费彻底颠覆-fees.md` · 原文：https://liangchenmei.com/growth/maxed/600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees/
+  归档：`articles/4430-6000-亿美元广告业正被-0-50-美元-CPM-和零代理费彻底颠覆-fees.md` · 原文：https://liangchenmei.com/growth/maxed/600-billion-advertising-industry-getting-absolutely-cooked-by-0-50-cpms-and-zero-agency-fees/
 - 2026-12-30 · [上月靠 Shopify 赚 8400 美元：5 个没人讨论的 Claude 方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-8-400-last-month-with-shopify-the-5-claude-methods-nobody-is-talking-about.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 $8,400 Last Month With Shopify. The 5 Claude Methods Nobody Is Talking About.  
-  归档：`articles/4427-上月靠-Shopify-赚-8400-美元-5-个没人讨论的-Claude-方法-bout.md` · 原文：https://liangchenmei.com/growth/maxed/8-400-last-month-with-shopify-the-5-claude-methods-nobody-is-talking-about/
+  归档：`articles/4438-上月靠-Shopify-赚-8400-美元-5-个没人讨论的-Claude-方法-bout.md` · 原文：https://liangchenmei.com/growth/maxed/8-400-last-month-with-shopify-the-5-claude-methods-nobody-is-talking-about/
 - 2026-12-30 · [Customerly 增长拆解深度分析：意大利自力更生 SaaS 如何连续3天登顶 Product Hunt Top 5](https://kingdom7594.github.io/overseas-site-kb/article/s23-Customerly.html)（良辰美） — 增长案例库独立开发 TLDR**：Customerly 是一家意大利自力更生（Bootstrapped）的客服 SaaS 公司，从 $1,500 初始投资成长到 $500K+ ARR 和 31,000+ 客户。  
-  归档：`articles/4433-Customerly-增长拆解深度分析-意大利自力更生-SaaS-如何连续3天登-erly.md` · 原文：https://liangchenmei.com/growth/cases/Customerly%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
+  归档：`articles/4444-Customerly-增长拆解深度分析-意大利自力更生-SaaS-如何连续3天登-erly.md` · 原文：https://liangchenmei.com/growth/cases/Customerly%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/
 - 2026-12-30 · [Loomi AI 产品增长深度拆解：从0到1的多智能体内容创作平台崛起之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-Loomi-AI.html)（良辰美） — 增长案例库产品增长与裂变 What 是什么 How 怎么做 全文拆解见下文，含数据、时间线与执行清单。  
-  归档：`articles/4439-Loomi-AI-产品增长深度拆解-从0到1的多智能体内容创作平台崛起之路-i-AI.md` · 原文：https://liangchenmei.com/growth/cases/Loomi-AI-%E4%BA%A7%E5%93%81%E5%A2%9E%E9%95%BF%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
+  归档：`articles/4450-Loomi-AI-产品增长深度拆解-从0到1的多智能体内容创作平台崛起之路-i-AI.md` · 原文：https://liangchenmei.com/growth/cases/Loomi-AI-%E4%BA%A7%E5%93%81%E5%A2%9E%E9%95%BF%E6%B7%B1%E5%BA%A6%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [Starter Story 深度增长拆解：从案例研究SEO到年收入600万美元的增长密码](https://kingdom7594.github.io/overseas-site-kb/article/s23-Starter_Story_.html)（良辰美） — 结论：流量从峰值160万下降约50%，符合行业整体趋势。 结论：收入数据高度一致，Pat的公开分享具有可信度。  
-  归档：`articles/4448-Starter-Story-深度增长拆解-从案例研究SEO到年收入600万美元的-ory_.md` · 原文：https://liangchenmei.com/growth/cases/Starter_Story_%E6%B7%B1%E5%BA%A6%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
+  归档：`articles/4459-Starter-Story-深度增长拆解-从案例研究SEO到年收入600万美元的-ory_.md` · 原文：https://liangchenmei.com/growth/cases/Starter_Story_%E6%B7%B1%E5%BA%A6%E5%A2%9E%E9%95%BF%E6%8B%86%E8%A7%A3/
 - 2026-12-30 · [16 岁少年 3 天做出 Grow a Garden，首月赚 $12M](https://kingdom7594.github.io/overseas-site-kb/article/s23-a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month.html)（良辰美） — 增长案例库产品增长与裂变 Roblox 自研 MCP 让 Claude Code 直接写 Luau 建游戏，借 6 月 8 日 42% DevEx 加成的 18+ 窗口，复制爆款结构  
-  归档：`articles/4452-16-岁少年-3-天做出-Grow-a-Garden-首月赚-12M-onth.md` · 原文：https://liangchenmei.com/growth/cases/a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month/
+  归档：`articles/4463-16-岁少年-3-天做出-Grow-a-Garden-首月赚-12M-onth.md` · 原文：https://liangchenmei.com/growth/cases/a-16-year-old-built-grow-a-garden-in-3-days-it-made-12m-in-its-first-month/
 - 2026-12-30 · [你是优秀交易员，还是还没爆仓的赌徒？](https://kingdom7594.github.io/overseas-site-kb/article/s23-are-you-a-good-trader-or-an-addict-who-just-hasn-t-blown-up-yet.html)（良辰美） — 增长案例库Maxed 归档综合 Are You a Good Trader - or an Addict Who Just Hasn't Blown Up Yet?  
-  归档：`articles/4472-你是优秀交易员-还是还没爆仓的赌徒--yet.md` · 原文：https://liangchenmei.com/growth/maxed/are-you-a-good-trader-or-an-addict-who-just-hasn-t-blown-up-yet/
+  归档：`articles/4483-你是优秀交易员-还是还没爆仓的赌徒--yet.md` · 原文：https://liangchenmei.com/growth/maxed/are-you-a-good-trader-or-an-addict-who-just-hasn-t-blown-up-yet/
 - 2026-12-30 · [用 AI 音乐真的能赚钱吗？这是 2026 年的真实情况](https://kingdom7594.github.io/overseas-site-kb/article/s23-can-you-actually-make-money-with-ai-music-here-s-what-s-real-in-2026.html)（良辰美） — 增长案例库Maxed 归档变现与定价内容营销 Can You Actually Make Money With AI Music?  
-  归档：`articles/4480-用-AI-音乐真的能赚钱吗-这是-2026-年的真实情况-2026.md` · 原文：https://liangchenmei.com/growth/maxed/can-you-actually-make-money-with-ai-music-here-s-what-s-real-in-2026/
+  归档：`articles/4491-用-AI-音乐真的能赚钱吗-这是-2026-年的真实情况-2026.md` · 原文：https://liangchenmei.com/growth/maxed/can-you-actually-make-money-with-ai-music-here-s-what-s-real-in-2026/
 - 2026-12-30 · [Claude + 世界杯 = 月入 1 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-claude-world-cup-10k-month.html)（良辰美） — 增长案例库Maxed 归档变现与定价 Claude + World Cup = $10K/Month  
-  归档：`articles/4499-Claude-世界杯-月入-1-万-onth.md` · 原文：https://liangchenmei.com/growth/maxed/claude-world-cup-10k-month/
+  归档：`articles/4510-Claude-世界杯-月入-1-万-onth.md` · 原文：https://liangchenmei.com/growth/maxed/claude-world-cup-10k-month/
 - 2026-12-30 · [上下文工程：为什么你的 Agent 在第 50 条消息后就失忆](https://kingdom7594.github.io/overseas-site-kb/article/s23-context-engineering-why-your-agent-forgets-everything-after-message-50.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Context Engineering: Why Your Agent Forgets Everything After Message 50  
-  归档：`articles/4501-上下文工程-为什么你的-Agent-在第-50-条消息后就失忆-e-50.md` · 原文：https://liangchenmei.com/growth/maxed/context-engineering-why-your-agent-forgets-everything-after-message-50/
+  归档：`articles/4512-上下文工程-为什么你的-Agent-在第-50-条消息后就失忆-e-50.md` · 原文：https://liangchenmei.com/growth/maxed/context-engineering-why-your-agent-forgets-everything-after-message-50/
 - 2026-12-30 · [趁 Fable 5 下线前复制它的思考方式](https://kingdom7594.github.io/overseas-site-kb/article/s23-copy-claude-fable-5-s-thinking-before-it-s-gone.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化 Copy Claude Fable 5’s Thinking Before It’s Gone  
-  归档：`articles/4503-趁-Fable-5-下线前复制它的思考方式-gone.md` · 原文：https://liangchenmei.com/growth/maxed/copy-claude-fable-5-s-thinking-before-it-s-gone/
+  归档：`articles/4514-趁-Fable-5-下线前复制它的思考方式-gone.md` · 原文：https://liangchenmei.com/growth/maxed/copy-claude-fable-5-s-thinking-before-it-s-gone/
 - 2026-12-30 · [最简单方法：用 AI 虚拟女友月入 5 千美元以上（Fanvue + Claude 指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-easiest-method-make-5k-month-with-ai-girls-fanvue-claude-guide-2026.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 Easiest Method • Make $5k+/Month With AI Girls • Fanvue + Claude Guide (2026)  
-  归档：`articles/4511-最简单方法-用-AI-虚拟女友月入-5-千美元以上-Fanvue-Claude--2026.md` · 原文：https://liangchenmei.com/growth/maxed/easiest-method-make-5k-month-with-ai-girls-fanvue-claude-guide-2026/
+  归档：`articles/4522-最简单方法-用-AI-虚拟女友月入-5-千美元以上-Fanvue-Claude--2026.md` · 原文：https://liangchenmei.com/growth/maxed/easiest-method-make-5k-month-with-ai-girls-fanvue-claude-guide-2026/
 - 2026-12-30 · [大家都在做同样的应用，赚钱的那批只有一个差别：分发](https://kingdom7594.github.io/overseas-site-kb/article/s23-everyone-is-making-the-same-app-the-ones-printing-money-have-one-difference-distribution.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 everyone is making the same app. the ones printing money have one difference: distribution  
-  归档：`articles/4516-大家都在做同样的应用-赚钱的那批只有一个差别-分发-tion.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-is-making-the-same-app-the-ones-printing-money-have-one-difference-distribution/
+  归档：`articles/4527-大家都在做同样的应用-赚钱的那批只有一个差别-分发-tion.md` · 原文：https://liangchenmei.com/growth/maxed/everyone-is-making-the-same-app-the-ones-printing-money-have-one-difference-distribution/
 - 2026-12-30 · [别管其他的了，这能重塑你的大脑](https://kingdom7594.github.io/overseas-site-kb/article/s23-f-ck-everything-else-this-rewires-your-brain.html)（良辰美） — 增长案例库Maxed 归档综合 f*ck everything else, THIS rewires your brain  
-  归档：`articles/4519-别管其他的了-这能重塑你的大脑-rain.md` · 原文：https://liangchenmei.com/growth/maxed/f-ck-everything-else-this-rewires-your-brain/
+  归档：`articles/4530-别管其他的了-这能重塑你的大脑-rain.md` · 原文：https://liangchenmei.com/growth/maxed/f-ck-everything-else-this-rewires-your-brain/
 - 2026-12-30 · [2026 年无人出镜 YouTube：从 A 到 Z 月入 1 万美元指南（7 分钟）](https://kingdom7594.github.io/overseas-site-kb/article/s23-faceless-youtube-in-2026-a-z-guide-to-10k-month-in-7min.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 Faceless YouTube in 2026: A-Z Guide to $10K/Month (in 7min)  
-  归档：`articles/4521-2026-年无人出镜-YouTube-从-A-到-Z-月入-1-万美元指南-7--7min.md` · 原文：https://liangchenmei.com/growth/maxed/faceless-youtube-in-2026-a-z-guide-to-10k-month-in-7min/
+  归档：`articles/4532-2026-年无人出镜-YouTube-从-A-到-Z-月入-1-万美元指南-7--7min.md` · 原文：https://liangchenmei.com/growth/maxed/faceless-youtube-in-2026-a-z-guide-to-10k-month-in-7min/
 - 2026-12-30 · [Fanvue + 四个文本文件 = 30 天 4.3 万，这台机器如何运转](https://kingdom7594.github.io/overseas-site-kb/article/s23-fanvue-four-text-files-43-000-in-30-days-here-s-how-the-machine-works.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 Fanvue + four text files = $43,000 in 30 days. Here's how the machine works  
-  归档：`articles/4523-Fanvue-四个文本文件-30-天-4-3-万-这台机器如何运转-orks.md` · 原文：https://liangchenmei.com/growth/maxed/fanvue-four-text-files-43-000-in-30-days-here-s-how-the-machine-works/
+  归档：`articles/4534-Fanvue-四个文本文件-30-天-4-3-万-这台机器如何运转-orks.md` · 原文：https://liangchenmei.com/growth/maxed/fanvue-four-text-files-43-000-in-30-days-here-s-how-the-machine-works/
 - 2026-12-30 · [决定华尔街每一美元的五条方程](https://kingdom7594.github.io/overseas-site-kb/article/s23-five-equations-decide-every-dollar-wall-street-makes.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 Five Equations Decide Every Dollar Wall Street Makes  
-  归档：`articles/4527-决定华尔街每一美元的五条方程-akes.md` · 原文：https://liangchenmei.com/growth/maxed/five-equations-decide-every-dollar-wall-street-makes/
+  归档：`articles/4538-决定华尔街每一美元的五条方程-akes.md` · 原文：https://liangchenmei.com/growth/maxed/five-equations-decide-every-dollar-wall-street-makes/
 - 2026-12-30 · [被随机性愚弄：如何分辨真正的优势与运气](https://kingdom7594.github.io/overseas-site-kb/article/s23-fooled-by-randomness-how-to-tell-a-real-edge-from-luck.html)（良辰美） — 增长案例库Maxed 归档综合 Fooled by Randomness: How to Tell a Real Edge From Luck  
-  归档：`articles/4530-被随机性愚弄-如何分辨真正的优势与运气-luck.md` · 原文：https://liangchenmei.com/growth/maxed/fooled-by-randomness-how-to-tell-a-real-edge-from-luck/
+  归档：`articles/4541-被随机性愚弄-如何分辨真正的优势与运气-luck.md` · 原文：https://liangchenmei.com/growth/maxed/fooled-by-randomness-how-to-tell-a-real-edge-from-luck/
 - 2026-12-30 · [完整指南：2026 年如何开启盈利的一人公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-full-guide-how-to-start-a-profitable-one-person-business-in-2026.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 Full Guide: How to start a profitable one-person business (in 2026)  
-  归档：`articles/4539-完整指南-2026-年如何开启盈利的一人公司-2026.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-how-to-start-a-profitable-one-person-business-in-2026/
+  归档：`articles/4550-完整指南-2026-年如何开启盈利的一人公司-2026.md` · 原文：https://liangchenmei.com/growth/maxed/full-guide-how-to-start-a-profitable-one-person-business-in-2026/
 - 2026-12-30 · [博弈论解释为什么聪明人不一定赢：聪明和更努力解决不了钱的问题](https://kingdom7594.github.io/overseas-site-kb/article/s23-game-theory-explains-why-smart-people-don-t-win-being-smart-and-working-harder-doesn-t-fix-money-pr.html)（良辰美） — 增长案例库Maxed 归档综合 Game theory explains why smart people don’t win. Being smart and working harder doesn’t fix money pr  
-  归档：`articles/4544-博弈论解释为什么聪明人不一定赢-聪明和更努力解决不了钱的问题-y-pr.md` · 原文：https://liangchenmei.com/growth/maxed/game-theory-explains-why-smart-people-don-t-win-being-smart-and-working-harder-doesn-t-fix-money-pr/
+  归档：`articles/4555-博弈论解释为什么聪明人不一定赢-聪明和更努力解决不了钱的问题-y-pr.md` · 原文：https://liangchenmei.com/growth/maxed/game-theory-explains-why-smart-people-don-t-win-being-smart-and-working-harder-doesn-t-fix-money-pr/
 - 2026-12-30 · [GTA 6 AI 赚钱机器：一次游戏发售月入 14200 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-gta-6-ai-money-machine-14-200-month-from-one-game-launch.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 GTA 6 AI money machine. $14,200/month from one game launch.  
-  归档：`articles/4567-GTA-6-AI-赚钱机器-一次游戏发售月入-14200-美元-unch.md` · 原文：https://liangchenmei.com/growth/maxed/gta-6-ai-money-machine-14-200-month-from-one-game-launch/
+  归档：`articles/4578-GTA-6-AI-赚钱机器-一次游戏发售月入-14200-美元-unch.md` · 原文：https://liangchenmei.com/growth/maxed/gta-6-ai-money-machine-14-200-month-from-one-game-launch/
 - 2026-12-30 · [GTA VI 有统计界面，我也有；我的显示日赚 1000 英镑+](https://kingdom7594.github.io/overseas-site-kb/article/s23-gta-vi-has-a-stats-screen-so-do-i-mine-shows-1-000-in-a-day.html)（良辰美） — 增长案例库Maxed 归档数据与实验变现与定价 GTA VI has a stats screen. so do I. mine shows £1,000+ in a day.  
-  归档：`articles/4569-GTA-VI-有统计界面-我也有-我的显示日赚-1000-英镑--day.md` · 原文：https://liangchenmei.com/growth/maxed/gta-vi-has-a-stats-screen-so-do-i-mine-shows-1-000-in-a-day/
+  归档：`articles/4580-GTA-VI-有统计界面-我也有-我的显示日赚-1000-英镑--day.md` · 原文：https://liangchenmei.com/growth/maxed/gta-vi-has-a-stats-screen-so-do-i-mine-shows-1-000-in-a-day/
 - 2026-12-30 · [创作者如何真正用 AI 做大自己的业务](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-creators-can-actually-grow-their-business-with-ai.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长AI搜索优化 how creators can ACTUALLY grow their business with AI  
-  归档：`articles/4576-创作者如何真正用-AI-做大自己的业务-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-creators-can-actually-grow-their-business-with-ai/
+  归档：`articles/4587-创作者如何真正用-AI-做大自己的业务-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-creators-can-actually-grow-their-business-with-ai/
 - 2026-12-30 · [你如何做出改变人生的决定？](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-do-you-make-life-changing-decisions.html)（良辰美） — 增长案例库Maxed 归档综合 How Do You Make Life-Changing Decisions?  
-  归档：`articles/4577-你如何做出改变人生的决定-ions.md` · 原文：https://liangchenmei.com/growth/maxed/how-do-you-make-life-changing-decisions/
+  归档：`articles/4588-你如何做出改变人生的决定-ions.md` · 原文：https://liangchenmei.com/growth/maxed/how-do-you-make-life-changing-decisions/
 - 2026-12-30 · [满意客户如何悄悄把销售额提升 15% 到 20%](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-happy-clients-quietly-increased-sales-by-15-to-20.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How happy clients quietly increased sales by 15% to 20%  
-  归档：`articles/4582-满意客户如何悄悄把销售额提升-15-到-20-o-20.md` · 原文：https://liangchenmei.com/growth/maxed/how-happy-clients-quietly-increased-sales-by-15-to-20/
+  归档：`articles/4593-满意客户如何悄悄把销售额提升-15-到-20-o-20.md` · 原文：https://liangchenmei.com/growth/maxed/how-happy-clients-quietly-increased-sales-by-15-to-20/
 - 2026-12-30 · [HeyGen 如何把一张脸克隆成 175 种语言做到月入 350 万](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-heygen-scaled-to-3-5m-month-by-cloning-one-face-into-175-languages.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 how HeyGen scaled to $3.5M/month by cloning one face into 175 languages  
-  归档：`articles/4583-HeyGen-如何把一张脸克隆成-175-种语言做到月入-350-万-ages.md` · 原文：https://liangchenmei.com/growth/maxed/how-heygen-scaled-to-3-5m-month-by-cloning-one-face-into-175-languages/
+  归档：`articles/4594-HeyGen-如何把一张脸克隆成-175-种语言做到月入-350-万-ages.md` · 原文：https://liangchenmei.com/growth/maxed/how-heygen-scaled-to-3-5m-month-by-cloning-one-face-into-175-languages/
 - 2026-12-30 · [我如何把假 AI 和尚做成 17 万美元的退出（完整拆解）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-fake-ai-monk-into-a-170k-exit-full-breakdown.html)（良辰美） — 增长案例库Maxed 归档变现与定价社媒与有机增长 How I Built a Fake AI Monk Into a $170K Exit (Full Breakdown)  
-  归档：`articles/4587-我如何把假-AI-和尚做成-17-万美元的退出-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-fake-ai-monk-into-a-170k-exit-full-breakdown/
+  归档：`articles/4598-我如何把假-AI-和尚做成-17-万美元的退出-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-fake-ai-monk-into-a-170k-exit-full-breakdown/
 - 2026-12-30 · [我如何用 AI 从零打造爆款 YouTube 频道（完整打法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook-2.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 How i built a viral YouTube channel from zero using AI - the complete playbook  
-  归档：`articles/4590-我如何用-AI-从零打造爆款-YouTube-频道-完整打法-ok-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook/
+  归档：`articles/4601-我如何用-AI-从零打造爆款-YouTube-频道-完整打法-ok-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook/
 - 2026-12-30 · [用 AI 从零打造爆款 YouTube 频道：完整 Playbook](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook.html)（良辰美） — 增长案例库内容营销 逆向拆解 4-5 个头部频道，用 NotebookLM+Claude 建四大 Bible 提炼爆款模式，再据此写脚本，4 个月做到盈利  
-  归档：`articles/4591-用-AI-从零打造爆款-YouTube-频道-完整-Playbook-book.md` · 原文：https://liangchenmei.com/growth/cases/how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook/
+  归档：`articles/4602-用-AI-从零打造爆款-YouTube-频道-完整-Playbook-book.md` · 原文：https://liangchenmei.com/growth/cases/how-i-built-a-viral-youtube-channel-from-zero-using-ai-the-complete-playbook/
 - 2026-12-30 · [我如何打造真正赚钱的 AI 模型](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-built-ai-models-that-actually-make-money.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 How I Built AI Models That Actually Make Money  
-  归档：`articles/4592-我如何打造真正赚钱的-AI-模型-oney.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-ai-models-that-actually-make-money/
+  归档：`articles/4603-我如何打造真正赚钱的-AI-模型-oney.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-built-ai-models-that-actually-make-money/
 - 2026-12-30 · [2026 年我如何用 AI 打造月入 1 万美元的 YouTube 生意](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-d-build-a-10-000-month-youtube-business-with-ai-in-2026.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How I'd Build a $10,000/Month YouTube Business With AI in 2026  
-  归档：`articles/4598-2026-年我如何用-AI-打造月入-1-万美元的-YouTube-生意-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-build-a-10-000-month-youtube-business-with-ai-in-2026/
+  归档：`articles/4609-2026-年我如何用-AI-打造月入-1-万美元的-YouTube-生意-2026.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-build-a-10-000-month-youtube-business-with-ai-in-2026/
 - 2026-12-30 · [我会如何用 AI 智能体赚 1000 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-d-make-10-million-with-ai-agents.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 How I'd make $10 million with AI agents  
-  归档：`articles/4599-我会如何用-AI-智能体赚-1000-万美元-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-make-10-million-with-ai-agents/
+  归档：`articles/4610-我会如何用-AI-智能体赚-1000-万美元-ents.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-d-make-10-million-with-ai-agents/
 - 2026-12-30 · [我如何 3 天获得 150 万次下载（完整产品与增长指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-got-1-5-million-downloads-in-3-days-full-product-growth-guide.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变 How I got 1.5 million DOWNLOADS in 3 days (FULL PRODUCT + GROWTH GUIDE)  
-  归档：`articles/4603-我如何-3-天获得-150-万次下载-完整产品与增长指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-1-5-million-downloads-in-3-days-full-product-growth-guide/
+  归档：`articles/4614-我如何-3-天获得-150-万次下载-完整产品与增长指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-got-1-5-million-downloads-in-3-days-full-product-growth-guide/
 - 2026-12-30 · [我如何做出一个月赚 1.2 万美元的 AI 频道](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-made-an-ai-channel-that-generated-12-000-in-one-month.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 How I Made an AI Channel That Generated $12,000 in One Month  
-  归档：`articles/4607-我如何做出一个月赚-1-2-万美元的-AI-频道-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-made-an-ai-channel-that-generated-12-000-in-one-month/
+  归档：`articles/4618-我如何做出一个月赚-1-2-万美元的-AI-频道-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-made-an-ai-channel-that-generated-12-000-in-one-month/
 - 2026-12-30 · [我如何用 AI 在预测市场月赚 3000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-make-3-000-a-month-on-prediction-markets-using-ai.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 How I Make $3,000 a Month on Prediction Markets Using AI  
-  归档：`articles/4608-我如何用-AI-在预测市场月赚-3000-美元-g-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-make-3-000-a-month-on-prediction-markets-using-ai/
+  归档：`articles/4619-我如何用-AI-在预测市场月赚-3000-美元-g-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-make-3-000-a-month-on-prediction-markets-using-ai/
 - 2026-12-30 · [我用 4 个虚拟助理运营 7 个 AI 角色月入 7-10 万美元（完整拆解）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-run-7-ai-characters-with-4-vas-and-make-70k-100k-a-month-full-breakdown.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How I Run 7 AI Characters With 4 VAs and Make $70K-$100K a Month. (Full Breakdown)  
-  归档：`articles/4611-我用-4-个虚拟助理运营-7-个-AI-角色月入-7-10-万美元-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-run-7-ai-characters-with-4-vas-and-make-70k-100k-a-month-full-breakdown/
+  归档：`articles/4622-我用-4-个虚拟助理运营-7-个-AI-角色月入-7-10-万美元-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-run-7-ai-characters-with-4-vas-and-make-70k-100k-a-month-full-breakdown/
 - 2026-12-30 · [我如何零成本签约 35 个微网红](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-i-signed-35-micro-influencers-for-0.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长产品增长与裂变 How I Signed 35 Micro-Influencers for $0  
-  归档：`articles/4615-我如何零成本签约-35-个微网红-or-0.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-signed-35-micro-influencers-for-0/
+  归档：`articles/4626-我如何零成本签约-35-个微网红-or-0.md` · 原文：https://liangchenmei.com/growth/maxed/how-i-signed-35-micro-influencers-for-0/
 - 2026-12-30 · [Meme 币内部人士如何真正赚钱，以及你如何识破他们](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-memecoin-insiders-really-make-money-and-how-you-can-spot-them.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 how memecoin insiders really make money (and how you can spot them)  
-  归档：`articles/4626-Meme-币内部人士如何真正赚钱-以及你如何识破他们-them.md` · 原文：https://liangchenmei.com/growth/maxed/how-memecoin-insiders-really-make-money-and-how-you-can-spot-them/
+  归档：`articles/4637-Meme-币内部人士如何真正赚钱-以及你如何识破他们-them.md` · 原文：https://liangchenmei.com/growth/maxed/how-memecoin-insiders-really-make-money-and-how-you-can-spot-them/
 - 2026-12-30 · [Sprout 如何靠自然 UGC 9 个月做到 300 万美元年经常收入](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-sprout-hit-3m-arr-in-9-months-with-organic-ugc.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 How Sprout Hit $3M ARR in 9 months with Organic UGC  
-  归档：`articles/4634-Sprout-如何靠自然-UGC-9-个月做到-300-万美元年经常收入--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-sprout-hit-3m-arr-in-9-months-with-organic-ugc/
+  归档：`articles/4645-Sprout-如何靠自然-UGC-9-个月做到-300-万美元年经常收入--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-sprout-hit-3m-arr-in-9-months-with-organic-ugc/
 - 2026-12-30 · [如何用 AI 实现财务独立](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-achieve-financial-independence-with-ai.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How to achieve financial independence with AI  
-  归档：`articles/4639-如何用-AI-实现财务独立-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-achieve-financial-independence-with-ai/
+  归档：`articles/4650-如何用-AI-实现财务独立-h-ai.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-achieve-financial-independence-with-ai/
 - 2026-12-30 · [如何真正让生活变得更好](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-actually-change-your-life-for-the-better.html)（良辰美） — 增长案例库Maxed 归档综合 HOW TO ACTUALLY CHANGE YOUR LIFE FOR THE BETTER  
-  归档：`articles/4640-如何真正让生活变得更好-tter.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-change-your-life-for-the-better/
+  归档：`articles/4651-如何真正让生活变得更好-tter.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-change-your-life-for-the-better/
 - 2026-12-30 · [如何用 Seedance 2.5 靠播客真正日赚 300 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-actually-make-300-a-day-with-podcasts-using-seedance-2-5.html)（良辰美） — 增长案例库Maxed 归档内容营销变现与定价 How to ACTUALLY make $300 a day with podcasts using seedance 2.5  
-  归档：`articles/4641-如何用-Seedance-2-5-靠播客真正日赚-300-美元--2-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-make-300-a-day-with-podcasts-using-seedance-2-5/
+  归档：`articles/4652-如何用-Seedance-2-5-靠播客真正日赚-300-美元--2-5.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-make-300-a-day-with-podcasts-using-seedance-2-5/
 - 2026-12-30 · [2026 年如何真正突破月入 10 万美元（完整玩法）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-actually-scale-past-100k-month-in-2026-full-playbook.html)（良辰美） — 增长案例库Maxed 归档变现与定价 how to actually scale past $100k+/month in 2026 (full playbook)  
-  归档：`articles/4642-2026-年如何真正突破月入-10-万美元-完整玩法-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-scale-past-100k-month-in-2026-full-playbook/
+  归档：`articles/4653-2026-年如何真正突破月入-10-万美元-完整玩法-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-actually-scale-past-100k-month-in-2026-full-playbook/
 - 2026-12-30 · [如何在数字时代跻身收入前 1%](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-a-top-1-earner-in-the-digital-age.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 How to become a top 1% earner in the digital age  
-  归档：`articles/4650-如何在数字时代跻身收入前-1--age.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-a-top-1-earner-in-the-digital-age/
+  归档：`articles/4661-如何在数字时代跻身收入前-1--age.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-a-top-1-earner-in-the-digital-age/
 - 2026-12-30 · [如何重新变得有趣](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-interesting-again.html)（良辰美） — 增长案例库Maxed 归档综合 HOW TO BECOME INTERESTING AGAIN  
-  归档：`articles/4654-如何重新变得有趣-gain.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-interesting-again/
+  归档：`articles/4665-如何重新变得有趣-gain.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-interesting-again/
 - 2026-12-30 · [如何把营销做到让竞争对手以为你在作弊](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-so-good-at-marketing-your-competition-thinks-you-re-cheating.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变个人品牌 How to become so good at marketing your competition thinks you're cheating  
-  归档：`articles/4655-如何把营销做到让竞争对手以为你在作弊-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-so-good-at-marketing-your-competition-thinks-you-re-cheating/
+  归档：`articles/4666-如何把营销做到让竞争对手以为你在作弊-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-so-good-at-marketing-your-competition-thinks-you-re-cheating/
 - 2026-12-30 · [如何 180 天内变得判若两人](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-become-unrecognisable-in-180-days.html)（良辰美） — 增长案例库Maxed 归档综合 How to Become Unrecognisable (in 180 days)  
-  归档：`articles/4657-如何-180-天内变得判若两人-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-unrecognisable-in-180-days/
+  归档：`articles/4668-如何-180-天内变得判若两人-days.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-become-unrecognisable-in-180-days/
 - 2026-12-30 · [如何在 Grok Bot 上搭建 24/7 做市台（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide.html)（良辰美） — 增长案例库AI自动化 用 6 个 Grok Bot + Kimi K3 并行子代理，搭建零售可竞争的 24/7 做市台，赚价差而非付价差。  
-  归档：`articles/4665-如何在-Grok-Bot-上搭建-24-7-做市台-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide/
+  归档：`articles/4676-如何在-Grok-Bot-上搭建-24-7-做市台-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-a-24-7-market-making-desk-on-grok-bot-complete-guide/
 - 2026-12-30 · [如何 30 天内在笔记本上搭建月入 5 万的 AI 信息业务（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-50k-month-ai-info-business-from-your-laptop-in-30-days-full-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价独立开发 How to Build a $50K/Month AI Info-Business From Your Laptop in 30 Days FULL GUIDE  
-  归档：`articles/4666-如何-30-天内在笔记本上搭建月入-5-万的-AI-信息业务-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-50k-month-ai-info-business-from-your-laptop-in-30-days-full-guide/
+  归档：`articles/4677-如何-30-天内在笔记本上搭建月入-5-万的-AI-信息业务-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-50k-month-ai-info-business-from-your-laptop-in-30-days-full-guide/
 - 2026-12-30 · [如何从零构建量化投资组合（2026 版）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-a-quant-portfolio-from-scratch-2026-edition.html)（良辰美） — 增长案例库Maxed 归档变现与定价数据与实验 How To Build a Quant Portfolio From Scratch (2026 Edition)  
-  归档：`articles/4678-如何从零构建量化投资组合-2026-版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-quant-portfolio-from-scratch-2026-edition/
+  归档：`articles/4689-如何从零构建量化投资组合-2026-版-tion.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-a-quant-portfolio-from-scratch-2026-edition/
 - 2026-12-30 · [如何打造能赚亚马逊佣金的 AI 网红](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-ai-influencers-that-make-amazon-money.html)（良辰美） — 增长案例库Maxed 归档变现与定价社媒与有机增长 HOW TO BUILD AI INFLUENCERS THAT MAKE AMAZON MONEY  
-  归档：`articles/4684-如何打造能赚亚马逊佣金的-AI-网红-oney.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-ai-influencers-that-make-amazon-money/
+  归档：`articles/4695-如何打造能赚亚马逊佣金的-AI-网红-oney.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-ai-influencers-that-make-amazon-money/
 - 2026-12-30 · [如何做一个在你睡觉时帮你找客户的 AI 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-agent-that-finds-clients-while-you-sleep.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 How to Build an AI Agent That Finds Clients While You Sleep  
-  归档：`articles/4688-如何做一个在你睡觉时帮你找客户的-AI-智能体-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-agent-that-finds-clients-while-you-sleep/
+  归档：`articles/4699-如何做一个在你睡觉时帮你找客户的-AI-智能体-leep.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-agent-that-finds-clients-while-you-sleep/
 - 2026-12-30 · [如何打造 AI 网红并月赚 5000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-an-ai-influencer-and-make-5000-a-month.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 HOW TO BUILD AN AI INFLUENCER AND MAKE $5000 A MONTH  
-  归档：`articles/4691-如何打造-AI-网红并月赚-5000-美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-influencer-and-make-5000-a-month/
+  归档：`articles/4702-如何打造-AI-网红并月赚-5000-美元-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-build-an-ai-influencer-and-make-5000-a-month/
 - 2026-12-30 · [用 Grok Bot 搭建自动赚钱系统（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-build-revenue-systems-with-grok-bot-full-guide.html)（良辰美） — 增长案例库AI自动化 让 Grok Bot 每天读互联网挖老板痛点，多源交叉验证后自动建产品、上 Whop、写外联，你只审批不发钱  
-  归档：`articles/4701-用-Grok-Bot-搭建自动赚钱系统-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-revenue-systems-with-grok-bot-full-guide/
+  归档：`articles/4712-用-Grok-Bot-搭建自动赚钱系统-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/how-to-build-revenue-systems-with-grok-bot-full-guide/
 - 2026-12-30 · [如何彻底战胜你的恐惧](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-conquer-your-fear-once-and-for-all.html)（良辰美） — 增长案例库Maxed 归档综合 How to Conquer Your Fear Once And For All  
-  归档：`articles/4710-如何彻底战胜你的恐惧--all.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-conquer-your-fear-once-and-for-all/
+  归档：`articles/4721-如何彻底战胜你的恐惧--all.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-conquer-your-fear-once-and-for-all/
 - 2026-12-30 · [2026 年如何在 Claude 和 GTA 6 上赚钱：人人都能月入 8000](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-earn-on-claude-and-gta-6-in-2026-everyone-can-make-8-000-month.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How to earn on Claude and GTA 6 in 2026. Everyone can make $8,000/month!  
-  归档：`articles/4728-2026-年如何在-Claude-和-GTA-6-上赚钱-人人都能月入-8000-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-earn-on-claude-and-gta-6-in-2026-everyone-can-make-8-000-month/
+  归档：`articles/4739-2026-年如何在-Claude-和-GTA-6-上赚钱-人人都能月入-8000-onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-earn-on-claude-and-gta-6-in-2026-everyone-can-make-8-000-month/
 - 2026-12-30 · [如何找到已有人等着付费的应用点子（附月入 10 万美元案例）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-find-an-app-idea-that-already-has-people-waiting-to-pay-for-it-with-a-100k-month-example.html)（良辰美） — 增长案例库Maxed 归档独立开发产品增长与裂变 How to find an app idea that already has people waiting to pay for it (with a $100K/month ex…  
-  归档：`articles/4732-如何找到已有人等着付费的应用点子-附月入-10-万美元案例-mple.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-find-an-app-idea-that-already-has-people-waiting-to-pay-for-it-with-a-100k-month-example/
+  归档：`articles/4743-如何找到已有人等着付费的应用点子-附月入-10-万美元案例-mple.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-find-an-app-idea-that-already-has-people-waiting-to-pay-for-it-with-a-100k-month-example/
 - 2026-12-30 · [如何找到值得在 X 分享的爆款故事（即使你以为无话可说）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-find-viral-worthy-stories-to-share-on-x-even-if-you-think-you-have-nothing-to-share.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 How To Find Viral-Worthy Stories To Share On 𝕏 (Even If You "Think" You Have Nothing To Share  
-  归档：`articles/4733-如何找到值得在-X-分享的爆款故事-即使你以为无话可说-hare.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-find-viral-worthy-stories-to-share-on-x-even-if-you-think-you-have-nothing-to-share/
+  归档：`articles/4744-如何找到值得在-X-分享的爆款故事-即使你以为无话可说-hare.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-find-viral-worthy-stories-to-share-on-x-even-if-you-think-you-have-nothing-to-share/
 - 2026-12-30 · [如何靠做数学赚 50 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-paid-500-000-to-do-math.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 How to Get Paid $500,000 to Do Math  
-  归档：`articles/4741-如何靠做数学赚-50-万美元-math.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-paid-500-000-to-do-math/
+  归档：`articles/4752-如何靠做数学赚-50-万美元-math.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-paid-500-000-to-do-math/
 - 2026-12-30 · [如何找回你的动力](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-your-motivation-back.html)（良辰美） — 增长案例库Maxed 归档综合 How to get your motivation back  
-  归档：`articles/4745-如何找回你的动力-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-motivation-back/
+  归档：`articles/4756-如何找回你的动力-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-motivation-back/
 - 2026-12-30 · [如何在 30 天内从 0 做到月入 1 万（我已做到 3 次）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价 How to go from 0-10k a month in under 30 days (I've done this 3 times)  
-  归档：`articles/4746-如何在-30-天内从-0-做到月入-1-万-我已做到-3-次-es-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times/
+  归档：`articles/4757-如何在-30-天内从-0-做到月入-1-万-我已做到-3-次-es-2.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-go-from-0-10k-a-month-in-under-30-days-i-ve-done-this-3-times/
 - 2026-12-30 · [2026 年如何投资：基于研究而非预测的计划](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-invest-in-2026-a-plan-built-on-research-not-forecasts.html)（良辰美） — 增长案例库Maxed 归档综合 How to Invest in 2026: A Plan Built on Research, Not Forecasts  
-  归档：`articles/4751-2026-年如何投资-基于研究而非预测的计划-asts.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-invest-in-2026-a-plan-built-on-research-not-forecasts/
+  归档：`articles/4762-2026-年如何投资-基于研究而非预测的计划-asts.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-invest-in-2026-a-plan-built-on-research-not-forecasts/
 - 2026-12-30 · [如何用 Prism + Claude 做 AI 虚拟女友月入 5 千美元以上](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-5k-month-with-ai-girls-using-prism-claude.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 How To Make $5k+/Month With AI Girls Using Prism + Claude 🔥  
-  归档：`articles/4757-如何用-Prism-Claude-做-AI-虚拟女友月入-5-千美元以上-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-5k-month-with-ai-girls-using-prism-claude/
+  归档：`articles/4768-如何用-Prism-Claude-做-AI-虚拟女友月入-5-千美元以上-aude.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-5k-month-with-ai-girls-using-prism-claude/
 - 2026-12-30 · [这个夏天如何用 AI UGC 轻松赚钱](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-easy-money-with-ai-ugc-this-summer.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 How to make easy money with AI UGC this summer.  
-  归档：`articles/4760-这个夏天如何用-AI-UGC-轻松赚钱-mmer.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-easy-money-with-ai-ugc-this-summer/
+  归档：`articles/4771-这个夏天如何用-AI-UGC-轻松赚钱-mmer.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-easy-money-with-ai-ugc-this-summer/
 - 2026-12-30 · [2026 年如何用 Claude 和 GTA 6 赚钱：现实可达月入 8000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-money-with-claude-and-gta-6-in-2026-realistically-hitting-8-000-month.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI搜索优化 How to Make Money With Claude and GTA 6 in 2026. Realistically Hitting $8,000/Month  
-  归档：`articles/4763-2026-年如何用-Claude-和-GTA-6-赚钱-现实可达月入-8000--onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-money-with-claude-and-gta-6-in-2026-realistically-hitting-8-000-month/
+  归档：`articles/4774-2026-年如何用-Claude-和-GTA-6-赚钱-现实可达月入-8000--onth.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-money-with-claude-and-gta-6-in-2026-realistically-hitting-8-000-month/
 - 2026-12-30 · [如何让头脑清晰到随叫随到地创作](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-make-your-mind-so-clear-you-create-on-command.html)（良辰美） — 增长案例库Maxed 归档综合 how to make your mind so clear you create on COMMAND  
-  归档：`articles/4768-如何让头脑清晰到随叫随到地创作-mand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-mind-so-clear-you-create-on-command/
+  归档：`articles/4779-如何让头脑清晰到随叫随到地创作-mand.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-make-your-mind-so-clear-you-create-on-command/
 - 2026-12-30 · [如何用 AI UGC 变现男性欲望](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-monetize-male-horniness-with-ai-ugc.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 How To Monetize Male Horniness With AI UGC  
-  归档：`articles/4773-如何用-AI-UGC-变现男性欲望--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-monetize-male-horniness-with-ai-ugc/
+  归档：`articles/4784-如何用-AI-UGC-变现男性欲望--ugc.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-monetize-male-horniness-with-ai-ugc/
 - 2026-12-30 · [如何招募真正能成交的销售（我们用的确切流程）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-recruit-closers-that-actually-close-the-exact-process-we-use.html)（良辰美） — 增长案例库Maxed 归档综合 How to Recruit Closers That Actually Close (The Exact Process We Use)  
-  归档：`articles/4777-如何招募真正能成交的销售-我们用的确切流程--use.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-recruit-closers-that-actually-close-the-exact-process-we-use/
+  归档：`articles/4788-如何招募真正能成交的销售-我们用的确切流程--use.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-recruit-closers-that-actually-close-the-exact-process-we-use/
 - 2026-12-30 · [如何用 AI 外呼漏斗突破月入 10 万美元+](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-scale-past-100k-mo-with-ai-outbound-funnels.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客变现与定价 how to scale past $100k+/mo with AI outbound funnels  
-  归档：`articles/4789-如何用-AI-外呼漏斗突破月入-10-万美元-nels.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-past-100k-mo-with-ai-outbound-funnels/
+  归档：`articles/4800-如何用-AI-外呼漏斗突破月入-10-万美元-nels.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-scale-past-100k-mo-with-ai-outbound-funnels/
 - 2026-12-30 · [如何「引诱」你的潜意识走向你应得的成功](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-seduce-your-subconscious-into-the-success-you-deserve.html)（良辰美） — 增长案例库Maxed 归档综合 How to Seduce Your Subconscious Into the Success You Deserve  
-  归档：`articles/4790-如何-引诱-你的潜意识走向你应得的成功-erve.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-seduce-your-subconscious-into-the-success-you-deserve/
+  归档：`articles/4801-如何-引诱-你的潜意识走向你应得的成功-erve.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-seduce-your-subconscious-into-the-success-you-deserve/
 - 2026-12-30 · [如何不烧广告费把消费应用速通到月经常收入 10 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-speedrun-your-consumer-app-to-100k-mrr-without-burning-cash-on-ads.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 how to speedrun your consumer app to $100k mrr without burning cash on ads  
-  归档：`articles/4792-如何不烧广告费把消费应用速通到月经常收入-10-万美元--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-speedrun-your-consumer-app-to-100k-mrr-without-burning-cash-on-ads/
+  归档：`articles/4803-如何不烧广告费把消费应用速通到月经常收入-10-万美元--ads.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-speedrun-your-consumer-app-to-100k-mrr-without-burning-cash-on-ads/
 - 2026-12-30 · [如何与任何人开启对话](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-start-a-conversation-with-literally-anyone.html)（良辰美） — 增长案例库Maxed 归档综合社媒与有机增长 how to start a conversation with literally anyone  
-  归档：`articles/4793-如何与任何人开启对话-yone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-start-a-conversation-with-literally-anyone/
+  归档：`articles/4804-如何与任何人开启对话-yone.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-start-a-conversation-with-literally-anyone/
 - 2026-12-30 · [如何停止在营销上浪费钱](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-stop-wasting-money-on-your-marketing.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价 HOW TO STOP WASTING MONEY ON YOUR MARKETING  
-  归档：`articles/4796-如何停止在营销上浪费钱-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-stop-wasting-money-on-your-marketing/
+  归档：`articles/4807-如何停止在营销上浪费钱-ting.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-stop-wasting-money-on-your-marketing/
 - 2026-12-30 · [6 个简单步骤，把空白页变成完整初稿](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-a-blank-page-into-a-finished-draft-in-6-simple-steps.html)（良辰美） — 增长案例库Maxed 归档内容营销 How To Turn A Blank Page Into A Finished Draft In 6 Simple Steps  
-  归档：`articles/4799-6-个简单步骤-把空白页变成完整初稿-teps.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-blank-page-into-a-finished-draft-in-6-simple-steps/
+  归档：`articles/4810-6-个简单步骤-把空白页变成完整初稿-teps.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-blank-page-into-a-finished-draft-in-6-simple-steps/
 - 2026-12-30 · [如何用一个吉祥物把无聊的学习应用做到 500 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-turn-a-boring-study-app-into-5m-with-one-mascot.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 How to turn a boring study app into $5M with one mascot  
-  归档：`articles/4801-如何用一个吉祥物把无聊的学习应用做到-500-万美元-scot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-boring-study-app-into-5m-with-one-mascot/
+  归档：`articles/4812-如何用一个吉祥物把无聊的学习应用做到-500-万美元-scot.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-turn-a-boring-study-app-into-5m-with-one-mascot/
 - 2026-12-30 · [如何在不做到最好的情况下取胜](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-win-without-being-the-best.html)（良辰美） — 增长案例库Maxed 归档综合 HOW TO WIN WITHOUT BEING THE BEST  
-  归档：`articles/4814-如何在不做到最好的情况下取胜-best.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-win-without-being-the-best/
+  归档：`articles/4825-如何在不做到最好的情况下取胜-best.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-win-without-being-the-best/
 - 2026-12-30 · [我们如何把 RIZZ 应用做到月入 40 万美元（完整攻略）](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-we-scaled-rizz-app-to-400k-month-full-playbook.html)（良辰美） — 增长案例库Maxed 归档变现与定价产品增长与裂变 How We Scaled RIZZ app to $400K/Month (Full Playbook)  
-  归档：`articles/4825-我们如何把-RIZZ-应用做到月入-40-万美元-完整攻略-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-scaled-rizz-app-to-400k-month-full-playbook/
+  归档：`articles/4836-我们如何把-RIZZ-应用做到月入-40-万美元-完整攻略-book.md` · 原文：https://liangchenmei.com/growth/maxed/how-we-scaled-rizz-app-to-400k-month-full-playbook/
 - 2026-12-30 · [我造了个假 AI 和尚，6 个月赚 50 万美元，现在大家都在抄（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-built-a-fake-ai-monk-made-500k-in-6-months-now-everyone-s-copying-it-full-guide.html)（良辰美） — 增长案例库Maxed 归档变现与定价社媒与有机增长 I Built a Fake AI Monk, Made $500K in 6 Months. Now Everyone's Copying It. (Full Guide)  
-  归档：`articles/4835-我造了个假-AI-和尚-6-个月赚-50-万美元-现在大家都在抄-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-a-fake-ai-monk-made-500k-in-6-months-now-everyone-s-copying-it-full-guide/
+  归档：`articles/4846-我造了个假-AI-和尚-6-个月赚-50-万美元-现在大家都在抄-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/maxed/i-built-a-fake-ai-monk-made-500k-in-6-months-now-everyone-s-copying-it-full-guide/
 - 2026-12-30 · [我给了 AI 一句话，它做出量化策略，然后证明我错了](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-gave-an-ai-one-sentence-it-built-a-quant-strategy-then-proved-me-wrong.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化AI自动化 I gave an AI one sentence. It built a quant strategy, then proved me wrong.  
-  归档：`articles/4845-我给了-AI-一句话-它做出量化策略-然后证明我错了-rong.md` · 原文：https://liangchenmei.com/growth/maxed/i-gave-an-ai-one-sentence-it-built-a-quant-strategy-then-proved-me-wrong/
+  归档：`articles/4856-我给了-AI-一句话-它做出量化策略-然后证明我错了-rong.md` · 原文：https://liangchenmei.com/growth/maxed/i-gave-an-ai-one-sentence-it-built-a-quant-strategy-then-proved-me-wrong/
 - 2026-12-30 · [我的第一个移动应用赚了 1.3 万美元，这是全部心得](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-made-13-000-on-my-first-mobile-app-here-is-everything-i-learned.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 I Made $13,000 On My First Mobile App. Here is everything I learned  
-  归档：`articles/4847-我的第一个移动应用赚了-1-3-万美元-这是全部心得-rned.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-13-000-on-my-first-mobile-app-here-is-everything-i-learned/
+  归档：`articles/4858-我的第一个移动应用赚了-1-3-万美元-这是全部心得-rned.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-13-000-on-my-first-mobile-app-here-is-everything-i-learned/
 - 2026-12-30 · [我造了一个假 AI 网红，一个月赚了 $___，具体做法如下](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-made-a-fake-ai-influencer-and-earned-in-one-month-here-s-exactly-how.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 I Made a Fake AI Influencer and Earned $___ in One Month. Here's Exactly How.  
-  归档：`articles/4848-我造了一个假-AI-网红-一个月赚了-___-具体做法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-a-fake-ai-influencer-and-earned-in-one-month-here-s-exactly-how/
+  归档：`articles/4859-我造了一个假-AI-网红-一个月赚了-___-具体做法如下--how.md` · 原文：https://liangchenmei.com/growth/maxed/i-made-a-fake-ai-influencer-and-earned-in-one-month-here-s-exactly-how/
 - 2026-12-30 · [我运营无真人出镜 YouTube 频道多年——这是全套免费打法](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free-2.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 I Ran Faceless YouTube Channels for Years. Here's the Entire Playbook, Free.  
-  归档：`articles/4850-我运营无真人出镜-YouTube-频道多年-这是全套免费打法-ee-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free/
+  归档：`articles/4861-我运营无真人出镜-YouTube-频道多年-这是全套免费打法-ee-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-ran-faceless-youtube-channels-for-years-here-s-the-entire-playbook-free/
 - 2026-12-30 · [我研究了 30600 个月入 2 万到 10 万的应用，方法简单到离谱](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy-2.html)（良辰美） — 增长案例库Maxed 归档变现与定价数据与实验 I studied 30,600 apps making $20k-100k/mo+, the method is stupidly easy  
-  归档：`articles/4862-我研究了-30600-个月入-2-万到-10-万的应用-方法简单到离谱-sy-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy/
+  归档：`articles/4873-我研究了-30600-个月入-2-万到-10-万的应用-方法简单到离谱-sy-2.md` · 原文：https://liangchenmei.com/growth/maxed/i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy/
 - 2026-12-30 · [我研究了 30,600 个营收 $20k-100k/月的应用，方法简单到离谱](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy.html)（良辰美） — 增长案例库产品增长与裂变 拆解 3 万赚钱 App 总结的公式：选对需求、7 天上架、优化 onboarding、内容放量、放大赢家。  
-  归档：`articles/4863-我研究了-30-600-个营收-20k-100k-月的应用-方法简单到离谱-easy.md` · 原文：https://liangchenmei.com/growth/cases/i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy/
+  归档：`articles/4874-我研究了-30-600-个营收-20k-100k-月的应用-方法简单到离谱-easy.md` · 原文：https://liangchenmei.com/growth/cases/i-studied-30-600-apps-making-20k-100k-mo-the-method-is-stupidly-easy/
 - 2026-12-30 · [我 30 天写了 30 篇文章，这是结果（完整拆解）](https://kingdom7594.github.io/overseas-site-kb/article/s23-i-wrote-30-articles-in-30-days-here-are-the-results-full-breakdown.html)（良辰美） — 增长案例库Maxed 归档内容营销数据与实验 I wrote 30 articles in 30 days. Here are the results (full breakdown):  
-  归档：`articles/4875-我-30-天写了-30-篇文章-这是结果-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/i-wrote-30-articles-in-30-days-here-are-the-results-full-breakdown/
+  归档：`articles/4886-我-30-天写了-30-篇文章-这是结果-完整拆解-down.md` · 原文：https://liangchenmei.com/growth/maxed/i-wrote-30-articles-in-30-days-here-are-the-results-full-breakdown/
 - 2026-12-30 · [如果只有 90 天变现无人 YouTube 频道，我会这么做](https://kingdom7594.github.io/overseas-site-kb/article/s23-if-i-only-had-90-days-to-monetize-my-faceless-youtube-channel-i-d-do-this.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 If I Only Had 90 Days To Monetize My Faceless YouTube Channel, I’d Do This  
-  归档：`articles/4876-如果只有-90-天变现无人-YouTube-频道-我会这么做-this.md` · 原文：https://liangchenmei.com/growth/maxed/if-i-only-had-90-days-to-monetize-my-faceless-youtube-channel-i-d-do-this/
+  归档：`articles/4887-如果只有-90-天变现无人-YouTube-频道-我会这么做-this.md` · 原文：https://liangchenmei.com/growth/maxed/if-i-only-had-90-days-to-monetize-my-faceless-youtube-channel-i-d-do-this/
 - 2026-12-30 · [不冒险跃出，就会困在原地，哪一个更冒险？](https://kingdom7594.github.io/overseas-site-kb/article/s23-if-you-don-t-take-the-leap-you-ll-end-up-stuck-which-is-riskier.html)（良辰美） — 增长案例库Maxed 归档综合 If you don't take the leap, you'll end up stuck. Which is riskier?  
-  归档：`articles/4878-不冒险跃出-就会困在原地-哪一个更冒险-kier.md` · 原文：https://liangchenmei.com/growth/maxed/if-you-don-t-take-the-leap-you-ll-end-up-stuck-which-is-riskier/
+  归档：`articles/4889-不冒险跃出-就会困在原地-哪一个更冒险-kier.md` · 原文：https://liangchenmei.com/growth/maxed/if-you-don-t-take-the-leap-you-ll-end-up-stuck-which-is-riskier/
 - 2026-12-30 · [Baremetrics：公开收入仪表盘＝自带营销，$4M 退出](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-baremetrics.html)（良辰美） — 增长案例库产品增长与裂变 帮独立 SaaS 看清订阅指标；创始人把自己 MRR 仪表盘公开，产品即营销，2020 年以 $4M 卖出。  
-  归档：`articles/4880-Baremetrics-公开收入仪表盘-自带营销-4M-退出-rics.md` · 原文：https://liangchenmei.com/growth/cases/ih-baremetrics/
+  归档：`articles/4891-Baremetrics-公开收入仪表盘-自带营销-4M-退出-rics.md` · 原文：https://liangchenmei.com/growth/cases/ih-baremetrics/
 - 2026-12-30 · [Ghost：开源+托管双引擎，$11.1M ARR 的发布平台](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-ghost.html)（良辰美） — 增长案例库内容营销 开源发布平台 + 付费托管 Ghost(Pro)，非营利基金会运作，内容创作者拿全部订阅收入。  
-  归档：`articles/4885-Ghost-开源-托管双引擎-11-1M-ARR-的发布平台-host.md` · 原文：https://liangchenmei.com/growth/cases/ih-ghost/
+  归档：`articles/4896-Ghost-开源-托管双引擎-11-1M-ARR-的发布平台-host.md` · 原文：https://liangchenmei.com/growth/cases/ih-ghost/
 - 2026-12-30 · [Gumroad：极简创作者市场，FY2024 营收 $19M](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-gumroad.html)（良辰美） — 增长案例库产品增长与裂变 创作者一键卖数字产品；去 VC、保留小团队，靠费率盈利，营收按 SEC 财报披露。  
-  归档：`articles/4886-Gumroad-极简创作者市场-FY2024-营收-19M-road.md` · 原文：https://liangchenmei.com/growth/cases/ih-gumroad/
+  归档：`articles/4897-Gumroad-极简创作者市场-FY2024-营收-19M-road.md` · 原文：https://liangchenmei.com/growth/cases/ih-gumroad/
 - 2026-12-30 · [HackerNoon：人人可投稿的科技出版平台，Q4 单季 $727K](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-hackernoon.html)（良辰美） — 增长案例库内容营销 开放投稿平台，海量科技/商业故事赢 SEO 流量，赞助、广告与商业博客变现。  
-  归档：`articles/4887-HackerNoon-人人可投稿的科技出版平台-Q4-单季-727K-noon.md` · 原文：https://liangchenmei.com/growth/cases/ih-hackernoon/
+  归档：`articles/4898-HackerNoon-人人可投稿的科技出版平台-Q4-单季-727K-noon.md` · 原文：https://liangchenmei.com/growth/cases/ih-hackernoon/
 - 2026-12-30 · [IndieHackers：公开收入的访谈社区，被 Stripe 收购](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-indie-hackers.html)（良辰美） — 增长案例库社群与平台 一个个公开收入的创始人访谈滚成最有影响力的独立开发者社区，2017 年被 Stripe 收购。  
-  归档：`articles/4888-IndieHackers-公开收入的访谈社区-被-Stripe-收购-kers.md` · 原文：https://liangchenmei.com/growth/cases/ih-indie-hackers/
+  归档：`articles/4899-IndieHackers-公开收入的访谈社区-被-Stripe-收购-kers.md` · 原文：https://liangchenmei.com/growth/cases/ih-indie-hackers/
 - 2026-12-30 · [Kit (ConvertKit)：创作者邮件营销，$45M+ ARR](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-kit-convertkit.html)（良辰美） — 增长案例库内容营销 只服务创作者、免费工具 + 教育内容获客、100% 自举；季度公开财务，成为创作者经济标杆。  
-  归档：`articles/4889-Kit-ConvertKit-创作者邮件营销-45M-ARR-tkit.md` · 原文：https://liangchenmei.com/growth/cases/ih-kit-convertkit/
+  归档：`articles/4900-Kit-ConvertKit-创作者邮件营销-45M-ARR-tkit.md` · 原文：https://liangchenmei.com/growth/cases/ih-kit-convertkit/
 - 2026-12-30 · [Plausible：隐私分析替代 Google，$1M ARR 后 2 万家订阅](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-plausible.html)（良辰美） — 增长案例库数据与实验 无 Cookie 的轻量隐私分析工具，开源 + 内容 + 公开开发三板斧，2022 年 $1M ARR。  
-  归档：`articles/4892-Plausible-隐私分析替代-Google-1M-ARR-后-2-万家订阅-ible.md` · 原文：https://liangchenmei.com/growth/cases/ih-plausible/
+  归档：`articles/4903-Plausible-隐私分析替代-Google-1M-ARR-后-2-万家订阅-ible.md` · 原文：https://liangchenmei.com/growth/cases/ih-plausible/
 - 2026-12-30 · [Starter Story：把创业采访做成 $1.1M/年是字化内容生意](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-starter-story.html)（良辰美） — 增长案例库内容营销 海量采访独立创业者公开真实收入，案例即流量；会员、赞助与广告变现，2024 后受 AI Overviews 冲击但仍是标杆。  
-  归档：`articles/4895-Starter-Story-把创业采访做成-1-1M-年是字化内容生意-tory.md` · 原文：https://liangchenmei.com/growth/cases/ih-starter-story/
+  归档：`articles/4906-Starter-Story-把创业采访做成-1-1M-年是字化内容生意-tory.md` · 原文：https://liangchenmei.com/growth/cases/ih-starter-story/
 - 2026-12-30 · [Transistor：边做播客边卖播客托管，自举到 $30K MRR](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-transistor.html)（良辰美） — 增长案例库内容营销 加拿大二人团队做播客托管 SaaS，用自己播客的公开构建内容获客，坚持不融资稳扎稳打。  
-  归档：`articles/4897-Transistor-边做播客边卖播客托管-自举到-30K-MRR-stor.md` · 原文：https://liangchenmei.com/growth/cases/ih-transistor/
+  归档：`articles/4908-Transistor-边做播客边卖播客托管-自举到-30K-MRR-stor.md` · 原文：https://liangchenmei.com/growth/cases/ih-transistor/
 - 2026-12-30 · [TypingMind：一个周末做出百万美元 AI 客户端](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-typingmind.html)（良辰美） — 增长案例库独立开发 ChatGPT API 开放后 5 天做出增强客户端，11 天入账 $2.2 万，一年后累计破 $100 万。  
-  归档：`articles/4898-TypingMind-一个周末做出百万美元-AI-客户端-mind.md` · 原文：https://liangchenmei.com/growth/cases/ih-typingmind/
+  归档：`articles/4909-TypingMind-一个周末做出百万美元-AI-客户端-mind.md` · 原文：https://liangchenmei.com/growth/cases/ih-typingmind/
 - 2026-12-30 · [Woodpecker：波兰冷邮件 SaaS，FY2025 营收 €4.4M](https://kingdom7594.github.io/overseas-site-kb/article/s23-ih-woodpecker-co.html)（良辰美） — 增长案例库冷邮件与获客 专注冷邮件送达率与 B2B 外发的波兰公司，深耕细分市场到千万级规模并上市。  
-  归档：`articles/4899-Woodpecker-波兰冷邮件-SaaS-FY2025-营收-4-4M-r-co.md` · 原文：https://liangchenmei.com/growth/cases/ih-woodpecker-co/
+  归档：`articles/4910-Woodpecker-波兰冷邮件-SaaS-FY2025-营收-4-4M-r-co.md` · 原文：https://liangchenmei.com/growth/cases/ih-woodpecker-co/
 - 2026-12-30 · [长寿最大化 = 更多金钱（用药物不烧脑的完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-longevitymaxxing-more-full-guide-to-not-burn-out-with-chems.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 longevitymaxxing = more $$$ (full guide to NOT burn out with chems)  
-  归档：`articles/4910-长寿最大化-更多金钱-用药物不烧脑的完整指南-hems.md` · 原文：https://liangchenmei.com/growth/maxed/longevitymaxxing-more-full-guide-to-not-burn-out-with-chems/
+  归档：`articles/4921-长寿最大化-更多金钱-用药物不烧脑的完整指南-hems.md` · 原文：https://liangchenmei.com/growth/maxed/longevitymaxxing-more-full-guide-to-not-burn-out-with-chems/
 - 2026-12-30 · [无人 YouTube 赚钱看似不可能，直到你做了这件事](https://kingdom7594.github.io/overseas-site-kb/article/s23-making-money-with-faceless-youtube-feels-impossible-until-you-do-this.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 Making Money With Faceless YouTube Feels Impossible Until You Do THIS  
-  归档：`articles/4917-无人-YouTube-赚钱看似不可能-直到你做了这件事-this.md` · 原文：https://liangchenmei.com/growth/maxed/making-money-with-faceless-youtube-feels-impossible-until-you-do-this/
+  归档：`articles/4928-无人-YouTube-赚钱看似不可能-直到你做了这件事-this.md` · 原文：https://liangchenmei.com/growth/maxed/making-money-with-faceless-youtube-feels-impossible-until-you-do-this/
 - 2026-12-30 · [Max Artemov 深度案例分析：从5年失败到30个App组合月入$22K的独立开发者逆袭之路](https://kingdom7594.github.io/overseas-site-kb/article/s23-max30apps.html)（良辰美） — 增长案例库独立开发 在独立开发者圈子里,Max Artemov的故事堪称一部励志传奇。 这位拥有8年iOS开发经验的工程师,曾花费整整5年时间打磨一款卡路里计数器App,却始终无法突破增长瓶颈。  
-  归档：`articles/4920-Max-Artemov-深度案例分析-从5年失败到30个App组合月入-22K的-apps.md` · 原文：https://liangchenmei.com/growth/cases/max30apps/
+  归档：`articles/4931-Max-Artemov-深度案例分析-从5年失败到30个App组合月入-22K的-apps.md` · 原文：https://liangchenmei.com/growth/cases/max30apps/
 - 2026-12-30 · [微剂量呼吸法是神经系统调节的未来](https://kingdom7594.github.io/overseas-site-kb/article/s23-micro-dosing-breathwork-is-the-future-of-nervous-system-regulation.html)（良辰美） — 增长案例库Maxed 归档综合 Micro-Dosing Breathwork is The Future Of Nervous System Regulation  
-  归档：`articles/4923-微剂量呼吸法是神经系统调节的未来-tion.md` · 原文：https://liangchenmei.com/growth/maxed/micro-dosing-breathwork-is-the-future-of-nervous-system-regulation/
+  归档：`articles/4934-微剂量呼吸法是神经系统调节的未来-tion.md` · 原文：https://liangchenmei.com/growth/maxed/micro-dosing-breathwork-is-the-future-of-nervous-system-regulation/
 - 2026-12-30 · [大多数应用危险地不赚钱，30%-50% 利润率（还值得吗？）](https://kingdom7594.github.io/overseas-site-kb/article/s23-most-apps-are-dangerously-unprofitable-30-50-profit-margins-is-it-even-worth-it.html)（良辰美） — 增长案例库Maxed 归档变现与定价数据与实验 Most apps are dangerously unprofitable, 30- 50% profit margins ( is it even worth it?  
-  归档：`articles/4924-大多数应用危险地不赚钱-30-50-利润率-还值得吗-h-it.md` · 原文：https://liangchenmei.com/growth/maxed/most-apps-are-dangerously-unprofitable-30-50-profit-margins-is-it-even-worth-it/
+  归档：`articles/4935-大多数应用危险地不赚钱-30-50-利润率-还值得吗-h-it.md` · 原文：https://liangchenmei.com/growth/maxed/most-apps-are-dangerously-unprofitable-30-50-profit-margins-is-it-even-worth-it/
 - 2026-12-30 · [不出镜不露脸没粉丝，我用 AI 和一条故障链接日赚 1600 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-no-face-no-camera-no-audience-here-s-how-i-make-1-600-days-with-ai-and-a-glitchy-link.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 no face. no camera. no audience. here's how i make $1,600 days with AI and a Glitchy link.  
-  归档：`articles/4936-不出镜不露脸没粉丝-我用-AI-和一条故障链接日赚-1600-美元-link.md` · 原文：https://liangchenmei.com/growth/maxed/no-face-no-camera-no-audience-here-s-how-i-make-1-600-days-with-ai-and-a-glitchy-link/
+  归档：`articles/4947-不出镜不露脸没粉丝-我用-AI-和一条故障链接日赚-1600-美元-link.md` · 原文：https://liangchenmei.com/growth/maxed/no-face-no-camera-no-audience-here-s-how-i-make-1-600-days-with-ai-and-a-glitchy-link/
 - 2026-12-30 · [一个人借助 AI 胜过整个团队](https://kingdom7594.github.io/overseas-site-kb/article/s23-one-person-with-ai-outperformed-an-entire-team.html)（良辰美） — 增长案例库Maxed 归档AI自动化综合 One person with AI outperformed an entire team  
-  归档：`articles/4941-一个人借助-AI-胜过整个团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/one-person-with-ai-outperformed-an-entire-team/
+  归档：`articles/4952-一个人借助-AI-胜过整个团队-team.md` · 原文：https://liangchenmei.com/growth/maxed/one-person-with-ai-outperformed-an-entire-team/
 - 2026-12-30 · [Codex 中实用的多 Agent 编排](https://kingdom7594.github.io/overseas-site-kb/article/s23-practical-multi-agent-orchestration-in-codex.html)（良辰美） — 增长案例库Maxed 归档AI自动化AI搜索优化 Practical multi-agent orchestration in Codex  
-  归档：`articles/4951-Codex-中实用的多-Agent-编排-odex.md` · 原文：https://liangchenmei.com/growth/maxed/practical-multi-agent-orchestration-in-codex/
+  归档：`articles/4962-Codex-中实用的多-Agent-编排-odex.md` · 原文：https://liangchenmei.com/growth/maxed/practical-multi-agent-orchestration-in-codex/
 - 2026-12-30 · [量化物理：对冲基金如何真正把混沌变成概率](https://kingdom7594.github.io/overseas-site-kb/article/s23-quant-physics-how-hedge-funds-actually-turn-chaos-into-probability.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 QUANT PHYSICS: How Hedge Funds Actually Turn Chaos Into Probability  
-  归档：`articles/4952-量化物理-对冲基金如何真正把混沌变成概率-lity.md` · 原文：https://liangchenmei.com/growth/maxed/quant-physics-how-hedge-funds-actually-turn-chaos-into-probability/
+  归档：`articles/4963-量化物理-对冲基金如何真正把混沌变成概率-lity.md` · 原文：https://liangchenmei.com/growth/maxed/quant-physics-how-hedge-funds-actually-turn-chaos-into-probability/
 - 2026-12-30 · [把应用做到月入 50 万（Meta 完整路线图）](https://kingdom7594.github.io/overseas-site-kb/article/s23-scaling-an-app-to-500k-mo-full-roadmap-for-meta.html)（良辰美） — 增长案例库Maxed 归档付费投放变现与定价产品增长与裂变 Scaling an app to $500k/mo (full roadmap for Meta)  
-  归档：`articles/4961-把应用做到月入-50-万-Meta-完整路线图-meta.md` · 原文：https://liangchenmei.com/growth/maxed/scaling-an-app-to-500k-mo-full-roadmap-for-meta/
+  归档：`articles/4972-把应用做到月入-50-万-Meta-完整路线图-meta.md` · 原文：https://liangchenmei.com/growth/maxed/scaling-an-app-to-500k-mo-full-roadmap-for-meta/
 - 2026-12-30 · [「日程最大化」：如何变得高效到离谱](https://kingdom7594.github.io/overseas-site-kb/article/s23-schedule-maxxing-how-to-become-ridiculously-productive.html)（良辰美） — 增长案例库Maxed 归档综合 ‘Schedule Maxxing’: how to become ridiculously productive  
-  归档：`articles/4962-日程最大化-如何变得高效到离谱-tive.md` · 原文：https://liangchenmei.com/growth/maxed/schedule-maxxing-how-to-become-ridiculously-productive/
+  归档：`articles/4973-日程最大化-如何变得高效到离谱-tive.md` · 原文：https://liangchenmei.com/growth/maxed/schedule-maxxing-how-to-become-ridiculously-productive/
 - 2026-12-30 · [拿走我月入 60 万美元的邮件营销策略（含真实案例）](https://kingdom7594.github.io/overseas-site-kb/article/s23-steal-my-600-000-per-month-email-marketing-strategy-with-real-examples.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客变现与定价 Steal My $600,000 Per Month Email Marketing Strategy (With Real Examples)  
-  归档：`articles/4970-拿走我月入-60-万美元的邮件营销策略-含真实案例-ples.md` · 原文：https://liangchenmei.com/growth/maxed/steal-my-600-000-per-month-email-marketing-strategy-with-real-examples/
+  归档：`articles/4981-拿走我月入-60-万美元的邮件营销策略-含真实案例-ples.md` · 原文：https://liangchenmei.com/growth/maxed/steal-my-600-000-per-month-email-marketing-strategy-with-real-examples/
 - 2026-12-30 · [拿走我简单的周日习惯，保证一周强势开局](https://kingdom7594.github.io/overseas-site-kb/article/s23-steal-my-simple-sunday-routine-to-guarantee-a-strong-start-to-your-week.html)（良辰美） — 增长案例库Maxed 归档综合 Steal My Simple Sunday Routine To Guarantee A Strong Start To Your Week  
-  归档：`articles/4971-拿走我简单的周日习惯-保证一周强势开局-week.md` · 原文：https://liangchenmei.com/growth/maxed/steal-my-simple-sunday-routine-to-guarantee-a-strong-start-to-your-week/
+  归档：`articles/4982-拿走我简单的周日习惯-保证一周强势开局-week.md` · 原文：https://liangchenmei.com/growth/maxed/steal-my-simple-sunday-routine-to-guarantee-a-strong-start-to-your-week/
 - 2026-12-30 · [几乎没人知道的 11 天无真人出镜页面发布计划](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-11-day-faceless-page-launch-plan-almost-nobody-knows.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 the 11-day faceless page launch plan almost nobody knows.  
-  归档：`articles/4989-几乎没人知道的-11-天无真人出镜页面发布计划-nows.md` · 原文：https://liangchenmei.com/growth/maxed/the-11-day-faceless-page-launch-plan-almost-nobody-knows/
+  归档：`articles/5000-几乎没人知道的-11-天无真人出镜页面发布计划-nows.md` · 原文：https://liangchenmei.com/growth/maxed/the-11-day-faceless-page-launch-plan-almost-nobody-knows/
 - 2026-12-30 · [月入 1.5 万的 AI 内容技术栈，还没人在聊](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-15k-month-ai-content-stack-nobody-is-talking-about-yet.html)（良辰美） — 增长案例库Maxed 归档内容营销变现与定价 The $15K/Month AI Content Stack Nobody Is Talking About Yet  
-  归档：`articles/4991-月入-1-5-万的-AI-内容技术栈-还没人在聊--yet.md` · 原文：https://liangchenmei.com/growth/maxed/the-15k-month-ai-content-stack-nobody-is-talking-about-yet/
+  归档：`articles/5002-月入-1-5-万的-AI-内容技术栈-还没人在聊--yet.md` · 原文：https://liangchenmei.com/growth/maxed/the-15k-month-ai-content-stack-nobody-is-talking-about-yet/
 - 2026-12-30 · [每个爆款 YouTube 视频背后 4000 年的古老模式](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-4-000-year-old-pattern-across-every-viral-youtube-video.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 the 4,000 year old pattern across EVERY viral youtube video  
-  归档：`articles/4995-每个爆款-YouTube-视频背后-4000-年的古老模式-ideo.md` · 原文：https://liangchenmei.com/growth/maxed/the-4-000-year-old-pattern-across-every-viral-youtube-video/
+  归档：`articles/5006-每个爆款-YouTube-视频背后-4000-年的古老模式-ideo.md` · 原文：https://liangchenmei.com/growth/maxed/the-4-000-year-old-pattern-across-every-viral-youtube-video/
 - 2026-12-30 · [无真人出镜 YouTube 脚本创作的 48 条法则](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-48-laws-of-faceless-youtube-scriptwriting.html)（良辰美） — 增长案例库Maxed 归档内容营销社媒与有机增长 the 48 laws of faceless youtube scriptwriting  
-  归档：`articles/4997-无真人出镜-YouTube-脚本创作的-48-条法则-ting.md` · 原文：https://liangchenmei.com/growth/maxed/the-48-laws-of-faceless-youtube-scriptwriting/
+  归档：`articles/5008-无真人出镜-YouTube-脚本创作的-48-条法则-ting.md` · 原文：https://liangchenmei.com/growth/maxed/the-48-laws-of-faceless-youtube-scriptwriting/
 - 2026-12-30 · [规模扩张的时代已经结束](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-age-of-scaling-is-over.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变综合 The Age of Scaling Is Over  
-  归档：`articles/5003-规模扩张的时代已经结束-over.md` · 原文：https://liangchenmei.com/growth/maxed/the-age-of-scaling-is-over/
+  归档：`articles/5014-规模扩张的时代已经结束-over.md` · 原文：https://liangchenmei.com/growth/maxed/the-age-of-scaling-is-over/
 - 2026-12-30 · [Ansem 实验：当信任成为代币会发生什么？](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-ansem-experiment-what-happens-when-trust-becomes-the-token.html)（良辰美） — 增长案例库Maxed 归档综合 The Ansem Experiment: What Happens When Trust Becomes the Token?  
-  归档：`articles/5009-Ansem-实验-当信任成为代币会发生什么-oken.md` · 原文：https://liangchenmei.com/growth/maxed/the-ansem-experiment-what-happens-when-trust-becomes-the-token/
+  归档：`articles/5020-Ansem-实验-当信任成为代币会发生什么-oken.md` · 原文：https://liangchenmei.com/growth/maxed/the-ansem-experiment-what-happens-when-trust-becomes-the-token/
 - 2026-12-30 · [选择很简单：继续创作，或开始分销](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-choice-is-simple-keep-creating-or-start-distributing.html)（良辰美） — 增长案例库Maxed 归档内容营销产品增长与裂变 the choice is simple: keep creating or start distributing  
-  归档：`articles/5014-选择很简单-继续创作-或开始分销-ting.md` · 原文：https://liangchenmei.com/growth/maxed/the-choice-is-simple-keep-creating-or-start-distributing/
+  归档：`articles/5025-选择很简单-继续创作-或开始分销-ting.md` · 原文：https://liangchenmei.com/growth/maxed/the-choice-is-simple-keep-creating-or-start-distributing/
 - 2026-12-30 · [2026 完整攻略：独立创作者如何用 AI Onlyfans 模型月入 2 万美元+](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-complete-2026-playbook-how-solo-creators-earn-20k-monthly-with-ai-onlyfans-models.html)（良辰美） — 增长案例库Maxed 归档变现与定价AI自动化 The Complete 2026 Playbook: How Solo Creators Earn $20k+ Monthly with AI Onlyfans Models  
-  归档：`articles/5015-2026-完整攻略-独立创作者如何用-AI-Onlyfans-模型月入-2-万美-dels.md` · 原文：https://liangchenmei.com/growth/maxed/the-complete-2026-playbook-how-solo-creators-earn-20k-monthly-with-ai-onlyfans-models/
+  归档：`articles/5026-2026-完整攻略-独立创作者如何用-AI-Onlyfans-模型月入-2-万美-dels.md` · 原文：https://liangchenmei.com/growth/maxed/the-complete-2026-playbook-how-solo-creators-earn-20k-monthly-with-ai-onlyfans-models/
 - 2026-12-30 · [最大化创造力与生产力的日常规划习惯](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-daily-planning-routine-for-maximum-creativity-productivity.html)（良辰美） — 增长案例库Maxed 归档综合 The Daily Planning Routine For Maximum Creativity & Productivity  
-  归档：`articles/5019-最大化创造力与生产力的日常规划习惯-vity.md` · 原文：https://liangchenmei.com/growth/maxed/the-daily-planning-routine-for-maximum-creativity-productivity/
+  归档：`articles/5030-最大化创造力与生产力的日常规划习惯-vity.md` · 原文：https://liangchenmei.com/growth/maxed/the-daily-planning-routine-for-maximum-creativity-productivity/
 - 2026-12-30 · [B2B 销售中让对方说「是」的黑暗心理学](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-dark-psychology-behind-getting-the-yes-in-b2b-sales.html)（良辰美） — 增长案例库Maxed 归档冷邮件与获客综合 the dark psychology behind getting the "YES" in B2B sales  
-  归档：`articles/5020-B2B-销售中让对方说-是-的黑暗心理学-ales.md` · 原文：https://liangchenmei.com/growth/maxed/the-dark-psychology-behind-getting-the-yes-in-b2b-sales/
+  归档：`articles/5031-B2B-销售中让对方说-是-的黑暗心理学-ales.md` · 原文：https://liangchenmei.com/growth/maxed/the-dark-psychology-behind-getting-the-yes-in-b2b-sales/
 - 2026-12-30 · [当下从 0 到月入 1 万的最快线上路径](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-fastest-path-from-zero-to-10k-month-online-right-now.html)（良辰美） — 增长案例库Maxed 归档变现与定价 the fastest path from zero to $10k/month online right now  
-  归档：`articles/5024-当下从-0-到月入-1-万的最快线上路径--now.md` · 原文：https://liangchenmei.com/growth/maxed/the-fastest-path-from-zero-to-10k-month-online-right-now/
+  归档：`articles/5035-当下从-0-到月入-1-万的最快线上路径--now.md` · 原文：https://liangchenmei.com/growth/maxed/the-fastest-path-from-zero-to-10k-month-online-right-now/
 - 2026-12-30 · [财富积累背后的隐秘机制](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-hidden-mechanics-behind-building-wealth.html)（良辰美） — 增长案例库Maxed 归档综合 The Hidden Mechanics Behind Building Wealth  
-  归档：`articles/5035-财富积累背后的隐秘机制-alth.md` · 原文：https://liangchenmei.com/growth/maxed/the-hidden-mechanics-behind-building-wealth/
+  归档：`articles/5046-财富积累背后的隐秘机制-alth.md` · 原文：https://liangchenmei.com/growth/maxed/the-hidden-mechanics-behind-building-wealth/
 - 2026-12-30 · [懒人式月入 $10K+ 做移动 App（完整指南）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide.html)（良辰美） — 增长案例库产品增长与裂变 找已赚钱的 App、抄机会而非抄产品，快速上线后靠无脸短视频+复制爆款格式做分销，把 90% 时间花在营销上  
-  归档：`articles/5038-懒人式月入-10K-做移动-App-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide/
+  归档：`articles/5049-懒人式月入-10K-做移动-App-完整指南-uide.md` · 原文：https://liangchenmei.com/growth/cases/the-lazy-way-to-make-10k-month-with-mobile-apps-the-complete-guide/
 - 2026-12-30 · [2026 年 Demand Gen 最赚钱的落地页（200 多个页面的发现）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-most-profitable-landing-pages-for-demand-gen-in-2026-findings-from-200-pages.html)（良辰美） — 增长案例库Maxed 归档付费投放 The most profitable landing pages for Demand Gen in 2026 (findings from 200+ pages)  
-  归档：`articles/5042-2026-年-Demand-Gen-最赚钱的落地页-200-多个页面的发现-ages.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-profitable-landing-pages-for-demand-gen-in-2026-findings-from-200-pages/
+  归档：`articles/5053-2026-年-Demand-Gen-最赚钱的落地页-200-多个页面的发现-ages.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-profitable-landing-pages-for-demand-gen-in-2026-findings-from-200-pages/
 - 2026-12-30 · [当下 Polymarket 上最赚钱的交易机器人](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-most-profitable-trading-bots-on-polymarket-right-now.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 The Most Profitable Trading Bots on Polymarket Right Now  
-  归档：`articles/5043-当下-Polymarket-上最赚钱的交易机器人--now.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-profitable-trading-bots-on-polymarket-right-now/
+  归档：`articles/5054-当下-Polymarket-上最赚钱的交易机器人--now.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-profitable-trading-bots-on-polymarket-right-now/
 - 2026-12-30 · [心流状态的神经科学](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-neuroscience-of-flow-state.html)（良辰美） — 增长案例库Maxed 归档综合 The Neuroscience of Flow State  
-  归档：`articles/5044-心流状态的神经科学-tate.md` · 原文：https://liangchenmei.com/growth/maxed/the-neuroscience-of-flow-state/
+  归档：`articles/5055-心流状态的神经科学-tate.md` · 原文：https://liangchenmei.com/growth/maxed/the-neuroscience-of-flow-state/
 - 2026-12-30 · [没人讲清楚的量化研究流水线](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-quant-research-pipeline-nobody-explains.html)（良辰美） — 增长案例库Maxed 归档数据与实验变现与定价 The Quant Research Pipeline Nobody Explains.  
-  归档：`articles/5054-没人讲清楚的量化研究流水线-ains.md` · 原文：https://liangchenmei.com/growth/maxed/the-quant-research-pipeline-nobody-explains/
+  归档：`articles/5065-没人讲清楚的量化研究流水线-ains.md` · 原文：https://liangchenmei.com/growth/maxed/the-quant-research-pipeline-nobody-explains/
 - 2026-12-30 · [真正的「无限」药丸](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-real-limitless-pill.html)（良辰美） — 增长案例库Maxed 归档综合 the REAL limitless pill 中文译文 · 1k 字  
-  归档：`articles/5055-真正的-无限-药丸-pill.md` · 原文：https://liangchenmei.com/growth/maxed/the-real-limitless-pill/
+  归档：`articles/5066-真正的-无限-药丸-pill.md` · 原文：https://liangchenmei.com/growth/maxed/the-real-limitless-pill/
 - 2026-12-30 · [房间在任何人开口前就开始撒谎了](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-room-starts-lying-before-anyone-says-a-word.html)（良辰美） — 增长案例库Maxed 归档综合 The Room Starts Lying Before Anyone Says a Word  
-  归档：`articles/5057-房间在任何人开口前就开始撒谎了-word.md` · 原文：https://liangchenmei.com/growth/maxed/the-room-starts-lying-before-anyone-says-a-word/
+  归档：`articles/5068-房间在任何人开口前就开始撒谎了-word.md` · 原文：https://liangchenmei.com/growth/maxed/the-room-starts-lying-before-anyone-says-a-word/
 - 2026-12-30 · [俄罗斯人自 80 年代就有「无限」药丸（无法申请专利）](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-russians-have-had-limitless-pills-since-the-80s-can-t-patent-them.html)（良辰美） — 增长案例库Maxed 归档综合 the russians have had limitless pills since the 80s (can't patent them)  
-  归档：`articles/5058-俄罗斯人自-80-年代就有-无限-药丸-无法申请专利-them.md` · 原文：https://liangchenmei.com/growth/maxed/the-russians-have-had-limitless-pills-since-the-80s-can-t-patent-them/
+  归档：`articles/5069-俄罗斯人自-80-年代就有-无限-药丸-无法申请专利-them.md` · 原文：https://liangchenmei.com/growth/maxed/the-russians-have-had-limitless-pills-since-the-80s-can-t-patent-them/
 - 2026-12-30 · [华尔街愿花 50 万美元让人读的六篇论文](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-six-papers-wall-street-pays-500-000-to-have-read.html)（良辰美） — 增长案例库Maxed 归档综合 The Six Papers Wall Street Pays $500,000 To Have Read  
-  归档：`articles/5061-华尔街愿花-50-万美元让人读的六篇论文-read.md` · 原文：https://liangchenmei.com/growth/maxed/the-six-papers-wall-street-pays-500-000-to-have-read/
+  归档：`articles/5072-华尔街愿花-50-万美元让人读的六篇论文-read.md` · 原文：https://liangchenmei.com/growth/maxed/the-six-papers-wall-street-pays-500-000-to-have-read/
 - 2026-12-30 · [悄然让无团队者月入六位数的技能](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-skill-quietly-printing-six-figure-months-for-people-with-no-team.html)（良辰美） — 增长案例库Maxed 归档独立开发变现与定价 The Skill Quietly Printing Six-Figure Months For People With No Team  
-  归档：`articles/5063-悄然让无团队者月入六位数的技能-team.md` · 原文：https://liangchenmei.com/growth/maxed/the-skill-quietly-printing-six-figure-months-for-people-with-no-team/
+  归档：`articles/5074-悄然让无团队者月入六位数的技能-team.md` · 原文：https://liangchenmei.com/growth/maxed/the-skill-quietly-printing-six-figure-months-for-people-with-no-team/
 - 2026-12-30 · [服务 87 个客户 4 年后，AI 咨询的真相](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-truth-about-ai-consulting-after-87-clients-and-4-years.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 The Truth About AI Consulting (After 87 Clients and 4 Years)  
-  归档：`articles/5068-服务-87-个客户-4-年后-AI-咨询的真相-ears.md` · 原文：https://liangchenmei.com/growth/maxed/the-truth-about-ai-consulting-after-87-clients-and-4-years/
+  归档：`articles/5079-服务-87-个客户-4-年后-AI-咨询的真相-ears.md` · 原文：https://liangchenmei.com/growth/maxed/the-truth-about-ai-consulting-after-87-clients-and-4-years/
 - 2026-12-30 · [拯救我大脑和未来的写作习惯](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-writing-habit-that-saved-my-brain-and-my-future.html)（良辰美） — 增长案例库Maxed 归档内容营销综合 The writing habit that saved my brain (and my future)  
-  归档：`articles/5072-拯救我大脑和未来的写作习惯-ture.md` · 原文：https://liangchenmei.com/growth/maxed/the-writing-habit-that-saved-my-brain-and-my-future/
+  归档：`articles/5083-拯救我大脑和未来的写作习惯-ture.md` · 原文：https://liangchenmei.com/growth/maxed/the-writing-habit-that-saved-my-brain-and-my-future/
 - 2026-12-30 · [只有 4 件事能倍增你的财富，每个富人都至少用其中之一](https://kingdom7594.github.io/overseas-site-kb/article/s23-there-are-only-4-things-that-multiply-your-money-every-rich-person-is-using-at-least-one.html)（良辰美） — 增长案例库Maxed 归档变现与定价综合 There Are Only 4 Things That Multiply Your Money. Every Rich Person Is Using at Least One  
-  归档：`articles/5074-只有-4-件事能倍增你的财富-每个富人都至少用其中之一--one.md` · 原文：https://liangchenmei.com/growth/maxed/there-are-only-4-things-that-multiply-your-money-every-rich-person-is-using-at-least-one/
+  归档：`articles/5085-只有-4-件事能倍增你的财富-每个富人都至少用其中之一--one.md` · 原文：https://liangchenmei.com/growth/maxed/there-are-only-4-things-that-multiply-your-money-every-rich-person-is-using-at-least-one/
 - 2026-12-30 · [这样你就再也不会被 YouTube 取消变现了](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-is-how-to-never-get-demonetized-by-youtube-again.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 This is how to NEVER get demonetized by YouTube again  
-  归档：`articles/5079-这样你就再也不会被-YouTube-取消变现了-gain.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-to-never-get-demonetized-by-youtube-again/
+  归档：`articles/5090-这样你就再也不会被-YouTube-取消变现了-gain.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-to-never-get-demonetized-by-youtube-again/
 - 2026-12-30 · [不会销售也能把应用做到月入 1 万美元的方法](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-is-how-you-scale-your-app-to-10k-month-without-knowing-how-to-sell.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变变现与定价 This is how you scale your app to $10k/month without knowing how to sell  
-  归档：`articles/5080-不会销售也能把应用做到月入-1-万美元的方法-sell.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-you-scale-your-app-to-10k-month-without-knowing-how-to-sell/
+  归档：`articles/5091-不会销售也能把应用做到月入-1-万美元的方法-sell.md` · 原文：https://liangchenmei.com/growth/maxed/this-is-how-you-scale-your-app-to-10k-month-without-knowing-how-to-sell/
 - 2026-12-30 · [两个渔夫的故事能治好你的严重拖延症](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-story-about-2-fishermen-will-eliminate-your-crippling-procrastination.html)（良辰美） — 增长案例库Maxed 归档综合 This Story About 2 Fishermen Will Eliminate Your Crippling Procrastination  
-  归档：`articles/5082-两个渔夫的故事能治好你的严重拖延症-tion.md` · 原文：https://liangchenmei.com/growth/maxed/this-story-about-2-fishermen-will-eliminate-your-crippling-procrastination/
+  归档：`articles/5093-两个渔夫的故事能治好你的严重拖延症-tion.md` · 原文：https://liangchenmei.com/growth/maxed/this-story-about-2-fishermen-will-eliminate-your-crippling-procrastination/
 - 2026-12-30 · [这个每周仪式重塑你的大脑，助你达成最大目标](https://kingdom7594.github.io/overseas-site-kb/article/s23-this-weekly-ritual-rewires-your-brain-to-crush-your-biggest-goals.html)（良辰美） — 增长案例库Maxed 归档综合 This Weekly Ritual Rewires Your Brain To Crush Your Biggest Goals  
-  归档：`articles/5084-这个每周仪式重塑你的大脑-助你达成最大目标-oals.md` · 原文：https://liangchenmei.com/growth/maxed/this-weekly-ritual-rewires-your-brain-to-crush-your-biggest-goals/
+  归档：`articles/5095-这个每周仪式重塑你的大脑-助你达成最大目标-oals.md` · 原文：https://liangchenmei.com/growth/maxed/this-weekly-ritual-rewires-your-brain-to-crush-your-biggest-goals/
 - 2026-12-30 · [用量子力学交易：如何构建自主 AI 智能体](https://kingdom7594.github.io/overseas-site-kb/article/s23-trading-on-quantum-mechanics-how-to-build-an-autonomous-ai-agent.html)（良辰美） — 增长案例库Maxed 归档AI自动化变现与定价 Trading on Quantum Mechanics: How to Build an Autonomous AI Agent  
-  归档：`articles/5091-用量子力学交易-如何构建自主-AI-智能体-gent.md` · 原文：https://liangchenmei.com/growth/maxed/trading-on-quantum-mechanics-how-to-build-an-autonomous-ai-agent/
+  归档：`articles/5102-用量子力学交易-如何构建自主-AI-智能体-gent.md` · 原文：https://liangchenmei.com/growth/maxed/trading-on-quantum-mechanics-how-to-build-an-autonomous-ai-agent/
 - 2026-12-30 · [Uber 病毒式增长深度案例研究：双边推荐码驱动的指数级扩张](https://kingdom7594.github.io/overseas-site-kb/article/s23-uber.html)（良辰美） — 增长案例库产品增长与裂变 2008年12月的巴黎，大雪纷飞。 两位硅谷创业者 Garrett Camp（StumbleUpon 联合创始人）和 Travis Kalanick 在 LeWeb 科技大会期间，站在街头焦急地寻找出租车，却…  
-  归档：`articles/5095-Uber-病毒式增长深度案例研究-双边推荐码驱动的指数级扩张-uber.md` · 原文：https://liangchenmei.com/growth/cases/uber/
+  归档：`articles/5106-Uber-病毒式增长深度案例研究-双边推荐码驱动的指数级扩张-uber.md` · 原文：https://liangchenmei.com/growth/cases/uber/
 - 2026-12-30 · [我们正处于数字文艺复兴之中，请抓住机会](https://kingdom7594.github.io/overseas-site-kb/article/s23-we-are-in-the-middle-of-the-digital-renaissance-please-take-advantage-of-it.html)（良辰美） — 增长案例库Maxed 归档综合 We are in the middle of the digital renaissance, please take advantage of it  
-  归档：`articles/5099-我们正处于数字文艺复兴之中-请抓住机会-f-it.md` · 原文：https://liangchenmei.com/growth/maxed/we-are-in-the-middle-of-the-digital-renaissance-please-take-advantage-of-it/
+  归档：`articles/5110-我们正处于数字文艺复兴之中-请抓住机会-f-it.md` · 原文：https://liangchenmei.com/growth/maxed/we-are-in-the-middle-of-the-digital-renaissance-please-take-advantage-of-it/
 - 2026-12-30 · [人人都在卖「AI 赚钱课」，却漏掉一个巨大空白市场：被 AI 取代的人](https://kingdom7594.github.io/overseas-site-kb/article/s23-while-everyone-s-selling-how-to-use-ai-to-make-money-there-s-a-massive-underserved-audience.html)（良辰美） — 增长案例库变现与定价 别卖饱和的「AI 生产力课」，改卖「被 AI 取代后怎么办」转岗指南，面向极度焦虑的失业人群高客单变现  
-  归档：`articles/5105-人人都在卖-AI-赚钱课-却漏掉一个巨大空白市场-被-AI-取代的人-ence.md` · 原文：https://liangchenmei.com/growth/cases/while-everyone-s-selling-how-to-use-ai-to-make-money-there-s-a-massive-underserved-audience/
+  归档：`articles/5116-人人都在卖-AI-赚钱课-却漏掉一个巨大空白市场-被-AI-取代的人-ence.md` · 原文：https://liangchenmei.com/growth/cases/while-everyone-s-selling-how-to-use-ai-to-make-money-there-s-a-massive-underserved-audience/
 - 2026-12-30 · [为什么 2026 年 AI UGC 依然胜过雇佣真人创作者](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-ai-ugc-still-beats-hiring-real-creators-in-2026.html)（良辰美） — 增长案例库Maxed 归档产品增长与裂变AI自动化 Why AI UGC STILL Beats Hiring Real Creators in 2026  
-  归档：`articles/5106-为什么-2026-年-AI-UGC-依然胜过雇佣真人创作者-2026.md` · 原文：https://liangchenmei.com/growth/maxed/why-ai-ugc-still-beats-hiring-real-creators-in-2026/
+  归档：`articles/5117-为什么-2026-年-AI-UGC-依然胜过雇佣真人创作者-2026.md` · 原文：https://liangchenmei.com/growth/maxed/why-ai-ugc-still-beats-hiring-real-creators-in-2026/
 - 2026-12-30 · [为什么 90% 的时间判断错误仍能让你致富](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-being-wrong-90-of-the-time-still-makes-you-rich.html)（良辰美） — 增长案例库Maxed 归档综合变现与定价 Why Being Wrong 90% of the Time Still Makes You Rich  
-  归档：`articles/5109-为什么-90-的时间判断错误仍能让你致富-rich.md` · 原文：https://liangchenmei.com/growth/maxed/why-being-wrong-90-of-the-time-still-makes-you-rich/
+  归档：`articles/5120-为什么-90-的时间判断错误仍能让你致富-rich.md` · 原文：https://liangchenmei.com/growth/maxed/why-being-wrong-90-of-the-time-still-makes-you-rich/
 - 2026-12-30 · [为什么痴迷播放量正在毁掉你的无人出镜 YouTube 收入](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-obsessing-over-views-is-killing-your-faceless-youtube-revenue.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 why obsessing over views is killing your faceless youtube revenue  
-  归档：`articles/5111-为什么痴迷播放量正在毁掉你的无人出镜-YouTube-收入-enue.md` · 原文：https://liangchenmei.com/growth/maxed/why-obsessing-over-views-is-killing-your-faceless-youtube-revenue/
+  归档：`articles/5122-为什么痴迷播放量正在毁掉你的无人出镜-YouTube-收入-enue.md` · 原文：https://liangchenmei.com/growth/maxed/why-obsessing-over-views-is-killing-your-faceless-youtube-revenue/
 - 2026-12-30 · [为什么你应该抄成功公司](https://kingdom7594.github.io/overseas-site-kb/article/s23-why-you-should-copy-successful-companies.html)（良辰美） — 增长案例库Maxed 归档独立开发综合 Why you should copy successful companies  
-  归档：`articles/5115-为什么你应该抄成功公司-nies.md` · 原文：https://liangchenmei.com/growth/maxed/why-you-should-copy-successful-companies/
+  归档：`articles/5126-为什么你应该抄成功公司-nies.md` · 原文：https://liangchenmei.com/growth/maxed/why-you-should-copy-successful-companies/
 - 2026-12-30 · [本周就能上线你的第一个无人出镜账号，周末前见到销售](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-can-launch-your-first-faceless-page-this-week-and-see-sales-before-the-weekend.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长变现与定价 you can launch your first faceless page this week and see sales before the weekend.  
-  归档：`articles/5119-本周就能上线你的第一个无人出镜账号-周末前见到销售-kend.md` · 原文：https://liangchenmei.com/growth/maxed/you-can-launch-your-first-faceless-page-this-week-and-see-sales-before-the-weekend/
+  归档：`articles/5130-本周就能上线你的第一个无人出镜账号-周末前见到销售-kend.md` · 原文：https://liangchenmei.com/growth/maxed/you-can-launch-your-first-faceless-page-this-week-and-see-sales-before-the-weekend/
 - 2026-12-30 · [你只用了 ChatGPT 15% 的能力，解锁其余部分每月多赚 2000 到 4000 美元](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-re-using-only-15-of-chatgpt-unlock-the-rest-and-add-2-4k-month.html)（良辰美） — 增长案例库Maxed 归档AI搜索优化变现与定价 You're using only 15% of ChatGPT. Unlock the rest — and add $2–4k/month  
-  归档：`articles/5124-你只用了-ChatGPT-15-的能力-解锁其余部分每月多赚-2000-到-40-onth.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-using-only-15-of-chatgpt-unlock-the-rest-and-add-2-4k-month/
+  归档：`articles/5135-你只用了-ChatGPT-15-的能力-解锁其余部分每月多赚-2000-到-40-onth.md` · 原文：https://liangchenmei.com/growth/maxed/you-re-using-only-15-of-chatgpt-unlock-the-rest-and-add-2-4k-month/
 - 2026-12-30 · [头五年你看不到它，然后一年抵得上过去十年](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-won-t-see-it-for-five-years-then-one-year-outpaces-the-previous-ten-combined.html)（良辰美） — 增长案例库Maxed 归档综合 You Won't See It for Five Years. Then One Year Outpaces the Previous Ten Combined  
-  归档：`articles/5128-头五年你看不到它-然后一年抵得上过去十年-ined.md` · 原文：https://liangchenmei.com/growth/maxed/you-won-t-see-it-for-five-years-then-one-year-outpaces-the-previous-ten-combined/
+  归档：`articles/5139-头五年你看不到它-然后一年抵得上过去十年-ined.md` · 原文：https://liangchenmei.com/growth/maxed/you-won-t-see-it-for-five-years-then-one-year-outpaces-the-previous-ten-combined/
 - 2026-12-30 · [你的「无聊」工作其实是内容金矿：蓝领创作者 + AI 年入 20 万美元，完整玩法](https://kingdom7594.github.io/overseas-site-kb/article/s23-your-boring-job-is-a-content-goldmine-blue-collar-creators-ai-are-making-200k-full-playbook.html)（良辰美） — 增长案例库Maxed 归档内容营销变现与定价 Your "boring" job is a content goldmine. Blue-collar creators + AI are making $200K. Full play…  
-  归档：`articles/5129-你的-无聊-工作其实是内容金矿-蓝领创作者-AI-年入-20-万美元-完整玩法-book.md` · 原文：https://liangchenmei.com/growth/maxed/your-boring-job-is-a-content-goldmine-blue-collar-creators-ai-are-making-200k-full-playbook/
+  归档：`articles/5140-你的-无聊-工作其实是内容金矿-蓝领创作者-AI-年入-20-万美元-完整玩法-book.md` · 原文：https://liangchenmei.com/growth/maxed/your-boring-job-is-a-content-goldmine-blue-collar-creators-ai-are-making-200k-full-playbook/
 - 2026-12-30 · [YouTube 最大的频道并不总是做好视频](https://kingdom7594.github.io/overseas-site-kb/article/s23-youtube-s-biggest-channels-don-t-always-make-good-videos.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 YouTube's biggest channels don't always make good videos..?  
-  归档：`articles/5136-YouTube-最大的频道并不总是做好视频-deos.md` · 原文：https://liangchenmei.com/growth/maxed/youtube-s-biggest-channels-don-t-always-make-good-videos/
+  归档：`articles/5147-YouTube-最大的频道并不总是做好视频-deos.md` · 原文：https://liangchenmei.com/growth/maxed/youtube-s-biggest-channels-don-t-always-make-good-videos/
+- 2026-12-29 · [第 54 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,479，比 3 个月前涨了 342%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-briskledger.html)（闷声赚美金） — 帮跨境独立站卖家自动核对 Stripe 与 PayPal 多币种退款和税单的记账小工具，接上只读账单两分钟出月度损益表：2026-11 实收 $18,479（较 3 个月前 +342%），MRR $16,262，累计实收 $129,590。  
+  归档：`articles/4370-第-54-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-27358523-briskledger/
+- 2026-12-29 · [第 55 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,479，比 3 个月前涨了 154%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-cactusmood.html)（闷声赚美金） — 微距拍摄多肉和观叶植物叶片褶皱状态，判断是缺水干瘪还是闷根化水并给出浇水间隔建议的养花小助手：2026-11 实收 $7,479（较 3 个月前 +154%），MRR $6,582，累计实收 $52,590。  
+  归档：`articles/4371-第-55-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-27358523-cactusmood/
+- 2026-12-29 · [第 53 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,779，比 3 个月前涨了 285%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-subquill.html)（闷声赚美金） — 把长播客和访谈录音一键拆成双语字幕切片与邮件摘要的创作者工具，按导出分钟数卖充值包：2026-11 实收 $14,779（较 3 个月前 +285%），MRR $13,006，累计实收 $103,690。  
+  归档：`articles/4372-第-53-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-27358523-subquill/
 - 2026-12-29 · [第 56 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,947，比 3 个月前涨了 176%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-baguettetimer.html)（闷声赚美金） — 根据厨房实时室温、湿度和面粉灰分比例倒推酸种欧包每次折叠与冷发酵出炉闹钟的家庭烘焙计算器：2026-11 实收 $8,947（较 3 个月前 +176%），MRR $7,873，累计实收 $62,770。  
-  归档：`articles/4365-第-56-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-3ae64d67-baguettetimer/
+  归档：`articles/4373-第-56-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-3ae64d67-baguettetimer/
 - 2026-12-29 · [第 57 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,547，比 3 个月前涨了 227%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-lawngrid.html)（闷声赚美金） — 上传自家后院卫星截图就能自动规划美式草坪棋盘格与斜纹割草机推车转向路线的庭院排版小站：2026-11 实收 $24,547（较 3 个月前 +227%），MRR $21,601，累计实收 $171,970。  
-  归档：`articles/4366-第-57-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-3ae64d67-lawngrid/
+  归档：`articles/4374-第-57-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-3ae64d67-lawngrid/
 - 2026-12-29 · [第 55 期，一人公司做的 SockPair，2026 年 11 月实收 $6,847，比 3 个月前涨了 241%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-sockpair.html)（闷声赚美金） — 对着洗衣篮里刚烘干的一堆黑灰色袜子拍张照，靠罗口织纹细微色差自动连线配对成双的手机相机工具：2026-11 实收 $6,847（较 3 个月前 +241%），MRR $6,025，累计实收 $48,070。  
-  归档：`articles/4367-第-55-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-3ae64d67-sockpair/
+  归档：`articles/4375-第-55-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-3ae64d67-sockpair/
 - 2026-12-28 · [第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%](https://kingdom7594.github.io/overseas-site-kb/article/s9-apiframe.ai.html)（闷声赚美金） — 用一个 API 调用多种 AI 模型生成图片、视频和音乐的服务 Apiframe；2026-11 实收 3.92 万美元、较 3 个月前 +23%，MRR 2.76 万美元、626 个活跃订阅。  
-  归档：`articles/4353-第-51-期-Apiframe-2026-年-11-月真实收款-3-9-万美元--e.ai.md` · 原文：https://mszmj.com/s/apiframe.ai/
+  归档：`articles/4355-第-51-期-Apiframe-2026-年-11-月真实收款-3-9-万美元--e.ai.md` · 原文：https://mszmj.com/s/apiframe.ai/
+- 2026-12-28 · [第 52 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,679，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-clausemint.html)（闷声赚美金） — 专门给欧美自由职业者和外包工作室审合同赔付条款的小网站，上传 PDF 标出甲方埋的延迟结款陷阱，单次收费 29 美元：2026-11 实收 $22,679（较 3 个月前 +194%），MRR $19,958，累计实收 $158,990。  
+  归档：`articles/4356-第-52-期-2-到-5-人做的-ClauseMint-2026-年-11-月实-mint.md` · 原文：https://mszmj.com/s/b-27358523-clausemint/
+- 2026-12-28 · [第 50 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,879，比 3 个月前涨了 215%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-docketping.html)（闷声赚美金） — 盯着美国各州法院和商标局公开排期变动并给律师发短信提醒的监控服务，按绑定的案号数量按月扣费：2026-11 实收 $7,879（较 3 个月前 +215%），MRR $6,934，累计实收 $55,390。  
+  归档：`articles/4357-第-50-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-27358523-docketping/
+- 2026-12-28 · [第 51 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,679，比 3 个月前涨了 418%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-reeldraft.html)（闷声赚美金） — 给电商品牌批量生成真人感开箱口播分镜和提词脚本的网页工具，不投广告靠 TikTok 卖家社群口碑传播：2026-11 实收 $9,679（较 3 个月前 +418%），MRR $8,518，累计实收 $67,990。  
+  归档：`articles/4358-第-51-期-一人公司做的-ReelDraft-2026-年-11-月实收-9--raft.md` · 原文：https://mszmj.com/s/b-27358523-reeldraft/
 - 2026-12-28 · [第 54 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,347，比 3 个月前涨了 182%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-meetinggong.html)（闷声赚美金） — 挂在远程视频会议角落按参会人数与平均时薪实时跳表计费，会议预算超支自动敲响铜锣音效提醒收尾的团队插件：2026-11 实收 $21,347（较 3 个月前 +182%），MRR $18,785，累计实收 $149,570。  
-  归档：`articles/4354-第-54-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-3ae64d67-meetinggong/
+  归档：`articles/4359-第-54-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-3ae64d67-meetinggong/
 - 2026-12-28 · [第 52 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,147，比 3 个月前涨了 163%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-porchchime.html)（闷声赚美金） — 贴在入户门框上的防水二维码门牌，外卖和快递员扫码即可看到住户实时切换的婴儿熟睡勿按门铃等多语种提示：2026-11 实收 $12,147（较 3 个月前 +163%），MRR $10,689，累计实收 $85,170。  
-  归档：`articles/4355-第-52-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-3ae64d67-porchchime/
+  归档：`articles/4360-第-52-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-3ae64d67-porchchime/
 - 2026-12-28 · [第 53 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,947，比 3 个月前涨了 208%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-receiptorigami.html)（闷声赚美金） — 帮市集手作木工和陶艺摊主用普通便携热敏打印机打出带复古插画边框与器物保养指南小票的蓝牙排版工具：2026-11 实收 $15,947（较 3 个月前 +208%），MRR $14,033，累计实收 $111,770。  
-  归档：`articles/4356-第-53-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-3ae64d67-receiptorigami/
+  归档：`articles/4361-第-53-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-3ae64d67-receiptorigami/
 - 2026-12-28 · [第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%](https://kingdom7594.github.io/overseas-site-kb/article/s9-peptiq.io.html)（闷声赚美金） — 肽类知识、用药方案与健康指标管理应用 PeptIQ；2026-11 实收 2.21 万美元、较 3 个月前 +4%，MRR 1.59 万美元、1,678 个活跃订阅，累计实收 16.98 万美元。  
-  归档：`articles/4357-第-52-期-一个人做的-PeptIQ-2026-年-11-月真实收款-2-2--q.io.md` · 原文：https://mszmj.com/s/peptiq.io/
+  归档：`articles/4362-第-52-期-一个人做的-PeptIQ-2026-年-11-月真实收款-2-2--q.io.md` · 原文：https://mszmj.com/s/peptiq.io/
 - 2026-12-28 · [第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%](https://kingdom7594.github.io/overseas-site-kb/article/s9-posteverywhere.ai.html)（闷声赚美金） — 让 AI 智能体通过命令行、MCP 或接口自动定时发布和管理社交媒体的工具 PostEverywhere；2026-11 实收 1.33 万美元、较 3 个月前 +56%，MRR 1.32 万美元、655 个活跃订阅，累计实收 8.74 万美元。  
-  归档：`articles/4358-第-53-期-PostEverywhere-2026-年-11-月真实收款-1--e.ai.md` · 原文：https://mszmj.com/s/posteverywhere.ai/
+  归档：`articles/4363-第-53-期-PostEverywhere-2026-年-11-月真实收款-1--e.ai.md` · 原文：https://mszmj.com/s/posteverywhere.ai/
+- 2026-12-27 · [第 48 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,879，比 3 个月前涨了 264%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-kettletone.html)（闷声赚美金） — 用电脑麦克风识别烧水壶沸腾前的高频声波，到 85 度泡绿茶或 93 度手冲咖啡时自动弹窗提醒的桌面状态栏工具，单价 14 美元买断：2026-11 实收 $14,879（较 3 个月前 +264%），MRR $13,094，累计实收 $104,390。  
+  归档：`articles/4341-第-48-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-27358523-kettletone/
+- 2026-12-27 · [第 49 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,479，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,479（较 3 个月前 +168%），MRR $5,702，累计实收 $45,590。  
+  归档：`articles/4342-第-49-期-一人公司做的-MenuVox-2026-年-11-月实收-6-47-uvox.md` · 原文：https://mszmj.com/s/b-27358523-menuvox/
 - 2026-12-27 · [第 50 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,447，比 3 个月前涨了 342%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-briskledger.html)（闷声赚美金） — 帮跨境独立站卖家自动核对 Stripe 与 PayPal 多币种退款和税单的记账小工具，接上只读账单两分钟出月度损益表：2026-11 实收 $18,447（较 3 个月前 +342%），MRR $16,233，累计实收 $129,270。  
-  归档：`articles/4341-第-50-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-3ae64d67-briskledger/
+  归档：`articles/4343-第-50-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-3ae64d67-briskledger/
 - 2026-12-27 · [第 51 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,447，比 3 个月前涨了 154%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-cactusmood.html)（闷声赚美金） — 微距拍摄多肉和观叶植物叶片褶皱状态，判断是缺水干瘪还是闷根化水并给出浇水间隔建议的养花小助手：2026-11 实收 $7,447（较 3 个月前 +154%），MRR $6,553，累计实收 $52,270。  
-  归档：`articles/4342-第-51-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-3ae64d67-cactusmood/
+  归档：`articles/4344-第-51-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-3ae64d67-cactusmood/
 - 2026-12-27 · [第 49 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,747，比 3 个月前涨了 285%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-subquill.html)（闷声赚美金） — 把长播客和访谈录音一键拆成双语字幕切片与邮件摘要的创作者工具，按导出分钟数卖充值包：2026-11 实收 $14,747（较 3 个月前 +285%），MRR $12,977，累计实收 $103,370。  
-  归档：`articles/4343-第-49-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-3ae64d67-subquill/
+  归档：`articles/4345-第-49-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-3ae64d67-subquill/
 - 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；2026-11 实收 2.67 万美元（较 3 个月前 -3%），MRR 2.48 万美元、1,149 个活跃订阅，累计实收 37.47 万美元。  
-  归档：`articles/4344-DataFast-43-万粉丝独立开发者转做收入归因统计工具-熬过-4-个月冷启-a.st.md` · 原文：https://mszmj.com/s/datafa.st/
+  归档：`articles/4346-DataFast-43-万粉丝独立开发者转做收入归因统计工具-熬过-4-个月冷启-a.st.md` · 原文：https://mszmj.com/s/datafa.st/
 - 2026-12-27 · [第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%](https://kingdom7594.github.io/overseas-site-kb/article/s9-decorai.io.html)（闷声赚美金） — AI 房间/外立面/花园重设计工具 DecorAI：上传照片几秒出效果图；2026-11 实收 3,176 美元、较 3 个月前 +171%，MRR 3,045 美元、127 个活跃订阅。  
-  归档：`articles/4345-第-48-期-DecorAI-2026-年-11-月真实收款-3-176-美元--i.io.md` · 原文：https://mszmj.com/s/decorai.io/
+  归档：`articles/4347-第-48-期-DecorAI-2026-年-11-月真实收款-3-176-美元--i.io.md` · 原文：https://mszmj.com/s/decorai.io/
 - 2026-12-27 · [第 49 期，一个人做的 Harmar AI，2026 年 11 月真实收款 3,145 美元，比 3 个月前涨了 92%](https://kingdom7594.github.io/overseas-site-kb/article/s9-harmar.ai.html)（闷声赚美金） — AI 视频字幕工具 Harmar AI：上传视频约一分钟生成 55+ 语言字幕，句中换语言也能识别；2026-11 实收 3,145 美元、较 3 个月前 +92%，MRR 3,173 美元、240 个活跃订阅。  
-  归档：`articles/4346-第-49-期-一个人做的-Harmar-AI-2026-年-11-月真实收款-3-r.ai.md` · 原文：https://mszmj.com/s/harmar.ai/
+  归档：`articles/4348-第-49-期-一个人做的-Harmar-AI-2026-年-11-月真实收款-3-r.ai.md` · 原文：https://mszmj.com/s/harmar.ai/
 - 2026-12-27 · [第 50 期，一个人做的 StageBuilder Pro，2026 年 11 月真实收款 2,348 美元，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-stagebuilderpro.com.html)（闷声赚美金） — 二维/三维舞台布局与技术服务文档工具 StageBuilder Pro；2026-11 实收 2,348 美元、较 3 个月前 +194%，MRR 1,908 美元、199 个活跃订阅。  
-  归档：`articles/4347-第-50-期-一个人做的-StageBuilder-Pro-2026-年-11--.com.md` · 原文：https://mszmj.com/s/stagebuilderpro.com/
+  归档：`articles/4349-第-50-期-一个人做的-StageBuilder-Pro-2026-年-11--.com.md` · 原文：https://mszmj.com/s/stagebuilderpro.com/
 - 2026-12-26 · [第 48 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,647，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-clausemint.html)（闷声赚美金） — 专门给欧美自由职业者和外包工作室审合同赔付条款的小网站，上传 PDF 标出甲方埋的延迟结款陷阱，单次收费 29 美元：2026-11 实收 $22,647（较 3 个月前 +194%），MRR $19,929，累计实收 $158,670。  
   归档：`articles/4331-第-48-期-2-到-5-人做的-ClauseMint-2026-年-11-月实-mint.md` · 原文：https://mszmj.com/s/b-3ae64d67-clausemint/
 - 2026-12-26 · [第 47 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,647，比 3 个月前涨了 418%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-reeldraft.html)（闷声赚美金） — 给电商品牌批量生成真人感开箱口播分镜和提词脚本的网页工具，不投广告靠 TikTok 卖家社群口碑传播：2026-11 实收 $9,647（较 3 个月前 +418%），MRR $8,489，累计实收 $67,670。  
@@ -8979,34 +9015,36 @@
 - 2016-03-27 · [很忙。。。](https://kingdom7594.github.io/overseas-site-kb/article/s23-2016-03-27__published-403280863-01__untitled.html)（良辰美） — 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2016-03-27T23:00:40+08:00  
   归档：`articles/011-很忙-tled.md` · 原文：https://liangchenmei.com/weofficial/articles/published/2016/03/2016-03-27__published-403280863-01__untitled
 
-## 工具·心态·公告（681 篇）
+## 工具·心态·公告（682 篇）
 
+- 2026-12-31 · [清华大佬开源 AI 剪辑神器，超流畅！](https://kingdom7594.github.io/overseas-site-kb/article/s13-983.html.html)（独元殇） — 独元殇分享清华毕业生 riverisbuilding 开源的 AI 剪辑框架 openfilm：GitHub 近 1.3 万 Star、完全开源免费，可让 AI Agent 实时剪辑口播/绘本/讲解/小广告/音乐 MV 并加字幕，支持去口误、去黑边与 4K，适合先让 AI 粗剪再人工精修。  
+  归档：`articles/5158-清华大佬开源-AI-剪辑神器-超流畅-html.md` · 原文：https://www.ccgxk.com/983.html
 - 2026-12-30 · [教会我现实如何运作的 7 句圣经经文](https://kingdom7594.github.io/overseas-site-kb/article/s23-7-bible-verses-that-taught-me-how-reality-actually-works.html)（良辰美） — 增长案例库Maxed 归档综合 7 Bible Verses That Taught Me How Reality Actually Works  
-  归档：`articles/4423-教会我现实如何运作的-7-句圣经经文-orks.md` · 原文：https://liangchenmei.com/growth/maxed/7-bible-verses-that-taught-me-how-reality-actually-works/
+  归档：`articles/4434-教会我现实如何运作的-7-句圣经经文-orks.md` · 原文：https://liangchenmei.com/growth/maxed/7-bible-verses-that-taught-me-how-reality-actually-works/
 - 2026-12-30 · [99% 的心态类 X 内容都是垃圾，只有这 5 件事重要](https://kingdom7594.github.io/overseas-site-kb/article/s23-99-of-mindset-x-is-slop-only-these-5-things-matter.html)（良辰美） — 增长案例库Maxed 归档综合社媒与有机增长 99% of mindset 𝕏 is SLOP, only these 5 things matter  
-  归档：`articles/4431-99-的心态类-X-内容都是垃圾-只有这-5-件事重要-tter.md` · 原文：https://liangchenmei.com/growth/maxed/99-of-mindset-x-is-slop-only-these-5-things-matter/
+  归档：`articles/4442-99-的心态类-X-内容都是垃圾-只有这-5-件事重要-tter.md` · 原文：https://liangchenmei.com/growth/maxed/99-of-mindset-x-is-slop-only-these-5-things-matter/
 - 2026-12-30 · [给我 20 分钟，让你不再被人操控](https://kingdom7594.github.io/overseas-site-kb/article/s23-give-me-20-minutes-and-i-ll-make-you-impossible-to-manipulate.html)（良辰美） — 增长案例库Maxed 归档综合 Give me 20 minutes and I'll make you impossible to manipulate  
-  归档：`articles/4547-给我-20-分钟-让你不再被人操控-late.md` · 原文：https://liangchenmei.com/growth/maxed/give-me-20-minutes-and-i-ll-make-you-impossible-to-manipulate/
+  归档：`articles/4558-给我-20-分钟-让你不再被人操控-late.md` · 原文：https://liangchenmei.com/growth/maxed/give-me-20-minutes-and-i-ll-make-you-impossible-to-manipulate/
 - 2026-12-30 · [如何找回你的注意力](https://kingdom7594.github.io/overseas-site-kb/article/s23-how-to-get-your-attention-back.html)（良辰美） — 增长案例库Maxed 归档综合 How to get your attention back  
-  归档：`articles/4742-如何找回你的注意力-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-attention-back/
+  归档：`articles/4753-如何找回你的注意力-back.md` · 原文：https://liangchenmei.com/growth/maxed/how-to-get-your-attention-back/
 - 2026-12-30 · [RealtyNinja 增长案例深度拆解：10%折扣双向推荐如何驱动垂直SaaS增长](https://kingdom7594.github.io/overseas-site-kb/article/s23-realtyninja.html)（良辰美） · 公告/推广 — 增长案例库产品增长与裂变 在竞争激烈的SaaS市场中，获客成本（CAC）持续攀升已成为普遍挑战。  
-  归档：`articles/4956-RealtyNinja-增长案例深度拆解-10-折扣双向推荐如何驱动垂直SaaS-inja.md` · 原文：https://liangchenmei.com/growth/cases/realtyninja/
+  归档：`articles/4967-RealtyNinja-增长案例深度拆解-10-折扣双向推荐如何驱动垂直SaaS-inja.md` · 原文：https://liangchenmei.com/growth/cases/realtyninja/
 - 2026-12-30 · [睡眠正在各方面把你变成「亚人类」（如何改善）](https://kingdom7594.github.io/overseas-site-kb/article/s23-sleep-is-making-you-a-subhuman-in-every-regard-how-to-fix-it.html)（良辰美） — 增长案例库Maxed 归档综合 sleep is making you a subhuman in every regard (how to fix it)  
-  归档：`articles/4966-睡眠正在各方面把你变成-亚人类-如何改善-x-it.md` · 原文：https://liangchenmei.com/growth/maxed/sleep-is-making-you-a-subhuman-in-every-regard-how-to-fix-it/
+  归档：`articles/4977-睡眠正在各方面把你变成-亚人类-如何改善-x-it.md` · 原文：https://liangchenmei.com/growth/maxed/sleep-is-making-you-a-subhuman-in-every-regard-how-to-fix-it/
 - 2026-12-30 · [永久清除脑雾的 10 分钟方案](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-10-minute-protocol-that-clears-mental-fog-forever.html)（良辰美） — 增长案例库Maxed 归档综合 The 10-Minute Protocol That Clears Mental Fog Forever  
-  归档：`articles/4987-永久清除脑雾的-10-分钟方案-ever.md` · 原文：https://liangchenmei.com/growth/maxed/the-10-minute-protocol-that-clears-mental-fog-forever/
+  归档：`articles/4998-永久清除脑雾的-10-分钟方案-ever.md` · 原文：https://liangchenmei.com/growth/maxed/the-10-minute-protocol-that-clears-mental-fog-forever/
 - 2026-12-30 · [我们使用的 5 种 AI UGC 格式及各自适用场景](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-5-ai-ugc-formats-we-run-and-when-to-use-each.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长付费投放 The 5 AI UGC Formats We Run and When to Use Each  
-  归档：`articles/4999-我们使用的-5-种-AI-UGC-格式及各自适用场景-each.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-ai-ugc-formats-we-run-and-when-to-use-each/
+  归档：`articles/5010-我们使用的-5-种-AI-UGC-格式及各自适用场景-each.md` · 原文：https://liangchenmei.com/growth/maxed/the-5-ai-ugc-formats-we-run-and-when-to-use-each/
 - 2026-12-30 · [正在摧毁成功人士心智的原型模式](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-archetype-destroying-successful-minds.html)（良辰美） — 增长案例库Maxed 归档综合 The archetype destroying successful minds  
-  归档：`articles/5011-正在摧毁成功人士心智的原型模式-inds.md` · 原文：https://liangchenmei.com/growth/maxed/the-archetype-destroying-successful-minds/
+  归档：`articles/5022-正在摧毁成功人士心智的原型模式-inds.md` · 原文：https://liangchenmei.com/growth/maxed/the-archetype-destroying-successful-minds/
 - 2026-12-30 · [未来 10 年最值得学习的技能](https://kingdom7594.github.io/overseas-site-kb/article/s23-the-most-important-skill-to-learn-in-the-next-10-years.html)（良辰美） — 增长案例库Maxed 归档综合 The most important skill to learn in the next 10 years  
-  归档：`articles/5041-未来-10-年最值得学习的技能-ears.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-important-skill-to-learn-in-the-next-10-years/
+  归档：`articles/5052-未来-10-年最值得学习的技能-ears.md` · 原文：https://liangchenmei.com/growth/maxed/the-most-important-skill-to-learn-in-the-next-10-years/
 - 2026-12-30 · [vesugen：血管健康与晨勃——为不对称上行空间深度优化](https://kingdom7594.github.io/overseas-site-kb/article/s23-vesugen-vascular-health-morning-wood-optimize-deeply-for-asymmetrical-upside.html)（良辰美） — 增长案例库Maxed 归档综合 vesugen: vascular health & morning wood - optimize deeply for asymmetrical upside  
-  归档：`articles/5096-vesugen-血管健康与晨勃-为不对称上行空间深度优化-side.md` · 原文：https://liangchenmei.com/growth/maxed/vesugen-vascular-health-morning-wood-optimize-deeply-for-asymmetrical-upside/
+  归档：`articles/5107-vesugen-血管健康与晨勃-为不对称上行空间深度优化-side.md` · 原文：https://liangchenmei.com/growth/maxed/vesugen-vascular-health-morning-wood-optimize-deeply-for-asymmetrical-upside/
 - 2026-12-30 · [你学的算术被称作数学，但真正的数学是一种超能力](https://kingdom7594.github.io/overseas-site-kb/article/s23-you-were-taught-arithmetic-and-told-it-was-math-the-real-thing-is-a-superpower.html)（良辰美） — 增长案例库Maxed 归档综合 You Were Taught Arithmetic and Told It Was Math. The Real Thing Is a Superpower.  
-  归档：`articles/5126-你学的算术被称作数学-但真正的数学是一种超能力-ower.md` · 原文：https://liangchenmei.com/growth/maxed/you-were-taught-arithmetic-and-told-it-was-math-the-real-thing-is-a-superpower/
+  归档：`articles/5137-你学的算术被称作数学-但真正的数学是一种超能力-ower.md` · 原文：https://liangchenmei.com/growth/maxed/you-were-taught-arithmetic-and-told-it-was-math-the-real-thing-is-a-superpower/
 - 2026-12-28 · [Minecraft玩家看过来！超流畅rust重写版来了！](https://kingdom7594.github.io/overseas-site-kb/article/s13-981.html.html)（独元殇） — 作者分享用 Rust + AI 重写 Minecraft 的开源项目 horizon：兼容原版存档与服务器，启动速度提升 3.5 倍、内存占用更低，并自带模组生态与 Vulkan 渲染。  
-  归档：`articles/4361-Minecraft玩家看过来-超流畅rust重写版来了-html.md` · 原文：https://www.ccgxk.com/981.html
+  归档：`articles/4366-Minecraft玩家看过来-超流畅rust重写版来了-html.md` · 原文：https://www.ccgxk.com/981.html
 - 2026-12-23 · [分享个向 AI 精准描述需求的超强批注截屏神器！](https://kingdom7594.github.io/overseas-site-kb/article/s13-975.html.html)（独元殇） — 你需要一个优秀的批注工具。 真的，我一直到 2026 年的最后 10 天才使用上这个工具。  
   归档：`articles/4316-分享个向-AI-精准描述需求的超强批注截屏神器-html.md` · 原文：https://www.ccgxk.com/975.html
 - 2026-12-23 · [出海站长社群讨论精华（下）：选题、变现与 SEO 误区](https://kingdom7594.github.io/overseas-site-kb/article/s7-seo-community-takeaways-2026-12-part2.html)（浅滩小虾米博客） · 公告/推广 — 这是一个出海独立开发者和 SEO 站长社群 12 月讨论精华的下篇，覆盖 12 月 9 日到 22 日。  

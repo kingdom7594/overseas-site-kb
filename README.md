@@ -1,6 +1,6 @@
 # 网站出海知识库
 
-全库共 5142 篇（文章发布日期 2015-12-06 ~ 2026-12-31；数据最近更新 2026-12-31 08:24，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
+全库共 5161 篇（文章发布日期 2015-12-06 ~ 2027-01-01；数据最近更新 2027-01-01 08:30，Asia/Shanghai），按 11 个主题重新整理，每篇包含摘要、要点、文字全文与原文链接：
 
 - 「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记）
 - 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列）
@@ -10,11 +10,11 @@
 - 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘）
 - 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版）
 - 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等）
-- 「闷声赚美金」（mszmj.com，51 篇：海外小产品真实收款数据库与每日案例拆解）
+- 「闷声赚美金」（mszmj.com，68 篇：海外小产品真实收款数据库与每日案例拆解）
 - 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记）
 - 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文）
 - 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解）
-- 「独元殇 Web 出海」（ccgxk.com，13 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记）
+- 「独元殇 Web 出海」（ccgxk.com，14 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记）
 - 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告）
 - 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究）
 - 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析）
@@ -22,7 +22,7 @@
 - 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS）
 - 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析）
 - 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践）
-- 「哥飞·养网站防老」（公众号合集，254 篇：SEO、建站、找词、案例与出海复盘）
+- 「哥飞·养网站防老」（公众号合集，255 篇：SEO、建站、找词、案例与出海复盘）
 - 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇）
 - 「良辰美知识库」（liangchenmei.com，4064 篇：独立开发出海公众号归档、原创深文与增长案例）
 - 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操）
