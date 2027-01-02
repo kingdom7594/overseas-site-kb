@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>更新日志 · 网站出海知识库</title>
 <meta name="description" content="知识库每日更新与质检日志">
-<link rel="stylesheet" href="style.css?v=202701021833">
+<link rel="stylesheet" href="style.css?v=202701021956">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -85,6 +85,15 @@
 <li>归档仓库：<code>c20b206</code>（含主体修复 <code>a84cdc1</code>、s23 标签 <code>59c5b5a</code>、报告与修复记录 <code>f16e8b1</code>/<code>c20b206</code>；本状态提交随后推送），已包含 <code>reports/2027-01-02.md</code>、<code>data/</code>、<code>kb/</code>、<code>curated/</code> 未改动、<code>skill/</code>。</li>
 <li>公开站点：<code>c9fb9e91</code>（site: 下架并清除 s9 自动快照与虚假案例（BUS-384 第 1 轮））；<code>updates.html</code> 已更新为「新增 2 / 更新 1 / 下架 34」，索引/搜索/主题页/案例库已移除 51 篇 s9 快照与 17 个虚假案例，文章页保留 noindex 与「来源数据未核实 / 疑似自动生成」提示；随后会同步一次本发布状态。</li>
 <li>skill：<code>site-overseas-kb</code> 已重新导入（revision 36，updated_at 2027-01-02T01:26:55Z），描述更新为 5129 篇（不含已下架归档）。</li>
+</ul>
+<h2>P1 行动层上线（手动补充）</h2>
+<ul>
+<li>新增 <code>build_p1.py</code> + <code>gen_p1.py</code>，接入重建流程与 <code>validate.py</code>；基于最新 5180 篇、154 个案例生成。</li>
+<li><strong>行动库 <code>playbooks.html</code></strong>：15 个证据驱动 Playbook（78 个步骤，绑定来源文章与匹配案例）+ 12 棵诊断树；门槛为来源≥2、步骤≥2 且有≥1案例或≥3篇来源；当前 0 个 gap。</li>
+<li><strong>Benchmark <code>benchmarks.html</code></strong>：月收入（53 样本）、MRR（56 样本）、月访问（5 样本）分位数；按类型/团队/变现分组仅展示 n≥5，共 18 个分组。</li>
+<li><strong>模板资产 <code>assets.html</code></strong>：4 个可下载资产（新站上线检查清单、定价与收款风险清单、Product Hunt 发布倒计时清单、外链拓展名单 CSV），由通过门槛步骤汇编并附来源文章。</li>
+<li><strong>时效雷达 <code>radar.html</code></strong>：扫描收款政策、平台规则、定价、AI 搜索、工具可用性信号；展示 175 条，并对精选层 SOP 标注最新来源日期（Product Hunt SOP 超过 180 天标需复核）。</li>
+<li>系列/作者页与 MCP 对外服务尚未包含在本批。</li>
 </ul></div></details><details class="raw"><summary>查看当日质检报告（BLOCK）</summary><div class="md"><h1>知识库质检报告 2027-01-02</h1>
 <p>结论：BLOCK</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>03d930e</code>「docs: 补充 2027-01-02 发布状态」；当日数据 commit <code>f30c272</code>「daily: 知识库更新 2027-01-02」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更：新增 19 篇（17 篇 s9 <code>b-9167358c-*</code> 短快照、s13-984、s23 安全清单）、更新 1 篇（s8 best-competitor-analysis-tools-2026，正文新增 AnyRival 推广链接并重译）、下架 17 篇（s9 旧快照 <code>b-27358523-*</code>）、失败 26 篇（s26 25 条 <code>no_js_content</code> + s19 503）、工具库无变化；案例库 171 个（17 个 s9 案例换 ID 重抽，总数持平）；精选层无改动。<strong>本次复核实锤：17 篇 s9 新增“收款快照”来自动态生成页面，同一产品/任意 slug 均返回不同金额与期号，且与知识库内既有真实 s9 长文期号冲突；已被发布为“真实收款案例/成功案例”。列为 P0，打回。</strong></p>
