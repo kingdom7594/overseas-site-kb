@@ -6,13 +6,13 @@
 <meta name="robots" content="noindex">
 <title>更新日志 · 网站出海知识库</title>
 <meta name="description" content="知识库每日更新与质检日志">
-<link rel="stylesheet" href="style.css?v=202701021956">
+<link rel="stylesheet" href="style.css?v=202701030052">
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="playbooks.html">行动库</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
+<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="playbooks.html">行动库</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="resources.html">资源</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
 <header class="hero"><h1>知识库更新日志</h1><p class="sub">这里展示读者关心的变化：新增 / 更新了哪些文章、精选层（新手路线 / 进阶路线 / 最佳实战）有什么调整、当日质检是否通过。完整维护记录与质检报告默认折叠在每条日志底部，供审阅与 Agent 追溯。</p>
-<div class="stats"><span class="stat">数据最近更新 <b>2027-01-02 09:17</b></span><span class="stat">文章发布日期 <b>2015-12-06 ~ 2027-01-02</b></span><span class="stat">每日 <b>08:00</b> 更新 · <b>09:00</b> 质检</span><span class="stat">共 <b>9</b> 天记录</span></div>
+<div class="stats"><span class="stat">数据最近更新 <b>2027-01-02 09:17</b></span><span class="stat">文章发布日期 <b>2015-12-06 ~ 2027-01-02</b></span><span class="stat">每日 <b>08:00</b> 更新 · <b>09:00</b> 质检</span><span class="stat">共 <b>9</b> 天记录</span><span class="stat">资源导航 <b>650</b> 条</span></div>
 </header>
 <div class="box rep qa"><div class="rephead"><b>2027-01-02</b><span class="vbadge v-na">新增 2</span><span class="vbadge v-na">更新 1</span><span class="vbadge v-na">下架 34</span><span class="vbadge v-bad">质检 BLOCK</span></div><div class="usec">新增文章</div><ul class="ulist"><li><a href="article/s13-984.html.html">黑科技，让安卓上直接跑 Winodws 应用程序！</a><span class="note"> · 独元殇 · 工具·心态·公告 · 2027-01-01</span></li><li><a href="article/s23-2027-ai-agent-money-api-security-1000-checklist-guide.html">2027 全行业涉钱、API 与 AI Agent 安全防线总纲：四大高危场景拆解 + 1,037 项互动自查清单</a><span class="note"> · 良辰美 · 建站与开发 · 2027-01-02</span></li></ul><div class="usec">下架</div><div class="md"><ul>
 <li><strong>本轮拒收/下架 17 篇 s9 自动快照（<code>s9-b-9167358c-*</code>）</strong>：来源站对任意 slug 动态返回页面与不同金额/期号，同一产品在 <code>b-3ae64d67</code> / <code>b-27358523</code> / <code>b-9167358c</code> 三批快照中金额与期号各不相同（如 LawnGrid $24,547→$24,579→$24,531，MenuVox 第 62 期→第 49 期→第 53 期），正文固定模板（449–495 字、2 节、无产品官网/原推文链接），疑为动态生成的编造数据。涉及产品：LawnGrid、BaguetteTimer、SockPair、ReceiptOrigami、MeetingGong、PorchChime、CactusMood、BriskLedger、SubQuill、ClauseMint、ReelDraft、DocketPing、KettleTone、MenuVox、PigeonFax、SnoreSplit、TurtleChart。已按既有 removed 流程下架（raw 保留、state 标记 removed、文章页 noindex），并加统一红色提示「来源数据未核实 / 疑似自动生成：金额、期号与案例数据不可作为真实收款数据引用，请以产品官网为准」。</li>
@@ -89,12 +89,22 @@
 <h2>P1 行动层上线（手动补充）</h2>
 <ul>
 <li>新增 <code>build_p1.py</code> + <code>gen_p1.py</code>，接入重建流程与 <code>validate.py</code>；基于最新 5180 篇、154 个案例生成。</li>
-<li><strong>行动库 <code>playbooks.html</code></strong>：15 个证据驱动 Playbook（78 个步骤，绑定来源文章与匹配案例）+ 12 棵诊断树；门槛为来源≥2、步骤≥2 且有≥1案例或≥3篇来源；当前 0 个 gap。</li>
-<li><strong>Benchmark <code>benchmarks.html</code></strong>：月收入（53 样本）、MRR（56 样本）、月访问（5 样本）分位数；按类型/团队/变现分组仅展示 n≥5，共 18 个分组。</li>
+<li><strong>行动库 <code>playbooks.html</code></strong>：14 个证据驱动 Playbook（72 个步骤，章节级绑定来源文章与匹配案例）+ 11 棵诊断树；门槛为来源≥2、步骤≥2 且有≥1案例或≥3篇来源；1 个 gap（GSC 流量下跌排查：仅 2 篇来源且暂无匹配案例，已降级诊断树）。</li>
+<li><strong>Benchmark <code>benchmarks.html</code></strong>：月收入（50 样本）、MRR（52 样本）、月访问（5 样本）分位数；同一产品保留最新快照去重、剔除 ≤0 与未知分组；按类型/团队/变现分组仅展示 n≥5，共 15 个分组。</li>
 <li><strong>模板资产 <code>assets.html</code></strong>：4 个可下载资产（新站上线检查清单、定价与收款风险清单、Product Hunt 发布倒计时清单、外链拓展名单 CSV），由通过门槛步骤汇编并附来源文章。</li>
-<li><strong>时效雷达 <code>radar.html</code></strong>：扫描收款政策、平台规则、定价、AI 搜索、工具可用性信号；展示 175 条，并对精选层 SOP 标注最新来源日期（Product Hunt SOP 超过 180 天标需复核）。</li>
+<li><strong>时效雷达 <code>radar.html</code></strong>：扫描收款政策、平台规则、定价、AI 搜索、工具可用性信号；展示 143 条（仅扫描标题并做英文词边界匹配），并对精选层 SOP 标注最新来源日期（Product Hunt SOP 超过 180 天标需复核）。</li>
 <li>系列/作者页与 MCP 对外服务尚未包含在本批。</li>
-</ul></div></details><details class="raw"><summary>查看当日质检报告（BLOCK）</summary><div class="md"><h1>知识库质检报告 2027-01-02</h1>
+</ul>
+<h3>P1 质量审核（自查）与修复</h3>
+<p>对 P1 四个模块做了内容抽查与规则审计，发现并修复以下问题：</p>
+<ol>
+<li><strong>案例匹配误报（已修）</strong>：原 Playbook 案例匹配把技术栈（<code>stack</code>）、渠道与宽泛词纳入关键词，导致大量不相关案例（如 Cloudflare 节命中仅技术栈含 Cloudflare 的产品、Stripe 节命中普通订阅产品、GSC 节命中泛关键词产品）。已移除技术栈/渠道字段、改为每节高精度词表并匹配证据引用、按产品去重；GSC 节因仅 2 篇来源且无有效案例，按门槛进入 gap 报告，对应诊断树同步降级。</li>
+<li><strong>Benchmark 重复计数 / 无效分组（已修）</strong>：同一产品多条案例（如 OpenTweet、Postiz、Rakazo、BlitzReels、WowKeywords）会重复计入；已按产品去重保留最新快照，剔除 ≤0 数值和 unknown/空分组；样本数更新为月收入 50 / MRR 52 / 访问 5，分组 15 个。</li>
+<li><strong>步骤证据表述不实（已修）</strong>：原 <code>playbooks.json</code> 给每一步重复填入本节前 3 篇来源，容易被理解为“每步独立证据”；已移除该字段，页面与报告统一改为章节级证据绑定。</li>
+<li><strong>时效雷达噪声（已修）</strong>：原规则扫描标题+摘要+标签且无英文词边界，命中大量无关条目（数据快照中的 Stripe、翻译文章中的 LLM/GEO 标签等）；已改为只扫标题、英文词边界匹配，并细化收款/平台规则；展示条目由 175 降至 143，规则说明同步更新。</li>
+<li><strong>模板资产可用性（已修）</strong>：为外链 CSV 增加 12 个字段的填写说明；4 个资产均验证可下载（Markdown/CSV）。</li>
+<li>复验：<code>validate.py</code> errors=0，warnings=12（均为既有来源/模板提示）；P1 页面与锚点复查无缺失。</li>
+</ol></div></details><details class="raw"><summary>查看当日质检报告（BLOCK）</summary><div class="md"><h1>知识库质检报告 2027-01-02</h1>
 <p>结论：BLOCK</p>
 <p>质检范围：归档仓库 <code>kingdom7594/overseas-site-kb-archive</code>（HEAD <code>03d930e</code>「docs: 补充 2027-01-02 发布状态」；当日数据 commit <code>f30c272</code>「daily: 知识库更新 2027-01-02」）＋线上站点 https://kingdom7594.github.io/overseas-site-kb/ 。今日变更：新增 19 篇（17 篇 s9 <code>b-9167358c-*</code> 短快照、s13-984、s23 安全清单）、更新 1 篇（s8 best-competitor-analysis-tools-2026，正文新增 AnyRival 推广链接并重译）、下架 17 篇（s9 旧快照 <code>b-27358523-*</code>）、失败 26 篇（s26 25 条 <code>no_js_content</code> + s19 503）、工具库无变化；案例库 171 个（17 个 s9 案例换 ID 重抽，总数持平）；精选层无改动。<strong>本次复核实锤：17 篇 s9 新增“收款快照”来自动态生成页面，同一产品/任意 slug 均返回不同金额与期号，且与知识库内既有真实 s9 长文期号冲突；已被发布为“真实收款案例/成功案例”。列为 P0，打回。</strong></p>
 <h2>维度结论</h2>
