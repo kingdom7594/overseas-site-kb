@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>黑科技，让安卓上直接跑 Winodws 应用程序！ · 网站出海知识库</title>
+<meta name="description" content="独元殇分享开源项目 PocketNT：在安卓手机上直接运行 Windows 程序（如 exe），APK 仅 2.7MB、首次需下载微软约 6GB Win11 依赖；通过用户态 NT 内核把 Windows 程序与官方 DLL 加载进安卓进程、图形走 Vulkan，实测 Git/Node.js/Python/7-Zip/VLC 等可用；作者提醒基本没有安全检查、只应打开可信 exe，手机还会明显发烫甚至宕机。">
+<link rel="stylesheet" href="../style.css?v=202701020828">
+</head>
+<body>
+<div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="../index.html">网站出海知识库</a><a href="../topic/misc.html">工具·心态·公告</a><a href="../guide.html">新手路线</a><a href="../advanced.html">进阶路线</a><a href="../best.html">最佳实战</a><a href="../cases.html">案例</a><a href="../index.html#topics">分类</a><a href="../tools.html">工具</a><a href="../blog.html">博客</a><a href="../updates.html">日志</a></div>
+<h1>黑科技，让安卓上直接跑 Winodws 应用程序！</h1>
+
+<div class="meta"><time>2027-01-01</time><span>·</span><a href="../topic/misc.html">工具·心态·公告</a><span>·</span><span>来源：博客「独元殇 Web 出海」 · Web 出海笔记</span></div>
+
+<div class="tags"><span class="tag">建站与开发</span><span class="tag">工具推荐</span></div>
+
+
+<div class="artpanel" data-panel="en">
+<div class="box"><h2>摘要</h2><p>独元殇分享开源项目 PocketNT：在安卓手机上直接运行 Windows 程序（如 exe），APK 仅 2.7MB、首次需下载微软约 6GB Win11 依赖；通过用户态 NT 内核把 Windows 程序与官方 DLL 加载进安卓进程、图形走 Vulkan，实测 Git/Node.js/Python/7-Zip/VLC 等可用；作者提醒基本没有安全检查、只应打开可信 exe，手机还会明显发烫甚至宕机。</p></div>
+<div class="box"><h2>要点</h2><ul><li>PocketNT 是上月发布的开源项目：安卓 APK 仅 2.7MB，首次需下载约 6GB 微软 Win11 依赖，相当于在手机里跑 Windows 11</li><li>原理：用户态 NT 内核把未修改的 Windows 程序与微软官方 DLL 加载进安卓进程，在手机 CPU 上原生运行 exe，图形通过 Vulkan 走手机 GPU</li><li>已测试可用：Git、Node.js、Python、PowerShell 7、7-Zip、Notepad++、VLC，以及 LibreOffice、Audacity、Obsidian 等 x64 软件</li><li>作者提醒：基本没有安全检查，只应打开可信 exe；实测手机会严重发烫甚至宕机，且日常实用性有限</li></ul></div>
+<div class="box"><h2>全文</h2><div class="md"><p>手机可以运行！</p>
+<p>前几天刚刚热乎的一个开源项目 PocketNT 就可以。</p>
+<p>很巧哈哈，昨天我不是刚发图文分享了一个只有 50MB 大小的软件 tinydroid 吗？能在 电脑 上不用安卓虚拟机，直接点击打开安卓 APP 的黑科技神器。</p>
+<p>今天，我在 GitHub 上又找到了个反着来的，我从未想过的黑科技神器 PocketNT 。在手机上运行 Windows 的软件（比如 exe 文件）</p>
+<p>GitHub 地址是： <a target="_blank" rel="noopener noreferrer" href="https://github.com/everettjf/PocketNT/">https://github.com/everettjf/PocketNT/</a> （注意，这个 APP 的 APK 软件包只有 2.7MB ，打开要下载微软的 6 个GB 的 win11 依赖，等于手机上运行了一个 Windows 11）</p>
+<p>YouTube演示视频： <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=5ws9RY33JBY">https://www.youtube.com/watch?v=5ws9RY33JBY</a></p>
+<p>是一个新软件，上个月刚刚发布。</p>
+<p>它可以把原生的 winodws 的软件，跑在手机上。</p>
+<p>当然，它说，它不是虚拟机，手机上怎么会有运行电脑的虚拟机呢？而且，也不是程序指令翻译器，就是一个内核。</p>
+<p>当然，我自己试用来看，其实就是一个手机上的虚拟机。yan 割版的 windows 系统，连激活页面也没有。</p>
+<p>根据项目主页文档，大概意思就是，它是用户态的 NT 内核，然后把尚未修改的 Windows 程序与微软的官方 DLL 加载入 andorid 安卓进程里，实现直接原生打开，跑在手机 CPU 上。</p>
+<p>系统的调用，则由这个 PocketNT 直接运行，图像引擎走的是 VULKAN ，直接由手机 GPU 运行。</p>
+<p>世界越来越魔幻了...</p>
+<p>不过要注意，一定要打开你信任的 exe 文件，这个里面对安全做的不好，基本没有安全检查，所以你在手机上打开一些危险的软件，也会被执行一些危险的指令。</p>
+<p>很多软件都已经完美测试通过，比如电脑上的 Git、Node.js、Python、PowerShell 7、7-Zip、Notepad++、VLC 等均已测试，LibreOffice、Audacity、Obsidian 等 x64 软件也已测试。豆包应该也可以。</p>
+<p>反正，就跟在手机上玩云电脑一样，只不过这个是真的运行在手机里的电脑系统。而且，差点把手机干废了，发烫的直接半天没反应，然后宕机.... 。所以最好还是用配置好的电脑搞这个。</p>
+<p>当然，弄完之后你就会发觉啥用没有，纯属看个眼熟，哈哈哈。</p></div></div>
+</div>
+<div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://www.ccgxk.com/984.html" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
+<div class="related"><h2>同主题文章 · 工具·心态·公告</h2><a class="rel" href="s13-983.html.html"><span>清华大佬开源 AI 剪辑神器，超流畅！</span><time>2026-12-31</time></a><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-7-bible-verses-that-taught-me-how-reality-actually-works.html"><span>教会我现实如何运作的 7 句圣经经文</span><time>2026-12-30</time></a><a class="rel" href="s23-99-of-mindset-x-is-slop-only-these-5-things-matter.html"><span>99% 的心态类 X 内容都是垃圾，只有这 5 件事重要</span><time>2026-12-30</time></a><a class="rel" href="s23-Screaming_Frog_SEO.html"><span>Screaming Frog：SEO工具的SEO策略深度拆解</span><time>2026-12-30</time></a><a class="rel" href="s23-agentic-ai-the-killer-use-case-for-blockchain-and-crypto.html"><span>智能体 AI：区块链和加密的杀手级用例</span><time>2026-12-30</time></a></div>
+<div class="pager"><a href="s9-b-9167358c-receiptorigami.html">← 第 61 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,931，比 3 个月前涨了 208%</a><a href="s9-b-9167358c-baguettetimer.html" style="text-align:right">第 64 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,931，比 3 个月前涨了 176% →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2027-01-02 08:22</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2027-01-02 · <a href="../updates.html">查看更新日志</a></div>
+
+</body>
+</html>

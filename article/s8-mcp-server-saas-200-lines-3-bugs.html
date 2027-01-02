@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped · 网站出海知识库</title>
 <meta name="description" content="200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug——给 SaaS 接入远程 MCP server 的实现过程与踩坑。">
-<link rel="stylesheet" href="../style.css?v=202701010839">
+<link rel="stylesheet" href="../style.css?v=202701020828">
 </head>
 <body>
 <div class="wrap"><div class="article">
@@ -14,6 +14,7 @@
 <h1>Adding a Remote MCP Server to Our SaaS in 200 Lines — and the 3 Bugs That Almost Shipped</h1>
 <p class="zh-title">200 行给 SaaS 加远程 MCP Server：差点上线的 3 个 Bug</p>
 <div class="meta"><time>2026-04-29</time><span>·</span><a href="../topic/build.html">建站与开发</a> / <a href="../topic/product.html">产品与定价</a><span>·</span><span>来源：博客「Gingiris 出海增长 Blog」 · 出海增长 Blog</span></div>
+
 <div class="tags"><span class="tag">建站与开发</span><span class="tag">英文</span><span class="tag">SaaS/产品</span></div>
 <div class="langswitch" id="artlangs" role="group" aria-label="语言 / Language"><button type="button" class="langbtn on" data-artlang="zh">中文译文</button><button type="button" class="langbtn" data-artlang="en">English 原文</button></div>
 <div class="artpanel" data-panel="zh"><div class="box"><h2>中文导读</h2><p>给 SaaS 接入远程 MCP server 的实现过程与踩坑。</p></div><div class="box"><h2>中文全文</h2><div class="md"><p>那是 2026 年 4 月的一个星期日晚上 11:47。我在昆山的公寓里，我的第二杯抹茶在笔记本电脑旁边变冷了，看着 <code>curl</code> 命令从 <code>https://www.anyrival.com/mcp</code>（我 90 秒前刚刚发送的端点）返回 <code>HTTP 405 Method Not Allowed</code>。</p>
@@ -301,10 +302,10 @@ while job_id in jobs:
 <p>Browse all 45+ growth, SEO/GEO, and open-source skills at <strong>gingiris.tools/skills/</strong> — free, MIT-licensed, built from AFFiNE’s 0→33K GitHub star journey. ```</p></div></div>
 </div>
 <div class="cta"><span>以上为文字全文（原图文中的截图与后续更新请以原文为准）。</span><a class="btn" href="https://tools.gingiris.com/blog/2026/04/29/mcp-server-saas-200-lines-3-bugs/" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a></div>
-<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-claude-skills-the-complete-map.html"><span>10 个 Claude 技能：完整地图</span><time>2026-12-30</time></a></div>
+<div class="related"><h2>同主题文章 · 建站与开发</h2><a class="rel" href="s23-2027-ai-agent-money-api-security-1000-checklist-guide.html"><span>2027 全行业涉钱、API 与 AI Agent 安全防线总纲：四大高危场景拆解 + 1,037 项互动自查清单</span><time>2027-01-02</time></a><a class="rel" href="s2-2247488063.html"><span>破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</span><time>2026-12-31</time></a><a class="rel" href="s23-1-mac-mini-3-month-0-employees.html"><span>1 台 Mac Mini，每月 3 美元，0 个员工</span><time>2026-12-30</time></a><a class="rel" href="s23-10-000-a-month-sits-between-using-claude-and-running-it.html"><span>月入 1 万美元，就在「使用 Claude」和「驾驭 Claude」之间</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-agents-to-build-for-cold-outbound-how-to-build-them.html"><span>10 个用于冷外呼的 AI Agent（附构建方法）</span><time>2026-12-30</time></a><a class="rel" href="s23-10-ai-skills-so-powerful-they-feel-illegal-install-now.html"><span>10 个强大到像违法一样的 AI 技能（现在就装）</span><time>2026-12-30</time></a></div>
 <div class="pager"><a href="s8-how-to-pick-a-product-hunt-hunter.html">← How to Pick a Product Hunt Hunter (or Skip Them Entirely) — 7 Criteria from 30 #1 Launches</a><a href="s8-saas-marketing-on-a-budget.html" style="text-align:right">SaaS Marketing on a Budget: 7 Tactics That Actually Worked Across AFFiNE, AnyRival, and 30+ Launches →</a></div>
 </div></div>
-<div class="site-updated">数据最近更新：<b>2027-01-01 08:30</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2027-01-01 · <a href="../updates.html">查看更新日志</a></div>
+<div class="site-updated">数据最近更新：<b>2027-01-02 08:22</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2027-01-02 · <a href="../updates.html">查看更新日志</a></div>
 <script>(function(){var b=document.querySelectorAll(".langbtn[data-artlang]");function set(l){b.forEach(function(x){x.classList.toggle("on",x.getAttribute("data-artlang")===l)});document.querySelectorAll(".artpanel").forEach(function(p){p.style.display=p.getAttribute("data-panel")===l?"":"none"});try{localStorage.setItem("kb_art_lang",l)}catch(e){}}b.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-artlang"))})});try{var sv=localStorage.getItem("kb_art_lang");if(sv==="en")set("en")}catch(e){}})();</script>
 </body>
 </html>
