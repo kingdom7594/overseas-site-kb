@@ -1,6 +1,6 @@
 # 网站出海知识库 · INDEX
 
-来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，85 篇：海外小产品真实收款数据库与每日案例拆解） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，15 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，16 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践） + 「哥飞·养网站防老」（公众号合集，255 篇：SEO、建站、找词、案例与出海复盘） + 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇） + 「良辰美知识库」（liangchenmei.com，4065 篇：独立开发出海公众号归档、原创深文与增长案例） + 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操） + 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章），共 5180 篇；文章发布日期 2015-12-06 ~ 2027-01-02；数据最近更新 2027-01-02 08:22（Asia/Shanghai）。
+来源：「网站出海每日分享」（droidHZ / 赫兹，275 篇短笔记） + 「浅滩小虾米」（43 篇长文：新手出海上站合集 / 月度文章合集 / 关键词分享 / 群友出海问题系列） + 「stackzeng」（单篇精选，流量分析与市场情报工具） + 「刘小排r」（单篇精选：A7s Builder 开源模板、如何拿下前 10 个客户） + 「技术刘出海记」（单篇精选：Raphael AI 流量拆解） + 「中年AI出海手记」（单篇精选：新站外链与起量时间实战复盘） + 「浅滩小虾米博客」（qianshuixia.org/blog，40 篇博客文章：SEO/外链/选词/GEO/变现实战笔记，与公众号长文部分主题重合、为修订扩展版） + 「Gingiris 出海增长 Blog」（tools.gingiris.com/blog，76 篇英文增长实战长文：Product Hunt 发布、GitHub Stars、Reddit、KOL、开发者/开源营销、ASO、SEO/GEO、SaaS 增长与定价等） + 「闷声赚美金」（mszmj.com，34 篇：海外小产品案例拆解；自动快照已暂停收录，仅保留可核验长文） + 「Otoo」（otoo.me，25 篇：独立开发者出海 SEO、外链、Reddit、建站实操笔记） + 「eigentime」（eigentime.org，20 篇：B2B 外贸独立站 SEO、技术 SEO、GEO 与营销诊断长文） + 「独立开发变现周刊」（ezindie.com，14 篇：每周独立开发/Micro-SaaS 变现案例与收入拆解） + 「独元殇 Web 出海」（ccgxk.com，15 篇：Web 出海、Adsense、SEO、AI 工具与建站笔记） + 「Google Search Central Blog」（developers.google.com/search/blog，11 篇英文：官方 SEO 算法更新、Search Console 与搜索功能公告） + 「Ahrefs Blog」（ahrefs.com/blog，10 篇英文：SEO、AI 搜索、外链与内容营销原创研究） + 「Growth Memo」（growth-memo.com，7 篇英文：SEO、AI 搜索与增长战略分析） + 「Growth Unhinged」（growthunhinged.com，16 篇英文：定价、GTM、B2B SaaS benchmark 与增长拆解） + 「Lenny's Newsletter」（lennysnewsletter.com，11 篇英文：产品、增长、留存、定价与 B2B SaaS） + 「AppTweak ASO Blog」（apptweak.com/en/aso-blog，15 篇英文：App Store 优化、Apple Ads、ASO 与榜单分析） + 「Postmark Blog」（postmarkapp.com/blog，9 篇英文：邮件送达率、API、开发者邮件营销与最佳实践） + 「哥飞·养网站防老」（公众号合集，255 篇：SEO、建站、找词、案例与出海复盘） + 「哥飞」（近期公众号文章，通过镜像发现原文链接后抓取，17 篇） + 「良辰美知识库」（liangchenmei.com，4065 篇：独立开发出海公众号归档、原创深文与增长案例） + 「写增长的子木」（bysocket.com，74 篇：SEO/GEO、GSC 排障、pSEO 与出海增长实操） + 「Web 出海资料」链接池（独元殇整理，92 篇：小耳朵sir、袁锐钦、王马扎等公众号文章），共 5129 篇；文章发布日期 2015-12-06 ~ 2027-01-02；数据最近更新 2027-01-02 09:17（Asia/Shanghai）。
 
 - 在线浏览与搜索：https://kingdom7594.github.io/overseas-site-kb/
 - 新手路线：https://kingdom7594.github.io/overseas-site-kb/guide.html
@@ -24,7 +24,7 @@
 - **产品与定价**（462 篇）— 定价策略、订阅与年费、转化率、留存、用户体验与增值。 → `topics/product.md` · https://kingdom7594.github.io/overseas-site-kb/topic/product.html
 - **建站与开发**（831 篇）— 模板上站、部署、Cloudflare/Vercel、域名邮箱、AI 编程提效与工具链。 → `topics/build.md` · https://kingdom7594.github.io/overseas-site-kb/topic/build.html
 - **数据分析**（48 篇）— GA、Clarity、GSC 数据、热力图、埋点与指标体系。 → `topics/data.md` · https://kingdom7594.github.io/overseas-site-kb/topic/data.html
-- **案例与复盘**（1241 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
+- **案例与复盘**（1190 篇）— 收入复盘、增长案例、渠道玩法、经验总结与榜单。 → `topics/cases.md` · https://kingdom7594.github.io/overseas-site-kb/topic/cases.html
 - **工具·心态·公告**（683 篇）— 工具汇总、学习方法、社群公告与随笔感悟。 → `topics/misc.md` · https://kingdom7594.github.io/overseas-site-kb/topic/misc.html
 
 ## 需求与选品（562 篇）
@@ -6566,64 +6566,10 @@
 - 2016-11-04 · [SRF答辩](https://kingdom7594.github.io/overseas-site-kb/article/s23-2016-11-04__published-1000000031-01__srf.html)（良辰美） — 返回时间线 / Back to timeline主题归类 / Topic catalog已发布 / Published2016-11-04T13:28:21+08:00  
   归档：`articles/045-SRF答辩-_srf.md` · 原文：https://liangchenmei.com/weofficial/articles/published/2016/11/2016-11-04__published-1000000031-01__srf
 
-## 案例与复盘（1241 篇）
+## 案例与复盘（1190 篇）
 
-- 2027-01-02 · [第 64 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,931，比 3 个月前涨了 176%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-baguettetimer.html)（闷声赚美金） — 根据厨房实时室温、湿度和面粉灰分比例倒推酸种欧包每次折叠与冷发酵出炉闹钟的家庭烘焙计算器：2026-11 实收 $8,931（较 3 个月前 +176%），MRR $7,859，累计实收 $62,610。  
-  归档：`articles/5177-第-64-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-9167358c-baguettetimer/
-- 2027-01-02 · [第 65 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,531，比 3 个月前涨了 227%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-lawngrid.html)（闷声赚美金） — 上传自家后院卫星截图就能自动规划美式草坪棋盘格与斜纹割草机推车转向路线的庭院排版小站：2026-11 实收 $24,531（较 3 个月前 +227%），MRR $21,587，累计实收 $171,810。  
-  归档：`articles/5178-第-65-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-9167358c-lawngrid/
-- 2027-01-02 · [第 63 期，一人公司做的 SockPair，2026 年 11 月实收 $6,831，比 3 个月前涨了 241%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-sockpair.html)（闷声赚美金） — 对着洗衣篮里刚烘干的一堆黑灰色袜子拍张照，靠罗口织纹细微色差自动连线配对成双的手机相机工具：2026-11 实收 $6,831（较 3 个月前 +241%），MRR $6,011，累计实收 $47,910。  
-  归档：`articles/5179-第-63-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-9167358c-sockpair/
-- 2027-01-01 · [第 63 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,479，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,479（较 3 个月前 +188%），MRR $17,142，累计实收 $136,590。  
-  归档：`articles/5170-第-63-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-27358523-pigeonfax/
-- 2027-01-01 · [第 64 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,679，比 3 个月前涨了 295%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-snoresplit.html)（闷声赚美金） — 面向合租室友和拼房出差人群的睡眠分贝记录应用，按夜间打呼噜超标时长自动折算次日房费分摊比例：2026-11 实收 $13,679（较 3 个月前 +295%），MRR $12,038，累计实收 $95,990。  
-  归档：`articles/5171-第-64-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-27358523-snoresplit/
-- 2027-01-01 · [第 62 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,279，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,279（较 3 个月前 +312%），MRR $9,926，累计实收 $79,190。  
-  归档：`articles/5172-第-62-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-27358523-turtlechart/
-- 2027-01-01 · [第 62 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,331，比 3 个月前涨了 182%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-meetinggong.html)（闷声赚美金） — 挂在远程视频会议角落按参会人数与平均时薪实时跳表计费，会议预算超支自动敲响铜锣音效提醒收尾的团队插件：2026-11 实收 $21,331（较 3 个月前 +182%），MRR $18,771，累计实收 $149,410。  
-  归档：`articles/5173-第-62-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-9167358c-meetinggong/
-- 2027-01-01 · [第 60 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,131，比 3 个月前涨了 163%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-porchchime.html)（闷声赚美金） — 贴在入户门框上的防水二维码门牌，外卖和快递员扫码即可看到住户实时切换的婴儿熟睡勿按门铃等多语种提示：2026-11 实收 $12,131（较 3 个月前 +163%），MRR $10,675，累计实收 $85,010。  
-  归档：`articles/5174-第-60-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-9167358c-porchchime/
-- 2027-01-01 · [第 61 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,931，比 3 个月前涨了 208%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-receiptorigami.html)（闷声赚美金） — 帮市集手作木工和陶艺摊主用普通便携热敏打印机打出带复古插画边框与器物保养指南小票的蓝牙排版工具：2026-11 实收 $15,931（较 3 个月前 +208%），MRR $14,019，累计实收 $111,610。  
-  归档：`articles/5175-第-61-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-9167358c-receiptorigami/
-- 2026-12-31 · [第 60 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,979，比 3 个月前涨了 176%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-baguettetimer.html)（闷声赚美金） — 根据厨房实时室温、湿度和面粉灰分比例倒推酸种欧包每次折叠与冷发酵出炉闹钟的家庭烘焙计算器：2026-11 实收 $8,979（较 3 个月前 +176%），MRR $7,902，累计实收 $63,090。  
-  归档：`articles/5159-第-60-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-27358523-baguettetimer/
-- 2026-12-31 · [第 61 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,579，比 3 个月前涨了 227%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-lawngrid.html)（闷声赚美金） — 上传自家后院卫星截图就能自动规划美式草坪棋盘格与斜纹割草机推车转向路线的庭院排版小站：2026-11 实收 $24,579（较 3 个月前 +227%），MRR $21,630，累计实收 $172,290。  
-  归档：`articles/5160-第-61-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-27358523-lawngrid/
-- 2026-12-31 · [第 59 期，一人公司做的 SockPair，2026 年 11 月实收 $6,879，比 3 个月前涨了 241%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-sockpair.html)（闷声赚美金） — 对着洗衣篮里刚烘干的一堆黑灰色袜子拍张照，靠罗口织纹细微色差自动连线配对成双的手机相机工具：2026-11 实收 $6,879（较 3 个月前 +241%），MRR $6,054，累计实收 $48,390。  
-  归档：`articles/5161-第-59-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-27358523-sockpair/
-- 2026-12-31 · [第 63 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,847，比 3 个月前涨了 215%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-docketping.html)（闷声赚美金） — 盯着美国各州法院和商标局公开排期变动并给律师发短信提醒的监控服务，按绑定的案号数量按月扣费：2026-11 实收 $7,847（较 3 个月前 +215%），MRR $6,905，累计实收 $55,070。  
-  归档：`articles/5162-第-63-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-3ae64d67-docketping/
-- 2026-12-31 · [第 61 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,847，比 3 个月前涨了 264%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-kettletone.html)（闷声赚美金） — 用电脑麦克风识别烧水壶沸腾前的高频声波，到 85 度泡绿茶或 93 度手冲咖啡时自动弹窗提醒的桌面状态栏工具，单价 14 美元买断：2026-11 实收 $14,847（较 3 个月前 +264%），MRR $13,065，累计实收 $104,070。  
-  归档：`articles/5163-第-61-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-3ae64d67-kettletone/
-- 2026-12-31 · [第 62 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,447，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,447（较 3 个月前 +168%），MRR $5,673，累计实收 $45,270。  
-  归档：`articles/5164-第-62-期-一人公司做的-MenuVox-2026-年-11-月实收-6-44-uvox.md` · 原文：https://mszmj.com/s/b-3ae64d67-menuvox/
-- 2026-12-31 · [第 58 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,431，比 3 个月前涨了 342%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-briskledger.html)（闷声赚美金） — 帮跨境独立站卖家自动核对 Stripe 与 PayPal 多币种退款和税单的记账小工具，接上只读账单两分钟出月度损益表：2026-11 实收 $18,431（较 3 个月前 +342%），MRR $16,219，累计实收 $129,110。  
-  归档：`articles/5165-第-58-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-9167358c-briskledger/
-- 2026-12-31 · [第 59 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,431，比 3 个月前涨了 154%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-cactusmood.html)（闷声赚美金） — 微距拍摄多肉和观叶植物叶片褶皱状态，判断是缺水干瘪还是闷根化水并给出浇水间隔建议的养花小助手：2026-11 实收 $7,431（较 3 个月前 +154%），MRR $6,539，累计实收 $52,110。  
-  归档：`articles/5166-第-59-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-9167358c-cactusmood/
-- 2026-12-31 · [第 57 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,731，比 3 个月前涨了 285%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-subquill.html)（闷声赚美金） — 把长播客和访谈录音一键拆成双语字幕切片与邮件摘要的创作者工具，按导出分钟数卖充值包：2026-11 实收 $14,731（较 3 个月前 +285%），MRR $12,963，累计实收 $103,210。  
-  归档：`articles/5167-第-57-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-9167358c-subquill/
 - 2026-12-31 · [破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集](https://kingdom7594.github.io/overseas-site-kb/article/s2-2247488063.html)（浅滩小虾米） — 浅滩小虾米 2026 年 12 月月度总结（当月 27 篇）：出海站累计破 10 单、首笔 20 刀大单复盘（925 个自然注册中 14 人付费、建过 API Key 的 7 人中 5 人付费）；自动化外链 2.0 从 7,288 条渠道筛掉约 73%；Vercel + Supabase 自建 Umami（含 ChatGPT 归因）、新站拿 ChatGPT 流量的 6 步实操、6 站新手工作台与月入 100 刀复盘。  
   归档：`articles/5158-破-10-单-月入百刀-外链-2-0-完工-12-月出海实战与年度收官精选合集-8063.md` · 原文：http://mp.weixin.qq.com/s?__biz=MzYyNDYzNjkwNQ==&mid=2247488063&idx=1&sn=4faa86d6e2cc2725432463bb76a291ba&chksm=f03534b9c742bdaff561b43d089fc6412a16f973577730debdf759a09d0369505a90f42b735d#rd
-- 2026-12-30 · [第 58 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,379，比 3 个月前涨了 182%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-meetinggong.html)（闷声赚美金） — 挂在远程视频会议角落按参会人数与平均时薪实时跳表计费，会议预算超支自动敲响铜锣音效提醒收尾的团队插件：2026-11 实收 $21,379（较 3 个月前 +182%），MRR $18,814，累计实收 $149,890。  
-  归档：`articles/4384-第-58-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-27358523-meetinggong/
-- 2026-12-30 · [第 56 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,179，比 3 个月前涨了 163%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-porchchime.html)（闷声赚美金） — 贴在入户门框上的防水二维码门牌，外卖和快递员扫码即可看到住户实时切换的婴儿熟睡勿按门铃等多语种提示：2026-11 实收 $12,179（较 3 个月前 +163%），MRR $10,718，累计实收 $85,490。  
-  归档：`articles/4385-第-56-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-27358523-porchchime/
-- 2026-12-30 · [第 57 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,979，比 3 个月前涨了 208%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-receiptorigami.html)（闷声赚美金） — 帮市集手作木工和陶艺摊主用普通便携热敏打印机打出带复古插画边框与器物保养指南小票的蓝牙排版工具：2026-11 实收 $15,979（较 3 个月前 +208%），MRR $14,062，累计实收 $112,090。  
-  归档：`articles/4386-第-57-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-27358523-receiptorigami/
-- 2026-12-30 · [第 59 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,447，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,447（较 3 个月前 +188%），MRR $17,113，累计实收 $136,270。  
-  归档：`articles/4387-第-59-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-3ae64d67-pigeonfax/
-- 2026-12-30 · [第 60 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,647，比 3 个月前涨了 295%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-snoresplit.html)（闷声赚美金） — 面向合租室友和拼房出差人群的睡眠分贝记录应用，按夜间打呼噜超标时长自动折算次日房费分摊比例：2026-11 实收 $13,647（较 3 个月前 +295%），MRR $12,009，累计实收 $95,670。  
-  归档：`articles/4388-第-60-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-3ae64d67-snoresplit/
-- 2026-12-30 · [第 58 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,247，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,247（较 3 个月前 +312%），MRR $9,897，累计实收 $78,870。  
-  归档：`articles/4389-第-58-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-3ae64d67-turtlechart/
-- 2026-12-30 · [第 56 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,631，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-clausemint.html)（闷声赚美金） — 专门给欧美自由职业者和外包工作室审合同赔付条款的小网站，上传 PDF 标出甲方埋的延迟结款陷阱，单次收费 29 美元：2026-11 实收 $22,631（较 3 个月前 +194%），MRR $19,915，累计实收 $158,510。  
-  归档：`articles/4390-第-56-期-2-到-5-人做的-ClauseMint-2026-年-11-月实-mint.md` · 原文：https://mszmj.com/s/b-9167358c-clausemint/
-- 2026-12-30 · [第 54 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,831，比 3 个月前涨了 215%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-docketping.html)（闷声赚美金） — 盯着美国各州法院和商标局公开排期变动并给律师发短信提醒的监控服务，按绑定的案号数量按月扣费：2026-11 实收 $7,831（较 3 个月前 +215%），MRR $6,891，累计实收 $54,910。  
-  归档：`articles/4391-第-54-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-9167358c-docketping/
-- 2026-12-30 · [第 55 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,631，比 3 个月前涨了 418%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-reeldraft.html)（闷声赚美金） — 给电商品牌批量生成真人感开箱口播分镜和提词脚本的网页工具，不投广告靠 TikTok 卖家社群口碑传播：2026-11 实收 $9,631（较 3 个月前 +418%），MRR $8,475，累计实收 $67,510。  
-  归档：`articles/4392-第-55-期-一人公司做的-ReelDraft-2026-年-11-月实收-9--raft.md` · 原文：https://mszmj.com/s/b-9167358c-reeldraft/
 - 2026-12-30 · [独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://kingdom7594.github.io/overseas-site-kb/article/s12-issue-172.html)（独立开发变现周刊） — 独立开发变现周刊第 172 期：主打 WowKeywords——面向 App Store/Google Play 的 ASO 关键词工具（完整买断促销价 $99、原价 $199，覆盖 2 台设备，营收接近 3 万美元）；另收录 LaunchDirectories、MacPip、ServerOS（$2,000 MRR、1,400+ GitHub Stars）、Social Parse、budgetSEO（$839 MRR）、Swipefast、Who Will Fund Me 等 10 个独立开发案例。  
   归档：`articles/4393-独立开发变现周刊-第172期-一款关键词工具-收入接近3万美元--172.md` · 原文：https://www.ezindie.com/weekly/issue-172
 - 2026-12-30 · [$10 万赚自一个我永远不会玩的游戏：七个 Grok 代理、十二周完整搭建](https://kingdom7594.github.io/overseas-site-kb/article/s23-100k-off-a-game-i-will-never-play-seven-grok-agents-twelve-weeks-full-build.html)（良辰美） — 增长案例库社媒与有机增长 在 GTA6 发售前 12 周用 7 个 Grok 代理搭内容桌面，用四渠道把注意力变收入，窗口在发售时关闭。  
@@ -6948,56 +6894,12 @@
   归档：`articles/5148-你的-无聊-工作其实是内容金矿-蓝领创作者-AI-年入-20-万美元-完整玩法-book.md` · 原文：https://liangchenmei.com/growth/maxed/your-boring-job-is-a-content-goldmine-blue-collar-creators-ai-are-making-200k-full-playbook/
 - 2026-12-30 · [YouTube 最大的频道并不总是做好视频](https://kingdom7594.github.io/overseas-site-kb/article/s23-youtube-s-biggest-channels-don-t-always-make-good-videos.html)（良辰美） — 增长案例库Maxed 归档社媒与有机增长内容营销 YouTube's biggest channels don't always make good videos..?  
   归档：`articles/5155-YouTube-最大的频道并不总是做好视频-deos.md` · 原文：https://liangchenmei.com/growth/maxed/youtube-s-biggest-channels-don-t-always-make-good-videos/
-- 2026-12-29 · [第 54 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,479，比 3 个月前涨了 342%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-briskledger.html)（闷声赚美金） — 帮跨境独立站卖家自动核对 Stripe 与 PayPal 多币种退款和税单的记账小工具，接上只读账单两分钟出月度损益表：2026-11 实收 $18,479（较 3 个月前 +342%），MRR $16,262，累计实收 $129,590。  
-  归档：`articles/4372-第-54-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-27358523-briskledger/
-- 2026-12-29 · [第 55 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,479，比 3 个月前涨了 154%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-cactusmood.html)（闷声赚美金） — 微距拍摄多肉和观叶植物叶片褶皱状态，判断是缺水干瘪还是闷根化水并给出浇水间隔建议的养花小助手：2026-11 实收 $7,479（较 3 个月前 +154%），MRR $6,582，累计实收 $52,590。  
-  归档：`articles/4373-第-55-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-27358523-cactusmood/
-- 2026-12-29 · [第 53 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,779，比 3 个月前涨了 285%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-subquill.html)（闷声赚美金） — 把长播客和访谈录音一键拆成双语字幕切片与邮件摘要的创作者工具，按导出分钟数卖充值包：2026-11 实收 $14,779（较 3 个月前 +285%），MRR $13,006，累计实收 $103,690。  
-  归档：`articles/4374-第-53-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-27358523-subquill/
-- 2026-12-29 · [第 56 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,947，比 3 个月前涨了 176%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-baguettetimer.html)（闷声赚美金） — 根据厨房实时室温、湿度和面粉灰分比例倒推酸种欧包每次折叠与冷发酵出炉闹钟的家庭烘焙计算器：2026-11 实收 $8,947（较 3 个月前 +176%），MRR $7,873，累计实收 $62,770。  
-  归档：`articles/4375-第-56-期-一人公司做的-BaguetteTimer-2026-年-11-月实-imer.md` · 原文：https://mszmj.com/s/b-3ae64d67-baguettetimer/
-- 2026-12-29 · [第 57 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,547，比 3 个月前涨了 227%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-lawngrid.html)（闷声赚美金） — 上传自家后院卫星截图就能自动规划美式草坪棋盘格与斜纹割草机推车转向路线的庭院排版小站：2026-11 实收 $24,547（较 3 个月前 +227%），MRR $21,601，累计实收 $171,970。  
-  归档：`articles/4376-第-57-期-2-到-5-人做的-LawnGrid-2026-年-11-月实收--grid.md` · 原文：https://mszmj.com/s/b-3ae64d67-lawngrid/
-- 2026-12-29 · [第 55 期，一人公司做的 SockPair，2026 年 11 月实收 $6,847，比 3 个月前涨了 241%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-sockpair.html)（闷声赚美金） — 对着洗衣篮里刚烘干的一堆黑灰色袜子拍张照，靠罗口织纹细微色差自动连线配对成双的手机相机工具：2026-11 实收 $6,847（较 3 个月前 +241%），MRR $6,025，累计实收 $48,070。  
-  归档：`articles/4377-第-55-期-一人公司做的-SockPair-2026-年-11-月实收-6-8-pair.md` · 原文：https://mszmj.com/s/b-3ae64d67-sockpair/
-- 2026-12-29 · [第 52 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,831，比 3 个月前涨了 264%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-kettletone.html)（闷声赚美金） — 用电脑麦克风识别烧水壶沸腾前的高频声波，到 85 度泡绿茶或 93 度手冲咖啡时自动弹窗提醒的桌面状态栏工具，单价 14 美元买断：2026-11 实收 $14,831（较 3 个月前 +264%），MRR $13,051，累计实收 $103,910。  
-  归档：`articles/4378-第-52-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-9167358c-kettletone/
-- 2026-12-29 · [第 53 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,431，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,431（较 3 个月前 +168%），MRR $5,659，累计实收 $45,110。  
-  归档：`articles/4379-第-53-期-一人公司做的-MenuVox-2026-年-11-月实收-6-43-uvox.md` · 原文：https://mszmj.com/s/b-9167358c-menuvox/
-- 2026-12-29 · [第 51 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,631，比 3 个月前涨了 295%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-snoresplit.html)（闷声赚美金） — 面向合租室友和拼房出差人群的睡眠分贝记录应用，按夜间打呼噜超标时长自动折算次日房费分摊比例：2026-11 实收 $13,631（较 3 个月前 +295%），MRR $11,995，累计实收 $95,510。  
-  归档：`articles/4380-第-51-期-一人公司做的-SnoreSplit-2026-年-11-月实收-1-plit.md` · 原文：https://mszmj.com/s/b-9167358c-snoresplit/
 - 2026-12-28 · [第 51 期，Apiframe，2026 年 11 月真实收款 3.9 万美元，比 3 个月前涨了 23%](https://kingdom7594.github.io/overseas-site-kb/article/s9-apiframe.ai.html)（闷声赚美金） — 用一个 API 调用多种 AI 模型生成图片、视频和音乐的服务 Apiframe；2026-11 实收 3.92 万美元、较 3 个月前 +23%，MRR 2.76 万美元、626 个活跃订阅。  
   归档：`articles/4355-第-51-期-Apiframe-2026-年-11-月真实收款-3-9-万美元--e.ai.md` · 原文：https://mszmj.com/s/apiframe.ai/
-- 2026-12-28 · [第 52 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,679，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-clausemint.html)（闷声赚美金） — 专门给欧美自由职业者和外包工作室审合同赔付条款的小网站，上传 PDF 标出甲方埋的延迟结款陷阱，单次收费 29 美元：2026-11 实收 $22,679（较 3 个月前 +194%），MRR $19,958，累计实收 $158,990。  
-  归档：`articles/4356-第-52-期-2-到-5-人做的-ClauseMint-2026-年-11-月实-mint.md` · 原文：https://mszmj.com/s/b-27358523-clausemint/
-- 2026-12-28 · [第 50 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,879，比 3 个月前涨了 215%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-docketping.html)（闷声赚美金） — 盯着美国各州法院和商标局公开排期变动并给律师发短信提醒的监控服务，按绑定的案号数量按月扣费：2026-11 实收 $7,879（较 3 个月前 +215%），MRR $6,934，累计实收 $55,390。  
-  归档：`articles/4357-第-50-期-一人公司做的-DocketPing-2026-年-11-月实收-7-ping.md` · 原文：https://mszmj.com/s/b-27358523-docketping/
-- 2026-12-28 · [第 51 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,679，比 3 个月前涨了 418%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-reeldraft.html)（闷声赚美金） — 给电商品牌批量生成真人感开箱口播分镜和提词脚本的网页工具，不投广告靠 TikTok 卖家社群口碑传播：2026-11 实收 $9,679（较 3 个月前 +418%），MRR $8,518，累计实收 $67,990。  
-  归档：`articles/4358-第-51-期-一人公司做的-ReelDraft-2026-年-11-月实收-9--raft.md` · 原文：https://mszmj.com/s/b-27358523-reeldraft/
-- 2026-12-28 · [第 54 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,347，比 3 个月前涨了 182%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-meetinggong.html)（闷声赚美金） — 挂在远程视频会议角落按参会人数与平均时薪实时跳表计费，会议预算超支自动敲响铜锣音效提醒收尾的团队插件：2026-11 实收 $21,347（较 3 个月前 +182%），MRR $18,785，累计实收 $149,570。  
-  归档：`articles/4359-第-54-期-2-到-5-人做的-MeetingGong-2026-年-11-月-gong.md` · 原文：https://mszmj.com/s/b-3ae64d67-meetinggong/
-- 2026-12-28 · [第 52 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,147，比 3 个月前涨了 163%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-porchchime.html)（闷声赚美金） — 贴在入户门框上的防水二维码门牌，外卖和快递员扫码即可看到住户实时切换的婴儿熟睡勿按门铃等多语种提示：2026-11 实收 $12,147（较 3 个月前 +163%），MRR $10,689，累计实收 $85,170。  
-  归档：`articles/4360-第-52-期-一人公司做的-PorchChime-2026-年-11-月实收-1-hime.md` · 原文：https://mszmj.com/s/b-3ae64d67-porchchime/
-- 2026-12-28 · [第 53 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,947，比 3 个月前涨了 208%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-receiptorigami.html)（闷声赚美金） — 帮市集手作木工和陶艺摊主用普通便携热敏打印机打出带复古插画边框与器物保养指南小票的蓝牙排版工具：2026-11 实收 $15,947（较 3 个月前 +208%），MRR $14,033，累计实收 $111,770。  
-  归档：`articles/4361-第-53-期-一人公司做的-ReceiptOrigami-2026-年-11-月-gami.md` · 原文：https://mszmj.com/s/b-3ae64d67-receiptorigami/
-- 2026-12-28 · [第 50 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,431，比 3 个月前涨了 188%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-pigeonfax.html)（闷声赚美金） — 专门帮北美小镇老派律所和牙科诊所把网页预约表单自动排版成黑白传真件发往固话传真机的轻量接口服务：2026-11 实收 $19,431（较 3 个月前 +188%），MRR $17,099，累计实收 $136,110。  
-  归档：`articles/4362-第-50-期-一人公司做的-PigeonFax-2026-年-11-月实收-19-nfax.md` · 原文：https://mszmj.com/s/b-9167358c-pigeonfax/
-- 2026-12-28 · [第 49 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,231，比 3 个月前涨了 312%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-9167358c-turtlechart.html)（闷声赚美金） — 给欧美爬宠饲主记录陆龟和守宫冬眠期每日克重变化、甲壳生长比与温箱湿度异常短信告警的记录工具：2026-11 实收 $11,231（较 3 个月前 +312%），MRR $9,883，累计实收 $78,710。  
-  归档：`articles/4363-第-49-期-一人公司做的-TurtleChart-2026-年-11-月实收--hart.md` · 原文：https://mszmj.com/s/b-9167358c-turtlechart/
 - 2026-12-28 · [第 52 期，一个人做的 PeptIQ，2026 年 11 月真实收款 2.2 万美元，比 3 个月前涨了 4%](https://kingdom7594.github.io/overseas-site-kb/article/s9-peptiq.io.html)（闷声赚美金） — 肽类知识、用药方案与健康指标管理应用 PeptIQ；2026-11 实收 2.21 万美元、较 3 个月前 +4%，MRR 1.59 万美元、1,678 个活跃订阅，累计实收 16.98 万美元。  
   归档：`articles/4364-第-52-期-一个人做的-PeptIQ-2026-年-11-月真实收款-2-2--q.io.md` · 原文：https://mszmj.com/s/peptiq.io/
 - 2026-12-28 · [第 53 期，PostEverywhere，2026 年 11 月真实收款 1.3 万美元，比 3 个月前涨了 56%](https://kingdom7594.github.io/overseas-site-kb/article/s9-posteverywhere.ai.html)（闷声赚美金） — 让 AI 智能体通过命令行、MCP 或接口自动定时发布和管理社交媒体的工具 PostEverywhere；2026-11 实收 1.33 万美元、较 3 个月前 +56%，MRR 1.32 万美元、655 个活跃订阅，累计实收 8.74 万美元。  
   归档：`articles/4365-第-53-期-PostEverywhere-2026-年-11-月真实收款-1--e.ai.md` · 原文：https://mszmj.com/s/posteverywhere.ai/
-- 2026-12-27 · [第 48 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,879，比 3 个月前涨了 264%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-kettletone.html)（闷声赚美金） — 用电脑麦克风识别烧水壶沸腾前的高频声波，到 85 度泡绿茶或 93 度手冲咖啡时自动弹窗提醒的桌面状态栏工具，单价 14 美元买断：2026-11 实收 $14,879（较 3 个月前 +264%），MRR $13,094，累计实收 $104,390。  
-  归档：`articles/4341-第-48-期-一人公司做的-KettleTone-2026-年-11-月实收-1-tone.md` · 原文：https://mszmj.com/s/b-27358523-kettletone/
-- 2026-12-27 · [第 49 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,479，比 3 个月前涨了 168%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-27358523-menuvox.html)（闷声赚美金） — 出国旅游拍外文菜单直接标出过敏原、菜品实拍图和当地小费规矩的手机应用，支持买断和周卡：2026-11 实收 $6,479（较 3 个月前 +168%），MRR $5,702，累计实收 $45,590。  
-  归档：`articles/4342-第-49-期-一人公司做的-MenuVox-2026-年-11-月实收-6-47-uvox.md` · 原文：https://mszmj.com/s/b-27358523-menuvox/
-- 2026-12-27 · [第 50 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,447，比 3 个月前涨了 342%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-briskledger.html)（闷声赚美金） — 帮跨境独立站卖家自动核对 Stripe 与 PayPal 多币种退款和税单的记账小工具，接上只读账单两分钟出月度损益表：2026-11 实收 $18,447（较 3 个月前 +342%），MRR $16,233，累计实收 $129,270。  
-  归档：`articles/4343-第-50-期-一人公司做的-BriskLedger-2026-年-11-月实收--dger.md` · 原文：https://mszmj.com/s/b-3ae64d67-briskledger/
-- 2026-12-27 · [第 51 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,447，比 3 个月前涨了 154%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-cactusmood.html)（闷声赚美金） — 微距拍摄多肉和观叶植物叶片褶皱状态，判断是缺水干瘪还是闷根化水并给出浇水间隔建议的养花小助手：2026-11 实收 $7,447（较 3 个月前 +154%），MRR $6,553，累计实收 $52,270。  
-  归档：`articles/4344-第-51-期-一人公司做的-CactusMood-2026-年-11-月实收-7-mood.md` · 原文：https://mszmj.com/s/b-3ae64d67-cactusmood/
-- 2026-12-27 · [第 49 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,747，比 3 个月前涨了 285%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-subquill.html)（闷声赚美金） — 把长播客和访谈录音一键拆成双语字幕切片与邮件摘要的创作者工具，按导出分钟数卖充值包：2026-11 实收 $14,747（较 3 个月前 +285%），MRR $12,977，累计实收 $103,370。  
-  归档：`articles/4345-第-49-期-一人公司做的-SubQuill-2026-年-11-月实收-14--uill.md` · 原文：https://mszmj.com/s/b-3ae64d67-subquill/
 - 2026-12-27 · [DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元](https://kingdom7594.github.io/overseas-site-kb/article/s9-datafa.st.html)（闷声赚美金） — 收入归因分析工具 DataFast 把访客来源与 Stripe 等收款回调打通；2026-11 实收 2.67 万美元（较 3 个月前 -3%），MRR 2.48 万美元、1,149 个活跃订阅，累计实收 37.47 万美元。  
   归档：`articles/4346-DataFast-43-万粉丝独立开发者转做收入归因统计工具-熬过-4-个月冷启-a.st.md` · 原文：https://mszmj.com/s/datafa.st/
 - 2026-12-27 · [第 48 期，DecorAI，2026 年 11 月真实收款 3,176 美元，比 3 个月前涨了 171%](https://kingdom7594.github.io/overseas-site-kb/article/s9-decorai.io.html)（闷声赚美金） — AI 房间/外立面/花园重设计工具 DecorAI：上传照片几秒出效果图；2026-11 实收 3,176 美元、较 3 个月前 +171%，MRR 3,045 美元、127 个活跃订阅。  
@@ -7006,10 +6908,6 @@
   归档：`articles/4348-第-49-期-一个人做的-Harmar-AI-2026-年-11-月真实收款-3-r.ai.md` · 原文：https://mszmj.com/s/harmar.ai/
 - 2026-12-27 · [第 50 期，一个人做的 StageBuilder Pro，2026 年 11 月真实收款 2,348 美元，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-stagebuilderpro.com.html)（闷声赚美金） — 二维/三维舞台布局与技术服务文档工具 StageBuilder Pro；2026-11 实收 2,348 美元、较 3 个月前 +194%，MRR 1,908 美元、199 个活跃订阅。  
   归档：`articles/4349-第-50-期-一个人做的-StageBuilder-Pro-2026-年-11--.com.md` · 原文：https://mszmj.com/s/stagebuilderpro.com/
-- 2026-12-26 · [第 48 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,647，比 3 个月前涨了 194%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-clausemint.html)（闷声赚美金） — 专门给欧美自由职业者和外包工作室审合同赔付条款的小网站，上传 PDF 标出甲方埋的延迟结款陷阱，单次收费 29 美元：2026-11 实收 $22,647（较 3 个月前 +194%），MRR $19,929，累计实收 $158,670。  
-  归档：`articles/4331-第-48-期-2-到-5-人做的-ClauseMint-2026-年-11-月实-mint.md` · 原文：https://mszmj.com/s/b-3ae64d67-clausemint/
-- 2026-12-26 · [第 47 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,647，比 3 个月前涨了 418%](https://kingdom7594.github.io/overseas-site-kb/article/s9-b-3ae64d67-reeldraft.html)（闷声赚美金） — 给电商品牌批量生成真人感开箱口播分镜和提词脚本的网页工具，不投广告靠 TikTok 卖家社群口碑传播：2026-11 实收 $9,647（较 3 个月前 +418%），MRR $8,489，累计实收 $67,670。  
-  归档：`articles/4332-第-47-期-一人公司做的-ReelDraft-2026-年-11-月实收-9--raft.md` · 原文：https://mszmj.com/s/b-3ae64d67-reeldraft/
 - 2026-12-26 · [第 46 期，一个人做的 Car Dealer Tracker，2026 年 11 月真实收款 2,093 美元，比 3 个月前涨了 257%](https://kingdom7594.github.io/overseas-site-kb/article/s9-cardealertracker.app.html)（闷声赚美金） — 面向手机和平板的车行管理应用，把车辆库存、开支、销售、客户跟进、团队权限、云同步、配件、报表和单车利润放在同一个工作台里：2026-11 实收 $2,093（较 3 个月前 +257%），MRR $1,701、95 个活跃订阅，累计实收 $11.3K。  
   归档：`articles/4333-第-46-期-一个人做的-Car-Dealer-Tracker-2026-年-1-.app.md` · 原文：https://mszmj.com/s/cardealertracker.app/
 - 2026-12-26 · [第 45 期，一个人做的 Conductor，2026 年 11 月真实收款 5.3 万美元，比 3 个月前涨了 45%](https://kingdom7594.github.io/overseas-site-kb/article/s9-conductor.is.html)（闷声赚美金） — 对接 QuickBooks Desktop 和 Enterprise 版的开发接口：2026-11 实收 $53.1K（较 3 个月前 +45%），MRR $60.4K、443 个活跃订阅，累计实收 $615.7K。  
@@ -9053,7 +8951,7 @@
 
 ## 工具·心态·公告（683 篇）
 
-- 2027-01-01 · [黑科技，让安卓上直接跑 Winodws 应用程序！](https://kingdom7594.github.io/overseas-site-kb/article/s13-984.html.html)（独元殇） — 独元殇分享开源项目 PocketNT：在安卓手机上直接运行 Windows 程序（如 exe），APK 仅 2.7MB、首次需下载微软约 6GB Win11 依赖；通过用户态 NT 内核把 Windows 程序与官方 DLL 加载进安卓进程、图形走 Vulkan，实测 Git/Node.js/Python/7-Zip/VLC 等可用；作者提醒基本没有安全检查、只应打开可信 exe，手机还会明显发烫甚至宕机。  
+- 2027-01-01 · [黑科技，让安卓上直接跑 Winodws 应用程序！](https://kingdom7594.github.io/overseas-site-kb/article/s13-984.html.html)（独元殇） — 独元殇分享开源项目 PocketNT：在安卓手机上直接运行 Windows 程序（如 exe），APK 仅 2.7MB、首次需下载微软约 6GB Win11 依赖；通过用户态 NT 内核把 Windows 程序与官方 DLL 加载进安卓进程、图形走 Vulkan，据项目说明已测试 Git/Node.js/Python/7-Zip/VLC 等可用；博主提醒基本没有安全检查、只应打开可信 exe，手机还会明显发烫甚至宕机。  
   归档：`articles/5176-黑科技-让安卓上直接跑-Winodws-应用程序-html.md` · 原文：https://www.ccgxk.com/984.html
 - 2026-12-31 · [清华大佬开源 AI 剪辑神器，超流畅！](https://kingdom7594.github.io/overseas-site-kb/article/s13-983.html.html)（独元殇） — 独元殇分享清华毕业生 riverisbuilding 开源的 AI 剪辑框架 openfilm：GitHub 近 1.3 万 Star、完全开源免费，可让 AI Agent 实时剪辑口播/绘本/讲解/小广告/音乐 MV 并加字幕，支持去口误、去黑边与 4K，适合先让 AI 粗剪再人工精修。  
   归档：`articles/5169-清华大佬开源-AI-剪辑神器-超流畅-html.md` · 原文：https://www.ccgxk.com/983.html
