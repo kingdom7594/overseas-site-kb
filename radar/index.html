@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>出海雷达 · 网站出海知识库</title>
+<meta name="description" content="出海雷达：AI 工具站增长情报（全量站点、流量曲线、渠道、关键词、外链库），基线来自 AI Tools Radar 开源数据。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <span class="brand">网站出海知识库</span>
+    <a href="#">新手路线</a><a href="#">进阶路线</a><a href="#">最佳实战</a><a href="#">案例</a><a href="#">行动库</a><a href="#">分类</a><a href="#">工具</a><a href="#">资源</a><a href="#" class="on">出海雷达</a><a href="#">博客</a><a href="#">日志</a>
+  </div>
+</div>
+<div class="wrap hero">
+  <div class="hero-row">
+    <div class="brandbox">
+      <div class="rlogo">雷</div>
+      <div>
+        <h1>出海雷达 <span class="tagpill">阶段 1 基线 · 快照 2026-09-28</span></h1>
+        <p class="sub">AI 工具站增长情报：全量站点、流量曲线、渠道、关键词、外链库。基线来自开源项目 <b>AI Tools Radar</b>（ppop123/ai-tools-radar，MIT），后续按周接入免费刷新源与 20+ 雷达增强。</p>
+      </div>
+    </div>
+    <div class="herometa">
+      <div class="herosearch"><input id="q" type="search" placeholder="搜索站点 / 域名 / 分类…（按 / 聚焦）"></div>
+      <span class="datapill"><span class="dot"></span>数据基线 <b>2026-09-28</b></span>
+      <button class="btn" id="openData">数据口径与刷新计划</button>
+    </div>
+  </div>
+  <div class="notice">
+    <b>基线快照说明：</b>页面数据为 2026-09-28 开源快照，不代表当前实时流量；流量/反链为第三方估算口径，外链明细每域仅 top 100。当前阶段只做 <b>基线</b>，不混入资源导航/知识库；变化榜、新词/游戏雷达、订单收入验证、新站雷达等增强模块列入下一阶段。
+    <a href="#" id="openData2">查看字段覆盖与刷新计划 →</a>
+  </div>
+  <div class="stats" id="stats"></div>
+</div>
+<div class="wrap">
+  <div class="tabs" id="tabs"></div>
+</div>
+<div class="wrap">
+  <div class="explorer">
+    <aside class="side" id="sidebar">
+      <h4>分类（AI 工具站）</h4>
+      <div id="catlist"></div>
+      <div class="divider"></div>
+      <button class="btn sm" id="resetFilters" style="width:100%;justify-content:center">重置筛选</button>
+    </aside>
+    <main class="content">
+      <!-- TOP -->
+      <section class="panel on" id="panel-top">
+        <div class="toolrow">
+          <label>免费模式 <select id="topFree"><option value="">全部</option><option value="free">免费</option><option value="freemium">免费+付费</option><option value="paid">付费</option></select></label>
+          <label>排序 <select id="topSort">
+            <option value="v">月访问量 ↓</option><option value="st">自然流量 ↓</option><option value="b">反链 ↓</option>
+            <option value="g">全球排名 ↑</option><option value="r">注册时间 ↓</option><option value="m">环比 ↓</option>
+          </select></label>
+          <span class="spacer"></span>
+          <span class="count" id="topCount"></span>
+          <button class="btn sm" id="topCsv">导出 CSV</button>
+        </div>
+        <div class="hint">全量 <b>23,149</b> 个 AI 工具站；点击任意行查看 12 月流量曲线、渠道构成与头部关键词。<b>“—”</b> 表示基线未覆盖该字段，不参与排序。</div>
+        <div class="tblwrap"><table class="rt" id="topTable"><thead></thead><tbody></tbody></table></div>
+        <div class="pager" id="topPager"></div>
+      </section>
+      <!-- GROWTH -->
+      <section class="panel" id="panel-growth">
+        <div class="toolrow">
+          <label>最低月访问 <select id="minVis">
+            <option value="1000">≥ 1,000</option><option value="10000" selected>≥ 10,000</option><option value="50000">≥ 50,000</option><option value="100000">≥ 100,000</option>
+          </select></label>
+          <label>免费模式 <select id="growthFree"><option value="">全部</option><option value="free">免费</option><option value="freemium">免费+付费</option><option value="paid">付费</option></select></label>
+          <span class="spacer"></span>
+          <span class="count" id="growthCount"></span>
+          <button class="btn sm" id="growthCsv">导出 CSV</button>
+        </div>
+        <div class="hint">只统计有环比数据且月访问达门槛的站点（共 <b id="momTotal">4,021</b> 站有环比）；环比 = 最近月较上月变化，原值 &lt; 500 不计，涨幅封顶 <b>+999%</b>。数据是 2026-09 快照，不是实时。</div>
+        <div class="tblwrap"><table class="rt" id="growthTable"><thead></thead><tbody></tbody></table></div>
+        <div class="pager" id="growthPager"></div>
+      </section>
+      <!-- NEW -->
+      <section class="panel" id="panel-new">
+        <div class="toolrow">
+          <label>注册时间 <select id="newDays"><option value="90" selected>≤ 90 天</option><option value="180">≤ 180 天</option><option value="365">≤ 365 天</option></select></label>
+          <label>免费模式 <select id="newFree"><option value="">全部</option><option value="free">免费</option><option value="freemium">免费+付费</option><option value="paid">付费</option></select></label>
+          <label><input type="checkbox" id="newTraffic"> 仅看有流量数据</label>
+          <label>排序 <select id="newSort"><option value="r">注册时间 ↓</option><option value="v">月访问量 ↓</option><option value="m">环比 ↓</option></select></label>
+          <span class="spacer"></span>
+          <span class="count" id="newCount"></span>
+          <button class="btn sm" id="newCsv">导出 CSV</button>
+        </div>
+        <div class="hint">相对快照日 <b>2026-09-28</b> 倒推的注册新站；部分站点有注册日期但无流量数据（基线未覆盖）。阶段 2 将接入 <b>新注册域名 NRD / 证书日志 / Product Hunt / Show HN</b> 做每日新品雷达。</div>
+        <div class="tblwrap"><table class="rt" id="newTable"><thead></thead><tbody></tbody></table></div>
+        <div class="pager" id="newPager"></div>
+      </section>
+      <!-- LIB -->
+      <section class="panel" id="panel-lib">
+        <div class="lookup">
+          <h3>竞品外链反查 <span class="badgebox">每域 top 100 · 非全量</span></h3>
+          <p>输入竞品域名，查看给它 dofollow 外链的来源页（按权重分排序）。原型内置 10 个域示例；正式版覆盖 2,257 个域、22.3 万行明细，按需加载。</p>
+          <form id="compForm"><input id="compDom" placeholder="例如 chatgpt.com" value="chatgpt.com"><button class="btn primary" type="submit">反查外链</button></form>
+          <div class="lres" id="compResult"></div>
+        </div>
+        <div class="toolrow">
+          <label>搜来源页 <input id="libQ" placeholder="域名 / 标题 / 平台…" style="width:220px"></label>
+          <span class="spacer"></span>
+          <span class="count" id="libCount"></span>
+          <button class="btn sm" id="libCsv">导出 CSV</button>
+        </div>
+        <div class="hint">外链库共 <b>12,000</b> 个真实给出过 dofollow 外链的页面；原型展示前 260 条示例。权重分 <b>ascore</b> 越高越值得优先争取。</div>
+        <div class="tblwrap"><table class="rt" id="libTable"><thead></thead><tbody></tbody></table></div>
+        <div class="pager" id="libPager"></div>
+      </section>
+      <!-- OPPS -->
+      <section class="panel" id="panel-opps">
+        <div class="hint" style="margin-bottom:12px">以下为 <b>阶段 2 / 3</b> 规划模块（原型占位）：先把 ai-tools-radar 基线跑稳，再逐个叠加 20+ 雷达能力，最后接知识库。</div>
+        <div id="signalsBlock"></div>
+        <div class="opps-grid">
+          <div class="oplan"><div class="ph">阶段 2 · 变化信号</div><h3>变化榜</h3><p>新上榜 / 飙升 / 掉榜 / 常青。基于我们自己每周快照 + 排名代理（Tranco、Cloudflare Radar、CrUX）的排名变化。</p><div class="src">借鉴：Keywords Cafe · Stripe 引荐流量榜 · trendis.money</div></div>
+          <div class="oplan"><div class="ph">阶段 2 · 新词/游戏</div><h3>新词 & 游戏雷达</h3><p>新词流、7/30 天趋势验证、游戏站/Wiki 两套模型与建站建议、X 24h 热度。</p><div class="src">借鉴：findnews.me · Top Games Wiki · game-name-radar · spike24h</div></div>
+          <div class="oplan"><div class="ph">阶段 2 · 收入验证</div><h3>订单 / 收入验证</h3><p>给榜上站点加“是否真赚钱”的验证层：Stripe/Creem 订单信号、已验证 MRR/ARR、真实案例。</p><div class="src">借鉴：whattobuild.today · TrustMRR · Starter Story · ARRFounder</div></div>
+          <div class="oplan"><div class="ph">阶段 2 · 新站发现</div><h3>新站雷达</h3><p>每日新注册域名 / 证书日志 / 发布渠道 → 过滤 parked → 抓标题、定价、支付栈、广告像素。</p><div class="src">借鉴：newsiteradar.app · smet.cz NRD · Product Hunt / Show HN</div></div>
+          <div class="oplan"><div class="ph">阶段 2 · 趋势词</div><h3>趋势词雷达</h3><p>按产品词根看 Google Trends 飙升词、相关查询；只对 Top 站和候选新品验证。</p><div class="src">借鉴：easystarter.dev/trends · Google Trends · trendsfetch</div></div>
+          <div class="oplan"><div class="ph">阶段 3 · 知识库</div><h3>知识库联动</h3><p>站点 ↔ 资源导航条目 ↔ 文章/案例/Playbook 证据；关注列表、每周简报、CSV 导出、候选池流转。</p><div class="src">取自：资源导航 · 5129 篇文章 · 154 个案例</div></div>
+        </div>
+        <div class="roadmap">
+          <h3>刷新与集成顺序（roadmap）</h3>
+          <ol>
+            <li><b>阶段 1（当前原型）：</b>直接采用 ai-tools-radar 作为基线：全量 23,149 站 + 4 视图 + 完整数据口径说明；搭建自己的周快照与差异层。</li>
+            <li><b>阶段 2：</b>零预算增量刷新（Tranco / Cloudflare Radar / CrUX 排名代理 + NRD/CT/PH/Show HN 新站发现 + trendsfetch 趋势 + 自己抓首页/sitemap），再逐个叠加 20+ 雷达模块。</li>
+            <li><b>阶段 3：</b>接入知识库资源导航、文章/案例证据、每周简报与候选池，与现有「时效雷达」分工。</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<div class="wrap">
+  <footer class="sitefoot">
+    <p><b>出海雷达 · 高保真原型</b> · 基线数据来自 <a href="https://github.com/ppop123/ai-tools-radar" target="_blank" rel="noopener">ppop123/ai-tools-radar</a>（MIT 代码，数据快照 2026-09-28，仅供研究参考）。流量/排名为 Similarweb 口径估算，反链为 Semrush 口径，外链明细每域仅 top 100。原型仅用于确认产品与交互，不代表实时数据。</p>
+    <p>下一步：数据刷新层（排名代理 + 新站发现 + 周快照） → 20+ 雷达增强 → 知识库集成。</p>
+  </footer>
+</div>
+
+<div class="mask" id="mask"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dh"><div class="t"><h3 id="d-name"></h3><div class="domain" id="d-domain"></div><div class="subbadges" id="d-badges"></div></div><button class="x" id="d-close">×</button></div>
+  <div class="db" id="d-body"></div>
+</aside>
+
+<div class="modal" id="dataModal">
+  <div class="mbox">
+    <h2>数据口径与刷新计划 <button class="x" id="closeData">×</button></h2>
+    <p>当前页面是「出海雷达」的<b>阶段 1 基线</b>：完整采用开源项目 AI Tools Radar 的快照数据与四视图设计，用于确认产品形态。它<b>不是实时数据</b>，字段覆盖也不完整，下面写清楚每一项的现状与后续刷新方案。</p>
+    <h3>基线快照现状</h3>
+    <table class="coverage">
+      <thead><tr><th>字段 / 数据</th><th>基线覆盖</th><th>口径与限制</th><th>后续刷新计划</th></tr></thead>
+      <tbody>
+        <tr><td>AI 工具站名录</td><td><b>23,149</b> 站</td><td>开源快照 2026-09-28；主要来自落地页 + 目录 sitemap 发现，LLM 分类</td><td>保留全量基线 + 每周增量（NRD / CT 日志 / Product Hunt / Show HN / GitHub）</td></tr>
+        <tr><td>月访问量估算</td><td><b>13,600</b> 站</td><td>Similarweb 口径估算值，不是精确值</td><td>先用 Tranco / Cloudflare Radar / CrUX 做排名代理周更；付费再校准</td></tr>
+        <tr><td>12 月流量曲线</td><td><b>4,463</b> 站</td><td>月度估算，部分站缺失</td><td>每周快照留档，自建趋势序列；历史仍用基线</td></tr>
+        <tr><td>环比（MoM）</td><td><b>4,021</b> 站</td><td>最近两月估算对比；前值 &lt;500 不计，封顶 +999%</td><td>每次刷新重算；无数据不参与增长榜</td></tr>
+        <tr><td>自然搜索流量</td><td>部分站点</td><td>Semrush 口径估算，大量为空</td><td>阶段 2 用 DataForSEO / Semrush 按需补齐头部站点</td></tr>
+        <tr><td>头部关键词</td><td><b>4,288</b> 站</td><td>Semrush 口径 top 关键词快照</td><td>先用 Google Trends / 自动补全做趋势词验证，再按预算补量</td></tr>
+        <tr><td>反链数 / 外链库</td><td><b>2,158</b> 站有反链数；<b>12,000</b> 个外链页面；<b>2,257</b> 个域有明细</td><td>Semrush dofollow 快照；每域明细仅 top 100，不是全量来源</td><td>OpenPageRank / Common Crawl 做权威度；DataForSEO Backlinks 按需查</td></tr>
+        <tr><td>域名注册时间</td><td><b>20,386</b> 站</td><td>RDAP / 第三方补全；部分为空</td><td>RDAP 每周校验；NRD 日更发现真正的新域名</td></tr>
+      </tbody>
+    </table>
+    <h3>已知局限（按现状如实使用）</h3>
+    <ul>
+      <li><b>快照不新：</b>数据停留在 2026-09-28，所有榜单只代表该时点；页面每个视图都标了快照日期，不写“实时”。</li>
+      <li><b>估算值：</b>流量、排名、反链都是第三方模型估算值，不适合当作财务/投资数据引用。</li>
+      <li><b>字段缺失：</b>没有流量的站点排在总榜尾部或增长榜之外；缺失统一显示 “—”。</li>
+      <li><b>覆盖范围：</b>只覆盖 AI 工具站；游戏站、非 AI 工具、独立站后续靠新增来源扩展。</li>
+      <li><b>明细截断：</b>外链明细每域只保留 top 100；外链库原型只展示前 260 条示例。</li>
+      <li><b>版权/署名：</b>代码 MIT；数据版权归原作者所有，仅供研究参考，本页保留原仓库署名与免责声明。</li>
+    </ul>
+    <h3>零预算刷新计划（阶段 2，逐层上线）</h3>
+    <div class="plan-grid">
+      <div class="plan"><b>L0 快照与差异层</b>每周存一期快照，自动产出新上榜 / 飙升 / 掉榜 / 缺失变化；每个字段带数据截至日期。</div>
+      <div class="plan"><b>L1 流量排名代理（周更）</b>Tranco 日榜（Top 1M）、Cloudflare Radar API（周桶 + top100）、Chrome UX Report（月桶）→ 排名变化而非伪造访问量。</div>
+      <div class="plan"><b>L2 新站 / 新品发现（日更）</b>smet.cz NRD / WhoisDS 新注册域名、证书透明日志、Product Hunt RSS、Show HN、GitHub Trending、HF Spaces。</div>
+      <div class="plan"><b>L3 趋势 / 关键词（周更）</b>trendsfetch / trendspyg + 自动补全 + Bing；Google Trends API alpha 可申请。</div>
+      <div class="plan"><b>L4 外链 / 权威度</b>OpenPageRank、Common Crawl Web Graph；自站用 GSC/Bing WMT；竞品按需用 DataForSEO（1000 行约 $0.06）。</div>
+      <div class="plan"><b>L5 基础信息 / 技术栈</b>抓首页、定价页、sitemap、支付脚本与广告像素；RDAP 校验注册时间；定期链接巡检。</div>
+    </div>
+    <h3>原仓库说明</h3>
+    <p>AI Tools Radar（<a href="https://github.com/ppop123/ai-tools-radar" target="_blank" rel="noopener">ppop123/ai-tools-radar</a>）：纯静态站点，MIT；数据快照 2026-09-28。其采集管道依赖私有数据湖，未包含在开源仓库中，因此我们不依赖原脚本自动更新，而是按上面的 L0–L5 自建刷新。</p>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+ "snapshot_date": "2026-09-28",
+ "generated_at": "2027-01-03 03:59:43",
+ "source": {
+  "name": "AI Tools Radar",
+  "repo": "https://github.com/ppop123/ai-tools-radar",
+  "license": "MIT (code); data research use only",
+  "snapshot": "2026-09-28"
+ },
+ "counts": {
+  "sites": 23149,
+  "with_visits": 13600,
+  "with_mom": 4021,
+  "with_monthly": 4463,
+  "with_keywords": 4288,
+  "with_backlinks": 2158,
+  "library_pages": 12000,
+  "link_domains": 2257
+ },
+ "notes": [
+  "流量/排名为 SimilarWeb 口径估算，反链为 Semrush 口径估算，仅研究参考",
+  "外链明细每域仅 top 100（按权重分降序），不是全量",
+  "数据为 2026-09-28 基线快照；页面不会将其表述为实时数据"
+ ],
+ "data_version": "20270103035943"
+}
