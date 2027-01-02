@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>模板资产 · 可执行清单与表格 · 网站出海知识库</title>
+<meta name="description" content="出海独立站可下载执行清单与 CSV 模板，附来源文章">
+<link rel="stylesheet" href="style.css?v=202701021833">
+</head>
+<body>
+<style>
+.p1sub{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.p1sub a{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13px}
+.p1sub a.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+.p1grid{display:grid;gap:14px}
+.p1card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.p1card h2{margin:0 0 6px;font-size:20px;line-height:1.35}
+.p1card h3{margin:18px 0 8px;font-size:16px}
+.p1card p{margin:6px 0}
+.p1card .muted{color:var(--muted);font-size:13px}
+.p1chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.p1chip{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px}
+.p1chip.warn{background:var(--warn-soft);color:var(--warn)}
+.p1chip.gray{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.p1card ol{padding-left:22px;margin:8px 0}
+.p1card ol li{margin:5px 0}
+.p1evi{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.p1evi a{font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:3px 8px;background:var(--bg)}
+.p1case{border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:8px 0;font-size:13px;color:var(--muted)}
+.p1case b{color:var(--ink)}
+.p1table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0}
+.p1table th,.p1table td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}
+.p1table th:first-child,.p1table td:first-child{text-align:left}
+.p1table th{color:var(--muted);font-weight:600;font-size:12.5px}
+.p1pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;max-height:360px;font-size:12.5px;white-space:pre-wrap;line-height:1.55}
+.p1hero-note{background:var(--warn-soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0;font-size:13.5px;color:var(--ink)}
+.p1filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.p1radaritem{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.p1radaritem h4{margin:0 0 4px;font-size:14.5px;line-height:1.45}
+.p1radaritem .meta{color:var(--muted);font-size:12.5px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.p1steps{margin:6px 0 0;padding-left:20px}
+.p1steps li{margin:4px 0}
+details.p1details summary{cursor:pointer;color:var(--accent);font-size:13px;margin:6px 0}
+</style><div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="playbooks.html">行动库</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a href="updates.html">日志</a></div>
+<header class="hero"><h1>模板资产<span class="h1sub">可下载、可执行、可追溯</span></h1>
+<p class="sub">把通过证据门槛的精选层步骤汇编为可直接使用的清单与表格；每个资产都列出依据的来源文章，不引入无出处的步骤。</p>
+<div class="stats"><span class="stat"><b>4</b> 个可下载资产</span><span class="stat">Markdown / CSV</span><span class="stat">依据来源可点回全文</span></div>
+</header>
+<div class="p1sub"><a href="playbooks.html">Playbook + 诊断树</a><a href="benchmarks.html">Benchmark</a><a class="on" href="assets.html">模板资产</a><a href="radar.html">时效雷达</a></div>
+<div class="p1hero-note">模板只处理“执行顺序与记录格式”，不替代原文；平台政策、费率与界面会变化，执行前请结合 <a href="radar.html">时效雷达</a> 查看是否标记需复核。</div>
+<div class="p1grid"><div class="p1card" id="asset-site-launch">
+<div class="p1chips"><span class="p1chip">Markdown</span><span class="p1chip gray">来自：新站上线防死清单 / 三层埋点与统计体系</span></div>
+<h2>新站上线前检查清单</h2><p>上线前逐项勾选；每项来自知识库实操步骤与来源文章。</p>
+<p><a class="btn" href="assets/asset-site-launch.md" download>下载 asset-site-launch.md →</a></p>
+
+<h3>文件预览</h3><pre class="p1pre"># 新站上线前检查清单
+
+&gt; 上线前逐项勾选；每项来自知识库实操步骤与来源文章。
+
+生成时间：2027-01-02 · 证据门槛：来源文章≥2 且步骤≥2
+
+## 新站上线防死清单
+
+- [ ] 上线前按 15 步检查清单逐项过：TDK、canonical、sitemap、索引、内链
+- [ ] 上线后没流量：按 5 步自救诊断清单排查收录/内容/内链/外链
+- [ ] 避开 Google 垃圾内容红线：不采集、不堆词、不做低质 AI 批量页
+
+来源文章：在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单” (2026-05-30)；新站上线前 SEO 检查清单：15 项技术自查 (2026-05-30)；新站上线没流量怎么办：5 步自救诊断清单 (2026-06-28)；Google 垃圾内容政策，做网站需要关注的一些红线 (2026-06-05)；SEO 地基怎么打：Web 出海新手出关指南 (2026-10-17)；新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则 (2026-12-26)
+
+## 三层埋点与统计体系
+
+- [ ] 选型：GSC + Google Analytics / Plausible + Clarity + 自建 Umami
+- [ ] 埋点：GA4 事件上报 + 业务事件表 + 首触归因
+- [ ] 看数：从 PV/UV 到 AI 引用，知道每个渠道与转化来自哪里
+
+来源文章：独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案 (2026-11-22)；Google Analysis 事件上报 (2025-11-24)；Umami 自建教程：Vercel + Supabase 免费部署与踩坑 (2026-12-03)；别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？ (2026-08-30)；常见的数据分析工具 (2025-11-05)；New filtering and reporting capabilities in the Search Analytics API (2026-11-16)
+
+---
+说明：本清单由知识库精选层步骤与来源文章自动汇编，仅作执行辅助；政策、价格与平台规则请以原文/官网最新信息为准。
+</pre>
+<h3>依据文章</h3><div class="p1refs p1evi"><a class="ref" href="article/s2-2247486151.html">在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单”<i>2026-05-30</i></a><a class="ref" href="article/s7-new-site-technical-seo-checklist.html">新站上线前 SEO 检查清单：15 项技术自查<i>2026-05-30</i></a><a class="ref" href="article/s7-new-site-no-traffic-diagnosis.html">新站上线没流量怎么办：5 步自救诊断清单<i>2026-06-28</i></a><a class="ref" href="article/2247485859.html">Google 垃圾内容政策，做网站需要关注的一些红线<i>2026-06-05</i></a><a class="ref" href="article/s7-seo-foundations-beginner-guide.html">SEO 地基怎么打：Web 出海新手出关指南<i>2026-10-17</i></a><a class="ref" href="article/s10-new-site-rise-and-collapse.html">新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则<i>2026-12-26</i></a><a class="ref" href="article/s14-crawling-cdn.html">Moving to a CDN without overwhelming your origin (or blocking Googlebot)<i>2026-11-11</i></a><a class="ref" href="article/s11-seo-in-plain-language.html">搜索引擎优化到底怎么做？<i>2026-11-20</i></a><a class="ref" href="article/s7-three-layer-analytics-tracking.html">独立站数据埋点怎么做：GA4、业务事件表与首触归因三层方案<i>2026-11-22</i></a><a class="ref" href="article/2247484483.html">Google Analysis 事件上报<i>2025-11-24</i></a><a class="ref" href="article/s7-umami-self-host-vercel-supabase.html">Umami 自建教程：Vercel + Supabase 免费部署与踩坑<i>2026-12-03</i></a><a class="ref" href="article/s2-2247486887.html">别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？<i>2026-08-30</i></a><a class="ref" href="article/2247484343.html">常见的数据分析工具<i>2025-11-05</i></a><a class="ref" href="article/s14-search-analytics-api-update.html">New filtering and reporting capabilities in the Search Analytics API<i>2026-11-16</i></a></div>
+</div><div class="p1card" id="asset-pricing-payment">
+<div class="p1chips"><span class="p1chip">Markdown</span><span class="p1chip gray">来自：定价策略清单 / Stripe / PayPal 个人收款与防封</span></div>
+<h2>定价与收款风险检查清单</h2><p>定价前先检查收费点与收款合规；把风控和争议处理放在上线前。</p>
+<p><a class="btn" href="assets/asset-pricing-payment.md" download>下载 asset-pricing-payment.md →</a></p>
+
+<h3>文件预览</h3><pre class="p1pre"># 定价与收款风险检查清单
+
+&gt; 定价前先检查收费点与收款合规；把风控和争议处理放在上线前。
+
+生成时间：2027-01-02 · 证据门槛：来源文章≥2 且步骤≥2
+
+## 定价策略清单
+
+- [ ] 成本定价：覆盖支付/CDN/客服等隐性成本，确定毛利率
+- [ ] 价值/市场定价：参考同类与给用户的价值
+- [ ] 锚点 + 年费：高价位对照，年费默认勾选
+- [ ] 减少试用白嫖：筛高意向用户
+- [ ] 限时促销 + 退出挽留：制造稀缺与挽留优惠码
+- [ ] 心理价位：9.9 比 10 便宜不止 0.1
+- [ ] 手续费：定价时把 Stripe 手续费算进去，同一个产品可做不同定价
+- [ ] AI 产品定价：按可计数输出/用量或透明成本模型设计，别只按席位生搬硬套（AI 变现之争再次转向 / 一种透明的 AI 定价模型）
+- [ ] 订阅 vs 买断：持续交付、成本随用量增长的 SaaS 用按月/年订阅，并可用拆档提价拉高客单价（DataFast 9→19/39 美元、50% 循环分销）；本地处理、边际成本低的工具可试一次性买断（AI Toolbox 95% 收入来自买断），但需测算续费底盘与平台改版风险
+
+来源文章：定价策略 (2025-09-14)；定价小技巧 (2026-01-14)；同一个产品做不同定价 (2026-04-28)；涨价策略 (2026-03-15)；定价时需要考虑stripe 的手续费 (2026-01-06)；stripe 向上销售，提升客单价 (2026-05-11)
+
+## Stripe / PayPal 个人收款与防封
+
+- [ ] 准备：香港个人账户或美国公司 + Wise 港卡
+- [ ] 注册：Stripe 个人账户注册与产品/订阅配置
+- [ ] 收款设置：避免不必要的损耗，定价时把手续费算进去
+- [ ] 争议预防：开启 Radar 与 3DS 验证、提供服务协议和退款政策并在购买前确认、使用清晰账单描述、主动退还可疑项、发送订单确认邮件与自动收据
+- [ ] 风控规则：在 Radar 为 3DS 验证/阻断/人工审查加规则（如高风险评分、单卡多次尝试、争议或退款历史），并阻止风险评分高于 50 的交易（具体 Radar 风险阈值以 Stripe 官网/后台当前设置为准）
+- [ ] 争议处理：不要主动点同意（同意也会扣 15 美元争议费，还可能被反复薅羊毛）；先联系用户沟通并请其撤销争议后退款，保留邮件截图；按时间线整理证据，Stripe 证据只收文字不支持外链（具体争议费金额以 Stripe 官网/后台当前政策为准，不同时间/地区口径可能为 15 或 20 美元）
+- [ ] 对比：Stripe / PayPal / Creem 政策差异与提现路径
+
+来源文章：香港个人账户注册Stripe (2025-10-10)；Stripe注册到提现全流程 (2025-10-24)；stripe 收款设置，避免不必要的损耗 (2026-01-02)；雷达设置，防止stripe封号 (2026-01-27)；stripe第一次遇到争议，应该怎么处理 (2026-06-13)；Stripe、Paypal、Creem政策对比 (2026-05-21)
+
+---
+说明：本清单由知识库精选层步骤与来源文章自动汇编，仅作执行辅助；政策、价格与平台规则请以原文/官网最新信息为准。
+</pre>
+<h3>依据文章</h3><div class="p1refs p1evi"><a class="ref" href="article/2247483834.html">定价策略<i>2025-09-14</i></a><a class="ref" href="article/2247484885.html">定价小技巧<i>2026-01-14</i></a><a class="ref" href="article/2247485580.html">同一个产品做不同定价<i>2026-04-28</i></a><a class="ref" href="article/2247485198.html">涨价策略<i>2026-03-15</i></a><a class="ref" href="article/2247484839.html">定价时需要考虑stripe 的手续费<i>2026-01-06</i></a><a class="ref" href="article/2247485675.html">stripe 向上销售，提升客单价<i>2026-05-11</i></a><a class="ref" href="article/s17-usage-based-pricing-for-ai.html">The AI monetization debate shifts again<i>2026-10-07</i></a><a class="ref" href="article/s17-pass-through-pricing-for-ai.html">A transparent pricing model for AI<i>2026-11-22</i></a><a class="ref" href="article/s9-datafa.st.html">DataFast：43 万粉丝独立开发者转做收入归因统计工具，熬过 4 个月冷启动做到累计实收 37 万美元<i>2026-12-27</i></a><a class="ref" href="article/s9-ai-toolbox.co.html">AI Toolbox：给四大 AI 聊天框加文件夹的浏览器扩展，11 个月做到月收款近 3 万美元，95% 靠买断<i>2026-12-08</i></a><a class="ref" href="article/2247484110.html">香港个人账户注册Stripe<i>2025-10-10</i></a><a class="ref" href="article/2247484242.html">Stripe注册到提现全流程<i>2025-10-24</i></a><a class="ref" href="article/2247484803.html">stripe 收款设置，避免不必要的损耗<i>2026-01-02</i></a><a class="ref" href="article/2247484991.html">雷达设置，防止stripe封号<i>2026-01-27</i></a><a class="ref" href="article/2247485917.html">stripe第一次遇到争议，应该怎么处理<i>2026-06-13</i></a><a class="ref" href="article/2247485757.html">Stripe、Paypal、Creem政策对比<i>2026-05-21</i></a><a class="ref" href="article/s2-2247487509.html">Wise 港卡搞定 Stripe！避开号码泄露，送大家出海“三通一达”<i>2026-10-19</i></a><a class="ref" href="article/2247485427.html">Paypal 个人开通收款<i>2026-04-08</i></a></div>
+</div><div class="p1card" id="asset-ph-launch">
+<div class="p1chips"><span class="p1chip">Markdown</span><span class="p1chip gray">来自：Product Hunt 发布 SOP / 新站上线防死清单</span></div>
+<h2>Product Hunt 发布倒计时清单</h2><p>发布前预热与发布当天执行顺序；对应步骤来自精选层与来源文章。</p>
+<p><a class="btn" href="assets/asset-ph-launch.md" download>下载 asset-ph-launch.md →</a></p>
+
+<h3>文件预览</h3><pre class="p1pre"># Product Hunt 发布倒计时清单
+
+&gt; 发布前预热与发布当天执行顺序；对应步骤来自精选层与来源文章。
+
+生成时间：2027-01-02 · 证据门槛：来源文章≥2 且步骤≥2
+
+## Product Hunt 发布 SOP
+
+- [ ] T-21 至 T-7：明确目标用户、定位、页面素材、埋点与发布目标，确认产品可用、陌生用户能复述价值主张（Product Hunt Launch Playbook）
+- [ ] T-7 至 T-1：完成 tagline、描述、图库/演示、Maker comment 与值班表，确保页面草稿和回复责任人就绪（Product Hunt Launch Playbook）
+- [ ] 发布日：上线后邀请相关用户试用并反馈，持续回复评论；峰值时段 30 分钟内回复每一条评论（Win Product Hunt #1），不索票、不群发、不用虚假账号
+- [ ] 首评：用 6 个版本的首评模板讲清楚「解决什么问题、为谁做、和替代品比强在哪」（Product Hunt 首评模板）
+- [ ] T+1 至 T+7：跟进试用者、整理反馈、发布复盘，推进激活与留存；PH 流量 72 小时内会回落 80–90%，用 Reddit 二次扩散、Newsletter、Twitter thread 与 email capture 接住（After Product Hunt Launch）
+- [ ] HN 渠道：Show HN 标题直白写清产品是什么、打开即可试用 demo，作者本人发帖并留在帖内答疑，不索要 upvote/评论；发帖前用 Show HN 检查工具核对标题与 demo 访问（Show HN Guide 2026，基于 46,284 篇帖子的数据复盘）
+
+来源文章：Product Hunt Launch Playbook: 30x #1 Winner&#x27;s Complete Guide [2026] (2026-03-25)；Win Product Hunt #1: 30-Day Campaign Playbook [2026] (2026-03-18)；Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner) (2026-05-02)；How to Pick a Product Hunt Hunter (or Skip Them Entirely) — 7 Criteria from 30 #1 Launches (2026-04-29)；After Product Hunt Launch: Stop the 80% Traffic Drop (7 Steps) (2026-04-06)；Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News (2026-04-07)
+
+## 新站上线防死清单
+
+- [ ] 上线前按 15 步检查清单逐项过：TDK、canonical、sitemap、索引、内链
+- [ ] 上线后没流量：按 5 步自救诊断清单排查收录/内容/内链/外链
+- [ ] 避开 Google 垃圾内容红线：不采集、不堆词、不做低质 AI 批量页
+
+来源文章：在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单” (2026-05-30)；新站上线前 SEO 检查清单：15 项技术自查 (2026-05-30)；新站上线没流量怎么办：5 步自救诊断清单 (2026-06-28)；Google 垃圾内容政策，做网站需要关注的一些红线 (2026-06-05)；SEO 地基怎么打：Web 出海新手出关指南 (2026-10-17)；新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则 (2026-12-26)
+
+---
+说明：本清单由知识库精选层步骤与来源文章自动汇编，仅作执行辅助；政策、价格与平台规则请以原文/官网最新信息为准。
+</pre>
+<h3>依据文章</h3><div class="p1refs p1evi"><a class="ref" href="article/s8-product-hunt-launch-playbook-the-definitive-guide-30x-1-winner.html">Product Hunt Launch Playbook: 30x #1 Winner&#x27;s Complete Guide [2026]<i>2026-03-25</i></a><a class="ref" href="article/s8-product-hunt-launch-the-2026-playbook-for-winning-1.html">Win Product Hunt #1: 30-Day Campaign Playbook [2026]<i>2026-03-18</i></a><a class="ref" href="article/s8-product-hunt-maker-comment-template.html">Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner)<i>2026-05-02</i></a><a class="ref" href="article/s8-how-to-pick-a-product-hunt-hunter.html">How to Pick a Product Hunt Hunter (or Skip Them Entirely) — 7 Criteria from 30 #1 Launches<i>2026-04-29</i></a><a class="ref" href="article/s8-after-product-hunt-launch-7-ways-to-keep-momentum.html">After Product Hunt Launch: Stop the 80% Traffic Drop (7 Steps)<i>2026-04-06</i></a><a class="ref" href="article/s8-how-to-launch-on-hacker-news-show-hn-guide.html">Show HN Guide 2026: What 46,284 Posts Say About Launching on Hacker News<i>2026-04-07</i></a><a class="ref" href="article/s2-2247486151.html">在被群友“公开处刑”之后，我熬夜整理了这份 15 步的新站上线“防死清单”<i>2026-05-30</i></a><a class="ref" href="article/s7-new-site-technical-seo-checklist.html">新站上线前 SEO 检查清单：15 项技术自查<i>2026-05-30</i></a><a class="ref" href="article/s7-new-site-no-traffic-diagnosis.html">新站上线没流量怎么办：5 步自救诊断清单<i>2026-06-28</i></a><a class="ref" href="article/2247485859.html">Google 垃圾内容政策，做网站需要关注的一些红线<i>2026-06-05</i></a><a class="ref" href="article/s7-seo-foundations-beginner-guide.html">SEO 地基怎么打：Web 出海新手出关指南<i>2026-10-17</i></a><a class="ref" href="article/s10-new-site-rise-and-collapse.html">新词新站从日点击 1.27 万到归零，我记下这 5 条保命规则<i>2026-12-26</i></a><a class="ref" href="article/s14-crawling-cdn.html">Moving to a CDN without overwhelming your origin (or blocking Googlebot)<i>2026-11-11</i></a><a class="ref" href="article/s11-seo-in-plain-language.html">搜索引擎优化到底怎么做？<i>2026-11-20</i></a></div>
+</div><div class="p1card" id="asset-backlink-tracker">
+<div class="p1chips"><span class="p1chip">CSV</span><span class="p1chip gray">来自：外链建设行动地图</span></div>
+<h2>外链拓展名单与筛选表（CSV）</h2><p>按「先找 → 再筛 → 算 ROI → 记录来源」维护外链候选；表头即字段，空白行可直接填写或导入表格。</p>
+<p><a class="btn" href="assets/asset-backlink-tracker.csv" download>下载 asset-backlink-tracker.csv →</a></p>
+<h3>随附执行步骤</h3><ol class="p1steps"><li>找外链：抄竞品作业——用 Ahrefs/Semrush 导出排名前 5 竞品的正文 dofollow 外链，筛出多家竞品都有、唯独你没有的重叠来源</li><li>找外链：搜索行业资源导航站（Best X Tools / Awesome X list）并提交；用 Google 高级搜索指令挖资源页（inurl:resources、inurl:links &quot;submit&quot;）和客座投稿页（&quot;write for us&quot;、&quot;guest post guidelines&quot;）</li><li>借力打力：Broken Link 替换失效链接、HARO/Connectively 接记者采访、把免费小工具做成可嵌入 Widget 或发行业数据报告让人自然引用</li><li>冷启动：在 Product Hunt / Hacker News / Reddit / 垂直目录等通用高权威平台留下足迹，新站第一周就能做</li><li>筛外链三看：看真实流量（用 Similarweb 验明正身，月自然流量 &gt;1k 且趋势向上；高竞争/有预算再优先 10 万+ 权威站）、看相关（行业匹配）、看健康度（DR 平稳，无 Link Farm/垃圾站）</li><li>三不碰：不买廉价机刷、不碰杂货铺垃圾站、不堆精准锚文本（品牌词与网址裸链约 60%、自然词短语约 30%、精准核心词 ≤10%）</li><li>算 ROI：判断这条外链值不值得花时间或钱；五百条普通外链不如一条能带来真实用户的链接</li></ol>
+<h3>文件预览</h3><pre class="p1pre">domain,url,source_type,monthly_traffic_est,dofollow,contact_page,contact_email,priority,status,owner,notes,evidence_article
+,
+,
+,
+,
+,
+,
+,
+,
+</pre>
+<h3>依据文章</h3><div class="p1refs p1evi"><a class="ref" href="article/s7-backlink-building-action-map.html">外链建设行动地图：怎么找外链、筛外链、算 ROI<i>2026-01-28</i></a><a class="ref" href="article/s7-backlinks-fundamentals.html">外链有什么用、怎么获取：Web 出海外链底层逻辑与获取路径<i>2026-09-12</i></a><a class="ref" href="article/2247484155.html">如何获取外链<i>2025-10-15</i></a><a class="ref" href="article/2247485185.html">什么是好的外链<i>2026-03-13</i></a><a class="ref" href="article/2247485309.html">20个免费高质量外链资源<i>2026-03-27</i></a><a class="ref" href="article/2247485799.html">adsy 购买客座博客外链<i>2026-05-27</i></a><a class="ref" href="article/s2-2247487150.html">2026 年搞 Web 出海怎么找外链？大白话拆透高质量获取路径<i>2026-09-12</i></a><a class="ref" href="article/s10-dataset-backlinks-with-one-dataset.html">一份数据集，如何拆成 12 个外链入口？<i>2026-11-24</i></a><a class="ref" href="article/s10-google-search-operators-backlinks.html">一条搜索框命令挖一批外链：我会用 Google 指令先找这三类页面<i>2026-11-30</i></a><a class="ref" href="article/s10-five-free-backlink-sources.html">给新站找免费外链，我会先查这五个地方<i>2026-12-13</i></a><a class="ref" href="article/s15-barnacle-seo.html">Barnacle SEO: Spam Risk or Smart Marketing?<i>2026-11-18</i></a></div>
+</div></div>
+<div class="cta"><span>需要先理解为什么这样做？</span><a class="btn" href="playbooks.html">看证据驱动 Playbook →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2027-01-02 09:17</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2027-01-02 · <a href="updates.html">查看更新日志</a></div>
+
+</body>
+</html>

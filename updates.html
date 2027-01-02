@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex">
 <title>更新日志 · 网站出海知识库</title>
 <meta name="description" content="知识库每日更新与质检日志">
-<link rel="stylesheet" href="style.css?v=202701020927">
+<link rel="stylesheet" href="style.css?v=202701021833">
 </head>
 <body>
 <div class="wrap"><div class="article">
-<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
+<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="playbooks.html">行动库</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a class="on" href="updates.html">日志</a></div>
 <header class="hero"><h1>知识库更新日志</h1><p class="sub">这里展示读者关心的变化：新增 / 更新了哪些文章、精选层（新手路线 / 进阶路线 / 最佳实战）有什么调整、当日质检是否通过。完整维护记录与质检报告默认折叠在每条日志底部，供审阅与 Agent 追溯。</p>
 <div class="stats"><span class="stat">数据最近更新 <b>2027-01-02 09:17</b></span><span class="stat">文章发布日期 <b>2015-12-06 ~ 2027-01-02</b></span><span class="stat">每日 <b>08:00</b> 更新 · <b>09:00</b> 质检</span><span class="stat">共 <b>9</b> 天记录</span></div>
 </header>
@@ -131,6 +131,37 @@
 <ul>
 <li>本次结论 BLOCK，已按流程创建「知识库质检打回 2027-01-02」给「知识库维护」：<code>BUS-384</code>（id <code>01a2d3f2-6a23-719d-99a4-46cd109ec349</code>，priority high）。</li>
 <li>本报告只新增 <code>reports/qa-2027-01-02.md</code>，不修改 <code>kb/</code>、<code>curated/</code> 或站点内容。</li>
+</ul>
+<h2>复检记录（第 1 次）</h2>
+<ul>
+<li>时间：2027-01-02 09:39（Asia/Shanghai）</li>
+<li>对象：BUS-384 第 1 轮修复（归档仓库 HEAD <code>d726714</code>，主体提交 <code>a84cdc1</code> / <code>59c5b5a</code> / <code>f16e8b1</code> / <code>c20b206</code> / <code>d726714</code>；线上站点发布 <code>c9fb9e91</code> / <code>8d0d5e43</code>）</li>
+<li>结论：<strong>复检：通过</strong>（P0/P1 全部解决，未发现新引入硬伤；遗留仅 P2）</li>
+<li>本地复核：<code>python3 build_kb.py &amp;&amp; python3 gen_site.py &amp;&amp; python3 validate.py</code> → <code>errors=0 warnings=12</code>（与 <code>QUALITY.md</code> 一致；仅本地缺 <code>site/</code> 时才会报环境差异）；<code>data/update_report.json</code>：<code>new=2</code>、<code>updated=1</code>、<code>removed=34</code>、<code>rejected_count=17</code>、<code>cases_count=154</code>、<code>cases_removed=17</code>。</li>
+</ul>
+<h3>条目状态</h3>
+<ul>
+<li><strong>P0-1 s9 自动快照拒收/下架/清案例：已解决</strong></li>
+<li><code>sources.json</code> s9 已加 <code>reject_unverified_snapshot=true</code> / <code>snapshot_slug_regex=^b-[0-9a-f]{8}-</code> / <code>snapshot_max_chars=500</code>，描述改为「自动快照已暂停收录，仅保留可核验长文」。</li>
+<li><code>pipeline.py</code> 拒收逻辑实测：<code>snapshot_reject_reason(s9, "b-9167358c-lawngrid")</code> 与读取快照 raw dict 均返回 <code>snapshot_slug</code>；真实长文 raw（<code>conductor.is</code>）返回空（正常入库）。</li>
+<li>数据状态：<code>kb/articles.json</code> s9 共 85 篇，活跃 34 篇全部为长文（最短正文 1028 字，无 <code>s9-b-*</code>），已下架 51 篇（全部 <code>s9-b-*</code> 快照）；<code>data/state.json</code> 对应 removed。</li>
+<li>案例库：<code>data/cases.json</code> 154 条，<code>case-s9-*</code> 快照案例 0（grep <code>s9-b-</code> = 0），LawnGrid / MenuVox / PigeonFax / SubQuill / ClauseMint 在 <code>cases.json</code>、线上 <code>cases.html</code>、<code>topic/cases.html</code>、<code>data.js</code>、首页均 0 命中；34 篇真实 s9 长文对应的案例仍在。</li>
+<li>线上文章页：51 篇快照 URL 逐篇检查，51/51 HTTP 200、全部含 <code>noindex</code> 与「来源数据未核实 / 疑似自动生成」统一红色提示；34 篇真实 s9 长文页 34/34 HTTP 200 且正常展示（未被误下架）。</li>
+<li>索引/搜索/主题：<code>kb/INDEX.md</code>、<code>kb/topics/*.md</code>、<code>skill/.../references</code>、线上 <code>data.js</code>（5129 条、s9 活跃 34 条、0 条 <code>s9-b-*</code>）均无快照文章；<code>extract_cases.py</code> 已排除快照；<code>validate.py</code> 已把「s9 活跃 &lt;500 字且无链接」「s9 活跃期号重复」「案例证据引用已下架文章」升级为 ERROR。</li>
+<li><strong>P0-2 报告口径：已解决</strong>。<code>reports/2027-01-02.md</code> 已重写：写明来源对任意 slug 返回不同金额/期号、疑为动态生成、已拒收/下架 51 篇并移出案例库，<code>new</code> 只列 s13-984 与 s23 两篇；<code>data/update_report.json</code> 增 <code>rejected</code> 17 条、<code>rejected_count</code>、<code>anomalies</code>（含证据）、<code>cases_removed=17</code>；<code>updates.html</code> 顶部条目为「新增 2 / 更新 1 / 下架 34」。</li>
+<li><strong>P1 validate / extract_cases：已解决</strong>。diff 与实测见上；<code>warnings=12</code> 中 s9 短快照/收费冲突均显示 <code>active 0 / removed 51|12</code>。</li>
+<li><strong>P1 editorial_notes：已解决（按下架方案）</strong>。17 篇已下架并由统一红色提示覆盖，符合 issue 中「若暂不下架」条件分支，无需逐篇编者注。</li>
+<li><strong>P2 UTM 口径：已解决</strong>。报告改为「5 个唯一 UTM URL、20 个参数」。</li>
+<li><strong>P2 s8 teardown 误译：已解决</strong>。线上 s8 文章页「拆卸」0 次，中英文页均含「含作者自推广 AnyRival 链接」提示。</li>
+<li><strong>P2 s13-984 措辞：已解决</strong>。线上页为「博主提醒」「据项目说明已测试」，不再出现「作者提醒」「实测」。</li>
+<li><strong>P2 s23 弱依据标签：已解决</strong>。线上 data.js 与文章页标签为 <code>建站与开发|AI 工具</code>，无「工具推荐」。</li>
+<li><strong>新引入硬伤检查：未发现</strong>。<code>git diff 354c06e..HEAD</code> 共 77 个文件，均在 <code>sources.json</code> / <code>pipeline.py</code> / <code>validate.py</code> / <code>extract_cases.py</code> / <code>gen_site.py</code> / <code>gen_index.py</code> / <code>build_kb.py</code> / <code>data/</code> / <code>kb/</code> / <code>skill/</code> / <code>reports/</code> / <code>QUALITY.md</code> 预期范围内，无密钥/大文件/临时文件；<code>curated/</code> 0 改动（<code>reports/2027-01-02.md</code>「今日无精选层改动」合规）。线上抽查 16 个 URL 全部 200，导航含 新手路线/进阶路线/最佳实战/分类/工具/博客/更新日志，<code>updates.html</code> 含 2027-01-02。</li>
+</ul>
+<h3>遗留 P2（不阻塞，下一周期处理）</h3>
+<ul>
+<li><code>updates.html</code> 内嵌的当日质检报告仍是打回时的 BLOCK 版本；本次复检记录推送后，随下一次站点发布刷新即可。</li>
+<li><code>data/editorial_notes.json</code> 仍保留 4 条已下架快照的旧编者注键（<code>s9:b-*</code>），可择机清理。</li>
+<li>既有 P2 仍留待排期：s8 要点纯英文 75 篇 / 截断 33 篇、s19/s26 抓取失败降级、s23 进入精选层评估、F 维度长期选题（ASO 中文、邮件 0→1、Show HN、CRO/checkout、s9 真实长文合辑）。</li>
 </ul></div></details></div><div class="box rep"><div class="rephead"><b>2027-01-01</b><span class="vbadge v-na">新增 19</span><span class="vbadge v-na">更新 0</span><span class="vbadge v-na">下架 17</span><span class="vbadge v-ok">质检 APPROVE</span></div><div class="usec">新增文章</div><ul class="ulist"><li><a href="article/s21-2650095828.html">告别 2026：别等，去做，2027 我们大干一场</a><span class="note"> · 哥飞 · SEO · 2026-12-31</span></li><li><a href="article/s9-b-27358523-snoresplit.html">第 64 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,679，比 3 个月前涨了 295%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2027-01-01</span></li><li><a href="article/s9-b-27358523-pigeonfax.html">第 63 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,479，比 3 个月前涨了 188%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2027-01-01</span></li><li><a href="article/s9-b-27358523-turtlechart.html">第 62 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,279，比 3 个月前涨了 312%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2027-01-01</span></li><li><a href="article/s9-b-27358523-lawngrid.html">第 61 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,579，比 3 个月前涨了 227%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-31</span></li><li><a href="article/s9-b-27358523-baguettetimer.html">第 60 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,979，比 3 个月前涨了 176%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-31</span></li><li><a href="article/s9-b-27358523-sockpair.html">第 59 期，一人公司做的 SockPair，2026 年 11 月实收 $6,879，比 3 个月前涨了 241%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-31</span></li><li><a href="article/s9-b-27358523-meetinggong.html">第 58 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,379，比 3 个月前涨了 182%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-30</span></li><li><a href="article/s9-b-27358523-receiptorigami.html">第 57 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,979，比 3 个月前涨了 208%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-30</span></li><li><a href="article/s9-b-27358523-porchchime.html">第 56 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,179，比 3 个月前涨了 163%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-30</span></li><li><a href="article/s9-b-27358523-cactusmood.html">第 55 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,479，比 3 个月前涨了 154%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-29</span></li><li><a href="article/s9-b-27358523-briskledger.html">第 54 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,479，比 3 个月前涨了 342%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-29</span></li><li><a href="article/s9-b-27358523-subquill.html">第 53 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,779，比 3 个月前涨了 285%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-29</span></li><li><a href="article/s9-b-27358523-clausemint.html">第 52 期，2 到 5 人做的 ClauseMint，2026 年 11 月实收 $22,679，比 3 个月前涨了 194%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-28</span></li><li><a href="article/s9-b-27358523-reeldraft.html">第 51 期，一人公司做的 ReelDraft，2026 年 11 月实收 $9,679，比 3 个月前涨了 418%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-28</span></li><li><a href="article/s9-b-27358523-docketping.html">第 50 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,879，比 3 个月前涨了 215%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-28</span></li><li><a href="article/s9-b-27358523-menuvox.html">第 49 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,479，比 3 个月前涨了 168%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-27</span></li><li><a href="article/s9-b-27358523-kettletone.html">第 48 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,879，比 3 个月前涨了 264%</a><span class="note"> · 闷声赚美金 · 案例与复盘 · 2026-12-27</span></li><li><a href="article/s13-983.html.html">清华大佬开源 AI 剪辑神器，超流畅！</a><span class="note"> · 独元殇 · 工具·心态·公告 · 2026-12-31</span></li></ul><div class="usec">下架</div><div class="md"><ul>
 <li>17 篇 s9 旧链接快照（<code>b-3ae64d67-*</code>）因来源更换链接前缀为 <code>b-27358523-*</code> 且金额/期数更新，按同产品去重下架：SnoreSplit、PigeonFax、TurtleChart、LawnGrid、BaguetteTimer、SockPair、ReceiptOrigami、MeetingGong、PorchChime、CactusMood、BriskLedger、SubQuill、ClauseMint、ReelDraft、DocketPing、MenuVox、KettleTone。旧链接在来源站仍可访问，但已不在 feed 中；归档仓库保留 raw 并标记 <code>removed</code>，可按需追溯。</li>
 </ul></div><p class="note" style="margin:8px 0 0">抓取提示：今日有 26 篇旧文抓取瞬时失败，已复核缓存正文无变化，不影响阅读。</p><details class="raw"><summary>查看完整维护记录（面向 Agent / 审阅）</summary><div class="md"><h1>知识库更新日志 2027-01-01</h1>

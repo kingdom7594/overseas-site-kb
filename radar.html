@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>时效雷达 · 价格政策风险 · 网站出海知识库</title>
+<meta name="description" content="知识库时效雷达：价格、收款、平台政策与 AI 搜索内容的复核提醒">
+<link rel="stylesheet" href="style.css?v=202701021833">
+</head>
+<body>
+<style>
+.p1sub{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.p1sub a{padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:13px}
+.p1sub a.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+.p1grid{display:grid;gap:14px}
+.p1card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.p1card h2{margin:0 0 6px;font-size:20px;line-height:1.35}
+.p1card h3{margin:18px 0 8px;font-size:16px}
+.p1card p{margin:6px 0}
+.p1card .muted{color:var(--muted);font-size:13px}
+.p1chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.p1chip{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px}
+.p1chip.warn{background:var(--warn-soft);color:var(--warn)}
+.p1chip.gray{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.p1card ol{padding-left:22px;margin:8px 0}
+.p1card ol li{margin:5px 0}
+.p1evi{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.p1evi a{font-size:12.5px;border:1px solid var(--line);border-radius:8px;padding:3px 8px;background:var(--bg)}
+.p1case{border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:8px 0;font-size:13px;color:var(--muted)}
+.p1case b{color:var(--ink)}
+.p1table{width:100%;border-collapse:collapse;font-size:13.5px;margin:8px 0}
+.p1table th,.p1table td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}
+.p1table th:first-child,.p1table td:first-child{text-align:left}
+.p1table th{color:var(--muted);font-weight:600;font-size:12.5px}
+.p1pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow:auto;max-height:360px;font-size:12.5px;white-space:pre-wrap;line-height:1.55}
+.p1hero-note{background:var(--warn-soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0;font-size:13.5px;color:var(--ink)}
+.p1filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.p1radaritem{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.p1radaritem h4{margin:0 0 4px;font-size:14.5px;line-height:1.45}
+.p1radaritem .meta{color:var(--muted);font-size:12.5px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.p1steps{margin:6px 0 0;padding-left:20px}
+.p1steps li{margin:4px 0}
+details.p1details summary{cursor:pointer;color:var(--accent);font-size:13px;margin:6px 0}
+</style><div class="wrap"><div class="article">
+<div class="topbar"><a class="brand" href="index.html">网站出海知识库</a><a href="guide.html">新手路线</a><a href="advanced.html">进阶路线</a><a href="best.html">最佳实战</a><a href="cases.html">案例</a><a href="playbooks.html">行动库</a><a href="index.html#topics">分类</a><a href="tools.html">工具</a><a href="blog.html">博客</a><a href="updates.html">日志</a></div>
+<header class="hero"><h1>时效雷达<span class="h1sub">哪些内容该回去核对原文了</span></h1>
+<p class="sub">按规则扫描知识库标题、摘要与标签中的价格、收款、平台政策与 AI 搜索话题；发布超过阈值的条目标记为“需复核”。这是风险提示，不是“内容已过时”的结论。</p>
+<div class="stats"><span class="stat">基准日 <b>2027-01-02</b></span><span class="stat">命中文章 <b>1908</b> 条</span><span class="stat">需复核 <b>855</b> 条</span><span class="stat">展示 <b>175</b> 条</span></div>
+</header>
+<div class="p1sub"><a href="playbooks.html">Playbook + 诊断树</a><a href="benchmarks.html">Benchmark</a><a href="assets.html">模板资产</a><a class="on" href="radar.html">时效雷达</a></div>
+<div class="p1hero-note">自动规则只做时效风险筛查，不代表内容已过期；标记 needs_review 的条目发布已超过阈值，对外引用前请回看原文/官网。 基准日取知识库最新文章日期，扫描规则每日重建。</div>
+<div class="p1card"><h2>精选层 SOP 时效观察</h2>
+<p class="muted">按每节来源文章的最新发布日期判断；超过 180 天标为需复核。这是优先回看清单，不代表 SOP 失效。</p>
+<table class="p1table"><thead><tr><th>SOP</th><th>来源数</th><th>最新来源日期</th><th>距今(天)</th><th>状态</th></tr></thead><tbody><tr><td><a href="playbooks.html#pb-github-stars-sop">GitHub Stars 增长 SOP</a></td><td>6</td><td>2026-12-30</td><td>3</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-10">定价策略清单</a></td><td>10</td><td>2026-12-27</td><td>6</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-6">新站上线防死清单</a></td><td>8</td><td>2026-12-26</td><td>7</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-adsense">AdSense 过审与收益优化</a></td><td>4</td><td>2026-12-25</td><td>8</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-gsc">流量下跌与关键词蚕食排查（GSC）</a></td><td>2</td><td>2026-12-25</td><td>8</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-geo-chatgpt">GEO / ChatGPT 流量六步</a></td><td>11</td><td>2026-12-21</td><td>12</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-11">新站起量节奏：外链 + 内页 + 时间</a></td><td>6</td><td>2026-12-21</td><td>12</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-aso">ASO 上架与优化</a></td><td>9</td><td>2026-12-18</td><td>15</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-1">外链建设行动地图</a></td><td>11</td><td>2026-12-13</td><td>20</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-7">三层埋点与统计体系</a></td><td>6</td><td>2026-12-03</td><td>30</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-b2b-seo">B2B 外贸独立站 SEO 与询盘</a></td><td>5</td><td>2026-11-25</td><td>38</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-cloudflare-d1-r2-workers">Cloudflare 全家桶（D1/R2/Workers）</a></td><td>7</td><td>2026-11-24</td><td>39</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-stripe-paypal">Stripe / PayPal 个人收款与防封</a></td><td>8</td><td>2026-10-19</td><td>75</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-14">邮件营销与送达率</a></td><td>5</td><td>2026-09-08</td><td>116</td><td>正常</td></tr><tr><td><a href="playbooks.html#pb-product-hunt-sop">Product Hunt 发布 SOP</a></td><td>6</td><td>2026-05-02</td><td>245</td><td>⚠ 需复核</td></tr></tbody></table></div>
+<h2 class="sec">时效风险条目</h2>
+<div class="chips"><button class="chip on" data-fcat="all">全部</button><button class="chip" data-fcat="payment">收款/支付政策<span class="n">246</span></button><button class="chip" data-fcat="platform">平台规则/算法<span class="n">83</span></button><button class="chip" data-fcat="pricing">定价/价格<span class="n">862</span></button><button class="chip" data-fcat="ai_search">AI 搜索 / GEO<span class="n">554</span></button><button class="chip" data-fcat="tool">工具/平台可用性<span class="n">163</span></button></div>
+<div class="p1filters"><label><input type="checkbox" id="frev"> 只看需复核</label><span id="fcount"></span><span class="muted">每类展示最近 15 条 + 需复核 15 条 + 最早 5 条</span></div>
+<div id="fitems"><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s9-b-9167358c-briskledger.html">第 58 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,431，比 3 个月前涨了 342%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-31 · 发布 2 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-your-next-customer-might-be-an-ai-agent.html">你的下一个客户可能是 AI Agent</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-viima.html">Viima（viima.com | 芬兰创新管理SaaS）增长拆解</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-vibe-coders-are-getting-sued-here-s-the-exact-30-minute-playbook.html">Vibe 编程者正被起诉——这是精确的 30 分钟应对手册</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-trading-on-quantum-mechanics-how-to-build-an-autonomous-ai-agent.html">用量子力学交易：如何构建自主 AI 智能体</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-the-fable-5-effort-dial-stop-paying-max-rates-for-medium-work.html">Fable 5 努力度旋钮：别再为平庸的活儿付顶配费率</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：费率</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-the-ansem-experiment-what-happens-when-trust-becomes-the-token.html">Ansem 实验：当信任成为代币会发生什么？</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-stop-chasing-invoices-how-to-automate-your-billing-while-you-sleep.html">别再追账单：如何在你睡觉时自动开票收款</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-refinebase.html">RefineBase深度案例拆解：从零到$15K MRR的AI图像编辑服务化之路</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-queue.html">Queue（queue.video / YC-backed esports video feedback）增长拆解</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-quant-physics-how-hedge-funds-actually-turn-chaos-into-probability.html">量化物理：对冲基金如何真正把混沌变成概率</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-polymarket-from-a-to-z-the-complete-beginner-s-guide-2026.html">Polymarket 从 A 到 Z：完整新手入门指南（2026）</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-pointerpro.html">Pointerpro（指向式互动评估工具）增长拆解</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-paypal.html">PayPal病毒式增长深度案例研究：$10推荐奖励如何创造7-10%日增长奇迹</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：PayPal</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="0">
+<h4><a href="article/s23-nomadlist.html">Nomad List 深度案例拆解：Pieter Levels 的独立开发者增长神话</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>收款/支付政策</span><span>2026-12-30 · 发布 3 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s26-s-r3KFfi1JYl_QzFV6-ZrsXw.html">Adsterra个人网站接入 &amp;amp; 中国大陆银行卡收款全流程</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-08-27 · 发布 128 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247486075.html">使用云手机自动化社媒推广网站</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-08-07 · 发布 148 天</span><span>命中：风控</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s8-product-led-growth-activation-expansion-2026.html">Product-Led Growth: Activation to Expansion (2026)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-08-06 · 发布 149 天</span><span>命中：vat</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s21-2650090541.html">[万字长文]哥飞的朋友们2026年中分享会北京站惊现日营收 6 万刀神秘嘉宾</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-07-20 · 发布 166 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485983.html">哥飞老师的SEO神器</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-07-04 · 发布 182 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485973.html">注册wise 账号</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-07-03 · 发布 183 天</span><span>命中：wise</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485917.html">stripe第一次遇到争议，应该怎么处理</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-06-13 · 发布 203 天</span><span>命中：stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485829.html">出海创业的熵减思维</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-31 · 发布 216 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485757.html">Stripe、Paypal、Creem政策对比</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-21 · 发布 226 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485737.html">paypal 收款提现</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-19 · 发布 228 天</span><span>命中：paypal</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2026-05-18__published-2650967304-01__85-8-trustmrr.html">一个创业收入数据库，半年冲到 85.8 万访问：TrustMRR 到底做对了什么？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-18 · 发布 229 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485729.html">办理水星银行用于收款</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-18 · 发布 229 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2026-05-16__published-2650967415-01__untitled.html">马斯克又更新了开源推特算法</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-16 · 发布 231 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/2247485711.html">Paypal 接入网站进行收款</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-16 · 发布 231 天</span><span>命中：Paypal</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s7-new-keyword-discovery-methods.html">新词怎么找：5 条发现新关键词的实战路径</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2026-05-13 · 发布 234 天</span><span>命中：Stripe</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2018-11-10__published-1000000764-01__untitled.html">压力逼着你早起，逼着你奔跑</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2018-11-10 · 发布 2975 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2018-08-28__published-1000000690-01__003.html">读万卷 | 003《我不》</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2018-08-28 · 发布 3049 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2017-06-19__published-1000000253-01__909.html">909：到底什么是生活？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2017-06-19 · 发布 3484 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2017-02-28__published-1000000142-01__untitled.html">天使</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2017-02-28 · 发布 3595 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="payment" data-review="1">
+<h4><a href="article/s23-2016-12-02__published-1000000056-06__03.html">续接03</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>收款/支付政策</span><span>2016-12-02 · 发布 3683 天</span><span>命中：收款</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-ih-shipfast.html">ShipFast：卖 Next.js 模板，累计营收超 $100 万</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-ih-devutils.html">DevUtils：Mac 开发者工具箱稳定月入 ~$5K</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-how-to-make-high-converting-app-store-screenshots-for-your-app-7-principles.html">为应用制作高转化 App Store 截图的 7 条原则</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-how-i-built-an-iphone-app-with-claude-code-and-shipped-it-to-the-app-store-in-2-days.html">我用 Claude Code 做了个 iPhone 应用，2 天上架 App Store</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-Tiledesk_Design_Studio_.html">Tiledesk Design Studio 增长拆解：开源聊天机器人如何在 Product Hunt 斩获 1000+ Upvotes</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-StartOS_.html">StartOS 增长拆解：从 0 到 Product Hunt #1 的微发布策略全解析</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-STORI_AI_.html">STORI AI 深度增长拆解：从 Product Hunt #1 到品牌内容自动化赛道的突围之路</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-RoboResponseAI.html">RoboResponseAI 增长拆解：900+ Upvotes 背后的社区预热策略全解析</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-Re-Catch.html">Re:Catch 增长拆解：韩国首个 Product Hunt 周冠军的 Coming Soon 策略与 SEO 增长路径</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-Peaka-B2B-SaaS.html">Peaka 增长拆解：B2B SaaS 的 Product Hunt 精准 ICP 触达策略</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-Oppflow.html">Oppflow 增长拆解：从 Product Hunt #1 到 5000 新访客的完整复盘</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-MenubarX.html">MenubarX 增长拆解：79,900% 用户增长背后的 Product Hunt 爆发策略</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-MODA_AI_.html">MODA AI 增长拆解：Product Hunt #2 背后的 AI 时尚摄影工具深度解析</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-FirstHR_.html">FirstHR 增长拆解：从战争废墟到 Product Hunt #1 的逆袭之路</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="0">
+<h4><a href="article/s23-Customerly.html">Customerly 增长拆解深度分析：意大利自力更生 SaaS 如何连续3天登顶 Product Hunt Top 5</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>平台规则/算法</span><span>2026-12-30 · 发布 3 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s7-adsense-rpm-vs-traffic.html">为什么流量低的站 AdSense 收益反而更高：地区与 RPM 实测对比</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-06-16 · 发布 200 天</span><span>命中：AdSense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/2247485928.html">分享一个用户增长的工具合集</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-06-15 · 发布 201 天</span><span>命中：product hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s24-seo-intelligence-grok-task.html">每天 5 分钟：靠 11 个 SEO 大神 + Grok 任务，追完一手 SEO 情报</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-06-14 · 发布 202 天</span><span>命中：Google 一个核心更新</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/2247485859.html">Google 垃圾内容政策，做网站需要关注的一些红线</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-06-05 · 发布 211 天</span><span>命中：Google 垃圾内容政策</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-product-hunt-launch-comment-loops-2026.html">Product Hunt Launch: 7 Comment Loops That Lift Conversion</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-31 · 发布 216 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-aso-app-store-optimization-retention-signals-2026.html">ASO App Store Optimization: 7 Retention Signals for 2026</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-30 · 发布 217 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-product-hunt-launch-retention-loops-2026.html">Product Hunt Launch: 7 Retention Loops for 2026</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-27 · 发布 220 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-aso-app-store-optimization-conversion-loops-2026.html">ASO App Store Optimization: 7 Conversion Loops for 2026</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-26 · 发布 221 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/2247485689.html">分享遇到的3个vercel 账单暴涨的问题</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-13 · 发布 234 天</span><span>命中：vercel 账单</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-aso-app-store-optimization-2026.html">ASO App Store Optimization: 7 Fixes That Still Work in 2026</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-06 · 发布 241 天</span><span>命中：App Store</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-product-hunt-maker-comment-template.html">Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-05-02 · 发布 245 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-how-to-pick-a-product-hunt-hunter.html">How to Pick a Product Hunt Hunter (or Skip Them Entirely) — 7 Criteria from 30 #1 Launches</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-04-29 · 发布 248 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-product-hunt-hunter-list-2026.html">Product Hunt Hunter List 2026: How to Pick the Right Hunter (Activity &gt; Followers)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-04-28 · 发布 249 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s8-product-hunt-linkedin-dm-template.html">Product Hunt LinkedIn DM Template (60% Open Rate Across 30 Launches)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-04-26 · 发布 251 天</span><span>命中：Product Hunt</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/2247485549.html">提升网站停留时长小技巧</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2026-04-24 · 发布 253 天</span><span>命中：Google 算法更新</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s26-s-2650079924.html">Adsense如何收取Pin码，如何上传文件进行实名实地认证</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2023-08-24 · 发布 1227 天</span><span>命中：Adsense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s26-s-2650079918.html">如何快速估算一个网站的Adsense广告收入？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2023-08-23 · 发布 1228 天</span><span>命中：Adsense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s26-s-2650079908.html">Adsense账号注册、审核、网站审核的一点经验分享</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2023-08-22 · 发布 1229 天</span><span>命中：Adsense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s26-s-2650079551.html">我如何通过SEO和Adsense优化，把一个网站广告收入从每月八百多美元提升到每月两千多美元，经验全分享</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2023-07-30 · 发布 1252 天</span><span>命中：Adsense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="platform" data-review="1">
+<h4><a href="article/s26-s-2650079316.html">[8000字讲解]人人都能学会的英文网站 Adsense 赚钱入门</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>平台规则/算法</span><span>2023-07-10 · 发布 1272 天</span><span>命中：Adsense</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-sockpair.html">第 63 期，一人公司做的 SockPair，2026 年 11 月实收 $6,831，比 3 个月前涨了 241%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-02 · 发布 0 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-lawngrid.html">第 65 期，2 到 5 人做的 LawnGrid，2026 年 11 月实收 $24,531，比 3 个月前涨了 227%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-02 · 发布 0 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-baguettetimer.html">第 64 期，一人公司做的 BaguetteTimer，2026 年 11 月实收 $8,931，比 3 个月前涨了 176%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-02 · 发布 0 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-receiptorigami.html">第 61 期，一人公司做的 ReceiptOrigami，2026 年 11 月实收 $15,931，比 3 个月前涨了 208%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-porchchime.html">第 60 期，一人公司做的 PorchChime，2026 年 11 月实收 $12,131，比 3 个月前涨了 163%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-meetinggong.html">第 62 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,331，比 3 个月前涨了 182%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-27358523-turtlechart.html">第 62 期，一人公司做的 TurtleChart，2026 年 11 月实收 $11,279，比 3 个月前涨了 312%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-27358523-snoresplit.html">第 64 期，一人公司做的 SnoreSplit，2026 年 11 月实收 $13,679，比 3 个月前涨了 295%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-27358523-pigeonfax.html">第 63 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,479，比 3 个月前涨了 188%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2027-01-01 · 发布 1 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-subquill.html">第 57 期，一人公司做的 SubQuill，2026 年 11 月实收 $14,731，比 3 个月前涨了 285%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-cactusmood.html">第 59 期，一人公司做的 CactusMood，2026 年 11 月实收 $7,431，比 3 个月前涨了 154%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-9167358c-briskledger.html">第 58 期，一人公司做的 BriskLedger，2026 年 11 月实收 $18,431，比 3 个月前涨了 342%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-3ae64d67-menuvox.html">第 62 期，一人公司做的 MenuVox，2026 年 11 月实收 $6,447，比 3 个月前涨了 168%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-3ae64d67-kettletone.html">第 61 期，一人公司做的 KettleTone，2026 年 11 月实收 $14,847，比 3 个月前涨了 264%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="0">
+<h4><a href="article/s9-b-3ae64d67-docketping.html">第 63 期，一人公司做的 DocketPing，2026 年 11 月实收 $7,847，比 3 个月前涨了 215%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>定价/价格</span><span>2026-12-31 · 发布 2 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485935.html">置身钉内对做产品思考</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-06-16 · 发布 200 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485922.html">做出产品不等于验证需求</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-06-14 · 发布 202 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485882.html">看看工具类出海APP 是怎么做的</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-06-08 · 发布 208 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485854.html">让用户先看到，再付费</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-06-04 · 发布 212 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485810.html">Trustpilot 三个用法：外链、挖需求、提转化</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-28 · 发布 219 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s8-best-competitor-analysis-tools-2026.html">The Best Competitor Analysis Tool in 2026: A Founder&#x27;s Honest Comparison of 14 Options</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-27 · 发布 220 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485776.html">借鉴生活中的例子做产品</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-24 · 发布 223 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485742.html">AppSumo 为了你的终身产品获取大量用户</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-20 · 发布 227 天</span><span>命中：终身</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2026-05-16__published-2650967414-01__175.html">一个“能不能洗澡”的网站，为什么能一个月内冲到 175 万访问？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-16 · 发布 231 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2026-05-16__published-1000002993-01__untitled.html">哪些生意，天然就是好生意？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-16 · 发布 231 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2026-05-14__published-1000002997-01__chatgpt200usdpro.html">如何用好chatgpt最大化每个月200usd的pro套餐价值</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-14 · 发布 233 天</span><span>命中：套餐</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485694.html">需求的痛点决定了转化率</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-14 · 发布 233 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/2247485675.html">stripe 向上销售，提升客单价</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-11 · 发布 236 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2026-05-09__published-1000002975-01__ai-14-glenncode-ai-saas.html">一个瑞典 AI 开发站，两个月做到 14 万访问：glenncode.ai 为什么不像普通 SaaS 官网？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-09 · 发布 238 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2026-05-08__published-2650967251-01__stripe.html">stripe收款排行榜网站分析</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2026-05-08 · 发布 239 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2017-06-22__published-1000000256-01__untitled.html">好久不见</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2017-06-22 · 发布 3481 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2017-05-17__published-1000000220-01__933-ai.html">千天计划之第933天——农业+AI</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2017-05-17 · 发布 3517 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2017-02-11__published-1000000126-04__untitled.html">截屏笔记之五</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2017-02-11 · 发布 3612 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2016-12-11__published-1000000066-01__app.html">得到app</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2016-12-11 · 发布 3674 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="pricing" data-review="1">
+<h4><a href="article/s23-2016-10-24__published-1000000021-01__untitled.html">回顾、清除</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>定价/价格</span><span>2016-10-24 · 发布 3722 天</span><span>命中：定价</span><span>阈值 180 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s9-b-27358523-pigeonfax.html">第 63 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,479，比 3 个月前涨了 188%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2027-01-01 · 发布 1 天</span><span>命中：geo</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s2-2247488063.html">破 10 单、月入百刀、外链 2.0 完工！12 月出海实战与年度收官精选合集</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-31 · 发布 2 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s9-b-3ae64d67-pigeonfax.html">第 59 期，一人公司做的 PigeonFax，2026 年 11 月实收 $19,447，比 3 个月前涨了 188%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：geo</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-your-next-customer-might-be-an-ai-agent.html">你的下一个客户可能是 AI Agent</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-your-llm-is-burning-through-tokens-karpathy-found-a-way-to-save-90.html">你的 LLM 在疯狂烧 token，Karpathy 找到了省 90% 的方法</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：LLM</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-you-re-using-only-15-of-chatgpt-unlock-the-rest-and-add-2-4k-month.html">你只用了 ChatGPT 15% 的能力，解锁其余部分每月多赚 2000 到 4000 美元</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-you-re-using-10-of-what-claude-skills-can-do.html">你只用到了 Claude 技能 10% 的能力</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-you-re-not-too-small-to-get-real-user-feedback-my-no-audience-beta-playbook.html">你并不算太小而无法获得真实用户反馈：无受众 Beta 测试手册</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-you-free-ai-tools-your-own-ai-influencer.html">你 + 免费 AI 工具 = 你自己的 AI 网红</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-why-most-ai-content-looks-the-same-and-how-to-stand-out.html">为什么大多数 AI 内容千篇一律，以及如何脱颖而出</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-why-hermes-desktop-is-not-grok-bot-the-checklist-that-catches-the-wrong-seat-in-5-checks.html">为什么 Hermes Desktop 不是 Grok Bot：用 5 步检查揪出坐错位置的清单</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-why-aren-t-there-more-agents-2.html">为什么没有更多的 Agent？</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-why-are-some-ai-companies-hitting-10m-arr-in-six-months.html">为什么一些 AI 公司 6 个月就做到 1000 万美元 ARR？</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：AI搜索</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-when-nothing-is-working-this-is-how-you-get-to-1k-day.html">当一切都不奏效时，这样做到日入 1000 美元</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="0">
+<h4><a href="article/s23-what-hermes-agent-can-do-for-you-and-why-it-matters.html">Hermes 智能体能为你做什么，以及为什么重要</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>AI 搜索 / GEO</span><span>2026-12-30 · 发布 3 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s7-what-to-measure-ga4-ai-citations.html">网站数据该统计什么：从 GA4 到 AI 引用的完整数据链</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-08-30 · 发布 125 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s2-2247486887.html">别只盯着 PV 和 UV！从 GA4 到 AI 引用，出海做站到底该统计什么？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-08-30 · 发布 125 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/2247486130.html">使用AITDK 检测网站GEO问题</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-08-27 · 发布 128 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-geo-entity-topical-weight.html">GEO 排名因子之一：Entity 和主题权重</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-08-18 · 发布 137 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-reddit-blue-ocean-seo-geo.html">Reddit 蓝海帖挖掘：Research SEO &amp; GEO 增长新机会</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-08-02 · 发布 153 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/2247486053.html">Trends Radar 实现Google trends 自动词找词</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-30 · 发布 156 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-geo-fanout-rank.html">GEO 流量密码因子之一：Fan-out Rank</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-27 · 发布 159 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-agent-skill-multi-tenant-architecture.html">Agent Skill 写完就过时了咋办？这套多租户架构说清楚了</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-23 · 发布 163 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-long-blog-to-viral-social-posts-agent-skill.html">无聊蒸馏自己：长文转爆款社媒帖子 Agent Skill 开源</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-22 · 发布 164 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-seo-link-building-conversion-data.html">SEO 外链建设：从转化数据倒推外链节奏</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-14 · 发布 172 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s8-chatgpt-seo-how-to-show-up-in-chatgpt-2026.html">ChatGPT SEO: How to Show Up in ChatGPT in 2026</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-06 · 发布 180 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-hello-world.html">关于子木</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-06 · 发布 180 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-google-geo-report-beta-observations.html">Google 后台 GEO 报告灰度了！我的一些观察</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-07-06 · 发布 180 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-agent-skill-framework.html">从 0 到 1 构建一个复杂 Agent Skill？一张表就够了</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-06-25 · 发布 191 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s24-technical-seo-checklist-10-cases.html">Technical SEO 自查清单：10 个真实踩坑案例</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2026-06-15 · 发布 201 天</span><span>命中：GEO</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s23-2023-02-20__published-1000002293-01__amazon-chatgpt.html">玩个慢闪群：Amazon &amp; ChatGPT</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2023-02-20 · 发布 1412 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s23-2023-02-19__published-1000002292-01__chatgpt.html">ChatGPT：亚马逊卖家的百科全书</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2023-02-19 · 发布 1413 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s23-2023-02-18__published-1000002291-01__chatgpt.html">用ChatGPT做个大试验</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2023-02-18 · 发布 1414 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s23-2023-02-17__published-1000002290-01__chatgpt-idea-chatgpt.html">这几天在群里看到一个新风口项目的发展壮大：玩赚ChatGPT社群 亲眼看到一个创业idea，从群里聊天到实践落地，遇到问题迅速解决，市场需求也非常大。 进群赠送ChatGPT账号，用这个东西去写文案是真的又快又好，相当于全球资料库的博士后来当问答助手，比搜索引擎还要更进一步。</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2023-02-17 · 发布 1415 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="ai_search" data-review="1">
+<h4><a href="article/s23-2023-02-14__published-1000002289-01__chatgpt.html">ChatGPT玩法缩影</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>AI 搜索 / GEO</span><span>2023-02-14 · 发布 1418 天</span><span>命中：ChatGPT</span><span>阈值 120 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s9-b-9167358c-meetinggong.html">第 62 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,331，比 3 个月前涨了 182%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2027-01-01 · 发布 1 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s9-b-27358523-meetinggong.html">第 58 期，2 到 5 人做的 MeetingGong，2026 年 11 月实收 $21,379，比 3 个月前涨了 182%</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-you-re-using-10-of-what-claude-skills-can-do.html">你只用到了 Claude 技能 10% 的能力</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-viima.html">Viima（viima.com | 芬兰创新管理SaaS）增长拆解</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-this-free-n8n-template-turns-a-google-sheet-into-youtube-videos-4-000-15-000-per-million-views.html">这个免费 n8n 模板把 Google 表格变成 YouTube 视频，每百万观看赚 4000-15000 美元</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-the-gtm-playbook-for-every-stage-of-your-company.html">适用于公司每个阶段的 GTM 打法手册</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-the-grok-bot-playbook-how-one-person-can-run-a-whole-operation-from-a-laptop-full-setup-inside.html">Grok Bot 打法：一个人如何从笔记本上运营整个业务（含完整配置）</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-steal-my-simple-writing-exercise-to-write-better-fiction-stories.html">偷走这个简单写作练习：写出更好的小说故事（并把它变成 AI 提示词）</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-start-a-1-person-business-with-claude-full-course-2.html">用 Claude 开启一人公司（完整课程）</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-shipfast.html">Marc Lou (ShipFast) 深度调研报告：模板销售实现100K+月收入的增长故事</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-no-bs-guide-to-ai-ugc-at-scale.html">规模化 AI UGC 的不废话指南</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-loom.html">Loom 增长案例深度拆解：视频分享自带品牌曝光的病毒式增长传奇</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-inside-our-70m-cold-email-infrastructure-setup.html">揭秘我们的 $7000 万冷邮件基础设施配置</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-ih-shipfast.html">ShipFast：卖 Next.js 模板，累计营收超 $100 万</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="0">
+<h4><a href="article/s23-i-saved-5-000-a-month-by-turning-9-manual-steps-into-1-prompt.html">我把 9 个手动步骤合成 1 个提示词，每月省 5000 美元</a></h4>
+<div class="meta"><span class="p1chip">阈值内</span><span>工具/平台可用性</span><span>2026-12-30 · 发布 3 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s8-product-hunt-maker-comment-template.html">Product Hunt Maker Comment Template (6 Variants from 30x #1 Winner)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-05-02 · 发布 245 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2026-04-29__published-1000002953-01__670-templeluck-com.html">一个新域名，为什么能在一个月里冲到 670 万访问：templeluck.com 到底在吃什么流量？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-29 · 发布 248 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s8-product-hunt-linkedin-dm-template.html">Product Hunt LinkedIn DM Template (60% Open Rate Across 30 Launches)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-26 · 发布 251 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2026-04-26__published-2650967151-01__rp-7-rpedia-me.html">一个 RP 社区资料站，新域名一个月做到 7 万访问：rpedia.me 为什么能被这一小群人反复打开？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-26 · 发布 251 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485567.html">前期上线网站成本有多低</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-26 · 发布 251 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2026-04-25__published-1000002950-01__linux-15-2-console-linux-com.html">一个 Linux 多语言命令站，两个月做到 15.2 万访问：console-linux.com 为什么会冲出来？</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-25 · 发布 252 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485499.html">SEO 插件看关键词，Google趋势</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-18 · 发布 259 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485486.html">快捷查看KGR</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-16 · 发布 261 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2026-04-15__published-1000002932-01__cloudflare-email-routing-gmail-smtp.html">免费打造专业域名邮箱Cloudflare Email Routing + Gmail SMTP 完整指南</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-15 · 发布 262 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485466.html">域名选择优先级</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-13 · 发布 264 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485411.html">Notion site 添加一个高权重的外链</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-06 · 发布 271 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/2247485388.html">用CMS 提升上站效率</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-04 · 发布 273 天</span><span>命中：CMS</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s8-cold-outreach-email-templates-saas.html">Cold Email Templates for SaaS: 10 Copy-Paste Scripts (2026)</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-03 · 发布 274 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s8-github-readme-template-guide.html">GitHub README Template (2026): 12 Copy-Paste Examples</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-02 · 发布 275 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s8-github-pr-template-guide.html">GitHub PR Template: How to Write PR Descriptions That Get Merged Faster</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2026-04-02 · 发布 275 天</span><span>命中：模板</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s26-s-2650079518.html">如果你准备出海，请提前注册好海外各种媒体、社区、服务的账号，并时长登录保持活跃</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2023-07-29 · 发布 1253 天</span><span>命中：域名</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2023-03-31__published-1000002310-01__midjournry.html">恐怖的代码科技 | MIDJOURNRY 插件推荐</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2023-03-31 · 发布 1373 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2023-03-26__published-1000002306-01__chatgpt-amazon.html">ChatGPT &amp; Amazon 谷歌插件大全及优缺点</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2023-03-26 · 发布 1378 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2023-03-24__published-1000002304-01__chatgpt.html">ChatGPT谷歌插件大全</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2023-03-24 · 发布 1380 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div><div class="p1radaritem" data-cat="tool" data-review="1">
+<h4><a href="article/s23-2023-02-27__published-1000002297-01__aiprm-chatgpt.html">配合AIPRM插件：超级牛逼的ChatGPT</a></h4>
+<div class="meta"><span class="p1chip warn">需复核</span><span>工具/平台可用性</span><span>2023-02-27 · 发布 1405 天</span><span>命中：插件</span><span>阈值 240 天</span></div>
+</div></div>
+<div class="cta"><span>核对完原文，回到行动清单继续执行：</span><a class="btn" href="playbooks.html">行动库 →</a></div>
+</div></div>
+<div class="site-updated">数据最近更新：<b>2027-01-02 09:17</b>（Asia/Shanghai） · 文章发布日期：2015-12-06 ~ 2027-01-02 · <a href="updates.html">查看更新日志</a></div>
+<script>(function(){
+  var st={cat:'all', rev:false};
+  function render(){
+    var n=0;
+    document.querySelectorAll('[data-cat][data-review]').forEach(function(el){
+      var ok=(st.cat==='all'||el.getAttribute('data-cat')===st.cat) && (!st.rev||el.getAttribute('data-review')==='1');
+      el.style.display=ok?'':'none'; if(ok)n++;
+    });
+    var c=document.getElementById('fcount'); if(c)c.textContent='显示 '+n+' 条';
+  }
+  document.querySelectorAll('[data-fcat]').forEach(function(ch){ch.addEventListener('click',function(){document.querySelectorAll('[data-fcat]').forEach(function(x){x.classList.remove('on');});ch.classList.add('on');st.cat=ch.getAttribute('data-fcat');render();});});
+  var r=document.getElementById('frev'); if(r)r.addEventListener('change',function(){st.rev=r.checked;render();});
+  render();
+})();</script>
+</body>
+</html>
